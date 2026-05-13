@@ -1535,7 +1535,6 @@ const progressionChart = useMemo<ChartBundle>(() => {
     currentMetrics.matriculated_students,
   ];
   const max = Math.max(...values, 1);
-  const ss3OLevelCohort = estimateSs3OLevelCohort(currentMetrics);
   const pctOfPrevious = (value: number, previous: number, label: string) => {
     if (previous <= 0 || value > previous) return "";
     return ` (${((value / previous) * 100).toFixed(1)}% of ${label})`;

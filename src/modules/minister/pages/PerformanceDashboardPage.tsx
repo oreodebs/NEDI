@@ -1844,7 +1844,6 @@ export default function PerformanceDashboard({
     const previousSourceAdmitted = previousRows.reduce((sum, row) => sum + safeNum(row.admitted_count), 0);
     const previousSourceMatriculated = previousRows.reduce((sum, row) => sum + safeNum(row.matriculated_count), 0);
     const admitted = canonicalCurrent.admitted || sourceAdmitted;
-    const utmeQualifyingBase = baseRows.reduce((sum, row) => sum + safeNum(row.utme_qualified_count), 0);
     const matriculated = canonicalCurrent.matriculated || sourceMatriculated;
     const previousAdmitted = canonicalPrevious.admitted || previousSourceAdmitted;
     const previousMatriculated = canonicalPrevious.matriculated || previousSourceMatriculated;
