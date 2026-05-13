@@ -3916,11 +3916,8 @@ export default function AccessCoverageDashboard({
   const cardMetrics = useMemo(() => {
     const sumStudents = (predicate: (row: AccessWardRow) => boolean) =>
       currentRows.filter(predicate).reduce((sum, row) => sum + safeNum(row.student_count), 0);
-    const countSchools = (predicate: (row: AccessWardRow) => boolean) => {
-      const seen = new Map<string, number>();
-      currentRows.filter(predicate).forEach((row) => trackSchoolCount(seen, row));
-      return sumTrackedSchoolCounts(seen);
-    };
+    const countSchools = (predicate: (row: AccessWardRow) => boolean) =>
+      currentRows.filter(predicate).reduce((sum, row) => sum + safeNum(row.school_count), 0);
     const sumTeachers = (predicate: (row: TeacherCapacityRow) => boolean) =>
       currentTeacherRows.filter(predicate).reduce((sum, row) => sum + safeNum(row.teacher_count), 0);
     const sumTeacherStudents = (predicate: (row: TeacherCapacityRow) => boolean) =>
@@ -3943,9 +3940,7 @@ export default function AccessCoverageDashboard({
       row.school_level === "Adult & Non-Formal" || row.school_level === "Adult & Non-Formal Education";
     const isSecondaryOrAlternative = (row: AccessWardRow) =>
       isFormalSecondary(row) || isVocational(row) || isNonFormal(row);
-    const isBasicAndSeniorSecondary = (row: AccessWardRow) => isPrimary(row) || isJss(row) || isSss(row);
-
-    const totalStudents = sumStudents(isBasicAndSeniorSecondary);
+    const totalStudents = sumStudents(() => true);
     const totalTeachers = sumTeachers(() => true);
 
     const cards: MetricCard[] = [
@@ -3956,10 +3951,10 @@ export default function AccessCoverageDashboard({
         accent: "#2563eb",
         bg: "rgba(37,99,235,0.12)",
         icon: <Users className="h-5 w-5" />,
-        help: "Basic and senior secondary student breakdown by school ownership.",
+        help: "All students captured in Access & Coverage, broken down by school ownership.",
         breakdown: [
-          { label: "Public", value: sumStudents((row) => isBasicAndSeniorSecondary(row) && isPublic(row)) },
-          { label: "Private", value: sumStudents((row) => isBasicAndSeniorSecondary(row) && isPrivate(row)) },
+          { label: "Public", value: sumStudents(isPublic) },
+          { label: "Private", value: sumStudents(isPrivate) },
         ],
         showDelta: false,
       },
@@ -4100,7 +4095,7 @@ export default function AccessCoverageDashboard({
   }, [currentRows, currentTeacherRows, renderFilters, disabilityMode]);
 
   const metricCardValue = (label: string): number => cardMetrics.find((card) => card.label === label)?.value ?? 0;
-  const totalStudentsBasicSeniorSecondary = metricCardValue("Total Students Basic & Senior Secondary");
+  const totalStudentsCardValue = metricCardValue("Total Students Basic & Senior Secondary");
   const totalSchoolsCardValue = metricCardValue("Total Schools");
   const totalPrimarySchoolsCardValue = metricCardValue("Total Primary Schools");
   const totalSecondarySchoolsCardValue = metricCardValue("Total Secondary Schools");
@@ -4228,8 +4223,8 @@ export default function AccessCoverageDashboard({
     const publicValues = sortedItems.map((item) => item.publicValue);
     const privateValues = sortedItems.map((item) => item.privateValue);
     const [publicVisualValues, privateVisualValues] = minimumVisibleStackValues([publicValues, privateValues]);
-    const chartGrandTotal = metric === "schools" ? totalSchoolsCardValue : totalStudentsBasicSeniorSecondary;
-    const totalLabel = metric === "schools" ? "Schools" : "Basic and Senior Secondary Students";
+    const chartGrandTotal = metric === "schools" ? totalSchoolsCardValue : totalStudentsCardValue;
+    const totalLabel = metric === "schools" ? "Schools" : "Students";
 
     const data: PlotlyData[] = [
       {
@@ -4350,9 +4345,9 @@ export default function AccessCoverageDashboard({
         barmode: "group",
         margin: { l: 48, r: 8, t: 12, b: 56 },
       },
-      subtitle: `Grand Total: ${fmtInt(totalStudentsBasicSeniorSecondary)} Basic and Senior Secondary Students`,
+      subtitle: `Grand Total: ${fmtInt(totalStudentsCardValue)} Students`,
     };
-  }, [currentRows, totalStudentsBasicSeniorSecondary]);
+  }, [currentRows, totalStudentsCardValue]);
 
   const sharedComparisonStateOrder = useMemo(() => {
     const totals = new Map<string, number>();
@@ -5247,12 +5242,12 @@ export default function AccessCoverageDashboard({
         },
         annotations: valueAnnotations,
       },
-      subtitle: `Grand Total: ${fmtInt(totalStudentsBasicSeniorSecondary)} Basic and Senior Secondary Students`,
+      subtitle: `Grand Total: ${fmtInt(totalStudentsCardValue)} Basic and Senior Secondary Students`,
       fixedLegend: legendItemsFromData(lineTraces),
       expandedMaxHeight: 360,
       expandedWidthClass: "max-w-[1160px]",
     };
-  }, [baseRows, renderFilters, disabilityMode, totalStudentsBasicSeniorSecondary]);
+  }, [baseRows, renderFilters, disabilityMode, totalStudentsCardValue]);
 
   const progressionRows = useMemo(() => {
     const rows = buildProgressionRows(currentRows, previousRows);
@@ -6039,7 +6034,7 @@ export default function AccessCoverageDashboard({
     const scores = groups.map(({ group, readiness }) => scoreByLabel.get(group.label) ?? readiness.readinessIndex);
     const students = groups.map(({ group }) => group.metrics.students);
     const maxStudents = Math.max(...students, 1);
-    const grandTotalStudents = totalStudentsBasicSeniorSecondary;
+    const grandTotalStudents = totalStudentsCardValue;
     const infrastructureBarColor = "#7c3aed";
     const infrastructureLineColor = "#f59e0b";
     const customdata = groups.map(({ group, readiness, learnersPerComputer: ratio }) => [
@@ -6131,7 +6126,7 @@ export default function AccessCoverageDashboard({
       subtitle: `Grand Total: ${fmtInt(grandTotalStudents)} Student Enrollment`,
       expandedWidthClass: "max-w-[1180px]",
     };
-  }, [currentRows, levelComboChartLevel, chartSortModes, totalStudentsBasicSeniorSecondary]);
+  }, [currentRows, levelComboChartLevel, chartSortModes, totalStudentsCardValue]);
 
   const primaryChart = useMemo(() => buildLevelComboChart("Pre-Primary/Primary", "primary"), [currentRows, levelComboChartLevel, chartSortModes]);
   const jssChart = useMemo(() => buildLevelComboChart("JSS", "jss"), [currentRows, levelComboChartLevel, chartSortModes]);
