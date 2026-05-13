@@ -1,0 +1,433 @@
+session,gender,disability,exam_body,institution_type,loc_level,loc_label,zone,state,lga,ward,school,ss3_total,o_level_candidates,utme_participants,admitted_students,matriculated_students,delayed_transition_students,loss_ss3_to_olevel,loss_olevel_to_utme,loss_utme_to_admitted,loss_admitted_to_matriculated,median_time_to_matriculation_years
+2022/2023,Female,ALL,WAEC,University,lga,Oredo,South South,Edo,Oredo,,,505,1516,1097,459,422,23,0,419,638,37,1.8
+2022/2023,Female,ALL,WAEC,Polytechnic,lga,Oredo,South South,Edo,Oredo,,,230,689,499,209,192,11,0,190,290,17,1.8
+2022/2023,Female,ALL,WAEC,College of Education,lga,Oredo,South South,Edo,Oredo,,,184,551,399,167,154,8,0,152,232,13,1.8
+2022/2023,Female,ALL,NECO,University,lga,Oredo,South South,Edo,Oredo,,,236,709,513,215,197,11,0,196,298,18,1.8
+2022/2023,Female,ALL,NECO,Polytechnic,lga,Oredo,South South,Edo,Oredo,,,107,322,233,98,90,5,0,89,135,8,1.8
+2022/2023,Female,ALL,NECO,College of Education,lga,Oredo,South South,Edo,Oredo,,,86,258,187,78,72,4,0,71,109,6,1.8
+2022/2023,Female,ALL,NABTEB,University,lga,Oredo,South South,Edo,Oredo,,,73,220,159,67,61,3,0,61,92,6,1.8
+2022/2023,Female,ALL,NABTEB,Polytechnic,lga,Oredo,South South,Edo,Oredo,,,33,100,72,30,28,2,0,28,42,2,1.8
+2022/2023,Female,ALL,NABTEB,College of Education,lga,Oredo,South South,Edo,Oredo,,,27,80,58,24,22,1,0,22,34,2,1.8
+2022/2023,Female,Disabled,WAEC,University,lga,Oredo,South South,Edo,Oredo,,,33,99,71,30,27,1,0,28,41,3,1.8
+2022/2023,Female,Disabled,WAEC,Polytechnic,lga,Oredo,South South,Edo,Oredo,,,15,45,32,14,12,1,0,13,18,2,1.8
+2022/2023,Female,Disabled,WAEC,College of Education,lga,Oredo,South South,Edo,Oredo,,,12,36,26,11,10,1,0,10,15,1,1.8
+2022/2023,Female,Disabled,NECO,University,lga,Oredo,South South,Edo,Oredo,,,15,46,33,14,13,1,0,13,19,1,1.8
+2022/2023,Female,Disabled,NECO,Polytechnic,lga,Oredo,South South,Edo,Oredo,,,7,21,15,6,6,0,0,6,9,0,1.8
+2022/2023,Female,Disabled,NECO,College of Education,lga,Oredo,South South,Edo,Oredo,,,6,17,12,5,5,0,0,5,7,0,1.8
+2022/2023,Female,Disabled,NABTEB,University,lga,Oredo,South South,Edo,Oredo,,,5,14,10,4,4,0,0,4,6,0,1.8
+2022/2023,Female,Disabled,NABTEB,Polytechnic,lga,Oredo,South South,Edo,Oredo,,,2,7,5,2,2,0,0,2,3,0,1.8
+2022/2023,Female,Disabled,NABTEB,College of Education,lga,Oredo,South South,Edo,Oredo,,,2,5,4,2,1,0,0,1,2,1,1.8
+2022/2023,Female,ALL,WAEC,University,lga,Owan East,South South,Edo,Owan East,,,496,1489,1077,451,415,23,0,412,626,36,1.8
+2022/2023,Female,ALL,WAEC,Polytechnic,lga,Owan East,South South,Edo,Owan East,,,226,677,490,205,188,10,0,187,285,17,1.8
+2022/2023,Female,ALL,WAEC,College of Education,lga,Owan East,South South,Edo,Owan East,,,180,541,392,164,151,8,0,149,228,13,1.8
+2022/2023,Female,ALL,NECO,University,lga,Owan East,South South,Edo,Owan East,,,232,696,504,211,194,11,0,192,293,17,1.8
+2022/2023,Female,ALL,NECO,Polytechnic,lga,Owan East,South South,Edo,Owan East,,,105,317,229,96,88,5,0,88,133,8,1.8
+2022/2023,Female,ALL,NECO,College of Education,lga,Owan East,South South,Edo,Owan East,,,84,253,183,77,71,4,0,70,106,6,1.8
+2022/2023,Female,ALL,NABTEB,University,lga,Owan East,South South,Edo,Owan East,,,72,216,156,66,60,3,0,60,90,6,1.8
+2022/2023,Female,ALL,NABTEB,Polytechnic,lga,Owan East,South South,Edo,Owan East,,,33,98,71,30,27,1,0,27,41,3,1.8
+2022/2023,Female,ALL,NABTEB,College of Education,lga,Owan East,South South,Edo,Owan East,,,26,79,57,24,22,1,0,22,33,2,1.8
+2022/2023,Female,Disabled,WAEC,University,lga,Owan East,South South,Edo,Owan East,,,32,97,70,29,27,1,0,27,41,2,1.8
+2022/2023,Female,Disabled,WAEC,Polytechnic,lga,Owan East,South South,Edo,Owan East,,,15,44,32,13,12,1,0,12,19,1,1.8
+2022/2023,Female,Disabled,WAEC,College of Education,lga,Owan East,South South,Edo,Owan East,,,12,35,25,11,10,1,0,10,14,1,1.8
+2022/2023,Female,Disabled,NECO,University,lga,Owan East,South South,Edo,Owan East,,,15,45,33,14,13,1,0,12,19,1,1.8
+2022/2023,Female,Disabled,NECO,Polytechnic,lga,Owan East,South South,Edo,Owan East,,,7,21,15,6,6,0,0,6,9,0,1.8
+2022/2023,Female,Disabled,NECO,College of Education,lga,Owan East,South South,Edo,Owan East,,,5,16,12,5,5,0,0,4,7,0,1.8
+2022/2023,Female,Disabled,NABTEB,University,lga,Owan East,South South,Edo,Owan East,,,5,14,10,4,4,0,0,4,6,0,1.8
+2022/2023,Female,Disabled,NABTEB,Polytechnic,lga,Owan East,South South,Edo,Owan East,,,2,6,5,2,2,0,0,1,3,0,1.8
+2022/2023,Female,Disabled,NABTEB,College of Education,lga,Owan East,South South,Edo,Owan East,,,2,5,4,2,1,0,0,1,2,1,1.8
+2022/2023,Female,ALL,WAEC,University,lga,Esan Central,South South,Edo,Esan Central,,,407,1221,884,370,340,19,0,337,514,30,1.8
+2022/2023,Female,ALL,WAEC,Polytechnic,lga,Esan Central,South South,Edo,Esan Central,,,185,555,402,168,155,9,0,153,234,13,1.8
+2022/2023,Female,ALL,WAEC,College of Education,lga,Esan Central,South South,Edo,Esan Central,,,148,444,321,135,124,7,0,123,186,11,1.8
+2022/2023,Female,ALL,NECO,University,lga,Esan Central,South South,Edo,Esan Central,,,190,571,413,173,159,9,0,158,240,14,1.8
+2022/2023,Female,ALL,NECO,Polytechnic,lga,Esan Central,South South,Edo,Esan Central,,,87,260,188,79,72,4,0,72,109,7,1.8
+2022/2023,Female,ALL,NECO,College of Education,lga,Esan Central,South South,Edo,Esan Central,,,69,208,150,63,58,3,0,58,87,5,1.8
+2022/2023,Female,ALL,NABTEB,University,lga,Esan Central,South South,Edo,Esan Central,,,59,177,128,54,49,3,0,49,74,5,1.8
+2022/2023,Female,ALL,NABTEB,Polytechnic,lga,Esan Central,South South,Edo,Esan Central,,,27,81,58,24,22,1,0,23,34,2,1.8
+2022/2023,Female,ALL,NABTEB,College of Education,lga,Esan Central,South South,Edo,Esan Central,,,21,64,47,20,18,1,0,17,27,2,1.8
+2022/2023,Female,Disabled,WAEC,University,lga,Esan Central,South South,Edo,Esan Central,,,26,79,57,24,22,1,0,22,33,2,1.8
+2022/2023,Female,Disabled,WAEC,Polytechnic,lga,Esan Central,South South,Edo,Esan Central,,,12,36,26,11,10,1,0,10,15,1,1.8
+2022/2023,Female,Disabled,WAEC,College of Education,lga,Esan Central,South South,Edo,Esan Central,,,10,29,21,9,8,0,0,8,12,1,1.8
+2022/2023,Female,Disabled,NECO,University,lga,Esan Central,South South,Edo,Esan Central,,,12,37,27,11,10,1,0,10,16,1,1.8
+2022/2023,Female,Disabled,NECO,Polytechnic,lga,Esan Central,South South,Edo,Esan Central,,,6,17,12,5,5,0,0,5,7,0,1.8
+2022/2023,Female,Disabled,NECO,College of Education,lga,Esan Central,South South,Edo,Esan Central,,,5,14,10,4,4,0,0,4,6,0,1.8
+2022/2023,Female,Disabled,NABTEB,University,lga,Esan Central,South South,Edo,Esan Central,,,4,12,8,3,3,0,0,4,5,0,1.8
+2022/2023,Female,Disabled,NABTEB,Polytechnic,lga,Esan Central,South South,Edo,Esan Central,,,2,5,4,2,1,0,0,1,2,1,1.8
+2022/2023,Female,Disabled,NABTEB,College of Education,lga,Esan Central,South South,Edo,Esan Central,,,1,4,3,1,1,0,0,1,2,0,1.8
+2022/2023,Female,ALL,WAEC,University,lga,Etsako West,South South,Edo,Etsako West,,,420,1260,912,382,351,19,0,348,530,31,1.8
+2022/2023,Female,ALL,WAEC,Polytechnic,lga,Etsako West,South South,Edo,Etsako West,,,191,573,414,174,159,9,0,159,240,15,1.8
+2022/2023,Female,ALL,WAEC,College of Education,lga,Etsako West,South South,Edo,Etsako West,,,153,458,332,139,128,7,0,126,193,11,1.8
+2022/2023,Female,ALL,NECO,University,lga,Etsako West,South South,Edo,Etsako West,,,197,589,427,179,164,9,0,162,248,15,1.8
+2022/2023,Female,ALL,NECO,Polytechnic,lga,Etsako West,South South,Edo,Etsako West,,,89,268,194,81,75,4,0,74,113,6,1.8
+2022/2023,Female,ALL,NECO,College of Education,lga,Etsako West,South South,Edo,Etsako West,,,71,214,155,65,60,3,0,59,90,5,1.8
+2022/2023,Female,ALL,NABTEB,University,lga,Etsako West,South South,Edo,Etsako West,,,61,183,132,55,51,3,0,51,77,4,1.8
+2022/2023,Female,ALL,NABTEB,Polytechnic,lga,Etsako West,South South,Edo,Etsako West,,,28,83,60,25,23,1,0,23,35,2,1.8
+2022/2023,Female,ALL,NABTEB,College of Education,lga,Etsako West,South South,Edo,Etsako West,,,22,67,48,20,19,1,0,19,28,1,1.8
+2022/2023,Female,Disabled,WAEC,University,lga,Etsako West,South South,Edo,Etsako West,,,27,82,59,25,23,1,0,23,34,2,1.8
+2022/2023,Female,Disabled,WAEC,Polytechnic,lga,Etsako West,South South,Edo,Etsako West,,,12,37,27,11,10,1,0,10,16,1,1.8
+2022/2023,Female,Disabled,WAEC,College of Education,lga,Etsako West,South South,Edo,Etsako West,,,10,30,22,9,8,0,0,8,13,1,1.8
+2022/2023,Female,Disabled,NECO,University,lga,Etsako West,South South,Edo,Etsako West,,,13,38,28,12,11,1,0,10,16,1,1.8
+2022/2023,Female,Disabled,NECO,Polytechnic,lga,Etsako West,South South,Edo,Etsako West,,,6,17,13,5,5,0,0,4,8,0,1.8
+2022/2023,Female,Disabled,NECO,College of Education,lga,Etsako West,South South,Edo,Etsako West,,,5,14,10,4,4,0,0,4,6,0,1.8
+2022/2023,Female,Disabled,NABTEB,University,lga,Etsako West,South South,Edo,Etsako West,,,4,12,9,4,3,0,0,3,5,1,1.8
+2022/2023,Female,Disabled,NABTEB,Polytechnic,lga,Etsako West,South South,Edo,Etsako West,,,2,5,4,2,2,0,0,1,2,0,1.8
+2022/2023,Female,Disabled,NABTEB,College of Education,lga,Etsako West,South South,Edo,Etsako West,,,1,4,3,1,1,0,0,1,2,0,1.8
+2022/2023,Male,ALL,WAEC,University,lga,Oredo,South South,Edo,Oredo,,,985,2956,2139,896,824,45,0,817,1243,72,1.8
+2022/2023,Male,ALL,WAEC,Polytechnic,lga,Oredo,South South,Edo,Oredo,,,448,1344,972,407,374,21,0,372,565,33,1.8
+2022/2023,Male,ALL,WAEC,College of Education,lga,Oredo,South South,Edo,Oredo,,,358,1075,778,326,299,16,0,297,452,27,1.8
+2022/2023,Male,ALL,NECO,University,lga,Oredo,South South,Edo,Oredo,,,461,1383,1001,419,385,21,0,382,582,34,1.8
+2022/2023,Male,ALL,NECO,Polytechnic,lga,Oredo,South South,Edo,Oredo,,,210,629,455,191,175,10,0,174,264,16,1.8
+2022/2023,Male,ALL,NECO,College of Education,lga,Oredo,South South,Edo,Oredo,,,168,503,364,152,140,8,0,139,212,12,1.8
+2022/2023,Male,ALL,NABTEB,University,lga,Oredo,South South,Edo,Oredo,,,143,429,311,130,120,7,0,118,181,10,1.8
+2022/2023,Male,ALL,NABTEB,Polytechnic,lga,Oredo,South South,Edo,Oredo,,,65,195,141,59,54,3,0,54,82,5,1.8
+2022/2023,Male,ALL,NABTEB,College of Education,lga,Oredo,South South,Edo,Oredo,,,52,156,113,47,43,2,0,43,66,4,1.8
+2022/2023,Male,Disabled,WAEC,University,lga,Oredo,South South,Edo,Oredo,,,64,192,139,58,54,3,0,53,81,4,1.8
+2022/2023,Male,Disabled,WAEC,Polytechnic,lga,Oredo,South South,Edo,Oredo,,,29,87,63,26,24,1,0,24,37,2,1.8
+2022/2023,Male,Disabled,WAEC,College of Education,lga,Oredo,South South,Edo,Oredo,,,23,70,51,21,19,1,0,19,30,2,1.8
+2022/2023,Male,Disabled,NECO,University,lga,Oredo,South South,Edo,Oredo,,,30,90,65,27,25,1,0,25,38,2,1.8
+2022/2023,Male,Disabled,NECO,Polytechnic,lga,Oredo,South South,Edo,Oredo,,,14,41,30,12,11,1,0,11,18,1,1.8
+2022/2023,Male,Disabled,NECO,College of Education,lga,Oredo,South South,Edo,Oredo,,,11,33,24,10,9,0,0,9,14,1,1.8
+2022/2023,Male,Disabled,NABTEB,University,lga,Oredo,South South,Edo,Oredo,,,9,28,20,8,8,0,0,8,12,0,1.8
+2022/2023,Male,Disabled,NABTEB,Polytechnic,lga,Oredo,South South,Edo,Oredo,,,4,13,9,4,4,0,0,4,5,0,1.8
+2022/2023,Male,Disabled,NABTEB,College of Education,lga,Oredo,South South,Edo,Oredo,,,3,10,7,3,3,0,0,3,4,0,1.8
+2022/2023,Male,ALL,WAEC,University,lga,Owan East,South South,Edo,Owan East,,,968,2904,2101,880,809,44,0,803,1221,71,1.8
+2022/2023,Male,ALL,WAEC,Polytechnic,lga,Owan East,South South,Edo,Owan East,,,440,1320,955,400,368,20,0,365,555,32,1.8
+2022/2023,Male,ALL,WAEC,College of Education,lga,Owan East,South South,Edo,Owan East,,,352,1056,764,320,294,16,0,292,444,26,1.8
+2022/2023,Male,ALL,NECO,University,lga,Owan East,South South,Edo,Owan East,,,453,1358,983,412,378,21,0,375,571,34,1.8
+2022/2023,Male,ALL,NECO,Polytechnic,lga,Owan East,South South,Edo,Owan East,,,206,617,447,187,172,9,0,170,260,15,1.8
+2022/2023,Male,ALL,NECO,College of Education,lga,Owan East,South South,Edo,Owan East,,,165,494,357,150,138,8,0,137,207,12,1.8
+2022/2023,Male,ALL,NABTEB,University,lga,Owan East,South South,Edo,Owan East,,,141,422,305,128,117,6,0,117,177,11,1.8
+2022/2023,Male,ALL,NABTEB,Polytechnic,lga,Owan East,South South,Edo,Owan East,,,64,192,139,58,53,3,0,53,81,5,1.8
+2022/2023,Male,ALL,NABTEB,College of Education,lga,Owan East,South South,Edo,Owan East,,,51,153,111,46,43,2,0,42,65,3,1.8
+2022/2023,Male,Disabled,WAEC,University,lga,Owan East,South South,Edo,Owan East,,,63,189,137,57,53,3,0,52,80,4,1.8
+2022/2023,Male,Disabled,WAEC,Polytechnic,lga,Owan East,South South,Edo,Owan East,,,29,86,62,26,24,1,0,24,36,2,1.8
+2022/2023,Male,Disabled,WAEC,College of Education,lga,Owan East,South South,Edo,Owan East,,,23,69,50,21,19,1,0,19,29,2,1.8
+2022/2023,Male,Disabled,NECO,University,lga,Owan East,South South,Edo,Owan East,,,29,88,64,27,25,1,0,24,37,2,1.8
+2022/2023,Male,Disabled,NECO,Polytechnic,lga,Owan East,South South,Edo,Owan East,,,13,40,29,12,11,1,0,11,17,1,1.8
+2022/2023,Male,Disabled,NECO,College of Education,lga,Owan East,South South,Edo,Owan East,,,11,32,23,10,9,0,0,9,13,1,1.8
+2022/2023,Male,Disabled,NABTEB,University,lga,Owan East,South South,Edo,Owan East,,,9,27,20,8,8,0,0,7,12,0,1.8
+2022/2023,Male,Disabled,NABTEB,Polytechnic,lga,Owan East,South South,Edo,Owan East,,,4,12,9,4,3,0,0,3,5,1,1.8
+2022/2023,Male,Disabled,NABTEB,College of Education,lga,Owan East,South South,Edo,Owan East,,,3,10,7,3,3,0,0,3,4,0,1.8
+2022/2023,Male,ALL,WAEC,University,lga,Esan Central,South South,Edo,Esan Central,,,794,2382,1724,722,664,37,0,658,1002,58,1.8
+2022/2023,Male,ALL,WAEC,Polytechnic,lga,Esan Central,South South,Edo,Esan Central,,,361,1083,784,328,302,17,0,299,456,26,1.8
+2022/2023,Male,ALL,WAEC,College of Education,lga,Esan Central,South South,Edo,Esan Central,,,289,866,627,263,241,13,0,239,364,22,1.8
+2022/2023,Male,ALL,NECO,University,lga,Esan Central,South South,Edo,Esan Central,,,371,1114,806,338,310,17,0,308,468,28,1.8
+2022/2023,Male,ALL,NECO,Polytechnic,lga,Esan Central,South South,Edo,Esan Central,,,169,506,367,154,141,8,0,139,213,13,1.8
+2022/2023,Male,ALL,NECO,College of Education,lga,Esan Central,South South,Edo,Esan Central,,,135,405,293,123,113,6,0,112,170,10,1.8
+2022/2023,Male,ALL,NABTEB,University,lga,Esan Central,South South,Edo,Esan Central,,,115,346,250,105,96,5,0,96,145,9,1.8
+2022/2023,Male,ALL,NABTEB,Polytechnic,lga,Esan Central,South South,Edo,Esan Central,,,52,157,114,48,44,2,0,43,66,4,1.8
+2022/2023,Male,ALL,NABTEB,College of Education,lga,Esan Central,South South,Edo,Esan Central,,,42,126,91,38,35,2,0,35,53,3,1.8
+2022/2023,Male,Disabled,WAEC,University,lga,Esan Central,South South,Edo,Esan Central,,,52,155,112,47,43,2,0,43,65,4,1.8
+2022/2023,Male,Disabled,WAEC,Polytechnic,lga,Esan Central,South South,Edo,Esan Central,,,23,70,51,21,20,1,0,19,30,1,1.8
+2022/2023,Male,Disabled,WAEC,College of Education,lga,Esan Central,South South,Edo,Esan Central,,,19,56,41,17,16,1,0,15,24,1,1.8
+2022/2023,Male,Disabled,NECO,University,lga,Esan Central,South South,Edo,Esan Central,,,24,72,52,22,20,1,0,20,30,2,1.8
+2022/2023,Male,Disabled,NECO,Polytechnic,lga,Esan Central,South South,Edo,Esan Central,,,11,33,24,10,9,0,0,9,14,1,1.8
+2022/2023,Male,Disabled,NECO,College of Education,lga,Esan Central,South South,Edo,Esan Central,,,9,26,19,8,7,0,0,7,11,1,1.8
+2022/2023,Male,Disabled,NABTEB,University,lga,Esan Central,South South,Edo,Esan Central,,,7,22,16,7,6,0,0,6,9,1,1.8
+2022/2023,Male,Disabled,NABTEB,Polytechnic,lga,Esan Central,South South,Edo,Esan Central,,,3,10,7,3,3,0,0,3,4,0,1.8
+2022/2023,Male,Disabled,NABTEB,College of Education,lga,Esan Central,South South,Edo,Esan Central,,,3,8,6,2,2,0,0,2,4,0,1.8
+2022/2023,Male,ALL,WAEC,University,lga,Etsako West,South South,Edo,Etsako West,,,819,2458,1779,745,684,38,0,679,1034,61,1.8
+2022/2023,Male,ALL,WAEC,Polytechnic,lga,Etsako West,South South,Edo,Etsako West,,,372,1117,808,339,311,17,0,309,469,28,1.8
+2022/2023,Male,ALL,WAEC,College of Education,lga,Etsako West,South South,Edo,Etsako West,,,298,894,647,271,249,14,0,247,376,22,1.8
+2022/2023,Male,ALL,NECO,University,lga,Etsako West,South South,Edo,Etsako West,,,383,1150,832,349,320,18,0,318,483,29,1.8
+2022/2023,Male,ALL,NECO,Polytechnic,lga,Etsako West,South South,Edo,Etsako West,,,174,523,378,158,146,8,0,145,220,12,1.8
+2022/2023,Male,ALL,NECO,College of Education,lga,Etsako West,South South,Edo,Etsako West,,,139,418,303,127,116,6,0,115,176,11,1.8
+2022/2023,Male,ALL,NABTEB,University,lga,Etsako West,South South,Edo,Etsako West,,,119,357,258,108,99,5,0,99,150,9,1.8
+2022/2023,Male,ALL,NABTEB,Polytechnic,lga,Etsako West,South South,Edo,Etsako West,,,54,162,117,49,45,2,0,45,68,4,1.8
+2022/2023,Male,ALL,NABTEB,College of Education,lga,Etsako West,South South,Edo,Etsako West,,,43,130,94,39,36,2,0,36,55,3,1.8
+2022/2023,Male,Disabled,WAEC,University,lga,Etsako West,South South,Edo,Etsako West,,,53,160,116,48,44,2,0,44,68,4,1.8
+2022/2023,Male,Disabled,WAEC,Polytechnic,lga,Etsako West,South South,Edo,Etsako West,,,24,73,53,22,20,1,0,20,31,2,1.8
+2022/2023,Male,Disabled,WAEC,College of Education,lga,Etsako West,South South,Edo,Etsako West,,,19,58,42,18,16,1,0,16,24,2,1.8
+2022/2023,Male,Disabled,NECO,University,lga,Etsako West,South South,Edo,Etsako West,,,25,75,54,23,21,1,0,21,31,2,1.8
+2022/2023,Male,Disabled,NECO,Polytechnic,lga,Etsako West,South South,Edo,Etsako West,,,11,34,25,10,9,0,0,9,15,1,1.8
+2022/2023,Male,Disabled,NECO,College of Education,lga,Etsako West,South South,Edo,Etsako West,,,9,27,20,8,8,0,0,7,12,0,1.8
+2022/2023,Male,Disabled,NABTEB,University,lga,Etsako West,South South,Edo,Etsako West,,,8,23,17,7,6,0,0,6,10,1,1.8
+2022/2023,Male,Disabled,NABTEB,Polytechnic,lga,Etsako West,South South,Edo,Etsako West,,,4,11,8,3,3,0,0,3,5,0,1.8
+2022/2023,Male,Disabled,NABTEB,College of Education,lga,Etsako West,South South,Edo,Etsako West,,,3,8,6,3,2,0,0,2,3,1,1.8
+2023/2024,Female,ALL,WAEC,University,lga,Oredo,South South,Edo,Oredo,,,533,1573,1145,490,452,25,0,428,655,38,1.8
+2023/2024,Female,ALL,WAEC,Polytechnic,lga,Oredo,South South,Edo,Oredo,,,242,715,521,223,205,11,0,194,298,18,1.8
+2023/2024,Female,ALL,WAEC,College of Education,lga,Oredo,South South,Edo,Oredo,,,194,572,417,178,164,9,0,155,239,14,1.8
+2023/2024,Female,ALL,NECO,University,lga,Oredo,South South,Edo,Oredo,,,249,736,536,229,211,12,0,200,307,18,1.8
+2023/2024,Female,ALL,NECO,Polytechnic,lga,Oredo,South South,Edo,Oredo,,,113,335,244,104,96,5,0,91,140,8,1.8
+2023/2024,Female,ALL,NECO,College of Education,lga,Oredo,South South,Edo,Oredo,,,91,268,195,83,77,4,0,73,112,6,1.8
+2023/2024,Female,ALL,NABTEB,University,lga,Oredo,South South,Edo,Oredo,,,77,228,166,71,66,4,0,62,95,5,1.8
+2023/2024,Female,ALL,NABTEB,Polytechnic,lga,Oredo,South South,Edo,Oredo,,,35,104,76,32,30,2,0,28,44,2,1.8
+2023/2024,Female,ALL,NABTEB,College of Education,lga,Oredo,South South,Edo,Oredo,,,28,83,60,26,24,1,0,23,34,2,1.8
+2023/2024,Female,Disabled,WAEC,University,lga,Oredo,South South,Edo,Oredo,,,35,102,74,32,29,2,0,28,42,3,1.8
+2023/2024,Female,Disabled,WAEC,Polytechnic,lga,Oredo,South South,Edo,Oredo,,,16,46,34,14,13,1,0,12,20,1,1.8
+2023/2024,Female,Disabled,WAEC,College of Education,lga,Oredo,South South,Edo,Oredo,,,13,37,27,12,11,1,0,10,15,1,1.8
+2023/2024,Female,Disabled,NECO,University,lga,Oredo,South South,Edo,Oredo,,,16,48,35,15,14,1,0,13,20,1,1.8
+2023/2024,Female,Disabled,NECO,Polytechnic,lga,Oredo,South South,Edo,Oredo,,,7,22,16,7,6,0,0,6,9,1,1.8
+2023/2024,Female,Disabled,NECO,College of Education,lga,Oredo,South South,Edo,Oredo,,,6,17,13,5,5,0,0,4,8,0,1.8
+2023/2024,Female,Disabled,NABTEB,University,lga,Oredo,South South,Edo,Oredo,,,5,15,11,5,4,0,0,4,6,1,1.8
+2023/2024,Female,Disabled,NABTEB,Polytechnic,lga,Oredo,South South,Edo,Oredo,,,2,7,5,2,2,0,0,2,3,0,1.8
+2023/2024,Female,Disabled,NABTEB,College of Education,lga,Oredo,South South,Edo,Oredo,,,2,5,4,2,2,0,0,1,2,0,1.8
+2023/2024,Female,ALL,WAEC,University,lga,Owan East,South South,Edo,Owan East,,,523,1545,1125,481,444,24,0,420,644,37,1.8
+2023/2024,Female,ALL,WAEC,Polytechnic,lga,Owan East,South South,Edo,Owan East,,,238,702,511,219,202,11,0,191,292,17,1.8
+2023/2024,Female,ALL,WAEC,College of Education,lga,Owan East,South South,Edo,Owan East,,,190,562,409,175,161,9,0,153,234,14,1.8
+2023/2024,Female,ALL,NECO,University,lga,Owan East,South South,Edo,Owan East,,,245,723,526,225,208,11,0,197,301,17,1.8
+2023/2024,Female,ALL,NECO,Polytechnic,lga,Owan East,South South,Edo,Owan East,,,111,329,239,102,94,5,0,90,137,8,1.8
+2023/2024,Female,ALL,NECO,College of Education,lga,Owan East,South South,Edo,Owan East,,,89,263,191,82,75,4,0,72,109,7,1.8
+2023/2024,Female,ALL,NABTEB,University,lga,Owan East,South South,Edo,Owan East,,,76,224,163,70,64,4,0,61,93,6,1.8
+2023/2024,Female,ALL,NABTEB,Polytechnic,lga,Owan East,South South,Edo,Owan East,,,35,102,74,32,29,2,0,28,42,3,1.8
+2023/2024,Female,ALL,NABTEB,College of Education,lga,Owan East,South South,Edo,Owan East,,,28,82,59,25,23,1,0,23,34,2,1.8
+2023/2024,Female,Disabled,WAEC,University,lga,Owan East,South South,Edo,Owan East,,,34,100,73,31,29,2,0,27,42,2,1.8
+2023/2024,Female,Disabled,WAEC,Polytechnic,lga,Owan East,South South,Edo,Owan East,,,15,46,33,14,13,1,0,13,19,1,1.8
+2023/2024,Female,Disabled,WAEC,College of Education,lga,Owan East,South South,Edo,Owan East,,,12,37,27,11,10,1,0,10,16,1,1.8
+2023/2024,Female,Disabled,NECO,University,lga,Owan East,South South,Edo,Owan East,,,16,47,34,15,13,1,0,13,19,2,1.8
+2023/2024,Female,Disabled,NECO,Polytechnic,lga,Owan East,South South,Edo,Owan East,,,7,21,16,7,6,0,0,5,9,1,1.8
+2023/2024,Female,Disabled,NECO,College of Education,lga,Owan East,South South,Edo,Owan East,,,6,17,12,5,5,0,0,5,7,0,1.8
+2023/2024,Female,Disabled,NABTEB,University,lga,Owan East,South South,Edo,Owan East,,,5,15,11,5,4,0,0,4,6,1,1.8
+2023/2024,Female,Disabled,NABTEB,Polytechnic,lga,Owan East,South South,Edo,Owan East,,,2,7,5,2,2,0,0,2,3,0,1.8
+2023/2024,Female,Disabled,NABTEB,College of Education,lga,Owan East,South South,Edo,Owan East,,,2,5,4,2,2,0,0,1,2,0,1.8
+2023/2024,Female,ALL,WAEC,University,lga,Esan Central,South South,Edo,Esan Central,,,430,1268,923,395,364,20,0,345,528,31,1.8
+2023/2024,Female,ALL,WAEC,Polytechnic,lga,Esan Central,South South,Edo,Esan Central,,,195,576,420,180,166,9,0,156,240,14,1.8
+2023/2024,Female,ALL,WAEC,College of Education,lga,Esan Central,South South,Edo,Esan Central,,,156,461,336,144,132,7,0,125,192,12,1.8
+2023/2024,Female,ALL,NECO,University,lga,Esan Central,South South,Edo,Esan Central,,,201,593,432,185,170,9,0,161,247,15,1.8
+2023/2024,Female,ALL,NECO,Polytechnic,lga,Esan Central,South South,Edo,Esan Central,,,91,270,196,84,77,4,0,74,112,7,1.8
+2023/2024,Female,ALL,NECO,College of Education,lga,Esan Central,South South,Edo,Esan Central,,,73,216,157,67,62,3,0,59,90,5,1.8
+2023/2024,Female,ALL,NABTEB,University,lga,Esan Central,South South,Edo,Esan Central,,,62,184,134,57,53,3,0,50,77,4,1.8
+2023/2024,Female,ALL,NABTEB,Polytechnic,lga,Esan Central,South South,Edo,Esan Central,,,28,84,61,26,24,1,0,23,35,2,1.8
+2023/2024,Female,ALL,NABTEB,College of Education,lga,Esan Central,South South,Edo,Esan Central,,,23,67,49,21,19,1,0,18,28,2,1.8
+2023/2024,Female,Disabled,WAEC,University,lga,Esan Central,South South,Edo,Esan Central,,,28,82,60,26,24,1,0,22,34,2,1.8
+2023/2024,Female,Disabled,WAEC,Polytechnic,lga,Esan Central,South South,Edo,Esan Central,,,13,37,27,12,11,1,0,10,15,1,1.8
+2023/2024,Female,Disabled,WAEC,College of Education,lga,Esan Central,South South,Edo,Esan Central,,,10,30,22,9,9,0,0,8,13,0,1.8
+2023/2024,Female,Disabled,NECO,University,lga,Esan Central,South South,Edo,Esan Central,,,13,39,28,12,11,1,0,11,16,1,1.8
+2023/2024,Female,Disabled,NECO,Polytechnic,lga,Esan Central,South South,Edo,Esan Central,,,6,18,13,5,5,0,0,5,8,0,1.8
+2023/2024,Female,Disabled,NECO,College of Education,lga,Esan Central,South South,Edo,Esan Central,,,5,14,10,4,4,0,0,4,6,0,1.8
+2023/2024,Female,Disabled,NABTEB,University,lga,Esan Central,South South,Edo,Esan Central,,,4,12,9,4,3,0,0,3,5,1,1.8
+2023/2024,Female,Disabled,NABTEB,Polytechnic,lga,Esan Central,South South,Edo,Esan Central,,,2,5,4,2,2,0,0,1,2,0,1.8
+2023/2024,Female,Disabled,NABTEB,College of Education,lga,Esan Central,South South,Edo,Esan Central,,,1,4,3,1,1,0,0,1,2,0,1.8
+2023/2024,Female,ALL,WAEC,University,lga,Etsako West,South South,Edo,Etsako West,,,443,1308,952,408,376,21,0,356,544,32,1.8
+2023/2024,Female,ALL,WAEC,Polytechnic,lga,Etsako West,South South,Edo,Etsako West,,,202,595,433,185,171,9,0,162,248,14,1.8
+2023/2024,Female,ALL,WAEC,College of Education,lga,Etsako West,South South,Edo,Etsako West,,,161,476,346,148,137,8,0,130,198,11,1.8
+2023/2024,Female,ALL,NECO,University,lga,Etsako West,South South,Edo,Etsako West,,,207,612,445,191,176,10,0,167,254,15,1.8
+2023/2024,Female,ALL,NECO,Polytechnic,lga,Etsako West,South South,Edo,Etsako West,,,94,278,202,87,80,4,0,76,115,7,1.8
+2023/2024,Female,ALL,NECO,College of Education,lga,Etsako West,South South,Edo,Etsako West,,,75,222,162,69,64,4,0,60,93,5,1.8
+2023/2024,Female,ALL,NABTEB,University,lga,Etsako West,South South,Edo,Etsako West,,,64,190,138,59,55,3,0,52,79,4,1.8
+2023/2024,Female,ALL,NABTEB,Polytechnic,lga,Etsako West,South South,Edo,Etsako West,,,29,86,63,27,25,1,0,23,36,2,1.8
+2023/2024,Female,ALL,NABTEB,College of Education,lga,Etsako West,South South,Edo,Etsako West,,,23,69,50,22,20,1,0,19,28,2,1.8
+2023/2024,Female,Disabled,WAEC,University,lga,Etsako West,South South,Edo,Etsako West,,,29,85,62,27,24,1,0,23,35,3,1.8
+2023/2024,Female,Disabled,WAEC,Polytechnic,lga,Etsako West,South South,Edo,Etsako West,,,13,39,28,12,11,1,0,11,16,1,1.8
+2023/2024,Female,Disabled,WAEC,College of Education,lga,Etsako West,South South,Edo,Etsako West,,,10,31,23,10,9,0,0,8,13,1,1.8
+2023/2024,Female,Disabled,NECO,University,lga,Etsako West,South South,Edo,Etsako West,,,13,40,29,12,11,1,0,11,17,1,1.8
+2023/2024,Female,Disabled,NECO,Polytechnic,lga,Etsako West,South South,Edo,Etsako West,,,6,18,13,6,5,0,0,5,7,1,1.8
+2023/2024,Female,Disabled,NECO,College of Education,lga,Etsako West,South South,Edo,Etsako West,,,5,14,11,5,4,0,0,3,6,1,1.8
+2023/2024,Female,Disabled,NABTEB,University,lga,Etsako West,South South,Edo,Etsako West,,,4,12,9,4,4,0,0,3,5,0,1.8
+2023/2024,Female,Disabled,NABTEB,Polytechnic,lga,Etsako West,South South,Edo,Etsako West,,,2,6,4,2,2,0,0,2,2,0,1.8
+2023/2024,Female,Disabled,NABTEB,College of Education,lga,Etsako West,South South,Edo,Etsako West,,,2,4,3,1,1,0,0,1,2,0,1.8
+2023/2024,Male,ALL,WAEC,University,lga,Oredo,South South,Edo,Oredo,,,1040,3069,2234,957,881,48,0,835,1277,76,1.8
+2023/2024,Male,ALL,WAEC,Polytechnic,lga,Oredo,South South,Edo,Oredo,,,473,1395,1016,435,401,22,0,379,581,34,1.8
+2023/2024,Male,ALL,WAEC,College of Education,lga,Oredo,South South,Edo,Oredo,,,378,1116,812,348,320,18,0,304,464,28,1.8
+2023/2024,Male,ALL,NECO,University,lga,Oredo,South South,Edo,Oredo,,,486,1436,1045,447,412,23,0,391,598,35,1.8
+2023/2024,Male,ALL,NECO,Polytechnic,lga,Oredo,South South,Edo,Oredo,,,221,652,475,203,187,10,0,177,272,16,1.8
+2023/2024,Male,ALL,NECO,College of Education,lga,Oredo,South South,Edo,Oredo,,,177,522,380,163,150,8,0,142,217,13,1.8
+2023/2024,Male,ALL,NABTEB,University,lga,Oredo,South South,Edo,Oredo,,,151,446,324,139,128,7,0,122,185,11,1.8
+2023/2024,Male,ALL,NABTEB,Polytechnic,lga,Oredo,South South,Edo,Oredo,,,69,202,147,63,58,3,0,55,84,5,1.8
+2023/2024,Male,ALL,NABTEB,College of Education,lga,Oredo,South South,Edo,Oredo,,,55,162,118,50,47,3,0,44,68,3,1.8
+2023/2024,Male,Disabled,WAEC,University,lga,Oredo,South South,Edo,Oredo,,,68,199,145,62,57,3,0,54,83,5,1.8
+2023/2024,Male,Disabled,WAEC,Polytechnic,lga,Oredo,South South,Edo,Oredo,,,31,91,66,28,26,1,0,25,38,2,1.8
+2023/2024,Male,Disabled,WAEC,College of Education,lga,Oredo,South South,Edo,Oredo,,,25,73,53,23,21,1,0,20,30,2,1.8
+2023/2024,Male,Disabled,NECO,University,lga,Oredo,South South,Edo,Oredo,,,32,93,68,29,27,1,0,25,39,2,1.8
+2023/2024,Male,Disabled,NECO,Polytechnic,lga,Oredo,South South,Edo,Oredo,,,14,42,31,13,12,1,0,11,18,1,1.8
+2023/2024,Male,Disabled,NECO,College of Education,lga,Oredo,South South,Edo,Oredo,,,11,34,25,11,10,1,0,9,14,1,1.8
+2023/2024,Male,Disabled,NABTEB,University,lga,Oredo,South South,Edo,Oredo,,,10,29,21,9,8,0,0,8,12,1,1.8
+2023/2024,Male,Disabled,NABTEB,Polytechnic,lga,Oredo,South South,Edo,Oredo,,,4,13,10,4,4,0,0,3,6,0,1.8
+2023/2024,Male,Disabled,NABTEB,College of Education,lga,Oredo,South South,Edo,Oredo,,,4,11,8,3,3,0,0,3,5,0,1.8
+2023/2024,Male,ALL,WAEC,University,lga,Owan East,South South,Edo,Owan East,,,1021,3014,2194,939,865,48,0,820,1255,74,1.8
+2023/2024,Male,ALL,WAEC,Polytechnic,lga,Owan East,South South,Edo,Owan East,,,464,1370,997,427,393,22,0,373,570,34,1.8
+2023/2024,Male,ALL,WAEC,College of Education,lga,Owan East,South South,Edo,Owan East,,,371,1096,798,342,315,17,0,298,456,27,1.8
+2023/2024,Male,ALL,NECO,University,lga,Owan East,South South,Edo,Owan East,,,478,1410,1026,439,405,22,0,384,587,34,1.8
+2023/2024,Male,ALL,NECO,Polytechnic,lga,Owan East,South South,Edo,Owan East,,,217,641,467,200,184,10,0,174,267,16,1.8
+2023/2024,Male,ALL,NECO,College of Education,lga,Owan East,South South,Edo,Owan East,,,174,513,373,160,147,8,0,140,213,13,1.8
+2023/2024,Male,ALL,NABTEB,University,lga,Owan East,South South,Edo,Owan East,,,148,438,319,136,126,7,0,119,183,10,1.8
+2023/2024,Male,ALL,NABTEB,Polytechnic,lga,Owan East,South South,Edo,Owan East,,,67,199,145,62,57,3,0,54,83,5,1.8
+2023/2024,Male,ALL,NABTEB,College of Education,lga,Owan East,South South,Edo,Owan East,,,54,159,116,50,46,3,0,43,66,4,1.8
+2023/2024,Male,Disabled,WAEC,University,lga,Owan East,South South,Edo,Owan East,,,66,196,143,61,56,3,0,53,82,5,1.8
+2023/2024,Male,Disabled,WAEC,Polytechnic,lga,Owan East,South South,Edo,Owan East,,,30,89,65,28,26,1,0,24,37,2,1.8
+2023/2024,Male,Disabled,WAEC,College of Education,lga,Owan East,South South,Edo,Owan East,,,24,71,52,22,20,1,0,19,30,2,1.8
+2023/2024,Male,Disabled,NECO,University,lga,Owan East,South South,Edo,Owan East,,,31,92,67,29,26,1,0,25,38,3,1.8
+2023/2024,Male,Disabled,NECO,Polytechnic,lga,Owan East,South South,Edo,Owan East,,,14,42,30,13,12,1,0,12,17,1,1.8
+2023/2024,Male,Disabled,NECO,College of Education,lga,Owan East,South South,Edo,Owan East,,,11,33,24,10,10,1,0,9,14,0,1.8
+2023/2024,Male,Disabled,NABTEB,University,lga,Owan East,South South,Edo,Owan East,,,10,28,21,9,8,0,0,7,12,1,1.8
+2023/2024,Male,Disabled,NABTEB,Polytechnic,lga,Owan East,South South,Edo,Owan East,,,4,13,9,4,4,0,0,4,5,0,1.8
+2023/2024,Male,Disabled,NABTEB,College of Education,lga,Owan East,South South,Edo,Owan East,,,4,10,8,3,3,0,0,2,5,0,1.8
+2023/2024,Male,ALL,WAEC,University,lga,Esan Central,South South,Edo,Esan Central,,,838,2473,1800,771,710,39,0,673,1029,61,1.8
+2023/2024,Male,ALL,WAEC,Polytechnic,lga,Esan Central,South South,Edo,Esan Central,,,381,1124,818,350,323,18,0,306,468,27,1.8
+2023/2024,Male,ALL,WAEC,College of Education,lga,Esan Central,South South,Edo,Esan Central,,,305,899,655,280,258,14,0,244,375,22,1.8
+2023/2024,Male,ALL,NECO,University,lga,Esan Central,South South,Edo,Esan Central,,,392,1157,842,361,332,18,0,315,481,29,1.8
+2023/2024,Male,ALL,NECO,Polytechnic,lga,Esan Central,South South,Edo,Esan Central,,,178,526,383,164,151,8,0,143,219,13,1.8
+2023/2024,Male,ALL,NECO,College of Education,lga,Esan Central,South South,Edo,Esan Central,,,143,421,306,131,121,7,0,115,175,10,1.8
+2023/2024,Male,ALL,NABTEB,University,lga,Esan Central,South South,Edo,Esan Central,,,122,359,261,112,103,6,0,98,149,9,1.8
+2023/2024,Male,ALL,NABTEB,Polytechnic,lga,Esan Central,South South,Edo,Esan Central,,,55,163,119,51,47,3,0,44,68,4,1.8
+2023/2024,Male,ALL,NABTEB,College of Education,lga,Esan Central,South South,Edo,Esan Central,,,44,131,95,41,37,2,0,36,54,4,1.8
+2023/2024,Male,Disabled,WAEC,University,lga,Esan Central,South South,Edo,Esan Central,,,54,161,117,50,46,3,0,44,67,4,1.8
+2023/2024,Male,Disabled,WAEC,Polytechnic,lga,Esan Central,South South,Edo,Esan Central,,,25,73,53,23,21,1,0,20,30,2,1.8
+2023/2024,Male,Disabled,WAEC,College of Education,lga,Esan Central,South South,Edo,Esan Central,,,20,58,43,18,17,1,0,15,25,1,1.8
+2023/2024,Male,Disabled,NECO,University,lga,Esan Central,South South,Edo,Esan Central,,,25,75,55,23,22,1,0,20,32,1,1.8
+2023/2024,Male,Disabled,NECO,Polytechnic,lga,Esan Central,South South,Edo,Esan Central,,,12,34,25,11,10,1,0,9,14,1,1.8
+2023/2024,Male,Disabled,NECO,College of Education,lga,Esan Central,South South,Edo,Esan Central,,,9,27,20,9,8,0,0,7,11,1,1.8
+2023/2024,Male,Disabled,NABTEB,University,lga,Esan Central,South South,Edo,Esan Central,,,8,23,17,7,7,0,0,6,10,0,1.8
+2023/2024,Male,Disabled,NABTEB,Polytechnic,lga,Esan Central,South South,Edo,Esan Central,,,4,11,8,3,3,0,0,3,5,0,1.8
+2023/2024,Male,Disabled,NABTEB,College of Education,lga,Esan Central,South South,Edo,Esan Central,,,3,8,6,3,2,0,0,2,3,1,1.8
+2023/2024,Male,ALL,WAEC,University,lga,Etsako West,South South,Edo,Etsako West,,,864,2551,1857,795,733,40,0,694,1062,62,1.8
+2023/2024,Male,ALL,WAEC,Polytechnic,lga,Etsako West,South South,Edo,Etsako West,,,393,1160,844,361,333,18,0,316,483,28,1.8
+2023/2024,Male,ALL,WAEC,College of Education,lga,Etsako West,South South,Edo,Etsako West,,,314,928,675,289,266,15,0,253,386,23,1.8
+2023/2024,Male,ALL,NECO,University,lga,Etsako West,South South,Edo,Etsako West,,,404,1193,869,372,343,19,0,324,497,29,1.8
+2023/2024,Male,ALL,NECO,Polytechnic,lga,Etsako West,South South,Edo,Etsako West,,,184,542,395,169,156,9,0,147,226,13,1.8
+2023/2024,Male,ALL,NECO,College of Education,lga,Etsako West,South South,Edo,Etsako West,,,147,434,316,135,125,7,0,118,181,10,1.8
+2023/2024,Male,ALL,NABTEB,University,lga,Etsako West,South South,Edo,Etsako West,,,125,370,270,115,106,6,0,100,155,9,1.8
+2023/2024,Male,ALL,NABTEB,Polytechnic,lga,Etsako West,South South,Edo,Etsako West,,,57,168,123,52,48,3,0,45,71,4,1.8
+2023/2024,Male,ALL,NABTEB,College of Education,lga,Etsako West,South South,Edo,Etsako West,,,46,135,98,42,39,2,0,37,56,3,1.8
+2023/2024,Male,Disabled,WAEC,University,lga,Etsako West,South South,Edo,Etsako West,,,56,166,121,52,48,3,0,45,69,4,1.8
+2023/2024,Male,Disabled,WAEC,Polytechnic,lga,Etsako West,South South,Edo,Etsako West,,,26,75,55,23,22,1,0,20,32,1,1.8
+2023/2024,Male,Disabled,WAEC,College of Education,lga,Etsako West,South South,Edo,Etsako West,,,20,60,44,19,17,1,0,16,25,2,1.8
+2023/2024,Male,Disabled,NECO,University,lga,Etsako West,South South,Edo,Etsako West,,,26,78,56,24,22,1,0,22,32,2,1.8
+2023/2024,Male,Disabled,NECO,Polytechnic,lga,Etsako West,South South,Edo,Etsako West,,,12,35,26,11,10,1,0,9,15,1,1.8
+2023/2024,Male,Disabled,NECO,College of Education,lga,Etsako West,South South,Edo,Etsako West,,,10,28,21,9,8,0,0,7,12,1,1.8
+2023/2024,Male,Disabled,NABTEB,University,lga,Etsako West,South South,Edo,Etsako West,,,8,24,18,8,7,0,0,6,10,1,1.8
+2023/2024,Male,Disabled,NABTEB,Polytechnic,lga,Etsako West,South South,Edo,Etsako West,,,4,11,8,3,3,0,0,3,5,0,1.8
+2023/2024,Male,Disabled,NABTEB,College of Education,lga,Etsako West,South South,Edo,Etsako West,,,3,9,6,3,3,0,0,3,3,0,1.8
+2024/2025,Female,ALL,WAEC,University,lga,Oredo,South South,Edo,Oredo,,,555,1649,1197,496,457,192,0,452,672,39,1.8
+2024/2025,Female,ALL,WAEC,Polytechnic,lga,Oredo,South South,Edo,Oredo,,,252,750,544,225,208,87,0,206,305,18,1.8
+2024/2025,Female,ALL,WAEC,College of Education,lga,Oredo,South South,Edo,Oredo,,,202,600,435,181,166,70,0,165,244,15,1.8
+2024/2025,Female,ALL,NECO,University,lga,Oredo,South South,Edo,Oredo,,,260,772,560,232,214,90,0,212,314,19,1.8
+2024/2025,Female,ALL,NECO,Polytechnic,lga,Oredo,South South,Edo,Oredo,,,118,351,254,105,97,41,0,97,142,9,1.8
+2024/2025,Female,ALL,NECO,College of Education,lga,Oredo,South South,Edo,Oredo,,,94,281,204,84,78,33,0,77,115,6,1.8
+2024/2025,Female,ALL,NABTEB,University,lga,Oredo,South South,Edo,Oredo,,,81,239,174,72,66,28,0,65,98,6,1.8
+2024/2025,Female,ALL,NABTEB,Polytechnic,lga,Oredo,South South,Edo,Oredo,,,37,109,79,33,30,13,0,30,44,3,1.8
+2024/2025,Female,ALL,NABTEB,College of Education,lga,Oredo,South South,Edo,Oredo,,,29,87,63,26,24,10,0,24,35,2,1.8
+2024/2025,Female,Disabled,WAEC,University,lga,Oredo,South South,Edo,Oredo,,,36,107,78,32,29,12,0,29,44,3,1.8
+2024/2025,Female,Disabled,WAEC,Polytechnic,lga,Oredo,South South,Edo,Oredo,,,16,49,35,15,14,6,0,14,20,1,1.8
+2024/2025,Female,Disabled,WAEC,College of Education,lga,Oredo,South South,Edo,Oredo,,,13,39,28,12,11,5,0,11,16,1,1.8
+2024/2025,Female,Disabled,NECO,University,lga,Oredo,South South,Edo,Oredo,,,17,50,36,15,14,6,0,14,20,1,1.8
+2024/2025,Female,Disabled,NECO,Polytechnic,lga,Oredo,South South,Edo,Oredo,,,8,23,17,7,6,2,0,6,10,1,1.8
+2024/2025,Female,Disabled,NECO,College of Education,lga,Oredo,South South,Edo,Oredo,,,6,18,13,6,5,2,0,5,7,1,1.8
+2024/2025,Female,Disabled,NABTEB,University,lga,Oredo,South South,Edo,Oredo,,,5,16,11,5,4,2,0,5,6,1,1.8
+2024/2025,Female,Disabled,NABTEB,Polytechnic,lga,Oredo,South South,Edo,Oredo,,,2,7,5,2,2,1,0,2,3,0,1.8
+2024/2025,Female,Disabled,NABTEB,College of Education,lga,Oredo,South South,Edo,Oredo,,,2,6,4,2,2,1,0,2,2,0,1.8
+2024/2025,Female,ALL,WAEC,University,lga,Owan East,South South,Edo,Owan East,,,545,1620,1175,488,448,188,0,445,659,40,1.8
+2024/2025,Female,ALL,WAEC,Polytechnic,lga,Owan East,South South,Edo,Owan East,,,248,736,534,222,204,86,0,202,300,18,1.8
+2024/2025,Female,ALL,WAEC,College of Education,lga,Owan East,South South,Edo,Owan East,,,198,589,427,178,163,68,0,162,239,15,1.8
+2024/2025,Female,ALL,NECO,University,lga,Owan East,South South,Edo,Owan East,,,255,758,550,228,210,88,0,208,308,19,1.8
+2024/2025,Female,ALL,NECO,Polytechnic,lga,Owan East,South South,Edo,Owan East,,,116,344,250,103,96,40,0,94,141,8,1.8
+2024/2025,Female,ALL,NECO,College of Education,lga,Owan East,South South,Edo,Owan East,,,93,276,200,83,76,32,0,76,112,7,1.8
+2024/2025,Female,ALL,NABTEB,University,lga,Owan East,South South,Edo,Owan East,,,79,235,171,71,65,27,0,64,96,6,1.8
+2024/2025,Female,ALL,NABTEB,Polytechnic,lga,Owan East,South South,Edo,Owan East,,,36,107,78,32,29,12,0,29,44,3,1.8
+2024/2025,Female,ALL,NABTEB,College of Education,lga,Owan East,South South,Edo,Owan East,,,29,86,62,25,23,10,0,24,35,2,1.8
+2024/2025,Female,Disabled,WAEC,University,lga,Owan East,South South,Edo,Owan East,,,35,105,76,31,29,12,0,29,43,2,1.8
+2024/2025,Female,Disabled,WAEC,Polytechnic,lga,Owan East,South South,Edo,Owan East,,,16,48,35,15,14,6,0,13,20,1,1.8
+2024/2025,Female,Disabled,WAEC,College of Education,lga,Owan East,South South,Edo,Owan East,,,13,38,28,12,11,5,0,10,16,1,1.8
+2024/2025,Female,Disabled,NECO,University,lga,Owan East,South South,Edo,Owan East,,,17,49,36,15,14,6,0,13,20,1,1.8
+2024/2025,Female,Disabled,NECO,Polytechnic,lga,Owan East,South South,Edo,Owan East,,,8,22,16,7,6,2,0,6,9,1,1.8
+2024/2025,Female,Disabled,NECO,College of Education,lga,Owan East,South South,Edo,Owan East,,,6,18,13,6,5,2,0,5,7,1,1.8
+2024/2025,Female,Disabled,NABTEB,University,lga,Owan East,South South,Edo,Owan East,,,5,15,11,5,4,2,0,4,6,1,1.8
+2024/2025,Female,Disabled,NABTEB,Polytechnic,lga,Owan East,South South,Edo,Owan East,,,2,7,5,2,2,1,0,2,3,0,1.8
+2024/2025,Female,Disabled,NABTEB,College of Education,lga,Owan East,South South,Edo,Owan East,,,2,6,4,2,2,1,0,2,2,0,1.8
+2024/2025,Female,ALL,WAEC,University,lga,Esan Central,South South,Edo,Esan Central,,,447,1329,964,400,368,155,0,365,541,32,1.8
+2024/2025,Female,ALL,WAEC,Polytechnic,lga,Esan Central,South South,Edo,Esan Central,,,203,604,438,181,167,70,0,166,246,15,1.8
+2024/2025,Female,ALL,WAEC,College of Education,lga,Esan Central,South South,Edo,Esan Central,,,163,483,351,145,134,56,0,132,197,12,1.8
+2024/2025,Female,ALL,NECO,University,lga,Esan Central,South South,Edo,Esan Central,,,209,622,451,187,172,72,0,171,253,16,1.8
+2024/2025,Female,ALL,NECO,Polytechnic,lga,Esan Central,South South,Edo,Esan Central,,,95,283,205,85,78,33,0,78,115,7,1.8
+2024/2025,Female,ALL,NECO,College of Education,lga,Esan Central,South South,Edo,Esan Central,,,76,226,164,68,62,26,0,62,92,6,1.8
+2024/2025,Female,ALL,NABTEB,University,lga,Esan Central,South South,Edo,Esan Central,,,65,193,140,58,54,23,0,53,79,4,1.8
+2024/2025,Female,ALL,NABTEB,Polytechnic,lga,Esan Central,South South,Edo,Esan Central,,,30,88,64,26,24,10,0,24,36,2,1.8
+2024/2025,Female,ALL,NABTEB,College of Education,lga,Esan Central,South South,Edo,Esan Central,,,24,70,51,21,20,8,0,19,28,2,1.8
+2024/2025,Female,Disabled,WAEC,University,lga,Esan Central,South South,Edo,Esan Central,,,29,86,63,26,24,10,0,23,35,2,1.8
+2024/2025,Female,Disabled,WAEC,Polytechnic,lga,Esan Central,South South,Edo,Esan Central,,,13,39,28,12,11,5,0,11,16,1,1.8
+2024/2025,Female,Disabled,WAEC,College of Education,lga,Esan Central,South South,Edo,Esan Central,,,11,31,23,10,9,4,0,8,13,1,1.8
+2024/2025,Female,Disabled,NECO,University,lga,Esan Central,South South,Edo,Esan Central,,,14,40,29,12,11,5,0,11,17,1,1.8
+2024/2025,Female,Disabled,NECO,Polytechnic,lga,Esan Central,South South,Edo,Esan Central,,,6,18,13,6,5,2,0,5,7,1,1.8
+2024/2025,Female,Disabled,NECO,College of Education,lga,Esan Central,South South,Edo,Esan Central,,,5,15,11,5,4,2,0,4,6,1,1.8
+2024/2025,Female,Disabled,NABTEB,University,lga,Esan Central,South South,Edo,Esan Central,,,4,13,9,4,4,2,0,4,5,0,1.8
+2024/2025,Female,Disabled,NABTEB,Polytechnic,lga,Esan Central,South South,Edo,Esan Central,,,2,6,4,2,2,1,0,2,2,0,1.8
+2024/2025,Female,Disabled,NABTEB,College of Education,lga,Esan Central,South South,Edo,Esan Central,,,2,5,3,1,1,0,0,2,2,0,1.8
+2024/2025,Female,ALL,WAEC,University,lga,Etsako West,South South,Edo,Etsako West,,,462,1372,995,413,380,159,0,377,558,33,1.8
+2024/2025,Female,ALL,WAEC,Polytechnic,lga,Etsako West,South South,Edo,Etsako West,,,210,623,452,187,173,73,0,171,254,15,1.8
+2024/2025,Female,ALL,WAEC,College of Education,lga,Etsako West,South South,Edo,Etsako West,,,168,499,362,150,138,58,0,137,203,13,1.8
+2024/2025,Female,ALL,NECO,University,lga,Etsako West,South South,Edo,Etsako West,,,216,642,465,193,178,75,0,177,261,16,1.8
+2024/2025,Female,ALL,NECO,Polytechnic,lga,Etsako West,South South,Edo,Etsako West,,,98,292,211,88,81,34,0,81,118,7,1.8
+2024/2025,Female,ALL,NECO,College of Education,lga,Etsako West,South South,Edo,Etsako West,,,79,233,169,70,64,27,0,64,95,6,1.8
+2024/2025,Female,ALL,NABTEB,University,lga,Etsako West,South South,Edo,Etsako West,,,67,199,144,60,55,23,0,55,81,5,1.8
+2024/2025,Female,ALL,NABTEB,Polytechnic,lga,Etsako West,South South,Edo,Etsako West,,,30,90,66,27,25,11,0,24,37,2,1.8
+2024/2025,Female,ALL,NABTEB,College of Education,lga,Etsako West,South South,Edo,Etsako West,,,24,72,53,21,20,9,0,19,30,1,1.8
+2024/2025,Female,Disabled,WAEC,University,lga,Etsako West,South South,Edo,Etsako West,,,30,89,65,26,24,10,0,24,37,2,1.8
+2024/2025,Female,Disabled,WAEC,Polytechnic,lga,Etsako West,South South,Edo,Etsako West,,,14,41,29,12,11,5,0,12,17,1,1.8
+2024/2025,Female,Disabled,WAEC,College of Education,lga,Etsako West,South South,Edo,Etsako West,,,11,32,24,10,9,4,0,8,14,1,1.8
+2024/2025,Female,Disabled,NECO,University,lga,Etsako West,South South,Edo,Etsako West,,,14,42,30,13,12,5,0,12,17,1,1.8
+2024/2025,Female,Disabled,NECO,Polytechnic,lga,Etsako West,South South,Edo,Etsako West,,,6,19,14,6,5,2,0,5,8,1,1.8
+2024/2025,Female,Disabled,NECO,College of Education,lga,Etsako West,South South,Edo,Etsako West,,,5,15,11,5,4,2,0,4,6,1,1.8
+2024/2025,Female,Disabled,NABTEB,University,lga,Etsako West,South South,Edo,Etsako West,,,4,13,9,4,4,2,0,4,5,0,1.8
+2024/2025,Female,Disabled,NABTEB,Polytechnic,lga,Etsako West,South South,Edo,Etsako West,,,2,6,4,2,2,1,0,2,2,0,1.8
+2024/2025,Female,Disabled,NABTEB,College of Education,lga,Etsako West,South South,Edo,Etsako West,,,2,5,3,1,1,0,0,2,2,0,1.8
+2024/2025,Male,ALL,WAEC,University,lga,Oredo,South South,Edo,Oredo,,,1083,3217,2334,968,891,374,0,883,1310,77,1.8
+2024/2025,Male,ALL,WAEC,Polytechnic,lga,Oredo,South South,Edo,Oredo,,,492,1462,1061,440,405,170,0,401,595,35,1.8
+2024/2025,Male,ALL,WAEC,College of Education,lga,Oredo,South South,Edo,Oredo,,,394,1170,849,352,324,136,0,321,476,28,1.8
+2024/2025,Male,ALL,NECO,University,lga,Oredo,South South,Edo,Oredo,,,507,1505,1092,453,417,175,0,413,613,36,1.8
+2024/2025,Male,ALL,NECO,Polytechnic,lga,Oredo,South South,Edo,Oredo,,,230,684,496,206,189,80,0,188,278,17,1.8
+2024/2025,Male,ALL,NECO,College of Education,lga,Oredo,South South,Edo,Oredo,,,184,547,397,165,151,64,0,150,222,14,1.8
+2024/2025,Male,ALL,NABTEB,University,lga,Oredo,South South,Edo,Oredo,,,157,467,339,141,129,54,0,128,190,12,1.8
+2024/2025,Male,ALL,NABTEB,Polytechnic,lga,Oredo,South South,Edo,Oredo,,,71,212,154,63,59,25,0,58,87,5,1.8
+2024/2025,Male,ALL,NABTEB,College of Education,lga,Oredo,South South,Edo,Oredo,,,57,170,123,51,47,20,0,47,69,4,1.8
+2024/2025,Male,Disabled,WAEC,University,lga,Oredo,South South,Edo,Oredo,,,70,209,152,62,58,24,0,57,86,5,1.8
+2024/2025,Male,Disabled,WAEC,Polytechnic,lga,Oredo,South South,Edo,Oredo,,,32,95,69,28,26,11,0,26,39,2,1.8
+2024/2025,Male,Disabled,WAEC,College of Education,lga,Oredo,South South,Edo,Oredo,,,26,76,55,22,21,9,0,21,31,1,1.8
+2024/2025,Male,Disabled,NECO,University,lga,Oredo,South South,Edo,Oredo,,,33,98,71,29,27,11,0,27,40,2,1.8
+2024/2025,Male,Disabled,NECO,Polytechnic,lga,Oredo,South South,Edo,Oredo,,,15,44,32,14,13,5,0,12,18,1,1.8
+2024/2025,Male,Disabled,NECO,College of Education,lga,Oredo,South South,Edo,Oredo,,,12,36,26,11,10,4,0,10,15,1,1.8
+2024/2025,Male,Disabled,NABTEB,University,lga,Oredo,South South,Edo,Oredo,,,10,30,22,9,9,4,0,8,13,0,1.8
+2024/2025,Male,Disabled,NABTEB,Polytechnic,lga,Oredo,South South,Edo,Oredo,,,5,14,10,4,4,2,0,4,6,0,1.8
+2024/2025,Male,Disabled,NABTEB,College of Education,lga,Oredo,South South,Edo,Oredo,,,4,11,8,3,3,1,0,3,5,0,1.8
+2024/2025,Male,ALL,WAEC,University,lga,Owan East,South South,Edo,Owan East,,,1064,3160,2292,950,874,367,0,868,1286,76,1.8
+2024/2025,Male,ALL,WAEC,Polytechnic,lga,Owan East,South South,Edo,Owan East,,,483,1436,1042,432,397,167,0,394,585,35,1.8
+2024/2025,Male,ALL,WAEC,College of Education,lga,Owan East,South South,Edo,Owan East,,,387,1149,834,345,318,134,0,315,468,27,1.8
+2024/2025,Male,ALL,NECO,University,lga,Owan East,South South,Edo,Owan East,,,497,1478,1072,445,409,172,0,406,601,36,1.8
+2024/2025,Male,ALL,NECO,Polytechnic,lga,Owan East,South South,Edo,Owan East,,,226,672,487,202,186,78,0,185,273,16,1.8
+2024/2025,Male,ALL,NECO,College of Education,lga,Owan East,South South,Edo,Owan East,,,181,537,390,162,148,62,0,147,219,14,1.8
+2024/2025,Male,ALL,NABTEB,University,lga,Owan East,South South,Edo,Owan East,,,154,459,333,138,127,53,0,126,187,11,1.8
+2024/2025,Male,ALL,NABTEB,Polytechnic,lga,Owan East,South South,Edo,Owan East,,,70,209,151,62,58,24,0,58,85,5,1.8
+2024/2025,Male,ALL,NABTEB,College of Education,lga,Owan East,South South,Edo,Owan East,,,56,167,121,50,46,19,0,46,68,4,1.8
+2024/2025,Male,Disabled,WAEC,University,lga,Owan East,South South,Edo,Owan East,,,69,205,149,61,57,24,0,56,84,5,1.8
+2024/2025,Male,Disabled,WAEC,Polytechnic,lga,Owan East,South South,Edo,Owan East,,,31,93,68,28,25,11,0,25,38,3,1.8
+2024/2025,Male,Disabled,WAEC,College of Education,lga,Owan East,South South,Edo,Owan East,,,25,75,54,22,20,9,0,21,30,2,1.8
+2024/2025,Male,Disabled,NECO,University,lga,Owan East,South South,Edo,Owan East,,,32,96,70,29,26,11,0,26,39,3,1.8
+2024/2025,Male,Disabled,NECO,Polytechnic,lga,Owan East,South South,Edo,Owan East,,,15,44,32,13,12,5,0,12,19,1,1.8
+2024/2025,Male,Disabled,NECO,College of Education,lga,Owan East,South South,Edo,Owan East,,,12,35,25,11,10,4,0,10,14,1,1.8
+2024/2025,Male,Disabled,NABTEB,University,lga,Owan East,South South,Edo,Owan East,,,10,30,22,9,8,3,0,8,13,1,1.8
+2024/2025,Male,Disabled,NABTEB,Polytechnic,lga,Owan East,South South,Edo,Owan East,,,5,14,10,4,4,2,0,4,6,0,1.8
+2024/2025,Male,Disabled,NABTEB,College of Education,lga,Owan East,South South,Edo,Owan East,,,4,11,8,3,3,1,0,3,5,0,1.8
+2024/2025,Male,ALL,WAEC,University,lga,Esan Central,South South,Edo,Esan Central,,,873,2593,1881,780,718,302,0,712,1056,61,1.8
+2024/2025,Male,ALL,WAEC,Polytechnic,lga,Esan Central,South South,Edo,Esan Central,,,397,1178,855,354,326,137,0,323,480,28,1.8
+2024/2025,Male,ALL,WAEC,College of Education,lga,Esan Central,South South,Edo,Esan Central,,,317,943,684,284,261,109,0,259,383,23,1.8
+2024/2025,Male,ALL,NECO,University,lga,Esan Central,South South,Edo,Esan Central,,,408,1213,880,365,336,141,0,333,494,29,1.8
+2024/2025,Male,ALL,NECO,Polytechnic,lga,Esan Central,South South,Edo,Esan Central,,,186,551,400,166,152,64,0,151,224,14,1.8
+2024/2025,Male,ALL,NECO,College of Education,lga,Esan Central,South South,Edo,Esan Central,,,148,441,320,133,122,51,0,121,180,11,1.8
+2024/2025,Male,ALL,NABTEB,University,lga,Esan Central,South South,Edo,Esan Central,,,127,376,273,113,104,44,0,103,153,9,1.8
+2024/2025,Male,ALL,NABTEB,Polytechnic,lga,Esan Central,South South,Edo,Esan Central,,,58,171,124,52,48,20,0,47,69,4,1.8
+2024/2025,Male,ALL,NABTEB,College of Education,lga,Esan Central,South South,Edo,Esan Central,,,46,137,99,41,38,16,0,38,56,3,1.8
+2024/2025,Male,Disabled,WAEC,University,lga,Esan Central,South South,Edo,Esan Central,,,57,169,122,51,47,20,0,47,68,4,1.8
+2024/2025,Male,Disabled,WAEC,Polytechnic,lga,Esan Central,South South,Edo,Esan Central,,,26,77,56,23,21,9,0,21,31,2,1.8
+2024/2025,Male,Disabled,WAEC,College of Education,lga,Esan Central,South South,Edo,Esan Central,,,21,61,44,19,17,7,0,17,24,2,1.8
+2024/2025,Male,Disabled,NECO,University,lga,Esan Central,South South,Edo,Esan Central,,,27,79,57,23,21,9,0,22,32,2,1.8
+2024/2025,Male,Disabled,NECO,Polytechnic,lga,Esan Central,South South,Edo,Esan Central,,,12,36,26,11,10,4,0,10,15,1,1.8
+2024/2025,Male,Disabled,NECO,College of Education,lga,Esan Central,South South,Edo,Esan Central,,,10,29,21,9,8,3,0,8,12,1,1.8
+2024/2025,Male,Disabled,NABTEB,University,lga,Esan Central,South South,Edo,Esan Central,,,8,24,18,8,7,3,0,6,10,1,1.8
+2024/2025,Male,Disabled,NABTEB,Polytechnic,lga,Esan Central,South South,Edo,Esan Central,,,4,11,8,3,3,1,0,3,5,0,1.8
+2024/2025,Male,Disabled,NABTEB,College of Education,lga,Esan Central,South South,Edo,Esan Central,,,3,9,6,3,3,1,0,3,3,0,1.8
+2024/2025,Male,ALL,WAEC,University,lga,Etsako West,South South,Edo,Etsako West,,,901,2675,1940,805,741,311,0,735,1088,64,1.8
+2024/2025,Male,ALL,WAEC,Polytechnic,lga,Etsako West,South South,Edo,Etsako West,,,409,1216,882,366,337,141,0,334,495,29,1.8
+2024/2025,Male,ALL,WAEC,College of Education,lga,Etsako West,South South,Edo,Etsako West,,,327,973,706,293,269,113,0,267,396,23,1.8
+2024/2025,Male,ALL,NECO,University,lga,Etsako West,South South,Edo,Etsako West,,,421,1251,908,377,346,145,0,343,509,30,1.8
+2024/2025,Male,ALL,NECO,Polytechnic,lga,Etsako West,South South,Edo,Etsako West,,,191,569,413,171,157,66,0,156,232,14,1.8
+2024/2025,Male,ALL,NECO,College of Education,lga,Etsako West,South South,Edo,Etsako West,,,153,455,330,137,126,53,0,125,185,11,1.8
+2024/2025,Male,ALL,NABTEB,University,lga,Etsako West,South South,Edo,Etsako West,,,131,388,282,117,107,45,0,106,158,10,1.8
+2024/2025,Male,ALL,NABTEB,Polytechnic,lga,Etsako West,South South,Edo,Etsako West,,,59,177,128,53,49,20,0,49,72,4,1.8
+2024/2025,Male,ALL,NABTEB,College of Education,lga,Etsako West,South South,Edo,Etsako West,,,48,141,102,43,39,16,0,39,57,4,1.8
+2024/2025,Male,Disabled,WAEC,University,lga,Etsako West,South South,Edo,Etsako West,,,59,174,126,53,48,20,0,48,70,5,1.8
+2024/2025,Male,Disabled,WAEC,Polytechnic,lga,Etsako West,South South,Edo,Etsako West,,,27,79,57,23,21,9,0,22,32,2,1.8
+2024/2025,Male,Disabled,WAEC,College of Education,lga,Etsako West,South South,Edo,Etsako West,,,21,63,46,19,18,7,0,17,26,1,1.8
+2024/2025,Male,Disabled,NECO,University,lga,Etsako West,South South,Edo,Etsako West,,,27,81,59,24,22,9,0,22,33,2,1.8
+2024/2025,Male,Disabled,NECO,Polytechnic,lga,Etsako West,South South,Edo,Etsako West,,,12,37,27,11,10,4,0,10,16,1,1.8
+2024/2025,Male,Disabled,NECO,College of Education,lga,Etsako West,South South,Edo,Etsako West,,,10,30,21,9,8,3,0,9,12,1,1.8
+2024/2025,Male,Disabled,NABTEB,University,lga,Etsako West,South South,Edo,Etsako West,,,8,25,18,8,7,3,0,7,10,1,1.8
+2024/2025,Male,Disabled,NABTEB,Polytechnic,lga,Etsako West,South South,Edo,Etsako West,,,4,11,8,4,3,1,0,3,4,1,1.8
+2024/2025,Male,Disabled,NABTEB,College of Education,lga,Etsako West,South South,Edo,Etsako West,,,3,9,7,3,3,1,0,2,4,0,1.8

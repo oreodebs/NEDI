@@ -1,0 +1,561 @@
+session,gender,disability,school_type,school_level,class_grade,key_entry_level,loc_level,loc_label,zone,state,lga,ward,school,student_count,is_o_level_student,school_count,classroom_count,computer_count,avg_students_per_school,learners_per_classroom,students_per_computer,usable_classroom_count,laboratory_count,computer_access_count,water_source_count,handwashing_facility_count,toilet_count,infrastructure_score
+2024/2025,Female,ALL,Private,Adult & Non-Formal,IQS/IQTE,,lga,Awka North,South East,Anambra,Awka North,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,ALL,Private,JSS,JSS1,JSS1,lga,Awka North,South East,Anambra,Awka North,,,288,0,8,53,18,36.0,5.434,16.0,35,35,0,35,0,9,40.67
+2024/2025,Female,ALL,Private,JSS,JSS2,,lga,Awka North,South East,Anambra,Awka North,,,271,0,8,44,18,33.875,6.1591,15.0556,44,27,0,27,0,9,48.8
+2024/2025,Female,ALL,Private,JSS,JSS3,,lga,Awka North,South East,Anambra,Awka North,,,264,0,8,44,18,33.0,6.0,14.6667,35,35,0,35,0,9,48.8
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Awka North,South East,Anambra,Awka North,,,816,0,23,186,124,35.4783,4.3871,6.5806,133,124,27,150,9,27,47.62
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 2,,lga,Awka North,South East,Anambra,Awka North,,,783,0,23,150,115,34.0435,5.22,6.8087,141,115,18,97,0,27,51.87
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 3,,lga,Awka North,South East,Anambra,Awka North,,,761,0,22,159,115,34.5909,4.7862,6.6174,150,124,27,124,0,27,55.25
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 4,,lga,Awka North,South East,Anambra,Awka North,,,738,0,21,159,115,35.1429,4.6415,6.4174,106,124,27,88,0,27,43.91
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 5,,lga,Awka North,South East,Anambra,Awka North,,,743,0,21,141,115,35.381,5.2695,6.4609,115,115,27,97,0,27,50.94
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 6,,lga,Awka North,South East,Anambra,Awka North,,,743,0,21,168,115,35.381,4.4226,6.4609,141,115,27,115,0,27,49.59
+2024/2025,Female,ALL,Private,SSS,SSS1,SSS1,lga,Awka North,South East,Anambra,Awka North,,,238,238,7,62,9,34.0,3.8387,26.4444,44,35,0,35,0,9,38.86
+2024/2025,Female,ALL,Private,SSS,SSS2,,lga,Awka North,South East,Anambra,Awka North,,,218,218,6,35,9,36.3333,6.2286,24.2222,27,27,0,27,0,9,47.0
+2024/2025,Female,ALL,Private,SSS,SSS3,,lga,Awka North,South East,Anambra,Awka North,,,205,205,6,53,9,34.1667,3.8679,22.7778,44,35,0,35,0,9,45.33
+2024/2025,Female,ALL,Private,Vocational,Tech/Voc,,lga,Awka North,South East,Anambra,Awka North,,,20,0,1,9,9,20.0,2.2222,2.2222,9,9,0,9,0,0,56.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal,IQS/IQTE,,lga,Awka North,South East,Anambra,Awka North,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,ALL,Public,JSS,JSS1,JSS1,lga,Awka North,South East,Anambra,Awka North,,,381,0,8,53,27,47.625,7.1887,14.1111,35,44,9,44,0,9,50.67
+2024/2025,Female,ALL,Public,JSS,JSS2,,lga,Awka North,South East,Anambra,Awka North,,,360,0,8,53,18,45.0,6.7925,20.0,44,35,0,35,0,9,45.33
+2024/2025,Female,ALL,Public,JSS,JSS3,,lga,Awka North,South East,Anambra,Awka North,,,349,0,8,53,18,43.625,6.5849,19.3889,35,27,0,35,0,9,38.67
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Awka North,South East,Anambra,Awka North,,,1081,0,23,177,44,47.0,6.1073,24.5682,168,106,9,97,0,27,48.8
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 2,,lga,Awka North,South East,Anambra,Awka North,,,1038,0,22,150,44,47.1818,6.92,23.5909,141,88,9,88,0,27,49.55
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 3,,lga,Awka North,South East,Anambra,Awka North,,,1009,0,22,212,44,45.8636,4.7594,22.9318,203,168,9,159,0,35,54.87
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 4,,lga,Awka North,South East,Anambra,Awka North,,,978,0,21,177,44,46.5714,5.5254,22.2273,133,97,9,115,0,27,44.2
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 5,,lga,Awka North,South East,Anambra,Awka North,,,984,0,21,150,44,46.8571,6.56,22.3636,133,80,9,106,0,18,47.91
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 6,,lga,Awka North,South East,Anambra,Awka North,,,984,0,21,186,44,46.8571,5.2903,22.3636,177,115,9,141,0,27,52.34
+2024/2025,Female,ALL,Public,SSS,SSS1,SSS1,lga,Awka North,South East,Anambra,Awka North,,,316,316,7,44,9,45.1429,7.1818,35.1111,27,27,0,27,0,9,37.6
+2024/2025,Female,ALL,Public,SSS,SSS2,,lga,Awka North,South East,Anambra,Awka North,,,289,289,6,44,9,48.1667,6.5682,32.1111,35,27,0,35,0,9,46.4
+2024/2025,Female,ALL,Public,SSS,SSS3,,lga,Awka North,South East,Anambra,Awka North,,,272,272,6,53,9,45.3333,5.1321,30.2222,35,27,0,35,0,9,38.67
+2024/2025,Female,ALL,Public,Vocational,Tech/Voc,,lga,Awka North,South East,Anambra,Awka North,,,27,0,1,9,9,27.0,3.0,3.0,9,9,0,9,0,0,56.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal,IQS/IQTE,,lga,Awka North,South East,Anambra,Awka North,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,ALL,Private,JSS,JSS1,JSS1,lga,Awka North,South East,Anambra,Awka North,,,281,0,8,53,18,35.125,5.3019,15.6111,35,35,0,35,0,9,40.67
+2024/2025,Male,ALL,Private,JSS,JSS2,,lga,Awka North,South East,Anambra,Awka North,,,265,0,8,44,18,33.125,6.0227,14.7222,44,27,0,27,0,9,48.8
+2024/2025,Male,ALL,Private,JSS,JSS3,,lga,Awka North,South East,Anambra,Awka North,,,256,0,7,44,18,36.5714,5.8182,14.2222,35,35,0,35,0,9,48.8
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Awka North,South East,Anambra,Awka North,,,833,0,24,186,124,34.7083,4.4785,6.7177,133,124,27,150,9,27,47.62
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 2,,lga,Awka North,South East,Anambra,Awka North,,,802,0,23,150,124,34.8696,5.3467,6.4677,141,115,27,97,0,27,52.84
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 3,,lga,Awka North,South East,Anambra,Awka North,,,777,0,22,159,115,35.3182,4.8868,6.7565,150,124,27,124,0,27,55.25
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 4,,lga,Awka North,South East,Anambra,Awka North,,,754,0,22,168,115,34.2727,4.4881,6.5565,106,133,27,97,0,35,44.32
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 5,,lga,Awka North,South East,Anambra,Awka North,,,759,0,22,150,115,34.5,5.06,6.6,124,115,27,106,0,27,50.75
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 6,,lga,Awka North,South East,Anambra,Awka North,,,759,0,22,168,115,34.5,4.5179,6.6,141,115,27,115,0,27,49.59
+2024/2025,Male,ALL,Private,SSS,SSS1,SSS1,lga,Awka North,South East,Anambra,Awka North,,,255,255,7,71,9,36.4286,3.5915,28.3333,44,35,0,35,0,9,34.0
+2024/2025,Male,ALL,Private,SSS,SSS2,,lga,Awka North,South East,Anambra,Awka North,,,233,233,7,35,9,33.2857,6.6571,25.8889,27,27,0,27,0,9,47.0
+2024/2025,Male,ALL,Private,SSS,SSS3,,lga,Awka North,South East,Anambra,Awka North,,,218,218,6,62,9,36.3333,3.5161,24.2222,53,35,0,44,0,9,45.14
+2024/2025,Male,ALL,Private,Vocational,Tech/Voc,,lga,Awka North,South East,Anambra,Awka North,,,37,0,1,9,9,37.0,4.1111,4.1111,9,9,0,9,0,0,56.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal,IQS/IQTE,,lga,Awka North,South East,Anambra,Awka North,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,ALL,Public,JSS,JSS1,JSS1,lga,Awka North,South East,Anambra,Awka North,,,371,0,8,44,18,46.375,8.4318,20.6111,35,35,0,35,0,9,48.8
+2024/2025,Male,ALL,Public,JSS,JSS2,,lga,Awka North,South East,Anambra,Awka North,,,350,0,8,44,18,43.75,7.9545,19.4444,44,35,0,27,0,9,51.2
+2024/2025,Male,ALL,Public,JSS,JSS3,,lga,Awka North,South East,Anambra,Awka North,,,339,0,7,53,18,48.4286,6.3962,18.8333,35,27,0,35,0,9,38.67
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Awka North,South East,Anambra,Awka North,,,1105,0,24,186,44,46.0417,5.9409,25.1136,177,115,9,97,0,27,48.53
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 2,,lga,Awka North,South East,Anambra,Awka North,,,1061,0,23,150,44,46.1304,7.0733,24.1136,141,88,9,88,0,27,49.55
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 3,,lga,Awka North,South East,Anambra,Awka North,,,1031,0,22,212,44,46.8636,4.8632,23.4318,203,168,9,159,0,35,54.87
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 4,,lga,Awka North,South East,Anambra,Awka North,,,999,0,22,177,44,45.4091,5.6441,22.7045,133,97,9,115,0,27,44.2
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 5,,lga,Awka North,South East,Anambra,Awka North,,,1005,0,22,150,44,45.6818,6.7,22.8409,133,80,9,106,0,18,47.91
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 6,,lga,Awka North,South East,Anambra,Awka North,,,1006,0,22,186,44,45.7273,5.4086,22.8636,177,115,9,141,0,27,52.34
+2024/2025,Male,ALL,Public,SSS,SSS1,SSS1,lga,Awka North,South East,Anambra,Awka North,,,337,337,7,44,18,48.1429,7.6591,18.7222,27,27,0,27,0,9,37.6
+2024/2025,Male,ALL,Public,SSS,SSS2,,lga,Awka North,South East,Anambra,Awka North,,,309,309,7,44,9,44.1429,7.0227,34.3333,35,27,0,35,0,9,46.4
+2024/2025,Male,ALL,Public,SSS,SSS3,,lga,Awka North,South East,Anambra,Awka North,,,290,290,6,53,9,48.3333,5.4717,32.2222,35,27,0,35,0,9,38.67
+2024/2025,Male,ALL,Public,Vocational,Tech/Voc,,lga,Awka North,South East,Anambra,Awka North,,,48,0,1,9,9,48.0,5.3333,5.3333,9,9,0,9,0,0,56.0
+2024/2025,Female,Disabled,Private,Adult & Non-Formal,IQS/IQTE,,lga,Awka North,South East,Anambra,Awka North,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,Disabled,Private,JSS,JSS1,JSS1,lga,Awka North,South East,Anambra,Awka North,,,18,0,1,9,9,18.0,2.0,2.0,9,9,0,9,0,0,56.0
+2024/2025,Female,Disabled,Private,JSS,JSS2,,lga,Awka North,South East,Anambra,Awka North,,,17,0,0,9,9,0.0,1.8889,1.8889,9,9,0,9,0,0,56.0
+2024/2025,Female,Disabled,Private,JSS,JSS3,,lga,Awka North,South East,Anambra,Awka North,,,17,0,0,9,9,0.0,1.8889,1.8889,9,9,0,9,0,0,56.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Awka North,South East,Anambra,Awka North,,,52,0,2,18,9,26.0,2.8889,5.7778,9,9,0,18,0,0,36.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 2,,lga,Awka North,South East,Anambra,Awka North,,,51,0,1,9,9,51.0,5.6667,5.6667,9,9,0,9,0,0,56.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 3,,lga,Awka North,South East,Anambra,Awka North,,,49,0,1,9,9,49.0,5.4444,5.4444,9,9,0,9,0,0,56.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 4,,lga,Awka North,South East,Anambra,Awka North,,,48,0,1,9,9,48.0,5.3333,5.3333,9,9,0,9,0,0,56.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 5,,lga,Awka North,South East,Anambra,Awka North,,,49,0,1,9,9,49.0,5.4444,5.4444,9,9,0,9,0,0,56.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 6,,lga,Awka North,South East,Anambra,Awka North,,,49,0,1,9,9,49.0,5.4444,5.4444,9,9,0,9,0,0,56.0
+2024/2025,Female,Disabled,Private,SSS,SSS1,SSS1,lga,Awka North,South East,Anambra,Awka North,,,16,16,0,9,9,0.0,1.7778,1.7778,9,9,0,9,0,0,56.0
+2024/2025,Female,Disabled,Private,SSS,SSS2,,lga,Awka North,South East,Anambra,Awka North,,,15,15,0,9,9,0.0,1.6667,1.6667,9,9,0,9,0,0,56.0
+2024/2025,Female,Disabled,Private,SSS,SSS3,,lga,Awka North,South East,Anambra,Awka North,,,13,13,0,9,9,0.0,1.4444,1.4444,9,9,0,9,0,0,56.0
+2024/2025,Female,Disabled,Private,Vocational,Tech/Voc,,lga,Awka North,South East,Anambra,Awka North,,,1,0,0,9,9,0.0,0.1111,0.1111,9,9,0,9,0,0,56.0
+2024/2025,Female,Disabled,Public,Adult & Non-Formal,IQS/IQTE,,lga,Awka North,South East,Anambra,Awka North,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,Disabled,Public,JSS,JSS1,JSS1,lga,Awka North,South East,Anambra,Awka North,,,24,0,1,9,9,24.0,2.6667,2.6667,9,9,0,9,0,0,56.0
+2024/2025,Female,Disabled,Public,JSS,JSS2,,lga,Awka North,South East,Anambra,Awka North,,,23,0,1,9,9,23.0,2.5556,2.5556,9,9,0,9,0,0,56.0
+2024/2025,Female,Disabled,Public,JSS,JSS3,,lga,Awka North,South East,Anambra,Awka North,,,23,0,1,9,9,23.0,2.5556,2.5556,9,9,0,9,0,0,56.0
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Awka North,South East,Anambra,Awka North,,,70,0,2,18,9,35.0,3.8889,7.7778,18,9,0,9,0,0,42.0
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 2,,lga,Awka North,South East,Anambra,Awka North,,,67,0,1,9,9,67.0,7.4444,7.4444,9,9,0,9,0,0,56.0
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 3,,lga,Awka North,South East,Anambra,Awka North,,,66,0,1,18,9,66.0,3.6667,7.3333,18,18,0,9,0,0,48.0
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 4,,lga,Awka North,South East,Anambra,Awka North,,,63,0,1,9,9,63.0,7.0,7.0,9,9,0,9,0,0,56.0
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 5,,lga,Awka North,South East,Anambra,Awka North,,,63,0,1,9,9,63.0,7.0,7.0,9,9,0,9,0,0,56.0
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 6,,lga,Awka North,South East,Anambra,Awka North,,,63,0,1,18,9,63.0,3.5,7.0,18,9,0,18,0,0,50.0
+2024/2025,Female,Disabled,Public,SSS,SSS1,SSS1,lga,Awka North,South East,Anambra,Awka North,,,21,21,0,9,9,0.0,2.3333,2.3333,9,9,0,9,0,0,56.0
+2024/2025,Female,Disabled,Public,SSS,SSS2,,lga,Awka North,South East,Anambra,Awka North,,,18,18,0,9,9,0.0,2.0,2.0,9,9,0,9,0,0,56.0
+2024/2025,Female,Disabled,Public,SSS,SSS3,,lga,Awka North,South East,Anambra,Awka North,,,17,17,0,9,9,0.0,1.8889,1.8889,9,9,0,9,0,0,56.0
+2024/2025,Female,Disabled,Public,Vocational,Tech/Voc,,lga,Awka North,South East,Anambra,Awka North,,,1,0,0,9,9,0.0,0.1111,0.1111,9,9,0,9,0,0,56.0
+2024/2025,Male,Disabled,Private,Adult & Non-Formal,IQS/IQTE,,lga,Awka North,South East,Anambra,Awka North,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,Disabled,Private,JSS,JSS1,JSS1,lga,Awka North,South East,Anambra,Awka North,,,18,0,1,9,9,18.0,2.0,2.0,9,9,0,9,0,0,56.0
+2024/2025,Male,Disabled,Private,JSS,JSS2,,lga,Awka North,South East,Anambra,Awka North,,,17,0,0,9,9,0.0,1.8889,1.8889,9,9,0,9,0,0,56.0
+2024/2025,Male,Disabled,Private,JSS,JSS3,,lga,Awka North,South East,Anambra,Awka North,,,17,0,0,9,9,0.0,1.8889,1.8889,9,9,0,9,0,0,56.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Awka North,South East,Anambra,Awka North,,,54,0,2,18,9,27.0,3.0,6.0,9,9,0,18,0,0,36.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 2,,lga,Awka North,South East,Anambra,Awka North,,,52,0,1,9,9,52.0,5.7778,5.7778,9,9,0,9,0,0,56.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 3,,lga,Awka North,South East,Anambra,Awka North,,,50,0,1,9,9,50.0,5.5556,5.5556,9,9,0,9,0,0,56.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 4,,lga,Awka North,South East,Anambra,Awka North,,,49,0,1,9,9,49.0,5.4444,5.4444,9,9,0,9,0,0,56.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 5,,lga,Awka North,South East,Anambra,Awka North,,,50,0,1,9,9,50.0,5.5556,5.5556,9,9,0,9,0,0,56.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 6,,lga,Awka North,South East,Anambra,Awka North,,,49,0,1,9,9,49.0,5.4444,5.4444,9,9,0,9,0,0,56.0
+2024/2025,Male,Disabled,Private,SSS,SSS1,SSS1,lga,Awka North,South East,Anambra,Awka North,,,17,17,0,9,9,0.0,1.8889,1.8889,9,9,0,9,0,0,56.0
+2024/2025,Male,Disabled,Private,SSS,SSS2,,lga,Awka North,South East,Anambra,Awka North,,,15,15,0,9,9,0.0,1.6667,1.6667,9,9,0,9,0,0,56.0
+2024/2025,Male,Disabled,Private,SSS,SSS3,,lga,Awka North,South East,Anambra,Awka North,,,15,15,0,9,9,0.0,1.6667,1.6667,9,9,0,9,0,0,56.0
+2024/2025,Male,Disabled,Private,Vocational,Tech/Voc,,lga,Awka North,South East,Anambra,Awka North,,,2,0,0,9,9,0.0,0.2222,0.2222,9,9,0,9,0,0,56.0
+2024/2025,Male,Disabled,Public,Adult & Non-Formal,IQS/IQTE,,lga,Awka North,South East,Anambra,Awka North,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,Disabled,Public,JSS,JSS1,JSS1,lga,Awka North,South East,Anambra,Awka North,,,24,0,1,9,9,24.0,2.6667,2.6667,9,9,0,9,0,0,56.0
+2024/2025,Male,Disabled,Public,JSS,JSS2,,lga,Awka North,South East,Anambra,Awka North,,,23,0,1,9,9,23.0,2.5556,2.5556,9,9,0,9,0,0,56.0
+2024/2025,Male,Disabled,Public,JSS,JSS3,,lga,Awka North,South East,Anambra,Awka North,,,22,0,0,9,9,0.0,2.4444,2.4444,9,9,0,9,0,0,56.0
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Awka North,South East,Anambra,Awka North,,,72,0,2,18,9,36.0,4.0,8.0,18,9,0,9,0,0,42.0
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 2,,lga,Awka North,South East,Anambra,Awka North,,,68,0,1,9,9,68.0,7.5556,7.5556,9,9,0,9,0,0,56.0
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 3,,lga,Awka North,South East,Anambra,Awka North,,,67,0,1,18,9,67.0,3.7222,7.4444,18,18,0,9,0,0,48.0
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 4,,lga,Awka North,South East,Anambra,Awka North,,,65,0,1,18,9,65.0,3.6111,7.2222,9,9,0,9,0,0,28.0
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 5,,lga,Awka North,South East,Anambra,Awka North,,,65,0,1,9,9,65.0,7.2222,7.2222,9,9,0,9,0,0,56.0
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 6,,lga,Awka North,South East,Anambra,Awka North,,,66,0,1,18,9,66.0,3.6667,7.3333,18,9,0,18,0,0,50.0
+2024/2025,Male,Disabled,Public,SSS,SSS1,SSS1,lga,Awka North,South East,Anambra,Awka North,,,22,22,0,9,9,0.0,2.4444,2.4444,9,9,0,9,0,0,56.0
+2024/2025,Male,Disabled,Public,SSS,SSS2,,lga,Awka North,South East,Anambra,Awka North,,,20,20,0,9,9,0.0,2.2222,2.2222,9,9,0,9,0,0,56.0
+2024/2025,Male,Disabled,Public,SSS,SSS3,,lga,Awka North,South East,Anambra,Awka North,,,18,18,0,9,9,0.0,2.0,2.0,9,9,0,9,0,0,56.0
+2024/2025,Male,Disabled,Public,Vocational,Tech/Voc,,lga,Awka North,South East,Anambra,Awka North,,,4,0,0,9,9,0.0,0.4444,0.4444,9,9,0,9,0,0,56.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal,IQS/IQTE,,lga,Awka South,South East,Anambra,Awka South,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,ALL,Private,JSS,JSS1,JSS1,lga,Awka South,South East,Anambra,Awka South,,,405,0,12,71,35,33.75,5.7042,11.5714,71,62,9,53,0,9,57.0
+2024/2025,Female,ALL,Private,JSS,JSS2,,lga,Awka South,South East,Anambra,Awka South,,,383,0,11,97,35,34.8182,3.9485,10.9429,80,71,9,62,0,18,49.45
+2024/2025,Female,ALL,Private,JSS,JSS3,,lga,Awka South,South East,Anambra,Awka South,,,371,0,11,80,35,33.7273,4.6375,10.6,62,44,9,53,0,18,47.56
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Awka South,South East,Anambra,Awka South,,,1152,0,33,292,106,34.9091,3.9452,10.8679,230,168,27,203,9,44,47.39
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 2,,lga,Awka South,South East,Anambra,Awka South,,,1106,0,32,212,97,34.5625,5.217,11.4021,177,133,18,141,9,35,48.08
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 3,,lga,Awka South,South East,Anambra,Awka South,,,1075,0,31,256,97,34.6774,4.1992,11.0825,247,168,18,186,9,44,53.12
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 4,,lga,Awka South,South East,Anambra,Awka South,,,1042,0,30,177,97,34.7333,5.887,10.7423,124,106,27,115,0,35,45.56
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 5,,lga,Awka South,South East,Anambra,Awka South,,,1049,0,30,239,97,34.9667,4.3891,10.8144,194,159,18,194,9,35,50.02
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 6,,lga,Awka South,South East,Anambra,Awka South,,,1048,0,30,256,97,34.9333,4.0938,10.8041,230,194,18,159,9,44,50.77
+2024/2025,Female,ALL,Private,SSS,SSS1,SSS1,lga,Awka South,South East,Anambra,Awka South,,,337,337,10,71,27,33.7,4.7465,12.4815,62,53,9,53,0,9,53.33
+2024/2025,Female,ALL,Private,SSS,SSS2,,lga,Awka South,South East,Anambra,Awka South,,,309,309,9,53,18,34.3333,5.8302,17.1667,53,35,0,35,0,9,50.0
+2024/2025,Female,ALL,Private,SSS,SSS3,,lga,Awka South,South East,Anambra,Awka South,,,289,289,8,44,18,36.125,6.5682,16.0556,44,27,0,35,0,9,52.0
+2024/2025,Female,ALL,Private,Vocational,Tech/Voc,,lga,Awka South,South East,Anambra,Awka South,,,28,0,1,9,9,28.0,3.1111,3.1111,9,9,0,9,0,0,56.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal,IQS/IQTE,,lga,Awka South,South East,Anambra,Awka South,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,ALL,Public,JSS,JSS1,JSS1,lga,Awka South,South East,Anambra,Awka South,,,538,0,12,71,35,44.8333,7.5775,15.3714,62,44,9,44,0,9,48.5
+2024/2025,Female,ALL,Public,JSS,JSS2,,lga,Awka South,South East,Anambra,Awka South,,,507,0,11,71,35,46.0909,7.1408,14.4857,44,53,9,53,0,9,45.0
+2024/2025,Female,ALL,Public,JSS,JSS3,,lga,Awka South,South East,Anambra,Awka South,,,492,0,11,71,35,44.7273,6.9296,14.0571,62,53,9,53,0,9,52.0
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Awka South,South East,Anambra,Awka South,,,1527,0,33,221,80,46.2727,6.9095,19.0875,203,141,18,150,9,44,52.2
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 2,,lga,Awka South,South East,Anambra,Awka South,,,1468,0,32,309,80,45.875,4.7508,18.35,221,230,18,194,9,44,45.61
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 3,,lga,Awka South,South East,Anambra,Awka South,,,1425,0,31,256,71,45.9677,5.5664,20.0704,221,186,18,133,9,44,48.83
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 4,,lga,Awka South,South East,Anambra,Awka South,,,1381,0,30,203,71,46.0333,6.803,19.4507,186,133,18,106,9,35,49.57
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 5,,lga,Awka South,South East,Anambra,Awka South,,,1390,0,30,212,71,46.3333,6.5566,19.5775,203,177,18,115,9,35,53.17
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 6,,lga,Awka South,South East,Anambra,Awka South,,,1391,0,30,292,71,46.3667,4.7637,19.5915,221,186,18,177,9,44,45.82
+2024/2025,Female,ALL,Public,SSS,SSS1,SSS1,lga,Awka South,South East,Anambra,Awka South,,,445,445,10,71,27,44.5,6.2676,16.4815,71,44,9,53,0,9,55.33
+2024/2025,Female,ALL,Public,SSS,SSS2,,lga,Awka South,South East,Anambra,Awka South,,,409,409,9,71,27,45.4444,5.7606,15.1481,62,44,9,53,0,9,51.83
+2024/2025,Female,ALL,Public,SSS,SSS3,,lga,Awka South,South East,Anambra,Awka South,,,384,384,8,53,27,48.0,7.2453,14.2222,44,35,9,35,0,9,50.67
+2024/2025,Female,ALL,Public,Vocational,Tech/Voc,,lga,Awka South,South East,Anambra,Awka South,,,39,0,1,9,9,39.0,4.3333,4.3333,9,9,0,9,0,0,56.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal,IQS/IQTE,,lga,Awka South,South East,Anambra,Awka South,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,ALL,Private,JSS,JSS1,JSS1,lga,Awka South,South East,Anambra,Awka South,,,395,0,11,71,35,35.9091,5.5634,11.2857,71,62,9,53,0,9,57.0
+2024/2025,Male,ALL,Private,JSS,JSS2,,lga,Awka South,South East,Anambra,Awka South,,,372,0,11,97,35,33.8182,3.8351,10.6286,80,71,9,62,0,18,49.45
+2024/2025,Male,ALL,Private,JSS,JSS3,,lga,Awka South,South East,Anambra,Awka South,,,361,0,10,80,27,36.1,4.5125,13.3704,62,44,9,53,0,18,48.89
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Awka South,South East,Anambra,Awka South,,,1177,0,34,301,106,34.6176,3.9103,11.1038,239,168,27,212,9,44,47.41
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 2,,lga,Awka South,South East,Anambra,Awka South,,,1131,0,33,212,106,34.2727,5.3349,10.6698,177,133,18,141,9,35,47.83
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 3,,lga,Awka South,South East,Anambra,Awka South,,,1098,0,32,265,97,34.3125,4.1434,11.3196,247,177,18,186,9,44,51.84
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 4,,lga,Awka South,South East,Anambra,Awka South,,,1065,0,31,177,97,34.3548,6.0169,10.9794,124,106,27,115,0,35,45.56
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 5,,lga,Awka South,South East,Anambra,Awka South,,,1072,0,31,247,97,34.5806,4.3401,11.0515,203,168,18,203,9,35,50.34
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 6,,lga,Awka South,South East,Anambra,Awka South,,,1071,0,31,265,97,34.5484,4.0415,11.0412,239,203,18,168,9,44,51.04
+2024/2025,Male,ALL,Private,SSS,SSS1,SSS1,lga,Awka South,South East,Anambra,Awka South,,,359,359,10,80,27,35.9,4.4875,13.2963,71,62,9,53,0,18,54.67
+2024/2025,Male,ALL,Private,SSS,SSS2,,lga,Awka South,South East,Anambra,Awka South,,,328,328,9,53,27,36.4444,6.1887,12.1481,53,35,9,35,0,9,55.33
+2024/2025,Male,ALL,Private,SSS,SSS3,,lga,Awka South,South East,Anambra,Awka South,,,309,309,9,53,18,34.3333,5.8302,17.1667,53,27,0,44,0,9,50.67
+2024/2025,Male,ALL,Private,Vocational,Tech/Voc,,lga,Awka South,South East,Anambra,Awka South,,,51,0,1,18,9,51.0,2.8333,5.6667,9,18,0,9,0,0,34.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal,IQS/IQTE,,lga,Awka South,South East,Anambra,Awka South,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,ALL,Public,JSS,JSS1,JSS1,lga,Awka South,South East,Anambra,Awka South,,,523,0,11,71,35,47.5455,7.3662,14.9429,62,44,9,44,0,9,48.5
+2024/2025,Male,ALL,Public,JSS,JSS2,,lga,Awka South,South East,Anambra,Awka South,,,494,0,11,71,35,44.9091,6.9577,14.1143,44,53,9,53,0,9,45.0
+2024/2025,Male,ALL,Public,JSS,JSS3,,lga,Awka South,South East,Anambra,Awka South,,,478,0,10,71,35,47.8,6.7324,13.6571,62,53,9,53,0,9,52.0
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Awka South,South East,Anambra,Awka South,,,1560,0,34,221,80,45.8824,7.0588,19.5,203,141,18,150,9,44,52.2
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 2,,lga,Awka South,South East,Anambra,Awka South,,,1499,0,32,318,80,46.8438,4.7138,18.7375,230,239,18,194,9,53,46.11
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 3,,lga,Awka South,South East,Anambra,Awka South,,,1455,0,31,265,71,46.9355,5.4906,20.493,230,194,18,141,9,44,49.2
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 4,,lga,Awka South,South East,Anambra,Awka South,,,1411,0,31,212,71,45.5161,6.6557,19.8732,194,133,18,106,9,35,48.83
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 5,,lga,Awka South,South East,Anambra,Awka South,,,1420,0,31,221,71,45.8065,6.4253,20.0,212,177,18,124,9,44,53.76
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 6,,lga,Awka South,South East,Anambra,Awka South,,,1420,0,31,301,71,45.8065,4.7176,20.0,230,186,18,186,9,44,45.88
+2024/2025,Male,ALL,Public,SSS,SSS1,SSS1,lga,Awka South,South East,Anambra,Awka South,,,476,476,10,80,27,47.6,5.95,17.6296,80,44,9,62,0,9,54.67
+2024/2025,Male,ALL,Public,SSS,SSS2,,lga,Awka South,South East,Anambra,Awka South,,,437,437,9,71,27,48.5556,6.1549,16.1852,62,44,9,53,0,9,51.83
+2024/2025,Male,ALL,Public,SSS,SSS3,,lga,Awka South,South East,Anambra,Awka South,,,410,410,9,62,27,45.5556,6.6129,15.1852,53,44,9,35,0,9,49.9
+2024/2025,Male,ALL,Public,Vocational,Tech/Voc,,lga,Awka South,South East,Anambra,Awka South,,,68,0,1,18,9,68.0,3.7778,7.5556,9,9,0,9,0,0,28.0
+2024/2025,Female,Disabled,Private,Adult & Non-Formal,IQS/IQTE,,lga,Awka South,South East,Anambra,Awka South,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,Disabled,Private,JSS,JSS1,JSS1,lga,Awka South,South East,Anambra,Awka South,,,27,0,1,9,9,27.0,3.0,3.0,9,9,0,9,0,0,56.0
+2024/2025,Female,Disabled,Private,JSS,JSS2,,lga,Awka South,South East,Anambra,Awka South,,,24,0,1,9,9,24.0,2.6667,2.6667,9,9,0,9,0,0,56.0
+2024/2025,Female,Disabled,Private,JSS,JSS3,,lga,Awka South,South East,Anambra,Awka South,,,24,0,1,9,9,24.0,2.6667,2.6667,9,9,0,9,0,0,56.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Awka South,South East,Anambra,Awka South,,,74,0,2,18,9,37.0,4.1111,8.2222,18,9,0,9,0,0,42.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 2,,lga,Awka South,South East,Anambra,Awka South,,,72,0,2,18,9,36.0,4.0,8.0,18,9,0,9,0,0,42.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 3,,lga,Awka South,South East,Anambra,Awka South,,,70,0,2,18,9,35.0,3.8889,7.7778,18,9,0,9,0,0,42.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 4,,lga,Awka South,South East,Anambra,Awka South,,,67,0,2,9,9,33.5,7.4444,7.4444,9,9,0,9,0,0,56.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 5,,lga,Awka South,South East,Anambra,Awka South,,,68,0,2,18,9,34.0,3.7778,7.5556,18,9,0,18,0,0,50.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 6,,lga,Awka South,South East,Anambra,Awka South,,,68,0,2,18,9,34.0,3.7778,7.5556,18,18,0,9,0,0,48.0
+2024/2025,Female,Disabled,Private,SSS,SSS1,SSS1,lga,Awka South,South East,Anambra,Awka South,,,22,22,1,9,9,22.0,2.4444,2.4444,9,9,0,9,0,0,56.0
+2024/2025,Female,Disabled,Private,SSS,SSS2,,lga,Awka South,South East,Anambra,Awka South,,,20,20,1,9,9,20.0,2.2222,2.2222,9,9,0,9,0,0,56.0
+2024/2025,Female,Disabled,Private,SSS,SSS3,,lga,Awka South,South East,Anambra,Awka South,,,18,18,1,9,9,18.0,2.0,2.0,9,9,0,9,0,0,56.0
+2024/2025,Female,Disabled,Private,Vocational,Tech/Voc,,lga,Awka South,South East,Anambra,Awka South,,,1,0,0,9,9,0.0,0.1111,0.1111,9,9,0,9,0,0,56.0
+2024/2025,Female,Disabled,Public,Adult & Non-Formal,IQS/IQTE,,lga,Awka South,South East,Anambra,Awka South,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,Disabled,Public,JSS,JSS1,JSS1,lga,Awka South,South East,Anambra,Awka South,,,35,0,1,9,9,35.0,3.8889,3.8889,9,9,0,9,0,0,56.0
+2024/2025,Female,Disabled,Public,JSS,JSS2,,lga,Awka South,South East,Anambra,Awka South,,,33,0,1,9,9,33.0,3.6667,3.6667,9,9,0,9,0,0,56.0
+2024/2025,Female,Disabled,Public,JSS,JSS3,,lga,Awka South,South East,Anambra,Awka South,,,32,0,1,9,9,32.0,3.5556,3.5556,9,9,0,9,0,0,56.0
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Awka South,South East,Anambra,Awka South,,,99,0,2,18,9,49.5,5.5,11.0,18,9,0,9,0,0,42.0
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 2,,lga,Awka South,South East,Anambra,Awka South,,,95,0,2,27,9,47.5,3.5185,10.5556,18,18,0,18,0,0,37.33
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 3,,lga,Awka South,South East,Anambra,Awka South,,,93,0,2,18,9,46.5,5.1667,10.3333,18,9,0,9,0,0,42.0
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 4,,lga,Awka South,South East,Anambra,Awka South,,,90,0,2,18,9,45.0,5.0,10.0,18,9,0,9,0,0,42.0
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 5,,lga,Awka South,South East,Anambra,Awka South,,,90,0,2,18,9,45.0,5.0,10.0,18,18,0,9,0,0,48.0
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 6,,lga,Awka South,South East,Anambra,Awka South,,,90,0,2,18,9,45.0,5.0,10.0,18,9,0,9,0,0,42.0
+2024/2025,Female,Disabled,Public,SSS,SSS1,SSS1,lga,Awka South,South East,Anambra,Awka South,,,29,29,1,9,9,29.0,3.2222,3.2222,9,9,0,9,0,0,56.0
+2024/2025,Female,Disabled,Public,SSS,SSS2,,lga,Awka South,South East,Anambra,Awka South,,,27,27,1,9,9,27.0,3.0,3.0,9,9,0,9,0,0,56.0
+2024/2025,Female,Disabled,Public,SSS,SSS3,,lga,Awka South,South East,Anambra,Awka South,,,24,24,1,9,9,24.0,2.6667,2.6667,9,9,0,9,0,0,56.0
+2024/2025,Female,Disabled,Public,Vocational,Tech/Voc,,lga,Awka South,South East,Anambra,Awka South,,,2,0,0,9,9,0.0,0.2222,0.2222,9,9,0,9,0,0,56.0
+2024/2025,Male,Disabled,Private,Adult & Non-Formal,IQS/IQTE,,lga,Awka South,South East,Anambra,Awka South,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,Disabled,Private,JSS,JSS1,JSS1,lga,Awka South,South East,Anambra,Awka South,,,26,0,1,9,9,26.0,2.8889,2.8889,9,9,0,9,0,0,56.0
+2024/2025,Male,Disabled,Private,JSS,JSS2,,lga,Awka South,South East,Anambra,Awka South,,,24,0,1,9,9,24.0,2.6667,2.6667,9,9,0,9,0,0,56.0
+2024/2025,Male,Disabled,Private,JSS,JSS3,,lga,Awka South,South East,Anambra,Awka South,,,23,0,1,9,9,23.0,2.5556,2.5556,9,9,0,9,0,0,56.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Awka South,South East,Anambra,Awka South,,,77,0,2,27,9,38.5,2.8519,8.5556,18,18,0,18,0,0,37.33
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 2,,lga,Awka South,South East,Anambra,Awka South,,,73,0,2,18,9,36.5,4.0556,8.1111,18,9,0,9,0,0,42.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 3,,lga,Awka South,South East,Anambra,Awka South,,,71,0,2,18,9,35.5,3.9444,7.8889,18,9,0,9,0,0,42.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 4,,lga,Awka South,South East,Anambra,Awka South,,,70,0,2,18,9,35.0,3.8889,7.7778,9,9,0,9,0,0,28.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 5,,lga,Awka South,South East,Anambra,Awka South,,,70,0,2,18,9,35.0,3.8889,7.7778,18,9,0,18,0,0,50.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 6,,lga,Awka South,South East,Anambra,Awka South,,,70,0,2,18,9,35.0,3.8889,7.7778,18,18,0,9,0,0,48.0
+2024/2025,Male,Disabled,Private,SSS,SSS1,SSS1,lga,Awka South,South East,Anambra,Awka South,,,23,23,1,9,9,23.0,2.5556,2.5556,9,9,0,9,0,0,56.0
+2024/2025,Male,Disabled,Private,SSS,SSS2,,lga,Awka South,South East,Anambra,Awka South,,,21,21,1,9,9,21.0,2.3333,2.3333,9,9,0,9,0,0,56.0
+2024/2025,Male,Disabled,Private,SSS,SSS3,,lga,Awka South,South East,Anambra,Awka South,,,20,20,1,9,9,20.0,2.2222,2.2222,9,9,0,9,0,0,56.0
+2024/2025,Male,Disabled,Private,Vocational,Tech/Voc,,lga,Awka South,South East,Anambra,Awka South,,,4,0,0,9,9,0.0,0.4444,0.4444,9,9,0,9,0,0,56.0
+2024/2025,Male,Disabled,Public,Adult & Non-Formal,IQS/IQTE,,lga,Awka South,South East,Anambra,Awka South,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,Disabled,Public,JSS,JSS1,JSS1,lga,Awka South,South East,Anambra,Awka South,,,34,0,1,9,9,34.0,3.7778,3.7778,9,9,0,9,0,0,56.0
+2024/2025,Male,Disabled,Public,JSS,JSS2,,lga,Awka South,South East,Anambra,Awka South,,,32,0,1,9,9,32.0,3.5556,3.5556,9,9,0,9,0,0,56.0
+2024/2025,Male,Disabled,Public,JSS,JSS3,,lga,Awka South,South East,Anambra,Awka South,,,30,0,1,9,9,30.0,3.3333,3.3333,9,9,0,9,0,0,56.0
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Awka South,South East,Anambra,Awka South,,,101,0,2,18,9,50.5,5.6111,11.2222,18,9,0,9,0,0,42.0
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 2,,lga,Awka South,South East,Anambra,Awka South,,,98,0,2,27,9,49.0,3.6296,10.8889,18,18,0,18,0,0,37.33
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 3,,lga,Awka South,South East,Anambra,Awka South,,,94,0,2,18,9,47.0,5.2222,10.4444,18,9,0,9,0,0,42.0
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 4,,lga,Awka South,South East,Anambra,Awka South,,,91,0,2,18,9,45.5,5.0556,10.1111,18,9,0,9,0,0,42.0
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 5,,lga,Awka South,South East,Anambra,Awka South,,,93,0,2,18,9,46.5,5.1667,10.3333,18,18,0,9,0,0,48.0
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 6,,lga,Awka South,South East,Anambra,Awka South,,,93,0,2,27,9,46.5,3.4444,10.3333,18,18,0,18,0,0,37.33
+2024/2025,Male,Disabled,Public,SSS,SSS1,SSS1,lga,Awka South,South East,Anambra,Awka South,,,30,30,1,9,9,30.0,3.3333,3.3333,9,9,0,9,0,0,56.0
+2024/2025,Male,Disabled,Public,SSS,SSS2,,lga,Awka South,South East,Anambra,Awka South,,,28,28,1,9,9,28.0,3.1111,3.1111,9,9,0,9,0,0,56.0
+2024/2025,Male,Disabled,Public,SSS,SSS3,,lga,Awka South,South East,Anambra,Awka South,,,27,27,1,9,9,27.0,3.0,3.0,9,9,0,9,0,0,56.0
+2024/2025,Male,Disabled,Public,Vocational,Tech/Voc,,lga,Awka South,South East,Anambra,Awka South,,,5,0,0,9,9,0.0,0.5556,0.5556,9,9,0,9,0,0,56.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal,IQS/IQTE,,lga,Nnewi North,South East,Anambra,Nnewi North,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,ALL,Private,JSS,JSS1,JSS1,lga,Nnewi North,South East,Anambra,Nnewi North,,,393,0,11,88,18,35.7273,4.4659,21.8333,88,53,0,62,0,9,48.4
+2024/2025,Female,ALL,Private,JSS,JSS2,,lga,Nnewi North,South East,Anambra,Nnewi North,,,370,0,11,71,18,33.6364,5.2113,20.5556,53,44,0,53,0,9,43.0
+2024/2025,Female,ALL,Private,JSS,JSS3,,lga,Nnewi North,South East,Anambra,Nnewi North,,,359,0,10,62,18,35.9,5.7903,19.9444,53,53,0,53,0,9,50.86
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Nnewi North,South East,Anambra,Nnewi North,,,1114,0,32,230,62,34.8125,4.8435,17.9677,221,124,9,141,9,44,49.67
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 2,,lga,Nnewi North,South East,Anambra,Nnewi North,,,1070,0,31,194,62,34.5161,5.5155,17.2581,168,159,9,150,0,27,51.38
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 3,,lga,Nnewi North,South East,Anambra,Nnewi North,,,1039,0,30,194,62,34.6333,5.3557,16.7581,150,133,9,150,0,35,48.1
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 4,,lga,Nnewi North,South East,Anambra,Nnewi North,,,1008,0,29,212,62,34.7586,4.7547,16.2581,186,159,9,150,0,35,50.45
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 5,,lga,Nnewi North,South East,Anambra,Nnewi North,,,1014,0,29,239,62,34.9655,4.2427,16.3548,230,133,9,159,9,44,50.58
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 6,,lga,Nnewi North,South East,Anambra,Nnewi North,,,1014,0,29,194,62,34.9655,5.2268,16.3548,141,150,9,141,9,27,46.65
+2024/2025,Female,ALL,Private,SSS,SSS1,SSS1,lga,Nnewi North,South East,Anambra,Nnewi North,,,325,325,9,44,9,36.1111,7.3864,36.1111,35,35,0,27,0,9,45.6
+2024/2025,Female,ALL,Private,SSS,SSS2,,lga,Nnewi North,South East,Anambra,Nnewi North,,,298,298,9,53,9,33.1111,5.6226,33.1111,44,35,0,44,0,9,48.0
+2024/2025,Female,ALL,Private,SSS,SSS3,,lga,Nnewi North,South East,Anambra,Nnewi North,,,281,281,8,62,9,35.125,4.5323,31.2222,44,35,0,35,0,9,38.86
+2024/2025,Female,ALL,Private,Vocational,Tech/Voc,,lga,Nnewi North,South East,Anambra,Nnewi North,,,28,0,1,9,9,28.0,3.1111,3.1111,9,9,0,9,0,0,56.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal,IQS/IQTE,,lga,Nnewi North,South East,Anambra,Nnewi North,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,ALL,Public,JSS,JSS1,JSS1,lga,Nnewi North,South East,Anambra,Nnewi North,,,521,0,11,88,35,47.3636,5.9205,14.8857,62,53,9,62,0,18,46.0
+2024/2025,Female,ALL,Public,JSS,JSS2,,lga,Nnewi North,South East,Anambra,Nnewi North,,,490,0,11,71,27,44.5455,6.9014,18.1481,62,53,9,53,0,9,53.33
+2024/2025,Female,ALL,Public,JSS,JSS3,,lga,Nnewi North,South East,Anambra,Nnewi North,,,476,0,10,71,27,47.6,6.7042,17.6296,62,53,9,44,0,9,51.33
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Nnewi North,South East,Anambra,Nnewi North,,,1476,0,32,256,71,46.125,5.7656,20.7887,221,168,18,168,9,53,50.9
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 2,,lga,Nnewi North,South East,Anambra,Nnewi North,,,1419,0,31,301,71,45.7742,4.7143,19.9859,283,203,18,186,9,53,52.12
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 3,,lga,Nnewi North,South East,Anambra,Nnewi North,,,1377,0,30,230,71,45.9,5.987,19.3944,177,159,9,150,9,35,45.69
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 4,,lga,Nnewi North,South East,Anambra,Nnewi North,,,1336,0,29,247,62,46.069,5.4089,21.5484,239,150,9,159,0,44,50.43
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 5,,lga,Nnewi North,South East,Anambra,Nnewi North,,,1344,0,29,168,62,46.3448,8.0,21.6774,124,115,9,97,0,27,43.55
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 6,,lga,Nnewi North,South East,Anambra,Nnewi North,,,1343,0,29,194,62,46.3103,6.9227,21.6613,177,150,9,133,9,27,51.01
+2024/2025,Female,ALL,Public,SSS,SSS1,SSS1,lga,Nnewi North,South East,Anambra,Nnewi North,,,431,431,9,62,53,47.8889,6.9516,8.1321,53,44,9,44,0,9,49.52
+2024/2025,Female,ALL,Public,SSS,SSS2,,lga,Nnewi North,South East,Anambra,Nnewi North,,,395,395,9,62,44,43.8889,6.371,8.9773,62,35,9,44,0,9,52.34
+2024/2025,Female,ALL,Public,SSS,SSS3,,lga,Nnewi North,South East,Anambra,Nnewi North,,,371,371,8,71,44,46.375,5.2254,8.4318,62,53,9,44,0,9,49.2
+2024/2025,Female,ALL,Public,Vocational,Tech/Voc,,lga,Nnewi North,South East,Anambra,Nnewi North,,,37,0,1,9,9,37.0,4.1111,4.1111,9,9,0,9,0,0,56.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal,IQS/IQTE,,lga,Nnewi North,South East,Anambra,Nnewi North,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,ALL,Private,JSS,JSS1,JSS1,lga,Nnewi North,South East,Anambra,Nnewi North,,,382,0,11,88,18,34.7273,4.3409,21.2222,88,53,0,62,0,9,48.4
+2024/2025,Male,ALL,Private,JSS,JSS2,,lga,Nnewi North,South East,Anambra,Nnewi North,,,360,0,10,71,18,36.0,5.0704,20.0,53,44,0,53,0,9,43.0
+2024/2025,Male,ALL,Private,JSS,JSS3,,lga,Nnewi North,South East,Anambra,Nnewi North,,,349,0,10,62,18,34.9,5.629,19.3889,53,53,0,53,0,9,50.86
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Nnewi North,South East,Anambra,Nnewi North,,,1138,0,33,239,71,34.4848,4.7615,16.0282,230,133,18,141,9,44,51.11
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 2,,lga,Nnewi North,South East,Anambra,Nnewi North,,,1093,0,31,194,62,35.2581,5.634,17.629,168,159,9,150,0,27,51.38
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 3,,lga,Nnewi North,South East,Anambra,Nnewi North,,,1061,0,31,194,62,34.2258,5.4691,17.1129,150,133,9,150,0,35,48.1
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 4,,lga,Nnewi North,South East,Anambra,Nnewi North,,,1030,0,30,212,62,34.3333,4.8585,16.6129,186,159,9,150,0,35,50.45
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 5,,lga,Nnewi North,South East,Anambra,Nnewi North,,,1036,0,30,239,62,34.5333,4.3347,16.7097,230,133,9,159,9,44,50.58
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 6,,lga,Nnewi North,South East,Anambra,Nnewi North,,,1036,0,30,203,62,34.5333,5.1034,16.7097,150,159,9,150,9,27,47.16
+2024/2025,Male,ALL,Private,SSS,SSS1,SSS1,lga,Nnewi North,South East,Anambra,Nnewi North,,,348,348,10,53,9,34.8,6.566,38.6667,44,44,0,35,0,9,47.33
+2024/2025,Male,ALL,Private,SSS,SSS2,,lga,Nnewi North,South East,Anambra,Nnewi North,,,318,318,9,53,9,35.3333,6.0,35.3333,44,35,0,44,0,9,48.0
+2024/2025,Male,ALL,Private,SSS,SSS3,,lga,Nnewi North,South East,Anambra,Nnewi North,,,299,299,9,71,9,33.2222,4.2113,33.2222,44,44,0,44,0,9,37.5
+2024/2025,Male,ALL,Private,Vocational,Tech/Voc,,lga,Nnewi North,South East,Anambra,Nnewi North,,,49,0,1,9,9,49.0,5.4444,5.4444,9,9,0,9,0,0,56.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal,IQS/IQTE,,lga,Nnewi North,South East,Anambra,Nnewi North,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,ALL,Public,JSS,JSS1,JSS1,lga,Nnewi North,South East,Anambra,Nnewi North,,,506,0,11,80,27,46.0,6.325,18.7407,62,44,9,53,0,18,48.89
+2024/2025,Male,ALL,Public,JSS,JSS2,,lga,Nnewi North,South East,Anambra,Nnewi North,,,477,0,10,71,27,47.7,6.7183,17.6667,62,53,9,53,0,9,53.33
+2024/2025,Male,ALL,Public,JSS,JSS3,,lga,Nnewi North,South East,Anambra,Nnewi North,,,464,0,10,62,27,46.4,7.4839,17.1852,53,44,9,35,0,9,49.9
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Nnewi North,South East,Anambra,Nnewi North,,,1509,0,33,265,71,45.7273,5.6943,21.2535,230,177,18,177,9,53,51.2
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 2,,lga,Nnewi North,South East,Anambra,Nnewi North,,,1451,0,31,309,71,46.8065,4.6958,20.4366,292,212,18,194,9,53,52.34
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 3,,lga,Nnewi North,South East,Anambra,Nnewi North,,,1408,0,30,239,71,46.9333,5.8912,19.831,186,168,9,150,9,44,46.3
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 4,,lga,Nnewi North,South East,Anambra,Nnewi North,,,1365,0,30,256,71,45.5,5.332,19.2254,247,159,9,159,0,53,50.55
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 5,,lga,Nnewi North,South East,Anambra,Nnewi North,,,1374,0,30,177,71,45.8,7.7627,19.3521,133,115,9,106,0,27,43.4
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 6,,lga,Nnewi North,South East,Anambra,Nnewi North,,,1374,0,30,194,71,45.8,7.0825,19.3521,177,150,9,133,9,27,50.73
+2024/2025,Male,ALL,Public,SSS,SSS1,SSS1,lga,Nnewi North,South East,Anambra,Nnewi North,,,460,460,10,71,53,46.0,6.4789,8.6792,53,53,9,44,0,9,45.17
+2024/2025,Male,ALL,Public,SSS,SSS2,,lga,Nnewi North,South East,Anambra,Nnewi North,,,422,422,9,71,44,46.8889,5.9437,9.5909,62,35,9,53,0,9,48.2
+2024/2025,Male,ALL,Public,SSS,SSS3,,lga,Nnewi North,South East,Anambra,Nnewi North,,,396,396,9,71,44,44.0,5.5775,9.0,62,53,9,44,0,9,49.2
+2024/2025,Male,ALL,Public,Vocational,Tech/Voc,,lga,Nnewi North,South East,Anambra,Nnewi North,,,66,0,1,18,9,66.0,3.6667,7.3333,18,9,0,18,0,0,50.0
+2024/2025,Female,Disabled,Private,Adult & Non-Formal,IQS/IQTE,,lga,Nnewi North,South East,Anambra,Nnewi North,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,Disabled,Private,JSS,JSS1,JSS1,lga,Nnewi North,South East,Anambra,Nnewi North,,,26,0,1,9,9,26.0,2.8889,2.8889,9,9,0,9,0,0,56.0
+2024/2025,Female,Disabled,Private,JSS,JSS2,,lga,Nnewi North,South East,Anambra,Nnewi North,,,24,0,1,9,9,24.0,2.6667,2.6667,9,9,0,9,0,0,56.0
+2024/2025,Female,Disabled,Private,JSS,JSS3,,lga,Nnewi North,South East,Anambra,Nnewi North,,,23,0,1,9,9,23.0,2.5556,2.5556,9,9,0,9,0,0,56.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Nnewi North,South East,Anambra,Nnewi North,,,72,0,2,18,9,36.0,4.0,8.0,18,9,0,9,0,0,42.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 2,,lga,Nnewi North,South East,Anambra,Nnewi North,,,70,0,2,18,9,35.0,3.8889,7.7778,18,18,0,18,0,0,56.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 3,,lga,Nnewi North,South East,Anambra,Nnewi North,,,67,0,2,18,9,33.5,3.7222,7.4444,18,9,0,18,0,0,50.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 4,,lga,Nnewi North,South East,Anambra,Nnewi North,,,66,0,2,18,9,33.0,3.6667,7.3333,18,18,0,9,0,0,48.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 5,,lga,Nnewi North,South East,Anambra,Nnewi North,,,66,0,2,18,9,33.0,3.6667,7.3333,18,9,0,9,0,0,42.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 6,,lga,Nnewi North,South East,Anambra,Nnewi North,,,66,0,2,18,9,33.0,3.6667,7.3333,9,18,0,9,0,0,34.0
+2024/2025,Female,Disabled,Private,SSS,SSS1,SSS1,lga,Nnewi North,South East,Anambra,Nnewi North,,,21,21,1,9,9,21.0,2.3333,2.3333,9,9,0,9,0,0,56.0
+2024/2025,Female,Disabled,Private,SSS,SSS2,,lga,Nnewi North,South East,Anambra,Nnewi North,,,20,20,1,9,9,20.0,2.2222,2.2222,9,9,0,9,0,0,56.0
+2024/2025,Female,Disabled,Private,SSS,SSS3,,lga,Nnewi North,South East,Anambra,Nnewi North,,,18,18,1,9,9,18.0,2.0,2.0,9,9,0,9,0,0,56.0
+2024/2025,Female,Disabled,Private,Vocational,Tech/Voc,,lga,Nnewi North,South East,Anambra,Nnewi North,,,1,0,0,9,9,0.0,0.1111,0.1111,9,9,0,9,0,0,56.0
+2024/2025,Female,Disabled,Public,Adult & Non-Formal,IQS/IQTE,,lga,Nnewi North,South East,Anambra,Nnewi North,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,Disabled,Public,JSS,JSS1,JSS1,lga,Nnewi North,South East,Anambra,Nnewi North,,,34,0,1,9,9,34.0,3.7778,3.7778,9,9,0,9,0,0,56.0
+2024/2025,Female,Disabled,Public,JSS,JSS2,,lga,Nnewi North,South East,Anambra,Nnewi North,,,32,0,1,9,9,32.0,3.5556,3.5556,9,9,0,9,0,0,56.0
+2024/2025,Female,Disabled,Public,JSS,JSS3,,lga,Nnewi North,South East,Anambra,Nnewi North,,,30,0,1,9,9,30.0,3.3333,3.3333,9,9,0,9,0,0,56.0
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Nnewi North,South East,Anambra,Nnewi North,,,96,0,2,18,9,48.0,5.3333,10.6667,18,9,0,9,0,0,42.0
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 2,,lga,Nnewi North,South East,Anambra,Nnewi North,,,91,0,2,27,9,45.5,3.3704,10.1111,27,18,0,18,0,9,53.33
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 3,,lga,Nnewi North,South East,Anambra,Nnewi North,,,89,0,2,18,9,44.5,4.9444,9.8889,18,9,0,9,0,0,42.0
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 4,,lga,Nnewi North,South East,Anambra,Nnewi North,,,87,0,2,18,9,43.5,4.8333,9.6667,18,9,0,9,0,0,42.0
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 5,,lga,Nnewi North,South East,Anambra,Nnewi North,,,88,0,2,9,9,44.0,9.7778,9.7778,9,9,0,9,0,0,56.0
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 6,,lga,Nnewi North,South East,Anambra,Nnewi North,,,87,0,2,18,9,43.5,4.8333,9.6667,18,18,0,9,0,0,48.0
+2024/2025,Female,Disabled,Public,SSS,SSS1,SSS1,lga,Nnewi North,South East,Anambra,Nnewi North,,,28,28,1,9,9,28.0,3.1111,3.1111,9,9,0,9,0,0,56.0
+2024/2025,Female,Disabled,Public,SSS,SSS2,,lga,Nnewi North,South East,Anambra,Nnewi North,,,26,26,1,9,9,26.0,2.8889,2.8889,9,9,0,9,0,0,56.0
+2024/2025,Female,Disabled,Public,SSS,SSS3,,lga,Nnewi North,South East,Anambra,Nnewi North,,,24,24,1,9,9,24.0,2.6667,2.6667,9,9,0,9,0,0,56.0
+2024/2025,Female,Disabled,Public,Vocational,Tech/Voc,,lga,Nnewi North,South East,Anambra,Nnewi North,,,2,0,0,9,9,0.0,0.2222,0.2222,9,9,0,9,0,0,56.0
+2024/2025,Male,Disabled,Private,Adult & Non-Formal,IQS/IQTE,,lga,Nnewi North,South East,Anambra,Nnewi North,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,Disabled,Private,JSS,JSS1,JSS1,lga,Nnewi North,South East,Anambra,Nnewi North,,,24,0,1,9,9,24.0,2.6667,2.6667,9,9,0,9,0,0,56.0
+2024/2025,Male,Disabled,Private,JSS,JSS2,,lga,Nnewi North,South East,Anambra,Nnewi North,,,23,0,1,9,9,23.0,2.5556,2.5556,9,9,0,9,0,0,56.0
+2024/2025,Male,Disabled,Private,JSS,JSS3,,lga,Nnewi North,South East,Anambra,Nnewi North,,,23,0,1,9,9,23.0,2.5556,2.5556,9,9,0,9,0,0,56.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Nnewi North,South East,Anambra,Nnewi North,,,74,0,2,18,9,37.0,4.1111,8.2222,18,9,0,9,0,0,42.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 2,,lga,Nnewi North,South East,Anambra,Nnewi North,,,71,0,2,18,9,35.5,3.9444,7.8889,18,18,0,18,0,0,56.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 3,,lga,Nnewi North,South East,Anambra,Nnewi North,,,70,0,2,18,9,35.0,3.8889,7.7778,18,9,0,18,0,0,50.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 4,,lga,Nnewi North,South East,Anambra,Nnewi North,,,67,0,2,18,9,33.5,3.7222,7.4444,18,18,0,9,0,0,48.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 5,,lga,Nnewi North,South East,Anambra,Nnewi North,,,67,0,2,18,9,33.5,3.7222,7.4444,18,9,0,9,0,0,42.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 6,,lga,Nnewi North,South East,Anambra,Nnewi North,,,67,0,2,18,9,33.5,3.7222,7.4444,9,18,0,9,0,0,34.0
+2024/2025,Male,Disabled,Private,SSS,SSS1,SSS1,lga,Nnewi North,South East,Anambra,Nnewi North,,,23,23,1,9,9,23.0,2.5556,2.5556,9,9,0,9,0,0,56.0
+2024/2025,Male,Disabled,Private,SSS,SSS2,,lga,Nnewi North,South East,Anambra,Nnewi North,,,21,21,1,9,9,21.0,2.3333,2.3333,9,9,0,9,0,0,56.0
+2024/2025,Male,Disabled,Private,SSS,SSS3,,lga,Nnewi North,South East,Anambra,Nnewi North,,,20,20,1,9,9,20.0,2.2222,2.2222,9,9,0,9,0,0,56.0
+2024/2025,Male,Disabled,Private,Vocational,Tech/Voc,,lga,Nnewi North,South East,Anambra,Nnewi North,,,4,0,0,9,9,0.0,0.4444,0.4444,9,9,0,9,0,0,56.0
+2024/2025,Male,Disabled,Public,Adult & Non-Formal,IQS/IQTE,,lga,Nnewi North,South East,Anambra,Nnewi North,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,Disabled,Public,JSS,JSS1,JSS1,lga,Nnewi North,South East,Anambra,Nnewi North,,,33,0,1,9,9,33.0,3.6667,3.6667,9,9,0,9,0,0,56.0
+2024/2025,Male,Disabled,Public,JSS,JSS2,,lga,Nnewi North,South East,Anambra,Nnewi North,,,30,0,1,9,9,30.0,3.3333,3.3333,9,9,0,9,0,0,56.0
+2024/2025,Male,Disabled,Public,JSS,JSS3,,lga,Nnewi North,South East,Anambra,Nnewi North,,,30,0,1,9,9,30.0,3.3333,3.3333,9,9,0,9,0,0,56.0
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Nnewi North,South East,Anambra,Nnewi North,,,98,0,2,18,9,49.0,5.4444,10.8889,18,9,0,9,0,0,42.0
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 2,,lga,Nnewi North,South East,Anambra,Nnewi North,,,94,0,2,27,9,47.0,3.4815,10.4444,27,18,0,18,0,9,53.33
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 3,,lga,Nnewi North,South East,Anambra,Nnewi North,,,91,0,2,18,9,45.5,5.0556,10.1111,18,9,0,9,0,0,42.0
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 4,,lga,Nnewi North,South East,Anambra,Nnewi North,,,89,0,2,18,9,44.5,4.9444,9.8889,18,9,0,9,0,0,42.0
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 5,,lga,Nnewi North,South East,Anambra,Nnewi North,,,89,0,2,9,9,44.5,9.8889,9.8889,9,9,0,9,0,0,56.0
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 6,,lga,Nnewi North,South East,Anambra,Nnewi North,,,89,0,2,18,9,44.5,4.9444,9.8889,18,18,0,9,0,0,48.0
+2024/2025,Male,Disabled,Public,SSS,SSS1,SSS1,lga,Nnewi North,South East,Anambra,Nnewi North,,,30,30,1,9,9,30.0,3.3333,3.3333,9,9,0,9,0,0,56.0
+2024/2025,Male,Disabled,Public,SSS,SSS2,,lga,Nnewi North,South East,Anambra,Nnewi North,,,27,27,1,9,9,27.0,3.0,3.0,9,9,0,9,0,0,56.0
+2024/2025,Male,Disabled,Public,SSS,SSS3,,lga,Nnewi North,South East,Anambra,Nnewi North,,,26,26,1,9,9,26.0,2.8889,2.8889,9,9,0,9,0,0,56.0
+2024/2025,Male,Disabled,Public,Vocational,Tech/Voc,,lga,Nnewi North,South East,Anambra,Nnewi North,,,5,0,0,9,9,0.0,0.5556,0.5556,9,9,0,9,0,0,56.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal,IQS/IQTE,,lga,Onitsha North,South East,Anambra,Onitsha North,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,ALL,Private,JSS,JSS1,JSS1,lga,Onitsha North,South East,Anambra,Onitsha North,,,185,0,5,27,9,37.0,6.8519,20.5556,27,18,0,18,0,0,46.67
+2024/2025,Female,ALL,Private,JSS,JSS2,,lga,Onitsha North,South East,Anambra,Onitsha North,,,174,0,5,35,9,34.8,4.9714,19.3333,27,18,0,27,0,9,44.0
+2024/2025,Female,ALL,Private,JSS,JSS3,,lga,Onitsha North,South East,Anambra,Onitsha North,,,170,0,5,35,9,34.0,4.8571,18.8889,35,18,0,27,0,9,51.0
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Onitsha North,South East,Anambra,Onitsha North,,,525,0,15,88,53,35.0,5.9659,9.9057,62,62,9,53,0,18,44.27
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 2,,lga,Onitsha North,South East,Anambra,Onitsha North,,,504,0,14,97,44,36.0,5.1959,11.4545,80,62,9,53,0,9,44.29
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 3,,lga,Onitsha North,South East,Anambra,Onitsha North,,,489,0,14,80,44,34.9286,6.1125,11.1136,71,62,9,62,0,18,54.31
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 4,,lga,Onitsha North,South East,Anambra,Onitsha North,,,475,0,14,97,44,33.9286,4.8969,10.7955,62,80,9,71,0,18,46.11
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 5,,lga,Onitsha North,South East,Anambra,Onitsha North,,,478,0,14,80,44,34.1429,5.975,10.8636,71,62,9,44,0,18,50.76
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 6,,lga,Onitsha North,South East,Anambra,Onitsha North,,,477,0,14,88,44,34.0714,5.4205,10.8409,88,71,9,44,0,18,52.8
+2024/2025,Female,ALL,Private,SSS,SSS1,SSS1,lga,Onitsha North,South East,Anambra,Onitsha North,,,154,154,4,35,9,38.5,4.4,17.1111,35,27,0,18,0,9,50.0
+2024/2025,Female,ALL,Private,SSS,SSS2,,lga,Onitsha North,South East,Anambra,Onitsha North,,,140,140,4,27,9,35.0,5.1852,15.5556,18,18,0,18,0,0,37.33
+2024/2025,Female,ALL,Private,SSS,SSS3,,lga,Onitsha North,South East,Anambra,Onitsha North,,,132,132,4,27,9,33.0,4.8889,14.6667,27,18,0,18,0,9,53.33
+2024/2025,Female,ALL,Private,Vocational,Tech/Voc,,lga,Onitsha North,South East,Anambra,Onitsha North,,,13,0,0,9,9,0.0,1.4444,1.4444,9,9,0,9,0,0,56.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal,IQS/IQTE,,lga,Onitsha North,South East,Anambra,Onitsha North,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,ALL,Public,JSS,JSS1,JSS1,lga,Onitsha North,South East,Anambra,Onitsha North,,,245,0,5,35,18,49.0,7.0,13.6111,27,27,0,18,0,9,43.0
+2024/2025,Female,ALL,Public,JSS,JSS2,,lga,Onitsha North,South East,Anambra,Onitsha North,,,231,0,5,35,18,46.2,6.6,12.8333,27,27,0,27,0,9,47.0
+2024/2025,Female,ALL,Public,JSS,JSS3,,lga,Onitsha North,South East,Anambra,Onitsha North,,,224,0,5,35,18,44.8,6.4,12.4444,35,27,0,27,0,9,54.0
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Onitsha North,South East,Anambra,Onitsha North,,,695,0,15,150,44,46.3333,4.6333,15.7955,115,97,9,115,0,18,46.96
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 2,,lga,Onitsha North,South East,Anambra,Onitsha North,,,667,0,14,133,35,47.6429,5.015,19.0571,97,106,9,97,0,18,48.53
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 3,,lga,Onitsha North,South East,Anambra,Onitsha North,,,648,0,14,133,35,46.2857,4.8722,18.5143,97,97,9,88,0,27,48.0
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 4,,lga,Onitsha North,South East,Anambra,Onitsha North,,,628,0,14,115,35,44.8571,5.4609,17.9429,80,97,9,88,0,18,48.92
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 5,,lga,Onitsha North,South East,Anambra,Onitsha North,,,633,0,14,106,35,45.2143,5.9717,18.0857,80,71,9,71,0,18,47.0
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 6,,lga,Onitsha North,South East,Anambra,Onitsha North,,,632,0,14,106,35,45.1429,5.9623,18.0571,71,62,9,71,0,18,43.67
+2024/2025,Female,ALL,Public,SSS,SSS1,SSS1,lga,Onitsha North,South East,Anambra,Onitsha North,,,203,203,4,35,9,50.75,5.8,22.5556,27,27,0,27,0,9,47.0
+2024/2025,Female,ALL,Public,SSS,SSS2,,lga,Onitsha North,South East,Anambra,Onitsha North,,,187,187,4,44,9,46.75,4.25,20.7778,35,35,0,27,0,9,45.6
+2024/2025,Female,ALL,Public,SSS,SSS3,,lga,Onitsha North,South East,Anambra,Onitsha North,,,174,174,4,27,9,43.5,6.4444,19.3333,18,18,0,18,0,0,37.33
+2024/2025,Female,ALL,Public,Vocational,Tech/Voc,,lga,Onitsha North,South East,Anambra,Onitsha North,,,17,0,0,9,9,0.0,1.8889,1.8889,9,9,0,9,0,0,56.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal,IQS/IQTE,,lga,Onitsha North,South East,Anambra,Onitsha North,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,ALL,Private,JSS,JSS1,JSS1,lga,Onitsha North,South East,Anambra,Onitsha North,,,181,0,5,27,9,36.2,6.7037,20.1111,27,18,0,18,0,0,46.67
+2024/2025,Male,ALL,Private,JSS,JSS2,,lga,Onitsha North,South East,Anambra,Onitsha North,,,170,0,5,35,9,34.0,4.8571,18.8889,27,18,0,27,0,9,44.0
+2024/2025,Male,ALL,Private,JSS,JSS3,,lga,Onitsha North,South East,Anambra,Onitsha North,,,165,0,5,27,9,33.0,6.1111,18.3333,27,18,0,18,0,9,53.33
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Onitsha North,South East,Anambra,Onitsha North,,,537,0,15,88,53,35.8,6.1023,10.1321,62,62,9,53,0,18,44.27
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 2,,lga,Onitsha North,South East,Anambra,Onitsha North,,,515,0,15,97,53,34.3333,5.3093,9.717,80,62,9,53,0,9,43.76
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 3,,lga,Onitsha North,South East,Anambra,Onitsha North,,,500,0,14,88,44,35.7143,5.6818,11.3636,80,71,9,71,0,18,54.8
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 4,,lga,Onitsha North,South East,Anambra,Onitsha North,,,486,0,14,106,44,34.7143,4.5849,11.0455,71,88,9,80,0,18,47.2
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 5,,lga,Onitsha North,South East,Anambra,Onitsha North,,,488,0,14,80,44,34.8571,6.1,11.0909,71,62,9,44,0,18,50.76
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 6,,lga,Onitsha North,South East,Anambra,Onitsha North,,,488,0,14,88,44,34.8571,5.5455,11.0909,88,71,9,44,0,18,52.8
+2024/2025,Male,ALL,Private,SSS,SSS1,SSS1,lga,Onitsha North,South East,Anambra,Onitsha North,,,163,163,5,35,9,32.6,4.6571,18.1111,35,27,0,18,0,9,50.0
+2024/2025,Male,ALL,Private,SSS,SSS2,,lga,Onitsha North,South East,Anambra,Onitsha North,,,150,150,4,27,9,37.5,5.5556,16.6667,18,18,0,18,0,0,37.33
+2024/2025,Male,ALL,Private,SSS,SSS3,,lga,Onitsha North,South East,Anambra,Onitsha North,,,142,142,4,27,9,35.5,5.2593,15.7778,27,18,0,18,0,9,53.33
+2024/2025,Male,ALL,Private,Vocational,Tech/Voc,,lga,Onitsha North,South East,Anambra,Onitsha North,,,23,0,1,9,9,23.0,2.5556,2.5556,9,9,0,9,0,0,56.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal,IQS/IQTE,,lga,Onitsha North,South East,Anambra,Onitsha North,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,ALL,Public,JSS,JSS1,JSS1,lga,Onitsha North,South East,Anambra,Onitsha North,,,239,0,5,35,18,47.8,6.8286,13.2778,27,27,0,18,0,9,43.0
+2024/2025,Male,ALL,Public,JSS,JSS2,,lga,Onitsha North,South East,Anambra,Onitsha North,,,226,0,5,35,18,45.2,6.4571,12.5556,27,27,0,27,0,9,47.0
+2024/2025,Male,ALL,Public,JSS,JSS3,,lga,Onitsha North,South East,Anambra,Onitsha North,,,218,0,5,35,18,43.6,6.2286,12.1111,35,27,0,27,0,9,54.0
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Onitsha North,South East,Anambra,Onitsha North,,,710,0,15,150,44,47.3333,4.7333,16.1364,115,97,9,115,0,18,46.96
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 2,,lga,Onitsha North,South East,Anambra,Onitsha North,,,682,0,15,133,35,45.4667,5.1278,19.4857,97,106,9,97,0,18,48.53
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 3,,lga,Onitsha North,South East,Anambra,Onitsha North,,,662,0,14,141,35,47.2857,4.695,18.9143,106,97,9,88,0,27,47.0
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 4,,lga,Onitsha North,South East,Anambra,Onitsha North,,,643,0,14,115,35,45.9286,5.5913,18.3714,80,97,9,88,0,18,48.92
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 5,,lga,Onitsha North,South East,Anambra,Onitsha North,,,647,0,14,106,35,46.2143,6.1038,18.4857,80,71,9,71,0,18,47.0
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 6,,lga,Onitsha North,South East,Anambra,Onitsha North,,,647,0,14,106,35,46.2143,6.1038,18.4857,71,62,9,71,0,18,43.67
+2024/2025,Male,ALL,Public,SSS,SSS1,SSS1,lga,Onitsha North,South East,Anambra,Onitsha North,,,217,217,5,44,9,43.4,4.9318,24.1111,35,27,0,35,0,9,46.4
+2024/2025,Male,ALL,Public,SSS,SSS2,,lga,Onitsha North,South East,Anambra,Onitsha North,,,199,199,4,44,9,49.75,4.5227,22.1111,35,35,0,27,0,9,45.6
+2024/2025,Male,ALL,Public,SSS,SSS3,,lga,Onitsha North,South East,Anambra,Onitsha North,,,187,187,4,27,9,46.75,6.9259,20.7778,18,18,0,18,0,0,37.33
+2024/2025,Male,ALL,Public,Vocational,Tech/Voc,,lga,Onitsha North,South East,Anambra,Onitsha North,,,30,0,1,9,9,30.0,3.3333,3.3333,9,9,0,9,0,0,56.0
+2024/2025,Female,Disabled,Private,Adult & Non-Formal,IQS/IQTE,,lga,Onitsha North,South East,Anambra,Onitsha North,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,Disabled,Private,JSS,JSS1,JSS1,lga,Onitsha North,South East,Anambra,Onitsha North,,,12,0,0,9,9,0.0,1.3333,1.3333,9,9,0,9,0,0,56.0
+2024/2025,Female,Disabled,Private,JSS,JSS2,,lga,Onitsha North,South East,Anambra,Onitsha North,,,11,0,0,9,9,0.0,1.2222,1.2222,9,9,0,9,0,0,56.0
+2024/2025,Female,Disabled,Private,JSS,JSS3,,lga,Onitsha North,South East,Anambra,Onitsha North,,,11,0,0,9,9,0.0,1.2222,1.2222,9,9,0,9,0,0,56.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Onitsha North,South East,Anambra,Onitsha North,,,34,0,1,9,9,34.0,3.7778,3.7778,9,9,0,9,0,0,56.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 2,,lga,Onitsha North,South East,Anambra,Onitsha North,,,33,0,1,9,9,33.0,3.6667,3.6667,9,9,0,9,0,0,56.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 3,,lga,Onitsha North,South East,Anambra,Onitsha North,,,32,0,1,9,9,32.0,3.5556,3.5556,9,9,0,9,0,0,56.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 4,,lga,Onitsha North,South East,Anambra,Onitsha North,,,30,0,1,9,9,30.0,3.3333,3.3333,9,9,0,9,0,0,56.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 5,,lga,Onitsha North,South East,Anambra,Onitsha North,,,32,0,1,9,9,32.0,3.5556,3.5556,9,9,0,9,0,0,56.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 6,,lga,Onitsha North,South East,Anambra,Onitsha North,,,32,0,1,9,9,32.0,3.5556,3.5556,9,9,0,9,0,0,56.0
+2024/2025,Female,Disabled,Private,SSS,SSS1,SSS1,lga,Onitsha North,South East,Anambra,Onitsha North,,,10,10,0,9,9,0.0,1.1111,1.1111,9,9,0,9,0,0,56.0
+2024/2025,Female,Disabled,Private,SSS,SSS2,,lga,Onitsha North,South East,Anambra,Onitsha North,,,9,9,0,9,9,0.0,1.0,1.0,9,9,0,9,0,0,56.0
+2024/2025,Female,Disabled,Private,SSS,SSS3,,lga,Onitsha North,South East,Anambra,Onitsha North,,,9,9,0,9,9,0.0,1.0,1.0,9,9,0,9,0,0,56.0
+2024/2025,Female,Disabled,Private,Vocational,Tech/Voc,,lga,Onitsha North,South East,Anambra,Onitsha North,,,1,0,0,9,9,0.0,0.1111,0.1111,9,9,0,9,0,0,56.0
+2024/2025,Female,Disabled,Public,Adult & Non-Formal,IQS/IQTE,,lga,Onitsha North,South East,Anambra,Onitsha North,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,Disabled,Public,JSS,JSS1,JSS1,lga,Onitsha North,South East,Anambra,Onitsha North,,,16,0,0,9,9,0.0,1.7778,1.7778,9,9,0,9,0,0,56.0
+2024/2025,Female,Disabled,Public,JSS,JSS2,,lga,Onitsha North,South East,Anambra,Onitsha North,,,15,0,0,9,9,0.0,1.6667,1.6667,9,9,0,9,0,0,56.0
+2024/2025,Female,Disabled,Public,JSS,JSS3,,lga,Onitsha North,South East,Anambra,Onitsha North,,,15,0,0,9,9,0.0,1.6667,1.6667,9,9,0,9,0,0,56.0
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Onitsha North,South East,Anambra,Onitsha North,,,45,0,1,9,9,45.0,5.0,5.0,9,9,0,9,0,0,56.0
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 2,,lga,Onitsha North,South East,Anambra,Onitsha North,,,44,0,1,9,9,44.0,4.8889,4.8889,9,9,0,9,0,0,56.0
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 3,,lga,Onitsha North,South East,Anambra,Onitsha North,,,41,0,1,9,9,41.0,4.5556,4.5556,9,9,0,9,0,0,56.0
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 4,,lga,Onitsha North,South East,Anambra,Onitsha North,,,40,0,1,9,9,40.0,4.4444,4.4444,9,9,0,9,0,0,56.0
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 5,,lga,Onitsha North,South East,Anambra,Onitsha North,,,41,0,1,9,9,41.0,4.5556,4.5556,9,9,0,9,0,0,56.0
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 6,,lga,Onitsha North,South East,Anambra,Onitsha North,,,41,0,1,9,9,41.0,4.5556,4.5556,9,9,0,9,0,0,56.0
+2024/2025,Female,Disabled,Public,SSS,SSS1,SSS1,lga,Onitsha North,South East,Anambra,Onitsha North,,,13,13,0,9,9,0.0,1.4444,1.4444,9,9,0,9,0,0,56.0
+2024/2025,Female,Disabled,Public,SSS,SSS2,,lga,Onitsha North,South East,Anambra,Onitsha North,,,12,12,0,9,9,0.0,1.3333,1.3333,9,9,0,9,0,0,56.0
+2024/2025,Female,Disabled,Public,SSS,SSS3,,lga,Onitsha North,South East,Anambra,Onitsha North,,,11,11,0,9,9,0.0,1.2222,1.2222,9,9,0,9,0,0,56.0
+2024/2025,Female,Disabled,Public,Vocational,Tech/Voc,,lga,Onitsha North,South East,Anambra,Onitsha North,,,1,0,0,9,9,0.0,0.1111,0.1111,9,9,0,9,0,0,56.0
+2024/2025,Male,Disabled,Private,Adult & Non-Formal,IQS/IQTE,,lga,Onitsha North,South East,Anambra,Onitsha North,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,Disabled,Private,JSS,JSS1,JSS1,lga,Onitsha North,South East,Anambra,Onitsha North,,,12,0,0,9,9,0.0,1.3333,1.3333,9,9,0,9,0,0,56.0
+2024/2025,Male,Disabled,Private,JSS,JSS2,,lga,Onitsha North,South East,Anambra,Onitsha North,,,11,0,0,9,9,0.0,1.2222,1.2222,9,9,0,9,0,0,56.0
+2024/2025,Male,Disabled,Private,JSS,JSS3,,lga,Onitsha North,South East,Anambra,Onitsha North,,,11,0,0,9,9,0.0,1.2222,1.2222,9,9,0,9,0,0,56.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Onitsha North,South East,Anambra,Onitsha North,,,34,0,1,9,9,34.0,3.7778,3.7778,9,9,0,9,0,0,56.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 2,,lga,Onitsha North,South East,Anambra,Onitsha North,,,33,0,1,9,9,33.0,3.6667,3.6667,9,9,0,9,0,0,56.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 3,,lga,Onitsha North,South East,Anambra,Onitsha North,,,33,0,1,9,9,33.0,3.6667,3.6667,9,9,0,9,0,0,56.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 4,,lga,Onitsha North,South East,Anambra,Onitsha North,,,32,0,1,9,9,32.0,3.5556,3.5556,9,9,0,9,0,0,56.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 5,,lga,Onitsha North,South East,Anambra,Onitsha North,,,32,0,1,9,9,32.0,3.5556,3.5556,9,9,0,9,0,0,56.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 6,,lga,Onitsha North,South East,Anambra,Onitsha North,,,32,0,1,9,9,32.0,3.5556,3.5556,9,9,0,9,0,0,56.0
+2024/2025,Male,Disabled,Private,SSS,SSS1,SSS1,lga,Onitsha North,South East,Anambra,Onitsha North,,,11,11,0,9,9,0.0,1.2222,1.2222,9,9,0,9,0,0,56.0
+2024/2025,Male,Disabled,Private,SSS,SSS2,,lga,Onitsha North,South East,Anambra,Onitsha North,,,10,10,0,9,9,0.0,1.1111,1.1111,9,9,0,9,0,0,56.0
+2024/2025,Male,Disabled,Private,SSS,SSS3,,lga,Onitsha North,South East,Anambra,Onitsha North,,,10,10,0,9,9,0.0,1.1111,1.1111,9,9,0,9,0,0,56.0
+2024/2025,Male,Disabled,Private,Vocational,Tech/Voc,,lga,Onitsha North,South East,Anambra,Onitsha North,,,1,0,0,9,9,0.0,0.1111,0.1111,9,9,0,9,0,0,56.0
+2024/2025,Male,Disabled,Public,Adult & Non-Formal,IQS/IQTE,,lga,Onitsha North,South East,Anambra,Onitsha North,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,Disabled,Public,JSS,JSS1,JSS1,lga,Onitsha North,South East,Anambra,Onitsha North,,,16,0,0,9,9,0.0,1.7778,1.7778,9,9,0,9,0,0,56.0
+2024/2025,Male,Disabled,Public,JSS,JSS2,,lga,Onitsha North,South East,Anambra,Onitsha North,,,15,0,0,9,9,0.0,1.6667,1.6667,9,9,0,9,0,0,56.0
+2024/2025,Male,Disabled,Public,JSS,JSS3,,lga,Onitsha North,South East,Anambra,Onitsha North,,,15,0,0,9,9,0.0,1.6667,1.6667,9,9,0,9,0,0,56.0
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Onitsha North,South East,Anambra,Onitsha North,,,46,0,1,9,9,46.0,5.1111,5.1111,9,9,0,9,0,0,56.0
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 2,,lga,Onitsha North,South East,Anambra,Onitsha North,,,45,0,1,9,9,45.0,5.0,5.0,9,9,0,9,0,0,56.0
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 3,,lga,Onitsha North,South East,Anambra,Onitsha North,,,43,0,1,9,9,43.0,4.7778,4.7778,9,9,0,9,0,0,56.0
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 4,,lga,Onitsha North,South East,Anambra,Onitsha North,,,41,0,1,9,9,41.0,4.5556,4.5556,9,9,0,9,0,0,56.0
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 5,,lga,Onitsha North,South East,Anambra,Onitsha North,,,43,0,1,9,9,43.0,4.7778,4.7778,9,9,0,9,0,0,56.0
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 6,,lga,Onitsha North,South East,Anambra,Onitsha North,,,43,0,1,9,9,43.0,4.7778,4.7778,9,9,0,9,0,0,56.0
+2024/2025,Male,Disabled,Public,SSS,SSS1,SSS1,lga,Onitsha North,South East,Anambra,Onitsha North,,,15,15,0,9,9,0.0,1.6667,1.6667,9,9,0,9,0,0,56.0
+2024/2025,Male,Disabled,Public,SSS,SSS2,,lga,Onitsha North,South East,Anambra,Onitsha North,,,13,13,0,9,9,0.0,1.4444,1.4444,9,9,0,9,0,0,56.0
+2024/2025,Male,Disabled,Public,SSS,SSS3,,lga,Onitsha North,South East,Anambra,Onitsha North,,,12,12,0,9,9,0.0,1.3333,1.3333,9,9,0,9,0,0,56.0
+2024/2025,Male,Disabled,Public,Vocational,Tech/Voc,,lga,Onitsha North,South East,Anambra,Onitsha North,,,2,0,0,9,9,0.0,0.2222,0.2222,9,9,0,9,0,0,56.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal,IQS/IQTE,,lga,Onitsha South,South East,Anambra,Onitsha South,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,ALL,Private,JSS,JSS1,JSS1,lga,Onitsha South,South East,Anambra,Onitsha South,,,222,0,6,44,9,37.0,5.0455,24.6667,35,35,0,27,0,9,45.6
+2024/2025,Female,ALL,Private,JSS,JSS2,,lga,Onitsha South,South East,Anambra,Onitsha South,,,210,0,6,35,9,35.0,6.0,23.3333,35,27,0,27,0,9,54.0
+2024/2025,Female,ALL,Private,JSS,JSS3,,lga,Onitsha South,South East,Anambra,Onitsha South,,,203,0,6,27,9,33.8333,7.5185,22.5556,27,18,0,18,0,0,46.67
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Onitsha South,South East,Anambra,Onitsha South,,,629,0,18,141,53,34.9444,4.461,11.8679,133,106,9,88,0,18,50.42
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 2,,lga,Onitsha South,South East,Anambra,Onitsha South,,,605,0,17,150,53,35.5882,4.0333,11.4151,106,115,9,80,0,18,42.43
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 3,,lga,Onitsha South,South East,Anambra,Onitsha South,,,588,0,17,106,44,34.5882,5.5472,13.3636,97,62,9,80,0,18,51.2
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 4,,lga,Onitsha South,South East,Anambra,Onitsha South,,,570,0,16,141,44,35.625,4.0426,12.9545,124,88,9,80,0,27,47.95
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 5,,lga,Onitsha South,South East,Anambra,Onitsha South,,,573,0,16,106,44,35.8125,5.4057,13.0227,88,80,9,53,0,18,46.87
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 6,,lga,Onitsha South,South East,Anambra,Onitsha South,,,573,0,16,141,44,35.8125,4.0638,13.0227,124,80,9,80,0,27,47.2
+2024/2025,Female,ALL,Private,SSS,SSS1,SSS1,lga,Onitsha South,South East,Anambra,Onitsha South,,,184,184,5,35,9,36.8,5.2571,20.4444,27,27,0,18,0,9,43.0
+2024/2025,Female,ALL,Private,SSS,SSS2,,lga,Onitsha South,South East,Anambra,Onitsha South,,,168,168,5,27,9,33.6,6.2222,18.6667,27,18,0,18,0,0,46.67
+2024/2025,Female,ALL,Private,SSS,SSS3,,lga,Onitsha South,South East,Anambra,Onitsha South,,,159,159,5,27,9,31.8,5.8889,17.6667,27,18,0,18,0,9,53.33
+2024/2025,Female,ALL,Private,Vocational,Tech/Voc,,lga,Onitsha South,South East,Anambra,Onitsha South,,,16,0,0,9,9,0.0,1.7778,1.7778,9,9,0,9,0,0,56.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal,IQS/IQTE,,lga,Onitsha South,South East,Anambra,Onitsha South,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,ALL,Public,JSS,JSS1,JSS1,lga,Onitsha South,South East,Anambra,Onitsha South,,,294,0,6,53,27,49.0,5.5472,10.8889,53,27,0,44,0,9,50.67
+2024/2025,Female,ALL,Public,JSS,JSS2,,lga,Onitsha South,South East,Anambra,Onitsha South,,,277,0,6,53,27,46.1667,5.2264,10.2593,35,27,9,44,0,9,46.67
+2024/2025,Female,ALL,Public,JSS,JSS3,,lga,Onitsha South,South East,Anambra,Onitsha South,,,268,0,6,35,27,44.6667,7.6571,9.9259,35,18,9,27,0,9,56.33
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Onitsha South,South East,Anambra,Onitsha South,,,834,0,18,168,44,46.3333,4.9643,18.9545,133,133,9,115,0,27,48.88
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 2,,lga,Onitsha South,South East,Anambra,Onitsha South,,,802,0,17,168,44,47.1765,4.7738,18.2273,141,88,9,115,0,27,47.2
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 3,,lga,Onitsha South,South East,Anambra,Onitsha South,,,778,0,17,150,35,45.7647,5.1867,22.2286,141,97,9,124,0,27,54.82
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 4,,lga,Onitsha South,South East,Anambra,Onitsha South,,,755,0,16,141,35,47.1875,5.3546,21.5714,115,80,9,106,0,18,48.0
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 5,,lga,Onitsha South,South East,Anambra,Onitsha South,,,760,0,16,159,35,47.5,4.7799,21.7143,106,124,9,106,0,18,44.89
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 6,,lga,Onitsha South,South East,Anambra,Onitsha South,,,760,0,16,115,35,47.5,6.6087,21.7143,97,88,9,88,0,18,52.31
+2024/2025,Female,ALL,Public,SSS,SSS1,SSS1,lga,Onitsha South,South East,Anambra,Onitsha South,,,244,244,5,27,35,48.8,9.037,6.9714,18,18,9,18,0,9,48.0
+2024/2025,Female,ALL,Public,SSS,SSS2,,lga,Onitsha South,South East,Anambra,Onitsha South,,,223,223,5,35,35,44.6,6.3714,6.3714,35,18,9,18,0,9,51.0
+2024/2025,Female,ALL,Public,SSS,SSS3,,lga,Onitsha South,South East,Anambra,Onitsha South,,,210,210,5,35,27,42.0,6.0,7.7778,27,27,9,27,0,9,52.33
+2024/2025,Female,ALL,Public,Vocational,Tech/Voc,,lga,Onitsha South,South East,Anambra,Onitsha South,,,21,0,0,9,9,0.0,2.3333,2.3333,9,9,0,9,0,0,56.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal,IQS/IQTE,,lga,Onitsha South,South East,Anambra,Onitsha South,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,ALL,Private,JSS,JSS1,JSS1,lga,Onitsha South,South East,Anambra,Onitsha South,,,216,0,6,44,9,36.0,4.9091,24.0,35,35,0,27,0,9,45.6
+2024/2025,Male,ALL,Private,JSS,JSS2,,lga,Onitsha South,South East,Anambra,Onitsha South,,,204,0,6,35,9,34.0,5.8286,22.6667,35,27,0,27,0,9,54.0
+2024/2025,Male,ALL,Private,JSS,JSS3,,lga,Onitsha South,South East,Anambra,Onitsha South,,,198,0,6,27,9,33.0,7.3333,22.0,27,18,0,18,0,0,46.67
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Onitsha South,South East,Anambra,Onitsha South,,,643,0,18,150,53,35.7222,4.2867,12.1321,141,115,9,88,0,18,49.96
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 2,,lga,Onitsha South,South East,Anambra,Onitsha South,,,617,0,18,150,53,34.2778,4.1133,11.6415,106,115,9,80,0,18,42.43
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 3,,lga,Onitsha South,South East,Anambra,Onitsha South,,,599,0,17,115,53,35.2353,5.2087,11.3019,106,71,9,88,0,18,51.28
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 4,,lga,Onitsha South,South East,Anambra,Onitsha South,,,582,0,17,141,44,34.2353,4.1277,13.2273,124,88,9,80,0,27,47.95
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 5,,lga,Onitsha South,South East,Anambra,Onitsha South,,,586,0,17,106,44,34.4706,5.5283,13.3182,88,80,9,53,0,18,46.87
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 6,,lga,Onitsha South,South East,Anambra,Onitsha South,,,586,0,17,141,44,34.4706,4.156,13.3182,124,80,9,80,0,27,47.2
+2024/2025,Male,ALL,Private,SSS,SSS1,SSS1,lga,Onitsha South,South East,Anambra,Onitsha South,,,196,196,6,35,9,32.6667,5.6,21.7778,27,27,0,18,0,9,43.0
+2024/2025,Male,ALL,Private,SSS,SSS2,,lga,Onitsha South,South East,Anambra,Onitsha South,,,181,181,5,35,9,36.2,5.1714,20.1111,27,18,0,27,0,9,44.0
+2024/2025,Male,ALL,Private,SSS,SSS3,,lga,Onitsha South,South East,Anambra,Onitsha South,,,170,170,5,35,9,34.0,4.8571,18.8889,27,27,0,18,0,9,43.0
+2024/2025,Male,ALL,Private,Vocational,Tech/Voc,,lga,Onitsha South,South East,Anambra,Onitsha South,,,28,0,1,9,9,28.0,3.1111,3.1111,9,9,0,9,0,0,56.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal,IQS/IQTE,,lga,Onitsha South,South East,Anambra,Onitsha South,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,ALL,Public,JSS,JSS1,JSS1,lga,Onitsha South,South East,Anambra,Onitsha South,,,287,0,6,44,27,47.8333,6.5227,10.6296,44,27,0,35,0,9,52.0
+2024/2025,Male,ALL,Public,JSS,JSS2,,lga,Onitsha South,South East,Anambra,Onitsha South,,,270,0,6,53,27,45.0,5.0943,10.0,35,27,9,44,0,9,46.67
+2024/2025,Male,ALL,Public,JSS,JSS3,,lga,Onitsha South,South East,Anambra,Onitsha South,,,262,0,6,35,27,43.6667,7.4857,9.7037,35,18,9,27,0,9,56.33
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Onitsha South,South East,Anambra,Onitsha South,,,853,0,18,168,44,47.3889,5.0774,19.3864,133,133,9,115,0,27,48.88
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 2,,lga,Onitsha South,South East,Anambra,Onitsha South,,,820,0,18,168,44,45.5556,4.881,18.6364,141,88,9,115,0,27,47.2
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 3,,lga,Onitsha South,South East,Anambra,Onitsha South,,,795,0,17,150,44,46.7647,5.3,18.0682,141,97,9,124,0,27,54.02
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 4,,lga,Onitsha South,South East,Anambra,Onitsha South,,,772,0,17,141,35,45.4118,5.4752,22.0571,115,80,9,106,0,18,48.0
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 5,,lga,Onitsha South,South East,Anambra,Onitsha South,,,776,0,17,159,35,45.6471,4.8805,22.1714,106,124,9,106,0,18,44.89
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 6,,lga,Onitsha South,South East,Anambra,Onitsha South,,,776,0,17,115,35,45.6471,6.7478,22.1714,97,88,9,88,0,18,52.31
+2024/2025,Male,ALL,Public,SSS,SSS1,SSS1,lga,Onitsha South,South East,Anambra,Onitsha South,,,261,261,6,35,35,43.5,7.4571,7.4571,27,18,9,18,0,9,44.0
+2024/2025,Male,ALL,Public,SSS,SSS2,,lga,Onitsha South,South East,Anambra,Onitsha South,,,239,239,5,35,35,47.8,6.8286,6.8286,35,18,9,18,0,9,51.0
+2024/2025,Male,ALL,Public,SSS,SSS3,,lga,Onitsha South,South East,Anambra,Onitsha South,,,224,224,5,44,35,44.8,5.0909,6.4,35,35,9,27,0,9,49.6
+2024/2025,Male,ALL,Public,Vocational,Tech/Voc,,lga,Onitsha South,South East,Anambra,Onitsha South,,,37,0,1,9,9,37.0,4.1111,4.1111,9,9,0,9,0,0,56.0
+2024/2025,Female,Disabled,Private,Adult & Non-Formal,IQS/IQTE,,lga,Onitsha South,South East,Anambra,Onitsha South,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,Disabled,Private,JSS,JSS1,JSS1,lga,Onitsha South,South East,Anambra,Onitsha South,,,15,0,0,9,9,0.0,1.6667,1.6667,9,9,0,9,0,0,56.0
+2024/2025,Female,Disabled,Private,JSS,JSS2,,lga,Onitsha South,South East,Anambra,Onitsha South,,,13,0,0,9,9,0.0,1.4444,1.4444,9,9,0,9,0,0,56.0
+2024/2025,Female,Disabled,Private,JSS,JSS3,,lga,Onitsha South,South East,Anambra,Onitsha South,,,13,0,0,9,9,0.0,1.4444,1.4444,9,9,0,9,0,0,56.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Onitsha South,South East,Anambra,Onitsha South,,,41,0,1,9,9,41.0,4.5556,4.5556,9,9,0,9,0,0,56.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 2,,lga,Onitsha South,South East,Anambra,Onitsha South,,,39,0,1,9,9,39.0,4.3333,4.3333,9,9,0,9,0,0,56.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 3,,lga,Onitsha South,South East,Anambra,Onitsha South,,,38,0,1,9,9,38.0,4.2222,4.2222,9,9,0,9,0,0,56.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 4,,lga,Onitsha South,South East,Anambra,Onitsha South,,,37,0,1,9,9,37.0,4.1111,4.1111,9,9,0,9,0,0,56.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 5,,lga,Onitsha South,South East,Anambra,Onitsha South,,,38,0,1,9,9,38.0,4.2222,4.2222,9,9,0,9,0,0,56.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 6,,lga,Onitsha South,South East,Anambra,Onitsha South,,,38,0,1,9,9,38.0,4.2222,4.2222,9,9,0,9,0,0,56.0
+2024/2025,Female,Disabled,Private,SSS,SSS1,SSS1,lga,Onitsha South,South East,Anambra,Onitsha South,,,12,12,0,9,9,0.0,1.3333,1.3333,9,9,0,9,0,0,56.0
+2024/2025,Female,Disabled,Private,SSS,SSS2,,lga,Onitsha South,South East,Anambra,Onitsha South,,,11,11,0,9,9,0.0,1.2222,1.2222,9,9,0,9,0,0,56.0
+2024/2025,Female,Disabled,Private,SSS,SSS3,,lga,Onitsha South,South East,Anambra,Onitsha South,,,10,10,0,9,9,0.0,1.1111,1.1111,9,9,0,9,0,0,56.0
+2024/2025,Female,Disabled,Private,Vocational,Tech/Voc,,lga,Onitsha South,South East,Anambra,Onitsha South,,,1,0,0,9,9,0.0,0.1111,0.1111,9,9,0,9,0,0,56.0
+2024/2025,Female,Disabled,Public,Adult & Non-Formal,IQS/IQTE,,lga,Onitsha South,South East,Anambra,Onitsha South,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,Disabled,Public,JSS,JSS1,JSS1,lga,Onitsha South,South East,Anambra,Onitsha South,,,20,0,0,9,9,0.0,2.2222,2.2222,9,9,0,9,0,0,56.0
+2024/2025,Female,Disabled,Public,JSS,JSS2,,lga,Onitsha South,South East,Anambra,Onitsha South,,,18,0,0,9,9,0.0,2.0,2.0,9,9,0,9,0,0,56.0
+2024/2025,Female,Disabled,Public,JSS,JSS3,,lga,Onitsha South,South East,Anambra,Onitsha South,,,17,0,0,9,9,0.0,1.8889,1.8889,9,9,0,9,0,0,56.0
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Onitsha South,South East,Anambra,Onitsha South,,,54,0,1,9,9,54.0,6.0,6.0,9,9,0,9,0,0,56.0
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 2,,lga,Onitsha South,South East,Anambra,Onitsha South,,,52,0,1,9,9,52.0,5.7778,5.7778,9,9,0,9,0,0,56.0
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 3,,lga,Onitsha South,South East,Anambra,Onitsha South,,,50,0,1,9,9,50.0,5.5556,5.5556,9,9,0,9,0,0,56.0
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 4,,lga,Onitsha South,South East,Anambra,Onitsha South,,,49,0,1,9,9,49.0,5.4444,5.4444,9,9,0,9,0,0,56.0
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 5,,lga,Onitsha South,South East,Anambra,Onitsha South,,,50,0,1,9,9,50.0,5.5556,5.5556,9,9,0,9,0,0,56.0
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 6,,lga,Onitsha South,South East,Anambra,Onitsha South,,,49,0,1,9,9,49.0,5.4444,5.4444,9,9,0,9,0,0,56.0
+2024/2025,Female,Disabled,Public,SSS,SSS1,SSS1,lga,Onitsha South,South East,Anambra,Onitsha South,,,16,16,0,9,9,0.0,1.7778,1.7778,9,9,0,9,0,0,56.0
+2024/2025,Female,Disabled,Public,SSS,SSS2,,lga,Onitsha South,South East,Anambra,Onitsha South,,,15,15,0,9,9,0.0,1.6667,1.6667,9,9,0,9,0,0,56.0
+2024/2025,Female,Disabled,Public,SSS,SSS3,,lga,Onitsha South,South East,Anambra,Onitsha South,,,13,13,0,9,9,0.0,1.4444,1.4444,9,9,0,9,0,0,56.0
+2024/2025,Female,Disabled,Public,Vocational,Tech/Voc,,lga,Onitsha South,South East,Anambra,Onitsha South,,,1,0,0,9,9,0.0,0.1111,0.1111,9,9,0,9,0,0,56.0
+2024/2025,Male,Disabled,Private,Adult & Non-Formal,IQS/IQTE,,lga,Onitsha South,South East,Anambra,Onitsha South,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,Disabled,Private,JSS,JSS1,JSS1,lga,Onitsha South,South East,Anambra,Onitsha South,,,15,0,0,9,9,0.0,1.6667,1.6667,9,9,0,9,0,0,56.0
+2024/2025,Male,Disabled,Private,JSS,JSS2,,lga,Onitsha South,South East,Anambra,Onitsha South,,,13,0,0,9,9,0.0,1.4444,1.4444,9,9,0,9,0,0,56.0
+2024/2025,Male,Disabled,Private,JSS,JSS3,,lga,Onitsha South,South East,Anambra,Onitsha South,,,13,0,0,9,9,0.0,1.4444,1.4444,9,9,0,9,0,0,56.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Onitsha South,South East,Anambra,Onitsha South,,,41,0,1,9,9,41.0,4.5556,4.5556,9,9,0,9,0,0,56.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 2,,lga,Onitsha South,South East,Anambra,Onitsha South,,,40,0,1,9,9,40.0,4.4444,4.4444,9,9,0,9,0,0,56.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 3,,lga,Onitsha South,South East,Anambra,Onitsha South,,,39,0,1,9,9,39.0,4.3333,4.3333,9,9,0,9,0,0,56.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 4,,lga,Onitsha South,South East,Anambra,Onitsha South,,,38,0,1,9,9,38.0,4.2222,4.2222,9,9,0,9,0,0,56.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 5,,lga,Onitsha South,South East,Anambra,Onitsha South,,,38,0,1,9,9,38.0,4.2222,4.2222,9,9,0,9,0,0,56.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 6,,lga,Onitsha South,South East,Anambra,Onitsha South,,,38,0,1,9,9,38.0,4.2222,4.2222,9,9,0,9,0,0,56.0
+2024/2025,Male,Disabled,Private,SSS,SSS1,SSS1,lga,Onitsha South,South East,Anambra,Onitsha South,,,12,12,0,9,9,0.0,1.3333,1.3333,9,9,0,9,0,0,56.0
+2024/2025,Male,Disabled,Private,SSS,SSS2,,lga,Onitsha South,South East,Anambra,Onitsha South,,,12,12,0,9,9,0.0,1.3333,1.3333,9,9,0,9,0,0,56.0
+2024/2025,Male,Disabled,Private,SSS,SSS3,,lga,Onitsha South,South East,Anambra,Onitsha South,,,11,11,0,9,9,0.0,1.2222,1.2222,9,9,0,9,0,0,56.0
+2024/2025,Male,Disabled,Private,Vocational,Tech/Voc,,lga,Onitsha South,South East,Anambra,Onitsha South,,,1,0,0,9,9,0.0,0.1111,0.1111,9,9,0,9,0,0,56.0
+2024/2025,Male,Disabled,Public,Adult & Non-Formal,IQS/IQTE,,lga,Onitsha South,South East,Anambra,Onitsha South,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,Disabled,Public,JSS,JSS1,JSS1,lga,Onitsha South,South East,Anambra,Onitsha South,,,18,0,0,9,9,0.0,2.0,2.0,9,9,0,9,0,0,56.0
+2024/2025,Male,Disabled,Public,JSS,JSS2,,lga,Onitsha South,South East,Anambra,Onitsha South,,,17,0,0,9,9,0.0,1.8889,1.8889,9,9,0,9,0,0,56.0
+2024/2025,Male,Disabled,Public,JSS,JSS3,,lga,Onitsha South,South East,Anambra,Onitsha South,,,17,0,0,9,9,0.0,1.8889,1.8889,9,9,0,9,0,0,56.0
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Onitsha South,South East,Anambra,Onitsha South,,,56,0,1,9,9,56.0,6.2222,6.2222,9,9,0,9,0,0,56.0
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 2,,lga,Onitsha South,South East,Anambra,Onitsha South,,,54,0,1,9,9,54.0,6.0,6.0,9,9,0,9,0,0,56.0
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 3,,lga,Onitsha South,South East,Anambra,Onitsha South,,,52,0,1,9,9,52.0,5.7778,5.7778,9,9,0,9,0,0,56.0
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 4,,lga,Onitsha South,South East,Anambra,Onitsha South,,,50,0,1,9,9,50.0,5.5556,5.5556,9,9,0,9,0,0,56.0
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 5,,lga,Onitsha South,South East,Anambra,Onitsha South,,,50,0,1,9,9,50.0,5.5556,5.5556,9,9,0,9,0,0,56.0
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 6,,lga,Onitsha South,South East,Anambra,Onitsha South,,,50,0,1,9,9,50.0,5.5556,5.5556,9,9,0,9,0,0,56.0
+2024/2025,Male,Disabled,Public,SSS,SSS1,SSS1,lga,Onitsha South,South East,Anambra,Onitsha South,,,17,17,0,9,9,0.0,1.8889,1.8889,9,9,0,9,0,0,56.0
+2024/2025,Male,Disabled,Public,SSS,SSS2,,lga,Onitsha South,South East,Anambra,Onitsha South,,,16,16,0,9,9,0.0,1.7778,1.7778,9,9,0,9,0,0,56.0
+2024/2025,Male,Disabled,Public,SSS,SSS3,,lga,Onitsha South,South East,Anambra,Onitsha South,,,15,15,0,9,9,0.0,1.6667,1.6667,9,9,0,9,0,0,56.0
+2024/2025,Male,Disabled,Public,Vocational,Tech/Voc,,lga,Onitsha South,South East,Anambra,Onitsha South,,,2,0,0,9,9,0.0,0.2222,0.2222,9,9,0,9,0,0,56.0

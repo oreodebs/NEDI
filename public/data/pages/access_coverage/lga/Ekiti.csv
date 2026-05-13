@@ -1,0 +1,561 @@
+session,gender,disability,school_type,school_level,class_grade,key_entry_level,loc_level,loc_label,zone,state,lga,ward,school,student_count,is_o_level_student,school_count,classroom_count,computer_count,avg_students_per_school,learners_per_classroom,students_per_computer,usable_classroom_count,laboratory_count,computer_access_count,water_source_count,handwashing_facility_count,toilet_count,infrastructure_score
+2024/2025,Female,ALL,Private,Adult & Non-Formal,IQS/IQTE,,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,ALL,Private,JSS,JSS1,JSS1,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,493,0,6,34,23,82.1667,14.5,21.4348,17,11,6,14,0,20,40.33
+2024/2025,Female,ALL,Private,JSS,JSS2,,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,465,0,6,37,20,77.5,12.5676,23.25,17,17,6,17,0,14,38.11
+2024/2025,Female,ALL,Private,JSS,JSS3,,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,451,0,6,37,20,75.1667,12.1892,22.55,17,14,6,17,0,17,38.73
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,1400,0,17,133,28,82.3529,10.5263,50.0,48,54,6,51,3,68,34.69
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 2,,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,1345,0,17,127,28,79.1176,10.5906,48.0357,57,57,6,54,3,79,40.36
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 3,,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,1306,0,16,125,28,81.625,10.448,46.6429,62,54,6,45,3,59,37.93
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 4,,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,1267,0,16,130,25,79.1875,9.7462,50.68,45,57,6,42,3,59,33.03
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 5,,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,1274,0,16,127,25,79.625,10.0315,50.96,51,51,6,51,0,74,37.51
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 6,,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,1274,0,16,130,25,79.625,9.8,50.96,62,65,6,57,0,74,41.21
+2024/2025,Female,ALL,Private,SSS,SSS1,SSS1,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,409,409,5,34,20,81.8,12.0294,20.45,17,14,6,14,0,20,41.9
+2024/2025,Female,ALL,Private,SSS,SSS2,,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,374,374,5,34,17,74.8,11.0,22.0,11,17,3,14,0,20,36.33
+2024/2025,Female,ALL,Private,SSS,SSS3,,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,352,352,4,25,17,88.0,14.08,20.7059,8,8,6,11,0,14,36.89
+2024/2025,Female,ALL,Private,Vocational,Tech/Voc,,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,34,0,0,6,3,0.0,5.6667,11.3333,3,3,0,3,0,3,38.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal,IQS/IQTE,,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,ALL,Public,JSS,JSS1,JSS1,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,1048,0,10,68,17,104.8,15.4118,61.6471,31,31,6,31,0,28,39.33
+2024/2025,Female,ALL,Public,JSS,JSS2,,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,988,0,9,71,14,109.7778,13.9155,70.5714,37,28,3,25,0,37,38.72
+2024/2025,Female,ALL,Public,JSS,JSS3,,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,959,0,9,79,14,106.5556,12.1392,68.5,40,34,3,34,0,42,39.91
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,2974,0,28,195,51,106.2143,15.2513,58.3137,71,85,11,65,3,91,33.64
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 2,,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,2858,0,27,255,48,105.8519,11.2078,59.5417,125,108,8,102,3,116,37.18
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 3,,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,2774,0,26,201,48,106.6923,13.801,57.7917,74,79,8,93,3,102,35.5
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 4,,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,2690,0,25,252,45,107.6,10.6746,59.7778,91,113,8,102,3,105,33.34
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 5,,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,2707,0,25,229,45,108.28,11.821,60.1556,91,85,8,105,3,93,34.06
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 6,,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,2707,0,25,212,45,108.28,12.7689,60.1556,79,68,8,82,3,102,33.19
+2024/2025,Female,ALL,Public,SSS,SSS1,SSS1,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,868,868,8,65,20,108.5,13.3538,43.4,25,23,6,28,0,40,38.83
+2024/2025,Female,ALL,Public,SSS,SSS2,,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,795,795,7,51,17,113.5714,15.5882,46.7647,23,17,6,14,0,28,37.33
+2024/2025,Female,ALL,Public,SSS,SSS3,,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,747,747,7,48,17,106.7143,15.5625,43.9412,20,14,6,23,0,25,38.51
+2024/2025,Female,ALL,Public,Vocational,Tech/Voc,,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,74,0,1,6,3,74.0,12.3333,24.6667,3,3,0,3,0,3,38.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal,IQS/IQTE,,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,ALL,Private,JSS,JSS1,JSS1,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,442,0,5,31,20,88.4,14.2581,22.1,14,11,6,14,0,17,39.84
+2024/2025,Male,ALL,Private,JSS,JSS2,,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,417,0,5,31,20,83.4,13.4516,20.85,14,14,6,14,0,14,39.12
+2024/2025,Male,ALL,Private,JSS,JSS3,,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,404,0,5,34,17,80.8,11.8824,23.7647,14,11,3,14,0,14,33.33
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,1317,0,16,125,28,82.3125,10.536,47.0357,45,51,6,48,3,65,35.11
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 2,,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,1266,0,16,119,25,79.125,10.6387,50.64,54,51,6,51,3,74,40.79
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 3,,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,1229,0,15,119,25,81.9333,10.3277,49.16,59,51,6,42,3,57,38.13
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 4,,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,1191,0,15,122,25,79.4,9.7623,47.64,42,51,6,40,3,54,32.58
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 5,,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,1200,0,15,119,25,80.0,10.084,48.0,48,48,6,48,0,68,37.65
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 6,,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,1199,0,15,122,25,79.9333,9.8279,47.96,59,59,6,54,0,71,41.79
+2024/2025,Male,ALL,Private,SSS,SSS1,SSS1,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,402,402,5,34,20,80.4,11.8235,20.1,17,14,6,14,0,20,41.9
+2024/2025,Male,ALL,Private,SSS,SSS2,,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,369,369,5,34,17,73.8,10.8529,21.7059,11,17,3,14,0,20,36.33
+2024/2025,Male,ALL,Private,SSS,SSS3,,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,346,346,4,25,17,86.5,13.84,20.3529,8,8,6,11,0,14,36.89
+2024/2025,Male,ALL,Private,Vocational,Tech/Voc,,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,57,0,1,11,3,57.0,5.1818,19.0,6,6,0,6,0,6,38.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal,IQS/IQTE,,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,ALL,Public,JSS,JSS1,JSS1,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,940,0,9,59,14,104.4444,15.9322,67.1429,25,28,3,28,0,25,37.1
+2024/2025,Male,ALL,Public,JSS,JSS2,,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,886,0,8,65,14,110.75,13.6308,63.2857,34,28,3,25,0,34,39.72
+2024/2025,Male,ALL,Public,JSS,JSS3,,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,859,0,8,71,14,107.375,12.0986,61.3571,34,31,3,31,0,40,40.16
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,2800,0,26,184,48,107.6923,15.2174,58.3333,68,82,11,62,3,85,34.23
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 2,,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,2689,0,25,241,45,107.56,11.1577,59.7556,119,102,8,96,3,110,37.59
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 3,,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,2611,0,24,190,45,108.7917,13.7421,58.0222,71,74,8,88,3,96,35.78
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 4,,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,2532,0,24,238,42,105.5,10.6387,60.2857,85,105,8,96,3,99,33.39
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 5,,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,2548,0,24,215,42,106.1667,11.8512,60.6667,85,82,8,99,3,88,34.46
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 6,,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,2548,0,24,198,42,106.1667,12.8687,60.6667,74,62,8,76,3,93,33.09
+2024/2025,Male,ALL,Public,SSS,SSS1,SSS1,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,854,854,8,65,17,106.75,13.1385,50.2353,25,23,3,28,0,40,36.93
+2024/2025,Male,ALL,Public,SSS,SSS2,,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,783,783,7,51,17,111.8571,15.3529,46.0588,23,17,6,14,0,28,37.33
+2024/2025,Male,ALL,Public,SSS,SSS3,,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,736,736,7,48,17,105.1429,15.3333,43.2941,20,14,6,23,0,25,38.51
+2024/2025,Male,ALL,Public,Vocational,Tech/Voc,,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,121,0,1,11,3,121.0,11.0,40.3333,6,6,0,3,0,6,34.0
+2024/2025,Female,Disabled,Private,Adult & Non-Formal,IQS/IQTE,,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,Disabled,Private,JSS,JSS1,JSS1,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,32,0,0,3,3,0.0,10.6667,10.6667,0,0,0,0,0,3,20.0
+2024/2025,Female,Disabled,Private,JSS,JSS2,,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,30,0,0,3,3,0.0,10.0,10.0,0,0,0,0,0,0,0.0
+2024/2025,Female,Disabled,Private,JSS,JSS3,,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,29,0,0,3,3,0.0,9.6667,9.6667,0,0,0,0,0,0,0.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,91,0,1,8,3,91.0,11.375,30.3333,3,3,0,3,0,6,32.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 2,,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,88,0,1,8,3,88.0,11.0,29.3333,3,3,0,3,0,6,32.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 3,,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,85,0,1,8,3,85.0,10.625,28.3333,6,3,0,3,0,3,34.67
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 4,,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,82,0,1,8,3,82.0,10.25,27.3333,3,3,0,3,0,3,25.33
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 5,,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,82,0,1,8,3,82.0,10.25,27.3333,3,3,0,3,0,6,32.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 6,,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,82,0,1,8,3,82.0,10.25,27.3333,3,3,0,3,0,6,32.0
+2024/2025,Female,Disabled,Private,SSS,SSS1,SSS1,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,26,26,0,3,3,0.0,8.6667,8.6667,0,0,0,0,0,3,20.0
+2024/2025,Female,Disabled,Private,SSS,SSS2,,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,24,24,0,3,3,0.0,8.0,8.0,0,0,0,0,0,3,20.0
+2024/2025,Female,Disabled,Private,SSS,SSS3,,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,23,23,0,3,3,0.0,7.6667,7.6667,0,0,0,0,0,3,20.0
+2024/2025,Female,Disabled,Private,Vocational,Tech/Voc,,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,2,0,0,3,3,0.0,0.6667,0.6667,0,0,0,0,0,3,20.0
+2024/2025,Female,Disabled,Public,Adult & Non-Formal,IQS/IQTE,,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,Disabled,Public,JSS,JSS1,JSS1,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,68,0,1,6,3,68.0,11.3333,22.6667,3,3,0,3,0,3,38.0
+2024/2025,Female,Disabled,Public,JSS,JSS2,,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,64,0,1,6,3,64.0,10.6667,21.3333,3,3,0,3,0,3,38.0
+2024/2025,Female,Disabled,Public,JSS,JSS3,,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,63,0,1,6,3,63.0,10.5,21.0,3,3,0,3,0,3,38.0
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,194,0,2,11,3,97.0,17.6364,64.6667,3,6,0,3,0,6,27.0
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 2,,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,186,0,2,17,3,93.0,10.9412,62.0,8,8,0,6,0,8,35.33
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 3,,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,180,0,2,14,3,90.0,12.8571,60.0,6,6,0,6,0,8,34.4
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 4,,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,175,0,2,17,3,87.5,10.2941,58.3333,6,8,0,6,0,6,27.33
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 5,,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,177,0,2,14,3,88.5,12.6429,59.0,6,6,0,6,0,6,30.4
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 6,,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,176,0,2,14,3,88.0,12.5714,58.6667,6,6,0,6,0,6,30.4
+2024/2025,Female,Disabled,Public,SSS,SSS1,SSS1,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,56,56,1,6,3,56.0,9.3333,18.6667,3,3,0,3,0,3,38.0
+2024/2025,Female,Disabled,Public,SSS,SSS2,,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,52,52,0,3,3,0.0,17.3333,17.3333,0,0,0,0,0,3,20.0
+2024/2025,Female,Disabled,Public,SSS,SSS3,,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,49,49,0,3,3,0.0,16.3333,16.3333,0,0,0,0,0,3,20.0
+2024/2025,Female,Disabled,Public,Vocational,Tech/Voc,,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,5,0,0,3,3,0.0,1.6667,1.6667,0,0,0,0,0,3,20.0
+2024/2025,Male,Disabled,Private,Adult & Non-Formal,IQS/IQTE,,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,Disabled,Private,JSS,JSS1,JSS1,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,29,0,0,3,3,0.0,9.6667,9.6667,0,0,0,0,0,3,20.0
+2024/2025,Male,Disabled,Private,JSS,JSS2,,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,27,0,0,3,3,0.0,9.0,9.0,0,0,0,0,0,0,0.0
+2024/2025,Male,Disabled,Private,JSS,JSS3,,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,26,0,0,3,3,0.0,8.6667,8.6667,0,0,0,0,0,0,0.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,85,0,1,8,3,85.0,10.625,28.3333,3,3,0,3,0,6,32.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 2,,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,82,0,1,8,3,82.0,10.25,27.3333,3,3,0,3,0,6,32.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 3,,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,80,0,1,8,3,80.0,10.0,26.6667,6,3,0,3,0,3,34.67
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 4,,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,77,0,1,8,3,77.0,9.625,25.6667,3,3,0,3,0,3,25.33
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 5,,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,78,0,1,8,3,78.0,9.75,26.0,3,3,0,3,0,6,32.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 6,,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,78,0,1,8,3,78.0,9.75,26.0,3,3,0,3,0,6,32.0
+2024/2025,Male,Disabled,Private,SSS,SSS1,SSS1,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,26,26,0,3,3,0.0,8.6667,8.6667,0,0,0,0,0,3,20.0
+2024/2025,Male,Disabled,Private,SSS,SSS2,,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,24,24,0,3,3,0.0,8.0,8.0,0,0,0,0,0,3,20.0
+2024/2025,Male,Disabled,Private,SSS,SSS3,,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,23,23,0,3,3,0.0,7.6667,7.6667,0,0,0,0,0,3,20.0
+2024/2025,Male,Disabled,Private,Vocational,Tech/Voc,,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,4,0,0,3,3,0.0,1.3333,1.3333,0,0,0,0,0,3,20.0
+2024/2025,Male,Disabled,Public,Adult & Non-Formal,IQS/IQTE,,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,Disabled,Public,JSS,JSS1,JSS1,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,61,0,1,3,3,61.0,20.3333,20.3333,0,0,0,0,0,0,0.0
+2024/2025,Male,Disabled,Public,JSS,JSS2,,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,58,0,1,3,3,58.0,19.3333,19.3333,3,0,0,0,0,3,48.0
+2024/2025,Male,Disabled,Public,JSS,JSS3,,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,56,0,1,6,3,56.0,9.3333,18.6667,3,3,0,3,0,3,38.0
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,182,0,2,11,3,91.0,16.5455,60.6667,3,6,0,3,0,6,27.0
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 2,,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,175,0,2,14,3,87.5,12.5,58.3333,6,6,0,6,0,6,30.4
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 3,,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,169,0,2,11,3,84.5,15.3636,56.3333,3,6,0,6,0,6,31.0
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 4,,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,165,0,2,14,3,82.5,11.7857,55.0,6,6,0,6,0,6,30.4
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 5,,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,166,0,2,14,3,83.0,11.8571,55.3333,6,6,0,6,0,6,30.4
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 6,,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,166,0,2,11,3,83.0,15.0909,55.3333,6,3,0,6,0,6,35.0
+2024/2025,Male,Disabled,Public,SSS,SSS1,SSS1,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,55,55,1,6,3,55.0,9.1667,18.3333,3,3,0,3,0,3,38.0
+2024/2025,Male,Disabled,Public,SSS,SSS2,,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,51,51,0,3,3,0.0,17.0,17.0,0,0,0,0,0,3,20.0
+2024/2025,Male,Disabled,Public,SSS,SSS3,,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,48,48,0,3,3,0.0,16.0,16.0,0,0,0,0,0,3,20.0
+2024/2025,Male,Disabled,Public,Vocational,Tech/Voc,,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,8,0,0,3,3,0.0,2.6667,2.6667,0,0,0,0,0,3,20.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal,IQS/IQTE,,lga,Efon,South West,Ekiti,Efon,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,ALL,Private,JSS,JSS1,JSS1,lga,Efon,South West,Ekiti,Efon,,,302,0,4,23,8,75.5,13.1304,37.75,8,11,3,8,0,14,40.33
+2024/2025,Female,ALL,Private,JSS,JSS2,,lga,Efon,South West,Ekiti,Efon,,,284,0,4,23,8,71.0,12.3478,35.5,8,8,3,8,0,11,36.33
+2024/2025,Female,ALL,Private,JSS,JSS3,,lga,Efon,South West,Ekiti,Efon,,,275,0,3,28,8,91.6667,9.8214,34.375,8,11,3,11,0,14,34.93
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Efon,South West,Ekiti,Efon,,,855,0,11,85,20,77.7273,10.0588,42.75,31,40,6,34,0,34,34.84
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 2,,lga,Efon,South West,Ekiti,Efon,,,821,0,10,62,17,82.1,13.2419,48.2941,23,23,3,25,0,37,35.58
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 3,,lga,Efon,South West,Ekiti,Efon,,,797,0,10,91,17,79.7,8.7582,46.8824,37,31,3,37,0,40,33.42
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 4,,lga,Efon,South West,Ekiti,Efon,,,773,0,10,96,17,77.3,8.0521,45.4706,40,37,6,34,0,51,37.69
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 5,,lga,Efon,South West,Ekiti,Efon,,,778,0,10,82,17,77.8,9.4878,45.7647,28,28,3,37,0,42,33.98
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 6,,lga,Efon,South West,Ekiti,Efon,,,778,0,10,76,17,77.8,10.2368,45.7647,25,34,3,23,0,31,30.22
+2024/2025,Female,ALL,Private,SSS,SSS1,SSS1,lga,Efon,South West,Ekiti,Efon,,,249,249,3,20,6,83.0,12.45,41.5,11,8,3,8,0,11,47.43
+2024/2025,Female,ALL,Private,SSS,SSS2,,lga,Efon,South West,Ekiti,Efon,,,229,229,3,20,6,76.3333,11.45,38.1667,8,8,0,8,0,8,32.57
+2024/2025,Female,ALL,Private,SSS,SSS3,,lga,Efon,South West,Ekiti,Efon,,,215,215,3,17,6,71.6667,12.6471,35.8333,6,8,0,8,0,8,33.33
+2024/2025,Female,ALL,Private,Vocational,Tech/Voc,,lga,Efon,South West,Ekiti,Efon,,,21,0,0,3,3,0.0,7.0,7.0,0,0,0,0,0,3,20.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal,IQS/IQTE,,lga,Efon,South West,Ekiti,Efon,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,ALL,Public,JSS,JSS1,JSS1,lga,Efon,South West,Ekiti,Efon,,,641,0,6,37,11,106.8333,17.3243,58.2727,17,17,3,17,0,20,40.62
+2024/2025,Female,ALL,Public,JSS,JSS2,,lga,Efon,South West,Ekiti,Efon,,,603,0,6,37,11,100.5,16.2973,54.8182,14,11,3,11,0,23,35.69
+2024/2025,Female,ALL,Public,JSS,JSS3,,lga,Efon,South West,Ekiti,Efon,,,585,0,5,45,11,117.0,13.0,53.1818,23,17,3,14,0,25,38.75
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Efon,South West,Ekiti,Efon,,,1817,0,17,125,37,106.8824,14.536,49.1081,62,51,8,51,0,54,37.78
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 2,,lga,Efon,South West,Ekiti,Efon,,,1745,0,16,127,37,109.0625,13.7402,47.1622,65,51,8,57,3,57,38.98
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 3,,lga,Efon,South West,Ekiti,Efon,,,1694,0,16,150,34,105.875,11.2933,49.8235,57,51,8,68,3,62,34.34
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 4,,lga,Efon,South West,Ekiti,Efon,,,1643,0,15,150,34,109.5333,10.9533,48.3235,71,57,6,54,3,88,37.99
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 5,,lga,Efon,South West,Ekiti,Efon,,,1653,0,15,116,34,110.2,14.25,48.6176,45,40,6,37,3,54,32.23
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 6,,lga,Efon,South West,Ekiti,Efon,,,1653,0,15,102,34,110.2,16.2059,48.6176,51,40,8,42,0,57,40.44
+2024/2025,Female,ALL,Public,SSS,SSS1,SSS1,lga,Efon,South West,Ekiti,Efon,,,530,530,5,54,11,106.0,9.8148,48.1818,23,20,3,17,0,28,35.79
+2024/2025,Female,ALL,Public,SSS,SSS2,,lga,Efon,South West,Ekiti,Efon,,,487,487,5,28,11,97.4,17.3929,44.2727,14,11,3,14,0,17,42.8
+2024/2025,Female,ALL,Public,SSS,SSS3,,lga,Efon,South West,Ekiti,Efon,,,457,457,4,37,8,114.25,12.3514,57.125,11,14,3,14,0,17,33.95
+2024/2025,Female,ALL,Public,Vocational,Tech/Voc,,lga,Efon,South West,Ekiti,Efon,,,45,0,0,6,3,0.0,7.5,15.0,3,3,0,3,0,3,38.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal,IQS/IQTE,,lga,Efon,South West,Ekiti,Efon,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,ALL,Private,JSS,JSS1,JSS1,lga,Efon,South West,Ekiti,Efon,,,270,0,3,20,8,90.0,13.5,33.75,6,8,3,8,0,11,36.76
+2024/2025,Male,ALL,Private,JSS,JSS2,,lga,Efon,South West,Ekiti,Efon,,,255,0,3,20,8,85.0,12.75,31.875,8,6,3,8,0,8,36.19
+2024/2025,Male,ALL,Private,JSS,JSS3,,lga,Efon,South West,Ekiti,Efon,,,247,0,3,25,8,82.3333,9.88,30.875,8,8,3,8,0,14,35.11
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Efon,South West,Ekiti,Efon,,,805,0,10,79,17,80.5,10.1899,47.3529,28,37,6,31,0,31,35.05
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 2,,lga,Efon,South West,Ekiti,Efon,,,773,0,10,59,17,77.3,13.1017,45.4706,23,20,3,25,0,34,35.62
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 3,,lga,Efon,South West,Ekiti,Efon,,,750,0,9,85,17,83.3333,8.8235,44.1176,34,31,3,34,0,37,33.33
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 4,,lga,Efon,South West,Ekiti,Efon,,,728,0,9,91,17,80.8889,8.0,42.8235,37,34,6,34,0,48,37.83
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 5,,lga,Efon,South West,Ekiti,Efon,,,732,0,9,76,17,81.3333,9.6316,43.0588,25,28,3,34,0,40,33.93
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 6,,lga,Efon,South West,Ekiti,Efon,,,732,0,9,71,17,81.3333,10.3099,43.0588,23,31,3,20,0,28,29.39
+2024/2025,Male,ALL,Private,SSS,SSS1,SSS1,lga,Efon,South West,Ekiti,Efon,,,246,246,3,20,6,82.0,12.3,41.0,11,8,3,8,0,11,47.43
+2024/2025,Male,ALL,Private,SSS,SSS2,,lga,Efon,South West,Ekiti,Efon,,,226,226,3,20,6,75.3333,11.3,37.6667,8,8,0,8,0,8,32.57
+2024/2025,Male,ALL,Private,SSS,SSS3,,lga,Efon,South West,Ekiti,Efon,,,212,212,3,17,6,70.6667,12.4706,35.3333,6,8,0,8,0,8,33.33
+2024/2025,Male,ALL,Private,Vocational,Tech/Voc,,lga,Efon,South West,Ekiti,Efon,,,35,0,0,6,3,0.0,5.8333,11.6667,3,3,0,3,0,3,38.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal,IQS/IQTE,,lga,Efon,South West,Ekiti,Efon,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,ALL,Public,JSS,JSS1,JSS1,lga,Efon,South West,Ekiti,Efon,,,574,0,5,31,11,114.8,18.5161,52.1818,14,14,3,14,0,17,40.36
+2024/2025,Male,ALL,Public,JSS,JSS2,,lga,Efon,South West,Ekiti,Efon,,,542,0,5,34,8,108.4,15.9412,67.75,14,11,3,11,0,20,38.0
+2024/2025,Male,ALL,Public,JSS,JSS3,,lga,Efon,South West,Ekiti,Efon,,,525,0,5,40,8,105.0,13.125,65.625,20,14,3,11,0,23,39.62
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Efon,South West,Ekiti,Efon,,,1710,0,16,119,34,106.875,14.3697,50.2941,59,48,6,48,0,51,36.57
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 2,,lga,Efon,South West,Ekiti,Efon,,,1643,0,15,119,34,109.5333,13.8067,48.3235,59,48,6,54,3,54,38.0
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 3,,lga,Efon,South West,Ekiti,Efon,,,1595,0,15,142,34,106.3333,11.2324,46.9118,51,48,8,65,3,59,34.08
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 4,,lga,Efon,South West,Ekiti,Efon,,,1546,0,14,142,31,110.4286,10.8873,49.871,65,54,6,51,3,82,37.87
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 5,,lga,Efon,South West,Ekiti,Efon,,,1556,0,15,110,31,103.7333,14.1455,50.1935,42,37,6,34,3,51,32.04
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 6,,lga,Efon,South West,Ekiti,Efon,,,1556,0,15,96,31,103.7333,16.2083,50.1935,48,37,8,40,0,54,40.72
+2024/2025,Male,ALL,Public,SSS,SSS1,SSS1,lga,Efon,South West,Ekiti,Efon,,,522,522,5,54,11,104.4,9.6667,47.4545,23,20,3,17,0,28,35.79
+2024/2025,Male,ALL,Public,SSS,SSS2,,lga,Efon,South West,Ekiti,Efon,,,478,478,4,28,11,119.5,17.0714,43.4545,14,11,3,14,0,17,42.8
+2024/2025,Male,ALL,Public,SSS,SSS3,,lga,Efon,South West,Ekiti,Efon,,,449,449,4,37,8,112.25,12.1351,56.125,11,14,3,14,0,17,33.95
+2024/2025,Male,ALL,Public,Vocational,Tech/Voc,,lga,Efon,South West,Ekiti,Efon,,,74,0,1,8,3,74.0,9.25,24.6667,3,3,0,3,0,3,25.33
+2024/2025,Female,Disabled,Private,Adult & Non-Formal,IQS/IQTE,,lga,Efon,South West,Ekiti,Efon,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,Disabled,Private,JSS,JSS1,JSS1,lga,Efon,South West,Ekiti,Efon,,,20,0,0,3,3,0.0,6.6667,6.6667,0,0,0,0,0,3,20.0
+2024/2025,Female,Disabled,Private,JSS,JSS2,,lga,Efon,South West,Ekiti,Efon,,,18,0,0,3,3,0.0,6.0,6.0,0,0,0,0,0,0,0.0
+2024/2025,Female,Disabled,Private,JSS,JSS3,,lga,Efon,South West,Ekiti,Efon,,,18,0,0,3,3,0.0,6.0,6.0,0,0,0,0,0,3,20.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Efon,South West,Ekiti,Efon,,,55,0,1,6,3,55.0,9.1667,18.3333,3,3,0,3,0,3,38.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 2,,lga,Efon,South West,Ekiti,Efon,,,53,0,1,3,3,53.0,17.6667,17.6667,0,0,0,0,0,3,20.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 3,,lga,Efon,South West,Ekiti,Efon,,,52,0,1,6,3,52.0,8.6667,17.3333,3,3,0,3,0,3,38.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 4,,lga,Efon,South West,Ekiti,Efon,,,50,0,1,6,3,50.0,8.3333,16.6667,3,3,0,3,0,3,38.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 5,,lga,Efon,South West,Ekiti,Efon,,,50,0,1,6,3,50.0,8.3333,16.6667,3,3,0,3,0,3,38.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 6,,lga,Efon,South West,Ekiti,Efon,,,51,0,1,6,3,51.0,8.5,17.0,3,3,0,3,0,3,38.0
+2024/2025,Female,Disabled,Private,SSS,SSS1,SSS1,lga,Efon,South West,Ekiti,Efon,,,16,16,0,3,3,0.0,5.3333,5.3333,3,0,0,0,0,3,48.0
+2024/2025,Female,Disabled,Private,SSS,SSS2,,lga,Efon,South West,Ekiti,Efon,,,14,14,0,3,3,0.0,4.6667,4.6667,0,0,0,0,0,0,0.0
+2024/2025,Female,Disabled,Private,SSS,SSS3,,lga,Efon,South West,Ekiti,Efon,,,14,14,0,3,3,0.0,4.6667,4.6667,0,0,0,0,0,0,0.0
+2024/2025,Female,Disabled,Private,Vocational,Tech/Voc,,lga,Efon,South West,Ekiti,Efon,,,1,0,0,3,3,0.0,0.3333,0.3333,0,0,0,0,0,3,20.0
+2024/2025,Female,Disabled,Public,Adult & Non-Formal,IQS/IQTE,,lga,Efon,South West,Ekiti,Efon,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,Disabled,Public,JSS,JSS1,JSS1,lga,Efon,South West,Ekiti,Efon,,,42,0,0,3,3,0.0,14.0,14.0,0,0,0,0,0,3,20.0
+2024/2025,Female,Disabled,Public,JSS,JSS2,,lga,Efon,South West,Ekiti,Efon,,,39,0,0,3,3,0.0,13.0,13.0,0,0,0,0,0,3,20.0
+2024/2025,Female,Disabled,Public,JSS,JSS3,,lga,Efon,South West,Ekiti,Efon,,,38,0,0,3,3,0.0,12.6667,12.6667,0,0,0,0,0,3,20.0
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Efon,South West,Ekiti,Efon,,,118,0,1,8,3,118.0,14.75,39.3333,3,3,0,3,0,3,25.33
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 2,,lga,Efon,South West,Ekiti,Efon,,,113,0,1,8,3,113.0,14.125,37.6667,6,3,0,3,0,3,34.67
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 3,,lga,Efon,South West,Ekiti,Efon,,,111,0,1,8,3,111.0,13.875,37.0,3,3,0,3,0,3,25.33
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 4,,lga,Efon,South West,Ekiti,Efon,,,107,0,1,8,3,107.0,13.375,35.6667,3,3,0,3,0,6,32.0
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 5,,lga,Efon,South West,Ekiti,Efon,,,108,0,1,8,3,108.0,13.5,36.0,3,3,0,3,0,3,25.33
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 6,,lga,Efon,South West,Ekiti,Efon,,,108,0,1,6,3,108.0,18.0,36.0,3,3,0,3,0,3,38.0
+2024/2025,Female,Disabled,Public,SSS,SSS1,SSS1,lga,Efon,South West,Ekiti,Efon,,,34,34,0,3,3,0.0,11.3333,11.3333,0,0,0,0,0,3,20.0
+2024/2025,Female,Disabled,Public,SSS,SSS2,,lga,Efon,South West,Ekiti,Efon,,,32,32,0,3,3,0.0,10.6667,10.6667,0,0,0,0,0,3,20.0
+2024/2025,Female,Disabled,Public,SSS,SSS3,,lga,Efon,South West,Ekiti,Efon,,,30,30,0,3,3,0.0,10.0,10.0,0,0,0,0,0,0,0.0
+2024/2025,Female,Disabled,Public,Vocational,Tech/Voc,,lga,Efon,South West,Ekiti,Efon,,,3,0,0,3,3,0.0,1.0,1.0,0,0,0,0,0,0,0.0
+2024/2025,Male,Disabled,Private,Adult & Non-Formal,IQS/IQTE,,lga,Efon,South West,Ekiti,Efon,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,Disabled,Private,JSS,JSS1,JSS1,lga,Efon,South West,Ekiti,Efon,,,17,0,0,3,3,0.0,5.6667,5.6667,0,0,0,0,0,3,20.0
+2024/2025,Male,Disabled,Private,JSS,JSS2,,lga,Efon,South West,Ekiti,Efon,,,16,0,0,3,3,0.0,5.3333,5.3333,0,0,0,0,0,0,0.0
+2024/2025,Male,Disabled,Private,JSS,JSS3,,lga,Efon,South West,Ekiti,Efon,,,16,0,0,3,3,0.0,5.3333,5.3333,0,0,0,0,0,3,20.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Efon,South West,Ekiti,Efon,,,53,0,1,6,3,53.0,8.8333,17.6667,3,3,0,3,0,3,38.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 2,,lga,Efon,South West,Ekiti,Efon,,,50,0,1,3,3,50.0,16.6667,16.6667,0,0,0,0,0,3,20.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 3,,lga,Efon,South West,Ekiti,Efon,,,49,0,1,6,3,49.0,8.1667,16.3333,3,3,0,3,0,3,38.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 4,,lga,Efon,South West,Ekiti,Efon,,,47,0,1,6,3,47.0,7.8333,15.6667,3,3,0,3,0,3,38.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 5,,lga,Efon,South West,Ekiti,Efon,,,47,0,1,6,3,47.0,7.8333,15.6667,3,3,0,3,0,3,38.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 6,,lga,Efon,South West,Ekiti,Efon,,,48,0,1,6,3,48.0,8.0,16.0,3,3,0,3,0,3,38.0
+2024/2025,Male,Disabled,Private,SSS,SSS1,SSS1,lga,Efon,South West,Ekiti,Efon,,,16,16,0,3,3,0.0,5.3333,5.3333,3,0,0,0,0,3,48.0
+2024/2025,Male,Disabled,Private,SSS,SSS2,,lga,Efon,South West,Ekiti,Efon,,,14,14,0,3,3,0.0,4.6667,4.6667,0,0,0,0,0,0,0.0
+2024/2025,Male,Disabled,Private,SSS,SSS3,,lga,Efon,South West,Ekiti,Efon,,,14,14,0,3,3,0.0,4.6667,4.6667,0,0,0,0,0,0,0.0
+2024/2025,Male,Disabled,Private,Vocational,Tech/Voc,,lga,Efon,South West,Ekiti,Efon,,,3,0,0,3,3,0.0,1.0,1.0,0,0,0,0,0,3,20.0
+2024/2025,Male,Disabled,Public,Adult & Non-Formal,IQS/IQTE,,lga,Efon,South West,Ekiti,Efon,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,Disabled,Public,JSS,JSS1,JSS1,lga,Efon,South West,Ekiti,Efon,,,37,0,0,3,3,0.0,12.3333,12.3333,0,0,0,0,0,3,20.0
+2024/2025,Male,Disabled,Public,JSS,JSS2,,lga,Efon,South West,Ekiti,Efon,,,35,0,0,3,3,0.0,11.6667,11.6667,0,0,0,0,0,3,20.0
+2024/2025,Male,Disabled,Public,JSS,JSS3,,lga,Efon,South West,Ekiti,Efon,,,34,0,0,3,3,0.0,11.3333,11.3333,0,0,0,0,0,3,20.0
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Efon,South West,Ekiti,Efon,,,111,0,1,8,3,111.0,13.875,37.0,3,3,0,3,0,3,25.33
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 2,,lga,Efon,South West,Ekiti,Efon,,,107,0,1,8,3,107.0,13.375,35.6667,6,3,0,3,0,3,34.67
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 3,,lga,Efon,South West,Ekiti,Efon,,,103,0,1,8,3,103.0,12.875,34.3333,3,3,0,3,0,3,25.33
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 4,,lga,Efon,South West,Ekiti,Efon,,,101,0,1,8,3,101.0,12.625,33.6667,3,3,0,3,0,6,32.0
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 5,,lga,Efon,South West,Ekiti,Efon,,,101,0,1,6,3,101.0,16.8333,33.6667,3,3,0,3,0,3,38.0
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 6,,lga,Efon,South West,Ekiti,Efon,,,101,0,1,6,3,101.0,16.8333,33.6667,3,3,0,3,0,3,38.0
+2024/2025,Male,Disabled,Public,SSS,SSS1,SSS1,lga,Efon,South West,Ekiti,Efon,,,34,34,0,3,3,0.0,11.3333,11.3333,0,0,0,0,0,3,20.0
+2024/2025,Male,Disabled,Public,SSS,SSS2,,lga,Efon,South West,Ekiti,Efon,,,31,31,0,3,3,0.0,10.3333,10.3333,0,0,0,0,0,3,20.0
+2024/2025,Male,Disabled,Public,SSS,SSS3,,lga,Efon,South West,Ekiti,Efon,,,29,29,0,3,3,0.0,9.6667,9.6667,0,0,0,0,0,0,0.0
+2024/2025,Male,Disabled,Public,Vocational,Tech/Voc,,lga,Efon,South West,Ekiti,Efon,,,5,0,0,3,3,0.0,1.6667,1.6667,0,0,0,0,0,0,0.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal,IQS/IQTE,,lga,Emure,South West,Ekiti,Emure,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,ALL,Private,JSS,JSS1,JSS1,lga,Emure,South West,Ekiti,Emure,,,485,0,6,42,8,80.8333,11.5476,60.625,23,20,3,17,0,20,41.6
+2024/2025,Female,ALL,Private,JSS,JSS2,,lga,Emure,South West,Ekiti,Emure,,,457,0,6,31,8,76.1667,14.7419,57.125,14,11,3,11,0,14,37.33
+2024/2025,Female,ALL,Private,JSS,JSS3,,lga,Emure,South West,Ekiti,Emure,,,443,0,5,28,8,88.6,15.8214,55.375,11,11,3,8,0,11,34.13
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Emure,South West,Ekiti,Emure,,,1375,0,17,127,34,80.8824,10.8268,40.4412,62,48,8,45,0,76,39.91
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 2,,lga,Emure,South West,Ekiti,Emure,,,1321,0,16,144,34,82.5625,9.1736,38.8529,48,71,8,62,3,59,34.51
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 3,,lga,Emure,South West,Ekiti,Emure,,,1283,0,16,133,31,80.1875,9.6466,41.3871,54,54,6,45,3,59,33.63
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 4,,lga,Emure,South West,Ekiti,Emure,,,1244,0,15,130,31,82.9333,9.5692,40.129,62,48,8,54,3,68,39.41
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 5,,lga,Emure,South West,Ekiti,Emure,,,1252,0,16,88,31,78.25,14.2273,40.3871,42,42,6,31,0,37,36.33
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 6,,lga,Emure,South West,Ekiti,Emure,,,1252,0,16,125,31,78.25,10.016,40.3871,62,57,8,40,0,76,41.18
+2024/2025,Female,ALL,Private,SSS,SSS1,SSS1,lga,Emure,South West,Ekiti,Emure,,,401,401,5,37,14,80.2,10.8378,28.6429,14,14,3,11,0,20,34.28
+2024/2025,Female,ALL,Private,SSS,SSS2,,lga,Emure,South West,Ekiti,Emure,,,368,368,5,37,11,73.6,9.9459,33.4545,17,11,3,14,0,17,36.0
+2024/2025,Female,ALL,Private,SSS,SSS3,,lga,Emure,South West,Ekiti,Emure,,,346,346,4,42,11,86.5,8.2381,31.4545,17,20,3,14,0,25,38.13
+2024/2025,Female,ALL,Private,Vocational,Tech/Voc,,lga,Emure,South West,Ekiti,Emure,,,34,0,0,6,3,0.0,5.6667,11.3333,3,3,0,3,0,3,38.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal,IQS/IQTE,,lga,Emure,South West,Ekiti,Emure,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,ALL,Public,JSS,JSS1,JSS1,lga,Emure,South West,Ekiti,Emure,,,1030,0,10,74,20,103.0,13.9189,51.5,31,28,3,31,0,42,37.05
+2024/2025,Female,ALL,Public,JSS,JSS2,,lga,Emure,South West,Ekiti,Emure,,,971,0,9,68,20,107.8889,14.2794,48.55,28,28,6,23,0,28,34.9
+2024/2025,Female,ALL,Public,JSS,JSS3,,lga,Emure,South West,Ekiti,Emure,,,941,0,9,76,20,104.5556,12.3816,47.05,37,25,3,28,0,34,34.58
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Emure,South West,Ekiti,Emure,,,2923,0,27,176,110,108.2593,16.608,26.5727,79,82,25,57,3,93,37.89
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 2,,lga,Emure,South West,Ekiti,Emure,,,2808,0,26,187,108,108.0,15.016,26.0,91,82,25,74,3,91,38.76
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 3,,lga,Emure,South West,Ekiti,Emure,,,2725,0,25,210,105,109.0,12.9762,25.9524,68,71,31,62,3,105,32.76
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 4,,lga,Emure,South West,Ekiti,Emure,,,2643,0,25,170,102,105.72,15.5471,25.9118,76,79,28,62,3,85,38.64
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 5,,lga,Emure,South West,Ekiti,Emure,,,2660,0,25,215,102,106.4,12.3721,26.0784,93,99,28,68,3,96,36.23
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 6,,lga,Emure,South West,Ekiti,Emure,,,2660,0,25,198,102,106.4,13.4343,26.0784,96,93,25,79,3,102,40.06
+2024/2025,Female,ALL,Public,SSS,SSS1,SSS1,lga,Emure,South West,Ekiti,Emure,,,853,853,8,59,20,106.625,14.4576,42.65,20,28,6,20,0,25,33.52
+2024/2025,Female,ALL,Public,SSS,SSS2,,lga,Emure,South West,Ekiti,Emure,,,782,782,7,65,17,111.7143,12.0308,46.0,23,28,6,25,0,31,36.12
+2024/2025,Female,ALL,Public,SSS,SSS3,,lga,Emure,South West,Ekiti,Emure,,,735,735,7,51,17,105.0,14.4118,43.2353,25,23,3,17,0,23,36.22
+2024/2025,Female,ALL,Public,Vocational,Tech/Voc,,lga,Emure,South West,Ekiti,Emure,,,72,0,1,6,3,72.0,12.0,24.0,3,3,0,3,0,3,38.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal,IQS/IQTE,,lga,Emure,South West,Ekiti,Emure,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,ALL,Private,JSS,JSS1,JSS1,lga,Emure,South West,Ekiti,Emure,,,434,0,5,37,8,86.8,11.7297,54.25,20,17,3,14,0,17,41.33
+2024/2025,Male,ALL,Private,JSS,JSS2,,lga,Emure,South West,Ekiti,Emure,,,410,0,5,28,6,82.0,14.6429,68.3333,11,11,3,11,0,14,40.4
+2024/2025,Male,ALL,Private,JSS,JSS3,,lga,Emure,South West,Ekiti,Emure,,,398,0,5,25,6,79.6,15.92,66.3333,11,8,0,8,0,11,30.67
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Emure,South West,Ekiti,Emure,,,1295,0,16,119,34,80.9375,10.8824,38.0882,59,45,8,42,0,71,40.19
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 2,,lga,Emure,South West,Ekiti,Emure,,,1243,0,15,136,31,82.8667,9.1397,40.0968,45,65,8,59,3,57,34.95
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 3,,lga,Emure,South West,Ekiti,Emure,,,1207,0,15,125,31,80.4667,9.656,38.9355,51,48,6,42,3,57,33.73
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 4,,lga,Emure,South West,Ekiti,Emure,,,1171,0,15,125,28,78.0667,9.368,41.8214,59,45,6,54,3,65,38.47
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 5,,lga,Emure,South West,Ekiti,Emure,,,1178,0,15,82,31,78.5333,14.3659,38.0,40,40,6,28,0,34,36.01
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 6,,lga,Emure,South West,Ekiti,Emure,,,1178,0,15,119,31,78.5333,9.8992,38.0,59,54,8,37,0,74,41.13
+2024/2025,Male,ALL,Private,SSS,SSS1,SSS1,lga,Emure,South West,Ekiti,Emure,,,395,395,5,37,14,79.0,10.6757,28.2143,14,14,3,11,0,20,34.28
+2024/2025,Male,ALL,Private,SSS,SSS2,,lga,Emure,South West,Ekiti,Emure,,,361,361,4,34,11,90.25,10.6176,32.8182,17,11,3,14,0,14,37.0
+2024/2025,Male,ALL,Private,SSS,SSS3,,lga,Emure,South West,Ekiti,Emure,,,340,340,4,42,11,85.0,8.0952,30.9091,17,20,3,14,0,25,38.13
+2024/2025,Male,ALL,Private,Vocational,Tech/Voc,,lga,Emure,South West,Ekiti,Emure,,,56,0,1,6,3,56.0,9.3333,18.6667,3,3,0,3,0,3,38.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal,IQS/IQTE,,lga,Emure,South West,Ekiti,Emure,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,ALL,Public,JSS,JSS1,JSS1,lga,Emure,South West,Ekiti,Emure,,,923,0,9,65,20,102.5556,14.2,46.15,25,25,3,28,0,37,36.2
+2024/2025,Male,ALL,Public,JSS,JSS2,,lga,Emure,South West,Ekiti,Emure,,,871,0,8,62,17,108.875,14.0484,51.2353,25,25,6,23,0,25,35.7
+2024/2025,Male,ALL,Public,JSS,JSS3,,lga,Emure,South West,Ekiti,Emure,,,844,0,8,68,17,105.5,12.4118,49.6471,34,23,3,25,0,31,35.83
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Emure,South West,Ekiti,Emure,,,2751,0,26,167,105,105.8077,16.4731,26.2,76,76,25,54,3,88,37.99
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 2,,lga,Emure,South West,Ekiti,Emure,,,2643,0,25,176,102,105.72,15.017,25.9118,85,76,23,68,3,85,38.33
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 3,,lga,Emure,South West,Ekiti,Emure,,,2566,0,24,198,99,106.9167,12.9596,25.9192,65,68,28,59,3,99,32.8
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 4,,lga,Emure,South West,Ekiti,Emure,,,2488,0,23,159,93,108.1739,15.6478,26.7527,71,74,28,57,3,79,38.78
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 5,,lga,Emure,South West,Ekiti,Emure,,,2503,0,23,204,96,108.8261,12.2696,26.0729,88,93,25,65,3,91,35.9
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 6,,lga,Emure,South West,Ekiti,Emure,,,2503,0,23,184,96,108.8261,13.6033,26.0729,91,88,25,74,3,96,40.73
+2024/2025,Male,ALL,Public,SSS,SSS1,SSS1,lga,Emure,South West,Ekiti,Emure,,,840,840,8,57,20,105.0,14.7368,42.0,20,25,6,20,0,23,33.37
+2024/2025,Male,ALL,Public,SSS,SSS2,,lga,Emure,South West,Ekiti,Emure,,,770,770,7,65,17,110.0,11.8462,45.2941,23,28,6,25,0,31,36.12
+2024/2025,Male,ALL,Public,SSS,SSS3,,lga,Emure,South West,Ekiti,Emure,,,722,722,7,51,17,103.1429,14.1569,42.4706,25,23,3,17,0,23,36.22
+2024/2025,Male,ALL,Public,Vocational,Tech/Voc,,lga,Emure,South West,Ekiti,Emure,,,119,0,1,11,3,119.0,10.8182,39.6667,3,6,0,6,0,6,31.0
+2024/2025,Female,Disabled,Private,Adult & Non-Formal,IQS/IQTE,,lga,Emure,South West,Ekiti,Emure,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,Disabled,Private,JSS,JSS1,JSS1,lga,Emure,South West,Ekiti,Emure,,,32,0,0,3,3,0.0,10.6667,10.6667,3,0,0,0,0,0,28.0
+2024/2025,Female,Disabled,Private,JSS,JSS2,,lga,Emure,South West,Ekiti,Emure,,,30,0,0,3,3,0.0,10.0,10.0,0,0,0,0,0,0,0.0
+2024/2025,Female,Disabled,Private,JSS,JSS3,,lga,Emure,South West,Ekiti,Emure,,,29,0,0,3,3,0.0,9.6667,9.6667,0,0,0,0,0,0,0.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Emure,South West,Ekiti,Emure,,,89,0,1,8,3,89.0,11.125,29.6667,3,3,0,3,0,6,32.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 2,,lga,Emure,South West,Ekiti,Emure,,,85,0,1,8,3,85.0,10.625,28.3333,3,3,0,3,0,3,25.33
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 3,,lga,Emure,South West,Ekiti,Emure,,,83,0,1,8,3,83.0,10.375,27.6667,3,3,0,3,0,3,25.33
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 4,,lga,Emure,South West,Ekiti,Emure,,,81,0,1,8,3,81.0,10.125,27.0,3,3,0,3,0,6,32.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 5,,lga,Emure,South West,Ekiti,Emure,,,82,0,1,6,3,82.0,13.6667,27.3333,3,3,0,3,0,3,38.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 6,,lga,Emure,South West,Ekiti,Emure,,,82,0,1,8,3,82.0,10.25,27.3333,3,3,0,3,0,6,32.0
+2024/2025,Female,Disabled,Private,SSS,SSS1,SSS1,lga,Emure,South West,Ekiti,Emure,,,26,26,0,3,3,0.0,8.6667,8.6667,0,0,0,0,0,3,20.0
+2024/2025,Female,Disabled,Private,SSS,SSS2,,lga,Emure,South West,Ekiti,Emure,,,24,24,0,3,3,0.0,8.0,8.0,0,0,0,0,0,0,0.0
+2024/2025,Female,Disabled,Private,SSS,SSS3,,lga,Emure,South West,Ekiti,Emure,,,23,23,0,3,3,0.0,7.6667,7.6667,0,0,0,0,0,3,20.0
+2024/2025,Female,Disabled,Private,Vocational,Tech/Voc,,lga,Emure,South West,Ekiti,Emure,,,2,0,0,3,3,0.0,0.6667,0.6667,0,0,0,0,0,0,0.0
+2024/2025,Female,Disabled,Public,Adult & Non-Formal,IQS/IQTE,,lga,Emure,South West,Ekiti,Emure,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,Disabled,Public,JSS,JSS1,JSS1,lga,Emure,South West,Ekiti,Emure,,,67,0,1,6,3,67.0,11.1667,22.3333,3,3,0,3,0,3,38.0
+2024/2025,Female,Disabled,Public,JSS,JSS2,,lga,Emure,South West,Ekiti,Emure,,,63,0,1,6,3,63.0,10.5,21.0,3,3,0,3,0,3,38.0
+2024/2025,Female,Disabled,Public,JSS,JSS3,,lga,Emure,South West,Ekiti,Emure,,,62,0,1,6,3,62.0,10.3333,20.6667,3,3,0,3,0,3,38.0
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Emure,South West,Ekiti,Emure,,,190,0,2,11,8,95.0,17.2727,23.75,6,6,3,3,0,6,39.33
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 2,,lga,Emure,South West,Ekiti,Emure,,,182,0,2,11,6,91.0,16.5455,30.3333,6,6,0,6,0,6,38.0
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 3,,lga,Emure,South West,Ekiti,Emure,,,177,0,2,14,6,88.5,12.6429,29.5,6,6,3,3,0,8,39.2
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 4,,lga,Emure,South West,Ekiti,Emure,,,172,0,2,11,6,86.0,15.6364,28.6667,6,6,3,3,0,6,42.0
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 5,,lga,Emure,South West,Ekiti,Emure,,,173,0,2,14,6,86.5,12.3571,28.8333,6,6,3,6,0,6,38.4
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 6,,lga,Emure,South West,Ekiti,Emure,,,173,0,2,11,6,86.5,15.7273,28.8333,6,6,3,6,0,6,46.0
+2024/2025,Female,Disabled,Public,SSS,SSS1,SSS1,lga,Emure,South West,Ekiti,Emure,,,55,55,1,3,3,55.0,18.3333,18.3333,0,0,0,0,0,0,0.0
+2024/2025,Female,Disabled,Public,SSS,SSS2,,lga,Emure,South West,Ekiti,Emure,,,51,51,0,6,3,0.0,8.5,17.0,3,3,0,3,0,3,38.0
+2024/2025,Female,Disabled,Public,SSS,SSS3,,lga,Emure,South West,Ekiti,Emure,,,48,48,0,3,3,0.0,16.0,16.0,0,0,0,0,0,0,0.0
+2024/2025,Female,Disabled,Public,Vocational,Tech/Voc,,lga,Emure,South West,Ekiti,Emure,,,5,0,0,3,3,0.0,1.6667,1.6667,0,0,0,0,0,3,20.0
+2024/2025,Male,Disabled,Private,Adult & Non-Formal,IQS/IQTE,,lga,Emure,South West,Ekiti,Emure,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,Disabled,Private,JSS,JSS1,JSS1,lga,Emure,South West,Ekiti,Emure,,,28,0,0,3,3,0.0,9.3333,9.3333,3,0,0,0,0,0,28.0
+2024/2025,Male,Disabled,Private,JSS,JSS2,,lga,Emure,South West,Ekiti,Emure,,,26,0,0,3,3,0.0,8.6667,8.6667,0,0,0,0,0,0,0.0
+2024/2025,Male,Disabled,Private,JSS,JSS3,,lga,Emure,South West,Ekiti,Emure,,,26,0,0,3,3,0.0,8.6667,8.6667,0,0,0,0,0,0,0.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Emure,South West,Ekiti,Emure,,,84,0,1,8,3,84.0,10.5,28.0,3,3,0,3,0,6,32.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 2,,lga,Emure,South West,Ekiti,Emure,,,81,0,1,8,3,81.0,10.125,27.0,3,3,0,3,0,3,25.33
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 3,,lga,Emure,South West,Ekiti,Emure,,,79,0,1,8,3,79.0,9.875,26.3333,3,3,0,3,0,3,25.33
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 4,,lga,Emure,South West,Ekiti,Emure,,,76,0,1,8,3,76.0,9.5,25.3333,3,3,0,3,0,6,32.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 5,,lga,Emure,South West,Ekiti,Emure,,,76,0,1,6,3,76.0,12.6667,25.3333,3,3,0,3,0,3,38.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 6,,lga,Emure,South West,Ekiti,Emure,,,76,0,1,8,3,76.0,9.5,25.3333,3,3,0,3,0,6,32.0
+2024/2025,Male,Disabled,Private,SSS,SSS1,SSS1,lga,Emure,South West,Ekiti,Emure,,,25,25,0,3,3,0.0,8.3333,8.3333,0,0,0,0,0,3,20.0
+2024/2025,Male,Disabled,Private,SSS,SSS2,,lga,Emure,South West,Ekiti,Emure,,,24,24,0,3,3,0.0,8.0,8.0,0,0,0,0,0,0,0.0
+2024/2025,Male,Disabled,Private,SSS,SSS3,,lga,Emure,South West,Ekiti,Emure,,,22,22,0,3,3,0.0,7.3333,7.3333,0,0,0,0,0,3,20.0
+2024/2025,Male,Disabled,Private,Vocational,Tech/Voc,,lga,Emure,South West,Ekiti,Emure,,,4,0,0,3,3,0.0,1.3333,1.3333,0,0,0,0,0,0,0.0
+2024/2025,Male,Disabled,Public,Adult & Non-Formal,IQS/IQTE,,lga,Emure,South West,Ekiti,Emure,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,Disabled,Public,JSS,JSS1,JSS1,lga,Emure,South West,Ekiti,Emure,,,60,0,1,3,3,60.0,20.0,20.0,0,0,0,0,0,3,20.0
+2024/2025,Male,Disabled,Public,JSS,JSS2,,lga,Emure,South West,Ekiti,Emure,,,56,0,1,3,3,56.0,18.6667,18.6667,0,0,0,0,0,0,0.0
+2024/2025,Male,Disabled,Public,JSS,JSS3,,lga,Emure,South West,Ekiti,Emure,,,55,0,1,6,3,55.0,9.1667,18.3333,3,3,0,3,0,3,38.0
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Emure,South West,Ekiti,Emure,,,178,0,2,11,6,89.0,16.1818,29.6667,6,6,0,3,0,6,34.0
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 2,,lga,Emure,South West,Ekiti,Emure,,,172,0,2,11,6,86.0,15.6364,28.6667,6,6,0,6,0,6,38.0
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 3,,lga,Emure,South West,Ekiti,Emure,,,167,0,2,11,6,83.5,15.1818,27.8333,3,3,3,3,0,6,32.0
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 4,,lga,Emure,South West,Ekiti,Emure,,,162,0,2,11,6,81.0,14.7273,27.0,6,6,3,3,0,6,42.0
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 5,,lga,Emure,South West,Ekiti,Emure,,,163,0,2,14,6,81.5,11.6429,27.1667,6,6,3,6,0,6,38.4
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 6,,lga,Emure,South West,Ekiti,Emure,,,163,0,2,11,6,81.5,14.8182,27.1667,6,6,3,6,0,6,46.0
+2024/2025,Male,Disabled,Public,SSS,SSS1,SSS1,lga,Emure,South West,Ekiti,Emure,,,54,54,1,3,3,54.0,18.0,18.0,0,0,0,0,0,0,0.0
+2024/2025,Male,Disabled,Public,SSS,SSS2,,lga,Emure,South West,Ekiti,Emure,,,50,50,0,6,3,0.0,8.3333,16.6667,3,3,0,3,0,3,38.0
+2024/2025,Male,Disabled,Public,SSS,SSS3,,lga,Emure,South West,Ekiti,Emure,,,47,47,0,3,3,0.0,15.6667,15.6667,0,0,0,0,0,0,0.0
+2024/2025,Male,Disabled,Public,Vocational,Tech/Voc,,lga,Emure,South West,Ekiti,Emure,,,8,0,0,3,3,0.0,2.6667,2.6667,0,0,0,0,0,3,20.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal,IQS/IQTE,,lga,Gbonyin,South West,Ekiti,Gbonyin,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,ALL,Private,JSS,JSS1,JSS1,lga,Gbonyin,South West,Ekiti,Gbonyin,,,572,0,7,48,11,81.7143,11.9167,52.0,23,23,3,23,0,25,40.94
+2024/2025,Female,ALL,Private,JSS,JSS2,,lga,Gbonyin,South West,Ekiti,Gbonyin,,,539,0,7,37,11,77.0,14.5676,49.0,17,14,3,14,0,23,40.0
+2024/2025,Female,ALL,Private,JSS,JSS3,,lga,Gbonyin,South West,Ekiti,Gbonyin,,,523,0,6,45,11,87.1667,11.6222,47.5455,17,14,3,20,0,17,32.75
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Gbonyin,South West,Ekiti,Gbonyin,,,1624,0,20,144,42,81.2,11.2778,38.6667,74,62,8,65,3,76,40.61
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 2,,lga,Gbonyin,South West,Ekiti,Gbonyin,,,1559,0,19,113,40,82.0526,13.7965,38.975,48,45,11,40,3,48,35.57
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 3,,lga,Gbonyin,South West,Ekiti,Gbonyin,,,1514,0,19,127,40,79.6842,11.9213,37.85,51,45,8,40,0,76,35.87
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 4,,lga,Gbonyin,South West,Ekiti,Gbonyin,,,1468,0,18,133,40,81.5556,11.0376,36.7,59,51,8,59,3,68,38.07
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 5,,lga,Gbonyin,South West,Ekiti,Gbonyin,,,1477,0,18,147,40,82.0556,10.0476,36.925,71,62,11,65,3,74,40.34
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 6,,lga,Gbonyin,South West,Ekiti,Gbonyin,,,1477,0,18,116,40,82.0556,12.7328,36.925,45,40,8,48,0,59,35.33
+2024/2025,Female,ALL,Private,SSS,SSS1,SSS1,lga,Gbonyin,South West,Ekiti,Gbonyin,,,474,474,6,40,31,79.0,11.85,15.2903,20,14,8,11,0,25,40.08
+2024/2025,Female,ALL,Private,SSS,SSS2,,lga,Gbonyin,South West,Ekiti,Gbonyin,,,434,434,5,31,28,86.8,14.0,15.5,14,11,6,11,0,17,37.02
+2024/2025,Female,ALL,Private,SSS,SSS3,,lga,Gbonyin,South West,Ekiti,Gbonyin,,,408,408,5,31,25,81.6,13.1613,16.32,11,14,6,8,0,14,32.65
+2024/2025,Female,ALL,Private,Vocational,Tech/Voc,,lga,Gbonyin,South West,Ekiti,Gbonyin,,,41,0,1,6,3,41.0,6.8333,13.6667,3,3,0,3,0,3,38.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal,IQS/IQTE,,lga,Gbonyin,South West,Ekiti,Gbonyin,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,ALL,Public,JSS,JSS1,JSS1,lga,Gbonyin,South West,Ekiti,Gbonyin,,,1215,0,11,79,51,110.4545,15.3797,23.8235,40,31,14,31,0,31,37.3
+2024/2025,Female,ALL,Public,JSS,JSS2,,lga,Gbonyin,South West,Ekiti,Gbonyin,,,1146,0,11,65,48,104.1818,17.6308,23.875,23,23,11,25,0,31,33.5
+2024/2025,Female,ALL,Public,JSS,JSS3,,lga,Gbonyin,South West,Ekiti,Gbonyin,,,1111,0,10,74,45,111.1,15.0135,24.6889,31,28,14,31,0,34,37.46
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Gbonyin,South West,Ekiti,Gbonyin,,,3450,0,32,261,119,107.8125,13.2184,28.9916,125,91,31,79,3,144,37.8
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 2,,lga,Gbonyin,South West,Ekiti,Gbonyin,,,3314,0,31,283,116,106.9032,11.7102,28.569,110,102,31,130,3,170,38.97
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 3,,lga,Gbonyin,South West,Ekiti,Gbonyin,,,3217,0,30,289,110,107.2333,11.1315,29.2455,113,99,28,105,3,122,33.51
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 4,,lga,Gbonyin,South West,Ekiti,Gbonyin,,,3120,0,29,255,108,107.5862,12.2353,28.8889,93,122,28,79,3,105,33.5
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 5,,lga,Gbonyin,South West,Ekiti,Gbonyin,,,3139,0,29,246,108,108.2414,12.7602,29.0648,96,110,25,82,3,133,36.34
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 6,,lga,Gbonyin,South West,Ekiti,Gbonyin,,,3139,0,29,204,108,108.2414,15.3873,29.0648,96,82,23,91,3,125,40.87
+2024/2025,Female,ALL,Public,SSS,SSS1,SSS1,lga,Gbonyin,South West,Ekiti,Gbonyin,,,1007,1007,9,59,17,111.8889,17.0678,59.2353,20,23,6,28,0,34,38.29
+2024/2025,Female,ALL,Public,SSS,SSS2,,lga,Gbonyin,South West,Ekiti,Gbonyin,,,923,923,9,59,17,102.5556,15.6441,54.2941,28,28,6,20,0,34,41.14
+2024/2025,Female,ALL,Public,SSS,SSS3,,lga,Gbonyin,South West,Ekiti,Gbonyin,,,867,867,8,68,14,108.375,12.75,61.9286,23,31,3,28,0,40,36.37
+2024/2025,Female,ALL,Public,Vocational,Tech/Voc,,lga,Gbonyin,South West,Ekiti,Gbonyin,,,86,0,1,8,3,86.0,10.75,28.6667,3,3,0,3,0,3,25.33
+2024/2025,Male,ALL,Private,Adult & Non-Formal,IQS/IQTE,,lga,Gbonyin,South West,Ekiti,Gbonyin,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,ALL,Private,JSS,JSS1,JSS1,lga,Gbonyin,South West,Ekiti,Gbonyin,,,513,0,6,42,11,85.5,12.2143,46.6364,20,20,3,20,0,23,40.8
+2024/2025,Male,ALL,Private,JSS,JSS2,,lga,Gbonyin,South West,Ekiti,Gbonyin,,,484,0,6,34,11,80.6667,14.2353,44.0,17,11,3,14,0,20,40.33
+2024/2025,Male,ALL,Private,JSS,JSS3,,lga,Gbonyin,South West,Ekiti,Gbonyin,,,468,0,6,42,8,78.0,11.1429,58.5,17,14,3,17,0,17,34.93
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Gbonyin,South West,Ekiti,Gbonyin,,,1528,0,19,136,40,80.4211,11.2353,38.2,71,57,8,62,3,74,41.35
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 2,,lga,Gbonyin,South West,Ekiti,Gbonyin,,,1468,0,18,108,40,81.5556,13.5926,36.7,45,42,11,37,3,45,35.2
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 3,,lga,Gbonyin,South West,Ekiti,Gbonyin,,,1424,0,18,122,37,79.1111,11.6721,38.4865,48,42,8,40,0,74,36.25
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 4,,lga,Gbonyin,South West,Ekiti,Gbonyin,,,1382,0,17,127,37,81.2941,10.8819,37.3514,57,48,8,57,3,65,38.18
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 5,,lga,Gbonyin,South West,Ekiti,Gbonyin,,,1390,0,17,139,37,81.7647,10.0,37.5676,65,59,8,62,3,71,39.53
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 6,,lga,Gbonyin,South West,Ekiti,Gbonyin,,,1391,0,17,110,37,81.8235,12.6455,37.5946,42,37,6,45,0,57,34.05
+2024/2025,Male,ALL,Private,SSS,SSS1,SSS1,lga,Gbonyin,South West,Ekiti,Gbonyin,,,466,466,6,40,31,77.6667,11.65,15.0323,20,14,8,11,0,25,40.08
+2024/2025,Male,ALL,Private,SSS,SSS2,,lga,Gbonyin,South West,Ekiti,Gbonyin,,,427,427,5,31,28,85.4,13.7742,15.25,14,11,6,11,0,17,37.02
+2024/2025,Male,ALL,Private,SSS,SSS3,,lga,Gbonyin,South West,Ekiti,Gbonyin,,,401,401,5,31,25,80.2,12.9355,16.04,11,14,6,8,0,14,32.65
+2024/2025,Male,ALL,Private,Vocational,Tech/Voc,,lga,Gbonyin,South West,Ekiti,Gbonyin,,,66,0,1,8,3,66.0,8.25,22.0,3,3,0,3,0,6,32.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal,IQS/IQTE,,lga,Gbonyin,South West,Ekiti,Gbonyin,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,ALL,Public,JSS,JSS1,JSS1,lga,Gbonyin,South West,Ekiti,Gbonyin,,,1090,0,10,71,45,109.0,15.3521,24.2222,34,28,11,28,0,28,36.64
+2024/2025,Male,ALL,Public,JSS,JSS2,,lga,Gbonyin,South West,Ekiti,Gbonyin,,,1027,0,10,59,42,102.7,17.4068,24.4524,20,20,11,23,0,28,33.22
+2024/2025,Male,ALL,Public,JSS,JSS3,,lga,Gbonyin,South West,Ekiti,Gbonyin,,,997,0,9,65,42,110.7778,15.3385,23.7381,28,25,11,28,0,28,36.79
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Gbonyin,South West,Ekiti,Gbonyin,,,3246,0,30,244,113,108.2,13.3033,28.7257,116,85,28,74,3,136,37.63
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 2,,lga,Gbonyin,South West,Ekiti,Gbonyin,,,3118,0,29,266,108,107.5172,11.7218,28.8704,105,96,28,122,3,161,39.1
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 3,,lga,Gbonyin,South West,Ekiti,Gbonyin,,,3028,0,28,272,105,108.1429,11.1324,28.8381,108,93,28,99,3,113,33.78
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 4,,lga,Gbonyin,South West,Ekiti,Gbonyin,,,2936,0,27,241,102,108.7407,12.1826,28.7843,88,116,28,76,3,99,33.86
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 5,,lga,Gbonyin,South West,Ekiti,Gbonyin,,,2954,0,28,232,102,105.5,12.7328,28.9608,91,105,25,76,3,125,36.44
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 6,,lga,Gbonyin,South West,Ekiti,Gbonyin,,,2954,0,28,193,102,105.5,15.3057,28.9608,91,79,23,85,3,119,41.2
+2024/2025,Male,ALL,Public,SSS,SSS1,SSS1,lga,Gbonyin,South West,Ekiti,Gbonyin,,,990,990,9,57,17,110.0,17.3684,58.2353,20,23,6,25,0,31,38.13
+2024/2025,Male,ALL,Public,SSS,SSS2,,lga,Gbonyin,South West,Ekiti,Gbonyin,,,908,908,8,57,14,113.5,15.9298,64.8571,25,25,3,17,0,31,37.0
+2024/2025,Male,ALL,Public,SSS,SSS3,,lga,Gbonyin,South West,Ekiti,Gbonyin,,,853,853,8,68,14,106.625,12.5441,60.9286,23,31,3,28,0,40,36.37
+2024/2025,Male,ALL,Public,Vocational,Tech/Voc,,lga,Gbonyin,South West,Ekiti,Gbonyin,,,140,0,1,14,3,140.0,10.0,46.6667,6,6,0,6,0,6,30.4
+2024/2025,Female,Disabled,Private,Adult & Non-Formal,IQS/IQTE,,lga,Gbonyin,South West,Ekiti,Gbonyin,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,Disabled,Private,JSS,JSS1,JSS1,lga,Gbonyin,South West,Ekiti,Gbonyin,,,37,0,0,3,3,0.0,12.3333,12.3333,0,0,0,0,0,3,20.0
+2024/2025,Female,Disabled,Private,JSS,JSS2,,lga,Gbonyin,South West,Ekiti,Gbonyin,,,35,0,0,3,3,0.0,11.6667,11.6667,0,0,0,0,0,3,20.0
+2024/2025,Female,Disabled,Private,JSS,JSS3,,lga,Gbonyin,South West,Ekiti,Gbonyin,,,34,0,0,3,3,0.0,11.3333,11.3333,0,0,0,0,0,0,0.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Gbonyin,South West,Ekiti,Gbonyin,,,105,0,1,8,3,105.0,13.125,35.0,6,3,0,3,0,6,41.33
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 2,,lga,Gbonyin,South West,Ekiti,Gbonyin,,,101,0,1,8,3,101.0,12.625,33.6667,3,3,0,3,0,3,25.33
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 3,,lga,Gbonyin,South West,Ekiti,Gbonyin,,,99,0,1,8,3,99.0,12.375,33.0,3,3,0,3,0,6,32.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 4,,lga,Gbonyin,South West,Ekiti,Gbonyin,,,95,0,1,8,3,95.0,11.875,31.6667,3,3,0,3,0,6,32.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 5,,lga,Gbonyin,South West,Ekiti,Gbonyin,,,96,0,1,8,3,96.0,12.0,32.0,3,3,0,3,0,6,32.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 6,,lga,Gbonyin,South West,Ekiti,Gbonyin,,,96,0,1,8,3,96.0,12.0,32.0,3,3,0,3,0,6,32.0
+2024/2025,Female,Disabled,Private,SSS,SSS1,SSS1,lga,Gbonyin,South West,Ekiti,Gbonyin,,,31,31,0,3,3,0.0,10.3333,10.3333,0,0,0,0,0,3,20.0
+2024/2025,Female,Disabled,Private,SSS,SSS2,,lga,Gbonyin,South West,Ekiti,Gbonyin,,,28,28,0,3,3,0.0,9.3333,9.3333,0,0,0,0,0,3,20.0
+2024/2025,Female,Disabled,Private,SSS,SSS3,,lga,Gbonyin,South West,Ekiti,Gbonyin,,,26,26,0,3,3,0.0,8.6667,8.6667,0,0,0,0,0,0,0.0
+2024/2025,Female,Disabled,Private,Vocational,Tech/Voc,,lga,Gbonyin,South West,Ekiti,Gbonyin,,,3,0,0,3,3,0.0,1.0,1.0,0,0,0,0,0,3,20.0
+2024/2025,Female,Disabled,Public,Adult & Non-Formal,IQS/IQTE,,lga,Gbonyin,South West,Ekiti,Gbonyin,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,Disabled,Public,JSS,JSS1,JSS1,lga,Gbonyin,South West,Ekiti,Gbonyin,,,79,0,1,6,3,79.0,13.1667,26.3333,3,3,0,3,0,3,38.0
+2024/2025,Female,Disabled,Public,JSS,JSS2,,lga,Gbonyin,South West,Ekiti,Gbonyin,,,74,0,1,6,3,74.0,12.3333,24.6667,3,3,0,3,0,3,38.0
+2024/2025,Female,Disabled,Public,JSS,JSS3,,lga,Gbonyin,South West,Ekiti,Gbonyin,,,72,0,1,6,3,72.0,12.0,24.0,3,3,0,3,0,3,38.0
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Gbonyin,South West,Ekiti,Gbonyin,,,225,0,2,17,8,112.5,13.2353,28.125,8,6,3,6,0,8,38.67
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 2,,lga,Gbonyin,South West,Ekiti,Gbonyin,,,216,0,2,17,8,108.0,12.7059,27.0,6,6,3,8,0,11,40.0
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 3,,lga,Gbonyin,South West,Ekiti,Gbonyin,,,209,0,2,17,8,104.5,12.2941,26.125,6,6,3,6,0,8,34.0
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 4,,lga,Gbonyin,South West,Ekiti,Gbonyin,,,203,0,2,17,6,101.5,11.9412,33.8333,6,8,3,6,0,6,35.33
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 5,,lga,Gbonyin,South West,Ekiti,Gbonyin,,,205,0,2,17,8,102.5,12.0588,25.625,6,8,3,6,0,8,36.0
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 6,,lga,Gbonyin,South West,Ekiti,Gbonyin,,,204,0,2,14,6,102.0,14.5714,34.0,6,6,0,6,0,8,34.4
+2024/2025,Female,Disabled,Public,SSS,SSS1,SSS1,lga,Gbonyin,South West,Ekiti,Gbonyin,,,65,65,1,3,3,65.0,21.6667,21.6667,0,0,0,0,0,3,20.0
+2024/2025,Female,Disabled,Public,SSS,SSS2,,lga,Gbonyin,South West,Ekiti,Gbonyin,,,60,60,1,3,3,60.0,20.0,20.0,0,0,0,0,0,3,20.0
+2024/2025,Female,Disabled,Public,SSS,SSS3,,lga,Gbonyin,South West,Ekiti,Gbonyin,,,56,56,1,6,3,56.0,9.3333,18.6667,3,3,0,3,0,3,38.0
+2024/2025,Female,Disabled,Public,Vocational,Tech/Voc,,lga,Gbonyin,South West,Ekiti,Gbonyin,,,5,0,0,3,3,0.0,1.6667,1.6667,0,0,0,0,0,0,0.0
+2024/2025,Male,Disabled,Private,Adult & Non-Formal,IQS/IQTE,,lga,Gbonyin,South West,Ekiti,Gbonyin,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,Disabled,Private,JSS,JSS1,JSS1,lga,Gbonyin,South West,Ekiti,Gbonyin,,,34,0,0,3,3,0.0,11.3333,11.3333,0,0,0,0,0,3,20.0
+2024/2025,Male,Disabled,Private,JSS,JSS2,,lga,Gbonyin,South West,Ekiti,Gbonyin,,,32,0,0,3,3,0.0,10.6667,10.6667,0,0,0,0,0,3,20.0
+2024/2025,Male,Disabled,Private,JSS,JSS3,,lga,Gbonyin,South West,Ekiti,Gbonyin,,,31,0,0,3,3,0.0,10.3333,10.3333,0,0,0,0,0,0,0.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Gbonyin,South West,Ekiti,Gbonyin,,,100,0,1,8,3,100.0,12.5,33.3333,6,3,0,3,0,6,41.33
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 2,,lga,Gbonyin,South West,Ekiti,Gbonyin,,,95,0,1,6,3,95.0,15.8333,31.6667,3,3,0,3,0,3,38.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 3,,lga,Gbonyin,South West,Ekiti,Gbonyin,,,92,0,1,8,3,92.0,11.5,30.6667,3,3,0,3,0,6,32.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 4,,lga,Gbonyin,South West,Ekiti,Gbonyin,,,90,0,1,8,3,90.0,11.25,30.0,3,3,0,3,0,6,32.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 5,,lga,Gbonyin,South West,Ekiti,Gbonyin,,,91,0,1,8,3,91.0,11.375,30.3333,3,3,0,3,0,6,32.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 6,,lga,Gbonyin,South West,Ekiti,Gbonyin,,,91,0,1,6,3,91.0,15.1667,30.3333,3,3,0,3,0,3,38.0
+2024/2025,Male,Disabled,Private,SSS,SSS1,SSS1,lga,Gbonyin,South West,Ekiti,Gbonyin,,,30,30,0,3,3,0.0,10.0,10.0,0,0,0,0,0,3,20.0
+2024/2025,Male,Disabled,Private,SSS,SSS2,,lga,Gbonyin,South West,Ekiti,Gbonyin,,,28,28,0,3,3,0.0,9.3333,9.3333,0,0,0,0,0,3,20.0
+2024/2025,Male,Disabled,Private,SSS,SSS3,,lga,Gbonyin,South West,Ekiti,Gbonyin,,,26,26,0,3,3,0.0,8.6667,8.6667,0,0,0,0,0,0,0.0
+2024/2025,Male,Disabled,Private,Vocational,Tech/Voc,,lga,Gbonyin,South West,Ekiti,Gbonyin,,,5,0,0,3,3,0.0,1.6667,1.6667,0,0,0,0,0,3,20.0
+2024/2025,Male,Disabled,Public,Adult & Non-Formal,IQS/IQTE,,lga,Gbonyin,South West,Ekiti,Gbonyin,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,Disabled,Public,JSS,JSS1,JSS1,lga,Gbonyin,South West,Ekiti,Gbonyin,,,71,0,1,6,3,71.0,11.8333,23.6667,3,3,0,3,0,3,38.0
+2024/2025,Male,Disabled,Public,JSS,JSS2,,lga,Gbonyin,South West,Ekiti,Gbonyin,,,67,0,1,3,3,67.0,22.3333,22.3333,0,0,0,0,0,0,0.0
+2024/2025,Male,Disabled,Public,JSS,JSS3,,lga,Gbonyin,South West,Ekiti,Gbonyin,,,65,0,1,6,3,65.0,10.8333,21.6667,3,3,0,3,0,3,38.0
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Gbonyin,South West,Ekiti,Gbonyin,,,211,0,2,14,8,105.5,15.0714,26.375,6,6,3,6,0,8,39.73
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 2,,lga,Gbonyin,South West,Ekiti,Gbonyin,,,203,0,2,17,6,101.5,11.9412,33.8333,6,6,3,8,0,11,42.67
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 3,,lga,Gbonyin,South West,Ekiti,Gbonyin,,,198,0,2,17,6,99.0,11.6471,33.0,6,6,3,6,0,8,36.67
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 4,,lga,Gbonyin,South West,Ekiti,Gbonyin,,,191,0,2,14,6,95.5,13.6429,31.8333,6,6,3,6,0,6,38.4
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 5,,lga,Gbonyin,South West,Ekiti,Gbonyin,,,192,0,2,14,6,96.0,13.7143,32.0,6,6,0,6,0,8,34.4
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 6,,lga,Gbonyin,South West,Ekiti,Gbonyin,,,192,0,2,11,6,96.0,17.4545,32.0,6,6,0,6,0,6,38.0
+2024/2025,Male,Disabled,Public,SSS,SSS1,SSS1,lga,Gbonyin,South West,Ekiti,Gbonyin,,,64,64,1,3,3,64.0,21.3333,21.3333,0,0,0,0,0,3,20.0
+2024/2025,Male,Disabled,Public,SSS,SSS2,,lga,Gbonyin,South West,Ekiti,Gbonyin,,,59,59,1,3,3,59.0,19.6667,19.6667,0,0,0,0,0,3,20.0
+2024/2025,Male,Disabled,Public,SSS,SSS3,,lga,Gbonyin,South West,Ekiti,Gbonyin,,,55,55,1,6,3,55.0,9.1667,18.3333,3,3,0,3,0,3,38.0
+2024/2025,Male,Disabled,Public,Vocational,Tech/Voc,,lga,Gbonyin,South West,Ekiti,Gbonyin,,,9,0,0,3,3,0.0,3.0,3.0,0,0,0,0,0,0,0.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal,IQS/IQTE,,lga,Ijero,South West,Ekiti,Ijero,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,ALL,Private,JSS,JSS1,JSS1,lga,Ijero,South West,Ekiti,Ijero,,,379,0,5,34,6,75.8,11.1471,63.1667,17,14,0,14,0,20,37.33
+2024/2025,Female,ALL,Private,JSS,JSS2,,lga,Ijero,South West,Ekiti,Ijero,,,357,0,4,28,6,89.25,12.75,59.5,14,11,3,11,0,14,43.2
+2024/2025,Female,ALL,Private,JSS,JSS3,,lga,Ijero,South West,Ekiti,Ijero,,,346,0,4,40,6,86.5,8.65,57.6667,14,14,3,17,0,17,37.71
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Ijero,South West,Ekiti,Ijero,,,1074,0,13,99,17,82.6154,10.8485,63.1765,37,31,3,34,0,59,34.32
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 2,,lga,Ijero,South West,Ekiti,Ijero,,,1031,0,13,108,17,79.3077,9.5463,60.6471,40,48,6,34,0,48,35.02
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 3,,lga,Ijero,South West,Ekiti,Ijero,,,1001,0,12,108,14,83.4167,9.2685,71.5,51,34,3,45,0,59,38.04
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 4,,lga,Ijero,South West,Ekiti,Ijero,,,971,0,12,85,14,80.9167,11.4235,69.3571,34,28,3,37,0,54,38.0
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 5,,lga,Ijero,South West,Ekiti,Ijero,,,978,0,12,119,14,81.5,8.2185,69.8571,42,51,3,54,0,65,36.53
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 6,,lga,Ijero,South West,Ekiti,Ijero,,,978,0,12,99,14,81.5,9.8788,69.8571,34,40,3,31,0,45,31.77
+2024/2025,Female,ALL,Private,SSS,SSS1,SSS1,lga,Ijero,South West,Ekiti,Ijero,,,313,313,4,28,8,78.25,11.1786,39.125,11,8,3,11,0,14,36.53
+2024/2025,Female,ALL,Private,SSS,SSS2,,lga,Ijero,South West,Ekiti,Ijero,,,287,287,4,25,6,71.75,11.48,47.8333,8,8,0,11,0,14,31.56
+2024/2025,Female,ALL,Private,SSS,SSS3,,lga,Ijero,South West,Ekiti,Ijero,,,270,270,3,28,6,90.0,9.6429,45.0,8,8,0,11,0,14,28.4
+2024/2025,Female,ALL,Private,Vocational,Tech/Voc,,lga,Ijero,South West,Ekiti,Ijero,,,26,0,0,3,3,0.0,8.6667,8.6667,0,0,0,0,0,0,0.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal,IQS/IQTE,,lga,Ijero,South West,Ekiti,Ijero,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,ALL,Public,JSS,JSS1,JSS1,lga,Ijero,South West,Ekiti,Ijero,,,805,0,8,65,14,100.625,12.3846,57.5,25,31,3,23,0,40,37.63
+2024/2025,Female,ALL,Public,JSS,JSS2,,lga,Ijero,South West,Ekiti,Ijero,,,758,0,7,48,11,108.2857,15.7917,68.9091,23,23,3,17,0,28,40.24
+2024/2025,Female,ALL,Public,JSS,JSS3,,lga,Ijero,South West,Ekiti,Ijero,,,736,0,7,42,11,105.1429,17.5238,66.9091,17,17,3,17,0,23,37.07
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Ijero,South West,Ekiti,Ijero,,,2282,0,21,142,37,108.6667,16.0704,61.6757,48,71,11,62,3,76,38.44
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 2,,lga,Ijero,South West,Ekiti,Ijero,,,2193,0,20,227,37,109.65,9.6608,59.2703,88,88,8,79,3,142,37.39
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 3,,lga,Ijero,South West,Ekiti,Ijero,,,2128,0,20,133,34,106.4,16.0,62.5882,65,54,8,57,3,62,38.89
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 4,,lga,Ijero,South West,Ekiti,Ijero,,,2064,0,19,139,34,108.6316,14.8489,60.7059,54,65,8,45,0,74,36.33
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 5,,lga,Ijero,South West,Ekiti,Ijero,,,2077,0,19,144,34,109.3158,14.4236,61.0882,71,68,6,62,3,71,38.9
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 6,,lga,Ijero,South West,Ekiti,Ijero,,,2077,0,19,133,34,109.3158,15.6165,61.0882,62,54,6,54,3,54,35.35
+2024/2025,Female,ALL,Public,SSS,SSS1,SSS1,lga,Ijero,South West,Ekiti,Ijero,,,666,666,6,40,45,111.0,16.65,14.8,14,17,8,17,0,20,35.0
+2024/2025,Female,ALL,Public,SSS,SSS2,,lga,Ijero,South West,Ekiti,Ijero,,,611,611,6,37,42,101.8333,16.5135,14.5476,17,14,8,14,0,14,34.58
+2024/2025,Female,ALL,Public,SSS,SSS3,,lga,Ijero,South West,Ekiti,Ijero,,,574,574,5,45,40,114.8,12.7556,14.35,17,14,8,14,0,20,31.43
+2024/2025,Female,ALL,Public,Vocational,Tech/Voc,,lga,Ijero,South West,Ekiti,Ijero,,,56,0,1,6,3,56.0,9.3333,18.6667,3,3,0,3,0,3,38.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal,IQS/IQTE,,lga,Ijero,South West,Ekiti,Ijero,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,ALL,Private,JSS,JSS1,JSS1,lga,Ijero,South West,Ekiti,Ijero,,,340,0,4,28,6,85.0,12.1429,56.6667,14,11,0,11,0,17,37.2
+2024/2025,Male,ALL,Private,JSS,JSS2,,lga,Ijero,South West,Ekiti,Ijero,,,320,0,4,25,6,80.0,12.8,53.3333,11,11,3,8,0,11,40.0
+2024/2025,Male,ALL,Private,JSS,JSS3,,lga,Ijero,South West,Ekiti,Ijero,,,311,0,4,37,6,77.75,8.4054,51.8333,11,14,3,14,0,17,36.62
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Ijero,South West,Ekiti,Ijero,,,1011,0,13,93,17,77.7692,10.871,59.4706,37,31,3,31,0,57,35.15
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 2,,lga,Ijero,South West,Ekiti,Ijero,,,971,0,12,102,14,80.9167,9.5196,69.3571,37,48,3,31,0,45,32.76
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 3,,lga,Ijero,South West,Ekiti,Ijero,,,943,0,12,102,14,78.5833,9.2451,67.3571,48,31,3,42,0,57,37.87
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 4,,lga,Ijero,South West,Ekiti,Ijero,,,914,0,11,79,14,83.0909,11.5696,65.2857,34,25,3,34,0,48,38.06
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 5,,lga,Ijero,South West,Ekiti,Ijero,,,920,0,11,110,14,83.6364,8.3636,65.7143,40,48,3,48,0,62,36.74
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 6,,lga,Ijero,South West,Ekiti,Ijero,,,920,0,11,93,14,83.6364,9.8925,65.7143,31,40,3,28,0,42,31.56
+2024/2025,Male,ALL,Private,SSS,SSS1,SSS1,lga,Ijero,South West,Ekiti,Ijero,,,308,308,4,28,8,77.0,11.0,38.5,11,8,3,11,0,14,36.53
+2024/2025,Male,ALL,Private,SSS,SSS2,,lga,Ijero,South West,Ekiti,Ijero,,,283,283,4,25,6,70.75,11.32,47.1667,8,8,0,11,0,14,31.56
+2024/2025,Male,ALL,Private,SSS,SSS3,,lga,Ijero,South West,Ekiti,Ijero,,,265,265,3,28,6,88.3333,9.4643,44.1667,8,8,0,11,0,14,28.4
+2024/2025,Male,ALL,Private,Vocational,Tech/Voc,,lga,Ijero,South West,Ekiti,Ijero,,,43,0,1,6,3,43.0,7.1667,14.3333,3,3,0,3,0,3,38.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal,IQS/IQTE,,lga,Ijero,South West,Ekiti,Ijero,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,ALL,Public,JSS,JSS1,JSS1,lga,Ijero,South West,Ekiti,Ijero,,,721,0,7,59,11,103.0,12.2203,65.5455,23,28,3,20,0,37,38.1
+2024/2025,Male,ALL,Public,JSS,JSS2,,lga,Ijero,South West,Ekiti,Ijero,,,680,0,6,45,11,113.3333,15.1111,61.8182,20,23,3,17,0,28,40.75
+2024/2025,Male,ALL,Public,JSS,JSS3,,lga,Ijero,South West,Ekiti,Ijero,,,660,0,6,40,11,110.0,16.5,60.0,14,14,3,17,0,20,35.14
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Ijero,South West,Ekiti,Ijero,,,2148,0,20,133,34,107.4,16.1504,63.1765,45,65,8,59,3,74,37.79
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 2,,lga,Ijero,South West,Ekiti,Ijero,,,2063,0,19,212,34,108.5789,9.7311,60.6765,82,82,8,74,3,133,37.65
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 3,,lga,Ijero,South West,Ekiti,Ijero,,,2003,0,19,125,34,105.4211,16.024,58.9118,59,51,8,54,3,57,38.45
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 4,,lga,Ijero,South West,Ekiti,Ijero,,,1942,0,18,130,31,107.8889,14.9385,62.6452,51,62,8,42,0,68,36.71
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 5,,lga,Ijero,South West,Ekiti,Ijero,,,1954,0,18,136,31,108.5556,14.3676,63.0323,65,65,6,59,3,68,39.24
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 6,,lga,Ijero,South West,Ekiti,Ijero,,,1955,0,18,125,31,108.6111,15.64,63.0645,59,51,6,51,3,51,36.09
+2024/2025,Male,ALL,Public,SSS,SSS1,SSS1,lga,Ijero,South West,Ekiti,Ijero,,,655,655,6,40,45,109.1667,16.375,14.5556,14,17,8,17,0,20,35.0
+2024/2025,Male,ALL,Public,SSS,SSS2,,lga,Ijero,South West,Ekiti,Ijero,,,601,601,6,37,40,100.1667,16.2432,15.025,17,14,8,14,0,14,34.81
+2024/2025,Male,ALL,Public,SSS,SSS3,,lga,Ijero,South West,Ekiti,Ijero,,,564,564,5,42,37,112.8,13.4286,15.2432,17,14,8,14,0,20,33.56
+2024/2025,Male,ALL,Public,Vocational,Tech/Voc,,lga,Ijero,South West,Ekiti,Ijero,,,93,0,1,11,3,93.0,8.4545,31.0,3,6,0,6,0,6,31.0
+2024/2025,Female,Disabled,Private,Adult & Non-Formal,IQS/IQTE,,lga,Ijero,South West,Ekiti,Ijero,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,Disabled,Private,JSS,JSS1,JSS1,lga,Ijero,South West,Ekiti,Ijero,,,24,0,0,3,3,0.0,8.0,8.0,3,0,0,0,0,3,48.0
+2024/2025,Female,Disabled,Private,JSS,JSS2,,lga,Ijero,South West,Ekiti,Ijero,,,24,0,0,3,3,0.0,8.0,8.0,0,0,0,0,0,0,0.0
+2024/2025,Female,Disabled,Private,JSS,JSS3,,lga,Ijero,South West,Ekiti,Ijero,,,23,0,0,3,3,0.0,7.6667,7.6667,0,0,0,0,0,0,0.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Ijero,South West,Ekiti,Ijero,,,70,0,1,6,3,70.0,11.6667,23.3333,3,3,0,3,0,3,38.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 2,,lga,Ijero,South West,Ekiti,Ijero,,,67,0,1,6,3,67.0,11.1667,22.3333,3,3,0,3,0,3,38.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 3,,lga,Ijero,South West,Ekiti,Ijero,,,65,0,1,6,3,65.0,10.8333,21.6667,3,3,0,3,0,3,38.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 4,,lga,Ijero,South West,Ekiti,Ijero,,,63,0,1,6,3,63.0,10.5,21.0,3,3,0,3,0,3,38.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 5,,lga,Ijero,South West,Ekiti,Ijero,,,63,0,1,8,3,63.0,7.875,21.0,3,3,0,3,0,6,32.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 6,,lga,Ijero,South West,Ekiti,Ijero,,,63,0,1,6,3,63.0,10.5,21.0,3,3,0,3,0,3,38.0
+2024/2025,Female,Disabled,Private,SSS,SSS1,SSS1,lga,Ijero,South West,Ekiti,Ijero,,,20,20,0,3,3,0.0,6.6667,6.6667,0,0,0,0,0,0,0.0
+2024/2025,Female,Disabled,Private,SSS,SSS2,,lga,Ijero,South West,Ekiti,Ijero,,,19,19,0,3,3,0.0,6.3333,6.3333,0,0,0,0,0,3,20.0
+2024/2025,Female,Disabled,Private,SSS,SSS3,,lga,Ijero,South West,Ekiti,Ijero,,,17,17,0,3,3,0.0,5.6667,5.6667,0,0,0,0,0,3,20.0
+2024/2025,Female,Disabled,Private,Vocational,Tech/Voc,,lga,Ijero,South West,Ekiti,Ijero,,,2,0,0,3,3,0.0,0.6667,0.6667,0,0,0,0,0,0,0.0
+2024/2025,Female,Disabled,Public,Adult & Non-Formal,IQS/IQTE,,lga,Ijero,South West,Ekiti,Ijero,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,Disabled,Public,JSS,JSS1,JSS1,lga,Ijero,South West,Ekiti,Ijero,,,53,0,0,6,3,0.0,8.8333,17.6667,3,3,0,3,0,3,38.0
+2024/2025,Female,Disabled,Public,JSS,JSS2,,lga,Ijero,South West,Ekiti,Ijero,,,49,0,0,3,3,0.0,16.3333,16.3333,0,0,0,0,0,3,20.0
+2024/2025,Female,Disabled,Public,JSS,JSS3,,lga,Ijero,South West,Ekiti,Ijero,,,48,0,0,3,3,0.0,16.0,16.0,0,0,0,0,0,3,20.0
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Ijero,South West,Ekiti,Ijero,,,149,0,1,8,3,149.0,18.625,49.6667,3,3,0,3,0,6,32.0
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 2,,lga,Ijero,South West,Ekiti,Ijero,,,142,0,1,14,3,142.0,10.1429,47.3333,6,6,0,6,0,8,34.4
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 3,,lga,Ijero,South West,Ekiti,Ijero,,,139,0,1,8,3,139.0,17.375,46.3333,3,3,0,3,0,3,25.33
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 4,,lga,Ijero,South West,Ekiti,Ijero,,,134,0,1,8,3,134.0,16.75,44.6667,3,3,0,3,0,6,32.0
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 5,,lga,Ijero,South West,Ekiti,Ijero,,,135,0,1,8,3,135.0,16.875,45.0,3,3,0,3,0,3,25.33
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 6,,lga,Ijero,South West,Ekiti,Ijero,,,135,0,1,8,3,135.0,16.875,45.0,3,3,0,3,0,3,25.33
+2024/2025,Female,Disabled,Public,SSS,SSS1,SSS1,lga,Ijero,South West,Ekiti,Ijero,,,43,43,0,3,3,0.0,14.3333,14.3333,0,0,0,0,0,0,0.0
+2024/2025,Female,Disabled,Public,SSS,SSS2,,lga,Ijero,South West,Ekiti,Ijero,,,40,40,0,3,3,0.0,13.3333,13.3333,0,0,0,0,0,0,0.0
+2024/2025,Female,Disabled,Public,SSS,SSS3,,lga,Ijero,South West,Ekiti,Ijero,,,37,37,0,3,3,0.0,12.3333,12.3333,0,0,0,0,0,0,0.0
+2024/2025,Female,Disabled,Public,Vocational,Tech/Voc,,lga,Ijero,South West,Ekiti,Ijero,,,4,0,0,3,3,0.0,1.3333,1.3333,0,0,0,0,0,3,20.0
+2024/2025,Male,Disabled,Private,Adult & Non-Formal,IQS/IQTE,,lga,Ijero,South West,Ekiti,Ijero,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,Disabled,Private,JSS,JSS1,JSS1,lga,Ijero,South West,Ekiti,Ijero,,,22,0,0,3,3,0.0,7.3333,7.3333,3,0,0,0,0,3,48.0
+2024/2025,Male,Disabled,Private,JSS,JSS2,,lga,Ijero,South West,Ekiti,Ijero,,,21,0,0,3,3,0.0,7.0,7.0,0,0,0,0,0,0,0.0
+2024/2025,Male,Disabled,Private,JSS,JSS3,,lga,Ijero,South West,Ekiti,Ijero,,,20,0,0,3,3,0.0,6.6667,6.6667,0,0,0,0,0,0,0.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Ijero,South West,Ekiti,Ijero,,,65,0,1,6,3,65.0,10.8333,21.6667,3,3,0,3,0,3,38.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 2,,lga,Ijero,South West,Ekiti,Ijero,,,63,0,1,6,3,63.0,10.5,21.0,3,3,0,3,0,3,38.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 3,,lga,Ijero,South West,Ekiti,Ijero,,,62,0,1,6,3,62.0,10.3333,20.6667,3,3,0,3,0,3,38.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 4,,lga,Ijero,South West,Ekiti,Ijero,,,60,0,1,6,3,60.0,10.0,20.0,3,3,0,3,0,3,38.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 5,,lga,Ijero,South West,Ekiti,Ijero,,,60,0,1,6,3,60.0,10.0,20.0,3,3,0,3,0,3,38.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 6,,lga,Ijero,South West,Ekiti,Ijero,,,60,0,1,6,3,60.0,10.0,20.0,3,3,0,3,0,3,38.0
+2024/2025,Male,Disabled,Private,SSS,SSS1,SSS1,lga,Ijero,South West,Ekiti,Ijero,,,20,20,0,3,3,0.0,6.6667,6.6667,0,0,0,0,0,0,0.0
+2024/2025,Male,Disabled,Private,SSS,SSS2,,lga,Ijero,South West,Ekiti,Ijero,,,18,18,0,3,3,0.0,6.0,6.0,0,0,0,0,0,3,20.0
+2024/2025,Male,Disabled,Private,SSS,SSS3,,lga,Ijero,South West,Ekiti,Ijero,,,17,17,0,3,3,0.0,5.6667,5.6667,0,0,0,0,0,3,20.0
+2024/2025,Male,Disabled,Private,Vocational,Tech/Voc,,lga,Ijero,South West,Ekiti,Ijero,,,3,0,0,3,3,0.0,1.0,1.0,0,0,0,0,0,0,0.0
+2024/2025,Male,Disabled,Public,Adult & Non-Formal,IQS/IQTE,,lga,Ijero,South West,Ekiti,Ijero,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,Disabled,Public,JSS,JSS1,JSS1,lga,Ijero,South West,Ekiti,Ijero,,,47,0,0,3,3,0.0,15.6667,15.6667,0,0,0,0,0,3,20.0
+2024/2025,Male,Disabled,Public,JSS,JSS2,,lga,Ijero,South West,Ekiti,Ijero,,,44,0,0,3,3,0.0,14.6667,14.6667,0,0,0,0,0,3,20.0
+2024/2025,Male,Disabled,Public,JSS,JSS3,,lga,Ijero,South West,Ekiti,Ijero,,,43,0,0,3,3,0.0,14.3333,14.3333,0,0,0,0,0,3,20.0
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Ijero,South West,Ekiti,Ijero,,,140,0,1,8,3,140.0,17.5,46.6667,3,3,0,3,0,6,32.0
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 2,,lga,Ijero,South West,Ekiti,Ijero,,,134,0,1,14,3,134.0,9.5714,44.6667,6,6,0,6,0,8,34.4
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 3,,lga,Ijero,South West,Ekiti,Ijero,,,130,0,1,8,3,130.0,16.25,43.3333,3,3,0,3,0,3,25.33
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 4,,lga,Ijero,South West,Ekiti,Ijero,,,127,0,1,8,3,127.0,15.875,42.3333,3,3,0,3,0,6,32.0
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 5,,lga,Ijero,South West,Ekiti,Ijero,,,127,0,1,8,3,127.0,15.875,42.3333,3,3,0,3,0,3,25.33
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 6,,lga,Ijero,South West,Ekiti,Ijero,,,128,0,1,8,3,128.0,16.0,42.6667,3,3,0,3,0,3,25.33
+2024/2025,Male,Disabled,Public,SSS,SSS1,SSS1,lga,Ijero,South West,Ekiti,Ijero,,,43,43,0,3,3,0.0,14.3333,14.3333,0,0,0,0,0,0,0.0
+2024/2025,Male,Disabled,Public,SSS,SSS2,,lga,Ijero,South West,Ekiti,Ijero,,,39,39,0,3,3,0.0,13.0,13.0,0,0,0,0,0,0,0.0
+2024/2025,Male,Disabled,Public,SSS,SSS3,,lga,Ijero,South West,Ekiti,Ijero,,,36,36,0,3,3,0.0,12.0,12.0,0,0,0,0,0,0,0.0
+2024/2025,Male,Disabled,Public,Vocational,Tech/Voc,,lga,Ijero,South West,Ekiti,Ijero,,,6,0,0,3,3,0.0,2.0,2.0,0,0,0,0,0,3,20.0

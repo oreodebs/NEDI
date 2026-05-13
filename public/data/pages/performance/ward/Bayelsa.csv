@@ -1,0 +1,541 @@
+session,gender,disability,olevel_exam_body,loc_level,loc_label,zone,state,lga,ward,school,candidate_count,passed_count,utme_candidate_count,utme_qualified_count,admitted_count,matriculated_count,pass_rate_pct,utme_qualifying_rate_pct,admission_rate_pct,matriculation_completion_rate_pct
+2022/2023,Female,ALL,NABTEB,ward,Brass I,South South,Bayelsa,Brass,Brass I,,57,47,70,55,30,28,74.4,34.507,35.2113,92.0
+2022/2023,Female,ALL,NABTEB,ward,Brass ward II,South South,Bayelsa,Brass,Brass ward II,,56,46,70,55,32,29,74.5902,34.507,38.0282,88.8889
+2022/2023,Female,ALL,NABTEB,ward,Cafe Farmosa,South South,Bayelsa,Brass,Cafe Farmosa,,75,63,100,78,44,40,75.1515,34.6535,36.6337,89.1892
+2022/2023,Female,ALL,NABTEB,ward,Igbedi,South South,Bayelsa,Kolokuma/Opokuma,Igbedi,,53,43,64,49,28,28,74.7826,33.8462,36.1538,97.8723
+2022/2023,Female,ALL,NABTEB,ward,Kaiama,South South,Bayelsa,Kolokuma/Opokuma,Kaiama,,57,47,67,53,29,28,74.4,34.5588,35.2941,95.8333
+2022/2023,Female,ALL,NABTEB,ward,Kaiama/Olobiri,South South,Bayelsa,Kolokuma/Opokuma,Kaiama/Olobiri,,71,59,90,72,38,33,74.8387,34.9727,34.4262,87.3016
+2022/2023,Female,ALL,NABTEB,ward,Bassambiri I,South South,Bayelsa,Nembe,Bassambiri I,,68,56,85,67,36,36,74.3243,34.8837,34.8837,98.3333
+2022/2023,Female,ALL,NABTEB,ward,Bassambiri II,South South,Bayelsa,Nembe,Bassambiri II,,54,45,67,53,31,28,73.9496,34.5588,38.2353,88.4615
+2022/2023,Female,ALL,NABTEB,ward,Bassambiri III,South South,Bayelsa,Nembe,Bassambiri III,,66,55,80,64,31,28,75.0,34.9693,31.9018,88.4615
+2022/2023,Female,ALL,NABTEB,ward,Anyama,South South,Bayelsa,Ogbia,Anyama,,61,51,75,59,32,29,74.6269,34.8684,35.5263,88.8889
+2022/2023,Female,ALL,NABTEB,ward,Emeyal,South South,Bayelsa,Ogbia,Emeyal,,60,50,77,60,30,28,74.8092,34.6154,32.0513,92.0
+2022/2023,Female,ALL,NABTEB,ward,Imiringi,South South,Bayelsa,Ogbia,Imiringi,,53,44,65,51,30,27,74.359,34.8485,37.8788,88.0
+2022/2023,Female,ALL,NABTEB,ward,Attissa I,South South,Bayelsa,Yenagoa,Attissa I,,60,50,74,58,33,31,74.2424,34.6667,36.6667,92.7273
+2022/2023,Female,ALL,NABTEB,ward,Attissa II,South South,Bayelsa,Yenagoa,Attissa II,,64,53,78,63,33,31,75.0,35.2201,34.5912,92.7273
+2022/2023,Female,ALL,NABTEB,ward,Attissa III,South South,Bayelsa,Yenagoa,Attissa III,,61,51,75,59,30,27,75.188,34.8684,32.8947,90.0
+2022/2023,Female,ALL,NECO,ward,Brass I,South South,Bayelsa,Brass,Brass I,,101,75,122,98,47,45,66.6667,35.4839,31.8548,94.9367
+2022/2023,Female,ALL,NECO,ward,Brass ward II,South South,Bayelsa,Brass,Brass ward II,,103,76,125,99,48,47,66.6667,35.0394,31.4961,97.5
+2022/2023,Female,ALL,NECO,ward,Cafe Farmosa,South South,Bayelsa,Brass,Cafe Farmosa,,133,99,167,133,67,60,66.7808,35.0,32.6471,90.0901
+2022/2023,Female,ALL,NECO,ward,Igbedi,South South,Bayelsa,Kolokuma/Opokuma,Igbedi,,104,76,128,102,53,48,66.5198,35.0,33.8462,90.9091
+2022/2023,Female,ALL,NECO,ward,Kaiama,South South,Bayelsa,Kolokuma/Opokuma,Kaiama,,101,75,122,97,46,42,66.9683,35.0806,31.0484,90.9091
+2022/2023,Female,ALL,NECO,ward,Kaiama/Olobiri,South South,Bayelsa,Kolokuma/Opokuma,Kaiama/Olobiri,,133,99,172,136,69,63,66.7808,34.8571,32.8571,91.3043
+2022/2023,Female,ALL,NECO,ward,Bassambiri I,South South,Bayelsa,Nembe,Bassambiri I,,114,84,140,112,58,54,66.6667,35.0877,33.6842,93.75
+2022/2023,Female,ALL,NECO,ward,Bassambiri II,South South,Bayelsa,Nembe,Bassambiri II,,100,74,123,97,48,44,66.8182,34.9398,32.1285,91.25
+2022/2023,Female,ALL,NECO,ward,Bassambiri III,South South,Bayelsa,Nembe,Bassambiri III,,117,86,144,115,52,48,66.7969,35.1536,29.6928,91.954
+2022/2023,Female,ALL,NECO,ward,Anyama,South South,Bayelsa,Ogbia,Anyama,,109,80,135,107,52,51,66.5272,34.9091,31.6364,97.7011
+2022/2023,Female,ALL,NECO,ward,Emeyal,South South,Bayelsa,Ogbia,Emeyal,,108,80,140,112,55,49,66.6667,35.0877,31.9298,90.1099
+2022/2023,Female,ALL,NECO,ward,Imiringi,South South,Bayelsa,Ogbia,Imiringi,,104,77,131,104,52,49,67.1053,35.0943,32.4528,95.3488
+2022/2023,Female,ALL,NECO,ward,Attissa I,South South,Bayelsa,Yenagoa,Attissa I,,122,90,151,120,61,57,66.6667,34.8534,33.2248,93.1373
+2022/2023,Female,ALL,NECO,ward,Attissa II,South South,Bayelsa,Yenagoa,Attissa II,,121,90,149,118,59,56,66.7925,35.0993,32.7815,93.9394
+2022/2023,Female,ALL,NECO,ward,Attissa III,South South,Bayelsa,Yenagoa,Attissa III,,116,86,141,113,52,49,66.6667,35.3147,30.4196,94.2529
+2022/2023,Female,ALL,WAEC,ward,Brass I,South South,Bayelsa,Brass,Brass I,,137,109,171,136,68,62,72.0,35.1585,32.5648,91.1504
+2022/2023,Female,ALL,WAEC,ward,Brass ward II,South South,Bayelsa,Brass,Brass ward II,,136,109,168,132,71,64,72.1477,34.6041,34.6041,89.8305
+2022/2023,Female,ALL,WAEC,ward,Cafe Farmosa,South South,Bayelsa,Brass,Cafe Farmosa,,180,144,226,179,107,100,72.2646,34.9345,39.083,92.7374
+2022/2023,Female,ALL,WAEC,ward,Igbedi,South South,Bayelsa,Kolokuma/Opokuma,Igbedi,,133,106,160,127,71,65,71.9178,35.1852,36.7284,90.7563
+2022/2023,Female,ALL,WAEC,ward,Kaiama,South South,Bayelsa,Kolokuma/Opokuma,Kaiama,,141,112,171,134,71,66,72.0779,34.5821,34.0058,92.3729
+2022/2023,Female,ALL,WAEC,ward,Kaiama/Olobiri,South South,Bayelsa,Kolokuma/Opokuma,Kaiama/Olobiri,,172,138,217,171,101,92,72.1485,34.7727,38.1818,90.4762
+2022/2023,Female,ALL,WAEC,ward,Bassambiri I,South South,Bayelsa,Nembe,Bassambiri I,,153,123,192,152,83,77,72.3214,34.8718,35.3846,92.029
+2022/2023,Female,ALL,WAEC,ward,Bassambiri II,South South,Bayelsa,Nembe,Bassambiri II,,135,108,168,133,78,71,71.9595,34.8974,38.1232,90.7692
+2022/2023,Female,ALL,WAEC,ward,Bassambiri III,South South,Bayelsa,Nembe,Bassambiri III,,143,113,176,140,75,68,71.7949,34.9162,34.9162,90.4
+2022/2023,Female,ALL,WAEC,ward,Anyama,South South,Bayelsa,Ogbia,Anyama,,143,114,170,135,74,68,71.9745,34.9711,35.5491,91.0569
+2022/2023,Female,ALL,WAEC,ward,Emeyal,South South,Bayelsa,Ogbia,Emeyal,,138,110,173,136,79,74,72.093,34.6591,37.5,93.1818
+2022/2023,Female,ALL,WAEC,ward,Imiringi,South South,Bayelsa,Ogbia,Imiringi,,138,111,178,141,80,76,72.2772,34.903,36.8421,94.7368
+2022/2023,Female,ALL,WAEC,ward,Attissa I,South South,Bayelsa,Yenagoa,Attissa I,,157,125,194,154,88,80,72.093,35.0254,37.0558,90.411
+2022/2023,Female,ALL,WAEC,ward,Attissa II,South South,Bayelsa,Yenagoa,Attissa II,,164,130,205,163,95,88,72.067,35.012,38.1295,91.195
+2022/2023,Female,ALL,WAEC,ward,Attissa III,South South,Bayelsa,Yenagoa,Attissa III,,148,118,182,144,73,67,72.2222,34.8649,32.7027,91.7355
+2022/2023,Female,Disabled,NABTEB,ward,Brass I,South South,Bayelsa,Brass,Brass I,,5,5,6,4,5,4,75.0,30.7692,61.5385,87.5
+2022/2023,Female,Disabled,NABTEB,ward,Brass ward II,South South,Bayelsa,Brass,Brass ward II,,5,5,6,4,5,5,75.0,33.3333,75.0,88.8889
+2022/2023,Female,Disabled,NABTEB,ward,Cafe Farmosa,South South,Bayelsa,Brass,Cafe Farmosa,,6,5,7,4,5,5,76.9231,26.6667,60.0,88.8889
+2022/2023,Female,Disabled,NABTEB,ward,Igbedi,South South,Bayelsa,Kolokuma/Opokuma,Igbedi,,5,5,6,4,5,4,75.0,30.7692,61.5385,87.5
+2022/2023,Female,Disabled,NABTEB,ward,Kaiama,South South,Bayelsa,Kolokuma/Opokuma,Kaiama,,5,5,6,4,5,4,75.0,33.3333,66.6667,87.5
+2022/2023,Female,Disabled,NABTEB,ward,Kaiama/Olobiri,South South,Bayelsa,Kolokuma/Opokuma,Kaiama/Olobiri,,5,5,6,4,4,4,75.0,33.3333,58.3333,85.7143
+2022/2023,Female,Disabled,NABTEB,ward,Bassambiri I,South South,Bayelsa,Nembe,Bassambiri I,,5,5,6,4,4,4,75.0,33.3333,58.3333,85.7143
+2022/2023,Female,Disabled,NABTEB,ward,Bassambiri II,South South,Bayelsa,Nembe,Bassambiri II,,5,5,6,4,4,4,75.0,33.3333,58.3333,85.7143
+2022/2023,Female,Disabled,NABTEB,ward,Bassambiri III,South South,Bayelsa,Nembe,Bassambiri III,,6,5,7,6,3,2,76.9231,35.7143,35.7143,80.0
+2022/2023,Female,Disabled,NABTEB,ward,Anyama,South South,Bayelsa,Ogbia,Anyama,,5,5,6,4,4,4,75.0,33.3333,58.3333,85.7143
+2022/2023,Female,Disabled,NABTEB,ward,Emeyal,South South,Bayelsa,Ogbia,Emeyal,,6,5,7,6,4,4,76.9231,35.7143,50.0,85.7143
+2022/2023,Female,Disabled,NABTEB,ward,Imiringi,South South,Bayelsa,Ogbia,Imiringi,,5,5,6,4,4,4,75.0,33.3333,58.3333,85.7143
+2022/2023,Female,Disabled,NABTEB,ward,Attissa I,South South,Bayelsa,Yenagoa,Attissa I,,6,5,6,4,4,4,76.9231,33.3333,58.3333,85.7143
+2022/2023,Female,Disabled,NABTEB,ward,Attissa II,South South,Bayelsa,Yenagoa,Attissa II,,6,5,9,7,4,4,71.4286,33.3333,38.8889,85.7143
+2022/2023,Female,Disabled,NABTEB,ward,Attissa III,South South,Bayelsa,Yenagoa,Attissa III,,6,5,7,6,5,4,76.9231,35.7143,57.1429,87.5
+2022/2023,Female,Disabled,NECO,ward,Brass I,South South,Bayelsa,Brass,Brass I,,8,6,10,8,4,4,64.7059,35.0,35.0,85.7143
+2022/2023,Female,Disabled,NECO,ward,Brass ward II,South South,Bayelsa,Brass,Brass ward II,,8,6,10,8,4,4,66.6667,35.0,35.0,85.7143
+2022/2023,Female,Disabled,NECO,ward,Cafe Farmosa,South South,Bayelsa,Brass,Cafe Farmosa,,11,8,13,11,4,4,65.2174,37.037,25.9259,85.7143
+2022/2023,Female,Disabled,NECO,ward,Igbedi,South South,Bayelsa,Kolokuma/Opokuma,Igbedi,,7,5,9,8,4,4,62.5,36.8421,36.8421,85.7143
+2022/2023,Female,Disabled,NECO,ward,Kaiama,South South,Bayelsa,Kolokuma/Opokuma,Kaiama,,7,5,9,8,4,4,62.5,36.8421,36.8421,85.7143
+2022/2023,Female,Disabled,NECO,ward,Kaiama/Olobiri,South South,Bayelsa,Kolokuma/Opokuma,Kaiama/Olobiri,,9,6,12,10,4,4,63.1579,36.0,28.0,85.7143
+2022/2023,Female,Disabled,NECO,ward,Bassambiri I,South South,Bayelsa,Nembe,Bassambiri I,,8,6,10,8,4,4,66.6667,33.3333,33.3333,85.7143
+2022/2023,Female,Disabled,NECO,ward,Bassambiri II,South South,Bayelsa,Nembe,Bassambiri II,,8,6,11,9,4,4,66.6667,36.3636,31.8182,85.7143
+2022/2023,Female,Disabled,NECO,ward,Bassambiri III,South South,Bayelsa,Nembe,Bassambiri III,,10,7,12,10,4,4,63.6364,36.0,28.0,85.7143
+2022/2023,Female,Disabled,NECO,ward,Anyama,South South,Bayelsa,Ogbia,Anyama,,9,6,11,9,4,4,63.1579,36.3636,31.8182,85.7143
+2022/2023,Female,Disabled,NECO,ward,Emeyal,South South,Bayelsa,Ogbia,Emeyal,,8,6,10,8,4,4,66.6667,33.3333,33.3333,85.7143
+2022/2023,Female,Disabled,NECO,ward,Imiringi,South South,Bayelsa,Ogbia,Imiringi,,8,6,9,8,4,4,64.7059,36.8421,36.8421,85.7143
+2022/2023,Female,Disabled,NECO,ward,Attissa I,South South,Bayelsa,Yenagoa,Attissa I,,9,7,10,9,4,4,65.0,38.0952,33.3333,85.7143
+2022/2023,Female,Disabled,NECO,ward,Attissa II,South South,Bayelsa,Yenagoa,Attissa II,,11,8,13,11,5,5,65.2174,37.037,33.3333,88.8889
+2022/2023,Female,Disabled,NECO,ward,Attissa III,South South,Bayelsa,Yenagoa,Attissa III,,10,7,12,10,4,4,66.6667,37.5,29.1667,85.7143
+2022/2023,Female,Disabled,WAEC,ward,Brass I,South South,Bayelsa,Brass,Brass I,,11,8,13,10,4,3,69.5652,34.6154,23.0769,83.3333
+2022/2023,Female,Disabled,WAEC,ward,Brass ward II,South South,Bayelsa,Brass,Brass ward II,,10,8,13,10,4,4,72.7273,33.3333,25.9259,85.7143
+2022/2023,Female,Disabled,WAEC,ward,Cafe Farmosa,South South,Bayelsa,Brass,Cafe Farmosa,,14,11,18,13,8,7,70.9677,32.4324,35.1351,92.3077
+2022/2023,Female,Disabled,WAEC,ward,Igbedi,South South,Bayelsa,Kolokuma/Opokuma,Igbedi,,9,7,12,9,4,4,70.0,33.3333,29.1667,85.7143
+2022/2023,Female,Disabled,WAEC,ward,Kaiama,South South,Bayelsa,Kolokuma/Opokuma,Kaiama,,11,9,14,10,5,5,72.0,31.0345,31.0345,88.8889
+2022/2023,Female,Disabled,WAEC,ward,Kaiama/Olobiri,South South,Bayelsa,Kolokuma/Opokuma,Kaiama/Olobiri,,11,9,15,11,5,4,72.0,33.3333,26.6667,87.5
+2022/2023,Female,Disabled,WAEC,ward,Bassambiri I,South South,Bayelsa,Nembe,Bassambiri I,,11,9,13,10,4,3,72.0,33.3333,22.2222,83.3333
+2022/2023,Female,Disabled,WAEC,ward,Bassambiri II,South South,Bayelsa,Nembe,Bassambiri II,,11,9,14,11,5,5,72.0,34.4828,31.0345,88.8889
+2022/2023,Female,Disabled,WAEC,ward,Bassambiri III,South South,Bayelsa,Nembe,Bassambiri III,,12,9,14,11,5,5,69.2308,34.4828,31.0345,88.8889
+2022/2023,Female,Disabled,WAEC,ward,Anyama,South South,Bayelsa,Ogbia,Anyama,,11,9,15,11,5,4,72.0,33.3333,26.6667,87.5
+2022/2023,Female,Disabled,WAEC,ward,Emeyal,South South,Bayelsa,Ogbia,Emeyal,,10,8,13,10,4,4,71.4286,34.6154,26.9231,85.7143
+2022/2023,Female,Disabled,WAEC,ward,Imiringi,South South,Bayelsa,Ogbia,Imiringi,,10,8,12,9,4,4,71.4286,32.0,28.0,85.7143
+2022/2023,Female,Disabled,WAEC,ward,Attissa I,South South,Bayelsa,Yenagoa,Attissa I,,12,10,15,12,5,5,73.0769,35.4839,29.0323,88.8889
+2022/2023,Female,Disabled,WAEC,ward,Attissa II,South South,Bayelsa,Yenagoa,Attissa II,,14,11,18,15,5,4,70.9677,36.1111,22.2222,87.5
+2022/2023,Female,Disabled,WAEC,ward,Attissa III,South South,Bayelsa,Yenagoa,Attissa III,,12,10,15,12,4,3,70.3704,35.4839,19.3548,83.3333
+2022/2023,Male,ALL,NABTEB,ward,Brass I,South South,Bayelsa,Brass,Brass I,,58,48,69,55,28,26,74.8031,34.7518,33.3333,91.4894
+2022/2023,Male,ALL,NABTEB,ward,Brass ward II,South South,Bayelsa,Brass,Brass ward II,,58,48,70,56,33,30,74.6032,34.965,38.4615,90.9091
+2022/2023,Male,ALL,NABTEB,ward,Cafe Farmosa,South South,Bayelsa,Brass,Cafe Farmosa,,75,62,99,77,46,42,75.0,34.5,38.0,92.1053
+2022/2023,Male,ALL,NABTEB,ward,Igbedi,South South,Bayelsa,Kolokuma/Opokuma,Igbedi,,55,45,68,54,35,33,74.1667,34.7826,42.029,93.1034
+2022/2023,Male,ALL,NABTEB,ward,Kaiama,South South,Bayelsa,Kolokuma/Opokuma,Kaiama,,59,49,73,57,31,28,74.6154,34.2282,34.8993,88.4615
+2022/2023,Male,ALL,NABTEB,ward,Kaiama/Olobiri,South South,Bayelsa,Kolokuma/Opokuma,Kaiama/Olobiri,,70,58,89,69,42,39,74.5098,34.4444,38.8889,91.4286
+2022/2023,Male,ALL,NABTEB,ward,Bassambiri I,South South,Bayelsa,Nembe,Bassambiri I,,69,57,86,67,43,40,74.8344,34.4828,40.8046,92.9577
+2022/2023,Male,ALL,NABTEB,ward,Bassambiri II,South South,Bayelsa,Nembe,Bassambiri II,,63,52,79,61,39,36,74.4526,34.375,40.625,92.3077
+2022/2023,Male,ALL,NABTEB,ward,Bassambiri III,South South,Bayelsa,Nembe,Bassambiri III,,59,49,74,59,32,28,75.1938,35.3333,35.3333,86.7925
+2022/2023,Male,ALL,NABTEB,ward,Anyama,South South,Bayelsa,Ogbia,Anyama,,61,50,75,59,34,30,74.4361,34.6405,36.6013,89.2857
+2022/2023,Male,ALL,NABTEB,ward,Emeyal,South South,Bayelsa,Ogbia,Emeyal,,56,46,70,56,37,34,74.5902,34.965,43.3566,90.3226
+2022/2023,Male,ALL,NABTEB,ward,Imiringi,South South,Bayelsa,Ogbia,Imiringi,,49,41,60,46,32,30,75.0,33.8843,43.8017,92.4528
+2022/2023,Male,ALL,NABTEB,ward,Attissa I,South South,Bayelsa,Yenagoa,Attissa I,,59,49,73,57,35,33,74.6154,34.4595,39.1892,93.1034
+2022/2023,Male,ALL,NABTEB,ward,Attissa II,South South,Bayelsa,Yenagoa,Attissa II,,63,52,77,61,35,32,74.4526,35.0318,36.9427,91.3793
+2022/2023,Male,ALL,NABTEB,ward,Attissa III,South South,Bayelsa,Yenagoa,Attissa III,,60,50,69,55,29,26,75.0,34.7518,34.7518,87.7551
+2022/2023,Male,ALL,NECO,ward,Brass I,South South,Bayelsa,Brass,Brass I,,106,78,123,97,50,46,67.0996,34.8,33.2,91.5663
+2022/2023,Male,ALL,NECO,ward,Brass ward II,South South,Bayelsa,Brass,Brass ward II,,103,76,129,103,53,51,66.8142,35.1145,33.5878,95.4545
+2022/2023,Male,ALL,NECO,ward,Cafe Farmosa,South South,Bayelsa,Brass,Cafe Farmosa,,138,102,176,141,76,72,66.8874,35.2941,35.5742,93.7008
+2022/2023,Male,ALL,NECO,ward,Igbedi,South South,Bayelsa,Kolokuma/Opokuma,Igbedi,,106,79,130,103,55,51,67.2414,34.8485,34.4697,93.4066
+2022/2023,Male,ALL,NECO,ward,Kaiama,South South,Bayelsa,Kolokuma/Opokuma,Kaiama,,100,74,122,97,47,44,67.1233,35.0806,31.4516,93.5897
+2022/2023,Male,ALL,NECO,ward,Kaiama/Olobiri,South South,Bayelsa,Kolokuma/Opokuma,Kaiama/Olobiri,,138,102,178,142,79,74,66.8874,35.1801,36.5651,92.4242
+2022/2023,Male,ALL,NECO,ward,Bassambiri I,South South,Bayelsa,Nembe,Bassambiri I,,120,89,155,124,64,60,66.5399,35.2381,33.9683,93.4579
+2022/2023,Male,ALL,NECO,ward,Bassambiri II,South South,Bayelsa,Nembe,Bassambiri II,,103,76,130,103,58,54,66.8142,34.981,36.5019,92.7083
+2022/2023,Male,ALL,NECO,ward,Bassambiri III,South South,Bayelsa,Nembe,Bassambiri III,,109,81,136,110,61,56,66.9456,35.5072,36.5942,91.0891
+2022/2023,Male,ALL,NECO,ward,Anyama,South South,Bayelsa,Ogbia,Anyama,,112,83,137,110,58,54,66.9388,35.2518,34.5324,92.7083
+2022/2023,Male,ALL,NECO,ward,Emeyal,South South,Bayelsa,Ogbia,Emeyal,,102,75,128,102,56,54,66.8161,35.1351,36.2934,94.6809
+2022/2023,Male,ALL,NECO,ward,Imiringi,South South,Bayelsa,Ogbia,Imiringi,,96,71,119,95,56,51,67.1429,35.2697,38.5892,90.3226
+2022/2023,Male,ALL,NECO,ward,Attissa I,South South,Bayelsa,Yenagoa,Attissa I,,117,87,143,114,60,57,66.9261,35.1724,34.4828,95.0
+2022/2023,Male,ALL,NECO,ward,Attissa II,South South,Bayelsa,Yenagoa,Attissa II,,118,87,141,113,58,54,66.7954,35.1916,33.7979,92.7835
+2022/2023,Male,ALL,NECO,ward,Attissa III,South South,Bayelsa,Yenagoa,Attissa III,,113,84,139,111,58,53,66.9355,35.1064,34.0426,90.625
+2022/2023,Male,ALL,WAEC,ward,Brass I,South South,Bayelsa,Brass,Brass I,,134,107,162,129,77,70,72.0137,34.9544,38.9058,90.625
+2022/2023,Male,ALL,WAEC,ward,Brass ward II,South South,Bayelsa,Brass,Brass ward II,,146,117,178,142,84,78,72.1875,35.1801,38.7812,92.1429
+2022/2023,Male,ALL,WAEC,ward,Cafe Farmosa,South South,Bayelsa,Brass,Cafe Farmosa,,175,140,221,174,115,106,72.0627,34.8214,42.8571,91.1458
+2022/2023,Male,ALL,WAEC,ward,Igbedi,South South,Bayelsa,Kolokuma/Opokuma,Igbedi,,131,104,159,126,79,71,72.028,35.0932,40.6832,90.0763
+2022/2023,Male,ALL,WAEC,ward,Kaiama,South South,Bayelsa,Kolokuma/Opokuma,Kaiama,,136,109,168,133,74,69,72.1477,34.8974,36.0704,92.6829
+2022/2023,Male,ALL,WAEC,ward,Kaiama/Olobiri,South South,Bayelsa,Kolokuma/Opokuma,Kaiama/Olobiri,,177,141,225,179,115,103,72.093,35.0109,42.0131,89.0625
+2022/2023,Male,ALL,WAEC,ward,Bassambiri I,South South,Bayelsa,Nembe,Bassambiri I,,160,128,202,160,91,83,72.2857,34.7932,36.983,90.7895
+2022/2023,Male,ALL,WAEC,ward,Bassambiri II,South South,Bayelsa,Nembe,Bassambiri II,,147,117,181,143,91,84,72.0497,34.7826,41.3043,92.1053
+2022/2023,Male,ALL,WAEC,ward,Bassambiri III,South South,Bayelsa,Nembe,Bassambiri III,,132,105,166,131,78,73,72.2222,34.8214,38.6905,93.0769
+2022/2023,Male,ALL,WAEC,ward,Anyama,South South,Bayelsa,Ogbia,Anyama,,152,121,191,151,88,81,72.0721,34.8837,37.9845,91.8367
+2022/2023,Male,ALL,WAEC,ward,Emeyal,South South,Bayelsa,Ogbia,Emeyal,,127,102,159,125,76,72,72.043,34.7826,39.441,94.4882
+2022/2023,Male,ALL,WAEC,ward,Imiringi,South South,Bayelsa,Ogbia,Imiringi,,130,104,160,126,83,77,72.1831,34.8765,42.5926,92.029
+2022/2023,Male,ALL,WAEC,ward,Attissa I,South South,Bayelsa,Yenagoa,Attissa I,,154,123,191,152,93,84,72.1068,35.0515,39.9485,90.3226
+2022/2023,Male,ALL,WAEC,ward,Attissa II,South South,Bayelsa,Yenagoa,Attissa II,,168,135,210,167,96,89,72.2826,34.8946,37.4707,92.5
+2022/2023,Male,ALL,WAEC,ward,Attissa III,South South,Bayelsa,Yenagoa,Attissa III,,142,113,169,133,74,69,72.2581,34.6939,35.8601,92.6829
+2022/2023,Male,Disabled,NABTEB,ward,Brass I,South South,Bayelsa,Brass,Brass I,,5,5,6,4,1,1,75.0,30.7692,15.3846,50.0
+2022/2023,Male,Disabled,NABTEB,ward,Brass ward II,South South,Bayelsa,Brass,Brass ward II,,5,5,6,4,4,4,75.0,30.7692,53.8462,85.7143
+2022/2023,Male,Disabled,NABTEB,ward,Cafe Farmosa,South South,Bayelsa,Brass,Cafe Farmosa,,6,5,7,6,5,5,76.9231,35.7143,64.2857,88.8889
+2022/2023,Male,Disabled,NABTEB,ward,Igbedi,South South,Bayelsa,Kolokuma/Opokuma,Igbedi,,5,4,5,4,5,5,72.7273,36.3636,81.8182,88.8889
+2022/2023,Male,Disabled,NABTEB,ward,Kaiama,South South,Bayelsa,Kolokuma/Opokuma,Kaiama,,5,5,6,4,4,4,75.0,30.7692,53.8462,85.7143
+2022/2023,Male,Disabled,NABTEB,ward,Kaiama/Olobiri,South South,Bayelsa,Kolokuma/Opokuma,Kaiama/Olobiri,,5,5,6,4,5,5,75.0,30.7692,69.2308,88.8889
+2022/2023,Male,Disabled,NABTEB,ward,Bassambiri I,South South,Bayelsa,Nembe,Bassambiri I,,6,5,7,6,5,5,76.9231,35.7143,64.2857,88.8889
+2022/2023,Male,Disabled,NABTEB,ward,Bassambiri II,South South,Bayelsa,Nembe,Bassambiri II,,5,5,6,4,4,4,75.0,30.7692,53.8462,85.7143
+2022/2023,Male,Disabled,NABTEB,ward,Bassambiri III,South South,Bayelsa,Nembe,Bassambiri III,,6,5,7,6,4,4,76.9231,35.7143,50.0,85.7143
+2022/2023,Male,Disabled,NABTEB,ward,Anyama,South South,Bayelsa,Ogbia,Anyama,,5,4,5,4,4,4,72.7273,36.3636,63.6364,85.7143
+2022/2023,Male,Disabled,NABTEB,ward,Emeyal,South South,Bayelsa,Ogbia,Emeyal,,5,5,6,4,5,5,75.0,30.7692,69.2308,88.8889
+2022/2023,Male,Disabled,NABTEB,ward,Imiringi,South South,Bayelsa,Ogbia,Imiringi,,5,4,5,4,5,5,72.7273,36.3636,81.8182,88.8889
+2022/2023,Male,Disabled,NABTEB,ward,Attissa I,South South,Bayelsa,Yenagoa,Attissa I,,5,5,6,4,5,5,75.0,30.7692,69.2308,88.8889
+2022/2023,Male,Disabled,NABTEB,ward,Attissa II,South South,Bayelsa,Yenagoa,Attissa II,,6,5,7,6,4,4,71.4286,35.7143,50.0,85.7143
+2022/2023,Male,Disabled,NABTEB,ward,Attissa III,South South,Bayelsa,Yenagoa,Attissa III,,5,5,6,4,4,4,75.0,30.7692,53.8462,85.7143
+2022/2023,Male,Disabled,NECO,ward,Brass I,South South,Bayelsa,Brass,Brass I,,8,6,10,9,4,4,66.6667,38.0952,33.3333,85.7143
+2022/2023,Male,Disabled,NECO,ward,Brass ward II,South South,Bayelsa,Brass,Brass ward II,,8,6,10,9,4,4,70.5882,38.0952,33.3333,85.7143
+2022/2023,Male,Disabled,NECO,ward,Cafe Farmosa,South South,Bayelsa,Brass,Cafe Farmosa,,11,8,14,11,4,4,65.2174,35.7143,25.0,85.7143
+2022/2023,Male,Disabled,NECO,ward,Igbedi,South South,Bayelsa,Kolokuma/Opokuma,Igbedi,,7,5,8,7,4,4,66.6667,35.2941,41.1765,85.7143
+2022/2023,Male,Disabled,NECO,ward,Kaiama,South South,Bayelsa,Kolokuma/Opokuma,Kaiama,,8,6,9,8,4,4,70.5882,36.8421,36.8421,85.7143
+2022/2023,Male,Disabled,NECO,ward,Kaiama/Olobiri,South South,Bayelsa,Kolokuma/Opokuma,Kaiama/Olobiri,,9,7,12,10,4,4,70.0,36.0,28.0,85.7143
+2022/2023,Male,Disabled,NECO,ward,Bassambiri I,South South,Bayelsa,Nembe,Bassambiri I,,9,7,12,10,4,4,65.0,36.0,28.0,85.7143
+2022/2023,Male,Disabled,NECO,ward,Bassambiri II,South South,Bayelsa,Nembe,Bassambiri II,,9,7,12,10,4,4,65.0,36.0,28.0,85.7143
+2022/2023,Male,Disabled,NECO,ward,Bassambiri III,South South,Bayelsa,Nembe,Bassambiri III,,9,7,11,10,4,4,65.0,39.1304,30.4348,85.7143
+2022/2023,Male,Disabled,NECO,ward,Anyama,South South,Bayelsa,Ogbia,Anyama,,9,7,10,9,4,4,68.4211,38.0952,33.3333,85.7143
+2022/2023,Male,Disabled,NECO,ward,Emeyal,South South,Bayelsa,Ogbia,Emeyal,,8,6,9,8,4,4,64.7059,36.8421,36.8421,85.7143
+2022/2023,Male,Disabled,NECO,ward,Imiringi,South South,Bayelsa,Ogbia,Imiringi,,8,6,9,8,4,4,64.7059,38.8889,38.8889,85.7143
+2022/2023,Male,Disabled,NECO,ward,Attissa I,South South,Bayelsa,Yenagoa,Attissa I,,10,7,12,10,4,4,66.6667,37.5,29.1667,85.7143
+2022/2023,Male,Disabled,NECO,ward,Attissa II,South South,Bayelsa,Yenagoa,Attissa II,,10,7,13,10,4,4,63.6364,34.6154,26.9231,85.7143
+2022/2023,Male,Disabled,NECO,ward,Attissa III,South South,Bayelsa,Yenagoa,Attissa III,,9,7,12,10,4,4,70.0,37.5,29.1667,85.7143
+2022/2023,Male,Disabled,WAEC,ward,Brass I,South South,Bayelsa,Brass,Brass I,,10,8,12,9,4,4,72.7273,33.3333,29.1667,85.7143
+2022/2023,Male,Disabled,WAEC,ward,Brass ward II,South South,Bayelsa,Brass,Brass ward II,,11,9,14,11,5,5,72.0,34.4828,31.0345,88.8889
+2022/2023,Male,Disabled,WAEC,ward,Cafe Farmosa,South South,Bayelsa,Brass,Cafe Farmosa,,14,11,18,15,8,7,70.9677,35.1351,35.1351,84.6154
+2022/2023,Male,Disabled,WAEC,ward,Igbedi,South South,Bayelsa,Kolokuma/Opokuma,Igbedi,,10,8,11,9,4,4,71.4286,34.7826,30.4348,85.7143
+2022/2023,Male,Disabled,WAEC,ward,Kaiama,South South,Bayelsa,Kolokuma/Opokuma,Kaiama,,11,9,13,10,4,4,73.913,34.6154,26.9231,85.7143
+2022/2023,Male,Disabled,WAEC,ward,Kaiama/Olobiri,South South,Bayelsa,Kolokuma/Opokuma,Kaiama/Olobiri,,11,9,15,12,5,5,72.0,36.6667,30.0,88.8889
+2022/2023,Male,Disabled,WAEC,ward,Bassambiri I,South South,Bayelsa,Nembe,Bassambiri I,,12,10,16,12,7,6,74.0741,33.3333,33.3333,90.9091
+2022/2023,Male,Disabled,WAEC,ward,Bassambiri II,South South,Bayelsa,Nembe,Bassambiri II,,12,10,15,11,5,5,70.3704,32.2581,29.0323,88.8889
+2022/2023,Male,Disabled,WAEC,ward,Bassambiri III,South South,Bayelsa,Nembe,Bassambiri III,,11,9,14,10,7,6,70.8333,32.1429,39.2857,90.9091
+2022/2023,Male,Disabled,WAEC,ward,Anyama,South South,Bayelsa,Ogbia,Anyama,,11,9,14,11,4,4,72.0,34.4828,24.1379,85.7143
+2022/2023,Male,Disabled,WAEC,ward,Emeyal,South South,Bayelsa,Ogbia,Emeyal,,10,8,13,10,5,5,71.4286,34.6154,34.6154,88.8889
+2022/2023,Male,Disabled,WAEC,ward,Imiringi,South South,Bayelsa,Ogbia,Imiringi,,9,7,12,9,4,4,70.0,33.3333,29.1667,85.7143
+2022/2023,Male,Disabled,WAEC,ward,Attissa I,South South,Bayelsa,Yenagoa,Attissa I,,13,10,16,13,5,5,71.4286,36.3636,27.2727,88.8889
+2022/2023,Male,Disabled,WAEC,ward,Attissa II,South South,Bayelsa,Yenagoa,Attissa II,,14,11,18,15,5,5,73.3333,36.1111,25.0,88.8889
+2022/2023,Male,Disabled,WAEC,ward,Attissa III,South South,Bayelsa,Yenagoa,Attissa III,,12,10,15,11,5,5,73.0769,33.3333,30.0,88.8889
+2023/2024,Female,ALL,NABTEB,ward,Brass I,South South,Bayelsa,Brass,Brass I,,59,53,72,64,17,17,80.0,39.0411,19.863,96.5517
+2023/2024,Female,ALL,NABTEB,ward,Brass ward II,South South,Bayelsa,Brass,Brass ward II,,63,55,75,67,20,19,79.562,39.2157,22.2222,91.1765
+2023/2024,Female,ALL,NABTEB,ward,Cafe Farmosa,South South,Bayelsa,Brass,Cafe Farmosa,,78,68,100,87,27,25,79.4118,38.6139,22.2772,91.1111
+2023/2024,Female,ALL,NABTEB,ward,Igbedi,South South,Bayelsa,Kolokuma/Opokuma,Igbedi,,60,54,77,67,22,19,80.303,38.4615,23.0769,86.1111
+2023/2024,Female,ALL,NABTEB,ward,Kaiama,South South,Bayelsa,Kolokuma/Opokuma,Kaiama,,64,57,77,68,17,16,80.1418,39.1026,18.5897,93.1034
+2023/2024,Female,ALL,NABTEB,ward,Kaiama/Olobiri,South South,Bayelsa,Kolokuma/Opokuma,Kaiama/Olobiri,,79,70,100,88,29,27,79.7688,38.9163,24.1379,91.8367
+2023/2024,Female,ALL,NABTEB,ward,Bassambiri I,South South,Bayelsa,Nembe,Bassambiri I,,69,61,84,74,23,22,80.0,38.8235,22.3529,97.3684
+2023/2024,Female,ALL,NABTEB,ward,Bassambiri II,South South,Bayelsa,Nembe,Bassambiri II,,57,50,71,64,19,18,79.8387,39.5833,21.5278,93.5484
+2023/2024,Female,ALL,NABTEB,ward,Bassambiri III,South South,Bayelsa,Nembe,Bassambiri III,,64,57,82,72,23,20,80.0,38.5542,22.8916,86.8421
+2023/2024,Female,ALL,NABTEB,ward,Anyama,South South,Bayelsa,Ogbia,Anyama,,65,58,78,68,22,20,80.2817,38.6076,23.4177,89.1892
+2023/2024,Female,ALL,NABTEB,ward,Emeyal,South South,Bayelsa,Ogbia,Emeyal,,63,56,82,73,23,22,79.7101,39.1566,22.8916,94.7368
+2023/2024,Female,ALL,NABTEB,ward,Imiringi,South South,Bayelsa,Ogbia,Imiringi,,59,53,76,68,22,20,80.0,39.3548,23.2258,91.6667
+2023/2024,Female,ALL,NABTEB,ward,Attissa I,South South,Bayelsa,Yenagoa,Attissa I,,63,56,76,67,23,20,80.292,38.7097,25.1613,84.6154
+2023/2024,Female,ALL,NABTEB,ward,Attissa II,South South,Bayelsa,Yenagoa,Attissa II,,69,61,84,74,22,21,80.1325,38.8235,21.7647,94.5946
+2023/2024,Female,ALL,NABTEB,ward,Attissa III,South South,Bayelsa,Yenagoa,Attissa III,,63,56,76,68,20,18,80.4348,39.3548,21.2903,87.8788
+2023/2024,Female,ALL,NECO,ward,Brass I,South South,Bayelsa,Brass,Brass I,,107,86,132,116,33,31,72.6496,38.806,20.5224,92.7273
+2023/2024,Female,ALL,NECO,ward,Brass ward II,South South,Bayelsa,Brass,Brass ward II,,108,86,132,115,31,31,72.4576,38.4328,19.403,98.0769
+2023/2024,Female,ALL,NECO,ward,Cafe Farmosa,South South,Bayelsa,Brass,Cafe Farmosa,,138,110,173,152,46,43,72.4252,38.6364,21.5909,93.4211
+2023/2024,Female,ALL,NECO,ward,Igbedi,South South,Bayelsa,Kolokuma/Opokuma,Igbedi,,106,85,133,116,34,31,72.7273,38.6617,21.1896,91.2281
+2023/2024,Female,ALL,NECO,ward,Kaiama,South South,Bayelsa,Kolokuma/Opokuma,Kaiama,,112,90,137,120,31,29,72.2449,38.3513,18.638,92.3077
+2023/2024,Female,ALL,NECO,ward,Kaiama/Olobiri,South South,Bayelsa,Kolokuma/Opokuma,Kaiama/Olobiri,,143,115,175,154,47,44,72.6115,38.8732,21.9718,93.5897
+2023/2024,Female,ALL,NECO,ward,Bassambiri I,South South,Bayelsa,Nembe,Bassambiri I,,125,100,155,136,37,33,72.5275,38.7302,19.3651,90.1639
+2023/2024,Female,ALL,NECO,ward,Bassambiri II,South South,Bayelsa,Nembe,Bassambiri II,,106,85,137,121,32,29,72.5322,38.8489,19.4245,88.8889
+2023/2024,Female,ALL,NECO,ward,Bassambiri III,South South,Bayelsa,Nembe,Bassambiri III,,123,99,154,134,36,33,72.4907,38.4615,19.2308,91.6667
+2023/2024,Female,ALL,NECO,ward,Anyama,South South,Bayelsa,Ogbia,Anyama,,114,92,144,126,35,32,72.4,38.6986,19.863,91.3793
+2023/2024,Female,ALL,NECO,ward,Emeyal,South South,Bayelsa,Ogbia,Emeyal,,116,94,147,129,38,36,72.549,38.5906,21.1409,93.6508
+2023/2024,Female,ALL,NECO,ward,Imiringi,South South,Bayelsa,Ogbia,Imiringi,,113,91,137,120,36,33,72.4696,38.3513,21.5054,91.6667
+2023/2024,Female,ALL,NECO,ward,Attissa I,South South,Bayelsa,Yenagoa,Attissa I,,125,101,149,131,40,36,72.6277,38.6139,21.7822,90.9091
+2023/2024,Female,ALL,NECO,ward,Attissa II,South South,Bayelsa,Yenagoa,Attissa II,,124,100,158,139,40,39,72.7941,38.75,20.625,96.9697
+2023/2024,Female,ALL,NECO,ward,Attissa III,South South,Bayelsa,Yenagoa,Attissa III,,117,94,141,124,33,31,72.2656,38.8112,19.2308,94.5455
+2023/2024,Female,ALL,WAEC,ward,Brass I,South South,Bayelsa,Brass,Brass I,,138,119,173,153,47,43,77.5578,38.9205,22.4432,89.8734
+2023/2024,Female,ALL,WAEC,ward,Brass ward II,South South,Bayelsa,Brass,Brass ward II,,140,120,175,154,49,45,77.7778,38.8732,23.0986,91.4634
+2023/2024,Female,ALL,WAEC,ward,Cafe Farmosa,South South,Bayelsa,Brass,Cafe Farmosa,,196,169,253,221,72,66,77.6744,38.5965,23.3918,91.6667
+2023/2024,Female,ALL,WAEC,ward,Igbedi,South South,Bayelsa,Kolokuma/Opokuma,Igbedi,,142,122,174,153,48,45,77.7419,38.7006,22.5989,93.75
+2023/2024,Female,ALL,WAEC,ward,Kaiama,South South,Bayelsa,Kolokuma/Opokuma,Kaiama,,150,129,184,162,46,42,77.7439,38.874,20.6434,89.6104
+2023/2024,Female,ALL,WAEC,ward,Kaiama/Olobiri,South South,Bayelsa,Kolokuma/Opokuma,Kaiama/Olobiri,,199,170,247,217,71,66,77.4713,38.6454,23.506,92.3729
+2023/2024,Female,ALL,WAEC,ward,Bassambiri I,South South,Bayelsa,Nembe,Bassambiri I,,156,134,190,167,57,51,77.4854,38.601,24.6114,89.4737
+2023/2024,Female,ALL,WAEC,ward,Bassambiri II,South South,Bayelsa,Nembe,Bassambiri II,,140,120,174,152,48,45,77.451,38.4181,22.5989,92.5
+2023/2024,Female,ALL,WAEC,ward,Bassambiri III,South South,Bayelsa,Nembe,Bassambiri III,,165,142,208,182,59,53,77.5623,38.6256,23.2227,89.7959
+2023/2024,Female,ALL,WAEC,ward,Anyama,South South,Bayelsa,Ogbia,Anyama,,163,140,203,179,55,50,77.5281,38.835,22.0874,91.2088
+2023/2024,Female,ALL,WAEC,ward,Emeyal,South South,Bayelsa,Ogbia,Emeyal,,155,134,193,169,56,53,77.6471,38.5204,23.9796,93.617
+2023/2024,Female,ALL,WAEC,ward,Imiringi,South South,Bayelsa,Ogbia,Imiringi,,143,123,175,153,48,45,77.707,38.5915,22.5352,92.5
+2023/2024,Female,ALL,WAEC,ward,Attissa I,South South,Bayelsa,Yenagoa,Attissa I,,159,137,199,173,57,53,77.5862,38.4615,23.5732,92.6316
+2023/2024,Female,ALL,WAEC,ward,Attissa II,South South,Bayelsa,Yenagoa,Attissa II,,174,150,212,186,61,57,77.6903,38.6047,23.7209,92.1569
+2023/2024,Female,ALL,WAEC,ward,Attissa III,South South,Bayelsa,Yenagoa,Attissa III,,161,139,194,170,52,48,77.6204,38.5787,21.8274,93.0233
+2023/2024,Female,Disabled,NABTEB,ward,Brass I,South South,Bayelsa,Brass,Brass I,,6,6,6,7,2,2,84.6154,46.1538,30.7692,75.0
+2023/2024,Female,Disabled,NABTEB,ward,Brass ward II,South South,Bayelsa,Brass,Brass ward II,,6,6,6,7,4,3,84.6154,46.1538,46.1538,83.3333
+2023/2024,Female,Disabled,NABTEB,ward,Cafe Farmosa,South South,Bayelsa,Brass,Cafe Farmosa,,6,6,8,8,4,3,78.5714,41.1765,35.2941,83.3333
+2023/2024,Female,Disabled,NABTEB,ward,Igbedi,South South,Bayelsa,Kolokuma/Opokuma,Igbedi,,6,6,6,7,4,3,84.6154,46.1538,46.1538,83.3333
+2023/2024,Female,Disabled,NABTEB,ward,Kaiama,South South,Bayelsa,Kolokuma/Opokuma,Kaiama,,6,6,6,7,4,3,84.6154,46.1538,46.1538,83.3333
+2023/2024,Female,Disabled,NABTEB,ward,Kaiama/Olobiri,South South,Bayelsa,Kolokuma/Opokuma,Kaiama/Olobiri,,6,6,6,7,4,3,84.6154,46.1538,46.1538,83.3333
+2023/2024,Female,Disabled,NABTEB,ward,Bassambiri I,South South,Bayelsa,Nembe,Bassambiri I,,5,5,6,7,4,3,83.3333,46.1538,46.1538,83.3333
+2023/2024,Female,Disabled,NABTEB,ward,Bassambiri II,South South,Bayelsa,Nembe,Bassambiri II,,6,6,6,7,4,3,84.6154,46.1538,46.1538,83.3333
+2023/2024,Female,Disabled,NABTEB,ward,Bassambiri III,South South,Bayelsa,Nembe,Bassambiri III,,6,6,7,7,4,3,78.5714,40.0,40.0,83.3333
+2023/2024,Female,Disabled,NABTEB,ward,Anyama,South South,Bayelsa,Ogbia,Anyama,,5,5,6,7,4,3,83.3333,46.1538,46.1538,83.3333
+2023/2024,Female,Disabled,NABTEB,ward,Emeyal,South South,Bayelsa,Ogbia,Emeyal,,5,5,6,7,4,3,83.3333,46.1538,46.1538,83.3333
+2023/2024,Female,Disabled,NABTEB,ward,Imiringi,South South,Bayelsa,Ogbia,Imiringi,,5,5,6,7,4,3,83.3333,46.1538,46.1538,83.3333
+2023/2024,Female,Disabled,NABTEB,ward,Attissa I,South South,Bayelsa,Yenagoa,Attissa I,,5,5,6,7,4,3,83.3333,46.1538,46.1538,83.3333
+2023/2024,Female,Disabled,NABTEB,ward,Attissa II,South South,Bayelsa,Yenagoa,Attissa II,,7,6,7,7,4,3,80.0,40.0,40.0,83.3333
+2023/2024,Female,Disabled,NABTEB,ward,Attissa III,South South,Bayelsa,Yenagoa,Attissa III,,6,6,6,7,4,3,84.6154,46.1538,46.1538,83.3333
+2023/2024,Female,Disabled,NECO,ward,Brass I,South South,Bayelsa,Brass,Brass I,,8,6,9,8,2,2,70.5882,36.8421,21.0526,75.0
+2023/2024,Female,Disabled,NECO,ward,Brass ward II,South South,Bayelsa,Brass,Brass ward II,,8,7,10,9,2,2,72.2222,40.0,20.0,75.0
+2023/2024,Female,Disabled,NECO,ward,Cafe Farmosa,South South,Bayelsa,Brass,Cafe Farmosa,,11,9,14,12,2,2,72.0,37.931,13.7931,75.0
+2023/2024,Female,Disabled,NECO,ward,Igbedi,South South,Bayelsa,Kolokuma/Opokuma,Igbedi,,7,6,9,8,2,2,75.0,36.8421,21.0526,75.0
+2023/2024,Female,Disabled,NECO,ward,Kaiama,South South,Bayelsa,Kolokuma/Opokuma,Kaiama,,9,7,11,9,2,2,73.6842,36.3636,18.1818,75.0
+2023/2024,Female,Disabled,NECO,ward,Kaiama/Olobiri,South South,Bayelsa,Kolokuma/Opokuma,Kaiama/Olobiri,,10,8,11,10,2,2,71.4286,39.1304,17.3913,75.0
+2023/2024,Female,Disabled,NECO,ward,Bassambiri I,South South,Bayelsa,Nembe,Bassambiri I,,9,7,11,10,2,2,70.0,39.1304,17.3913,75.0
+2023/2024,Female,Disabled,NECO,ward,Bassambiri II,South South,Bayelsa,Nembe,Bassambiri II,,9,7,12,10,2,2,73.6842,37.5,16.6667,75.0
+2023/2024,Female,Disabled,NECO,ward,Bassambiri III,South South,Bayelsa,Nembe,Bassambiri III,,10,8,13,11,2,2,72.7273,37.037,14.8148,75.0
+2023/2024,Female,Disabled,NECO,ward,Anyama,South South,Bayelsa,Ogbia,Anyama,,9,7,12,11,2,2,70.0,40.0,16.0,75.0
+2023/2024,Female,Disabled,NECO,ward,Emeyal,South South,Bayelsa,Ogbia,Emeyal,,8,7,10,9,2,2,72.2222,40.0,20.0,75.0
+2023/2024,Female,Disabled,NECO,ward,Imiringi,South South,Bayelsa,Ogbia,Imiringi,,9,7,11,10,2,2,73.6842,39.1304,17.3913,75.0
+2023/2024,Female,Disabled,NECO,ward,Attissa I,South South,Bayelsa,Yenagoa,Attissa I,,9,7,11,10,2,2,70.0,39.1304,17.3913,75.0
+2023/2024,Female,Disabled,NECO,ward,Attissa II,South South,Bayelsa,Yenagoa,Attissa II,,11,9,14,12,4,3,72.0,37.931,20.6897,83.3333
+2023/2024,Female,Disabled,NECO,ward,Attissa III,South South,Bayelsa,Yenagoa,Attissa III,,10,8,12,11,2,2,71.4286,40.0,16.0,75.0
+2023/2024,Female,Disabled,WAEC,ward,Brass I,South South,Bayelsa,Brass,Brass I,,11,9,14,13,2,2,75.0,42.8571,14.2857,75.0
+2023/2024,Female,Disabled,WAEC,ward,Brass ward II,South South,Bayelsa,Brass,Brass ward II,,11,9,13,12,2,2,78.2609,40.7407,14.8148,75.0
+2023/2024,Female,Disabled,WAEC,ward,Cafe Farmosa,South South,Bayelsa,Brass,Cafe Farmosa,,16,14,22,19,5,5,77.7778,38.6364,20.4545,88.8889
+2023/2024,Female,Disabled,WAEC,ward,Igbedi,South South,Bayelsa,Kolokuma/Opokuma,Igbedi,,10,8,12,11,2,2,76.1905,41.6667,16.6667,75.0
+2023/2024,Female,Disabled,WAEC,ward,Kaiama,South South,Bayelsa,Kolokuma/Opokuma,Kaiama,,11,10,14,12,2,2,79.1667,39.2857,14.2857,75.0
+2023/2024,Female,Disabled,WAEC,ward,Kaiama/Olobiri,South South,Bayelsa,Kolokuma/Opokuma,Kaiama/Olobiri,,11,10,14,13,2,2,76.0,41.3793,13.7931,75.0
+2023/2024,Female,Disabled,WAEC,ward,Bassambiri I,South South,Bayelsa,Nembe,Bassambiri I,,12,11,15,12,4,4,77.7778,36.6667,23.3333,85.7143
+2023/2024,Female,Disabled,WAEC,ward,Bassambiri II,South South,Bayelsa,Nembe,Bassambiri II,,11,9,14,12,4,3,75.0,37.931,20.6897,83.3333
+2023/2024,Female,Disabled,WAEC,ward,Bassambiri III,South South,Bayelsa,Nembe,Bassambiri III,,14,12,17,15,4,4,76.6667,37.1429,20.0,85.7143
+2023/2024,Female,Disabled,WAEC,ward,Anyama,South South,Bayelsa,Ogbia,Anyama,,13,11,16,15,4,3,78.5714,40.625,18.75,83.3333
+2023/2024,Female,Disabled,WAEC,ward,Emeyal,South South,Bayelsa,Ogbia,Emeyal,,11,10,15,13,4,4,80.0,38.7097,22.5806,85.7143
+2023/2024,Female,Disabled,WAEC,ward,Imiringi,South South,Bayelsa,Ogbia,Imiringi,,11,9,14,12,4,3,78.2609,39.2857,21.4286,83.3333
+2023/2024,Female,Disabled,WAEC,ward,Attissa I,South South,Bayelsa,Yenagoa,Attissa I,,13,11,16,15,4,3,75.8621,39.3939,18.1818,83.3333
+2023/2024,Female,Disabled,WAEC,ward,Attissa II,South South,Bayelsa,Yenagoa,Attissa II,,16,14,21,18,5,4,77.1429,38.0952,19.0476,87.5
+2023/2024,Female,Disabled,WAEC,ward,Attissa III,South South,Bayelsa,Yenagoa,Attissa III,,14,12,16,15,4,3,77.4194,39.3939,18.1818,83.3333
+2023/2024,Male,ALL,NABTEB,ward,Brass I,South South,Bayelsa,Brass,Brass I,,60,53,75,67,23,21,80.1527,39.2157,24.8366,92.1053
+2023/2024,Male,ALL,NABTEB,ward,Brass ward II,South South,Bayelsa,Brass,Brass ward II,,64,57,80,70,25,21,79.4326,38.8889,25.3086,85.3659
+2023/2024,Male,ALL,NABTEB,ward,Cafe Farmosa,South South,Bayelsa,Brass,Cafe Farmosa,,79,70,101,89,32,29,79.3103,39.0244,25.8537,90.566
+2023/2024,Male,ALL,NABTEB,ward,Igbedi,South South,Bayelsa,Kolokuma/Opokuma,Igbedi,,59,53,70,61,21,18,80.0,38.4615,24.4755,85.7143
+2023/2024,Male,ALL,NABTEB,ward,Kaiama,South South,Bayelsa,Kolokuma/Opokuma,Kaiama,,61,54,77,68,22,20,79.6992,39.1026,23.7179,89.1892
+2023/2024,Male,ALL,NABTEB,ward,Kaiama/Olobiri,South South,Bayelsa,Kolokuma/Opokuma,Kaiama/Olobiri,,76,67,99,87,31,29,80.1205,38.806,25.8706,92.3077
+2023/2024,Male,ALL,NABTEB,ward,Bassambiri I,South South,Bayelsa,Nembe,Bassambiri I,,74,66,92,82,28,27,79.7546,39.2473,24.7312,95.6522
+2023/2024,Male,ALL,NABTEB,ward,Bassambiri II,South South,Bayelsa,Nembe,Bassambiri II,,63,56,79,69,23,23,79.8561,38.75,24.375,97.4359
+2023/2024,Male,ALL,NABTEB,ward,Bassambiri III,South South,Bayelsa,Nembe,Bassambiri III,,61,54,73,65,20,17,79.6992,38.9262,22.1477,84.8485
+2023/2024,Male,ALL,NABTEB,ward,Anyama,South South,Bayelsa,Ogbia,Anyama,,68,60,80,70,24,22,79.7297,38.8889,24.6914,92.5
+2023/2024,Male,ALL,NABTEB,ward,Emeyal,South South,Bayelsa,Ogbia,Emeyal,,58,51,71,63,22,21,80.1587,38.6207,24.8276,97.2222
+2023/2024,Male,ALL,NABTEB,ward,Imiringi,South South,Bayelsa,Ogbia,Imiringi,,57,50,68,60,20,18,79.8387,38.8489,24.4604,88.2353
+2023/2024,Male,ALL,NABTEB,ward,Attissa I,South South,Bayelsa,Yenagoa,Attissa I,,65,57,80,70,24,21,79.5775,38.8889,24.6914,87.5
+2023/2024,Male,ALL,NABTEB,ward,Attissa II,South South,Bayelsa,Yenagoa,Attissa II,,69,60,87,76,25,24,79.3333,38.6364,23.8636,92.8571
+2023/2024,Male,ALL,NABTEB,ward,Attissa III,South South,Bayelsa,Yenagoa,Attissa III,,59,53,73,65,23,21,80.0,38.9262,25.5034,92.1053
+2023/2024,Male,ALL,NECO,ward,Brass I,South South,Bayelsa,Brass,Brass I,,106,85,133,116,35,33,72.4138,38.6617,21.5613,93.1034
+2023/2024,Male,ALL,NECO,ward,Brass ward II,South South,Bayelsa,Brass,Brass ward II,,112,90,137,120,37,34,72.3577,38.3513,22.2222,90.3226
+2023/2024,Male,ALL,NECO,ward,Cafe Farmosa,South South,Bayelsa,Brass,Cafe Farmosa,,144,115,183,161,53,49,72.381,38.7097,23.6559,93.1818
+2023/2024,Male,ALL,NECO,ward,Igbedi,South South,Bayelsa,Kolokuma/Opokuma,Igbedi,,113,91,138,122,37,35,72.4696,38.79,21.7082,95.082
+2023/2024,Male,ALL,NECO,ward,Kaiama,South South,Bayelsa,Kolokuma/Opokuma,Kaiama,,109,87,130,114,34,31,72.2689,38.7833,21.673,89.4737
+2023/2024,Male,ALL,NECO,ward,Kaiama/Olobiri,South South,Bayelsa,Kolokuma/Opokuma,Kaiama/Olobiri,,147,118,191,169,52,48,72.5857,38.9175,22.4227,91.954
+2023/2024,Male,ALL,NECO,ward,Bassambiri I,South South,Bayelsa,Nembe,Bassambiri I,,131,105,162,141,47,44,72.4739,38.2979,23.7082,93.5897
+2023/2024,Male,ALL,NECO,ward,Bassambiri II,South South,Bayelsa,Nembe,Bassambiri II,,117,94,142,125,37,36,72.3735,38.8889,21.5278,96.7742
+2023/2024,Male,ALL,NECO,ward,Bassambiri III,South South,Bayelsa,Nembe,Bassambiri III,,113,91,140,122,35,34,72.5806,38.3803,20.7746,94.9153
+2023/2024,Male,ALL,NECO,ward,Anyama,South South,Bayelsa,Ogbia,Anyama,,111,89,135,118,34,33,72.314,38.6861,20.8029,96.4912
+2023/2024,Male,ALL,NECO,ward,Emeyal,South South,Bayelsa,Ogbia,Emeyal,,109,87,135,118,37,35,72.3849,38.5455,22.5455,93.5484
+2023/2024,Male,ALL,NECO,ward,Imiringi,South South,Bayelsa,Ogbia,Imiringi,,103,83,131,114,39,36,72.5664,38.3459,24.4361,92.3077
+2023/2024,Male,ALL,NECO,ward,Attissa I,South South,Bayelsa,Yenagoa,Attissa I,,122,98,155,134,45,42,72.3881,38.0952,23.8095,92.0
+2023/2024,Male,ALL,NECO,ward,Attissa II,South South,Bayelsa,Yenagoa,Attissa II,,118,95,145,127,39,36,72.2008,38.7755,22.1088,92.3077
+2023/2024,Male,ALL,NECO,ward,Attissa III,South South,Bayelsa,Yenagoa,Attissa III,,114,91,137,121,37,34,72.0,38.8489,22.3022,90.3226
+2023/2024,Male,ALL,WAEC,ward,Brass I,South South,Bayelsa,Brass,Brass I,,138,118,170,150,49,45,77.7409,38.7283,23.6994,90.2439
+2023/2024,Male,ALL,WAEC,ward,Brass ward II,South South,Bayelsa,Brass,Brass ward II,,148,127,178,158,53,48,77.709,38.9503,24.3094,89.7727
+2023/2024,Male,ALL,WAEC,ward,Cafe Farmosa,South South,Bayelsa,Brass,Cafe Farmosa,,200,172,250,219,85,78,77.8539,38.6588,28.0079,91.5493
+2023/2024,Male,ALL,WAEC,ward,Igbedi,South South,Bayelsa,Kolokuma/Opokuma,Igbedi,,148,127,186,163,55,51,77.5385,38.7268,24.4032,91.3043
+2023/2024,Male,ALL,WAEC,ward,Kaiama,South South,Bayelsa,Kolokuma/Opokuma,Kaiama,,152,131,182,160,52,49,77.7778,38.6486,23.5135,93.1034
+2023/2024,Male,ALL,WAEC,ward,Kaiama/Olobiri,South South,Bayelsa,Kolokuma/Opokuma,Kaiama/Olobiri,,188,161,235,207,74,68,77.6156,38.7029,25.9414,90.3226
+2023/2024,Male,ALL,WAEC,ward,Bassambiri I,South South,Bayelsa,Nembe,Bassambiri I,,172,148,218,191,68,65,77.6596,38.6005,25.7336,93.8596
+2023/2024,Male,ALL,WAEC,ward,Bassambiri II,South South,Bayelsa,Nembe,Bassambiri II,,150,129,184,161,58,53,77.5076,38.6059,25.7373,90.625
+2023/2024,Male,ALL,WAEC,ward,Bassambiri III,South South,Bayelsa,Nembe,Bassambiri III,,164,141,203,179,65,59,77.5,38.7409,26.1501,89.8148
+2023/2024,Male,ALL,WAEC,ward,Anyama,South South,Bayelsa,Ogbia,Anyama,,165,142,203,179,61,56,77.6243,38.7409,24.6973,90.1961
+2023/2024,Male,ALL,WAEC,ward,Emeyal,South South,Bayelsa,Ogbia,Emeyal,,146,125,190,167,58,54,77.7429,38.7013,25.1948,92.7835
+2023/2024,Male,ALL,WAEC,ward,Imiringi,South South,Bayelsa,Ogbia,Imiringi,,125,108,154,135,49,45,77.7372,38.7821,25.9615,92.5926
+2023/2024,Male,ALL,WAEC,ward,Attissa I,South South,Bayelsa,Yenagoa,Attissa I,,154,133,190,168,59,54,77.8107,38.8601,25.3886,91.8367
+2023/2024,Male,ALL,WAEC,ward,Attissa II,South South,Bayelsa,Yenagoa,Attissa II,,166,143,208,183,65,60,77.686,38.7707,25.5319,92.5926
+2023/2024,Male,ALL,WAEC,ward,Attissa III,South South,Bayelsa,Yenagoa,Attissa III,,157,135,191,168,56,51,77.6163,38.6598,23.9691,90.3226
+2023/2024,Male,Disabled,NABTEB,ward,Brass I,South South,Bayelsa,Brass,Brass I,,5,5,6,6,2,2,83.3333,41.6667,33.3333,75.0
+2023/2024,Male,Disabled,NABTEB,ward,Brass ward II,South South,Bayelsa,Brass,Brass ward II,,6,6,7,7,4,3,84.6154,42.8571,42.8571,83.3333
+2023/2024,Male,Disabled,NABTEB,ward,Cafe Farmosa,South South,Bayelsa,Brass,Cafe Farmosa,,6,5,8,7,4,4,76.9231,37.5,43.75,85.7143
+2023/2024,Male,Disabled,NABTEB,ward,Igbedi,South South,Bayelsa,Kolokuma/Opokuma,Igbedi,,5,5,6,6,3,2,83.3333,41.6667,41.6667,80.0
+2023/2024,Male,Disabled,NABTEB,ward,Kaiama,South South,Bayelsa,Kolokuma/Opokuma,Kaiama,,5,5,6,6,3,2,83.3333,41.6667,41.6667,80.0
+2023/2024,Male,Disabled,NABTEB,ward,Kaiama/Olobiri,South South,Bayelsa,Kolokuma/Opokuma,Kaiama/Olobiri,,6,6,7,7,4,3,84.6154,42.8571,42.8571,83.3333
+2023/2024,Male,Disabled,NABTEB,ward,Bassambiri I,South South,Bayelsa,Nembe,Bassambiri I,,6,6,7,7,4,3,84.6154,42.8571,42.8571,83.3333
+2023/2024,Male,Disabled,NABTEB,ward,Bassambiri II,South South,Bayelsa,Nembe,Bassambiri II,,6,6,7,7,4,3,84.6154,42.8571,42.8571,83.3333
+2023/2024,Male,Disabled,NABTEB,ward,Bassambiri III,South South,Bayelsa,Nembe,Bassambiri III,,6,6,7,7,3,2,84.6154,42.8571,35.7143,80.0
+2023/2024,Male,Disabled,NABTEB,ward,Anyama,South South,Bayelsa,Ogbia,Anyama,,5,5,6,6,2,2,83.3333,41.6667,33.3333,75.0
+2023/2024,Male,Disabled,NABTEB,ward,Emeyal,South South,Bayelsa,Ogbia,Emeyal,,6,6,7,7,4,3,84.6154,42.8571,42.8571,83.3333
+2023/2024,Male,Disabled,NABTEB,ward,Imiringi,South South,Bayelsa,Ogbia,Imiringi,,5,5,6,6,2,2,83.3333,41.6667,33.3333,75.0
+2023/2024,Male,Disabled,NABTEB,ward,Attissa I,South South,Bayelsa,Yenagoa,Attissa I,,6,6,6,6,4,3,84.6154,41.6667,50.0,83.3333
+2023/2024,Male,Disabled,NABTEB,ward,Attissa II,South South,Bayelsa,Yenagoa,Attissa II,,7,6,8,8,4,3,80.0,41.1765,35.2941,83.3333
+2023/2024,Male,Disabled,NABTEB,ward,Attissa III,South South,Bayelsa,Yenagoa,Attissa III,,6,6,7,7,4,3,84.6154,42.8571,42.8571,83.3333
+2023/2024,Male,Disabled,NECO,ward,Brass I,South South,Bayelsa,Brass,Brass I,,9,7,12,10,4,3,70.0,36.0,24.0,83.3333
+2023/2024,Male,Disabled,NECO,ward,Brass ward II,South South,Bayelsa,Brass,Brass ward II,,9,7,11,9,4,3,73.6842,36.3636,27.2727,83.3333
+2023/2024,Male,Disabled,NECO,ward,Cafe Farmosa,South South,Bayelsa,Brass,Cafe Farmosa,,11,9,15,13,4,3,72.0,38.7097,19.3548,83.3333
+2023/2024,Male,Disabled,NECO,ward,Igbedi,South South,Bayelsa,Kolokuma/Opokuma,Igbedi,,7,6,9,8,3,2,68.75,36.8421,26.3158,80.0
+2023/2024,Male,Disabled,NECO,ward,Kaiama,South South,Bayelsa,Kolokuma/Opokuma,Kaiama,,8,7,10,9,4,3,72.2222,40.0,30.0,83.3333
+2023/2024,Male,Disabled,NECO,ward,Kaiama/Olobiri,South South,Bayelsa,Kolokuma/Opokuma,Kaiama/Olobiri,,10,8,13,11,2,2,72.7273,38.4615,15.3846,75.0
+2023/2024,Male,Disabled,NECO,ward,Bassambiri I,South South,Bayelsa,Nembe,Bassambiri I,,10,8,12,10,2,2,72.7273,36.0,16.0,75.0
+2023/2024,Male,Disabled,NECO,ward,Bassambiri II,South South,Bayelsa,Nembe,Bassambiri II,,10,8,11,10,2,2,71.4286,39.1304,17.3913,75.0
+2023/2024,Male,Disabled,NECO,ward,Bassambiri III,South South,Bayelsa,Nembe,Bassambiri III,,10,8,12,10,2,2,71.4286,36.0,16.0,75.0
+2023/2024,Male,Disabled,NECO,ward,Anyama,South South,Bayelsa,Ogbia,Anyama,,9,7,12,10,2,1,73.6842,37.5,12.5,66.6667
+2023/2024,Male,Disabled,NECO,ward,Emeyal,South South,Bayelsa,Ogbia,Emeyal,,8,7,10,9,2,2,72.2222,38.0952,19.0476,75.0
+2023/2024,Male,Disabled,NECO,ward,Imiringi,South South,Bayelsa,Ogbia,Imiringi,,8,7,10,8,2,2,72.2222,35.0,20.0,75.0
+2023/2024,Male,Disabled,NECO,ward,Attissa I,South South,Bayelsa,Yenagoa,Attissa I,,10,8,12,10,2,2,72.7273,36.0,16.0,75.0
+2023/2024,Male,Disabled,NECO,ward,Attissa II,South South,Bayelsa,Yenagoa,Attissa II,,11,9,13,12,3,2,70.8333,40.7407,18.5185,80.0
+2023/2024,Male,Disabled,NECO,ward,Attissa III,South South,Bayelsa,Yenagoa,Attissa III,,10,8,11,10,4,3,72.7273,39.1304,26.087,83.3333
+2023/2024,Male,Disabled,WAEC,ward,Brass I,South South,Bayelsa,Brass,Brass I,,11,9,13,12,4,3,78.2609,40.7407,22.2222,83.3333
+2023/2024,Male,Disabled,WAEC,ward,Brass ward II,South South,Bayelsa,Brass,Brass ward II,,11,10,14,12,3,2,79.1667,39.2857,17.8571,80.0
+2023/2024,Male,Disabled,WAEC,ward,Cafe Farmosa,South South,Bayelsa,Brass,Cafe Farmosa,,16,14,20,18,5,5,77.7778,39.0244,21.9512,88.8889
+2023/2024,Male,Disabled,WAEC,ward,Igbedi,South South,Bayelsa,Kolokuma/Opokuma,Igbedi,,10,9,13,12,3,2,77.2727,42.3077,19.2308,80.0
+2023/2024,Male,Disabled,WAEC,ward,Kaiama,South South,Bayelsa,Kolokuma/Opokuma,Kaiama,,11,10,14,12,3,2,80.0,39.2857,17.8571,80.0
+2023/2024,Male,Disabled,WAEC,ward,Kaiama/Olobiri,South South,Bayelsa,Kolokuma/Opokuma,Kaiama/Olobiri,,12,11,16,15,4,3,77.7778,39.3939,18.1818,83.3333
+2023/2024,Male,Disabled,WAEC,ward,Bassambiri I,South South,Bayelsa,Nembe,Bassambiri I,,12,11,16,15,4,4,77.7778,39.3939,21.2121,85.7143
+2023/2024,Male,Disabled,WAEC,ward,Bassambiri II,South South,Bayelsa,Nembe,Bassambiri II,,13,11,16,13,4,3,78.5714,37.5,18.75,83.3333
+2023/2024,Male,Disabled,WAEC,ward,Bassambiri III,South South,Bayelsa,Nembe,Bassambiri III,,13,11,17,15,4,4,78.5714,38.2353,20.5882,85.7143
+2023/2024,Male,Disabled,WAEC,ward,Anyama,South South,Bayelsa,Ogbia,Anyama,,13,11,16,15,2,2,78.5714,39.3939,12.1212,75.0
+2023/2024,Male,Disabled,WAEC,ward,Emeyal,South South,Bayelsa,Ogbia,Emeyal,,10,9,13,12,4,3,77.2727,40.7407,22.2222,83.3333
+2023/2024,Male,Disabled,WAEC,ward,Imiringi,South South,Bayelsa,Ogbia,Imiringi,,10,8,12,11,2,2,76.1905,41.6667,16.6667,75.0
+2023/2024,Male,Disabled,WAEC,ward,Attissa I,South South,Bayelsa,Yenagoa,Attissa I,,12,11,15,13,4,4,77.7778,38.7097,22.5806,85.7143
+2023/2024,Male,Disabled,WAEC,ward,Attissa II,South South,Bayelsa,Yenagoa,Attissa II,,15,13,18,17,4,3,78.125,40.5405,16.2162,83.3333
+2023/2024,Male,Disabled,WAEC,ward,Attissa III,South South,Bayelsa,Yenagoa,Attissa III,,13,11,16,15,4,3,75.8621,40.625,21.875,71.4286
+2024/2025,Female,ALL,NABTEB,ward,Brass I,South South,Bayelsa,Brass,Brass I,,29,24,17,16,7,7,75.0000,40.0000,31.4286,100.0000
+2024/2025,Female,ALL,NABTEB,ward,Brass ward II,South South,Bayelsa,Brass,Brass ward II,,32,26,20,18,7,6,75.3623,40.0000,30.0000,83.3333
+2024/2025,Female,ALL,NABTEB,ward,Cafe Farmosa,South South,Bayelsa,Brass,Cafe Farmosa,,42,35,26,22,10,10,75.8242,38.4615,32.6923,94.1176
+2024/2025,Female,ALL,NABTEB,ward,Igbedi,South South,Bayelsa,Kolokuma/Opokuma,Igbedi,,29,24,18,17,8,7,75.0000,40.5405,35.1351,92.3077
+2024/2025,Female,ALL,NABTEB,ward,Kaiama,South South,Bayelsa,Kolokuma/Opokuma,Kaiama,,32,26,20,18,7,7,74.2857,40.0000,30.0000,100.0000
+2024/2025,Female,ALL,NABTEB,ward,Kaiama/Olobiri,South South,Bayelsa,Kolokuma/Opokuma,Kaiama/Olobiri,,42,35,26,23,10,9,75.8242,40.3846,32.6923,88.2353
+2024/2025,Female,ALL,NABTEB,ward,Bassambiri I,South South,Bayelsa,Nembe,Bassambiri I,,38,32,24,21,9,9,75.0000,38.7755,30.6122,100.0000
+2024/2025,Female,ALL,NABTEB,ward,Bassambiri II,South South,Bayelsa,Nembe,Bassambiri II,,30,25,18,16,7,7,75.3846,38.8889,33.3333,91.6667
+2024/2025,Female,ALL,NABTEB,ward,Bassambiri III,South South,Bayelsa,Nembe,Bassambiri III,,35,29,22,19,7,7,75.3247,38.6364,27.2727,91.6667
+2024/2025,Female,ALL,NABTEB,ward,Anyama,South South,Bayelsa,Ogbia,Anyama,,35,29,21,19,8,7,75.3247,39.5349,30.2326,92.3077
+2024/2025,Female,ALL,NABTEB,ward,Emeyal,South South,Bayelsa,Ogbia,Emeyal,,31,26,19,17,8,7,75.0000,39.4737,36.8421,85.7143
+2024/2025,Female,ALL,NABTEB,ward,Imiringi,South South,Bayelsa,Ogbia,Imiringi,,31,26,20,18,8,7,75.0000,39.0244,31.7073,92.3077
+2024/2025,Female,ALL,NABTEB,ward,Attissa I,South South,Bayelsa,Yenagoa,Attissa I,,37,30,24,21,9,8,75.0000,39.5833,31.2500,86.6667
+2024/2025,Female,ALL,NABTEB,ward,Attissa II,South South,Bayelsa,Yenagoa,Attissa II,,38,31,23,20,8,8,74.6988,39.1304,30.4348,92.8571
+2024/2025,Female,ALL,NABTEB,ward,Attissa III,South South,Bayelsa,Yenagoa,Attissa III,,31,25,18,16,7,7,74.6269,38.8889,33.3333,91.6667
+2024/2025,Female,ALL,NECO,ward,Brass I,South South,Bayelsa,Brass,Brass I,,455,342,273,244,103,95,67.8034,39.2793,30.8108,91.8129
+2024/2025,Female,ALL,NECO,ward,Brass ward II,South South,Bayelsa,Brass,Brass ward II,,473,355,288,259,105,98,67.7295,39.6581,29.9145,93.1429
+2024/2025,Female,ALL,NECO,ward,Cafe Farmosa,South South,Bayelsa,Brass,Cafe Farmosa,,618,464,394,350,158,149,67.7753,39.1740,32.9161,93.9163
+2024/2025,Female,ALL,NECO,ward,Igbedi,South South,Bayelsa,Kolokuma/Opokuma,Igbedi,,428,323,262,234,110,105,68.1624,39.2857,34.5865,94.5652
+2024/2025,Female,ALL,NECO,ward,Kaiama,South South,Bayelsa,Kolokuma/Opokuma,Kaiama,,467,352,285,254,99,93,68.1018,39.2055,28.4974,93.3333
+2024/2025,Female,ALL,NECO,ward,Kaiama/Olobiri,South South,Bayelsa,Kolokuma/Opokuma,Kaiama/Olobiri,,591,445,375,334,150,134,68.0588,39.2388,32.8084,88.8000
+2024/2025,Female,ALL,NECO,ward,Bassambiri I,South South,Bayelsa,Nembe,Bassambiri I,,528,397,323,287,122,112,67.8201,39.2366,30.9924,91.6256
+2024/2025,Female,ALL,NECO,ward,Bassambiri II,South South,Bayelsa,Nembe,Bassambiri II,,455,341,279,249,107,100,67.7031,39.3993,31.6254,92.1788
+2024/2025,Female,ALL,NECO,ward,Bassambiri III,South South,Bayelsa,Nembe,Bassambiri III,,536,403,325,290,125,118,67.8602,39.2424,31.6667,93.3014
+2024/2025,Female,ALL,NECO,ward,Anyama,South South,Bayelsa,Ogbia,Anyama,,494,373,305,272,104,96,68.2070,39.2569,27.9483,91.9075
+2024/2025,Female,ALL,NECO,ward,Emeyal,South South,Bayelsa,Ogbia,Emeyal,,483,363,301,269,115,105,67.8335,39.4435,31.4239,90.6250
+2024/2025,Female,ALL,NECO,ward,Imiringi,South South,Bayelsa,Ogbia,Imiringi,,444,333,270,241,112,103,67.8682,39.3443,33.8798,91.9355
+2024/2025,Female,ALL,NECO,ward,Attissa I,South South,Bayelsa,Yenagoa,Attissa I,,481,361,296,264,115,106,67.7757,39.3333,32.0000,91.6667
+2024/2025,Female,ALL,NECO,ward,Attissa II,South South,Bayelsa,Yenagoa,Attissa II,,532,401,336,300,135,121,68.0412,39.2387,32.9429,89.3333
+2024/2025,Female,ALL,NECO,ward,Attissa III,South South,Bayelsa,Yenagoa,Attissa III,,483,363,289,259,104,100,67.8335,39.5230,29.4719,95.3757
+2024/2025,Female,ALL,WAEC,ward,Brass I,South South,Bayelsa,Brass,Brass I,,695,566,428,383,160,151,73.5874,39.4707,30.6099,94.3609
+2024/2025,Female,ALL,WAEC,ward,Brass ward II,South South,Bayelsa,Brass,Brass ward II,,640,523,395,354,149,137,73.8231,39.5262,30.9227,91.5323
+2024/2025,Female,ALL,WAEC,ward,Cafe Farmosa,South South,Bayelsa,Brass,Cafe Farmosa,,903,735,566,505,237,223,73.5458,39.3043,34.2609,93.9086
+2024/2025,Female,ALL,WAEC,ward,Igbedi,South South,Bayelsa,Kolokuma/Opokuma,Igbedi,,643,521,401,357,154,144,73.2054,39.1892,31.5725,92.6070
+2024/2025,Female,ALL,WAEC,ward,Kaiama,South South,Bayelsa,Kolokuma/Opokuma,Kaiama,,718,584,433,389,151,141,73.4733,39.6355,28.5877,93.2271
+2024/2025,Female,ALL,WAEC,ward,Kaiama/Olobiri,South South,Bayelsa,Kolokuma/Opokuma,Kaiama/Olobiri,,823,670,526,467,209,190,73.5294,39.1386,32.5843,90.5172
+2024/2025,Female,ALL,WAEC,ward,Bassambiri I,South South,Bayelsa,Nembe,Bassambiri I,,773,630,475,425,184,164,73.5816,39.3782,31.7098,88.5621
+2024/2025,Female,ALL,WAEC,ward,Bassambiri II,South South,Bayelsa,Nembe,Bassambiri II,,630,514,392,349,152,140,73.7491,39.2453,31.8239,91.6996
+2024/2025,Female,ALL,WAEC,ward,Bassambiri III,South South,Bayelsa,Nembe,Bassambiri III,,720,584,426,378,152,140,73.2403,39.1204,29.2824,91.6996
+2024/2025,Female,ALL,WAEC,ward,Anyama,South South,Bayelsa,Ogbia,Anyama,,714,580,433,387,160,145,73.3205,39.3182,30.2273,90.6015
+2024/2025,Female,ALL,WAEC,ward,Emeyal,South South,Bayelsa,Ogbia,Emeyal,,668,544,409,364,160,149,73.5294,39.2771,32.0482,92.8571
+2024/2025,Female,ALL,WAEC,ward,Imiringi,South South,Bayelsa,Ogbia,Imiringi,,672,548,423,376,165,151,73.6914,39.1153,32.0140,91.2727
+2024/2025,Female,ALL,WAEC,ward,Attissa I,South South,Bayelsa,Yenagoa,Attissa I,,760,621,469,419,193,182,73.7380,39.3494,33.6831,94.0810
+2024/2025,Female,ALL,WAEC,ward,Attissa II,South South,Bayelsa,Yenagoa,Attissa II,,754,614,463,414,182,168,73.4706,39.3617,32.3404,91.4474
+2024/2025,Female,ALL,WAEC,ward,Attissa III,South South,Bayelsa,Yenagoa,Attissa III,,712,580,434,389,154,141,73.5087,39.4558,29.1383,91.0506
+2024/2025,Female,Disabled,NABTEB,ward,Brass I,South South,Bayelsa,Brass,Brass I,,4,3,2,2,1,1,75.0000,50.0000,50.0000,100.0000
+2024/2025,Female,Disabled,NABTEB,ward,Brass ward II,South South,Bayelsa,Brass,Brass ward II,,3,3,2,2,1,1,85.7143,50.0000,50.0000,100.0000
+2024/2025,Female,Disabled,NABTEB,ward,Cafe Farmosa,South South,Bayelsa,Brass,Cafe Farmosa,,4,4,2,2,1,1,77.7778,40.0000,40.0000,100.0000
+2024/2025,Female,Disabled,NABTEB,ward,Igbedi,South South,Bayelsa,Kolokuma/Opokuma,Igbedi,,3,3,2,2,1,1,85.7143,50.0000,50.0000,100.0000
+2024/2025,Female,Disabled,NABTEB,ward,Kaiama,South South,Bayelsa,Kolokuma/Opokuma,Kaiama,,3,3,2,2,1,1,71.4286,50.0000,50.0000,100.0000
+2024/2025,Female,Disabled,NABTEB,ward,Kaiama/Olobiri,South South,Bayelsa,Kolokuma/Opokuma,Kaiama/Olobiri,,3,3,2,2,1,1,71.4286,50.0000,50.0000,100.0000
+2024/2025,Female,Disabled,NABTEB,ward,Bassambiri I,South South,Bayelsa,Nembe,Bassambiri I,,3,3,2,2,1,1,71.4286,50.0000,50.0000,100.0000
+2024/2025,Female,Disabled,NABTEB,ward,Bassambiri II,South South,Bayelsa,Nembe,Bassambiri II,,4,3,2,2,1,1,75.0000,50.0000,50.0000,100.0000
+2024/2025,Female,Disabled,NABTEB,ward,Bassambiri III,South South,Bayelsa,Nembe,Bassambiri III,,4,4,2,2,1,1,77.7778,50.0000,50.0000,100.0000
+2024/2025,Female,Disabled,NABTEB,ward,Anyama,South South,Bayelsa,Ogbia,Anyama,,4,3,2,2,1,1,75.0000,50.0000,50.0000,100.0000
+2024/2025,Female,Disabled,NABTEB,ward,Emeyal,South South,Bayelsa,Ogbia,Emeyal,,3,3,2,2,1,1,71.4286,50.0000,50.0000,100.0000
+2024/2025,Female,Disabled,NABTEB,ward,Imiringi,South South,Bayelsa,Ogbia,Imiringi,,3,3,2,1,1,1,71.4286,25.0000,50.0000,100.0000
+2024/2025,Female,Disabled,NABTEB,ward,Attissa I,South South,Bayelsa,Yenagoa,Attissa I,,3,3,2,1,1,1,71.4286,25.0000,50.0000,100.0000
+2024/2025,Female,Disabled,NABTEB,ward,Attissa II,South South,Bayelsa,Yenagoa,Attissa II,,4,4,2,2,1,1,77.7778,40.0000,40.0000,100.0000
+2024/2025,Female,Disabled,NABTEB,ward,Attissa III,South South,Bayelsa,Yenagoa,Attissa III,,3,3,2,1,1,1,71.4286,25.0000,50.0000,100.0000
+2024/2025,Female,Disabled,NECO,ward,Brass I,South South,Bayelsa,Brass,Brass I,,42,31,25,22,10,9,67.3913,39.2157,31.3725,93.7500
+2024/2025,Female,Disabled,NECO,ward,Brass ward II,South South,Bayelsa,Brass,Brass ward II,,42,31,25,22,10,9,67.3913,39.2157,31.3725,93.7500
+2024/2025,Female,Disabled,NECO,ward,Cafe Farmosa,South South,Bayelsa,Brass,Cafe Farmosa,,55,40,32,28,10,9,66.1157,38.4615,24.6154,93.7500
+2024/2025,Female,Disabled,NECO,ward,Igbedi,South South,Bayelsa,Kolokuma/Opokuma,Igbedi,,33,24,20,20,10,9,64.3836,43.9024,39.0244,93.7500
+2024/2025,Female,Disabled,NECO,ward,Kaiama,South South,Bayelsa,Kolokuma/Opokuma,Kaiama,,42,31,24,22,10,9,67.3913,41.6667,33.3333,93.7500
+2024/2025,Female,Disabled,NECO,ward,Kaiama/Olobiri,South South,Bayelsa,Kolokuma/Opokuma,Kaiama/Olobiri,,44,33,29,25,10,9,68.0412,37.9310,27.5862,93.7500
+2024/2025,Female,Disabled,NECO,ward,Bassambiri I,South South,Bayelsa,Nembe,Bassambiri I,,42,31,25,22,10,9,67.3913,39.2157,31.3725,93.7500
+2024/2025,Female,Disabled,NECO,ward,Bassambiri II,South South,Bayelsa,Nembe,Bassambiri II,,44,33,28,25,10,9,68.0412,39.2857,28.5714,93.7500
+2024/2025,Female,Disabled,NECO,ward,Bassambiri III,South South,Bayelsa,Nembe,Bassambiri III,,51,38,32,28,12,11,67.8571,38.4615,30.7692,95.0000
+2024/2025,Female,Disabled,NECO,ward,Anyama,South South,Bayelsa,Ogbia,Anyama,,42,31,28,25,10,9,67.3913,39.2857,28.5714,93.7500
+2024/2025,Female,Disabled,NECO,ward,Emeyal,South South,Bayelsa,Ogbia,Emeyal,,38,29,25,22,10,9,68.6747,39.2157,31.3725,93.7500
+2024/2025,Female,Disabled,NECO,ward,Imiringi,South South,Bayelsa,Ogbia,Imiringi,,40,29,24,22,10,9,65.5172,41.6667,33.3333,93.7500
+2024/2025,Female,Disabled,NECO,ward,Attissa I,South South,Bayelsa,Yenagoa,Attissa I,,44,33,27,25,10,9,68.0412,40.0000,29.0909,93.7500
+2024/2025,Female,Disabled,NECO,ward,Attissa II,South South,Bayelsa,Yenagoa,Attissa II,,53,40,34,30,12,11,68.9655,38.5714,28.5714,95.0000
+2024/2025,Female,Disabled,NECO,ward,Attissa III,South South,Bayelsa,Yenagoa,Attissa III,,47,33,29,25,9,8,64.7059,37.9310,25.8621,93.3333
+2024/2025,Female,Disabled,WAEC,ward,Brass I,South South,Bayelsa,Brass,Brass I,,62,49,39,35,14,13,71.3235,38.7500,30.0000,91.6667
+2024/2025,Female,Disabled,WAEC,ward,Brass ward II,South South,Bayelsa,Brass,Brass ward II,,53,44,32,28,9,8,75.6522,38.4615,23.0769,86.6667
+2024/2025,Female,Disabled,WAEC,ward,Cafe Farmosa,South South,Bayelsa,Brass,Cafe Farmosa,,79,65,50,44,14,13,73.9884,38.6139,23.7624,91.6667
+2024/2025,Female,Disabled,WAEC,ward,Igbedi,South South,Bayelsa,Kolokuma/Opokuma,Igbedi,,48,39,28,25,9,8,73.3333,38.5965,26.3158,86.6667
+2024/2025,Female,Disabled,WAEC,ward,Kaiama,South South,Bayelsa,Kolokuma/Opokuma,Kaiama,,60,49,37,35,9,8,74.0458,41.3333,20.0000,86.6667
+2024/2025,Female,Disabled,WAEC,ward,Kaiama/Olobiri,South South,Bayelsa,Kolokuma/Opokuma,Kaiama/Olobiri,,64,52,45,40,14,13,72.3404,39.5604,26.3736,91.6667
+2024/2025,Female,Disabled,WAEC,ward,Bassambiri I,South South,Bayelsa,Nembe,Bassambiri I,,64,54,41,37,11,11,75.8865,39.7590,22.8916,94.7368
+2024/2025,Female,Disabled,WAEC,ward,Bassambiri II,South South,Bayelsa,Nembe,Bassambiri II,,60,49,38,35,11,11,74.0458,39.7436,24.3590,94.7368
+2024/2025,Female,Disabled,WAEC,ward,Bassambiri III,South South,Bayelsa,Nembe,Bassambiri III,,67,54,38,35,14,13,72.7891,39.7436,30.7692,91.6667
+2024/2025,Female,Disabled,WAEC,ward,Anyama,South South,Bayelsa,Ogbia,Anyama,,64,52,39,35,11,11,72.3404,38.7500,23.7500,94.7368
+2024/2025,Female,Disabled,WAEC,ward,Emeyal,South South,Bayelsa,Ogbia,Emeyal,,58,47,36,31,11,11,73.0159,38.3562,26.0274,94.7368
+2024/2025,Female,Disabled,WAEC,ward,Imiringi,South South,Bayelsa,Ogbia,Imiringi,,55,44,36,31,11,11,72.5000,38.3562,26.0274,94.7368
+2024/2025,Female,Disabled,WAEC,ward,Attissa I,South South,Bayelsa,Yenagoa,Attissa I,,64,52,42,37,14,13,72.3404,38.3721,26.7442,95.6522
+2024/2025,Female,Disabled,WAEC,ward,Attissa II,South South,Bayelsa,Yenagoa,Attissa II,,76,62,47,44,17,13,73.6527,40.6250,29.1667,78.5714
+2024/2025,Female,Disabled,WAEC,ward,Attissa III,South South,Bayelsa,Yenagoa,Attissa III,,69,57,39,35,11,11,74.3421,38.7500,23.7500,94.7368
+2024/2025,Male,ALL,NABTEB,ward,Brass I,South South,Bayelsa,Brass,Brass I,,29,24,17,16,8,7,74.6032,40.0000,37.1429,92.3077
+2024/2025,Male,ALL,NABTEB,ward,Brass ward II,South South,Bayelsa,Brass,Brass ward II,,32,26,19,18,8,7,75.3623,41.0256,35.8974,85.7143
+2024/2025,Male,ALL,NABTEB,ward,Cafe Farmosa,South South,Bayelsa,Brass,Cafe Farmosa,,39,32,25,22,11,10,75.2941,40.0000,36.0000,88.8889
+2024/2025,Male,ALL,NABTEB,ward,Igbedi,South South,Bayelsa,Kolokuma/Opokuma,Igbedi,,30,25,19,17,8,7,75.7576,39.4737,36.8421,85.7143
+2024/2025,Male,ALL,NABTEB,ward,Kaiama,South South,Bayelsa,Kolokuma/Opokuma,Kaiama,,32,26,18,16,7,7,73.9130,38.8889,30.5556,100.0000
+2024/2025,Male,ALL,NABTEB,ward,Kaiama/Olobiri,South South,Bayelsa,Kolokuma/Opokuma,Kaiama/Olobiri,,42,35,27,23,11,10,75.8242,38.8889,35.1852,89.4737
+2024/2025,Male,ALL,NABTEB,ward,Bassambiri I,South South,Bayelsa,Nembe,Bassambiri I,,39,33,25,21,10,9,75.5814,38.0000,32.0000,93.7500
+2024/2025,Male,ALL,NABTEB,ward,Bassambiri II,South South,Bayelsa,Nembe,Bassambiri II,,32,27,20,18,9,8,74.6479,39.0244,36.5854,86.6667
+2024/2025,Male,ALL,NABTEB,ward,Bassambiri III,South South,Bayelsa,Nembe,Bassambiri III,,33,27,21,18,9,8,75.0000,38.0952,35.7143,93.3333
+2024/2025,Male,ALL,NABTEB,ward,Anyama,South South,Bayelsa,Ogbia,Anyama,,34,29,20,18,8,8,76.0000,39.0244,34.1463,92.8571
+2024/2025,Male,ALL,NABTEB,ward,Emeyal,South South,Bayelsa,Ogbia,Emeyal,,30,25,19,17,8,8,75.7576,39.4737,34.2105,100.0000
+2024/2025,Male,ALL,NABTEB,ward,Imiringi,South South,Bayelsa,Ogbia,Imiringi,,30,25,19,17,7,7,75.3846,39.4737,31.5789,100.0000
+2024/2025,Male,ALL,NABTEB,ward,Attissa I,South South,Bayelsa,Yenagoa,Attissa I,,36,30,23,20,9,8,74.6835,39.1304,32.6087,86.6667
+2024/2025,Male,ALL,NABTEB,ward,Attissa II,South South,Bayelsa,Yenagoa,Attissa II,,39,32,25,21,10,9,74.4186,38.0000,32.0000,93.7500
+2024/2025,Male,ALL,NABTEB,ward,Attissa III,South South,Bayelsa,Yenagoa,Attissa III,,32,26,20,18,8,7,74.2857,40.0000,32.5000,92.3077
+2024/2025,Male,ALL,NECO,ward,Brass I,South South,Bayelsa,Brass,Brass I,,438,331,266,236,104,97,68.3716,39.0741,32.0370,93.0636
+2024/2025,Male,ALL,NECO,ward,Brass ward II,South South,Bayelsa,Brass,Brass ward II,,498,375,310,277,128,115,68.0110,39.3651,33.8095,89.2019
+2024/2025,Male,ALL,NECO,ward,Cafe Farmosa,South South,Bayelsa,Brass,Cafe Farmosa,,614,464,386,342,174,159,68.1784,39.0306,36.9898,91.0345
+2024/2025,Male,ALL,NECO,ward,Igbedi,South South,Bayelsa,Kolokuma/Opokuma,Igbedi,,424,321,268,239,116,111,68.3190,39.3382,35.6618,94.8454
+2024/2025,Male,ALL,NECO,ward,Kaiama,South South,Bayelsa,Kolokuma/Opokuma,Kaiama,,465,350,278,249,107,98,67.9764,39.5390,31.7376,91.0615
+2024/2025,Male,ALL,NECO,ward,Kaiama/Olobiri,South South,Bayelsa,Kolokuma/Opokuma,Kaiama/Olobiri,,587,443,366,328,150,143,68.2243,39.4347,33.6474,94.8000
+2024/2025,Male,ALL,NECO,ward,Bassambiri I,South South,Bayelsa,Nembe,Bassambiri I,,563,424,342,307,149,136,67.9643,39.6254,35.7349,91.1290
+2024/2025,Male,ALL,NECO,ward,Bassambiri II,South South,Bayelsa,Nembe,Bassambiri II,,502,377,315,282,138,129,67.8182,39.3750,35.9375,93.0435
+2024/2025,Male,ALL,NECO,ward,Bassambiri III,South South,Bayelsa,Nembe,Bassambiri III,,483,363,299,264,131,119,67.8335,38.9439,36.1386,89.9543
+2024/2025,Male,ALL,NECO,ward,Anyama,South South,Bayelsa,Ogbia,Anyama,,479,361,286,256,114,107,68.0344,39.4148,32.7022,93.6842
+2024/2025,Male,ALL,NECO,ward,Emeyal,South South,Bayelsa,Ogbia,Emeyal,,439,331,279,249,116,106,68.0873,39.3993,34.2756,90.7216
+2024/2025,Male,ALL,NECO,ward,Imiringi,South South,Bayelsa,Ogbia,Imiringi,,416,312,263,234,116,107,67.7278,39.1386,36.3296,91.7526
+2024/2025,Male,ALL,NECO,ward,Attissa I,South South,Bayelsa,Yenagoa,Attissa I,,485,367,301,267,122,113,68.4260,39.1162,33.2242,92.6108
+2024/2025,Male,ALL,NECO,ward,Attissa II,South South,Bayelsa,Yenagoa,Attissa II,,544,409,328,294,138,129,67.9832,39.4895,34.5345,93.0435
+2024/2025,Male,ALL,NECO,ward,Attissa III,South South,Bayelsa,Yenagoa,Attissa III,,504,380,300,267,118,104,68.0254,39.3092,32.2368,88.2653
+2024/2025,Male,ALL,WAEC,ward,Brass I,South South,Bayelsa,Brass,Brass I,,697,566,421,376,178,162,73.3945,39.2982,34.7368,90.5724
+2024/2025,Male,ALL,WAEC,ward,Brass ward II,South South,Bayelsa,Brass,Brass ward II,,708,576,436,389,172,153,73.4668,39.3220,32.3164,88.8112
+2024/2025,Male,ALL,WAEC,ward,Cafe Farmosa,South South,Bayelsa,Brass,Cafe Farmosa,,890,726,552,490,242,231,73.6788,39.1071,35.9821,94.7891
+2024/2025,Male,ALL,WAEC,ward,Igbedi,South South,Bayelsa,Kolokuma/Opokuma,Igbedi,,668,544,409,364,175,157,73.5294,39.2771,35.0602,89.3471
+2024/2025,Male,ALL,WAEC,ward,Kaiama,South South,Bayelsa,Kolokuma/Opokuma,Kaiama,,670,544,406,362,154,145,73.2788,39.2727,31.1515,93.3852
+2024/2025,Male,ALL,WAEC,ward,Kaiama/Olobiri,South South,Bayelsa,Kolokuma/Opokuma,Kaiama/Olobiri,,817,666,512,457,228,208,73.5606,39.3269,36.4423,90.7652
+2024/2025,Male,ALL,WAEC,ward,Bassambiri I,South South,Bayelsa,Nembe,Bassambiri I,,786,641,480,427,198,182,73.6628,39.2197,33.8809,91.5152
+2024/2025,Male,ALL,WAEC,ward,Bassambiri II,South South,Bayelsa,Nembe,Bassambiri II,,681,553,427,381,193,176,73.3557,39.3764,37.1824,90.3727
+2024/2025,Male,ALL,WAEC,ward,Bassambiri III,South South,Bayelsa,Nembe,Bassambiri III,,702,573,420,376,165,155,73.7630,39.3904,32.2392,93.0909
+2024/2025,Male,ALL,WAEC,ward,Anyama,South South,Bayelsa,Ogbia,Anyama,,718,584,445,397,184,170,73.4733,39.3134,33.8870,92.1569
+2024/2025,Male,ALL,WAEC,ward,Emeyal,South South,Bayelsa,Ogbia,Emeyal,,619,503,379,338,161,151,73.3776,39.2208,34.8052,93.6567
+2024/2025,Male,ALL,WAEC,ward,Imiringi,South South,Bayelsa,Ogbia,Imiringi,,622,505,390,349,169,157,73.4019,39.4437,35.5247,92.5267
+2024/2025,Male,ALL,WAEC,ward,Attissa I,South South,Bayelsa,Yenagoa,Attissa I,,737,600,466,416,200,189,73.5440,39.3235,35.2008,93.9940
+2024/2025,Male,ALL,WAEC,ward,Attissa II,South South,Bayelsa,Yenagoa,Attissa II,,771,627,479,427,200,185,73.5033,39.3004,34.2593,92.1922
+2024/2025,Male,ALL,WAEC,ward,Attissa III,South South,Bayelsa,Yenagoa,Attissa III,,702,571,426,378,169,157,73.5026,39.1204,32.5231,92.5267
+2024/2025,Male,Disabled,NABTEB,ward,Brass I,South South,Bayelsa,Brass,Brass I,,3,3,2,1,2,1,71.4286,25.0000,75.0000,66.6667
+2024/2025,Male,Disabled,NABTEB,ward,Brass ward II,South South,Bayelsa,Brass,Brass ward II,,3,3,2,1,2,1,71.4286,25.0000,75.0000,66.6667
+2024/2025,Male,Disabled,NABTEB,ward,Cafe Farmosa,South South,Bayelsa,Brass,Cafe Farmosa,,4,3,2,2,2,1,75.0000,50.0000,75.0000,66.6667
+2024/2025,Male,Disabled,NABTEB,ward,Igbedi,South South,Bayelsa,Kolokuma/Opokuma,Igbedi,,3,3,2,1,1,1,71.4286,25.0000,50.0000,100.0000
+2024/2025,Male,Disabled,NABTEB,ward,Kaiama,South South,Bayelsa,Kolokuma/Opokuma,Kaiama,,3,3,2,1,1,1,71.4286,25.0000,50.0000,50.0000
+2024/2025,Male,Disabled,NABTEB,ward,Kaiama/Olobiri,South South,Bayelsa,Kolokuma/Opokuma,Kaiama/Olobiri,,3,3,2,1,1,1,85.7143,25.0000,50.0000,100.0000
+2024/2025,Male,Disabled,NABTEB,ward,Bassambiri I,South South,Bayelsa,Nembe,Bassambiri I,,4,3,2,2,1,1,75.0000,50.0000,50.0000,100.0000
+2024/2025,Male,Disabled,NABTEB,ward,Bassambiri II,South South,Bayelsa,Nembe,Bassambiri II,,4,3,2,2,1,1,75.0000,40.0000,40.0000,100.0000
+2024/2025,Male,Disabled,NABTEB,ward,Bassambiri III,South South,Bayelsa,Nembe,Bassambiri III,,4,3,2,2,1,1,75.0000,50.0000,50.0000,100.0000
+2024/2025,Male,Disabled,NABTEB,ward,Anyama,South South,Bayelsa,Ogbia,Anyama,,3,3,2,1,1,1,85.7143,25.0000,50.0000,50.0000
+2024/2025,Male,Disabled,NABTEB,ward,Emeyal,South South,Bayelsa,Ogbia,Emeyal,,3,3,2,1,1,1,71.4286,25.0000,50.0000,100.0000
+2024/2025,Male,Disabled,NABTEB,ward,Imiringi,South South,Bayelsa,Ogbia,Imiringi,,3,3,2,1,1,1,71.4286,25.0000,50.0000,100.0000
+2024/2025,Male,Disabled,NABTEB,ward,Attissa I,South South,Bayelsa,Yenagoa,Attissa I,,4,3,2,2,1,1,75.0000,50.0000,50.0000,100.0000
+2024/2025,Male,Disabled,NABTEB,ward,Attissa II,South South,Bayelsa,Yenagoa,Attissa II,,4,4,2,2,1,1,77.7778,40.0000,40.0000,100.0000
+2024/2025,Male,Disabled,NABTEB,ward,Attissa III,South South,Bayelsa,Yenagoa,Attissa III,,3,3,2,1,1,1,71.4286,25.0000,50.0000,100.0000
+2024/2025,Male,Disabled,NECO,ward,Brass I,South South,Bayelsa,Brass,Brass I,,40,31,24,22,11,10,71.2644,41.6667,37.5000,94.4444
+2024/2025,Male,Disabled,NECO,ward,Brass ward II,South South,Bayelsa,Brass,Brass ward II,,42,31,26,22,12,10,67.3913,37.7358,37.7358,85.0000
+2024/2025,Male,Disabled,NECO,ward,Cafe Farmosa,South South,Bayelsa,Brass,Cafe Farmosa,,51,38,34,28,12,10,67.8571,35.7143,28.5714,85.0000
+2024/2025,Male,Disabled,NECO,ward,Igbedi,South South,Bayelsa,Kolokuma/Opokuma,Igbedi,,33,26,20,20,12,10,71.2329,43.9024,48.7805,85.0000
+2024/2025,Male,Disabled,NECO,ward,Kaiama,South South,Bayelsa,Kolokuma/Opokuma,Kaiama,,40,31,25,22,12,10,70.1149,39.2157,39.2157,85.0000
+2024/2025,Male,Disabled,NECO,ward,Kaiama/Olobiri,South South,Bayelsa,Kolokuma/Opokuma,Kaiama/Olobiri,,44,33,29,25,9,8,68.0412,37.9310,25.8621,93.3333
+2024/2025,Male,Disabled,NECO,ward,Bassambiri I,South South,Bayelsa,Nembe,Bassambiri I,,49,38,30,28,11,10,71.0280,41.6667,30.0000,94.4444
+2024/2025,Male,Disabled,NECO,ward,Bassambiri II,South South,Bayelsa,Nembe,Bassambiri II,,49,36,33,30,12,11,66.3551,39.7059,29.4118,95.0000
+2024/2025,Male,Disabled,NECO,ward,Bassambiri III,South South,Bayelsa,Nembe,Bassambiri III,,44,33,29,25,9,8,68.0412,37.9310,25.8621,93.3333
+2024/2025,Male,Disabled,NECO,ward,Anyama,South South,Bayelsa,Ogbia,Anyama,,44,33,27,25,9,8,68.0412,40.0000,27.2727,93.3333
+2024/2025,Male,Disabled,NECO,ward,Emeyal,South South,Bayelsa,Ogbia,Emeyal,,38,29,23,20,9,8,68.6747,39.1304,32.6087,93.3333
+2024/2025,Male,Disabled,NECO,ward,Imiringi,South South,Bayelsa,Ogbia,Imiringi,,36,26,21,19,9,8,66.6667,39.5349,34.8837,93.3333
+2024/2025,Male,Disabled,NECO,ward,Attissa I,South South,Bayelsa,Yenagoa,Attissa I,,47,36,31,28,9,8,69.6078,39.6825,23.8095,93.3333
+2024/2025,Male,Disabled,NECO,ward,Attissa II,South South,Bayelsa,Yenagoa,Attissa II,,53,40,33,30,12,11,68.9655,39.7059,29.4118,95.0000
+2024/2025,Male,Disabled,NECO,ward,Attissa III,South South,Bayelsa,Yenagoa,Attissa III,,49,36,30,25,11,10,66.3551,36.6667,30.0000,94.4444
+2024/2025,Male,Disabled,WAEC,ward,Brass I,South South,Bayelsa,Brass,Brass I,,62,52,36,31,11,10,75.0000,38.3562,26.0274,84.2105
+2024/2025,Male,Disabled,WAEC,ward,Brass ward II,South South,Bayelsa,Brass,Brass ward II,,62,52,38,35,11,9,75.0000,39.7436,24.3590,78.9474
+2024/2025,Male,Disabled,WAEC,ward,Cafe Farmosa,South South,Bayelsa,Brass,Cafe Farmosa,,79,65,50,44,20,20,73.9884,38.6139,33.6634,97.0588
+2024/2025,Male,Disabled,WAEC,ward,Igbedi,South South,Bayelsa,Kolokuma/Opokuma,Igbedi,,50,41,31,28,11,9,74.5455,40.3226,30.6452,78.9474
+2024/2025,Male,Disabled,WAEC,ward,Kaiama,South South,Bayelsa,Kolokuma/Opokuma,Kaiama,,60,49,38,35,13,12,74.0458,39.7436,26.9231,95.2381
+2024/2025,Male,Disabled,WAEC,ward,Kaiama/Olobiri,South South,Bayelsa,Kolokuma/Opokuma,Kaiama/Olobiri,,64,52,38,35,13,12,72.3404,39.7436,26.9231,95.2381
+2024/2025,Male,Disabled,WAEC,ward,Bassambiri I,South South,Bayelsa,Nembe,Bassambiri I,,72,60,43,37,16,14,75.1592,37.5000,29.5455,92.3077
+2024/2025,Male,Disabled,WAEC,ward,Bassambiri II,South South,Bayelsa,Nembe,Bassambiri II,,64,52,41,37,13,12,72.3404,39.7590,25.3012,95.2381
+2024/2025,Male,Disabled,WAEC,ward,Bassambiri III,South South,Bayelsa,Nembe,Bassambiri III,,62,52,38,34,16,14,75.0000,38.4615,33.3333,92.3077
+2024/2025,Male,Disabled,WAEC,ward,Anyama,South South,Bayelsa,Ogbia,Anyama,,64,52,41,37,13,12,72.3404,39.7590,25.3012,95.2381
+2024/2025,Male,Disabled,WAEC,ward,Emeyal,South South,Bayelsa,Ogbia,Emeyal,,50,39,31,28,13,12,70.0000,40.3226,33.8710,95.2381
+2024/2025,Male,Disabled,WAEC,ward,Imiringi,South South,Bayelsa,Ogbia,Imiringi,,50,39,33,31,10,9,70.0000,41.1765,25.0000,88.2353
+2024/2025,Male,Disabled,WAEC,ward,Attissa I,South South,Bayelsa,Yenagoa,Attissa I,,64,54,38,34,16,14,75.8865,38.4615,33.3333,92.3077
+2024/2025,Male,Disabled,WAEC,ward,Attissa II,South South,Bayelsa,Yenagoa,Attissa II,,76,62,49,44,13,12,73.6527,39.3939,21.2121,95.2381
+2024/2025,Male,Disabled,WAEC,ward,Attissa III,South South,Bayelsa,Yenagoa,Attissa III,,64,52,43,37,13,12,72.3404,37.5000,23.8636,95.2381

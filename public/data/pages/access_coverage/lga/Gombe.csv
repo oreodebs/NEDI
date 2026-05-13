@@ -1,0 +1,561 @@
+session,gender,disability,school_type,school_level,class_grade,key_entry_level,loc_level,loc_label,zone,state,lga,ward,school,student_count,is_o_level_student,school_count,classroom_count,computer_count,avg_students_per_school,learners_per_classroom,students_per_computer,usable_classroom_count,laboratory_count,computer_access_count,water_source_count,handwashing_facility_count,toilet_count,infrastructure_score
+2024/2025,Female,ALL,Private,Adult & Non-Formal,IQS/IQTE,,lga,Balanga,North East,Gombe,Balanga,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,ALL,Private,JSS,JSS1,JSS1,lga,Balanga,North East,Gombe,Balanga,,,382,0,4,29,8,95.5,13.1724,47.75,19,11,3,16,0,8,41.7
+2024/2025,Female,ALL,Private,JSS,JSS2,,lga,Balanga,North East,Gombe,Balanga,,,361,0,3,27,8,120.3333,13.3704,45.125,13,11,3,11,0,8,36.53
+2024/2025,Female,ALL,Private,JSS,JSS3,,lga,Balanga,North East,Gombe,Balanga,,,349,0,3,24,8,116.3333,14.5417,43.625,16,8,3,11,0,8,41.78
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Balanga,North East,Gombe,Balanga,,,1083,0,10,72,29,108.3,15.0417,37.3448,48,24,11,27,0,21,40.34
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 2,,lga,Balanga,North East,Gombe,Balanga,,,1041,0,10,88,29,104.1,11.8295,35.8966,53,32,13,40,0,21,40.73
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 3,,lga,Balanga,North East,Gombe,Balanga,,,1009,0,10,90,27,100.9,11.2111,37.3704,64,27,8,43,3,21,40.56
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 4,,lga,Balanga,North East,Gombe,Balanga,,,979,0,9,66,27,108.7778,14.8333,36.2593,37,29,8,32,0,19,39.04
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 5,,lga,Balanga,North East,Gombe,Balanga,,,986,0,9,77,27,109.5556,12.8052,36.5185,37,29,11,35,0,27,38.54
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 6,,lga,Balanga,North East,Gombe,Balanga,,,986,0,9,82,27,109.5556,12.0244,36.5185,51,37,8,29,0,29,40.15
+2024/2025,Female,ALL,Private,SSS,SSS1,SSS1,lga,Balanga,North East,Gombe,Balanga,,,253,253,2,21,5,126.5,12.0476,50.6,11,11,3,8,0,5,39.0
+2024/2025,Female,ALL,Private,SSS,SSS2,,lga,Balanga,North East,Gombe,Balanga,,,233,233,2,13,5,116.5,17.9231,46.6,8,5,3,5,0,3,40.0
+2024/2025,Female,ALL,Private,SSS,SSS3,,lga,Balanga,North East,Gombe,Balanga,,,218,218,2,19,5,109.0,11.4737,43.6,11,8,3,8,0,5,41.71
+2024/2025,Female,ALL,Private,Vocational,Tech/Voc,,lga,Balanga,North East,Gombe,Balanga,,,27,0,0,3,3,0.0,9.0,9.0,3,0,0,0,0,0,28.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal,IQS/IQTE,,lga,Balanga,North East,Gombe,Balanga,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,ALL,Public,JSS,JSS1,JSS1,lga,Balanga,North East,Gombe,Balanga,,,1353,0,10,69,16,135.3,19.6087,84.5625,37,27,5,29,3,21,38.26
+2024/2025,Female,ALL,Public,JSS,JSS2,,lga,Balanga,North East,Gombe,Balanga,,,1275,0,9,61,16,141.6667,20.9016,79.6875,29,24,5,35,0,19,38.55
+2024/2025,Female,ALL,Public,JSS,JSS3,,lga,Balanga,North East,Gombe,Balanga,,,1237,0,9,77,16,137.4444,16.0649,77.3125,45,27,5,43,0,27,41.61
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Balanga,North East,Gombe,Balanga,,,3838,0,27,213,45,142.1481,18.0188,85.2889,112,96,16,109,3,77,41.3
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 2,,lga,Balanga,North East,Gombe,Balanga,,,3688,0,26,266,45,141.8462,13.8647,81.9556,173,101,13,120,5,85,41.23
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 3,,lga,Balanga,North East,Gombe,Balanga,,,3580,0,26,261,43,137.6923,13.7165,83.2558,170,88,13,104,5,96,41.2
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 4,,lga,Balanga,North East,Gombe,Balanga,,,3472,0,25,253,43,138.88,13.7233,80.7442,170,98,13,136,3,61,42.05
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 5,,lga,Balanga,North East,Gombe,Balanga,,,3493,0,25,165,43,139.72,21.1697,81.2326,82,53,16,77,3,56,38.26
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 6,,lga,Balanga,North East,Gombe,Balanga,,,3493,0,25,231,43,139.72,15.1212,81.2326,141,98,16,82,3,64,39.47
+2024/2025,Female,ALL,Public,SSS,SSS1,SSS1,lga,Balanga,North East,Gombe,Balanga,,,897,897,6,48,11,149.5,18.6875,81.5455,29,19,3,21,0,13,38.44
+2024/2025,Female,ALL,Public,SSS,SSS2,,lga,Balanga,North East,Gombe,Balanga,,,821,821,6,53,11,136.8333,15.4906,74.6364,37,19,3,29,0,13,41.6
+2024/2025,Female,ALL,Public,SSS,SSS3,,lga,Balanga,North East,Gombe,Balanga,,,772,772,6,45,8,128.6667,17.1556,96.5,21,16,3,21,0,16,37.33
+2024/2025,Female,ALL,Public,Vocational,Tech/Voc,,lga,Balanga,North East,Gombe,Balanga,,,96,0,1,8,3,96.0,12.0,32.0,5,3,0,3,0,3,34.67
+2024/2025,Male,ALL,Private,Adult & Non-Formal,IQS/IQTE,,lga,Balanga,North East,Gombe,Balanga,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,ALL,Private,JSS,JSS1,JSS1,lga,Balanga,North East,Gombe,Balanga,,,395,0,4,29,8,98.75,13.6207,49.375,19,11,3,16,0,8,41.7
+2024/2025,Male,ALL,Private,JSS,JSS2,,lga,Balanga,North East,Gombe,Balanga,,,373,0,4,27,8,93.25,13.8148,46.625,13,11,3,11,0,8,36.53
+2024/2025,Male,ALL,Private,JSS,JSS3,,lga,Balanga,North East,Gombe,Balanga,,,362,0,3,24,8,120.6667,15.0833,45.25,16,8,3,11,0,8,41.78
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Balanga,North East,Gombe,Balanga,,,1176,0,11,77,32,106.9091,15.2727,36.75,51,27,13,27,0,21,40.18
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 2,,lga,Balanga,North East,Gombe,Balanga,,,1131,0,11,96,29,102.8182,11.7812,39.0,59,35,13,43,3,24,41.05
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 3,,lga,Balanga,North East,Gombe,Balanga,,,1097,0,10,98,29,109.7,11.1939,37.8276,69,29,11,45,3,24,41.49
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 4,,lga,Balanga,North East,Gombe,Balanga,,,1065,0,10,72,29,106.5,14.7917,36.7241,40,32,11,35,0,19,39.6
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 5,,lga,Balanga,North East,Gombe,Balanga,,,1071,0,10,82,29,107.1,13.061,36.931,40,32,11,37,0,29,38.33
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 6,,lga,Balanga,North East,Gombe,Balanga,,,1071,0,10,90,29,107.1,11.9,36.931,56,40,8,32,3,32,39.89
+2024/2025,Male,ALL,Private,SSS,SSS1,SSS1,lga,Balanga,North East,Gombe,Balanga,,,287,287,3,24,5,95.6667,11.9583,57.4,11,11,3,11,0,8,39.56
+2024/2025,Male,ALL,Private,SSS,SSS2,,lga,Balanga,North East,Gombe,Balanga,,,264,264,3,13,5,88.0,20.3077,52.8,8,5,3,5,0,3,40.0
+2024/2025,Male,ALL,Private,SSS,SSS3,,lga,Balanga,North East,Gombe,Balanga,,,247,247,2,21,5,123.5,11.7619,49.4,13,8,3,11,0,8,45.5
+2024/2025,Male,ALL,Private,Vocational,Tech/Voc,,lga,Balanga,North East,Gombe,Balanga,,,51,0,0,5,3,0.0,10.2,17.0,3,3,0,3,0,3,38.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal,IQS/IQTE,,lga,Balanga,North East,Gombe,Balanga,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,ALL,Public,JSS,JSS1,JSS1,lga,Balanga,North East,Gombe,Balanga,,,1400,0,10,72,16,140.0,19.4444,87.5,40,27,5,32,3,21,38.67
+2024/2025,Male,ALL,Public,JSS,JSS2,,lga,Balanga,North East,Gombe,Balanga,,,1320,0,9,64,16,146.6667,20.625,82.5,29,24,5,35,0,19,37.17
+2024/2025,Male,ALL,Public,JSS,JSS3,,lga,Balanga,North East,Gombe,Balanga,,,1281,0,9,80,16,142.3333,16.0125,80.0625,48,27,5,43,0,27,41.33
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Balanga,North East,Gombe,Balanga,,,4171,0,30,231,51,139.0333,18.0563,81.7843,122,104,19,117,3,85,41.62
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 2,,lga,Balanga,North East,Gombe,Balanga,,,4006,0,29,287,48,138.1379,13.9582,83.4583,186,109,13,128,5,93,40.89
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 3,,lga,Balanga,North East,Gombe,Balanga,,,3889,0,28,282,48,138.8929,13.7908,81.0208,183,96,16,112,5,104,41.48
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 4,,lga,Balanga,North East,Gombe,Balanga,,,3773,0,27,274,45,139.7407,13.7701,83.8444,186,106,13,146,5,66,41.95
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 5,,lga,Balanga,North East,Gombe,Balanga,,,3796,0,27,178,45,140.5926,21.3258,84.3556,88,56,19,82,3,61,38.53
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 6,,lga,Balanga,North East,Gombe,Balanga,,,3796,0,27,250,45,140.5926,15.184,84.3556,152,106,16,90,3,69,39.14
+2024/2025,Male,ALL,Public,SSS,SSS1,SSS1,lga,Balanga,North East,Gombe,Balanga,,,1018,1018,7,56,11,145.4286,18.1786,92.5455,35,21,3,27,0,16,39.24
+2024/2025,Male,ALL,Public,SSS,SSS2,,lga,Balanga,North East,Gombe,Balanga,,,934,934,7,61,11,133.4286,15.3115,84.9091,43,24,3,32,0,16,41.74
+2024/2025,Male,ALL,Public,SSS,SSS3,,lga,Balanga,North East,Gombe,Balanga,,,877,877,6,51,11,146.1667,17.1961,79.7273,24,19,3,24,0,19,36.63
+2024/2025,Male,ALL,Public,Vocational,Tech/Voc,,lga,Balanga,North East,Gombe,Balanga,,,180,0,1,13,3,180.0,13.8462,60.0,8,5,0,5,0,3,32.0
+2024/2025,Female,Disabled,Private,Adult & Non-Formal,IQS/IQTE,,lga,Balanga,North East,Gombe,Balanga,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,Disabled,Private,JSS,JSS1,JSS1,lga,Balanga,North East,Gombe,Balanga,,,24,0,0,3,3,0.0,8.0,8.0,3,0,0,3,0,0,44.0
+2024/2025,Female,Disabled,Private,JSS,JSS2,,lga,Balanga,North East,Gombe,Balanga,,,23,0,0,3,3,0.0,7.6667,7.6667,0,0,0,0,0,0,0.0
+2024/2025,Female,Disabled,Private,JSS,JSS3,,lga,Balanga,North East,Gombe,Balanga,,,22,0,0,3,3,0.0,7.3333,7.3333,3,0,0,0,0,0,28.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Balanga,North East,Gombe,Balanga,,,70,0,1,5,3,70.0,14.0,23.3333,3,3,0,3,0,3,38.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 2,,lga,Balanga,North East,Gombe,Balanga,,,68,0,1,5,3,68.0,13.6,22.6667,3,3,0,3,0,0,28.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 3,,lga,Balanga,North East,Gombe,Balanga,,,66,0,1,5,3,66.0,13.2,22.0,3,3,0,3,0,0,28.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 4,,lga,Balanga,North East,Gombe,Balanga,,,63,0,1,5,3,63.0,12.6,21.0,3,3,0,3,0,3,38.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 5,,lga,Balanga,North East,Gombe,Balanga,,,65,0,1,5,3,65.0,13.0,21.6667,3,3,0,3,0,3,38.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 6,,lga,Balanga,North East,Gombe,Balanga,,,65,0,1,5,3,65.0,13.0,21.6667,3,3,0,3,0,3,38.0
+2024/2025,Female,Disabled,Private,SSS,SSS1,SSS1,lga,Balanga,North East,Gombe,Balanga,,,17,17,0,3,3,0.0,5.6667,5.6667,0,0,0,0,0,0,0.0
+2024/2025,Female,Disabled,Private,SSS,SSS2,,lga,Balanga,North East,Gombe,Balanga,,,16,16,0,3,3,0.0,5.3333,5.3333,3,0,0,0,0,0,28.0
+2024/2025,Female,Disabled,Private,SSS,SSS3,,lga,Balanga,North East,Gombe,Balanga,,,14,14,0,3,3,0.0,4.6667,4.6667,3,0,0,0,0,0,28.0
+2024/2025,Female,Disabled,Private,Vocational,Tech/Voc,,lga,Balanga,North East,Gombe,Balanga,,,2,0,0,3,3,0.0,0.6667,0.6667,3,0,0,0,0,0,28.0
+2024/2025,Female,Disabled,Public,Adult & Non-Formal,IQS/IQTE,,lga,Balanga,North East,Gombe,Balanga,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,Disabled,Public,JSS,JSS1,JSS1,lga,Balanga,North East,Gombe,Balanga,,,88,0,1,5,3,88.0,17.6,29.3333,3,3,0,3,0,3,38.0
+2024/2025,Female,Disabled,Public,JSS,JSS2,,lga,Balanga,North East,Gombe,Balanga,,,82,0,1,5,3,82.0,16.4,27.3333,3,3,0,3,0,3,38.0
+2024/2025,Female,Disabled,Public,JSS,JSS3,,lga,Balanga,North East,Gombe,Balanga,,,80,0,1,5,3,80.0,16.0,26.6667,3,3,0,3,0,3,38.0
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Balanga,North East,Gombe,Balanga,,,249,0,2,13,3,124.5,19.1538,83.0,8,5,0,8,0,5,39.2
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 2,,lga,Balanga,North East,Gombe,Balanga,,,239,0,2,16,3,119.5,14.9375,79.6667,11,5,0,8,0,5,37.33
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 3,,lga,Balanga,North East,Gombe,Balanga,,,233,0,2,16,3,116.5,14.5625,77.6667,11,5,0,5,0,5,34.67
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 4,,lga,Balanga,North East,Gombe,Balanga,,,226,0,2,16,3,113.0,14.125,75.3333,11,5,0,8,0,3,34.0
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 5,,lga,Balanga,North East,Gombe,Balanga,,,227,0,2,11,3,113.5,20.6364,75.6667,5,3,0,5,0,3,30.0
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 6,,lga,Balanga,North East,Gombe,Balanga,,,227,0,2,16,3,113.5,14.1875,75.6667,11,8,0,5,0,5,36.67
+2024/2025,Female,Disabled,Public,SSS,SSS1,SSS1,lga,Balanga,North East,Gombe,Balanga,,,58,58,0,3,3,0.0,19.3333,19.3333,3,0,0,0,0,0,28.0
+2024/2025,Female,Disabled,Public,SSS,SSS2,,lga,Balanga,North East,Gombe,Balanga,,,53,53,0,3,3,0.0,17.6667,17.6667,3,0,0,3,0,0,44.0
+2024/2025,Female,Disabled,Public,SSS,SSS3,,lga,Balanga,North East,Gombe,Balanga,,,50,50,0,3,3,0.0,16.6667,16.6667,0,0,0,0,0,0,0.0
+2024/2025,Female,Disabled,Public,Vocational,Tech/Voc,,lga,Balanga,North East,Gombe,Balanga,,,7,0,0,3,3,0.0,2.3333,2.3333,3,0,0,0,0,0,28.0
+2024/2025,Male,Disabled,Private,Adult & Non-Formal,IQS/IQTE,,lga,Balanga,North East,Gombe,Balanga,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,Disabled,Private,JSS,JSS1,JSS1,lga,Balanga,North East,Gombe,Balanga,,,26,0,0,3,3,0.0,8.6667,8.6667,3,0,0,3,0,0,44.0
+2024/2025,Male,Disabled,Private,JSS,JSS2,,lga,Balanga,North East,Gombe,Balanga,,,24,0,0,3,3,0.0,8.0,8.0,0,0,0,0,0,0,0.0
+2024/2025,Male,Disabled,Private,JSS,JSS3,,lga,Balanga,North East,Gombe,Balanga,,,23,0,0,3,3,0.0,7.6667,7.6667,3,0,0,0,0,0,28.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Balanga,North East,Gombe,Balanga,,,77,0,1,5,3,77.0,15.4,25.6667,3,3,0,3,0,3,38.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 2,,lga,Balanga,North East,Gombe,Balanga,,,73,0,1,5,3,73.0,14.6,24.3333,3,3,0,3,0,0,28.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 3,,lga,Balanga,North East,Gombe,Balanga,,,71,0,1,5,3,71.0,14.2,23.6667,3,3,0,3,0,0,28.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 4,,lga,Balanga,North East,Gombe,Balanga,,,69,0,1,5,3,69.0,13.8,23.0,3,3,0,3,0,3,38.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 5,,lga,Balanga,North East,Gombe,Balanga,,,70,0,1,5,3,70.0,14.0,23.3333,3,3,0,3,0,3,38.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 6,,lga,Balanga,North East,Gombe,Balanga,,,69,0,1,5,3,69.0,13.8,23.0,3,3,0,3,0,3,38.0
+2024/2025,Male,Disabled,Private,SSS,SSS1,SSS1,lga,Balanga,North East,Gombe,Balanga,,,19,19,0,3,3,0.0,6.3333,6.3333,0,0,0,0,0,0,0.0
+2024/2025,Male,Disabled,Private,SSS,SSS2,,lga,Balanga,North East,Gombe,Balanga,,,17,17,0,3,3,0.0,5.6667,5.6667,3,0,0,0,0,0,28.0
+2024/2025,Male,Disabled,Private,SSS,SSS3,,lga,Balanga,North East,Gombe,Balanga,,,16,16,0,3,3,0.0,5.3333,5.3333,3,0,0,0,0,0,28.0
+2024/2025,Male,Disabled,Private,Vocational,Tech/Voc,,lga,Balanga,North East,Gombe,Balanga,,,3,0,0,3,3,0.0,1.0,1.0,3,0,0,0,0,0,28.0
+2024/2025,Male,Disabled,Public,Adult & Non-Formal,IQS/IQTE,,lga,Balanga,North East,Gombe,Balanga,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,Disabled,Public,JSS,JSS1,JSS1,lga,Balanga,North East,Gombe,Balanga,,,91,0,1,5,3,91.0,18.2,30.3333,3,3,0,3,0,3,38.0
+2024/2025,Male,Disabled,Public,JSS,JSS2,,lga,Balanga,North East,Gombe,Balanga,,,86,0,1,5,3,86.0,17.2,28.6667,3,3,0,3,0,3,38.0
+2024/2025,Male,Disabled,Public,JSS,JSS3,,lga,Balanga,North East,Gombe,Balanga,,,83,0,1,5,3,83.0,16.6,27.6667,3,3,0,3,0,3,38.0
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Balanga,North East,Gombe,Balanga,,,272,0,2,16,3,136.0,17.0,90.6667,8,8,0,8,0,5,34.67
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 2,,lga,Balanga,North East,Gombe,Balanga,,,260,0,2,19,3,130.0,13.6842,86.6667,13,8,0,8,0,5,37.71
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 3,,lga,Balanga,North East,Gombe,Balanga,,,253,0,2,19,3,126.5,13.3158,84.3333,13,5,0,8,0,8,38.86
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 4,,lga,Balanga,North East,Gombe,Balanga,,,245,0,2,19,3,122.5,12.8947,81.6667,13,8,0,11,0,5,40.0
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 5,,lga,Balanga,North East,Gombe,Balanga,,,247,0,2,11,3,123.5,22.4545,82.3333,5,3,0,5,0,3,30.0
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 6,,lga,Balanga,North East,Gombe,Balanga,,,247,0,2,16,3,123.5,15.4375,82.3333,11,8,0,5,0,5,36.67
+2024/2025,Male,Disabled,Public,SSS,SSS1,SSS1,lga,Balanga,North East,Gombe,Balanga,,,66,66,0,3,3,0.0,22.0,22.0,3,0,0,0,0,0,28.0
+2024/2025,Male,Disabled,Public,SSS,SSS2,,lga,Balanga,North East,Gombe,Balanga,,,61,61,0,5,3,0.0,12.2,20.3333,3,3,0,3,0,0,28.0
+2024/2025,Male,Disabled,Public,SSS,SSS3,,lga,Balanga,North East,Gombe,Balanga,,,57,57,0,3,3,0.0,19.0,19.0,0,0,0,0,0,0,0.0
+2024/2025,Male,Disabled,Public,Vocational,Tech/Voc,,lga,Balanga,North East,Gombe,Balanga,,,12,0,0,3,3,0.0,4.0,4.0,3,0,0,0,0,0,28.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal,IQS/IQTE,,lga,Gombe,North East,Gombe,Gombe,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,ALL,Private,JSS,JSS1,JSS1,lga,Gombe,North East,Gombe,Gombe,,,441,0,4,32,21,110.25,13.7812,21.0,19,13,8,13,0,8,39.0
+2024/2025,Female,ALL,Private,JSS,JSS2,,lga,Gombe,North East,Gombe,Gombe,,,415,0,4,24,21,103.75,17.2917,19.7619,13,11,8,8,0,8,38.89
+2024/2025,Female,ALL,Private,JSS,JSS3,,lga,Gombe,North East,Gombe,Gombe,,,403,0,4,27,21,100.75,14.9259,19.1905,13,8,8,11,0,8,36.0
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Gombe,North East,Gombe,Gombe,,,1250,0,12,82,19,104.1667,15.2439,65.7895,53,27,8,40,3,29,43.89
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 2,,lga,Gombe,North East,Gombe,Gombe,,,1200,0,11,82,19,109.0909,14.6341,63.1579,45,29,5,43,0,24,38.25
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 3,,lga,Gombe,North East,Gombe,Gombe,,,1165,0,11,96,16,105.9091,12.1354,72.8125,45,43,5,51,3,27,38.11
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 4,,lga,Gombe,North East,Gombe,Gombe,,,1130,0,11,88,16,102.7273,12.8409,70.625,56,29,5,40,3,24,40.12
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 5,,lga,Gombe,North East,Gombe,Gombe,,,1137,0,11,82,16,103.3636,13.8659,71.0625,53,27,5,35,3,29,41.33
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 6,,lga,Gombe,North East,Gombe,Gombe,,,1137,0,11,77,16,103.3636,14.7662,71.0625,45,35,5,37,0,24,41.06
+2024/2025,Female,ALL,Private,SSS,SSS1,SSS1,lga,Gombe,North East,Gombe,Gombe,,,292,292,3,21,3,97.3333,13.9048,97.3333,11,8,0,8,0,8,32.0
+2024/2025,Female,ALL,Private,SSS,SSS2,,lga,Gombe,North East,Gombe,Gombe,,,267,267,3,19,3,89.0,14.0526,89.0,8,8,0,11,0,5,32.0
+2024/2025,Female,ALL,Private,SSS,SSS3,,lga,Gombe,North East,Gombe,Gombe,,,252,252,2,19,3,126.0,13.2632,84.0,8,8,0,8,0,5,29.71
+2024/2025,Female,ALL,Private,Vocational,Tech/Voc,,lga,Gombe,North East,Gombe,Gombe,,,31,0,0,3,3,0.0,10.3333,10.3333,3,0,0,0,0,0,28.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal,IQS/IQTE,,lga,Gombe,North East,Gombe,Gombe,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,ALL,Public,JSS,JSS1,JSS1,lga,Gombe,North East,Gombe,Gombe,,,1560,0,11,80,72,141.8182,19.5,21.6667,37,32,24,43,3,27,38.67
+2024/2025,Female,ALL,Public,JSS,JSS2,,lga,Gombe,North East,Gombe,Gombe,,,1471,0,10,74,66,147.1,19.8784,22.2879,43,32,21,37,0,27,41.41
+2024/2025,Female,ALL,Public,JSS,JSS3,,lga,Gombe,North East,Gombe,Gombe,,,1427,0,10,66,66,142.7,21.6212,21.6212,29,19,21,37,0,21,36.16
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Gombe,North East,Gombe,Gombe,,,4428,0,32,255,53,138.375,17.3647,83.5472,176,85,19,98,5,72,40.81
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 2,,lga,Gombe,North East,Gombe,Gombe,,,4254,0,30,234,51,141.8,18.1795,83.4118,120,80,19,117,3,80,39.21
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 3,,lga,Gombe,North East,Gombe,Gombe,,,4130,0,29,274,48,142.4138,15.073,86.0417,170,117,13,101,5,77,38.66
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 4,,lga,Gombe,North East,Gombe,Gombe,,,4005,0,29,277,48,138.1034,14.4585,83.4375,168,122,19,125,5,104,43.38
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 5,,lga,Gombe,North East,Gombe,Gombe,,,4031,0,29,231,48,139.0,17.4502,83.9792,152,101,19,112,3,64,43.14
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 6,,lga,Gombe,North East,Gombe,Gombe,,,4031,0,29,253,48,139.0,15.9328,83.9792,130,104,16,106,5,61,36.45
+2024/2025,Female,ALL,Public,SSS,SSS1,SSS1,lga,Gombe,North East,Gombe,Gombe,,,1034,1034,7,45,19,147.7143,22.9778,54.4211,24,16,5,24,0,16,39.16
+2024/2025,Female,ALL,Public,SSS,SSS2,,lga,Gombe,North East,Gombe,Gombe,,,948,948,7,45,16,135.4286,21.0667,59.25,32,13,5,24,0,13,42.98
+2024/2025,Female,ALL,Public,SSS,SSS3,,lga,Gombe,North East,Gombe,Gombe,,,890,890,6,43,16,148.3333,20.6977,55.625,21,19,5,21,0,13,38.83
+2024/2025,Female,ALL,Public,Vocational,Tech/Voc,,lga,Gombe,North East,Gombe,Gombe,,,110,0,1,8,5,110.0,13.75,22.0,5,3,3,3,0,3,42.67
+2024/2025,Male,ALL,Private,Adult & Non-Formal,IQS/IQTE,,lga,Gombe,North East,Gombe,Gombe,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,ALL,Private,JSS,JSS1,JSS1,lga,Gombe,North East,Gombe,Gombe,,,456,0,4,32,24,114.0,14.25,19.0,19,13,8,13,0,8,38.33
+2024/2025,Male,ALL,Private,JSS,JSS2,,lga,Gombe,North East,Gombe,Gombe,,,430,0,4,27,21,107.5,15.9259,20.4762,13,11,8,11,0,8,37.2
+2024/2025,Male,ALL,Private,JSS,JSS3,,lga,Gombe,North East,Gombe,Gombe,,,416,0,4,27,21,104.0,15.4074,19.8095,13,8,8,11,0,8,36.0
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Gombe,North East,Gombe,Gombe,,,1358,0,13,90,21,104.4615,15.0889,64.6667,59,29,8,43,3,32,42.82
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 2,,lga,Gombe,North East,Gombe,Gombe,,,1304,0,12,90,19,108.6667,14.4889,68.6316,48,32,5,45,3,27,37.75
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 3,,lga,Gombe,North East,Gombe,Gombe,,,1266,0,12,104,19,105.5,12.1731,66.6316,48,45,5,56,3,29,37.19
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 4,,lga,Gombe,North East,Gombe,Gombe,,,1227,0,12,96,19,102.25,12.7812,64.5789,61,32,8,45,3,27,42.08
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 5,,lga,Gombe,North East,Gombe,Gombe,,,1235,0,12,88,19,102.9167,14.0341,65.0,56,29,5,37,3,32,40.69
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 6,,lga,Gombe,North East,Gombe,Gombe,,,1235,0,12,82,19,102.9167,15.061,65.0,48,37,8,40,3,24,42.34
+2024/2025,Male,ALL,Private,SSS,SSS1,SSS1,lga,Gombe,North East,Gombe,Gombe,,,332,332,3,24,5,110.6667,13.8333,66.4,13,8,3,11,0,8,41.33
+2024/2025,Male,ALL,Private,SSS,SSS2,,lga,Gombe,North East,Gombe,Gombe,,,304,304,3,21,3,101.3333,14.4762,101.3333,11,8,0,11,0,8,34.0
+2024/2025,Male,ALL,Private,SSS,SSS3,,lga,Gombe,North East,Gombe,Gombe,,,286,286,3,19,3,95.3333,15.0526,95.3333,8,8,0,8,0,5,29.71
+2024/2025,Male,ALL,Private,Vocational,Tech/Voc,,lga,Gombe,North East,Gombe,Gombe,,,59,0,1,8,3,59.0,7.375,19.6667,5,3,0,3,0,3,34.67
+2024/2025,Male,ALL,Public,Adult & Non-Formal,IQS/IQTE,,lga,Gombe,North East,Gombe,Gombe,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,ALL,Public,JSS,JSS1,JSS1,lga,Gombe,North East,Gombe,Gombe,,,1616,0,12,82,74,134.6667,19.7073,21.8378,40,35,24,43,3,29,39.34
+2024/2025,Male,ALL,Public,JSS,JSS2,,lga,Gombe,North East,Gombe,Gombe,,,1523,0,11,77,69,138.4545,19.7792,22.0725,45,35,21,37,0,29,42.03
+2024/2025,Male,ALL,Public,JSS,JSS3,,lga,Gombe,North East,Gombe,Gombe,,,1477,0,11,66,66,134.2727,22.3788,22.3788,29,19,21,37,0,21,36.16
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Gombe,North East,Gombe,Gombe,,,4812,0,34,277,59,141.5294,17.3718,81.5593,189,90,19,106,5,77,40.01
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 2,,lga,Gombe,North East,Gombe,Gombe,,,4622,0,33,255,56,140.0606,18.1255,82.5357,130,88,19,128,3,88,38.71
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 3,,lga,Gombe,North East,Gombe,Gombe,,,4487,0,32,298,53,140.2188,15.057,84.6604,183,128,16,109,5,85,38.91
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 4,,lga,Gombe,North East,Gombe,Gombe,,,4352,0,31,300,51,140.3871,14.5067,85.3333,181,133,19,136,5,112,42.85
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 5,,lga,Gombe,North East,Gombe,Gombe,,,4379,0,31,250,53,141.2581,17.516,82.6226,162,109,21,120,3,69,43.08
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 6,,lga,Gombe,North East,Gombe,Gombe,,,4379,0,31,274,53,141.2581,15.9818,82.6226,141,112,19,117,5,66,36.75
+2024/2025,Male,ALL,Public,SSS,SSS1,SSS1,lga,Gombe,North East,Gombe,Gombe,,,1174,1174,8,51,21,146.75,23.0196,55.9048,27,16,5,27,0,19,38.32
+2024/2025,Male,ALL,Public,SSS,SSS2,,lga,Gombe,North East,Gombe,Gombe,,,1076,1076,8,53,19,134.5,20.3019,56.6316,37,16,8,29,0,16,44.86
+2024/2025,Male,ALL,Public,SSS,SSS3,,lga,Gombe,North East,Gombe,Gombe,,,1012,1012,7,48,16,144.5714,21.0833,63.25,24,21,5,24,0,16,39.33
+2024/2025,Male,ALL,Public,Vocational,Tech/Voc,,lga,Gombe,North East,Gombe,Gombe,,,208,0,1,16,11,208.0,13.0,18.9091,11,5,5,8,0,5,45.33
+2024/2025,Female,Disabled,Private,Adult & Non-Formal,IQS/IQTE,,lga,Gombe,North East,Gombe,Gombe,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,Disabled,Private,JSS,JSS1,JSS1,lga,Gombe,North East,Gombe,Gombe,,,29,0,0,3,3,0.0,9.6667,9.6667,3,0,0,0,0,0,28.0
+2024/2025,Female,Disabled,Private,JSS,JSS2,,lga,Gombe,North East,Gombe,Gombe,,,27,0,0,3,3,0.0,9.0,9.0,3,0,0,0,0,0,28.0
+2024/2025,Female,Disabled,Private,JSS,JSS3,,lga,Gombe,North East,Gombe,Gombe,,,27,0,0,3,3,0.0,9.0,9.0,3,0,0,0,0,0,28.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Gombe,North East,Gombe,Gombe,,,80,0,1,5,3,80.0,16.0,26.6667,3,3,0,3,0,3,38.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 2,,lga,Gombe,North East,Gombe,Gombe,,,78,0,1,5,3,78.0,15.6,26.0,3,3,0,3,0,3,38.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 3,,lga,Gombe,North East,Gombe,Gombe,,,76,0,1,5,3,76.0,15.2,25.3333,3,3,0,3,0,3,38.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 4,,lga,Gombe,North East,Gombe,Gombe,,,73,0,1,5,3,73.0,14.6,24.3333,3,3,0,3,0,3,38.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 5,,lga,Gombe,North East,Gombe,Gombe,,,73,0,1,5,3,73.0,14.6,24.3333,3,3,0,3,0,3,38.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 6,,lga,Gombe,North East,Gombe,Gombe,,,73,0,1,5,3,73.0,14.6,24.3333,3,3,0,3,0,3,38.0
+2024/2025,Female,Disabled,Private,SSS,SSS1,SSS1,lga,Gombe,North East,Gombe,Gombe,,,19,19,0,3,3,0.0,6.3333,6.3333,3,0,0,0,0,0,28.0
+2024/2025,Female,Disabled,Private,SSS,SSS2,,lga,Gombe,North East,Gombe,Gombe,,,18,18,0,3,3,0.0,6.0,6.0,0,0,0,3,0,0,16.0
+2024/2025,Female,Disabled,Private,SSS,SSS3,,lga,Gombe,North East,Gombe,Gombe,,,17,17,0,3,3,0.0,5.6667,5.6667,0,0,0,0,0,0,0.0
+2024/2025,Female,Disabled,Private,Vocational,Tech/Voc,,lga,Gombe,North East,Gombe,Gombe,,,2,0,0,3,3,0.0,0.6667,0.6667,3,0,0,0,0,0,28.0
+2024/2025,Female,Disabled,Public,Adult & Non-Formal,IQS/IQTE,,lga,Gombe,North East,Gombe,Gombe,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,Disabled,Public,JSS,JSS1,JSS1,lga,Gombe,North East,Gombe,Gombe,,,101,0,1,5,5,101.0,20.2,20.2,3,3,3,3,0,3,46.0
+2024/2025,Female,Disabled,Public,JSS,JSS2,,lga,Gombe,North East,Gombe,Gombe,,,96,0,1,5,5,96.0,19.2,19.2,3,3,3,3,0,3,46.0
+2024/2025,Female,Disabled,Public,JSS,JSS3,,lga,Gombe,North East,Gombe,Gombe,,,92,0,1,5,5,92.0,18.4,18.4,3,3,3,3,0,3,46.0
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Gombe,North East,Gombe,Gombe,,,288,0,2,16,3,144.0,18.0,96.0,11,5,0,5,0,5,34.67
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 2,,lga,Gombe,North East,Gombe,Gombe,,,277,0,2,16,3,138.5,17.3125,92.3333,8,5,0,8,0,5,32.67
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 3,,lga,Gombe,North East,Gombe,Gombe,,,268,0,2,19,3,134.0,14.1053,89.3333,11,8,0,8,0,5,33.71
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 4,,lga,Gombe,North East,Gombe,Gombe,,,260,0,2,19,3,130.0,13.6842,86.6667,11,8,0,8,0,8,36.57
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 5,,lga,Gombe,North East,Gombe,Gombe,,,262,0,2,16,3,131.0,16.375,87.3333,11,8,0,8,0,5,39.33
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 6,,lga,Gombe,North East,Gombe,Gombe,,,262,0,2,16,3,131.0,16.375,87.3333,8,5,0,8,0,3,29.33
+2024/2025,Female,Disabled,Public,SSS,SSS1,SSS1,lga,Gombe,North East,Gombe,Gombe,,,67,67,0,3,3,0.0,22.3333,22.3333,3,0,0,3,0,0,44.0
+2024/2025,Female,Disabled,Public,SSS,SSS2,,lga,Gombe,North East,Gombe,Gombe,,,61,61,0,3,3,0.0,20.3333,20.3333,3,0,0,3,0,0,44.0
+2024/2025,Female,Disabled,Public,SSS,SSS3,,lga,Gombe,North East,Gombe,Gombe,,,58,58,0,3,3,0.0,19.3333,19.3333,3,0,0,3,0,0,44.0
+2024/2025,Female,Disabled,Public,Vocational,Tech/Voc,,lga,Gombe,North East,Gombe,Gombe,,,7,0,0,3,3,0.0,2.3333,2.3333,3,0,0,0,0,0,28.0
+2024/2025,Male,Disabled,Private,Adult & Non-Formal,IQS/IQTE,,lga,Gombe,North East,Gombe,Gombe,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,Disabled,Private,JSS,JSS1,JSS1,lga,Gombe,North East,Gombe,Gombe,,,30,0,0,3,3,0.0,10.0,10.0,3,0,0,0,0,0,28.0
+2024/2025,Male,Disabled,Private,JSS,JSS2,,lga,Gombe,North East,Gombe,Gombe,,,28,0,0,3,3,0.0,9.3333,9.3333,3,0,0,0,0,0,28.0
+2024/2025,Male,Disabled,Private,JSS,JSS3,,lga,Gombe,North East,Gombe,Gombe,,,27,0,0,3,3,0.0,9.0,9.0,3,0,0,0,0,0,28.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Gombe,North East,Gombe,Gombe,,,89,0,1,5,3,89.0,17.8,29.6667,3,3,0,3,0,3,38.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 2,,lga,Gombe,North East,Gombe,Gombe,,,86,0,1,5,3,86.0,17.2,28.6667,3,3,0,3,0,3,38.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 3,,lga,Gombe,North East,Gombe,Gombe,,,82,0,1,5,3,82.0,16.4,27.3333,3,3,0,3,0,3,38.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 4,,lga,Gombe,North East,Gombe,Gombe,,,80,0,1,5,3,80.0,16.0,26.6667,3,3,0,3,0,3,38.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 5,,lga,Gombe,North East,Gombe,Gombe,,,80,0,1,5,3,80.0,16.0,26.6667,3,3,0,3,0,3,38.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 6,,lga,Gombe,North East,Gombe,Gombe,,,80,0,1,5,3,80.0,16.0,26.6667,3,3,0,3,0,3,38.0
+2024/2025,Male,Disabled,Private,SSS,SSS1,SSS1,lga,Gombe,North East,Gombe,Gombe,,,21,21,0,3,3,0.0,7.0,7.0,3,0,0,0,0,0,28.0
+2024/2025,Male,Disabled,Private,SSS,SSS2,,lga,Gombe,North East,Gombe,Gombe,,,20,20,0,3,3,0.0,6.6667,6.6667,0,0,0,3,0,0,16.0
+2024/2025,Male,Disabled,Private,SSS,SSS3,,lga,Gombe,North East,Gombe,Gombe,,,19,19,0,3,3,0.0,6.3333,6.3333,0,0,0,0,0,0,0.0
+2024/2025,Male,Disabled,Private,Vocational,Tech/Voc,,lga,Gombe,North East,Gombe,Gombe,,,3,0,0,3,3,0.0,1.0,1.0,3,0,0,0,0,0,28.0
+2024/2025,Male,Disabled,Public,Adult & Non-Formal,IQS/IQTE,,lga,Gombe,North East,Gombe,Gombe,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,Disabled,Public,JSS,JSS1,JSS1,lga,Gombe,North East,Gombe,Gombe,,,105,0,1,5,5,105.0,21.0,21.0,3,3,3,3,0,3,46.0
+2024/2025,Male,Disabled,Public,JSS,JSS2,,lga,Gombe,North East,Gombe,Gombe,,,99,0,1,5,5,99.0,19.8,19.8,3,3,3,3,0,3,46.0
+2024/2025,Male,Disabled,Public,JSS,JSS3,,lga,Gombe,North East,Gombe,Gombe,,,96,0,1,5,5,96.0,19.2,19.2,3,3,3,3,0,3,46.0
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Gombe,North East,Gombe,Gombe,,,313,0,2,19,3,156.5,16.4737,104.3333,13,5,0,8,0,5,36.0
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 2,,lga,Gombe,North East,Gombe,Gombe,,,300,0,2,16,3,150.0,18.75,100.0,8,5,0,8,0,5,32.67
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 3,,lga,Gombe,North East,Gombe,Gombe,,,292,0,2,19,3,146.0,15.3684,97.3333,11,8,0,8,0,5,33.71
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 4,,lga,Gombe,North East,Gombe,Gombe,,,283,0,2,19,3,141.5,14.8947,94.3333,11,8,0,8,0,8,36.57
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 5,,lga,Gombe,North East,Gombe,Gombe,,,285,0,2,16,3,142.5,17.8125,95.0,11,8,0,8,0,5,39.33
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 6,,lga,Gombe,North East,Gombe,Gombe,,,284,0,2,19,3,142.0,14.9474,94.6667,11,8,0,8,0,5,33.71
+2024/2025,Male,Disabled,Public,SSS,SSS1,SSS1,lga,Gombe,North East,Gombe,Gombe,,,77,77,1,3,3,77.0,25.6667,25.6667,3,0,0,3,0,0,44.0
+2024/2025,Male,Disabled,Public,SSS,SSS2,,lga,Gombe,North East,Gombe,Gombe,,,70,70,1,3,3,70.0,23.3333,23.3333,3,0,0,3,0,0,44.0
+2024/2025,Male,Disabled,Public,SSS,SSS3,,lga,Gombe,North East,Gombe,Gombe,,,66,66,0,3,3,0.0,22.0,22.0,3,0,0,3,0,0,44.0
+2024/2025,Male,Disabled,Public,Vocational,Tech/Voc,,lga,Gombe,North East,Gombe,Gombe,,,13,0,0,3,3,0.0,4.3333,4.3333,3,0,0,0,0,0,28.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal,IQS/IQTE,,lga,Kaltungo,North East,Gombe,Kaltungo,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,ALL,Private,JSS,JSS1,JSS1,lga,Kaltungo,North East,Gombe,Kaltungo,,,929,0,9,72,16,103.2222,12.9028,58.0625,37,29,5,37,0,27,40.44
+2024/2025,Female,ALL,Private,JSS,JSS2,,lga,Kaltungo,North East,Gombe,Kaltungo,,,876,0,8,69,16,109.5,12.6957,54.75,48,24,5,29,0,21,41.79
+2024/2025,Female,ALL,Private,JSS,JSS3,,lga,Kaltungo,North East,Gombe,Kaltungo,,,849,0,8,53,13,106.125,16.0189,65.3077,32,24,3,19,0,16,37.0
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Kaltungo,North East,Gombe,Kaltungo,,,2639,0,25,221,93,105.56,11.9412,28.3763,122,82,40,106,5,56,39.82
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 2,,lga,Kaltungo,North East,Gombe,Kaltungo,,,2534,0,24,149,90,105.5833,17.0067,28.1556,85,61,35,74,3,43,40.9
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 3,,lga,Kaltungo,North East,Gombe,Kaltungo,,,2460,0,23,189,88,106.9565,13.0159,27.9545,93,82,32,88,3,66,39.45
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 4,,lga,Kaltungo,North East,Gombe,Kaltungo,,,2386,0,23,168,85,103.7391,14.2024,28.0706,90,59,35,80,3,61,40.85
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 5,,lga,Kaltungo,North East,Gombe,Kaltungo,,,2400,0,23,194,85,104.3478,12.3711,28.2353,104,64,32,82,3,51,37.01
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 6,,lga,Kaltungo,North East,Gombe,Kaltungo,,,2400,0,23,173,85,104.3478,13.8728,28.2353,106,64,32,72,3,48,39.97
+2024/2025,Female,ALL,Private,SSS,SSS1,SSS1,lga,Kaltungo,North East,Gombe,Kaltungo,,,615,615,6,37,21,102.5,16.6216,29.2857,21,16,8,21,0,11,42.0
+2024/2025,Female,ALL,Private,SSS,SSS2,,lga,Kaltungo,North East,Gombe,Kaltungo,,,564,564,5,45,19,112.8,12.5333,29.6842,29,16,5,19,0,13,39.39
+2024/2025,Female,ALL,Private,SSS,SSS3,,lga,Kaltungo,North East,Gombe,Kaltungo,,,530,530,5,32,19,106.0,16.5625,27.8947,21,13,8,16,0,11,45.19
+2024/2025,Female,ALL,Private,Vocational,Tech/Voc,,lga,Kaltungo,North East,Gombe,Kaltungo,,,66,0,1,5,3,66.0,13.2,22.0,3,3,0,3,0,3,38.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal,IQS/IQTE,,lga,Kaltungo,North East,Gombe,Kaltungo,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,ALL,Public,JSS,JSS1,JSS1,lga,Kaltungo,North East,Gombe,Kaltungo,,,3296,0,24,152,48,137.3333,21.6842,68.6667,106,64,19,69,3,51,45.03
+2024/2025,Female,ALL,Public,JSS,JSS2,,lga,Kaltungo,North East,Gombe,Kaltungo,,,3108,0,22,207,45,141.2727,15.0145,69.0667,106,69,13,106,3,56,36.76
+2024/2025,Female,ALL,Public,JSS,JSS3,,lga,Kaltungo,North East,Gombe,Kaltungo,,,3014,0,21,133,43,143.5238,22.6617,70.093,93,61,16,51,3,35,42.56
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Kaltungo,North East,Gombe,Kaltungo,,,9356,0,67,617,170,139.6418,15.1637,55.0353,324,250,61,282,8,165,38.09
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 2,,lga,Kaltungo,North East,Gombe,Kaltungo,,,8988,0,64,612,162,140.4375,14.6863,55.4815,391,221,53,271,13,223,42.05
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 3,,lga,Kaltungo,North East,Gombe,Kaltungo,,,8725,0,62,489,157,140.7258,17.8425,55.5732,282,146,45,218,8,170,38.54
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 4,,lga,Kaltungo,North East,Gombe,Kaltungo,,,8462,0,60,418,154,141.0333,20.244,54.9481,285,183,64,160,8,133,43.61
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 5,,lga,Kaltungo,North East,Gombe,Kaltungo,,,8514,0,61,410,154,139.5738,20.7659,55.2857,189,173,56,186,5,122,37.12
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 6,,lga,Kaltungo,North East,Gombe,Kaltungo,,,8514,0,61,423,154,139.5738,20.1277,55.2857,282,130,64,234,5,112,43.22
+2024/2025,Female,ALL,Public,SSS,SSS1,SSS1,lga,Kaltungo,North East,Gombe,Kaltungo,,,2185,2185,16,133,80,136.5625,16.4286,27.3125,66,51,27,59,3,48,38.29
+2024/2025,Female,ALL,Public,SSS,SSS2,,lga,Kaltungo,North East,Gombe,Kaltungo,,,2002,2002,14,106,72,143.0,18.8868,27.8056,74,45,24,48,3,32,43.43
+2024/2025,Female,ALL,Public,SSS,SSS3,,lga,Kaltungo,North East,Gombe,Kaltungo,,,1881,1881,13,128,69,144.6923,14.6953,27.2609,69,48,19,61,3,37,37.64
+2024/2025,Female,ALL,Public,Vocational,Tech/Voc,,lga,Kaltungo,North East,Gombe,Kaltungo,,,233,0,2,24,8,116.5,9.7083,29.125,13,8,3,8,0,8,36.89
+2024/2025,Male,ALL,Private,Adult & Non-Formal,IQS/IQTE,,lga,Kaltungo,North East,Gombe,Kaltungo,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,ALL,Private,JSS,JSS1,JSS1,lga,Kaltungo,North East,Gombe,Kaltungo,,,961,0,9,74,16,106.7778,12.9865,60.0625,40,32,5,37,3,27,40.9
+2024/2025,Male,ALL,Private,JSS,JSS2,,lga,Kaltungo,North East,Gombe,Kaltungo,,,907,0,9,72,16,100.7778,12.5972,56.6875,51,24,5,29,3,24,42.52
+2024/2025,Male,ALL,Private,JSS,JSS3,,lga,Kaltungo,North East,Gombe,Kaltungo,,,879,0,8,56,16,109.875,15.6964,54.9375,32,27,5,21,0,16,38.86
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Kaltungo,North East,Gombe,Kaltungo,,,2867,0,27,239,101,106.1852,11.9958,28.3861,133,88,43,114,5,61,39.63
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 2,,lga,Kaltungo,North East,Gombe,Kaltungo,,,2753,0,26,162,98,105.8846,16.9938,28.0918,90,66,37,82,3,48,40.74
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 3,,lga,Kaltungo,North East,Gombe,Kaltungo,,,2673,0,25,205,96,106.92,13.039,27.8438,101,90,35,96,3,72,39.49
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 4,,lga,Kaltungo,North East,Gombe,Kaltungo,,,2593,0,25,183,93,103.72,14.1694,27.8817,98,64,37,85,3,66,40.37
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 5,,lga,Kaltungo,North East,Gombe,Kaltungo,,,2608,0,25,213,93,104.32,12.2441,28.043,114,72,37,90,3,56,37.65
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 6,,lga,Kaltungo,North East,Gombe,Kaltungo,,,2608,0,25,189,93,104.32,13.7989,28.043,117,69,35,80,3,51,39.91
+2024/2025,Male,ALL,Private,SSS,SSS1,SSS1,lga,Kaltungo,North East,Gombe,Kaltungo,,,699,699,7,43,24,99.8571,16.2558,29.125,24,19,8,24,0,11,40.33
+2024/2025,Male,ALL,Private,SSS,SSS2,,lga,Kaltungo,North East,Gombe,Kaltungo,,,641,641,6,51,21,106.8333,12.5686,30.5238,32,16,5,21,0,16,38.53
+2024/2025,Male,ALL,Private,SSS,SSS3,,lga,Kaltungo,North East,Gombe,Kaltungo,,,602,602,6,37,21,100.3333,16.2703,28.6667,24,16,8,21,0,13,45.43
+2024/2025,Male,ALL,Private,Vocational,Tech/Voc,,lga,Kaltungo,North East,Gombe,Kaltungo,,,125,0,1,11,3,125.0,11.3636,41.6667,5,5,0,5,0,3,33.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal,IQS/IQTE,,lga,Kaltungo,North East,Gombe,Kaltungo,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,ALL,Public,JSS,JSS1,JSS1,lga,Kaltungo,North East,Gombe,Kaltungo,,,3412,0,24,157,48,142.1667,21.7325,71.0833,112,66,19,72,3,53,45.48
+2024/2025,Male,ALL,Public,JSS,JSS2,,lga,Kaltungo,North East,Gombe,Kaltungo,,,3217,0,23,215,45,139.8696,14.9628,71.4889,109,72,13,109,3,59,36.51
+2024/2025,Male,ALL,Public,JSS,JSS3,,lga,Kaltungo,North East,Gombe,Kaltungo,,,3119,0,22,136,45,141.7727,22.9338,69.3111,96,61,16,53,3,35,42.35
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Kaltungo,North East,Gombe,Kaltungo,,,10165,0,73,670,183,139.2466,15.1716,55.5464,354,271,64,308,11,181,38.09
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 2,,lga,Kaltungo,North East,Gombe,Kaltungo,,,9765,0,70,665,176,139.5,14.6842,55.483,425,239,59,295,13,242,42.12
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 3,,lga,Kaltungo,North East,Gombe,Kaltungo,,,9480,0,68,532,170,139.4118,17.8195,55.7647,306,157,51,239,8,186,38.71
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 4,,lga,Kaltungo,North East,Gombe,Kaltungo,,,9194,0,66,455,168,139.303,20.2066,54.7262,311,202,69,176,8,144,43.73
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 5,,lga,Kaltungo,North East,Gombe,Kaltungo,,,9251,0,66,447,168,140.1667,20.6957,55.0655,205,186,59,202,5,133,36.71
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 6,,lga,Kaltungo,North East,Gombe,Kaltungo,,,9251,0,66,457,168,140.1667,20.2429,55.0655,303,141,69,253,5,120,43.02
+2024/2025,Male,ALL,Public,SSS,SSS1,SSS1,lga,Kaltungo,North East,Gombe,Kaltungo,,,2481,2481,18,149,90,137.8333,16.651,27.5667,74,56,29,64,3,53,37.82
+2024/2025,Male,ALL,Public,SSS,SSS2,,lga,Kaltungo,North East,Gombe,Kaltungo,,,2274,2274,16,122,82,142.125,18.6393,27.7317,85,53,29,56,3,37,43.94
+2024/2025,Male,ALL,Public,SSS,SSS3,,lga,Kaltungo,North East,Gombe,Kaltungo,,,2136,2136,15,146,77,142.4,14.6301,27.7403,80,56,21,69,3,40,37.43
+2024/2025,Male,ALL,Public,Vocational,Tech/Voc,,lga,Kaltungo,North East,Gombe,Kaltungo,,,441,0,3,45,16,147.0,9.8,27.5625,24,16,5,16,0,16,37.1
+2024/2025,Female,Disabled,Private,Adult & Non-Formal,IQS/IQTE,,lga,Kaltungo,North East,Gombe,Kaltungo,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,Disabled,Private,JSS,JSS1,JSS1,lga,Kaltungo,North East,Gombe,Kaltungo,,,60,0,1,5,3,60.0,12.0,20.0,3,3,0,3,0,3,38.0
+2024/2025,Female,Disabled,Private,JSS,JSS2,,lga,Kaltungo,North East,Gombe,Kaltungo,,,57,0,1,5,3,57.0,11.4,19.0,3,3,0,3,0,3,38.0
+2024/2025,Female,Disabled,Private,JSS,JSS3,,lga,Kaltungo,North East,Gombe,Kaltungo,,,56,0,1,3,3,56.0,18.6667,18.6667,3,0,0,0,0,0,28.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Kaltungo,North East,Gombe,Kaltungo,,,171,0,2,13,5,85.5,13.1538,34.2,8,5,3,5,0,3,40.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 2,,lga,Kaltungo,North East,Gombe,Kaltungo,,,165,0,2,11,5,82.5,15.0,33.0,5,5,3,5,0,3,41.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 3,,lga,Kaltungo,North East,Gombe,Kaltungo,,,160,0,2,11,5,80.0,14.5455,32.0,5,5,3,5,0,3,41.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 4,,lga,Kaltungo,North East,Gombe,Kaltungo,,,156,0,1,11,5,156.0,14.1818,31.2,5,3,3,5,0,3,38.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 5,,lga,Kaltungo,North East,Gombe,Kaltungo,,,156,0,1,13,5,156.0,12.0,31.2,8,5,3,5,0,3,40.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 6,,lga,Kaltungo,North East,Gombe,Kaltungo,,,157,0,1,11,5,157.0,14.2727,31.4,5,3,3,5,0,3,38.0
+2024/2025,Female,Disabled,Private,SSS,SSS1,SSS1,lga,Kaltungo,North East,Gombe,Kaltungo,,,40,40,0,3,3,0.0,13.3333,13.3333,3,0,0,3,0,0,44.0
+2024/2025,Female,Disabled,Private,SSS,SSS2,,lga,Kaltungo,North East,Gombe,Kaltungo,,,37,37,0,3,3,0.0,12.3333,12.3333,3,0,0,0,0,0,28.0
+2024/2025,Female,Disabled,Private,SSS,SSS3,,lga,Kaltungo,North East,Gombe,Kaltungo,,,34,34,0,3,3,0.0,11.3333,11.3333,3,0,0,3,0,0,44.0
+2024/2025,Female,Disabled,Private,Vocational,Tech/Voc,,lga,Kaltungo,North East,Gombe,Kaltungo,,,4,0,0,3,3,0.0,1.3333,1.3333,3,0,0,3,0,0,44.0
+2024/2025,Female,Disabled,Public,Adult & Non-Formal,IQS/IQTE,,lga,Kaltungo,North East,Gombe,Kaltungo,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,Disabled,Public,JSS,JSS1,JSS1,lga,Kaltungo,North East,Gombe,Kaltungo,,,215,0,2,11,3,107.5,19.5455,71.6667,8,5,0,5,0,3,40.0
+2024/2025,Female,Disabled,Public,JSS,JSS2,,lga,Kaltungo,North East,Gombe,Kaltungo,,,203,0,1,13,3,203.0,15.6154,67.6667,8,5,0,8,0,3,35.2
+2024/2025,Female,Disabled,Public,JSS,JSS3,,lga,Kaltungo,North East,Gombe,Kaltungo,,,196,0,1,8,3,196.0,24.5,65.3333,5,3,0,3,0,3,34.67
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Kaltungo,North East,Gombe,Kaltungo,,,609,0,4,40,11,152.25,15.225,55.3636,21,16,3,19,0,11,36.53
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 2,,lga,Kaltungo,North East,Gombe,Kaltungo,,,584,0,4,40,11,146.0,14.6,53.0909,27,13,3,19,0,13,40.8
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 3,,lga,Kaltungo,North East,Gombe,Kaltungo,,,568,0,4,32,11,142.0,17.75,51.6364,19,11,3,13,0,11,37.67
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 4,,lga,Kaltungo,North East,Gombe,Kaltungo,,,550,0,4,27,11,137.5,20.3704,50.0,19,11,5,11,0,8,44.8
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 5,,lga,Kaltungo,North East,Gombe,Kaltungo,,,553,0,4,27,11,138.25,20.4815,50.2727,13,11,3,13,0,8,36.8
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 6,,lga,Kaltungo,North East,Gombe,Kaltungo,,,553,0,4,27,11,138.25,20.4815,50.2727,19,8,5,16,0,8,46.8
+2024/2025,Female,Disabled,Public,SSS,SSS1,SSS1,lga,Kaltungo,North East,Gombe,Kaltungo,,,142,142,1,8,5,142.0,17.75,28.4,3,3,3,3,0,3,33.33
+2024/2025,Female,Disabled,Public,SSS,SSS2,,lga,Kaltungo,North East,Gombe,Kaltungo,,,130,130,1,8,5,130.0,16.25,26.0,5,3,3,3,0,3,42.67
+2024/2025,Female,Disabled,Public,SSS,SSS3,,lga,Kaltungo,North East,Gombe,Kaltungo,,,122,122,1,8,5,122.0,15.25,24.4,5,3,3,3,0,3,42.67
+2024/2025,Female,Disabled,Public,Vocational,Tech/Voc,,lga,Kaltungo,North East,Gombe,Kaltungo,,,16,0,0,3,3,0.0,5.3333,5.3333,3,0,0,0,0,0,28.0
+2024/2025,Male,Disabled,Private,Adult & Non-Formal,IQS/IQTE,,lga,Kaltungo,North East,Gombe,Kaltungo,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,Disabled,Private,JSS,JSS1,JSS1,lga,Kaltungo,North East,Gombe,Kaltungo,,,62,0,1,5,3,62.0,12.4,20.6667,3,3,0,3,0,3,38.0
+2024/2025,Male,Disabled,Private,JSS,JSS2,,lga,Kaltungo,North East,Gombe,Kaltungo,,,59,0,1,5,3,59.0,11.8,19.6667,3,3,0,3,0,3,38.0
+2024/2025,Male,Disabled,Private,JSS,JSS3,,lga,Kaltungo,North East,Gombe,Kaltungo,,,57,0,1,3,3,57.0,19.0,19.0,3,0,0,0,0,0,28.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Kaltungo,North East,Gombe,Kaltungo,,,187,0,2,16,8,93.5,11.6875,23.375,8,5,3,8,0,5,38.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 2,,lga,Kaltungo,North East,Gombe,Kaltungo,,,179,0,2,11,5,89.5,16.2727,35.8,5,5,3,5,0,3,41.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 3,,lga,Kaltungo,North East,Gombe,Kaltungo,,,174,0,2,13,5,87.0,13.3846,34.8,5,5,3,5,0,5,38.4
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 4,,lga,Kaltungo,North East,Gombe,Kaltungo,,,169,0,2,11,5,84.5,15.3636,33.8,5,3,3,5,0,3,38.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 5,,lga,Kaltungo,North East,Gombe,Kaltungo,,,169,0,2,13,5,84.5,13.0,33.8,8,5,3,5,0,3,40.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 6,,lga,Kaltungo,North East,Gombe,Kaltungo,,,169,0,2,11,5,84.5,15.3636,33.8,5,3,3,5,0,3,38.0
+2024/2025,Male,Disabled,Private,SSS,SSS1,SSS1,lga,Kaltungo,North East,Gombe,Kaltungo,,,46,46,0,3,3,0.0,15.3333,15.3333,3,0,0,3,0,0,44.0
+2024/2025,Male,Disabled,Private,SSS,SSS2,,lga,Kaltungo,North East,Gombe,Kaltungo,,,41,41,0,3,3,0.0,13.6667,13.6667,3,0,0,0,0,0,28.0
+2024/2025,Male,Disabled,Private,SSS,SSS3,,lga,Kaltungo,North East,Gombe,Kaltungo,,,39,39,0,3,3,0.0,13.0,13.0,3,0,0,3,0,0,44.0
+2024/2025,Male,Disabled,Private,Vocational,Tech/Voc,,lga,Kaltungo,North East,Gombe,Kaltungo,,,8,0,0,3,3,0.0,2.6667,2.6667,3,0,0,3,0,0,44.0
+2024/2025,Male,Disabled,Public,Adult & Non-Formal,IQS/IQTE,,lga,Kaltungo,North East,Gombe,Kaltungo,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,Disabled,Public,JSS,JSS1,JSS1,lga,Kaltungo,North East,Gombe,Kaltungo,,,221,0,2,11,3,110.5,20.0909,73.6667,8,5,0,5,0,3,40.0
+2024/2025,Male,Disabled,Public,JSS,JSS2,,lga,Kaltungo,North East,Gombe,Kaltungo,,,209,0,1,13,3,209.0,16.0769,69.6667,8,5,0,8,0,3,35.2
+2024/2025,Male,Disabled,Public,JSS,JSS3,,lga,Kaltungo,North East,Gombe,Kaltungo,,,203,0,1,8,3,203.0,25.375,67.6667,5,3,0,3,0,3,34.67
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Kaltungo,North East,Gombe,Kaltungo,,,661,0,5,43,11,132.2,15.3721,60.0909,21,16,3,19,0,11,34.5
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 2,,lga,Kaltungo,North East,Gombe,Kaltungo,,,635,0,5,43,11,127.0,14.7674,57.7273,27,16,3,19,0,16,40.5
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 3,,lga,Kaltungo,North East,Gombe,Kaltungo,,,617,0,4,35,11,154.25,17.6286,56.0909,19,11,3,16,0,13,37.85
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 4,,lga,Kaltungo,North East,Gombe,Kaltungo,,,598,0,4,29,11,149.5,20.6207,54.3636,19,13,5,11,0,8,42.55
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 5,,lga,Kaltungo,North East,Gombe,Kaltungo,,,602,0,4,29,11,150.5,20.7586,54.7273,13,13,3,13,0,8,34.91
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 6,,lga,Kaltungo,North East,Gombe,Kaltungo,,,601,0,4,29,11,150.25,20.7241,54.6364,19,8,5,16,0,8,43.27
+2024/2025,Male,Disabled,Public,SSS,SSS1,SSS1,lga,Kaltungo,North East,Gombe,Kaltungo,,,161,161,1,11,5,161.0,14.6364,32.2,5,3,3,5,0,3,38.0
+2024/2025,Male,Disabled,Public,SSS,SSS2,,lga,Kaltungo,North East,Gombe,Kaltungo,,,148,148,1,8,5,148.0,18.5,29.6,5,3,3,3,0,3,42.67
+2024/2025,Male,Disabled,Public,SSS,SSS3,,lga,Kaltungo,North East,Gombe,Kaltungo,,,139,139,1,11,5,139.0,12.6364,27.8,5,5,3,5,0,3,41.0
+2024/2025,Male,Disabled,Public,Vocational,Tech/Voc,,lga,Kaltungo,North East,Gombe,Kaltungo,,,29,0,0,3,3,0.0,9.6667,9.6667,3,0,0,0,0,0,28.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal,IQS/IQTE,,lga,Nafada,North East,Gombe,Nafada,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,ALL,Private,JSS,JSS1,JSS1,lga,Nafada,North East,Gombe,Nafada,,,562,0,5,45,8,112.4,12.4889,70.25,24,19,3,21,0,13,38.51
+2024/2025,Female,ALL,Private,JSS,JSS2,,lga,Nafada,North East,Gombe,Nafada,,,530,0,5,37,5,106.0,14.3243,106.0,21,13,3,19,0,11,42.0
+2024/2025,Female,ALL,Private,JSS,JSS3,,lga,Nafada,North East,Gombe,Nafada,,,514,0,5,27,5,102.8,19.037,102.8,16,13,3,11,0,8,43.2
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Nafada,North East,Gombe,Nafada,,,1595,0,15,114,24,106.3333,13.9912,66.4583,64,48,8,61,3,32,40.31
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 2,,lga,Nafada,North East,Gombe,Nafada,,,1531,0,15,122,24,102.0667,12.5492,63.7917,66,40,8,64,3,35,38.64
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 3,,lga,Nafada,North East,Gombe,Nafada,,,1487,0,14,152,24,106.2143,9.7829,61.9583,90,64,11,74,3,45,42.83
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 4,,lga,Nafada,North East,Gombe,Nafada,,,1442,0,14,128,21,103.0,11.2656,68.6667,77,51,8,61,3,35,40.92
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 5,,lga,Nafada,North East,Gombe,Nafada,,,1451,0,14,98,21,103.6429,14.8061,69.0952,64,35,8,37,3,29,40.59
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 6,,lga,Nafada,North East,Gombe,Nafada,,,1451,0,14,128,21,103.6429,11.3359,69.0952,77,56,8,56,3,35,40.75
+2024/2025,Female,ALL,Private,SSS,SSS1,SSS1,lga,Nafada,North East,Gombe,Nafada,,,373,373,4,24,5,93.25,15.5417,74.6,13,11,3,11,0,8,42.67
+2024/2025,Female,ALL,Private,SSS,SSS2,,lga,Nafada,North East,Gombe,Nafada,,,342,342,3,19,5,114.0,18.0,68.4,11,8,3,11,0,5,44.0
+2024/2025,Female,ALL,Private,SSS,SSS3,,lga,Nafada,North East,Gombe,Nafada,,,320,320,3,24,5,106.6667,13.3333,64.0,13,8,3,11,0,5,39.11
+2024/2025,Female,ALL,Private,Vocational,Tech/Voc,,lga,Nafada,North East,Gombe,Nafada,,,39,0,0,3,3,0.0,13.0,13.0,3,0,0,3,0,0,44.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal,IQS/IQTE,,lga,Nafada,North East,Gombe,Nafada,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,ALL,Public,JSS,JSS1,JSS1,lga,Nafada,North East,Gombe,Nafada,,,1992,0,14,117,72,142.2857,17.0256,27.6667,61,37,21,59,3,35,37.29
+2024/2025,Female,ALL,Public,JSS,JSS2,,lga,Nafada,North East,Gombe,Nafada,,,1878,0,13,98,66,144.4615,19.1633,28.4545,69,40,21,45,3,29,43.17
+2024/2025,Female,ALL,Public,JSS,JSS3,,lga,Nafada,North East,Gombe,Nafada,,,1822,0,13,88,66,140.1538,20.7045,27.6061,43,32,27,45,3,24,38.28
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Nafada,North East,Gombe,Nafada,,,5654,0,40,364,194,141.35,15.533,29.1443,213,146,69,141,5,125,40.03
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 2,,lga,Nafada,North East,Gombe,Nafada,,,5432,0,39,314,186,139.2821,17.2994,29.2043,160,101,53,154,5,101,37.11
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 3,,lga,Nafada,North East,Gombe,Nafada,,,5273,0,38,287,181,138.7632,18.3728,29.1326,183,96,66,154,5,93,42.99
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 4,,lga,Nafada,North East,Gombe,Nafada,,,5115,0,36,335,176,142.0833,15.2687,29.0625,176,133,56,133,5,122,38.3
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 5,,lga,Nafada,North East,Gombe,Nafada,,,5146,0,37,356,176,139.0811,14.4551,29.2386,242,141,51,149,5,120,41.89
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 6,,lga,Nafada,North East,Gombe,Nafada,,,5146,0,37,242,176,139.0811,21.2645,29.2386,136,82,51,120,3,61,37.44
+2024/2025,Female,ALL,Public,SSS,SSS1,SSS1,lga,Nafada,North East,Gombe,Nafada,,,1320,1320,9,69,16,146.6667,19.1304,82.5,40,29,5,35,0,24,41.49
+2024/2025,Female,ALL,Public,SSS,SSS2,,lga,Nafada,North East,Gombe,Nafada,,,1211,1211,9,61,16,134.5556,19.8525,75.6875,29,24,5,27,0,21,37.33
+2024/2025,Female,ALL,Public,SSS,SSS3,,lga,Nafada,North East,Gombe,Nafada,,,1137,1137,8,66,13,142.125,17.2273,87.4615,37,29,5,32,0,16,39.84
+2024/2025,Female,ALL,Public,Vocational,Tech/Voc,,lga,Nafada,North East,Gombe,Nafada,,,140,0,1,8,3,140.0,17.5,46.6667,5,3,0,5,0,3,40.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal,IQS/IQTE,,lga,Nafada,North East,Gombe,Nafada,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,ALL,Private,JSS,JSS1,JSS1,lga,Nafada,North East,Gombe,Nafada,,,582,0,6,48,8,97.0,12.125,72.75,24,19,3,24,0,13,37.56
+2024/2025,Male,ALL,Private,JSS,JSS2,,lga,Nafada,North East,Gombe,Nafada,,,549,0,5,40,5,109.8,13.725,109.8,24,13,3,21,0,11,42.67
+2024/2025,Male,ALL,Private,JSS,JSS3,,lga,Nafada,North East,Gombe,Nafada,,,532,0,5,29,5,106.4,18.3448,106.4,19,13,3,11,0,8,42.55
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Nafada,North East,Gombe,Nafada,,,1733,0,16,125,27,108.3125,13.864,64.1852,69,53,11,66,3,35,41.21
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 2,,lga,Nafada,North East,Gombe,Nafada,,,1665,0,16,133,27,104.0625,12.5188,61.6667,72,43,8,69,3,37,37.84
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 3,,lga,Nafada,North East,Gombe,Nafada,,,1616,0,15,165,24,107.7333,9.7939,67.3333,98,69,11,80,3,51,42.85
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 4,,lga,Nafada,North East,Gombe,Nafada,,,1567,0,15,138,24,104.4667,11.3551,65.2917,85,53,11,66,3,37,42.19
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 5,,lga,Nafada,North East,Gombe,Nafada,,,1577,0,15,109,24,105.1333,14.4679,65.7083,72,37,8,43,3,32,40.16
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 6,,lga,Nafada,North East,Gombe,Nafada,,,1577,0,15,138,24,105.1333,11.4275,65.7083,85,61,11,61,3,37,42.26
+2024/2025,Male,ALL,Private,SSS,SSS1,SSS1,lga,Nafada,North East,Gombe,Nafada,,,423,423,4,27,5,105.75,15.6667,84.6,13,13,3,13,0,11,44.0
+2024/2025,Male,ALL,Private,SSS,SSS2,,lga,Nafada,North East,Gombe,Nafada,,,387,387,4,21,5,96.75,18.4286,77.4,13,11,3,11,0,5,44.5
+2024/2025,Male,ALL,Private,SSS,SSS3,,lga,Nafada,North East,Gombe,Nafada,,,364,364,3,29,5,121.3333,12.5517,72.8,16,8,3,13,0,8,39.27
+2024/2025,Male,ALL,Private,Vocational,Tech/Voc,,lga,Nafada,North East,Gombe,Nafada,,,75,0,1,8,3,75.0,9.375,25.0,5,3,0,5,0,3,40.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal,IQS/IQTE,,lga,Nafada,North East,Gombe,Nafada,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,ALL,Public,JSS,JSS1,JSS1,lga,Nafada,North East,Gombe,Nafada,,,2062,0,15,122,74,137.4667,16.9016,27.8649,64,40,24,61,3,37,37.93
+2024/2025,Male,ALL,Public,JSS,JSS2,,lga,Nafada,North East,Gombe,Nafada,,,1945,0,14,104,69,138.9286,18.7019,28.1884,72,43,21,48,3,32,42.97
+2024/2025,Male,ALL,Public,JSS,JSS3,,lga,Nafada,North East,Gombe,Nafada,,,1885,0,13,90,69,145.0,20.9444,27.3188,45,32,29,45,3,27,39.12
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Nafada,North East,Gombe,Nafada,,,6144,0,44,396,210,139.6364,15.5152,29.2571,231,160,74,154,5,136,40.03
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 2,,lga,Nafada,North East,Gombe,Nafada,,,5902,0,42,343,202,140.5238,17.207,29.2178,176,112,56,168,5,109,36.95
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 3,,lga,Nafada,North East,Gombe,Nafada,,,5729,0,41,311,197,139.7317,18.4212,29.0812,199,104,72,165,5,101,42.9
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 4,,lga,Nafada,North East,Gombe,Nafada,,,5556,0,40,364,191,138.9,15.2637,29.089,191,144,59,146,5,133,38.17
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 5,,lga,Nafada,North East,Gombe,Nafada,,,5591,0,40,388,191,139.775,14.4098,29.2723,263,152,56,162,8,130,41.9
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 6,,lga,Nafada,North East,Gombe,Nafada,,,5591,0,40,263,191,139.775,21.2586,29.2723,149,90,56,130,3,66,37.68
+2024/2025,Male,ALL,Public,SSS,SSS1,SSS1,lga,Nafada,North East,Gombe,Nafada,,,1500,1500,11,77,19,136.3636,19.4805,78.9474,43,35,8,37,3,27,42.58
+2024/2025,Male,ALL,Public,SSS,SSS2,,lga,Nafada,North East,Gombe,Nafada,,,1374,1374,10,69,16,137.4,19.913,85.875,32,27,5,32,3,24,37.49
+2024/2025,Male,ALL,Public,SSS,SSS3,,lga,Nafada,North East,Gombe,Nafada,,,1291,1291,9,74,16,143.4444,17.4459,80.6875,43,32,5,35,0,19,38.9
+2024/2025,Male,ALL,Public,Vocational,Tech/Voc,,lga,Nafada,North East,Gombe,Nafada,,,266,0,2,16,8,133.0,16.625,33.25,8,8,3,8,0,5,40.0
+2024/2025,Female,Disabled,Private,Adult & Non-Formal,IQS/IQTE,,lga,Nafada,North East,Gombe,Nafada,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,Disabled,Private,JSS,JSS1,JSS1,lga,Nafada,North East,Gombe,Nafada,,,37,0,0,3,3,0.0,12.3333,12.3333,3,0,0,0,0,0,28.0
+2024/2025,Female,Disabled,Private,JSS,JSS2,,lga,Nafada,North East,Gombe,Nafada,,,34,0,0,3,3,0.0,11.3333,11.3333,3,0,0,3,0,0,44.0
+2024/2025,Female,Disabled,Private,JSS,JSS3,,lga,Nafada,North East,Gombe,Nafada,,,33,0,0,3,3,0.0,11.0,11.0,3,0,0,0,0,0,28.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Nafada,North East,Gombe,Nafada,,,103,0,1,8,3,103.0,12.875,34.3333,5,3,0,5,0,3,40.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 2,,lga,Nafada,North East,Gombe,Nafada,,,99,0,1,8,3,99.0,12.375,33.0,5,3,0,5,0,3,40.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 3,,lga,Nafada,North East,Gombe,Nafada,,,97,0,1,11,3,97.0,8.8182,32.3333,5,5,0,5,0,3,33.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 4,,lga,Nafada,North East,Gombe,Nafada,,,93,0,1,8,3,93.0,11.625,31.0,5,3,0,3,0,3,34.67
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 5,,lga,Nafada,North East,Gombe,Nafada,,,93,0,1,5,3,93.0,18.6,31.0,3,3,0,3,0,3,38.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 6,,lga,Nafada,North East,Gombe,Nafada,,,95,0,1,8,3,95.0,11.875,31.6667,5,3,0,3,0,3,34.67
+2024/2025,Female,Disabled,Private,SSS,SSS1,SSS1,lga,Nafada,North East,Gombe,Nafada,,,24,24,0,3,3,0.0,8.0,8.0,3,0,0,0,0,0,28.0
+2024/2025,Female,Disabled,Private,SSS,SSS2,,lga,Nafada,North East,Gombe,Nafada,,,22,22,0,3,3,0.0,7.3333,7.3333,3,0,0,3,0,0,44.0
+2024/2025,Female,Disabled,Private,SSS,SSS3,,lga,Nafada,North East,Gombe,Nafada,,,21,21,0,3,3,0.0,7.0,7.0,3,0,0,0,0,0,28.0
+2024/2025,Female,Disabled,Private,Vocational,Tech/Voc,,lga,Nafada,North East,Gombe,Nafada,,,2,0,0,3,3,0.0,0.6667,0.6667,3,0,0,3,0,0,44.0
+2024/2025,Female,Disabled,Public,Adult & Non-Formal,IQS/IQTE,,lga,Nafada,North East,Gombe,Nafada,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,Disabled,Public,JSS,JSS1,JSS1,lga,Nafada,North East,Gombe,Nafada,,,129,0,1,8,5,129.0,16.125,25.8,5,3,3,5,0,3,48.0
+2024/2025,Female,Disabled,Public,JSS,JSS2,,lga,Nafada,North East,Gombe,Nafada,,,122,0,1,5,5,122.0,24.4,24.4,3,3,3,3,0,3,46.0
+2024/2025,Female,Disabled,Public,JSS,JSS3,,lga,Nafada,North East,Gombe,Nafada,,,118,0,1,5,5,118.0,23.6,23.6,3,3,3,3,0,3,46.0
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Nafada,North East,Gombe,Nafada,,,367,0,3,24,13,122.3333,15.2917,28.2308,13,11,5,8,0,8,39.29
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 2,,lga,Nafada,North East,Gombe,Nafada,,,354,0,3,21,13,118.0,16.8571,27.2308,11,8,3,11,0,8,37.2
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 3,,lga,Nafada,North East,Gombe,Nafada,,,343,0,2,19,11,171.5,18.0526,31.1818,13,5,3,11,0,5,42.29
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 4,,lga,Nafada,North East,Gombe,Nafada,,,333,0,2,21,11,166.5,15.8571,30.2727,11,8,3,8,0,8,36.0
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 5,,lga,Nafada,North East,Gombe,Nafada,,,335,0,2,24,11,167.5,13.9583,30.4545,16,11,3,11,0,8,41.78
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 6,,lga,Nafada,North East,Gombe,Nafada,,,335,0,2,16,11,167.5,20.9375,30.4545,8,5,3,8,0,5,36.67
+2024/2025,Female,Disabled,Public,SSS,SSS1,SSS1,lga,Nafada,North East,Gombe,Nafada,,,86,86,1,5,3,86.0,17.2,28.6667,3,3,0,3,0,3,38.0
+2024/2025,Female,Disabled,Public,SSS,SSS2,,lga,Nafada,North East,Gombe,Nafada,,,79,79,1,5,3,79.0,15.8,26.3333,3,3,0,3,0,3,38.0
+2024/2025,Female,Disabled,Public,SSS,SSS3,,lga,Nafada,North East,Gombe,Nafada,,,73,73,1,5,3,73.0,14.6,24.3333,3,3,0,3,0,0,28.0
+2024/2025,Female,Disabled,Public,Vocational,Tech/Voc,,lga,Nafada,North East,Gombe,Nafada,,,9,0,0,3,3,0.0,3.0,3.0,3,0,0,3,0,0,44.0
+2024/2025,Male,Disabled,Private,Adult & Non-Formal,IQS/IQTE,,lga,Nafada,North East,Gombe,Nafada,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,Disabled,Private,JSS,JSS1,JSS1,lga,Nafada,North East,Gombe,Nafada,,,38,0,0,3,3,0.0,12.6667,12.6667,3,0,0,0,0,0,28.0
+2024/2025,Male,Disabled,Private,JSS,JSS2,,lga,Nafada,North East,Gombe,Nafada,,,36,0,0,3,3,0.0,12.0,12.0,3,0,0,3,0,0,44.0
+2024/2025,Male,Disabled,Private,JSS,JSS3,,lga,Nafada,North East,Gombe,Nafada,,,34,0,0,3,3,0.0,11.3333,11.3333,3,0,0,0,0,0,28.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Nafada,North East,Gombe,Nafada,,,112,0,1,8,3,112.0,14.0,37.3333,5,3,0,5,0,3,40.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 2,,lga,Nafada,North East,Gombe,Nafada,,,108,0,1,8,3,108.0,13.5,36.0,5,3,0,5,0,3,40.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 3,,lga,Nafada,North East,Gombe,Nafada,,,106,0,1,11,3,106.0,9.6364,35.3333,5,5,0,5,0,3,33.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 4,,lga,Nafada,North East,Gombe,Nafada,,,102,0,1,8,3,102.0,12.75,34.0,5,3,0,3,0,3,34.67
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 5,,lga,Nafada,North East,Gombe,Nafada,,,102,0,1,8,3,102.0,12.75,34.0,5,3,0,3,0,3,34.67
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 6,,lga,Nafada,North East,Gombe,Nafada,,,102,0,1,8,3,102.0,12.75,34.0,5,3,0,3,0,3,34.67
+2024/2025,Male,Disabled,Private,SSS,SSS1,SSS1,lga,Nafada,North East,Gombe,Nafada,,,28,28,0,3,3,0.0,9.3333,9.3333,3,0,0,0,0,0,28.0
+2024/2025,Male,Disabled,Private,SSS,SSS2,,lga,Nafada,North East,Gombe,Nafada,,,26,26,0,3,3,0.0,8.6667,8.6667,3,0,0,3,0,0,44.0
+2024/2025,Male,Disabled,Private,SSS,SSS3,,lga,Nafada,North East,Gombe,Nafada,,,23,23,0,3,3,0.0,7.6667,7.6667,3,0,0,0,0,0,28.0
+2024/2025,Male,Disabled,Private,Vocational,Tech/Voc,,lga,Nafada,North East,Gombe,Nafada,,,4,0,0,3,3,0.0,1.3333,1.3333,3,0,0,3,0,0,44.0
+2024/2025,Male,Disabled,Public,Adult & Non-Formal,IQS/IQTE,,lga,Nafada,North East,Gombe,Nafada,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,Disabled,Public,JSS,JSS1,JSS1,lga,Nafada,North East,Gombe,Nafada,,,134,0,1,8,5,134.0,16.75,26.8,5,3,3,5,0,3,48.0
+2024/2025,Male,Disabled,Public,JSS,JSS2,,lga,Nafada,North East,Gombe,Nafada,,,127,0,1,8,5,127.0,15.875,25.4,5,3,3,3,0,3,42.67
+2024/2025,Male,Disabled,Public,JSS,JSS3,,lga,Nafada,North East,Gombe,Nafada,,,122,0,1,5,5,122.0,24.4,24.4,3,3,3,3,0,3,46.0
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Nafada,North East,Gombe,Nafada,,,400,0,3,24,13,133.3333,16.6667,30.7692,13,11,5,8,0,8,39.29
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 2,,lga,Nafada,North East,Gombe,Nafada,,,384,0,3,21,13,128.0,18.2857,29.5385,11,8,3,11,0,8,37.2
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 3,,lga,Nafada,North East,Gombe,Nafada,,,373,0,3,19,13,124.3333,19.6316,28.6923,13,5,5,11,0,5,44.69
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 4,,lga,Nafada,North East,Gombe,Nafada,,,361,0,3,24,13,120.3333,15.0417,27.7692,13,11,5,11,0,8,41.07
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 5,,lga,Nafada,North East,Gombe,Nafada,,,364,0,3,24,13,121.3333,15.1667,28.0,16,11,3,11,0,8,40.98
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 6,,lga,Nafada,North East,Gombe,Nafada,,,363,0,3,16,13,121.0,22.6875,27.9231,8,5,3,8,0,5,35.87
+2024/2025,Male,Disabled,Public,SSS,SSS1,SSS1,lga,Nafada,North East,Gombe,Nafada,,,98,98,1,5,3,98.0,19.6,32.6667,3,3,0,3,0,3,38.0
+2024/2025,Male,Disabled,Public,SSS,SSS2,,lga,Nafada,North East,Gombe,Nafada,,,89,89,1,5,3,89.0,17.8,29.6667,3,3,0,3,0,3,38.0
+2024/2025,Male,Disabled,Public,SSS,SSS3,,lga,Nafada,North East,Gombe,Nafada,,,83,83,1,5,3,83.0,16.6,27.6667,3,3,0,3,0,0,28.0
+2024/2025,Male,Disabled,Public,Vocational,Tech/Voc,,lga,Nafada,North East,Gombe,Nafada,,,18,0,0,3,3,0.0,6.0,6.0,3,0,0,3,0,0,44.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal,IQS/IQTE,,lga,Yamaltu/Deba,North East,Gombe,Yamaltu/Deba,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,ALL,Private,JSS,JSS1,JSS1,lga,Yamaltu/Deba,North East,Gombe,Yamaltu/Deba,,,394,0,4,21,19,98.5,18.7619,20.7368,13,8,8,8,0,8,42.36
+2024/2025,Female,ALL,Private,JSS,JSS2,,lga,Yamaltu/Deba,North East,Gombe,Yamaltu/Deba,,,372,0,4,21,19,93.0,17.7143,19.5789,13,8,8,8,0,8,42.36
+2024/2025,Female,ALL,Private,JSS,JSS3,,lga,Yamaltu/Deba,North East,Gombe,Yamaltu/Deba,,,361,0,3,27,19,120.3333,13.3704,19.0,19,11,8,11,0,8,43.66
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Yamaltu/Deba,North East,Gombe,Yamaltu/Deba,,,1120,0,11,74,13,101.8182,15.1351,86.1538,43,27,5,32,0,24,39.97
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 2,,lga,Yamaltu/Deba,North East,Gombe,Yamaltu/Deba,,,1075,0,10,77,13,107.5,13.961,82.6923,53,32,5,43,0,27,46.4
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 3,,lga,Yamaltu/Deba,North East,Gombe,Yamaltu/Deba,,,1044,0,10,77,13,104.4,13.5584,80.3077,40,24,5,27,3,24,36.61
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 4,,lga,Yamaltu/Deba,North East,Gombe,Yamaltu/Deba,,,1013,0,10,82,11,101.3,12.3537,92.0909,45,27,3,45,3,24,38.06
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 5,,lga,Yamaltu/Deba,North East,Gombe,Yamaltu/Deba,,,1019,0,10,74,11,101.9,13.7703,92.6364,40,32,3,32,0,21,36.71
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 6,,lga,Yamaltu/Deba,North East,Gombe,Yamaltu/Deba,,,1019,0,10,64,11,101.9,15.9219,92.6364,43,24,3,35,0,21,42.5
+2024/2025,Female,ALL,Private,SSS,SSS1,SSS1,lga,Yamaltu/Deba,North East,Gombe,Yamaltu/Deba,,,262,262,2,21,5,131.0,12.4762,52.4,11,8,3,8,0,8,40.0
+2024/2025,Female,ALL,Private,SSS,SSS2,,lga,Yamaltu/Deba,North East,Gombe,Yamaltu/Deba,,,239,239,2,16,3,119.5,14.9375,79.6667,8,8,0,8,0,5,34.67
+2024/2025,Female,ALL,Private,SSS,SSS3,,lga,Yamaltu/Deba,North East,Gombe,Yamaltu/Deba,,,225,225,2,16,3,112.5,14.0625,75.0,11,5,0,8,0,5,37.33
+2024/2025,Female,ALL,Private,Vocational,Tech/Voc,,lga,Yamaltu/Deba,North East,Gombe,Yamaltu/Deba,,,28,0,0,3,3,0.0,9.3333,9.3333,3,0,0,0,0,0,28.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal,IQS/IQTE,,lga,Yamaltu/Deba,North East,Gombe,Yamaltu/Deba,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,ALL,Public,JSS,JSS1,JSS1,lga,Yamaltu/Deba,North East,Gombe,Yamaltu/Deba,,,1399,0,10,69,24,139.9,20.2754,58.2917,40,27,8,35,3,24,41.33
+2024/2025,Female,ALL,Public,JSS,JSS2,,lga,Yamaltu/Deba,North East,Gombe,Yamaltu/Deba,,,1319,0,9,59,21,146.5556,22.3559,62.8095,35,27,8,21,0,16,39.27
+2024/2025,Female,ALL,Public,JSS,JSS3,,lga,Yamaltu/Deba,North East,Gombe,Yamaltu/Deba,,,1279,0,9,74,21,142.1111,17.2838,60.9048,43,24,8,37,0,24,40.29
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Yamaltu/Deba,North East,Gombe,Yamaltu/Deba,,,3967,0,28,226,45,141.6786,17.5531,88.1556,122,69,16,106,5,74,38.78
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 2,,lga,Yamaltu/Deba,North East,Gombe,Yamaltu/Deba,,,3811,0,27,221,45,141.1481,17.2443,84.6889,144,96,19,90,3,72,43.17
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 3,,lga,Yamaltu/Deba,North East,Gombe,Yamaltu/Deba,,,3700,0,26,279,43,142.3077,13.2616,86.0465,194,109,11,141,5,104,43.81
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 4,,lga,Yamaltu/Deba,North East,Gombe,Yamaltu/Deba,,,3589,0,26,170,43,138.0385,21.1118,83.4651,93,74,19,93,3,61,43.62
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 5,,lga,Yamaltu/Deba,North East,Gombe,Yamaltu/Deba,,,3611,0,26,197,43,138.8846,18.3299,83.9767,112,64,13,104,3,61,39.54
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 6,,lga,Yamaltu/Deba,North East,Gombe,Yamaltu/Deba,,,3611,0,26,202,43,138.8846,17.8762,83.9767,125,77,13,80,3,51,38.32
+2024/2025,Female,ALL,Public,SSS,SSS1,SSS1,lga,Yamaltu/Deba,North East,Gombe,Yamaltu/Deba,,,927,927,7,45,21,132.4286,20.6,44.1429,24,16,8,24,0,13,39.41
+2024/2025,Female,ALL,Public,SSS,SSS2,,lga,Yamaltu/Deba,North East,Gombe,Yamaltu/Deba,,,849,849,6,40,19,141.5,21.225,44.6842,21,16,8,16,0,11,38.32
+2024/2025,Female,ALL,Public,SSS,SSS3,,lga,Yamaltu/Deba,North East,Gombe,Yamaltu/Deba,,,798,798,6,48,19,133.0,16.625,42.0,24,21,5,21,0,16,37.68
+2024/2025,Female,ALL,Public,Vocational,Tech/Voc,,lga,Yamaltu/Deba,North East,Gombe,Yamaltu/Deba,,,98,0,1,8,3,98.0,12.25,32.6667,5,3,0,3,0,3,34.67
+2024/2025,Male,ALL,Private,Adult & Non-Formal,IQS/IQTE,,lga,Yamaltu/Deba,North East,Gombe,Yamaltu/Deba,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,ALL,Private,JSS,JSS1,JSS1,lga,Yamaltu/Deba,North East,Gombe,Yamaltu/Deba,,,408,0,4,21,21,102.0,19.4286,19.4286,13,8,8,8,0,8,41.5
+2024/2025,Male,ALL,Private,JSS,JSS2,,lga,Yamaltu/Deba,North East,Gombe,Yamaltu/Deba,,,385,0,4,21,19,96.25,18.3333,20.2632,13,8,8,8,0,8,42.36
+2024/2025,Male,ALL,Private,JSS,JSS3,,lga,Yamaltu/Deba,North East,Gombe,Yamaltu/Deba,,,374,0,4,27,19,93.5,13.8519,19.6842,19,11,8,11,0,8,43.66
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Yamaltu/Deba,North East,Gombe,Yamaltu/Deba,,,1216,0,12,82,13,101.3333,14.8293,93.5385,48,29,5,35,3,27,40.34
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 2,,lga,Yamaltu/Deba,North East,Gombe,Yamaltu/Deba,,,1168,0,11,85,13,106.1818,13.7412,89.8462,59,35,5,45,0,29,45.9
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 3,,lga,Yamaltu/Deba,North East,Gombe,Yamaltu/Deba,,,1134,0,11,82,13,103.0909,13.8293,87.2308,43,24,5,29,3,27,36.72
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 4,,lga,Yamaltu/Deba,North East,Gombe,Yamaltu/Deba,,,1099,0,10,90,13,109.9,12.2111,84.5385,51,29,5,51,3,27,40.99
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 5,,lga,Yamaltu/Deba,North East,Gombe,Yamaltu/Deba,,,1106,0,10,80,13,110.6,13.825,85.0769,43,35,5,35,0,24,39.47
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 6,,lga,Yamaltu/Deba,North East,Gombe,Yamaltu/Deba,,,1107,0,10,69,13,110.7,16.0435,85.1538,48,27,3,37,0,21,41.97
+2024/2025,Male,ALL,Private,SSS,SSS1,SSS1,lga,Yamaltu/Deba,North East,Gombe,Yamaltu/Deba,,,297,297,3,27,5,99.0,11.0,59.4,13,11,3,11,0,11,41.2
+2024/2025,Male,ALL,Private,SSS,SSS2,,lga,Yamaltu/Deba,North East,Gombe,Yamaltu/Deba,,,273,273,3,16,5,91.0,17.0625,54.6,8,8,3,8,0,5,42.67
+2024/2025,Male,ALL,Private,SSS,SSS3,,lga,Yamaltu/Deba,North East,Gombe,Yamaltu/Deba,,,256,256,2,19,3,128.0,13.4737,85.3333,13,8,0,11,0,5,40.0
+2024/2025,Male,ALL,Private,Vocational,Tech/Voc,,lga,Yamaltu/Deba,North East,Gombe,Yamaltu/Deba,,,52,0,0,5,3,0.0,10.4,17.3333,3,3,0,3,0,3,38.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal,IQS/IQTE,,lga,Yamaltu/Deba,North East,Gombe,Yamaltu/Deba,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,ALL,Public,JSS,JSS1,JSS1,lga,Yamaltu/Deba,North East,Gombe,Yamaltu/Deba,,,1448,0,10,72,24,144.8,20.1111,60.3333,43,27,8,35,3,27,41.78
+2024/2025,Male,ALL,Public,JSS,JSS2,,lga,Yamaltu/Deba,North East,Gombe,Yamaltu/Deba,,,1364,0,10,59,21,136.4,23.1186,64.9524,35,27,8,21,0,16,39.27
+2024/2025,Male,ALL,Public,JSS,JSS3,,lga,Yamaltu/Deba,North East,Gombe,Yamaltu/Deba,,,1323,0,9,77,21,147.0,17.1818,63.0,45,27,8,37,0,24,40.48
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Yamaltu/Deba,North East,Gombe,Yamaltu/Deba,,,4311,0,31,247,51,139.0645,17.4534,84.5294,133,74,19,117,5,82,38.97
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 2,,lga,Yamaltu/Deba,North East,Gombe,Yamaltu/Deba,,,4141,0,30,239,48,138.0333,17.3264,86.2708,157,104,19,96,3,77,42.71
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 3,,lga,Yamaltu/Deba,North East,Gombe,Yamaltu/Deba,,,4020,0,29,303,48,138.6207,13.2673,83.75,210,117,13,154,5,112,44.13
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 4,,lga,Yamaltu/Deba,North East,Gombe,Yamaltu/Deba,,,3899,0,28,183,45,139.25,21.306,86.6444,101,80,19,98,3,66,43.17
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 5,,lga,Yamaltu/Deba,North East,Gombe,Yamaltu/Deba,,,3923,0,28,213,45,140.1071,18.4178,87.1778,120,69,13,112,3,64,38.86
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 6,,lga,Yamaltu/Deba,North East,Gombe,Yamaltu/Deba,,,3923,0,28,221,45,140.1071,17.7511,87.1778,136,85,13,88,5,56,38.15
+2024/2025,Male,ALL,Public,SSS,SSS1,SSS1,lga,Yamaltu/Deba,North East,Gombe,Yamaltu/Deba,,,1053,1053,8,51,24,131.625,20.6471,43.875,29,19,8,27,0,16,40.7
+2024/2025,Male,ALL,Public,SSS,SSS2,,lga,Yamaltu/Deba,North East,Gombe,Yamaltu/Deba,,,965,965,7,45,21,137.8571,21.4444,45.9524,24,19,8,19,0,11,37.06
+2024/2025,Male,ALL,Public,SSS,SSS3,,lga,Yamaltu/Deba,North East,Gombe,Yamaltu/Deba,,,907,907,6,53,21,151.1667,17.1132,43.1905,27,24,8,24,0,19,39.6
+2024/2025,Male,ALL,Public,Vocational,Tech/Voc,,lga,Yamaltu/Deba,North East,Gombe,Yamaltu/Deba,,,187,0,1,16,3,187.0,11.6875,62.3333,11,5,0,5,0,5,34.67
+2024/2025,Female,Disabled,Private,Adult & Non-Formal,IQS/IQTE,,lga,Yamaltu/Deba,North East,Gombe,Yamaltu/Deba,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,Disabled,Private,JSS,JSS1,JSS1,lga,Yamaltu/Deba,North East,Gombe,Yamaltu/Deba,,,26,0,0,3,3,0.0,8.6667,8.6667,3,0,0,0,0,0,28.0
+2024/2025,Female,Disabled,Private,JSS,JSS2,,lga,Yamaltu/Deba,North East,Gombe,Yamaltu/Deba,,,24,0,0,3,3,0.0,8.0,8.0,3,0,0,0,0,0,28.0
+2024/2025,Female,Disabled,Private,JSS,JSS3,,lga,Yamaltu/Deba,North East,Gombe,Yamaltu/Deba,,,23,0,0,3,3,0.0,7.6667,7.6667,3,0,0,0,0,0,28.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Yamaltu/Deba,North East,Gombe,Yamaltu/Deba,,,72,0,1,5,3,72.0,14.4,24.0,3,3,0,3,0,3,38.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 2,,lga,Yamaltu/Deba,North East,Gombe,Yamaltu/Deba,,,70,0,1,5,3,70.0,14.0,23.3333,3,3,0,3,0,3,38.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 3,,lga,Yamaltu/Deba,North East,Gombe,Yamaltu/Deba,,,68,0,1,5,3,68.0,13.6,22.6667,3,3,0,3,0,3,38.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 4,,lga,Yamaltu/Deba,North East,Gombe,Yamaltu/Deba,,,66,0,1,5,3,66.0,13.2,22.0,3,3,0,3,0,3,38.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 5,,lga,Yamaltu/Deba,North East,Gombe,Yamaltu/Deba,,,67,0,1,5,3,67.0,13.4,22.3333,3,3,0,3,0,3,38.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 6,,lga,Yamaltu/Deba,North East,Gombe,Yamaltu/Deba,,,67,0,1,3,3,67.0,22.3333,22.3333,3,0,0,3,0,0,44.0
+2024/2025,Female,Disabled,Private,SSS,SSS1,SSS1,lga,Yamaltu/Deba,North East,Gombe,Yamaltu/Deba,,,17,17,0,3,3,0.0,5.6667,5.6667,3,0,0,0,0,0,28.0
+2024/2025,Female,Disabled,Private,SSS,SSS2,,lga,Yamaltu/Deba,North East,Gombe,Yamaltu/Deba,,,16,16,0,3,3,0.0,5.3333,5.3333,3,0,0,0,0,0,28.0
+2024/2025,Female,Disabled,Private,SSS,SSS3,,lga,Yamaltu/Deba,North East,Gombe,Yamaltu/Deba,,,14,14,0,3,3,0.0,4.6667,4.6667,3,0,0,3,0,0,44.0
+2024/2025,Female,Disabled,Private,Vocational,Tech/Voc,,lga,Yamaltu/Deba,North East,Gombe,Yamaltu/Deba,,,2,0,0,3,3,0.0,0.6667,0.6667,3,0,0,0,0,0,28.0
+2024/2025,Female,Disabled,Public,Adult & Non-Formal,IQS/IQTE,,lga,Yamaltu/Deba,North East,Gombe,Yamaltu/Deba,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,Disabled,Public,JSS,JSS1,JSS1,lga,Yamaltu/Deba,North East,Gombe,Yamaltu/Deba,,,91,0,1,5,3,91.0,18.2,30.3333,3,3,0,3,0,3,38.0
+2024/2025,Female,Disabled,Public,JSS,JSS2,,lga,Yamaltu/Deba,North East,Gombe,Yamaltu/Deba,,,86,0,1,3,3,86.0,28.6667,28.6667,3,0,0,0,0,0,28.0
+2024/2025,Female,Disabled,Public,JSS,JSS3,,lga,Yamaltu/Deba,North East,Gombe,Yamaltu/Deba,,,83,0,1,5,3,83.0,16.6,27.6667,3,3,0,3,0,3,38.0
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Yamaltu/Deba,North East,Gombe,Yamaltu/Deba,,,258,0,2,13,3,129.0,19.8462,86.0,8,5,0,5,0,5,36.0
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 2,,lga,Yamaltu/Deba,North East,Gombe,Yamaltu/Deba,,,248,0,2,13,3,124.0,19.0769,82.6667,8,5,0,5,0,5,36.0
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 3,,lga,Yamaltu/Deba,North East,Gombe,Yamaltu/Deba,,,240,0,2,19,3,120.0,12.6316,80.0,13,8,0,11,0,8,42.86
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 4,,lga,Yamaltu/Deba,North East,Gombe,Yamaltu/Deba,,,233,0,2,11,3,116.5,21.1818,77.6667,5,5,0,5,0,3,33.0
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 5,,lga,Yamaltu/Deba,North East,Gombe,Yamaltu/Deba,,,235,0,2,13,3,117.5,18.0769,78.3333,8,5,0,8,0,5,39.2
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 6,,lga,Yamaltu/Deba,North East,Gombe,Yamaltu/Deba,,,235,0,2,13,3,117.5,18.0769,78.3333,8,5,0,5,0,3,32.0
+2024/2025,Female,Disabled,Public,SSS,SSS1,SSS1,lga,Yamaltu/Deba,North East,Gombe,Yamaltu/Deba,,,60,60,0,3,3,0.0,20.0,20.0,3,0,0,3,0,0,44.0
+2024/2025,Female,Disabled,Public,SSS,SSS2,,lga,Yamaltu/Deba,North East,Gombe,Yamaltu/Deba,,,56,56,0,3,3,0.0,18.6667,18.6667,3,0,0,0,0,0,28.0
+2024/2025,Female,Disabled,Public,SSS,SSS3,,lga,Yamaltu/Deba,North East,Gombe,Yamaltu/Deba,,,52,52,0,3,3,0.0,17.3333,17.3333,3,0,0,0,0,0,28.0
+2024/2025,Female,Disabled,Public,Vocational,Tech/Voc,,lga,Yamaltu/Deba,North East,Gombe,Yamaltu/Deba,,,7,0,0,3,3,0.0,2.3333,2.3333,3,0,0,0,0,0,28.0
+2024/2025,Male,Disabled,Private,Adult & Non-Formal,IQS/IQTE,,lga,Yamaltu/Deba,North East,Gombe,Yamaltu/Deba,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,Disabled,Private,JSS,JSS1,JSS1,lga,Yamaltu/Deba,North East,Gombe,Yamaltu/Deba,,,27,0,0,3,3,0.0,9.0,9.0,3,0,0,0,0,0,28.0
+2024/2025,Male,Disabled,Private,JSS,JSS2,,lga,Yamaltu/Deba,North East,Gombe,Yamaltu/Deba,,,24,0,0,3,3,0.0,8.0,8.0,3,0,0,0,0,0,28.0
+2024/2025,Male,Disabled,Private,JSS,JSS3,,lga,Yamaltu/Deba,North East,Gombe,Yamaltu/Deba,,,24,0,0,3,3,0.0,8.0,8.0,3,0,0,0,0,0,28.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Yamaltu/Deba,North East,Gombe,Yamaltu/Deba,,,79,0,1,5,3,79.0,15.8,26.3333,3,3,0,3,0,3,38.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 2,,lga,Yamaltu/Deba,North East,Gombe,Yamaltu/Deba,,,77,0,1,5,3,77.0,15.4,25.6667,3,3,0,3,0,3,38.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 3,,lga,Yamaltu/Deba,North East,Gombe,Yamaltu/Deba,,,73,0,1,5,3,73.0,14.6,24.3333,3,3,0,3,0,3,38.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 4,,lga,Yamaltu/Deba,North East,Gombe,Yamaltu/Deba,,,71,0,1,5,3,71.0,14.2,23.6667,3,3,0,3,0,3,38.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 5,,lga,Yamaltu/Deba,North East,Gombe,Yamaltu/Deba,,,72,0,1,5,3,72.0,14.4,24.0,3,3,0,3,0,3,38.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 6,,lga,Yamaltu/Deba,North East,Gombe,Yamaltu/Deba,,,72,0,1,5,3,72.0,14.4,24.0,3,3,0,3,0,3,38.0
+2024/2025,Male,Disabled,Private,SSS,SSS1,SSS1,lga,Yamaltu/Deba,North East,Gombe,Yamaltu/Deba,,,19,19,0,3,3,0.0,6.3333,6.3333,3,0,0,0,0,0,28.0
+2024/2025,Male,Disabled,Private,SSS,SSS2,,lga,Yamaltu/Deba,North East,Gombe,Yamaltu/Deba,,,18,18,0,3,3,0.0,6.0,6.0,3,0,0,0,0,0,28.0
+2024/2025,Male,Disabled,Private,SSS,SSS3,,lga,Yamaltu/Deba,North East,Gombe,Yamaltu/Deba,,,17,17,0,3,3,0.0,5.6667,5.6667,3,0,0,3,0,0,44.0
+2024/2025,Male,Disabled,Private,Vocational,Tech/Voc,,lga,Yamaltu/Deba,North East,Gombe,Yamaltu/Deba,,,3,0,0,3,3,0.0,1.0,1.0,3,0,0,0,0,0,28.0
+2024/2025,Male,Disabled,Public,Adult & Non-Formal,IQS/IQTE,,lga,Yamaltu/Deba,North East,Gombe,Yamaltu/Deba,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,Disabled,Public,JSS,JSS1,JSS1,lga,Yamaltu/Deba,North East,Gombe,Yamaltu/Deba,,,95,0,1,5,3,95.0,19.0,31.6667,3,3,0,3,0,3,38.0
+2024/2025,Male,Disabled,Public,JSS,JSS2,,lga,Yamaltu/Deba,North East,Gombe,Yamaltu/Deba,,,89,0,1,5,3,89.0,17.8,29.6667,3,3,0,3,0,3,38.0
+2024/2025,Male,Disabled,Public,JSS,JSS3,,lga,Yamaltu/Deba,North East,Gombe,Yamaltu/Deba,,,86,0,1,5,3,86.0,17.2,28.6667,3,3,0,3,0,3,38.0
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Yamaltu/Deba,North East,Gombe,Yamaltu/Deba,,,280,0,2,16,3,140.0,17.5,93.3333,8,5,0,8,0,5,32.67
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 2,,lga,Yamaltu/Deba,North East,Gombe,Yamaltu/Deba,,,269,0,2,16,3,134.5,16.8125,89.6667,11,8,0,5,0,5,36.67
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 3,,lga,Yamaltu/Deba,North East,Gombe,Yamaltu/Deba,,,262,0,2,19,3,131.0,13.7895,87.3333,13,8,0,11,0,8,42.86
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 4,,lga,Yamaltu/Deba,North East,Gombe,Yamaltu/Deba,,,253,0,2,11,3,126.5,23.0,84.3333,5,5,0,5,0,3,33.0
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 5,,lga,Yamaltu/Deba,North East,Gombe,Yamaltu/Deba,,,255,0,2,13,3,127.5,19.6154,85.0,8,5,0,8,0,5,39.2
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 6,,lga,Yamaltu/Deba,North East,Gombe,Yamaltu/Deba,,,255,0,2,13,3,127.5,19.6154,85.0,8,5,0,5,0,3,32.0
+2024/2025,Male,Disabled,Public,SSS,SSS1,SSS1,lga,Yamaltu/Deba,North East,Gombe,Yamaltu/Deba,,,68,68,0,3,3,0.0,22.6667,22.6667,3,0,0,3,0,0,44.0
+2024/2025,Male,Disabled,Public,SSS,SSS2,,lga,Yamaltu/Deba,North East,Gombe,Yamaltu/Deba,,,62,62,0,3,3,0.0,20.6667,20.6667,3,0,0,0,0,0,28.0
+2024/2025,Male,Disabled,Public,SSS,SSS3,,lga,Yamaltu/Deba,North East,Gombe,Yamaltu/Deba,,,59,59,0,3,3,0.0,19.6667,19.6667,3,0,0,0,0,0,28.0
+2024/2025,Male,Disabled,Public,Vocational,Tech/Voc,,lga,Yamaltu/Deba,North East,Gombe,Yamaltu/Deba,,,12,0,0,3,3,0.0,4.0,4.0,3,0,0,0,0,0,28.0

@@ -1,0 +1,1297 @@
+session,gender,disability,exam_body,institution_type,loc_level,loc_label,zone,state,lga,ward,school,ss3_total,o_level_candidates,utme_participants,admitted_students,matriculated_students,delayed_transition_students,loss_ss3_to_olevel,loss_olevel_to_utme,loss_utme_to_admitted,loss_admitted_to_matriculated,median_time_to_matriculation_years
+2022/2023,Female,ALL,WAEC,University,ward,Gra/Etete,South South,Edo,Oredo,Gra/Etete,,138,416,301,126,116,6,0,115,175,10,1.8
+2022/2023,Female,ALL,WAEC,Polytechnic,ward,Gra/Etete,South South,Edo,Oredo,Gra/Etete,,63,189,137,57,53,3,0,52,80,4,1.8
+2022/2023,Female,ALL,WAEC,College of Education,ward,Gra/Etete,South South,Edo,Oredo,Gra/Etete,,50,151,109,46,42,2,0,42,63,4,1.8
+2022/2023,Female,ALL,NECO,University,ward,Gra/Etete,South South,Edo,Oredo,Gra/Etete,,65,194,141,59,54,3,0,53,82,5,1.8
+2022/2023,Female,ALL,NECO,Polytechnic,ward,Gra/Etete,South South,Edo,Oredo,Gra/Etete,,29,88,64,27,25,1,0,24,37,2,1.8
+2022/2023,Female,ALL,NECO,College of Education,ward,Gra/Etete,South South,Edo,Oredo,Gra/Etete,,24,71,51,21,20,1,0,20,30,1,1.8
+2022/2023,Female,ALL,NABTEB,University,ward,Gra/Etete,South South,Edo,Oredo,Gra/Etete,,20,60,44,18,17,1,0,16,26,1,1.8
+2022/2023,Female,ALL,NABTEB,Polytechnic,ward,Gra/Etete,South South,Edo,Oredo,Gra/Etete,,9,27,20,8,8,0,0,7,12,0,1.8
+2022/2023,Female,ALL,NABTEB,College of Education,ward,Gra/Etete,South South,Edo,Oredo,Gra/Etete,,7,22,16,7,6,0,0,6,9,1,1.8
+2022/2023,Female,Disabled,WAEC,University,ward,Gra/Etete,South South,Edo,Oredo,Gra/Etete,,9,27,20,8,8,0,0,7,12,0,1.8
+2022/2023,Female,Disabled,WAEC,Polytechnic,ward,Gra/Etete,South South,Edo,Oredo,Gra/Etete,,4,12,9,4,3,0,0,3,5,1,1.8
+2022/2023,Female,Disabled,WAEC,College of Education,ward,Gra/Etete,South South,Edo,Oredo,Gra/Etete,,3,10,7,3,3,0,0,3,4,0,1.8
+2022/2023,Female,Disabled,NECO,University,ward,Gra/Etete,South South,Edo,Oredo,Gra/Etete,,4,13,9,4,4,0,0,4,5,0,1.8
+2022/2023,Female,Disabled,NECO,Polytechnic,ward,Gra/Etete,South South,Edo,Oredo,Gra/Etete,,2,6,4,2,2,0,0,2,2,0,1.8
+2022/2023,Female,Disabled,NECO,College of Education,ward,Gra/Etete,South South,Edo,Oredo,Gra/Etete,,2,5,3,1,1,0,0,2,2,0,1.8
+2022/2023,Female,Disabled,NABTEB,University,ward,Gra/Etete,South South,Edo,Oredo,Gra/Etete,,1,4,3,1,1,0,0,1,2,0,1.8
+2022/2023,Female,Disabled,NABTEB,Polytechnic,ward,Gra/Etete,South South,Edo,Oredo,Gra/Etete,,1,2,1,1,0,0,0,1,0,1,1.8
+2022/2023,Female,Disabled,NABTEB,College of Education,ward,Gra/Etete,South South,Edo,Oredo,Gra/Etete,,0,1,1,0,0,0,0,0,1,0,1.8
+2022/2023,Female,ALL,WAEC,University,ward,Ibiwe/ Iwegie/ Ugbague,South South,Edo,Oredo,Ibiwe/ Iwegie/ Ugbague,,204,612,443,186,170,9,0,169,257,16,1.8
+2022/2023,Female,ALL,WAEC,Polytechnic,ward,Ibiwe/ Iwegie/ Ugbague,South South,Edo,Oredo,Ibiwe/ Iwegie/ Ugbague,,93,278,201,84,78,4,0,77,117,6,1.8
+2022/2023,Female,ALL,WAEC,College of Education,ward,Ibiwe/ Iwegie/ Ugbague,South South,Edo,Oredo,Ibiwe/ Iwegie/ Ugbague,,74,223,161,67,62,3,0,62,94,5,1.8
+2022/2023,Female,ALL,NECO,University,ward,Ibiwe/ Iwegie/ Ugbague,South South,Edo,Oredo,Ibiwe/ Iwegie/ Ugbague,,95,286,207,87,80,4,0,79,120,7,1.8
+2022/2023,Female,ALL,NECO,Polytechnic,ward,Ibiwe/ Iwegie/ Ugbague,South South,Edo,Oredo,Ibiwe/ Iwegie/ Ugbague,,43,130,94,39,36,2,0,36,55,3,1.8
+2022/2023,Female,ALL,NECO,College of Education,ward,Ibiwe/ Iwegie/ Ugbague,South South,Edo,Oredo,Ibiwe/ Iwegie/ Ugbague,,35,104,75,32,29,2,0,29,43,3,1.8
+2022/2023,Female,ALL,NABTEB,University,ward,Ibiwe/ Iwegie/ Ugbague,South South,Edo,Oredo,Ibiwe/ Iwegie/ Ugbague,,30,89,64,27,25,1,0,25,37,2,1.8
+2022/2023,Female,ALL,NABTEB,Polytechnic,ward,Ibiwe/ Iwegie/ Ugbague,South South,Edo,Oredo,Ibiwe/ Iwegie/ Ugbague,,13,40,29,12,11,1,0,11,17,1,1.8
+2022/2023,Female,ALL,NABTEB,College of Education,ward,Ibiwe/ Iwegie/ Ugbague,South South,Edo,Oredo,Ibiwe/ Iwegie/ Ugbague,,11,32,23,10,9,0,0,9,13,1,1.8
+2022/2023,Female,Disabled,WAEC,University,ward,Ibiwe/ Iwegie/ Ugbague,South South,Edo,Oredo,Ibiwe/ Iwegie/ Ugbague,,13,40,29,12,11,1,0,11,17,1,1.8
+2022/2023,Female,Disabled,WAEC,Polytechnic,ward,Ibiwe/ Iwegie/ Ugbague,South South,Edo,Oredo,Ibiwe/ Iwegie/ Ugbague,,6,18,13,5,5,0,0,5,8,0,1.8
+2022/2023,Female,Disabled,WAEC,College of Education,ward,Ibiwe/ Iwegie/ Ugbague,South South,Edo,Oredo,Ibiwe/ Iwegie/ Ugbague,,5,14,10,4,4,0,0,4,6,0,1.8
+2022/2023,Female,Disabled,NECO,University,ward,Ibiwe/ Iwegie/ Ugbague,South South,Edo,Oredo,Ibiwe/ Iwegie/ Ugbague,,6,19,13,6,5,0,0,6,7,1,1.8
+2022/2023,Female,Disabled,NECO,Polytechnic,ward,Ibiwe/ Iwegie/ Ugbague,South South,Edo,Oredo,Ibiwe/ Iwegie/ Ugbague,,3,8,6,3,2,0,0,2,3,1,1.8
+2022/2023,Female,Disabled,NECO,College of Education,ward,Ibiwe/ Iwegie/ Ugbague,South South,Edo,Oredo,Ibiwe/ Iwegie/ Ugbague,,2,7,5,2,2,0,0,2,3,0,1.8
+2022/2023,Female,Disabled,NABTEB,University,ward,Ibiwe/ Iwegie/ Ugbague,South South,Edo,Oredo,Ibiwe/ Iwegie/ Ugbague,,2,6,4,2,2,0,0,2,2,0,1.8
+2022/2023,Female,Disabled,NABTEB,Polytechnic,ward,Ibiwe/ Iwegie/ Ugbague,South South,Edo,Oredo,Ibiwe/ Iwegie/ Ugbague,,1,3,2,1,1,0,0,1,1,0,1.8
+2022/2023,Female,Disabled,NABTEB,College of Education,ward,Ibiwe/ Iwegie/ Ugbague,South South,Edo,Oredo,Ibiwe/ Iwegie/ Ugbague,,1,2,2,1,1,0,0,0,1,0,1.8
+2022/2023,Female,ALL,WAEC,University,ward,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,South South,Edo,Oredo,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,,82,246,178,75,69,4,0,68,103,6,1.8
+2022/2023,Female,ALL,WAEC,Polytechnic,ward,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,South South,Edo,Oredo,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,,37,112,81,34,31,2,0,31,47,3,1.8
+2022/2023,Female,ALL,WAEC,College of Education,ward,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,South South,Edo,Oredo,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,,30,89,65,27,25,1,0,24,38,2,1.8
+2022/2023,Female,ALL,NECO,University,ward,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,South South,Edo,Oredo,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,,38,115,83,35,32,2,0,32,48,3,1.8
+2022/2023,Female,ALL,NECO,Polytechnic,ward,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,South South,Edo,Oredo,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,,17,52,38,16,15,1,0,14,22,1,1.8
+2022/2023,Female,ALL,NECO,College of Education,ward,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,South South,Edo,Oredo,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,,14,42,30,13,12,1,0,12,17,1,1.8
+2022/2023,Female,ALL,NABTEB,University,ward,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,South South,Edo,Oredo,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,,12,36,26,11,10,1,0,10,15,1,1.8
+2022/2023,Female,ALL,NABTEB,Polytechnic,ward,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,South South,Edo,Oredo,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,,5,16,12,5,5,0,0,4,7,0,1.8
+2022/2023,Female,ALL,NABTEB,College of Education,ward,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,South South,Edo,Oredo,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,,4,13,9,4,4,0,0,4,5,0,1.8
+2022/2023,Female,Disabled,WAEC,University,ward,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,South South,Edo,Oredo,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,,5,16,12,5,4,0,0,4,7,1,1.8
+2022/2023,Female,Disabled,WAEC,Polytechnic,ward,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,South South,Edo,Oredo,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,,2,7,5,2,2,0,0,2,3,0,1.8
+2022/2023,Female,Disabled,WAEC,College of Education,ward,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,South South,Edo,Oredo,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,,2,6,4,2,2,0,0,2,2,0,1.8
+2022/2023,Female,Disabled,NECO,University,ward,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,South South,Edo,Oredo,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,,2,7,5,2,2,0,0,2,3,0,1.8
+2022/2023,Female,Disabled,NECO,Polytechnic,ward,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,South South,Edo,Oredo,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,,1,3,2,1,1,0,0,1,1,0,1.8
+2022/2023,Female,Disabled,NECO,College of Education,ward,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,South South,Edo,Oredo,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,,1,3,2,1,1,0,0,1,1,0,1.8
+2022/2023,Female,Disabled,NABTEB,University,ward,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,South South,Edo,Oredo,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,,1,2,2,1,1,0,0,0,1,0,1.8
+2022/2023,Female,Disabled,NABTEB,Polytechnic,ward,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,South South,Edo,Oredo,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,,0,1,1,0,0,0,0,0,1,0,1.8
+2022/2023,Female,Disabled,NABTEB,College of Education,ward,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,South South,Edo,Oredo,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,,0,1,1,0,0,0,0,0,1,0,1.8
+2022/2023,Female,ALL,WAEC,University,ward,Emai I,South South,Edo,Owan East,Emai I,,111,332,240,101,92,5,0,92,139,9,1.8
+2022/2023,Female,ALL,WAEC,Polytechnic,ward,Emai I,South South,Edo,Owan East,Emai I,,50,151,109,46,42,2,0,42,63,4,1.8
+2022/2023,Female,ALL,WAEC,College of Education,ward,Emai I,South South,Edo,Owan East,Emai I,,40,121,87,37,34,2,0,34,50,3,1.8
+2022/2023,Female,ALL,NECO,University,ward,Emai I,South South,Edo,Owan East,Emai I,,52,155,112,47,43,2,0,43,65,4,1.8
+2022/2023,Female,ALL,NECO,Polytechnic,ward,Emai I,South South,Edo,Owan East,Emai I,,24,71,51,21,20,1,0,20,30,1,1.8
+2022/2023,Female,ALL,NECO,College of Education,ward,Emai I,South South,Edo,Owan East,Emai I,,19,56,41,17,16,1,0,15,24,1,1.8
+2022/2023,Female,ALL,NABTEB,University,ward,Emai I,South South,Edo,Owan East,Emai I,,16,48,35,15,13,1,0,13,20,2,1.8
+2022/2023,Female,ALL,NABTEB,Polytechnic,ward,Emai I,South South,Edo,Owan East,Emai I,,7,22,16,7,6,0,0,6,9,1,1.8
+2022/2023,Female,ALL,NABTEB,College of Education,ward,Emai I,South South,Edo,Owan East,Emai I,,6,18,13,5,5,0,0,5,8,0,1.8
+2022/2023,Female,Disabled,WAEC,University,ward,Emai I,South South,Edo,Owan East,Emai I,,7,22,16,7,6,0,0,6,9,1,1.8
+2022/2023,Female,Disabled,WAEC,Polytechnic,ward,Emai I,South South,Edo,Owan East,Emai I,,3,10,7,3,3,0,0,3,4,0,1.8
+2022/2023,Female,Disabled,WAEC,College of Education,ward,Emai I,South South,Edo,Owan East,Emai I,,3,8,6,2,2,0,0,2,4,0,1.8
+2022/2023,Female,Disabled,NECO,University,ward,Emai I,South South,Edo,Owan East,Emai I,,3,10,7,3,3,0,0,3,4,0,1.8
+2022/2023,Female,Disabled,NECO,Polytechnic,ward,Emai I,South South,Edo,Owan East,Emai I,,2,5,3,1,1,0,0,2,2,0,1.8
+2022/2023,Female,Disabled,NECO,College of Education,ward,Emai I,South South,Edo,Owan East,Emai I,,1,4,3,1,1,0,0,1,2,0,1.8
+2022/2023,Female,Disabled,NABTEB,University,ward,Emai I,South South,Edo,Owan East,Emai I,,1,3,2,1,1,0,0,1,1,0,1.8
+2022/2023,Female,Disabled,NABTEB,Polytechnic,ward,Emai I,South South,Edo,Owan East,Emai I,,0,1,1,0,0,0,0,0,1,0,1.8
+2022/2023,Female,Disabled,NABTEB,College of Education,ward,Emai I,South South,Edo,Owan East,Emai I,,0,1,1,0,0,0,0,0,1,0,1.8
+2022/2023,Female,ALL,WAEC,University,ward,Emai II,South South,Edo,Owan East,Emai II,,145,434,314,132,121,7,0,120,182,11,1.8
+2022/2023,Female,ALL,WAEC,Polytechnic,ward,Emai II,South South,Edo,Owan East,Emai II,,66,197,143,60,55,3,0,54,83,5,1.8
+2022/2023,Female,ALL,WAEC,College of Education,ward,Emai II,South South,Edo,Owan East,Emai II,,53,158,114,48,44,2,0,44,66,4,1.8
+2022/2023,Female,ALL,NECO,University,ward,Emai II,South South,Edo,Owan East,Emai II,,68,203,147,62,57,3,0,56,85,5,1.8
+2022/2023,Female,ALL,NECO,Polytechnic,ward,Emai II,South South,Edo,Owan East,Emai II,,31,92,67,28,26,1,0,25,39,2,1.8
+2022/2023,Female,ALL,NECO,College of Education,ward,Emai II,South South,Edo,Owan East,Emai II,,25,74,53,22,21,1,0,21,31,1,1.8
+2022/2023,Female,ALL,NABTEB,University,ward,Emai II,South South,Edo,Owan East,Emai II,,21,63,46,19,18,1,0,17,27,1,1.8
+2022/2023,Female,ALL,NABTEB,Polytechnic,ward,Emai II,South South,Edo,Owan East,Emai II,,10,29,21,9,8,0,0,8,12,1,1.8
+2022/2023,Female,ALL,NABTEB,College of Education,ward,Emai II,South South,Edo,Owan East,Emai II,,8,23,17,7,6,0,0,6,10,1,1.8
+2022/2023,Female,Disabled,WAEC,University,ward,Emai II,South South,Edo,Owan East,Emai II,,9,28,20,9,8,0,0,8,11,1,1.8
+2022/2023,Female,Disabled,WAEC,Polytechnic,ward,Emai II,South South,Edo,Owan East,Emai II,,4,13,9,4,4,0,0,4,5,0,1.8
+2022/2023,Female,Disabled,WAEC,College of Education,ward,Emai II,South South,Edo,Owan East,Emai II,,3,10,7,3,3,0,0,3,4,0,1.8
+2022/2023,Female,Disabled,NECO,University,ward,Emai II,South South,Edo,Owan East,Emai II,,4,13,10,4,4,0,0,3,6,0,1.8
+2022/2023,Female,Disabled,NECO,Polytechnic,ward,Emai II,South South,Edo,Owan East,Emai II,,2,6,4,2,2,0,0,2,2,0,1.8
+2022/2023,Female,Disabled,NECO,College of Education,ward,Emai II,South South,Edo,Owan East,Emai II,,2,5,3,1,1,0,0,2,2,0,1.8
+2022/2023,Female,Disabled,NABTEB,University,ward,Emai II,South South,Edo,Owan East,Emai II,,1,4,3,1,1,0,0,1,2,0,1.8
+2022/2023,Female,Disabled,NABTEB,Polytechnic,ward,Emai II,South South,Edo,Owan East,Emai II,,1,2,1,1,1,0,0,1,0,0,1.8
+2022/2023,Female,Disabled,NABTEB,College of Education,ward,Emai II,South South,Edo,Owan East,Emai II,,0,1,1,0,0,0,0,0,1,0,1.8
+2022/2023,Female,ALL,WAEC,University,ward,Igue/Ikao,South South,Edo,Owan East,Igue/Ikao,,177,532,385,161,148,8,0,147,224,13,1.8
+2022/2023,Female,ALL,WAEC,Polytechnic,ward,Igue/Ikao,South South,Edo,Owan East,Igue/Ikao,,81,242,175,73,67,4,0,67,102,6,1.8
+2022/2023,Female,ALL,WAEC,College of Education,ward,Igue/Ikao,South South,Edo,Owan East,Igue/Ikao,,64,194,140,59,54,3,0,54,81,5,1.8
+2022/2023,Female,ALL,NECO,University,ward,Igue/Ikao,South South,Edo,Owan East,Igue/Ikao,,83,249,180,75,69,4,0,69,105,6,1.8
+2022/2023,Female,ALL,NECO,Polytechnic,ward,Igue/Ikao,South South,Edo,Owan East,Igue/Ikao,,38,113,82,34,31,2,0,31,48,3,1.8
+2022/2023,Female,ALL,NECO,College of Education,ward,Igue/Ikao,South South,Edo,Owan East,Igue/Ikao,,30,91,65,27,25,1,0,26,38,2,1.8
+2022/2023,Female,ALL,NABTEB,University,ward,Igue/Ikao,South South,Edo,Owan East,Igue/Ikao,,26,77,56,23,21,1,0,21,33,2,1.8
+2022/2023,Female,ALL,NABTEB,Polytechnic,ward,Igue/Ikao,South South,Edo,Owan East,Igue/Ikao,,12,35,25,11,10,1,0,10,14,1,1.8
+2022/2023,Female,ALL,NABTEB,College of Education,ward,Igue/Ikao,South South,Edo,Owan East,Igue/Ikao,,9,28,20,9,8,0,0,8,11,1,1.8
+2022/2023,Female,Disabled,WAEC,University,ward,Igue/Ikao,South South,Edo,Owan East,Igue/Ikao,,12,35,25,10,10,1,0,10,15,0,1.8
+2022/2023,Female,Disabled,WAEC,Polytechnic,ward,Igue/Ikao,South South,Edo,Owan East,Igue/Ikao,,5,16,11,5,4,0,0,5,6,1,1.8
+2022/2023,Female,Disabled,WAEC,College of Education,ward,Igue/Ikao,South South,Edo,Owan East,Igue/Ikao,,4,13,9,4,3,0,0,4,5,1,1.8
+2022/2023,Female,Disabled,NECO,University,ward,Igue/Ikao,South South,Edo,Owan East,Igue/Ikao,,5,16,12,5,4,0,0,4,7,1,1.8
+2022/2023,Female,Disabled,NECO,Polytechnic,ward,Igue/Ikao,South South,Edo,Owan East,Igue/Ikao,,2,7,5,2,2,0,0,2,3,0,1.8
+2022/2023,Female,Disabled,NECO,College of Education,ward,Igue/Ikao,South South,Edo,Owan East,Igue/Ikao,,2,6,4,2,2,0,0,2,2,0,1.8
+2022/2023,Female,Disabled,NABTEB,University,ward,Igue/Ikao,South South,Edo,Owan East,Igue/Ikao,,2,5,4,2,1,0,0,1,2,1,1.8
+2022/2023,Female,Disabled,NABTEB,Polytechnic,ward,Igue/Ikao,South South,Edo,Owan East,Igue/Ikao,,1,2,2,1,1,0,0,0,1,0,1.8
+2022/2023,Female,Disabled,NABTEB,College of Education,ward,Igue/Ikao,South South,Edo,Owan East,Igue/Ikao,,1,2,1,1,1,0,0,1,0,0,1.8
+2022/2023,Female,ALL,WAEC,University,ward,Ewu I,South South,Edo,Esan Central,Ewu I,,189,568,411,172,158,9,0,157,239,14,1.8
+2022/2023,Female,ALL,WAEC,Polytechnic,ward,Ewu I,South South,Edo,Esan Central,Ewu I,,86,258,187,78,72,4,0,71,109,6,1.8
+2022/2023,Female,ALL,WAEC,College of Education,ward,Ewu I,South South,Edo,Esan Central,Ewu I,,69,206,149,63,58,3,0,57,86,5,1.8
+2022/2023,Female,ALL,NECO,University,ward,Ewu I,South South,Edo,Esan Central,Ewu I,,89,266,192,81,74,4,0,74,111,7,1.8
+2022/2023,Female,ALL,NECO,Polytechnic,ward,Ewu I,South South,Edo,Esan Central,Ewu I,,40,121,87,37,34,2,0,34,50,3,1.8
+2022/2023,Female,ALL,NECO,College of Education,ward,Ewu I,South South,Edo,Esan Central,Ewu I,,32,97,70,29,27,1,0,27,41,2,1.8
+2022/2023,Female,ALL,NABTEB,University,ward,Ewu I,South South,Edo,Esan Central,Ewu I,,27,82,60,25,23,1,0,22,35,2,1.8
+2022/2023,Female,ALL,NABTEB,Polytechnic,ward,Ewu I,South South,Edo,Esan Central,Ewu I,,12,37,27,11,10,1,0,10,16,1,1.8
+2022/2023,Female,ALL,NABTEB,College of Education,ward,Ewu I,South South,Edo,Esan Central,Ewu I,,10,30,22,9,8,0,0,8,13,1,1.8
+2022/2023,Female,Disabled,WAEC,University,ward,Ewu I,South South,Edo,Esan Central,Ewu I,,12,37,27,11,10,1,0,10,16,1,1.8
+2022/2023,Female,Disabled,WAEC,Polytechnic,ward,Ewu I,South South,Edo,Esan Central,Ewu I,,6,17,12,5,5,0,0,5,7,0,1.8
+2022/2023,Female,Disabled,WAEC,College of Education,ward,Ewu I,South South,Edo,Esan Central,Ewu I,,4,13,10,4,4,0,0,3,6,0,1.8
+2022/2023,Female,Disabled,NECO,University,ward,Ewu I,South South,Edo,Esan Central,Ewu I,,6,17,12,5,5,0,0,5,7,0,1.8
+2022/2023,Female,Disabled,NECO,Polytechnic,ward,Ewu I,South South,Edo,Esan Central,Ewu I,,3,8,6,2,2,0,0,2,4,0,1.8
+2022/2023,Female,Disabled,NECO,College of Education,ward,Ewu I,South South,Edo,Esan Central,Ewu I,,2,6,5,2,2,0,0,1,3,0,1.8
+2022/2023,Female,Disabled,NABTEB,University,ward,Ewu I,South South,Edo,Esan Central,Ewu I,,2,5,4,2,1,0,0,1,2,1,1.8
+2022/2023,Female,Disabled,NABTEB,Polytechnic,ward,Ewu I,South South,Edo,Esan Central,Ewu I,,1,2,2,1,1,0,0,0,1,0,1.8
+2022/2023,Female,Disabled,NABTEB,College of Education,ward,Ewu I,South South,Edo,Esan Central,Ewu I,,1,2,1,1,1,0,0,1,0,0,1.8
+2022/2023,Female,ALL,WAEC,University,ward,Ewu II,South South,Edo,Esan Central,Ewu II,,107,322,233,98,90,5,0,89,135,8,1.8
+2022/2023,Female,ALL,WAEC,Polytechnic,ward,Ewu II,South South,Edo,Esan Central,Ewu II,,49,146,106,44,41,2,0,40,62,3,1.8
+2022/2023,Female,ALL,WAEC,College of Education,ward,Ewu II,South South,Edo,Esan Central,Ewu II,,39,117,85,36,33,2,0,32,49,3,1.8
+2022/2023,Female,ALL,NECO,University,ward,Ewu II,South South,Edo,Esan Central,Ewu II,,50,151,109,46,42,2,0,42,63,4,1.8
+2022/2023,Female,ALL,NECO,Polytechnic,ward,Ewu II,South South,Edo,Esan Central,Ewu II,,23,68,50,21,19,1,0,18,29,2,1.8
+2022/2023,Female,ALL,NECO,College of Education,ward,Ewu II,South South,Edo,Esan Central,Ewu II,,18,55,40,17,15,1,0,15,23,2,1.8
+2022/2023,Female,ALL,NABTEB,University,ward,Ewu II,South South,Edo,Esan Central,Ewu II,,16,47,34,14,13,1,0,13,20,1,1.8
+2022/2023,Female,ALL,NABTEB,Polytechnic,ward,Ewu II,South South,Edo,Esan Central,Ewu II,,7,21,15,6,6,0,0,6,9,0,1.8
+2022/2023,Female,ALL,NABTEB,College of Education,ward,Ewu II,South South,Edo,Esan Central,Ewu II,,6,17,12,5,5,0,0,5,7,0,1.8
+2022/2023,Female,Disabled,WAEC,University,ward,Ewu II,South South,Edo,Esan Central,Ewu II,,7,21,15,6,6,0,0,6,9,0,1.8
+2022/2023,Female,Disabled,WAEC,Polytechnic,ward,Ewu II,South South,Edo,Esan Central,Ewu II,,3,10,7,3,3,0,0,3,4,0,1.8
+2022/2023,Female,Disabled,WAEC,College of Education,ward,Ewu II,South South,Edo,Esan Central,Ewu II,,3,8,6,2,2,0,0,2,4,0,1.8
+2022/2023,Female,Disabled,NECO,University,ward,Ewu II,South South,Edo,Esan Central,Ewu II,,3,10,7,3,3,0,0,3,4,0,1.8
+2022/2023,Female,Disabled,NECO,Polytechnic,ward,Ewu II,South South,Edo,Esan Central,Ewu II,,1,4,3,1,1,0,0,1,2,0,1.8
+2022/2023,Female,Disabled,NECO,College of Education,ward,Ewu II,South South,Edo,Esan Central,Ewu II,,1,4,3,1,1,0,0,1,2,0,1.8
+2022/2023,Female,Disabled,NABTEB,University,ward,Ewu II,South South,Edo,Esan Central,Ewu II,,1,3,2,1,1,0,0,1,1,0,1.8
+2022/2023,Female,Disabled,NABTEB,Polytechnic,ward,Ewu II,South South,Edo,Esan Central,Ewu II,,0,1,1,0,0,0,0,0,1,0,1.8
+2022/2023,Female,Disabled,NABTEB,College of Education,ward,Ewu II,South South,Edo,Esan Central,Ewu II,,0,1,1,0,0,0,0,0,1,0,1.8
+2022/2023,Female,ALL,WAEC,University,ward,Ikekato,South South,Edo,Esan Central,Ikekato,,232,696,503,211,194,11,0,193,292,17,1.8
+2022/2023,Female,ALL,WAEC,Polytechnic,ward,Ikekato,South South,Edo,Esan Central,Ikekato,,105,316,229,96,88,5,0,87,133,8,1.8
+2022/2023,Female,ALL,WAEC,College of Education,ward,Ikekato,South South,Edo,Esan Central,Ikekato,,84,253,183,77,70,4,0,70,106,7,1.8
+2022/2023,Female,ALL,NECO,University,ward,Ikekato,South South,Edo,Esan Central,Ikekato,,108,325,235,99,91,5,0,90,136,8,1.8
+2022/2023,Female,ALL,NECO,Polytechnic,ward,Ikekato,South South,Edo,Esan Central,Ikekato,,49,148,107,45,41,2,0,41,62,4,1.8
+2022/2023,Female,ALL,NECO,College of Education,ward,Ikekato,South South,Edo,Esan Central,Ikekato,,39,118,86,36,33,2,0,32,50,3,1.8
+2022/2023,Female,ALL,NABTEB,University,ward,Ikekato,South South,Edo,Esan Central,Ikekato,,34,101,73,31,28,2,0,28,42,3,1.8
+2022/2023,Female,ALL,NABTEB,Polytechnic,ward,Ikekato,South South,Edo,Esan Central,Ikekato,,15,46,33,14,13,1,0,13,19,1,1.8
+2022/2023,Female,ALL,NABTEB,College of Education,ward,Ikekato,South South,Edo,Esan Central,Ikekato,,12,37,27,11,10,1,0,10,16,1,1.8
+2022/2023,Female,Disabled,WAEC,University,ward,Ikekato,South South,Edo,Esan Central,Ikekato,,15,45,33,14,13,1,0,12,19,1,1.8
+2022/2023,Female,Disabled,WAEC,Polytechnic,ward,Ikekato,South South,Edo,Esan Central,Ikekato,,7,21,15,6,6,0,0,6,9,0,1.8
+2022/2023,Female,Disabled,WAEC,College of Education,ward,Ikekato,South South,Edo,Esan Central,Ikekato,,5,16,12,5,5,0,0,4,7,0,1.8
+2022/2023,Female,Disabled,NECO,University,ward,Ikekato,South South,Edo,Esan Central,Ikekato,,7,21,15,6,6,0,0,6,9,0,1.8
+2022/2023,Female,Disabled,NECO,Polytechnic,ward,Ikekato,South South,Edo,Esan Central,Ikekato,,3,10,7,3,3,0,0,3,4,0,1.8
+2022/2023,Female,Disabled,NECO,College of Education,ward,Ikekato,South South,Edo,Esan Central,Ikekato,,3,8,6,2,2,0,0,2,4,0,1.8
+2022/2023,Female,Disabled,NABTEB,University,ward,Ikekato,South South,Edo,Esan Central,Ikekato,,2,7,5,2,2,0,0,2,3,0,1.8
+2022/2023,Female,Disabled,NABTEB,Polytechnic,ward,Ikekato,South South,Edo,Esan Central,Ikekato,,1,3,2,1,1,0,0,1,1,0,1.8
+2022/2023,Female,Disabled,NABTEB,College of Education,ward,Ikekato,South South,Edo,Esan Central,Ikekato,,1,2,2,1,1,0,0,0,1,0,1.8
+2022/2023,Female,ALL,WAEC,University,ward,Anwain,South South,Edo,Etsako West,Anwain,,127,379,275,115,106,6,0,104,160,9,1.8
+2022/2023,Female,ALL,WAEC,Polytechnic,ward,Anwain,South South,Edo,Etsako West,Anwain,,58,172,125,52,48,3,0,47,73,4,1.8
+2022/2023,Female,ALL,WAEC,College of Education,ward,Anwain,South South,Edo,Etsako West,Anwain,,46,138,100,42,38,2,0,38,58,4,1.8
+2022/2023,Female,ALL,NECO,University,ward,Anwain,South South,Edo,Etsako West,Anwain,,59,177,128,54,49,3,0,49,74,5,1.8
+2022/2023,Female,ALL,NECO,Polytechnic,ward,Anwain,South South,Edo,Etsako West,Anwain,,27,81,58,24,22,1,0,23,34,2,1.8
+2022/2023,Female,ALL,NECO,College of Education,ward,Anwain,South South,Edo,Etsako West,Anwain,,22,64,47,20,18,1,0,17,27,2,1.8
+2022/2023,Female,ALL,NABTEB,University,ward,Anwain,South South,Edo,Etsako West,Anwain,,18,55,40,17,15,1,0,15,23,2,1.8
+2022/2023,Female,ALL,NABTEB,Polytechnic,ward,Anwain,South South,Edo,Etsako West,Anwain,,8,25,18,8,7,0,0,7,10,1,1.8
+2022/2023,Female,ALL,NABTEB,College of Education,ward,Anwain,South South,Edo,Etsako West,Anwain,,7,20,14,6,6,0,0,6,8,0,1.8
+2022/2023,Female,Disabled,WAEC,University,ward,Anwain,South South,Edo,Etsako West,Anwain,,8,25,18,7,7,0,0,7,11,0,1.8
+2022/2023,Female,Disabled,WAEC,Polytechnic,ward,Anwain,South South,Edo,Etsako West,Anwain,,4,11,8,3,3,0,0,3,5,0,1.8
+2022/2023,Female,Disabled,WAEC,College of Education,ward,Anwain,South South,Edo,Etsako West,Anwain,,3,9,6,3,2,0,0,3,3,1,1.8
+2022/2023,Female,Disabled,NECO,University,ward,Anwain,South South,Edo,Etsako West,Anwain,,4,12,8,3,3,0,0,4,5,0,1.8
+2022/2023,Female,Disabled,NECO,Polytechnic,ward,Anwain,South South,Edo,Etsako West,Anwain,,2,5,4,2,1,0,0,1,2,1,1.8
+2022/2023,Female,Disabled,NECO,College of Education,ward,Anwain,South South,Edo,Etsako West,Anwain,,1,4,3,1,1,0,0,1,2,0,1.8
+2022/2023,Female,Disabled,NABTEB,University,ward,Anwain,South South,Edo,Etsako West,Anwain,,1,4,3,1,1,0,0,1,2,0,1.8
+2022/2023,Female,Disabled,NABTEB,Polytechnic,ward,Anwain,South South,Edo,Etsako West,Anwain,,1,2,1,0,0,0,0,1,1,0,1.8
+2022/2023,Female,Disabled,NABTEB,College of Education,ward,Anwain,South South,Edo,Etsako West,Anwain,,0,1,1,0,0,0,0,0,1,0,1.8
+2022/2023,Female,ALL,WAEC,University,ward,Auchi,South South,Edo,Etsako West,Auchi,,148,445,322,135,124,7,0,123,187,11,1.8
+2022/2023,Female,ALL,WAEC,Polytechnic,ward,Auchi,South South,Edo,Etsako West,Auchi,,67,202,146,61,56,3,0,56,85,5,1.8
+2022/2023,Female,ALL,WAEC,College of Education,ward,Auchi,South South,Edo,Etsako West,Auchi,,54,162,117,49,45,2,0,45,68,4,1.8
+2022/2023,Female,ALL,NECO,University,ward,Auchi,South South,Edo,Etsako West,Auchi,,69,208,151,63,58,3,0,57,88,5,1.8
+2022/2023,Female,ALL,NECO,Polytechnic,ward,Auchi,South South,Edo,Etsako West,Auchi,,32,95,68,29,26,1,0,27,39,3,1.8
+2022/2023,Female,ALL,NECO,College of Education,ward,Auchi,South South,Edo,Etsako West,Auchi,,25,76,55,23,21,1,0,21,32,2,1.8
+2022/2023,Female,ALL,NABTEB,University,ward,Auchi,South South,Edo,Etsako West,Auchi,,22,65,47,20,18,1,0,18,27,2,1.8
+2022/2023,Female,ALL,NABTEB,Polytechnic,ward,Auchi,South South,Edo,Etsako West,Auchi,,10,29,21,9,8,0,0,8,12,1,1.8
+2022/2023,Female,ALL,NABTEB,College of Education,ward,Auchi,South South,Edo,Etsako West,Auchi,,8,23,17,7,7,0,0,6,10,0,1.8
+2022/2023,Female,Disabled,WAEC,University,ward,Auchi,South South,Edo,Etsako West,Auchi,,10,29,21,9,8,0,0,8,12,1,1.8
+2022/2023,Female,Disabled,WAEC,Polytechnic,ward,Auchi,South South,Edo,Etsako West,Auchi,,4,13,10,4,4,0,0,3,6,0,1.8
+2022/2023,Female,Disabled,WAEC,College of Education,ward,Auchi,South South,Edo,Etsako West,Auchi,,4,11,8,3,3,0,0,3,5,0,1.8
+2022/2023,Female,Disabled,NECO,University,ward,Auchi,South South,Edo,Etsako West,Auchi,,5,14,10,4,4,0,0,4,6,0,1.8
+2022/2023,Female,Disabled,NECO,Polytechnic,ward,Auchi,South South,Edo,Etsako West,Auchi,,2,6,4,2,2,0,0,2,2,0,1.8
+2022/2023,Female,Disabled,NECO,College of Education,ward,Auchi,South South,Edo,Etsako West,Auchi,,2,5,4,1,1,0,0,1,3,0,1.8
+2022/2023,Female,Disabled,NABTEB,University,ward,Auchi,South South,Edo,Etsako West,Auchi,,1,4,3,1,1,0,0,1,2,0,1.8
+2022/2023,Female,Disabled,NABTEB,Polytechnic,ward,Auchi,South South,Edo,Etsako West,Auchi,,1,2,1,1,1,0,0,1,0,0,1.8
+2022/2023,Female,Disabled,NABTEB,College of Education,ward,Auchi,South South,Edo,Etsako West,Auchi,,1,2,1,0,0,0,0,1,1,0,1.8
+2022/2023,Female,ALL,WAEC,University,ward,Auchi I,South South,Edo,Etsako West,Auchi I,,168,504,365,153,140,8,0,139,212,13,1.8
+2022/2023,Female,ALL,WAEC,Polytechnic,ward,Auchi I,South South,Edo,Etsako West,Auchi I,,76,229,166,69,64,4,0,63,97,5,1.8
+2022/2023,Female,ALL,WAEC,College of Education,ward,Auchi I,South South,Edo,Etsako West,Auchi I,,61,183,133,56,51,3,0,50,77,5,1.8
+2022/2023,Female,ALL,NECO,University,ward,Auchi I,South South,Edo,Etsako West,Auchi I,,79,236,171,71,66,4,0,65,100,5,1.8
+2022/2023,Female,ALL,NECO,Polytechnic,ward,Auchi I,South South,Edo,Etsako West,Auchi I,,36,107,78,32,30,2,0,29,46,2,1.8
+2022/2023,Female,ALL,NECO,College of Education,ward,Auchi I,South South,Edo,Etsako West,Auchi I,,29,86,62,26,24,1,0,24,36,2,1.8
+2022/2023,Female,ALL,NABTEB,University,ward,Auchi I,South South,Edo,Etsako West,Auchi I,,24,73,53,22,20,1,0,20,31,2,1.8
+2022/2023,Female,ALL,NABTEB,Polytechnic,ward,Auchi I,South South,Edo,Etsako West,Auchi I,,11,33,24,10,9,0,0,9,14,1,1.8
+2022/2023,Female,ALL,NABTEB,College of Education,ward,Auchi I,South South,Edo,Etsako West,Auchi I,,9,27,19,8,7,0,0,8,11,1,1.8
+2022/2023,Female,Disabled,WAEC,University,ward,Auchi I,South South,Edo,Etsako West,Auchi I,,11,33,24,10,9,0,0,9,14,1,1.8
+2022/2023,Female,Disabled,WAEC,Polytechnic,ward,Auchi I,South South,Edo,Etsako West,Auchi I,,5,15,11,5,4,0,0,4,6,1,1.8
+2022/2023,Female,Disabled,WAEC,College of Education,ward,Auchi I,South South,Edo,Etsako West,Auchi I,,4,12,9,4,3,0,0,3,5,1,1.8
+2022/2023,Female,Disabled,NECO,University,ward,Auchi I,South South,Edo,Etsako West,Auchi I,,5,15,11,5,4,0,0,4,6,1,1.8
+2022/2023,Female,Disabled,NECO,Polytechnic,ward,Auchi I,South South,Edo,Etsako West,Auchi I,,2,7,5,2,2,0,0,2,3,0,1.8
+2022/2023,Female,Disabled,NECO,College of Education,ward,Auchi I,South South,Edo,Etsako West,Auchi I,,2,6,4,2,2,0,0,2,2,0,1.8
+2022/2023,Female,Disabled,NABTEB,University,ward,Auchi I,South South,Edo,Etsako West,Auchi I,,2,5,3,1,1,0,0,2,2,0,1.8
+2022/2023,Female,Disabled,NABTEB,Polytechnic,ward,Auchi I,South South,Edo,Etsako West,Auchi I,,1,2,2,1,1,0,0,0,1,0,1.8
+2022/2023,Female,Disabled,NABTEB,College of Education,ward,Auchi I,South South,Edo,Etsako West,Auchi I,,1,2,1,1,0,0,0,1,0,1,1.8
+2022/2023,Male,ALL,WAEC,University,ward,Gra/Etete,South South,Edo,Oredo,Gra/Etete,,270,811,587,246,226,12,0,224,341,20,1.8
+2022/2023,Male,ALL,WAEC,Polytechnic,ward,Gra/Etete,South South,Edo,Oredo,Gra/Etete,,123,368,267,112,103,6,0,101,155,9,1.8
+2022/2023,Male,ALL,WAEC,College of Education,ward,Gra/Etete,South South,Edo,Oredo,Gra/Etete,,98,295,213,89,82,5,0,82,124,7,1.8
+2022/2023,Male,ALL,NECO,University,ward,Gra/Etete,South South,Edo,Oredo,Gra/Etete,,126,379,274,115,106,6,0,105,159,9,1.8
+2022/2023,Male,ALL,NECO,Polytechnic,ward,Gra/Etete,South South,Edo,Oredo,Gra/Etete,,57,172,125,52,48,3,0,47,73,4,1.8
+2022/2023,Male,ALL,NECO,College of Education,ward,Gra/Etete,South South,Edo,Oredo,Gra/Etete,,46,138,100,42,38,2,0,38,58,4,1.8
+2022/2023,Male,ALL,NABTEB,University,ward,Gra/Etete,South South,Edo,Oredo,Gra/Etete,,39,118,85,36,33,2,0,33,49,3,1.8
+2022/2023,Male,ALL,NABTEB,Polytechnic,ward,Gra/Etete,South South,Edo,Oredo,Gra/Etete,,18,53,39,16,15,1,0,14,23,1,1.8
+2022/2023,Male,ALL,NABTEB,College of Education,ward,Gra/Etete,South South,Edo,Oredo,Gra/Etete,,14,43,31,13,12,1,0,12,18,1,1.8
+2022/2023,Male,Disabled,WAEC,University,ward,Gra/Etete,South South,Edo,Oredo,Gra/Etete,,18,53,38,16,15,1,0,15,22,1,1.8
+2022/2023,Male,Disabled,WAEC,Polytechnic,ward,Gra/Etete,South South,Edo,Oredo,Gra/Etete,,8,24,17,7,7,0,0,7,10,0,1.8
+2022/2023,Male,Disabled,WAEC,College of Education,ward,Gra/Etete,South South,Edo,Oredo,Gra/Etete,,6,19,14,6,5,0,0,5,8,1,1.8
+2022/2023,Male,Disabled,NECO,University,ward,Gra/Etete,South South,Edo,Oredo,Gra/Etete,,8,25,18,7,7,0,0,7,11,0,1.8
+2022/2023,Male,Disabled,NECO,Polytechnic,ward,Gra/Etete,South South,Edo,Oredo,Gra/Etete,,4,11,8,3,3,0,0,3,5,0,1.8
+2022/2023,Male,Disabled,NECO,College of Education,ward,Gra/Etete,South South,Edo,Oredo,Gra/Etete,,3,9,6,3,2,0,0,3,3,1,1.8
+2022/2023,Male,Disabled,NABTEB,University,ward,Gra/Etete,South South,Edo,Oredo,Gra/Etete,,3,8,6,2,2,0,0,2,4,0,1.8
+2022/2023,Male,Disabled,NABTEB,Polytechnic,ward,Gra/Etete,South South,Edo,Oredo,Gra/Etete,,1,3,3,1,1,0,0,0,2,0,1.8
+2022/2023,Male,Disabled,NABTEB,College of Education,ward,Gra/Etete,South South,Edo,Oredo,Gra/Etete,,1,3,2,1,1,0,0,1,1,0,1.8
+2022/2023,Male,ALL,WAEC,University,ward,Ibiwe/ Iwegie/ Ugbague,South South,Edo,Oredo,Ibiwe/ Iwegie/ Ugbague,,398,1194,864,362,332,18,0,330,502,30,1.8
+2022/2023,Male,ALL,WAEC,Polytechnic,ward,Ibiwe/ Iwegie/ Ugbague,South South,Edo,Oredo,Ibiwe/ Iwegie/ Ugbague,,181,543,393,164,151,8,0,150,229,13,1.8
+2022/2023,Male,ALL,WAEC,College of Education,ward,Ibiwe/ Iwegie/ Ugbague,South South,Edo,Oredo,Ibiwe/ Iwegie/ Ugbague,,145,434,314,132,121,7,0,120,182,11,1.8
+2022/2023,Male,ALL,NECO,University,ward,Ibiwe/ Iwegie/ Ugbague,South South,Edo,Oredo,Ibiwe/ Iwegie/ Ugbague,,186,558,404,169,156,9,0,154,235,13,1.8
+2022/2023,Male,ALL,NECO,Polytechnic,ward,Ibiwe/ Iwegie/ Ugbague,South South,Edo,Oredo,Ibiwe/ Iwegie/ Ugbague,,85,254,184,77,71,4,0,70,107,6,1.8
+2022/2023,Male,ALL,NECO,College of Education,ward,Ibiwe/ Iwegie/ Ugbague,South South,Edo,Oredo,Ibiwe/ Iwegie/ Ugbague,,68,203,147,62,57,3,0,56,85,5,1.8
+2022/2023,Male,ALL,NABTEB,University,ward,Ibiwe/ Iwegie/ Ugbague,South South,Edo,Oredo,Ibiwe/ Iwegie/ Ugbague,,58,173,125,53,48,3,0,48,72,5,1.8
+2022/2023,Male,ALL,NABTEB,Polytechnic,ward,Ibiwe/ Iwegie/ Ugbague,South South,Edo,Oredo,Ibiwe/ Iwegie/ Ugbague,,26,79,57,24,22,1,0,22,33,2,1.8
+2022/2023,Male,ALL,NABTEB,College of Education,ward,Ibiwe/ Iwegie/ Ugbague,South South,Edo,Oredo,Ibiwe/ Iwegie/ Ugbague,,21,63,46,19,18,1,0,17,27,1,1.8
+2022/2023,Male,Disabled,WAEC,University,ward,Ibiwe/ Iwegie/ Ugbague,South South,Edo,Oredo,Ibiwe/ Iwegie/ Ugbague,,26,78,56,24,22,1,0,22,32,2,1.8
+2022/2023,Male,Disabled,WAEC,Polytechnic,ward,Ibiwe/ Iwegie/ Ugbague,South South,Edo,Oredo,Ibiwe/ Iwegie/ Ugbague,,12,35,26,11,10,1,0,9,15,1,1.8
+2022/2023,Male,Disabled,WAEC,College of Education,ward,Ibiwe/ Iwegie/ Ugbague,South South,Edo,Oredo,Ibiwe/ Iwegie/ Ugbague,,9,28,20,9,8,0,0,8,11,1,1.8
+2022/2023,Male,Disabled,NECO,University,ward,Ibiwe/ Iwegie/ Ugbague,South South,Edo,Oredo,Ibiwe/ Iwegie/ Ugbague,,12,36,26,11,10,1,0,10,15,1,1.8
+2022/2023,Male,Disabled,NECO,Polytechnic,ward,Ibiwe/ Iwegie/ Ugbague,South South,Edo,Oredo,Ibiwe/ Iwegie/ Ugbague,,5,16,12,5,5,0,0,4,7,0,1.8
+2022/2023,Male,Disabled,NECO,College of Education,ward,Ibiwe/ Iwegie/ Ugbague,South South,Edo,Oredo,Ibiwe/ Iwegie/ Ugbague,,4,13,10,4,4,0,0,3,6,0,1.8
+2022/2023,Male,Disabled,NABTEB,University,ward,Ibiwe/ Iwegie/ Ugbague,South South,Edo,Oredo,Ibiwe/ Iwegie/ Ugbague,,4,11,8,3,3,0,0,3,5,0,1.8
+2022/2023,Male,Disabled,NABTEB,Polytechnic,ward,Ibiwe/ Iwegie/ Ugbague,South South,Edo,Oredo,Ibiwe/ Iwegie/ Ugbague,,2,5,4,2,1,0,0,1,2,1,1.8
+2022/2023,Male,Disabled,NABTEB,College of Education,ward,Ibiwe/ Iwegie/ Ugbague,South South,Edo,Oredo,Ibiwe/ Iwegie/ Ugbague,,1,4,3,1,1,0,0,1,2,0,1.8
+2022/2023,Male,ALL,WAEC,University,ward,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,South South,Edo,Oredo,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,,160,480,347,146,134,7,0,133,201,12,1.8
+2022/2023,Male,ALL,WAEC,Polytechnic,ward,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,South South,Edo,Oredo,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,,73,218,158,66,61,3,0,60,92,5,1.8
+2022/2023,Male,ALL,WAEC,College of Education,ward,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,South South,Edo,Oredo,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,,58,174,126,53,49,3,0,48,73,4,1.8
+2022/2023,Male,ALL,NECO,University,ward,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,South South,Edo,Oredo,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,,75,224,162,68,63,3,0,62,94,5,1.8
+2022/2023,Male,ALL,NECO,Polytechnic,ward,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,South South,Edo,Oredo,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,,34,102,74,31,28,2,0,28,43,3,1.8
+2022/2023,Male,ALL,NECO,College of Education,ward,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,South South,Edo,Oredo,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,,27,82,59,25,23,1,0,23,34,2,1.8
+2022/2023,Male,ALL,NABTEB,University,ward,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,South South,Edo,Oredo,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,,23,70,50,21,19,1,0,20,29,2,1.8
+2022/2023,Male,ALL,NABTEB,Polytechnic,ward,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,South South,Edo,Oredo,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,,11,32,23,10,9,0,0,9,13,1,1.8
+2022/2023,Male,ALL,NABTEB,College of Education,ward,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,South South,Edo,Oredo,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,,8,25,18,8,7,0,0,7,10,1,1.8
+2022/2023,Male,Disabled,WAEC,University,ward,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,South South,Edo,Oredo,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,,10,31,23,9,9,0,0,8,14,0,1.8
+2022/2023,Male,Disabled,WAEC,Polytechnic,ward,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,South South,Edo,Oredo,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,,5,14,10,4,4,0,0,4,6,0,1.8
+2022/2023,Male,Disabled,WAEC,College of Education,ward,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,South South,Edo,Oredo,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,,4,11,8,3,3,0,0,3,5,0,1.8
+2022/2023,Male,Disabled,NECO,University,ward,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,South South,Edo,Oredo,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,,5,15,11,4,4,0,0,4,7,0,1.8
+2022/2023,Male,Disabled,NECO,Polytechnic,ward,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,South South,Edo,Oredo,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,,2,7,5,2,2,0,0,2,3,0,1.8
+2022/2023,Male,Disabled,NECO,College of Education,ward,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,South South,Edo,Oredo,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,,2,5,4,2,1,0,0,1,2,1,1.8
+2022/2023,Male,Disabled,NABTEB,University,ward,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,South South,Edo,Oredo,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,,2,5,3,1,1,0,0,2,2,0,1.8
+2022/2023,Male,Disabled,NABTEB,Polytechnic,ward,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,South South,Edo,Oredo,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,,1,2,1,1,1,0,0,1,0,0,1.8
+2022/2023,Male,Disabled,NABTEB,College of Education,ward,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,South South,Edo,Oredo,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,,1,2,1,0,0,0,0,1,1,0,1.8
+2022/2023,Male,ALL,WAEC,University,ward,Emai I,South South,Edo,Owan East,Emai I,,216,648,469,196,180,10,0,179,273,16,1.8
+2022/2023,Male,ALL,WAEC,Polytechnic,ward,Emai I,South South,Edo,Owan East,Emai I,,98,294,213,89,82,5,0,81,124,7,1.8
+2022/2023,Male,ALL,WAEC,College of Education,ward,Emai I,South South,Edo,Owan East,Emai I,,78,235,170,71,66,4,0,65,99,5,1.8
+2022/2023,Male,ALL,NECO,University,ward,Emai I,South South,Edo,Owan East,Emai I,,101,303,219,92,84,5,0,84,127,8,1.8
+2022/2023,Male,ALL,NECO,Polytechnic,ward,Emai I,South South,Edo,Owan East,Emai I,,46,138,100,42,38,2,0,38,58,4,1.8
+2022/2023,Male,ALL,NECO,College of Education,ward,Emai I,South South,Edo,Owan East,Emai I,,37,110,80,33,31,2,0,30,47,2,1.8
+2022/2023,Male,ALL,NABTEB,University,ward,Emai I,South South,Edo,Owan East,Emai I,,31,94,68,29,26,1,0,26,39,3,1.8
+2022/2023,Male,ALL,NABTEB,Polytechnic,ward,Emai I,South South,Edo,Owan East,Emai I,,14,43,31,13,12,1,0,12,18,1,1.8
+2022/2023,Male,ALL,NABTEB,College of Education,ward,Emai I,South South,Edo,Owan East,Emai I,,11,34,25,10,10,1,0,9,15,0,1.8
+2022/2023,Male,Disabled,WAEC,University,ward,Emai I,South South,Edo,Owan East,Emai I,,14,42,30,13,12,1,0,12,17,1,1.8
+2022/2023,Male,Disabled,WAEC,Polytechnic,ward,Emai I,South South,Edo,Owan East,Emai I,,6,19,14,6,5,0,0,5,8,1,1.8
+2022/2023,Male,Disabled,WAEC,College of Education,ward,Emai I,South South,Edo,Owan East,Emai I,,5,15,11,5,4,0,0,4,6,1,1.8
+2022/2023,Male,Disabled,NECO,University,ward,Emai I,South South,Edo,Owan East,Emai I,,7,20,14,6,5,0,0,6,8,1,1.8
+2022/2023,Male,Disabled,NECO,Polytechnic,ward,Emai I,South South,Edo,Owan East,Emai I,,3,9,6,3,2,0,0,3,3,1,1.8
+2022/2023,Male,Disabled,NECO,College of Education,ward,Emai I,South South,Edo,Owan East,Emai I,,2,7,5,2,2,0,0,2,3,0,1.8
+2022/2023,Male,Disabled,NABTEB,University,ward,Emai I,South South,Edo,Owan East,Emai I,,2,6,4,2,2,0,0,2,2,0,1.8
+2022/2023,Male,Disabled,NABTEB,Polytechnic,ward,Emai I,South South,Edo,Owan East,Emai I,,1,3,2,1,1,0,0,1,1,0,1.8
+2022/2023,Male,Disabled,NABTEB,College of Education,ward,Emai I,South South,Edo,Owan East,Emai I,,1,2,2,1,1,0,0,0,1,0,1.8
+2022/2023,Male,ALL,WAEC,University,ward,Emai II,South South,Edo,Owan East,Emai II,,283,848,613,257,236,13,0,235,356,21,1.8
+2022/2023,Male,ALL,WAEC,Polytechnic,ward,Emai II,South South,Edo,Owan East,Emai II,,128,385,279,117,107,6,0,106,162,10,1.8
+2022/2023,Male,ALL,WAEC,College of Education,ward,Emai II,South South,Edo,Owan East,Emai II,,103,308,223,93,86,5,0,85,130,7,1.8
+2022/2023,Male,ALL,NECO,University,ward,Emai II,South South,Edo,Owan East,Emai II,,132,397,287,120,110,6,0,110,167,10,1.8
+2022/2023,Male,ALL,NECO,Polytechnic,ward,Emai II,South South,Edo,Owan East,Emai II,,60,180,130,55,50,3,0,50,75,5,1.8
+2022/2023,Male,ALL,NECO,College of Education,ward,Emai II,South South,Edo,Owan East,Emai II,,48,144,104,44,40,2,0,40,60,4,1.8
+2022/2023,Male,ALL,NABTEB,University,ward,Emai II,South South,Edo,Owan East,Emai II,,41,123,89,37,34,2,0,34,52,3,1.8
+2022/2023,Male,ALL,NABTEB,Polytechnic,ward,Emai II,South South,Edo,Owan East,Emai II,,19,56,40,17,16,1,0,16,23,1,1.8
+2022/2023,Male,ALL,NABTEB,College of Education,ward,Emai II,South South,Edo,Owan East,Emai II,,15,45,32,14,12,1,0,13,18,2,1.8
+2022/2023,Male,Disabled,WAEC,University,ward,Emai II,South South,Edo,Owan East,Emai II,,18,55,40,17,15,1,0,15,23,2,1.8
+2022/2023,Male,Disabled,WAEC,Polytechnic,ward,Emai II,South South,Edo,Owan East,Emai II,,8,25,18,8,7,0,0,7,10,1,1.8
+2022/2023,Male,Disabled,WAEC,College of Education,ward,Emai II,South South,Edo,Owan East,Emai II,,7,20,14,6,6,0,0,6,8,0,1.8
+2022/2023,Male,Disabled,NECO,University,ward,Emai II,South South,Edo,Owan East,Emai II,,9,26,19,8,7,0,0,7,11,1,1.8
+2022/2023,Male,Disabled,NECO,Polytechnic,ward,Emai II,South South,Edo,Owan East,Emai II,,4,12,8,4,3,0,0,4,4,1,1.8
+2022/2023,Male,Disabled,NECO,College of Education,ward,Emai II,South South,Edo,Owan East,Emai II,,3,9,7,3,3,0,0,2,4,0,1.8
+2022/2023,Male,Disabled,NABTEB,University,ward,Emai II,South South,Edo,Owan East,Emai II,,3,8,6,2,2,0,0,2,4,0,1.8
+2022/2023,Male,Disabled,NABTEB,Polytechnic,ward,Emai II,South South,Edo,Owan East,Emai II,,1,4,3,1,1,0,0,1,2,0,1.8
+2022/2023,Male,Disabled,NABTEB,College of Education,ward,Emai II,South South,Edo,Owan East,Emai II,,1,3,2,1,1,0,0,1,1,0,1.8
+2022/2023,Male,ALL,WAEC,University,ward,Igue/Ikao,South South,Edo,Owan East,Igue/Ikao,,346,1038,751,315,289,16,0,287,436,26,1.8
+2022/2023,Male,ALL,WAEC,Polytechnic,ward,Igue/Ikao,South South,Edo,Owan East,Igue/Ikao,,157,472,341,143,131,7,0,131,198,12,1.8
+2022/2023,Male,ALL,WAEC,College of Education,ward,Igue/Ikao,South South,Edo,Owan East,Igue/Ikao,,126,377,273,114,105,6,0,104,159,9,1.8
+2022/2023,Male,ALL,NECO,University,ward,Igue/Ikao,South South,Edo,Owan East,Igue/Ikao,,162,486,351,147,135,7,0,135,204,12,1.8
+2022/2023,Male,ALL,NECO,Polytechnic,ward,Igue/Ikao,South South,Edo,Owan East,Igue/Ikao,,74,221,160,67,61,3,0,61,93,6,1.8
+2022/2023,Male,ALL,NECO,College of Education,ward,Igue/Ikao,South South,Edo,Owan East,Igue/Ikao,,59,177,128,54,49,3,0,49,74,5,1.8
+2022/2023,Male,ALL,NABTEB,University,ward,Igue/Ikao,South South,Edo,Owan East,Igue/Ikao,,50,151,109,46,42,2,0,42,63,4,1.8
+2022/2023,Male,ALL,NABTEB,Polytechnic,ward,Igue/Ikao,South South,Edo,Owan East,Igue/Ikao,,23,68,50,21,19,1,0,18,29,2,1.8
+2022/2023,Male,ALL,NABTEB,College of Education,ward,Igue/Ikao,South South,Edo,Owan East,Igue/Ikao,,18,55,40,17,15,1,0,15,23,2,1.8
+2022/2023,Male,Disabled,WAEC,University,ward,Igue/Ikao,South South,Edo,Owan East,Igue/Ikao,,22,67,49,20,19,1,0,18,29,1,1.8
+2022/2023,Male,Disabled,WAEC,Polytechnic,ward,Igue/Ikao,South South,Edo,Owan East,Igue/Ikao,,10,31,22,9,9,0,0,9,13,0,1.8
+2022/2023,Male,Disabled,WAEC,College of Education,ward,Igue/Ikao,South South,Edo,Owan East,Igue/Ikao,,8,25,18,7,7,0,0,7,11,0,1.8
+2022/2023,Male,Disabled,NECO,University,ward,Igue/Ikao,South South,Edo,Owan East,Igue/Ikao,,11,32,23,10,9,0,0,9,13,1,1.8
+2022/2023,Male,Disabled,NECO,Polytechnic,ward,Igue/Ikao,South South,Edo,Owan East,Igue/Ikao,,5,14,10,4,4,0,0,4,6,0,1.8
+2022/2023,Male,Disabled,NECO,College of Education,ward,Igue/Ikao,South South,Edo,Owan East,Igue/Ikao,,4,11,8,3,3,0,0,3,5,0,1.8
+2022/2023,Male,Disabled,NABTEB,University,ward,Igue/Ikao,South South,Edo,Owan East,Igue/Ikao,,3,10,7,3,3,0,0,3,4,0,1.8
+2022/2023,Male,Disabled,NABTEB,Polytechnic,ward,Igue/Ikao,South South,Edo,Owan East,Igue/Ikao,,1,4,3,1,1,0,0,1,2,0,1.8
+2022/2023,Male,Disabled,NABTEB,College of Education,ward,Igue/Ikao,South South,Edo,Owan East,Igue/Ikao,,1,4,3,1,1,0,0,1,2,0,1.8
+2022/2023,Male,ALL,WAEC,University,ward,Ewu I,South South,Edo,Esan Central,Ewu I,,369,1108,802,336,309,17,0,306,466,27,1.8
+2022/2023,Male,ALL,WAEC,Polytechnic,ward,Ewu I,South South,Edo,Esan Central,Ewu I,,168,503,364,153,140,8,0,139,211,13,1.8
+2022/2023,Male,ALL,WAEC,College of Education,ward,Ewu I,South South,Edo,Esan Central,Ewu I,,134,403,292,122,112,6,0,111,170,10,1.8
+2022/2023,Male,ALL,NECO,University,ward,Ewu I,South South,Edo,Esan Central,Ewu I,,173,518,375,157,144,8,0,143,218,13,1.8
+2022/2023,Male,ALL,NECO,Polytechnic,ward,Ewu I,South South,Edo,Esan Central,Ewu I,,79,235,170,71,66,4,0,65,99,5,1.8
+2022/2023,Male,ALL,NECO,College of Education,ward,Ewu I,South South,Edo,Esan Central,Ewu I,,63,188,136,57,52,3,0,52,79,5,1.8
+2022/2023,Male,ALL,NABTEB,University,ward,Ewu I,South South,Edo,Esan Central,Ewu I,,54,161,116,49,45,2,0,45,67,4,1.8
+2022/2023,Male,ALL,NABTEB,Polytechnic,ward,Ewu I,South South,Edo,Esan Central,Ewu I,,24,73,53,22,20,1,0,20,31,2,1.8
+2022/2023,Male,ALL,NABTEB,College of Education,ward,Ewu I,South South,Edo,Esan Central,Ewu I,,19,58,42,18,16,1,0,16,24,2,1.8
+2022/2023,Male,Disabled,WAEC,University,ward,Ewu I,South South,Edo,Esan Central,Ewu I,,24,72,52,22,20,1,0,20,30,2,1.8
+2022/2023,Male,Disabled,WAEC,Polytechnic,ward,Ewu I,South South,Edo,Esan Central,Ewu I,,11,33,24,10,9,0,0,9,14,1,1.8
+2022/2023,Male,Disabled,WAEC,College of Education,ward,Ewu I,South South,Edo,Esan Central,Ewu I,,9,26,19,8,7,0,0,7,11,1,1.8
+2022/2023,Male,Disabled,NECO,University,ward,Ewu I,South South,Edo,Esan Central,Ewu I,,11,34,24,10,9,0,0,10,14,1,1.8
+2022/2023,Male,Disabled,NECO,Polytechnic,ward,Ewu I,South South,Edo,Esan Central,Ewu I,,5,15,11,5,4,0,0,4,6,1,1.8
+2022/2023,Male,Disabled,NECO,College of Education,ward,Ewu I,South South,Edo,Esan Central,Ewu I,,4,12,9,4,3,0,0,3,5,1,1.8
+2022/2023,Male,Disabled,NABTEB,University,ward,Ewu I,South South,Edo,Esan Central,Ewu I,,3,10,8,3,3,0,0,2,5,0,1.8
+2022/2023,Male,Disabled,NABTEB,Polytechnic,ward,Ewu I,South South,Edo,Esan Central,Ewu I,,2,5,3,1,1,0,0,2,2,0,1.8
+2022/2023,Male,Disabled,NABTEB,College of Education,ward,Ewu I,South South,Edo,Esan Central,Ewu I,,1,4,3,1,1,0,0,1,2,0,1.8
+2022/2023,Male,ALL,WAEC,University,ward,Ewu II,South South,Edo,Esan Central,Ewu II,,209,628,455,191,175,10,0,173,264,16,1.8
+2022/2023,Male,ALL,WAEC,Polytechnic,ward,Ewu II,South South,Edo,Esan Central,Ewu II,,95,286,207,87,80,4,0,79,120,7,1.8
+2022/2023,Male,ALL,WAEC,College of Education,ward,Ewu II,South South,Edo,Esan Central,Ewu II,,76,228,165,69,64,4,0,63,96,5,1.8
+2022/2023,Male,ALL,NECO,University,ward,Ewu II,South South,Edo,Esan Central,Ewu II,,98,294,213,89,82,5,0,81,124,7,1.8
+2022/2023,Male,ALL,NECO,Polytechnic,ward,Ewu II,South South,Edo,Esan Central,Ewu II,,45,134,97,41,37,2,0,37,56,4,1.8
+2022/2023,Male,ALL,NECO,College of Education,ward,Ewu II,South South,Edo,Esan Central,Ewu II,,36,107,77,32,30,2,0,30,45,2,1.8
+2022/2023,Male,ALL,NABTEB,University,ward,Ewu II,South South,Edo,Esan Central,Ewu II,,30,91,66,28,25,1,0,25,38,3,1.8
+2022/2023,Male,ALL,NABTEB,Polytechnic,ward,Ewu II,South South,Edo,Esan Central,Ewu II,,14,41,30,13,12,1,0,11,17,1,1.8
+2022/2023,Male,ALL,NABTEB,College of Education,ward,Ewu II,South South,Edo,Esan Central,Ewu II,,11,33,24,10,9,0,0,9,14,1,1.8
+2022/2023,Male,Disabled,WAEC,University,ward,Ewu II,South South,Edo,Esan Central,Ewu II,,14,41,30,12,11,1,0,11,18,1,1.8
+2022/2023,Male,Disabled,WAEC,Polytechnic,ward,Ewu II,South South,Edo,Esan Central,Ewu II,,6,19,13,6,5,0,0,6,7,1,1.8
+2022/2023,Male,Disabled,WAEC,College of Education,ward,Ewu II,South South,Edo,Esan Central,Ewu II,,5,15,11,5,4,0,0,4,6,1,1.8
+2022/2023,Male,Disabled,NECO,University,ward,Ewu II,South South,Edo,Esan Central,Ewu II,,6,19,14,6,5,0,0,5,8,1,1.8
+2022/2023,Male,Disabled,NECO,Polytechnic,ward,Ewu II,South South,Edo,Esan Central,Ewu II,,3,9,6,3,2,0,0,3,3,1,1.8
+2022/2023,Male,Disabled,NECO,College of Education,ward,Ewu II,South South,Edo,Esan Central,Ewu II,,2,7,5,2,2,0,0,2,3,0,1.8
+2022/2023,Male,Disabled,NABTEB,University,ward,Ewu II,South South,Edo,Esan Central,Ewu II,,2,6,4,2,2,0,0,2,2,0,1.8
+2022/2023,Male,Disabled,NABTEB,Polytechnic,ward,Ewu II,South South,Edo,Esan Central,Ewu II,,1,3,2,1,1,0,0,1,1,0,1.8
+2022/2023,Male,Disabled,NABTEB,College of Education,ward,Ewu II,South South,Edo,Esan Central,Ewu II,,1,2,2,1,1,0,0,0,1,0,1.8
+2022/2023,Male,ALL,WAEC,University,ward,Ikekato,South South,Edo,Esan Central,Ikekato,,452,1357,982,411,378,21,0,375,571,33,1.8
+2022/2023,Male,ALL,WAEC,Polytechnic,ward,Ikekato,South South,Edo,Esan Central,Ikekato,,206,617,446,187,172,9,0,171,259,15,1.8
+2022/2023,Male,ALL,WAEC,College of Education,ward,Ikekato,South South,Edo,Esan Central,Ikekato,,164,493,357,150,137,8,0,136,207,13,1.8
+2022/2023,Male,ALL,NECO,University,ward,Ikekato,South South,Edo,Esan Central,Ikekato,,211,635,459,192,177,10,0,176,267,15,1.8
+2022/2023,Male,ALL,NECO,Polytechnic,ward,Ikekato,South South,Edo,Esan Central,Ikekato,,96,288,209,87,80,4,0,79,122,7,1.8
+2022/2023,Male,ALL,NECO,College of Education,ward,Ikekato,South South,Edo,Esan Central,Ikekato,,77,231,167,70,64,4,0,64,97,6,1.8
+2022/2023,Male,ALL,NABTEB,University,ward,Ikekato,South South,Edo,Esan Central,Ikekato,,66,197,143,60,55,3,0,54,83,5,1.8
+2022/2023,Male,ALL,NABTEB,Polytechnic,ward,Ikekato,South South,Edo,Esan Central,Ikekato,,30,90,65,27,25,1,0,25,38,2,1.8
+2022/2023,Male,ALL,NABTEB,College of Education,ward,Ikekato,South South,Edo,Esan Central,Ikekato,,24,72,52,22,20,1,0,20,30,2,1.8
+2022/2023,Male,Disabled,WAEC,University,ward,Ikekato,South South,Edo,Esan Central,Ikekato,,29,88,64,27,25,1,0,24,37,2,1.8
+2022/2023,Male,Disabled,WAEC,Polytechnic,ward,Ikekato,South South,Edo,Esan Central,Ikekato,,13,40,29,12,11,1,0,11,17,1,1.8
+2022/2023,Male,Disabled,WAEC,College of Education,ward,Ikekato,South South,Edo,Esan Central,Ikekato,,11,32,23,10,9,0,0,9,13,1,1.8
+2022/2023,Male,Disabled,NECO,University,ward,Ikekato,South South,Edo,Esan Central,Ikekato,,14,41,30,13,11,1,0,11,17,2,1.8
+2022/2023,Male,Disabled,NECO,Polytechnic,ward,Ikekato,South South,Edo,Esan Central,Ikekato,,6,19,14,6,5,0,0,5,8,1,1.8
+2022/2023,Male,Disabled,NECO,College of Education,ward,Ikekato,South South,Edo,Esan Central,Ikekato,,5,15,11,5,4,0,0,4,6,1,1.8
+2022/2023,Male,Disabled,NABTEB,University,ward,Ikekato,South South,Edo,Esan Central,Ikekato,,4,13,9,4,4,0,0,4,5,0,1.8
+2022/2023,Male,Disabled,NABTEB,Polytechnic,ward,Ikekato,South South,Edo,Esan Central,Ikekato,,2,6,4,2,2,0,0,2,2,0,1.8
+2022/2023,Male,Disabled,NABTEB,College of Education,ward,Ikekato,South South,Edo,Esan Central,Ikekato,,2,5,3,1,1,0,0,2,2,0,1.8
+2022/2023,Male,ALL,WAEC,University,ward,Anwain,South South,Edo,Etsako West,Anwain,,247,740,535,224,206,11,0,205,311,18,1.8
+2022/2023,Male,ALL,WAEC,Polytechnic,ward,Anwain,South South,Edo,Etsako West,Anwain,,112,336,243,102,94,5,0,93,141,8,1.8
+2022/2023,Male,ALL,WAEC,College of Education,ward,Anwain,South South,Edo,Etsako West,Anwain,,90,269,195,81,75,4,0,74,114,6,1.8
+2022/2023,Male,ALL,NECO,University,ward,Anwain,South South,Edo,Etsako West,Anwain,,115,346,250,105,96,5,0,96,145,9,1.8
+2022/2023,Male,ALL,NECO,Polytechnic,ward,Anwain,South South,Edo,Etsako West,Anwain,,52,157,114,48,44,2,0,43,66,4,1.8
+2022/2023,Male,ALL,NECO,College of Education,ward,Anwain,South South,Edo,Etsako West,Anwain,,42,126,91,38,35,2,0,35,53,3,1.8
+2022/2023,Male,ALL,NABTEB,University,ward,Anwain,South South,Edo,Etsako West,Anwain,,36,107,78,33,30,2,0,29,45,3,1.8
+2022/2023,Male,ALL,NABTEB,Polytechnic,ward,Anwain,South South,Edo,Etsako West,Anwain,,16,49,35,15,14,1,0,14,20,1,1.8
+2022/2023,Male,ALL,NABTEB,College of Education,ward,Anwain,South South,Edo,Etsako West,Anwain,,13,39,28,12,11,1,0,11,16,1,1.8
+2022/2023,Male,Disabled,WAEC,University,ward,Anwain,South South,Edo,Etsako West,Anwain,,16,48,35,15,13,1,0,13,20,2,1.8
+2022/2023,Male,Disabled,WAEC,Polytechnic,ward,Anwain,South South,Edo,Etsako West,Anwain,,7,22,16,7,6,0,0,6,9,1,1.8
+2022/2023,Male,Disabled,WAEC,College of Education,ward,Anwain,South South,Edo,Etsako West,Anwain,,6,17,13,5,5,0,0,4,8,0,1.8
+2022/2023,Male,Disabled,NECO,University,ward,Anwain,South South,Edo,Etsako West,Anwain,,7,22,16,7,6,0,0,6,9,1,1.8
+2022/2023,Male,Disabled,NECO,Polytechnic,ward,Anwain,South South,Edo,Etsako West,Anwain,,3,10,7,3,3,0,0,3,4,0,1.8
+2022/2023,Male,Disabled,NECO,College of Education,ward,Anwain,South South,Edo,Etsako West,Anwain,,3,8,6,2,2,0,0,2,4,0,1.8
+2022/2023,Male,Disabled,NABTEB,University,ward,Anwain,South South,Edo,Etsako West,Anwain,,2,7,5,2,2,0,0,2,3,0,1.8
+2022/2023,Male,Disabled,NABTEB,Polytechnic,ward,Anwain,South South,Edo,Etsako West,Anwain,,1,3,2,1,1,0,0,1,1,0,1.8
+2022/2023,Male,Disabled,NABTEB,College of Education,ward,Anwain,South South,Edo,Etsako West,Anwain,,1,3,2,1,1,0,0,1,1,0,1.8
+2022/2023,Male,ALL,WAEC,University,ward,Auchi,South South,Edo,Etsako West,Auchi,,289,868,628,263,242,13,0,240,365,21,1.8
+2022/2023,Male,ALL,WAEC,Polytechnic,ward,Auchi,South South,Edo,Etsako West,Auchi,,131,394,285,120,110,6,0,109,165,10,1.8
+2022/2023,Male,ALL,WAEC,College of Education,ward,Auchi,South South,Edo,Etsako West,Auchi,,105,315,228,96,88,5,0,87,132,8,1.8
+2022/2023,Male,ALL,NECO,University,ward,Auchi,South South,Edo,Etsako West,Auchi,,135,406,294,123,113,6,0,112,171,10,1.8
+2022/2023,Male,ALL,NECO,Polytechnic,ward,Auchi,South South,Edo,Etsako West,Auchi,,61,184,133,56,51,3,0,51,77,5,1.8
+2022/2023,Male,ALL,NECO,College of Education,ward,Auchi,South South,Edo,Etsako West,Auchi,,49,148,107,45,41,2,0,41,62,4,1.8
+2022/2023,Male,ALL,NABTEB,University,ward,Auchi,South South,Edo,Etsako West,Auchi,,42,126,91,38,35,2,0,35,53,3,1.8
+2022/2023,Male,ALL,NABTEB,Polytechnic,ward,Auchi,South South,Edo,Etsako West,Auchi,,19,57,41,17,16,1,0,16,24,1,1.8
+2022/2023,Male,ALL,NABTEB,College of Education,ward,Auchi,South South,Edo,Etsako West,Auchi,,15,46,33,14,13,1,0,13,19,1,1.8
+2022/2023,Male,Disabled,WAEC,University,ward,Auchi,South South,Edo,Etsako West,Auchi,,19,56,41,17,16,1,0,15,24,1,1.8
+2022/2023,Male,Disabled,WAEC,Polytechnic,ward,Auchi,South South,Edo,Etsako West,Auchi,,9,26,19,8,7,0,0,7,11,1,1.8
+2022/2023,Male,Disabled,WAEC,College of Education,ward,Auchi,South South,Edo,Etsako West,Auchi,,7,21,15,6,6,0,0,6,9,0,1.8
+2022/2023,Male,Disabled,NECO,University,ward,Auchi,South South,Edo,Etsako West,Auchi,,9,26,19,8,7,0,0,7,11,1,1.8
+2022/2023,Male,Disabled,NECO,Polytechnic,ward,Auchi,South South,Edo,Etsako West,Auchi,,4,12,9,4,3,0,0,3,5,1,1.8
+2022/2023,Male,Disabled,NECO,College of Education,ward,Auchi,South South,Edo,Etsako West,Auchi,,3,10,7,3,3,0,0,3,4,0,1.8
+2022/2023,Male,Disabled,NABTEB,University,ward,Auchi,South South,Edo,Etsako West,Auchi,,3,8,6,2,2,0,0,2,4,0,1.8
+2022/2023,Male,Disabled,NABTEB,Polytechnic,ward,Auchi,South South,Edo,Etsako West,Auchi,,1,4,3,1,1,0,0,1,2,0,1.8
+2022/2023,Male,Disabled,NABTEB,College of Education,ward,Auchi,South South,Edo,Etsako West,Auchi,,1,3,2,1,1,0,0,1,1,0,1.8
+2022/2023,Male,ALL,WAEC,University,ward,Auchi I,South South,Edo,Etsako West,Auchi I,,328,983,712,298,274,15,0,271,414,24,1.8
+2022/2023,Male,ALL,WAEC,Polytechnic,ward,Auchi I,South South,Edo,Etsako West,Auchi I,,149,447,323,135,124,7,0,124,188,11,1.8
+2022/2023,Male,ALL,WAEC,College of Education,ward,Auchi I,South South,Edo,Etsako West,Auchi I,,119,358,259,108,100,6,0,99,151,8,1.8
+2022/2023,Male,ALL,NECO,University,ward,Auchi I,South South,Edo,Etsako West,Auchi I,,153,460,333,139,128,7,0,127,194,11,1.8
+2022/2023,Male,ALL,NECO,Polytechnic,ward,Auchi I,South South,Edo,Etsako West,Auchi I,,70,209,151,63,58,3,0,58,88,5,1.8
+2022/2023,Male,ALL,NECO,College of Education,ward,Auchi I,South South,Edo,Etsako West,Auchi I,,56,167,121,51,47,3,0,46,70,4,1.8
+2022/2023,Male,ALL,NABTEB,University,ward,Auchi I,South South,Edo,Etsako West,Auchi I,,48,143,103,43,40,2,0,40,60,3,1.8
+2022/2023,Male,ALL,NABTEB,Polytechnic,ward,Auchi I,South South,Edo,Etsako West,Auchi I,,22,65,47,20,18,1,0,18,27,2,1.8
+2022/2023,Male,ALL,NABTEB,College of Education,ward,Auchi I,South South,Edo,Etsako West,Auchi I,,17,52,38,16,14,1,0,14,22,2,1.8
+2022/2023,Male,Disabled,WAEC,University,ward,Auchi I,South South,Edo,Etsako West,Auchi I,,21,64,46,19,18,1,0,18,27,1,1.8
+2022/2023,Male,Disabled,WAEC,Polytechnic,ward,Auchi I,South South,Edo,Etsako West,Auchi I,,10,29,21,9,8,0,0,8,12,1,1.8
+2022/2023,Male,Disabled,WAEC,College of Education,ward,Auchi I,South South,Edo,Etsako West,Auchi I,,8,23,17,7,6,0,0,6,10,1,1.8
+2022/2023,Male,Disabled,NECO,University,ward,Auchi I,South South,Edo,Etsako West,Auchi I,,10,30,22,9,8,0,0,8,13,1,1.8
+2022/2023,Male,Disabled,NECO,Polytechnic,ward,Auchi I,South South,Edo,Etsako West,Auchi I,,5,14,10,4,4,0,0,4,6,0,1.8
+2022/2023,Male,Disabled,NECO,College of Education,ward,Auchi I,South South,Edo,Etsako West,Auchi I,,4,11,8,3,3,0,0,3,5,0,1.8
+2022/2023,Male,Disabled,NABTEB,University,ward,Auchi I,South South,Edo,Etsako West,Auchi I,,3,9,7,3,3,0,0,2,4,0,1.8
+2022/2023,Male,Disabled,NABTEB,Polytechnic,ward,Auchi I,South South,Edo,Etsako West,Auchi I,,1,4,3,1,1,0,0,1,2,0,1.8
+2022/2023,Male,Disabled,NABTEB,College of Education,ward,Auchi I,South South,Edo,Etsako West,Auchi I,,1,3,2,1,1,0,0,1,1,0,1.8
+2023/2024,Female,ALL,WAEC,University,ward,Gra/Etete,South South,Edo,Oredo,Gra/Etete,,146,431,314,134,124,7,0,117,180,10,1.8
+2023/2024,Female,ALL,WAEC,Polytechnic,ward,Gra/Etete,South South,Edo,Oredo,Gra/Etete,,66,196,143,61,56,3,0,53,82,5,1.8
+2023/2024,Female,ALL,WAEC,College of Education,ward,Gra/Etete,South South,Edo,Oredo,Gra/Etete,,53,157,114,49,45,2,0,43,65,4,1.8
+2023/2024,Female,ALL,NECO,University,ward,Gra/Etete,South South,Edo,Oredo,Gra/Etete,,68,202,147,63,58,3,0,55,84,5,1.8
+2023/2024,Female,ALL,NECO,Polytechnic,ward,Gra/Etete,South South,Edo,Oredo,Gra/Etete,,31,92,67,29,26,1,0,25,38,3,1.8
+2023/2024,Female,ALL,NECO,College of Education,ward,Gra/Etete,South South,Edo,Oredo,Gra/Etete,,25,73,53,23,21,1,0,20,30,2,1.8
+2023/2024,Female,ALL,NABTEB,University,ward,Gra/Etete,South South,Edo,Oredo,Gra/Etete,,21,63,46,20,18,1,0,17,26,2,1.8
+2023/2024,Female,ALL,NABTEB,Polytechnic,ward,Gra/Etete,South South,Edo,Oredo,Gra/Etete,,10,28,21,9,8,0,0,7,12,1,1.8
+2023/2024,Female,ALL,NABTEB,College of Education,ward,Gra/Etete,South South,Edo,Oredo,Gra/Etete,,8,23,17,7,7,0,0,6,10,0,1.8
+2023/2024,Female,Disabled,WAEC,University,ward,Gra/Etete,South South,Edo,Oredo,Gra/Etete,,10,28,20,9,8,0,0,8,11,1,1.8
+2023/2024,Female,Disabled,WAEC,Polytechnic,ward,Gra/Etete,South South,Edo,Oredo,Gra/Etete,,4,13,9,4,4,0,0,4,5,0,1.8
+2023/2024,Female,Disabled,WAEC,College of Education,ward,Gra/Etete,South South,Edo,Oredo,Gra/Etete,,3,10,7,3,3,0,0,3,4,0,1.8
+2023/2024,Female,Disabled,NECO,University,ward,Gra/Etete,South South,Edo,Oredo,Gra/Etete,,4,13,10,4,4,0,0,3,6,0,1.8
+2023/2024,Female,Disabled,NECO,Polytechnic,ward,Gra/Etete,South South,Edo,Oredo,Gra/Etete,,2,6,4,2,2,0,0,2,2,0,1.8
+2023/2024,Female,Disabled,NECO,College of Education,ward,Gra/Etete,South South,Edo,Oredo,Gra/Etete,,2,5,3,1,1,0,0,2,2,0,1.8
+2023/2024,Female,Disabled,NABTEB,University,ward,Gra/Etete,South South,Edo,Oredo,Gra/Etete,,1,4,3,1,1,0,0,1,2,0,1.8
+2023/2024,Female,Disabled,NABTEB,Polytechnic,ward,Gra/Etete,South South,Edo,Oredo,Gra/Etete,,1,2,1,1,1,0,0,1,0,0,1.8
+2023/2024,Female,Disabled,NABTEB,College of Education,ward,Gra/Etete,South South,Edo,Oredo,Gra/Etete,,1,1,1,0,0,0,0,0,1,0,1.8
+2023/2024,Female,ALL,WAEC,University,ward,Ibiwe/ Iwegie/ Ugbague,South South,Edo,Oredo,Ibiwe/ Iwegie/ Ugbague,,215,635,462,198,182,10,0,173,264,16,1.8
+2023/2024,Female,ALL,WAEC,Polytechnic,ward,Ibiwe/ Iwegie/ Ugbague,South South,Edo,Oredo,Ibiwe/ Iwegie/ Ugbague,,98,289,210,90,83,5,0,79,120,7,1.8
+2023/2024,Female,ALL,WAEC,College of Education,ward,Ibiwe/ Iwegie/ Ugbague,South South,Edo,Oredo,Ibiwe/ Iwegie/ Ugbague,,78,231,168,72,66,4,0,63,96,6,1.8
+2023/2024,Female,ALL,NECO,University,ward,Ibiwe/ Iwegie/ Ugbague,South South,Edo,Oredo,Ibiwe/ Iwegie/ Ugbague,,101,297,216,93,85,5,0,81,123,8,1.8
+2023/2024,Female,ALL,NECO,Polytechnic,ward,Ibiwe/ Iwegie/ Ugbague,South South,Edo,Oredo,Ibiwe/ Iwegie/ Ugbague,,46,135,98,42,39,2,0,37,56,3,1.8
+2023/2024,Female,ALL,NECO,College of Education,ward,Ibiwe/ Iwegie/ Ugbague,South South,Edo,Oredo,Ibiwe/ Iwegie/ Ugbague,,37,108,79,34,31,2,0,29,45,3,1.8
+2023/2024,Female,ALL,NABTEB,University,ward,Ibiwe/ Iwegie/ Ugbague,South South,Edo,Oredo,Ibiwe/ Iwegie/ Ugbague,,31,92,67,29,26,1,0,25,38,3,1.8
+2023/2024,Female,ALL,NABTEB,Polytechnic,ward,Ibiwe/ Iwegie/ Ugbague,South South,Edo,Oredo,Ibiwe/ Iwegie/ Ugbague,,14,42,31,13,12,1,0,11,18,1,1.8
+2023/2024,Female,ALL,NABTEB,College of Education,ward,Ibiwe/ Iwegie/ Ugbague,South South,Edo,Oredo,Ibiwe/ Iwegie/ Ugbague,,11,34,24,10,10,1,0,10,14,0,1.8
+2023/2024,Female,Disabled,WAEC,University,ward,Ibiwe/ Iwegie/ Ugbague,South South,Edo,Oredo,Ibiwe/ Iwegie/ Ugbague,,14,41,30,13,12,1,0,11,17,1,1.8
+2023/2024,Female,Disabled,WAEC,Polytechnic,ward,Ibiwe/ Iwegie/ Ugbague,South South,Edo,Oredo,Ibiwe/ Iwegie/ Ugbague,,6,19,14,6,5,0,0,5,8,1,1.8
+2023/2024,Female,Disabled,WAEC,College of Education,ward,Ibiwe/ Iwegie/ Ugbague,South South,Edo,Oredo,Ibiwe/ Iwegie/ Ugbague,,5,15,11,5,4,0,0,4,6,1,1.8
+2023/2024,Female,Disabled,NECO,University,ward,Ibiwe/ Iwegie/ Ugbague,South South,Edo,Oredo,Ibiwe/ Iwegie/ Ugbague,,7,19,14,6,6,0,0,5,8,0,1.8
+2023/2024,Female,Disabled,NECO,Polytechnic,ward,Ibiwe/ Iwegie/ Ugbague,South South,Edo,Oredo,Ibiwe/ Iwegie/ Ugbague,,3,9,6,3,3,0,0,3,3,0,1.8
+2023/2024,Female,Disabled,NECO,College of Education,ward,Ibiwe/ Iwegie/ Ugbague,South South,Edo,Oredo,Ibiwe/ Iwegie/ Ugbague,,2,7,5,2,2,0,0,2,3,0,1.8
+2023/2024,Female,Disabled,NABTEB,University,ward,Ibiwe/ Iwegie/ Ugbague,South South,Edo,Oredo,Ibiwe/ Iwegie/ Ugbague,,2,6,4,2,2,0,0,2,2,0,1.8
+2023/2024,Female,Disabled,NABTEB,Polytechnic,ward,Ibiwe/ Iwegie/ Ugbague,South South,Edo,Oredo,Ibiwe/ Iwegie/ Ugbague,,1,3,2,1,1,0,0,1,1,0,1.8
+2023/2024,Female,Disabled,NABTEB,College of Education,ward,Ibiwe/ Iwegie/ Ugbague,South South,Edo,Oredo,Ibiwe/ Iwegie/ Ugbague,,1,2,2,1,1,0,0,0,1,0,1.8
+2023/2024,Female,ALL,WAEC,University,ward,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,South South,Edo,Oredo,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,,87,255,186,80,73,4,0,69,106,7,1.8
+2023/2024,Female,ALL,WAEC,Polytechnic,ward,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,South South,Edo,Oredo,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,,39,116,84,36,33,2,0,32,48,3,1.8
+2023/2024,Female,ALL,WAEC,College of Education,ward,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,South South,Edo,Oredo,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,,31,93,68,29,27,1,0,25,39,2,1.8
+2023/2024,Female,ALL,NECO,University,ward,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,South South,Edo,Oredo,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,,41,119,87,37,34,2,0,32,50,3,1.8
+2023/2024,Female,ALL,NECO,Polytechnic,ward,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,South South,Edo,Oredo,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,,18,54,40,17,16,1,0,14,23,1,1.8
+2023/2024,Female,ALL,NECO,College of Education,ward,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,South South,Edo,Oredo,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,,15,43,32,14,12,1,0,11,18,2,1.8
+2023/2024,Female,ALL,NABTEB,University,ward,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,South South,Edo,Oredo,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,,13,37,27,12,11,1,0,10,15,1,1.8
+2023/2024,Female,ALL,NABTEB,Polytechnic,ward,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,South South,Edo,Oredo,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,,6,17,12,5,5,0,0,5,7,0,1.8
+2023/2024,Female,ALL,NABTEB,College of Education,ward,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,South South,Edo,Oredo,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,,5,13,10,4,4,0,0,3,6,0,1.8
+2023/2024,Female,Disabled,WAEC,University,ward,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,South South,Edo,Oredo,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,,6,17,12,5,5,0,0,5,7,0,1.8
+2023/2024,Female,Disabled,WAEC,Polytechnic,ward,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,South South,Edo,Oredo,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,,3,8,5,2,2,0,0,3,3,0,1.8
+2023/2024,Female,Disabled,WAEC,College of Education,ward,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,South South,Edo,Oredo,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,,2,6,4,2,2,0,0,2,2,0,1.8
+2023/2024,Female,Disabled,NECO,University,ward,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,South South,Edo,Oredo,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,,3,8,6,2,2,0,0,2,4,0,1.8
+2023/2024,Female,Disabled,NECO,Polytechnic,ward,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,South South,Edo,Oredo,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,,1,4,3,1,1,0,0,1,2,0,1.8
+2023/2024,Female,Disabled,NECO,College of Education,ward,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,South South,Edo,Oredo,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,,1,3,2,1,1,0,0,1,1,0,1.8
+2023/2024,Female,Disabled,NABTEB,University,ward,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,South South,Edo,Oredo,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,,1,2,2,1,1,0,0,0,1,0,1.8
+2023/2024,Female,Disabled,NABTEB,Polytechnic,ward,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,South South,Edo,Oredo,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,,0,1,1,0,0,0,0,0,1,0,1.8
+2023/2024,Female,Disabled,NABTEB,College of Education,ward,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,South South,Edo,Oredo,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,,0,1,1,0,0,0,0,0,1,0,1.8
+2023/2024,Female,ALL,WAEC,University,ward,Emai I,South South,Edo,Owan East,Emai I,,117,345,251,107,99,5,0,94,144,8,1.8
+2023/2024,Female,ALL,WAEC,Polytechnic,ward,Emai I,South South,Edo,Owan East,Emai I,,53,157,114,49,45,2,0,43,65,4,1.8
+2023/2024,Female,ALL,WAEC,College of Education,ward,Emai I,South South,Edo,Owan East,Emai I,,43,125,91,39,36,2,0,34,52,3,1.8
+2023/2024,Female,ALL,NECO,University,ward,Emai I,South South,Edo,Owan East,Emai I,,55,161,117,50,46,3,0,44,67,4,1.8
+2023/2024,Female,ALL,NECO,Polytechnic,ward,Emai I,South South,Edo,Owan East,Emai I,,25,73,53,23,21,1,0,20,30,2,1.8
+2023/2024,Female,ALL,NECO,College of Education,ward,Emai I,South South,Edo,Owan East,Emai I,,20,59,43,18,17,1,0,16,25,1,1.8
+2023/2024,Female,ALL,NABTEB,University,ward,Emai I,South South,Edo,Owan East,Emai I,,17,50,36,16,14,1,0,14,20,2,1.8
+2023/2024,Female,ALL,NABTEB,Polytechnic,ward,Emai I,South South,Edo,Owan East,Emai I,,8,23,17,7,7,0,0,6,10,0,1.8
+2023/2024,Female,ALL,NABTEB,College of Education,ward,Emai I,South South,Edo,Owan East,Emai I,,6,18,13,6,5,0,0,5,7,1,1.8
+2023/2024,Female,Disabled,WAEC,University,ward,Emai I,South South,Edo,Owan East,Emai I,,8,22,16,7,6,0,0,6,9,1,1.8
+2023/2024,Female,Disabled,WAEC,Polytechnic,ward,Emai I,South South,Edo,Owan East,Emai I,,3,10,7,3,3,0,0,3,4,0,1.8
+2023/2024,Female,Disabled,WAEC,College of Education,ward,Emai I,South South,Edo,Owan East,Emai I,,3,8,6,3,2,0,0,2,3,1,1.8
+2023/2024,Female,Disabled,NECO,University,ward,Emai I,South South,Edo,Owan East,Emai I,,4,10,8,3,3,0,0,2,5,0,1.8
+2023/2024,Female,Disabled,NECO,Polytechnic,ward,Emai I,South South,Edo,Owan East,Emai I,,2,5,3,1,1,0,0,2,2,0,1.8
+2023/2024,Female,Disabled,NECO,College of Education,ward,Emai I,South South,Edo,Owan East,Emai I,,1,4,3,1,1,0,0,1,2,0,1.8
+2023/2024,Female,Disabled,NABTEB,University,ward,Emai I,South South,Edo,Owan East,Emai I,,1,3,2,1,1,0,0,1,1,0,1.8
+2023/2024,Female,Disabled,NABTEB,Polytechnic,ward,Emai I,South South,Edo,Owan East,Emai I,,1,1,1,0,0,0,0,0,1,0,1.8
+2023/2024,Female,Disabled,NABTEB,College of Education,ward,Emai I,South South,Edo,Owan East,Emai I,,0,1,1,0,0,0,0,0,1,0,1.8
+2023/2024,Female,ALL,WAEC,University,ward,Emai II,South South,Edo,Owan East,Emai II,,153,451,328,140,130,7,0,123,188,10,1.8
+2023/2024,Female,ALL,WAEC,Polytechnic,ward,Emai II,South South,Edo,Owan East,Emai II,,69,205,149,64,59,3,0,56,85,5,1.8
+2023/2024,Female,ALL,WAEC,College of Education,ward,Emai II,South South,Edo,Owan East,Emai II,,56,164,119,51,47,3,0,45,68,4,1.8
+2023/2024,Female,ALL,NECO,University,ward,Emai II,South South,Edo,Owan East,Emai II,,71,211,154,66,61,3,0,57,88,5,1.8
+2023/2024,Female,ALL,NECO,Polytechnic,ward,Emai II,South South,Edo,Owan East,Emai II,,32,96,70,30,28,2,0,26,40,2,1.8
+2023/2024,Female,ALL,NECO,College of Education,ward,Emai II,South South,Edo,Owan East,Emai II,,26,77,56,24,22,1,0,21,32,2,1.8
+2023/2024,Female,ALL,NABTEB,University,ward,Emai II,South South,Edo,Owan East,Emai II,,22,65,48,20,19,1,0,17,28,1,1.8
+2023/2024,Female,ALL,NABTEB,Polytechnic,ward,Emai II,South South,Edo,Owan East,Emai II,,10,30,22,9,9,0,0,8,13,0,1.8
+2023/2024,Female,ALL,NABTEB,College of Education,ward,Emai II,South South,Edo,Owan East,Emai II,,8,24,17,7,7,0,0,7,10,0,1.8
+2023/2024,Female,Disabled,WAEC,University,ward,Emai II,South South,Edo,Owan East,Emai II,,10,29,21,9,8,0,0,8,12,1,1.8
+2023/2024,Female,Disabled,WAEC,Polytechnic,ward,Emai II,South South,Edo,Owan East,Emai II,,5,13,10,4,4,0,0,3,6,0,1.8
+2023/2024,Female,Disabled,WAEC,College of Education,ward,Emai II,South South,Edo,Owan East,Emai II,,4,11,8,3,3,0,0,3,5,0,1.8
+2023/2024,Female,Disabled,NECO,University,ward,Emai II,South South,Edo,Owan East,Emai II,,5,14,10,4,4,0,0,4,6,0,1.8
+2023/2024,Female,Disabled,NECO,Polytechnic,ward,Emai II,South South,Edo,Owan East,Emai II,,2,6,5,2,2,0,0,1,3,0,1.8
+2023/2024,Female,Disabled,NECO,College of Education,ward,Emai II,South South,Edo,Owan East,Emai II,,2,5,4,2,1,0,0,1,2,1,1.8
+2023/2024,Female,Disabled,NABTEB,University,ward,Emai II,South South,Edo,Owan East,Emai II,,1,4,3,1,1,0,0,1,2,0,1.8
+2023/2024,Female,Disabled,NABTEB,Polytechnic,ward,Emai II,South South,Edo,Owan East,Emai II,,1,2,1,1,1,0,0,1,0,0,1.8
+2023/2024,Female,Disabled,NABTEB,College of Education,ward,Emai II,South South,Edo,Owan East,Emai II,,1,2,1,0,0,0,0,1,1,0,1.8
+2023/2024,Female,ALL,WAEC,University,ward,Igue/Ikao,South South,Edo,Owan East,Igue/Ikao,,187,552,402,172,159,9,0,150,230,13,1.8
+2023/2024,Female,ALL,WAEC,Polytechnic,ward,Igue/Ikao,South South,Edo,Owan East,Igue/Ikao,,85,251,183,78,72,4,0,68,105,6,1.8
+2023/2024,Female,ALL,WAEC,College of Education,ward,Igue/Ikao,South South,Edo,Owan East,Igue/Ikao,,68,201,146,63,58,3,0,55,83,5,1.8
+2023/2024,Female,ALL,NECO,University,ward,Igue/Ikao,South South,Edo,Owan East,Igue/Ikao,,88,258,188,81,74,4,0,70,107,7,1.8
+2023/2024,Female,ALL,NECO,Polytechnic,ward,Igue/Ikao,South South,Edo,Owan East,Igue/Ikao,,40,117,86,37,34,2,0,31,49,3,1.8
+2023/2024,Female,ALL,NECO,College of Education,ward,Igue/Ikao,South South,Edo,Owan East,Igue/Ikao,,32,94,68,29,27,1,0,26,39,2,1.8
+2023/2024,Female,ALL,NABTEB,University,ward,Igue/Ikao,South South,Edo,Owan East,Igue/Ikao,,27,80,58,25,23,1,0,22,33,2,1.8
+2023/2024,Female,ALL,NABTEB,Polytechnic,ward,Igue/Ikao,South South,Edo,Owan East,Igue/Ikao,,12,36,27,11,10,1,0,9,16,1,1.8
+2023/2024,Female,ALL,NABTEB,College of Education,ward,Igue/Ikao,South South,Edo,Owan East,Igue/Ikao,,10,29,21,9,8,0,0,8,12,1,1.8
+2023/2024,Female,Disabled,WAEC,University,ward,Igue/Ikao,South South,Edo,Owan East,Igue/Ikao,,12,36,26,11,10,1,0,10,15,1,1.8
+2023/2024,Female,Disabled,WAEC,Polytechnic,ward,Igue/Ikao,South South,Edo,Owan East,Igue/Ikao,,6,16,12,5,5,0,0,4,7,0,1.8
+2023/2024,Female,Disabled,WAEC,College of Education,ward,Igue/Ikao,South South,Edo,Owan East,Igue/Ikao,,4,13,10,4,4,0,0,3,6,0,1.8
+2023/2024,Female,Disabled,NECO,University,ward,Igue/Ikao,South South,Edo,Owan East,Igue/Ikao,,6,17,12,5,5,0,0,5,7,0,1.8
+2023/2024,Female,Disabled,NECO,Polytechnic,ward,Igue/Ikao,South South,Edo,Owan East,Igue/Ikao,,3,8,6,2,2,0,0,2,4,0,1.8
+2023/2024,Female,Disabled,NECO,College of Education,ward,Igue/Ikao,South South,Edo,Owan East,Igue/Ikao,,2,6,4,2,2,0,0,2,2,0,1.8
+2023/2024,Female,Disabled,NABTEB,University,ward,Igue/Ikao,South South,Edo,Owan East,Igue/Ikao,,2,5,4,2,1,0,0,1,2,1,1.8
+2023/2024,Female,Disabled,NABTEB,Polytechnic,ward,Igue/Ikao,South South,Edo,Owan East,Igue/Ikao,,1,2,2,1,1,0,0,0,1,0,1.8
+2023/2024,Female,Disabled,NABTEB,College of Education,ward,Igue/Ikao,South South,Edo,Owan East,Igue/Ikao,,1,2,1,1,1,0,0,1,0,0,1.8
+2023/2024,Female,ALL,WAEC,University,ward,Ewu I,South South,Edo,Esan Central,Ewu I,,199,590,429,184,169,9,0,161,245,15,1.8
+2023/2024,Female,ALL,WAEC,Polytechnic,ward,Ewu I,South South,Edo,Esan Central,Ewu I,,91,268,195,84,77,4,0,73,111,7,1.8
+2023/2024,Female,ALL,WAEC,College of Education,ward,Ewu I,South South,Edo,Esan Central,Ewu I,,73,214,156,67,62,3,0,58,89,5,1.8
+2023/2024,Female,ALL,NECO,University,ward,Ewu I,South South,Edo,Esan Central,Ewu I,,93,276,201,86,79,4,0,75,115,7,1.8
+2023/2024,Female,ALL,NECO,Polytechnic,ward,Ewu I,South South,Edo,Esan Central,Ewu I,,42,125,91,39,36,2,0,34,52,3,1.8
+2023/2024,Female,ALL,NECO,College of Education,ward,Ewu I,South South,Edo,Esan Central,Ewu I,,34,100,73,31,29,2,0,27,42,2,1.8
+2023/2024,Female,ALL,NABTEB,University,ward,Ewu I,South South,Edo,Esan Central,Ewu I,,29,86,62,27,25,1,0,24,35,2,1.8
+2023/2024,Female,ALL,NABTEB,Polytechnic,ward,Ewu I,South South,Edo,Esan Central,Ewu I,,13,39,28,12,11,1,0,11,16,1,1.8
+2023/2024,Female,ALL,NABTEB,College of Education,ward,Ewu I,South South,Edo,Esan Central,Ewu I,,11,31,23,10,9,0,0,8,13,1,1.8
+2023/2024,Female,Disabled,WAEC,University,ward,Ewu I,South South,Edo,Esan Central,Ewu I,,13,38,28,12,11,1,0,10,16,1,1.8
+2023/2024,Female,Disabled,WAEC,Polytechnic,ward,Ewu I,South South,Edo,Esan Central,Ewu I,,6,17,13,5,5,0,0,4,8,0,1.8
+2023/2024,Female,Disabled,WAEC,College of Education,ward,Ewu I,South South,Edo,Esan Central,Ewu I,,5,14,10,4,4,0,0,4,6,0,1.8
+2023/2024,Female,Disabled,NECO,University,ward,Ewu I,South South,Edo,Esan Central,Ewu I,,6,18,13,6,5,0,0,5,7,1,1.8
+2023/2024,Female,Disabled,NECO,Polytechnic,ward,Ewu I,South South,Edo,Esan Central,Ewu I,,3,8,6,3,2,0,0,2,3,1,1.8
+2023/2024,Female,Disabled,NECO,College of Education,ward,Ewu I,South South,Edo,Esan Central,Ewu I,,2,7,5,2,2,0,0,2,3,0,1.8
+2023/2024,Female,Disabled,NABTEB,University,ward,Ewu I,South South,Edo,Esan Central,Ewu I,,2,6,4,2,2,0,0,2,2,0,1.8
+2023/2024,Female,Disabled,NABTEB,Polytechnic,ward,Ewu I,South South,Edo,Esan Central,Ewu I,,1,3,2,1,1,0,0,1,1,0,1.8
+2023/2024,Female,Disabled,NABTEB,College of Education,ward,Ewu I,South South,Edo,Esan Central,Ewu I,,1,2,1,1,1,0,0,1,0,0,1.8
+2023/2024,Female,ALL,WAEC,University,ward,Ewu II,South South,Edo,Esan Central,Ewu II,,113,334,243,104,96,5,0,91,139,8,1.8
+2023/2024,Female,ALL,WAEC,Polytechnic,ward,Ewu II,South South,Edo,Esan Central,Ewu II,,51,152,111,47,44,2,0,41,64,3,1.8
+2023/2024,Female,ALL,WAEC,College of Education,ward,Ewu II,South South,Edo,Esan Central,Ewu II,,41,122,89,38,35,2,0,33,51,3,1.8
+2023/2024,Female,ALL,NECO,University,ward,Ewu II,South South,Edo,Esan Central,Ewu II,,53,156,114,49,45,2,0,42,65,4,1.8
+2023/2024,Female,ALL,NECO,Polytechnic,ward,Ewu II,South South,Edo,Esan Central,Ewu II,,24,71,52,22,20,1,0,19,30,2,1.8
+2023/2024,Female,ALL,NECO,College of Education,ward,Ewu II,South South,Edo,Esan Central,Ewu II,,19,57,41,18,16,1,0,16,23,2,1.8
+2023/2024,Female,ALL,NABTEB,University,ward,Ewu II,South South,Edo,Esan Central,Ewu II,,16,49,35,15,14,1,0,14,20,1,1.8
+2023/2024,Female,ALL,NABTEB,Polytechnic,ward,Ewu II,South South,Edo,Esan Central,Ewu II,,7,22,16,7,6,0,0,6,9,1,1.8
+2023/2024,Female,ALL,NABTEB,College of Education,ward,Ewu II,South South,Edo,Esan Central,Ewu II,,6,18,13,6,5,0,0,5,7,1,1.8
+2023/2024,Female,Disabled,WAEC,University,ward,Ewu II,South South,Edo,Esan Central,Ewu II,,7,22,16,7,6,0,0,6,9,1,1.8
+2023/2024,Female,Disabled,WAEC,Polytechnic,ward,Ewu II,South South,Edo,Esan Central,Ewu II,,3,10,7,3,3,0,0,3,4,0,1.8
+2023/2024,Female,Disabled,WAEC,College of Education,ward,Ewu II,South South,Edo,Esan Central,Ewu II,,3,8,6,2,2,0,0,2,4,0,1.8
+2023/2024,Female,Disabled,NECO,University,ward,Ewu II,South South,Edo,Esan Central,Ewu II,,3,10,7,3,3,0,0,3,4,0,1.8
+2023/2024,Female,Disabled,NECO,Polytechnic,ward,Ewu II,South South,Edo,Esan Central,Ewu II,,2,5,3,1,1,0,0,2,2,0,1.8
+2023/2024,Female,Disabled,NECO,College of Education,ward,Ewu II,South South,Edo,Esan Central,Ewu II,,1,4,3,1,1,0,0,1,2,0,1.8
+2023/2024,Female,Disabled,NABTEB,University,ward,Ewu II,South South,Edo,Esan Central,Ewu II,,1,3,2,1,1,0,0,1,1,0,1.8
+2023/2024,Female,Disabled,NABTEB,Polytechnic,ward,Ewu II,South South,Edo,Esan Central,Ewu II,,0,1,1,0,0,0,0,0,1,0,1.8
+2023/2024,Female,Disabled,NABTEB,College of Education,ward,Ewu II,South South,Edo,Esan Central,Ewu II,,0,1,1,0,0,0,0,0,1,0,1.8
+2023/2024,Female,ALL,WAEC,University,ward,Ikekato,South South,Edo,Esan Central,Ikekato,,244,722,525,225,207,11,0,197,300,18,1.8
+2023/2024,Female,ALL,WAEC,Polytechnic,ward,Ikekato,South South,Edo,Esan Central,Ikekato,,111,328,239,102,94,5,0,89,137,8,1.8
+2023/2024,Female,ALL,WAEC,College of Education,ward,Ikekato,South South,Edo,Esan Central,Ikekato,,89,263,191,82,75,4,0,72,109,7,1.8
+2023/2024,Female,ALL,NECO,University,ward,Ikekato,South South,Edo,Esan Central,Ikekato,,114,338,246,105,97,5,0,92,141,8,1.8
+2023/2024,Female,ALL,NECO,Polytechnic,ward,Ikekato,South South,Edo,Esan Central,Ikekato,,52,153,112,48,44,2,0,41,64,4,1.8
+2023/2024,Female,ALL,NECO,College of Education,ward,Ikekato,South South,Edo,Esan Central,Ikekato,,42,123,89,38,35,2,0,34,51,3,1.8
+2023/2024,Female,ALL,NABTEB,University,ward,Ikekato,South South,Edo,Esan Central,Ikekato,,35,105,76,33,30,2,0,29,43,3,1.8
+2023/2024,Female,ALL,NABTEB,Polytechnic,ward,Ikekato,South South,Edo,Esan Central,Ikekato,,16,48,35,15,14,1,0,13,20,1,1.8
+2023/2024,Female,ALL,NABTEB,College of Education,ward,Ikekato,South South,Edo,Esan Central,Ikekato,,13,38,28,12,11,1,0,10,16,1,1.8
+2023/2024,Female,Disabled,WAEC,University,ward,Ikekato,South South,Edo,Esan Central,Ikekato,,16,47,34,15,13,1,0,13,19,2,1.8
+2023/2024,Female,Disabled,WAEC,Polytechnic,ward,Ikekato,South South,Edo,Esan Central,Ikekato,,7,21,16,7,6,0,0,5,9,1,1.8
+2023/2024,Female,Disabled,WAEC,College of Education,ward,Ikekato,South South,Edo,Esan Central,Ikekato,,6,17,12,5,5,0,0,5,7,0,1.8
+2023/2024,Female,Disabled,NECO,University,ward,Ikekato,South South,Edo,Esan Central,Ikekato,,7,22,16,7,6,0,0,6,9,1,1.8
+2023/2024,Female,Disabled,NECO,Polytechnic,ward,Ikekato,South South,Edo,Esan Central,Ikekato,,3,10,7,3,3,0,0,3,4,0,1.8
+2023/2024,Female,Disabled,NECO,College of Education,ward,Ikekato,South South,Edo,Esan Central,Ikekato,,3,8,6,2,2,0,0,2,4,0,1.8
+2023/2024,Female,Disabled,NABTEB,University,ward,Ikekato,South South,Edo,Esan Central,Ikekato,,2,7,5,2,2,0,0,2,3,0,1.8
+2023/2024,Female,Disabled,NABTEB,Polytechnic,ward,Ikekato,South South,Edo,Esan Central,Ikekato,,1,3,2,1,1,0,0,1,1,0,1.8
+2023/2024,Female,Disabled,NABTEB,College of Education,ward,Ikekato,South South,Edo,Esan Central,Ikekato,,1,2,2,1,1,0,0,0,1,0,1.8
+2023/2024,Female,ALL,WAEC,University,ward,Anwain,South South,Edo,Etsako West,Anwain,,133,394,286,123,113,6,0,108,163,10,1.8
+2023/2024,Female,ALL,WAEC,Polytechnic,ward,Anwain,South South,Edo,Etsako West,Anwain,,61,179,130,56,51,3,0,49,74,5,1.8
+2023/2024,Female,ALL,WAEC,College of Education,ward,Anwain,South South,Edo,Etsako West,Anwain,,48,143,104,45,41,2,0,39,59,4,1.8
+2023/2024,Female,ALL,NECO,University,ward,Anwain,South South,Edo,Etsako West,Anwain,,62,184,134,57,53,3,0,50,77,4,1.8
+2023/2024,Female,ALL,NECO,Polytechnic,ward,Anwain,South South,Edo,Etsako West,Anwain,,28,84,61,26,24,1,0,23,35,2,1.8
+2023/2024,Female,ALL,NECO,College of Education,ward,Anwain,South South,Edo,Etsako West,Anwain,,23,67,49,21,19,1,0,18,28,2,1.8
+2023/2024,Female,ALL,NABTEB,University,ward,Anwain,South South,Edo,Etsako West,Anwain,,19,57,42,18,16,1,0,15,24,2,1.8
+2023/2024,Female,ALL,NABTEB,Polytechnic,ward,Anwain,South South,Edo,Etsako West,Anwain,,9,26,19,8,7,0,0,7,11,1,1.8
+2023/2024,Female,ALL,NABTEB,College of Education,ward,Anwain,South South,Edo,Etsako West,Anwain,,7,21,15,6,6,0,0,6,9,0,1.8
+2023/2024,Female,Disabled,WAEC,University,ward,Anwain,South South,Edo,Etsako West,Anwain,,9,26,19,8,7,0,0,7,11,1,1.8
+2023/2024,Female,Disabled,WAEC,Polytechnic,ward,Anwain,South South,Edo,Etsako West,Anwain,,4,12,8,4,3,0,0,4,4,1,1.8
+2023/2024,Female,Disabled,WAEC,College of Education,ward,Anwain,South South,Edo,Etsako West,Anwain,,3,9,7,3,3,0,0,2,4,0,1.8
+2023/2024,Female,Disabled,NECO,University,ward,Anwain,South South,Edo,Etsako West,Anwain,,4,12,9,4,3,0,0,3,5,1,1.8
+2023/2024,Female,Disabled,NECO,Polytechnic,ward,Anwain,South South,Edo,Etsako West,Anwain,,2,5,4,2,2,0,0,1,2,0,1.8
+2023/2024,Female,Disabled,NECO,College of Education,ward,Anwain,South South,Edo,Etsako West,Anwain,,1,4,3,1,1,0,0,1,2,0,1.8
+2023/2024,Female,Disabled,NABTEB,University,ward,Anwain,South South,Edo,Etsako West,Anwain,,1,4,3,1,1,0,0,1,2,0,1.8
+2023/2024,Female,Disabled,NABTEB,Polytechnic,ward,Anwain,South South,Edo,Etsako West,Anwain,,1,2,1,1,0,0,0,1,0,1,1.8
+2023/2024,Female,Disabled,NABTEB,College of Education,ward,Anwain,South South,Edo,Etsako West,Anwain,,0,1,1,0,0,0,0,0,1,0,1.8
+2023/2024,Female,ALL,WAEC,University,ward,Auchi,South South,Edo,Etsako West,Auchi,,157,462,336,144,133,7,0,126,192,11,1.8
+2023/2024,Female,ALL,WAEC,Polytechnic,ward,Auchi,South South,Edo,Etsako West,Auchi,,71,210,153,65,60,3,0,57,88,5,1.8
+2023/2024,Female,ALL,WAEC,College of Education,ward,Auchi,South South,Edo,Etsako West,Auchi,,57,168,122,52,48,3,0,46,70,4,1.8
+2023/2024,Female,ALL,NECO,University,ward,Auchi,South South,Edo,Etsako West,Auchi,,73,216,157,67,62,3,0,59,90,5,1.8
+2023/2024,Female,ALL,NECO,Polytechnic,ward,Auchi,South South,Edo,Etsako West,Auchi,,33,98,71,31,28,2,0,27,40,3,1.8
+2023/2024,Female,ALL,NECO,College of Education,ward,Auchi,South South,Edo,Etsako West,Auchi,,27,79,57,24,23,1,0,22,33,1,1.8
+2023/2024,Female,ALL,NABTEB,University,ward,Auchi,South South,Edo,Etsako West,Auchi,,23,67,49,21,19,1,0,18,28,2,1.8
+2023/2024,Female,ALL,NABTEB,Polytechnic,ward,Auchi,South South,Edo,Etsako West,Auchi,,10,30,22,9,9,0,0,8,13,0,1.8
+2023/2024,Female,ALL,NABTEB,College of Education,ward,Auchi,South South,Edo,Etsako West,Auchi,,8,24,18,8,7,0,0,6,10,1,1.8
+2023/2024,Female,Disabled,WAEC,University,ward,Auchi,South South,Edo,Etsako West,Auchi,,10,30,22,9,9,0,0,8,13,0,1.8
+2023/2024,Female,Disabled,WAEC,Polytechnic,ward,Auchi,South South,Edo,Etsako West,Auchi,,5,14,10,4,4,0,0,4,6,0,1.8
+2023/2024,Female,Disabled,WAEC,College of Education,ward,Auchi,South South,Edo,Etsako West,Auchi,,4,11,8,3,3,0,0,3,5,0,1.8
+2023/2024,Female,Disabled,NECO,University,ward,Auchi,South South,Edo,Etsako West,Auchi,,5,14,10,4,4,0,0,4,6,0,1.8
+2023/2024,Female,Disabled,NECO,Polytechnic,ward,Auchi,South South,Edo,Etsako West,Auchi,,2,6,5,2,2,0,0,1,3,0,1.8
+2023/2024,Female,Disabled,NECO,College of Education,ward,Auchi,South South,Edo,Etsako West,Auchi,,2,5,4,2,1,0,0,1,2,1,1.8
+2023/2024,Female,Disabled,NABTEB,University,ward,Auchi,South South,Edo,Etsako West,Auchi,,1,4,3,1,1,0,0,1,2,0,1.8
+2023/2024,Female,Disabled,NABTEB,Polytechnic,ward,Auchi,South South,Edo,Etsako West,Auchi,,1,2,1,1,1,0,0,1,0,0,1.8
+2023/2024,Female,Disabled,NABTEB,College of Education,ward,Auchi,South South,Edo,Etsako West,Auchi,,1,2,1,0,0,0,0,1,1,0,1.8
+2023/2024,Female,ALL,WAEC,University,ward,Auchi I,South South,Edo,Etsako West,Auchi I,,177,523,381,163,150,8,0,142,218,13,1.8
+2023/2024,Female,ALL,WAEC,Polytechnic,ward,Auchi I,South South,Edo,Etsako West,Auchi I,,81,238,173,74,68,4,0,65,99,6,1.8
+2023/2024,Female,ALL,WAEC,College of Education,ward,Auchi I,South South,Edo,Etsako West,Auchi I,,64,190,139,59,55,3,0,51,80,4,1.8
+2023/2024,Female,ALL,NECO,University,ward,Auchi I,South South,Edo,Etsako West,Auchi I,,83,245,178,76,70,4,0,67,102,6,1.8
+2023/2024,Female,ALL,NECO,Polytechnic,ward,Auchi I,South South,Edo,Etsako West,Auchi I,,38,111,81,35,32,2,0,30,46,3,1.8
+2023/2024,Female,ALL,NECO,College of Education,ward,Auchi I,South South,Edo,Etsako West,Auchi I,,30,89,65,28,26,1,0,24,37,2,1.8
+2023/2024,Female,ALL,NABTEB,University,ward,Auchi I,South South,Edo,Etsako West,Auchi I,,26,76,55,24,22,1,0,21,31,2,1.8
+2023/2024,Female,ALL,NABTEB,Polytechnic,ward,Auchi I,South South,Edo,Etsako West,Auchi I,,12,35,25,11,10,1,0,10,14,1,1.8
+2023/2024,Female,ALL,NABTEB,College of Education,ward,Auchi I,South South,Edo,Etsako West,Auchi I,,9,28,20,9,8,0,0,8,11,1,1.8
+2023/2024,Female,Disabled,WAEC,University,ward,Auchi I,South South,Edo,Etsako West,Auchi I,,12,34,25,11,10,1,0,9,14,1,1.8
+2023/2024,Female,Disabled,WAEC,Polytechnic,ward,Auchi I,South South,Edo,Etsako West,Auchi I,,5,15,11,5,4,0,0,4,6,1,1.8
+2023/2024,Female,Disabled,WAEC,College of Education,ward,Auchi I,South South,Edo,Etsako West,Auchi I,,4,12,9,4,4,0,0,3,5,0,1.8
+2023/2024,Female,Disabled,NECO,University,ward,Auchi I,South South,Edo,Etsako West,Auchi I,,5,16,12,5,5,0,0,4,7,0,1.8
+2023/2024,Female,Disabled,NECO,Polytechnic,ward,Auchi I,South South,Edo,Etsako West,Auchi I,,2,7,5,2,2,0,0,2,3,0,1.8
+2023/2024,Female,Disabled,NECO,College of Education,ward,Auchi I,South South,Edo,Etsako West,Auchi I,,2,6,4,2,2,0,0,2,2,0,1.8
+2023/2024,Female,Disabled,NABTEB,University,ward,Auchi I,South South,Edo,Etsako West,Auchi I,,2,5,4,2,1,0,0,1,2,1,1.8
+2023/2024,Female,Disabled,NABTEB,Polytechnic,ward,Auchi I,South South,Edo,Etsako West,Auchi I,,1,2,2,1,1,0,0,0,1,0,1.8
+2023/2024,Female,Disabled,NABTEB,College of Education,ward,Auchi I,South South,Edo,Etsako West,Auchi I,,1,2,1,1,1,0,0,1,0,0,1.8
+2023/2024,Male,ALL,WAEC,University,ward,Gra/Etete,South South,Edo,Oredo,Gra/Etete,,285,842,613,262,242,13,0,229,351,20,1.8
+2023/2024,Male,ALL,WAEC,Polytechnic,ward,Gra/Etete,South South,Edo,Oredo,Gra/Etete,,130,383,279,119,110,6,0,104,160,9,1.8
+2023/2024,Male,ALL,WAEC,College of Education,ward,Gra/Etete,South South,Edo,Oredo,Gra/Etete,,104,306,223,95,88,5,0,83,128,7,1.8
+2023/2024,Male,ALL,NECO,University,ward,Gra/Etete,South South,Edo,Oredo,Gra/Etete,,133,394,287,123,113,6,0,107,164,10,1.8
+2023/2024,Male,ALL,NECO,Polytechnic,ward,Gra/Etete,South South,Edo,Oredo,Gra/Etete,,61,179,130,56,51,3,0,49,74,5,1.8
+2023/2024,Male,ALL,NECO,College of Education,ward,Gra/Etete,South South,Edo,Oredo,Gra/Etete,,48,143,104,45,41,2,0,39,59,4,1.8
+2023/2024,Male,ALL,NABTEB,University,ward,Gra/Etete,South South,Edo,Oredo,Gra/Etete,,41,122,89,38,35,2,0,33,51,3,1.8
+2023/2024,Male,ALL,NABTEB,Polytechnic,ward,Gra/Etete,South South,Edo,Oredo,Gra/Etete,,19,56,40,17,16,1,0,16,23,1,1.8
+2023/2024,Male,ALL,NABTEB,College of Education,ward,Gra/Etete,South South,Edo,Oredo,Gra/Etete,,15,44,32,14,13,1,0,12,18,1,1.8
+2023/2024,Male,Disabled,WAEC,University,ward,Gra/Etete,South South,Edo,Oredo,Gra/Etete,,19,55,40,17,16,1,0,15,23,1,1.8
+2023/2024,Male,Disabled,WAEC,Polytechnic,ward,Gra/Etete,South South,Edo,Oredo,Gra/Etete,,8,25,18,8,7,0,0,7,10,1,1.8
+2023/2024,Male,Disabled,WAEC,College of Education,ward,Gra/Etete,South South,Edo,Oredo,Gra/Etete,,7,20,14,6,6,0,0,6,8,0,1.8
+2023/2024,Male,Disabled,NECO,University,ward,Gra/Etete,South South,Edo,Oredo,Gra/Etete,,9,26,19,8,7,0,0,7,11,1,1.8
+2023/2024,Male,Disabled,NECO,Polytechnic,ward,Gra/Etete,South South,Edo,Oredo,Gra/Etete,,4,12,8,4,3,0,0,4,4,1,1.8
+2023/2024,Male,Disabled,NECO,College of Education,ward,Gra/Etete,South South,Edo,Oredo,Gra/Etete,,3,9,7,3,3,0,0,2,4,0,1.8
+2023/2024,Male,Disabled,NABTEB,University,ward,Gra/Etete,South South,Edo,Oredo,Gra/Etete,,3,8,6,2,2,0,0,2,4,0,1.8
+2023/2024,Male,Disabled,NABTEB,Polytechnic,ward,Gra/Etete,South South,Edo,Oredo,Gra/Etete,,1,4,3,1,1,0,0,1,2,0,1.8
+2023/2024,Male,Disabled,NABTEB,College of Education,ward,Gra/Etete,South South,Edo,Oredo,Gra/Etete,,1,3,2,1,1,0,0,1,1,0,1.8
+2023/2024,Male,ALL,WAEC,University,ward,Ibiwe/ Iwegie/ Ugbague,South South,Edo,Oredo,Ibiwe/ Iwegie/ Ugbague,,420,1239,902,386,356,20,0,337,516,30,1.8
+2023/2024,Male,ALL,WAEC,Polytechnic,ward,Ibiwe/ Iwegie/ Ugbague,South South,Edo,Oredo,Ibiwe/ Iwegie/ Ugbague,,191,563,410,176,162,9,0,153,234,14,1.8
+2023/2024,Male,ALL,WAEC,College of Education,ward,Ibiwe/ Iwegie/ Ugbague,South South,Edo,Oredo,Ibiwe/ Iwegie/ Ugbague,,153,451,328,140,129,7,0,123,188,11,1.8
+2023/2024,Male,ALL,NECO,University,ward,Ibiwe/ Iwegie/ Ugbague,South South,Edo,Oredo,Ibiwe/ Iwegie/ Ugbague,,196,580,422,181,166,9,0,158,241,15,1.8
+2023/2024,Male,ALL,NECO,Polytechnic,ward,Ibiwe/ Iwegie/ Ugbague,South South,Edo,Oredo,Ibiwe/ Iwegie/ Ugbague,,89,263,192,82,76,4,0,71,110,6,1.8
+2023/2024,Male,ALL,NECO,College of Education,ward,Ibiwe/ Iwegie/ Ugbague,South South,Edo,Oredo,Ibiwe/ Iwegie/ Ugbague,,71,211,153,66,60,3,0,58,87,6,1.8
+2023/2024,Male,ALL,NABTEB,University,ward,Ibiwe/ Iwegie/ Ugbague,South South,Edo,Oredo,Ibiwe/ Iwegie/ Ugbague,,61,180,131,56,52,3,0,49,75,4,1.8
+2023/2024,Male,ALL,NABTEB,Polytechnic,ward,Ibiwe/ Iwegie/ Ugbague,South South,Edo,Oredo,Ibiwe/ Iwegie/ Ugbague,,28,82,60,25,23,1,0,22,35,2,1.8
+2023/2024,Male,ALL,NABTEB,College of Education,ward,Ibiwe/ Iwegie/ Ugbague,South South,Edo,Oredo,Ibiwe/ Iwegie/ Ugbague,,22,65,48,20,19,1,0,17,28,1,1.8
+2023/2024,Male,Disabled,WAEC,University,ward,Ibiwe/ Iwegie/ Ugbague,South South,Edo,Oredo,Ibiwe/ Iwegie/ Ugbague,,27,81,59,25,23,1,0,22,34,2,1.8
+2023/2024,Male,Disabled,WAEC,Polytechnic,ward,Ibiwe/ Iwegie/ Ugbague,South South,Edo,Oredo,Ibiwe/ Iwegie/ Ugbague,,12,37,27,11,11,1,0,10,16,0,1.8
+2023/2024,Male,Disabled,WAEC,College of Education,ward,Ibiwe/ Iwegie/ Ugbague,South South,Edo,Oredo,Ibiwe/ Iwegie/ Ugbague,,10,29,21,9,8,0,0,8,12,1,1.8
+2023/2024,Male,Disabled,NECO,University,ward,Ibiwe/ Iwegie/ Ugbague,South South,Edo,Oredo,Ibiwe/ Iwegie/ Ugbague,,13,38,27,12,11,1,0,11,15,1,1.8
+2023/2024,Male,Disabled,NECO,Polytechnic,ward,Ibiwe/ Iwegie/ Ugbague,South South,Edo,Oredo,Ibiwe/ Iwegie/ Ugbague,,6,17,12,5,5,0,0,5,7,0,1.8
+2023/2024,Male,Disabled,NECO,College of Education,ward,Ibiwe/ Iwegie/ Ugbague,South South,Edo,Oredo,Ibiwe/ Iwegie/ Ugbague,,5,14,10,4,4,0,0,4,6,0,1.8
+2023/2024,Male,Disabled,NABTEB,University,ward,Ibiwe/ Iwegie/ Ugbague,South South,Edo,Oredo,Ibiwe/ Iwegie/ Ugbague,,4,12,9,4,3,0,0,3,5,1,1.8
+2023/2024,Male,Disabled,NABTEB,Polytechnic,ward,Ibiwe/ Iwegie/ Ugbague,South South,Edo,Oredo,Ibiwe/ Iwegie/ Ugbague,,2,5,4,2,2,0,0,1,2,0,1.8
+2023/2024,Male,Disabled,NABTEB,College of Education,ward,Ibiwe/ Iwegie/ Ugbague,South South,Edo,Oredo,Ibiwe/ Iwegie/ Ugbague,,1,4,3,1,1,0,0,1,2,0,1.8
+2023/2024,Male,ALL,WAEC,University,ward,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,South South,Edo,Oredo,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,,169,498,362,155,143,8,0,136,207,12,1.8
+2023/2024,Male,ALL,WAEC,Polytechnic,ward,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,South South,Edo,Oredo,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,,77,226,165,71,65,4,0,61,94,6,1.8
+2023/2024,Male,ALL,WAEC,College of Education,ward,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,South South,Edo,Oredo,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,,61,181,132,56,52,3,0,49,76,4,1.8
+2023/2024,Male,ALL,NECO,University,ward,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,South South,Edo,Oredo,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,,79,233,170,73,67,4,0,63,97,6,1.8
+2023/2024,Male,ALL,NECO,Polytechnic,ward,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,South South,Edo,Oredo,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,,36,106,77,33,30,2,0,29,44,3,1.8
+2023/2024,Male,ALL,NECO,College of Education,ward,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,South South,Edo,Oredo,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,,29,85,62,26,24,1,0,23,36,2,1.8
+2023/2024,Male,ALL,NABTEB,University,ward,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,South South,Edo,Oredo,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,,25,72,53,23,21,1,0,19,30,2,1.8
+2023/2024,Male,ALL,NABTEB,Polytechnic,ward,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,South South,Edo,Oredo,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,,11,33,24,10,9,0,0,9,14,1,1.8
+2023/2024,Male,ALL,NABTEB,College of Education,ward,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,South South,Edo,Oredo,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,,9,26,19,8,8,0,0,7,11,0,1.8
+2023/2024,Male,Disabled,WAEC,University,ward,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,South South,Edo,Oredo,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,,11,32,24,10,9,0,0,8,14,1,1.8
+2023/2024,Male,Disabled,WAEC,Polytechnic,ward,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,South South,Edo,Oredo,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,,5,15,11,5,4,0,0,4,6,1,1.8
+2023/2024,Male,Disabled,WAEC,College of Education,ward,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,South South,Edo,Oredo,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,,4,12,9,4,3,0,0,3,5,1,1.8
+2023/2024,Male,Disabled,NECO,University,ward,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,South South,Edo,Oredo,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,,5,15,11,5,4,0,0,4,6,1,1.8
+2023/2024,Male,Disabled,NECO,Polytechnic,ward,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,South South,Edo,Oredo,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,,2,7,5,2,2,0,0,2,3,0,1.8
+2023/2024,Male,Disabled,NECO,College of Education,ward,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,South South,Edo,Oredo,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,,2,6,4,2,2,0,0,2,2,0,1.8
+2023/2024,Male,Disabled,NABTEB,University,ward,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,South South,Edo,Oredo,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,,2,5,3,1,1,0,0,2,2,0,1.8
+2023/2024,Male,Disabled,NABTEB,Polytechnic,ward,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,South South,Edo,Oredo,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,,1,2,2,1,1,0,0,0,1,0,1.8
+2023/2024,Male,Disabled,NABTEB,College of Education,ward,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,South South,Edo,Oredo,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,,1,2,1,1,0,0,0,1,0,1,1.8
+2023/2024,Male,ALL,WAEC,University,ward,Emai I,South South,Edo,Owan East,Emai I,,228,672,489,210,193,11,0,183,279,17,1.8
+2023/2024,Male,ALL,WAEC,Polytechnic,ward,Emai I,South South,Edo,Owan East,Emai I,,104,306,222,95,88,5,0,84,127,7,1.8
+2023/2024,Male,ALL,WAEC,College of Education,ward,Emai I,South South,Edo,Owan East,Emai I,,83,244,178,76,70,4,0,66,102,6,1.8
+2023/2024,Male,ALL,NECO,University,ward,Emai I,South South,Edo,Owan East,Emai I,,107,314,229,98,90,5,0,85,131,8,1.8
+2023/2024,Male,ALL,NECO,Polytechnic,ward,Emai I,South South,Edo,Owan East,Emai I,,48,143,104,45,41,2,0,39,59,4,1.8
+2023/2024,Male,ALL,NECO,College of Education,ward,Emai I,South South,Edo,Owan East,Emai I,,39,114,83,36,33,2,0,31,47,3,1.8
+2023/2024,Male,ALL,NABTEB,University,ward,Emai I,South South,Edo,Owan East,Emai I,,33,98,71,30,28,2,0,27,41,2,1.8
+2023/2024,Male,ALL,NABTEB,Polytechnic,ward,Emai I,South South,Edo,Owan East,Emai I,,15,44,32,14,13,1,0,12,18,1,1.8
+2023/2024,Male,ALL,NABTEB,College of Education,ward,Emai I,South South,Edo,Owan East,Emai I,,12,35,26,11,10,1,0,9,15,1,1.8
+2023/2024,Male,Disabled,WAEC,University,ward,Emai I,South South,Edo,Owan East,Emai I,,15,44,32,14,13,1,0,12,18,1,1.8
+2023/2024,Male,Disabled,WAEC,Polytechnic,ward,Emai I,South South,Edo,Owan East,Emai I,,7,20,14,6,6,0,0,6,8,0,1.8
+2023/2024,Male,Disabled,WAEC,College of Education,ward,Emai I,South South,Edo,Owan East,Emai I,,5,16,12,5,5,0,0,4,7,0,1.8
+2023/2024,Male,Disabled,NECO,University,ward,Emai I,South South,Edo,Owan East,Emai I,,7,20,15,6,6,0,0,5,9,0,1.8
+2023/2024,Male,Disabled,NECO,Polytechnic,ward,Emai I,South South,Edo,Owan East,Emai I,,3,9,7,3,3,0,0,2,4,0,1.8
+2023/2024,Male,Disabled,NECO,College of Education,ward,Emai I,South South,Edo,Owan East,Emai I,,3,7,5,2,2,0,0,2,3,0,1.8
+2023/2024,Male,Disabled,NABTEB,University,ward,Emai I,South South,Edo,Owan East,Emai I,,2,6,5,2,2,0,0,1,3,0,1.8
+2023/2024,Male,Disabled,NABTEB,Polytechnic,ward,Emai I,South South,Edo,Owan East,Emai I,,1,3,2,1,1,0,0,1,1,0,1.8
+2023/2024,Male,Disabled,NABTEB,College of Education,ward,Emai I,South South,Edo,Owan East,Emai I,,1,2,2,1,1,0,0,0,1,0,1.8
+2023/2024,Male,ALL,WAEC,University,ward,Emai II,South South,Edo,Owan East,Emai II,,298,880,640,274,253,14,0,240,366,21,1.8
+2023/2024,Male,ALL,WAEC,Polytechnic,ward,Emai II,South South,Edo,Owan East,Emai II,,135,400,291,125,115,6,0,109,166,10,1.8
+2023/2024,Male,ALL,WAEC,College of Education,ward,Emai II,South South,Edo,Owan East,Emai II,,108,320,233,100,92,5,0,87,133,8,1.8
+2023/2024,Male,ALL,NECO,University,ward,Emai II,South South,Edo,Owan East,Emai II,,139,412,300,128,118,6,0,112,172,10,1.8
+2023/2024,Male,ALL,NECO,Polytechnic,ward,Emai II,South South,Edo,Owan East,Emai II,,63,187,136,58,54,3,0,51,78,4,1.8
+2023/2024,Male,ALL,NECO,College of Education,ward,Emai II,South South,Edo,Owan East,Emai II,,51,150,109,47,43,2,0,41,62,4,1.8
+2023/2024,Male,ALL,NABTEB,University,ward,Emai II,South South,Edo,Owan East,Emai II,,43,128,93,40,37,2,0,35,53,3,1.8
+2023/2024,Male,ALL,NABTEB,Polytechnic,ward,Emai II,South South,Edo,Owan East,Emai II,,20,58,42,18,17,1,0,16,24,1,1.8
+2023/2024,Male,ALL,NABTEB,College of Education,ward,Emai II,South South,Edo,Owan East,Emai II,,16,46,34,14,13,1,0,12,20,1,1.8
+2023/2024,Male,Disabled,WAEC,University,ward,Emai II,South South,Edo,Owan East,Emai II,,19,57,42,18,16,1,0,15,24,2,1.8
+2023/2024,Male,Disabled,WAEC,Polytechnic,ward,Emai II,South South,Edo,Owan East,Emai II,,9,26,19,8,7,0,0,7,11,1,1.8
+2023/2024,Male,Disabled,WAEC,College of Education,ward,Emai II,South South,Edo,Owan East,Emai II,,7,21,15,6,6,0,0,6,9,0,1.8
+2023/2024,Male,Disabled,NECO,University,ward,Emai II,South South,Edo,Owan East,Emai II,,9,27,19,8,8,0,0,8,11,0,1.8
+2023/2024,Male,Disabled,NECO,Polytechnic,ward,Emai II,South South,Edo,Owan East,Emai II,,4,12,9,4,3,0,0,3,5,1,1.8
+2023/2024,Male,Disabled,NECO,College of Education,ward,Emai II,South South,Edo,Owan East,Emai II,,3,10,7,3,3,0,0,3,4,0,1.8
+2023/2024,Male,Disabled,NABTEB,University,ward,Emai II,South South,Edo,Owan East,Emai II,,3,8,6,3,2,0,0,2,3,1,1.8
+2023/2024,Male,Disabled,NABTEB,Polytechnic,ward,Emai II,South South,Edo,Owan East,Emai II,,1,4,3,1,1,0,0,1,2,0,1.8
+2023/2024,Male,Disabled,NABTEB,College of Education,ward,Emai II,South South,Edo,Owan East,Emai II,,1,3,2,1,1,0,0,1,1,0,1.8
+2023/2024,Male,ALL,WAEC,University,ward,Igue/Ikao,South South,Edo,Owan East,Igue/Ikao,,365,1078,784,336,309,17,0,294,448,27,1.8
+2023/2024,Male,ALL,WAEC,Polytechnic,ward,Igue/Ikao,South South,Edo,Owan East,Igue/Ikao,,166,490,356,153,141,8,0,134,203,12,1.8
+2023/2024,Male,ALL,WAEC,College of Education,ward,Igue/Ikao,South South,Edo,Owan East,Igue/Ikao,,133,392,285,122,112,6,0,107,163,10,1.8
+2023/2024,Male,ALL,NECO,University,ward,Igue/Ikao,South South,Edo,Owan East,Igue/Ikao,,171,504,367,157,145,8,0,137,210,12,1.8
+2023/2024,Male,ALL,NECO,Polytechnic,ward,Igue/Ikao,South South,Edo,Owan East,Igue/Ikao,,78,229,167,71,66,4,0,62,96,5,1.8
+2023/2024,Male,ALL,NECO,College of Education,ward,Igue/Ikao,South South,Edo,Owan East,Igue/Ikao,,62,183,133,57,53,3,0,50,76,4,1.8
+2023/2024,Male,ALL,NABTEB,University,ward,Igue/Ikao,South South,Edo,Owan East,Igue/Ikao,,53,156,114,49,45,2,0,42,65,4,1.8
+2023/2024,Male,ALL,NABTEB,Polytechnic,ward,Igue/Ikao,South South,Edo,Owan East,Igue/Ikao,,24,71,52,22,20,1,0,19,30,2,1.8
+2023/2024,Male,ALL,NABTEB,College of Education,ward,Igue/Ikao,South South,Edo,Owan East,Igue/Ikao,,19,57,41,18,16,1,0,16,23,2,1.8
+2023/2024,Male,Disabled,WAEC,University,ward,Igue/Ikao,South South,Edo,Owan East,Igue/Ikao,,24,70,51,22,20,1,0,19,29,2,1.8
+2023/2024,Male,Disabled,WAEC,Polytechnic,ward,Igue/Ikao,South South,Edo,Owan East,Igue/Ikao,,11,32,23,10,9,0,0,9,13,1,1.8
+2023/2024,Male,Disabled,WAEC,College of Education,ward,Igue/Ikao,South South,Edo,Owan East,Igue/Ikao,,9,25,19,8,7,0,0,6,11,1,1.8
+2023/2024,Male,Disabled,NECO,University,ward,Igue/Ikao,South South,Edo,Owan East,Igue/Ikao,,11,33,24,10,9,0,0,9,14,1,1.8
+2023/2024,Male,Disabled,NECO,Polytechnic,ward,Igue/Ikao,South South,Edo,Owan East,Igue/Ikao,,5,15,11,5,4,0,0,4,6,1,1.8
+2023/2024,Male,Disabled,NECO,College of Education,ward,Igue/Ikao,South South,Edo,Owan East,Igue/Ikao,,4,12,9,4,3,0,0,3,5,1,1.8
+2023/2024,Male,Disabled,NABTEB,University,ward,Igue/Ikao,South South,Edo,Owan East,Igue/Ikao,,3,10,7,3,3,0,0,3,4,0,1.8
+2023/2024,Male,Disabled,NABTEB,Polytechnic,ward,Igue/Ikao,South South,Edo,Owan East,Igue/Ikao,,2,5,3,1,1,0,0,2,2,0,1.8
+2023/2024,Male,Disabled,NABTEB,College of Education,ward,Igue/Ikao,South South,Edo,Owan East,Igue/Ikao,,1,4,3,1,1,0,0,1,2,0,1.8
+2023/2024,Male,ALL,WAEC,University,ward,Ewu I,South South,Edo,Esan Central,Ewu I,,389,1150,837,358,330,18,0,313,479,28,1.8
+2023/2024,Male,ALL,WAEC,Polytechnic,ward,Ewu I,South South,Edo,Esan Central,Ewu I,,177,523,381,163,150,8,0,142,218,13,1.8
+2023/2024,Male,ALL,WAEC,College of Education,ward,Ewu I,South South,Edo,Esan Central,Ewu I,,142,418,304,130,120,7,0,114,174,10,1.8
+2023/2024,Male,ALL,NECO,University,ward,Ewu I,South South,Edo,Esan Central,Ewu I,,182,538,392,168,154,8,0,146,224,14,1.8
+2023/2024,Male,ALL,NECO,Polytechnic,ward,Ewu I,South South,Edo,Esan Central,Ewu I,,83,244,178,76,70,4,0,66,102,6,1.8
+2023/2024,Male,ALL,NECO,College of Education,ward,Ewu I,South South,Edo,Esan Central,Ewu I,,66,196,142,61,56,3,0,54,81,5,1.8
+2023/2024,Male,ALL,NABTEB,University,ward,Ewu I,South South,Edo,Esan Central,Ewu I,,57,167,122,52,48,3,0,45,70,4,1.8
+2023/2024,Male,ALL,NABTEB,Polytechnic,ward,Ewu I,South South,Edo,Esan Central,Ewu I,,26,76,55,24,22,1,0,21,31,2,1.8
+2023/2024,Male,ALL,NABTEB,College of Education,ward,Ewu I,South South,Edo,Esan Central,Ewu I,,21,61,44,19,17,1,0,17,25,2,1.8
+2023/2024,Male,Disabled,WAEC,University,ward,Ewu I,South South,Edo,Esan Central,Ewu I,,25,75,54,23,21,1,0,21,31,2,1.8
+2023/2024,Male,Disabled,WAEC,Polytechnic,ward,Ewu I,South South,Edo,Esan Central,Ewu I,,12,34,25,11,10,1,0,9,14,1,1.8
+2023/2024,Male,Disabled,WAEC,College of Education,ward,Ewu I,South South,Edo,Esan Central,Ewu I,,9,27,20,8,8,0,0,7,12,0,1.8
+2023/2024,Male,Disabled,NECO,University,ward,Ewu I,South South,Edo,Esan Central,Ewu I,,12,35,25,11,10,1,0,10,14,1,1.8
+2023/2024,Male,Disabled,NECO,Polytechnic,ward,Ewu I,South South,Edo,Esan Central,Ewu I,,5,16,12,5,5,0,0,4,7,0,1.8
+2023/2024,Male,Disabled,NECO,College of Education,ward,Ewu I,South South,Edo,Esan Central,Ewu I,,4,13,9,4,4,0,0,4,5,0,1.8
+2023/2024,Male,Disabled,NABTEB,University,ward,Ewu I,South South,Edo,Esan Central,Ewu I,,4,11,8,3,3,0,0,3,5,0,1.8
+2023/2024,Male,Disabled,NABTEB,Polytechnic,ward,Ewu I,South South,Edo,Esan Central,Ewu I,,2,5,4,2,1,0,0,1,2,1,1.8
+2023/2024,Male,Disabled,NABTEB,College of Education,ward,Ewu I,South South,Edo,Esan Central,Ewu I,,1,4,3,1,1,0,0,1,2,0,1.8
+2023/2024,Male,ALL,WAEC,University,ward,Ewu II,South South,Edo,Esan Central,Ewu II,,221,652,475,203,187,10,0,177,272,16,1.8
+2023/2024,Male,ALL,WAEC,Polytechnic,ward,Ewu II,South South,Edo,Esan Central,Ewu II,,100,296,216,92,85,5,0,80,124,7,1.8
+2023/2024,Male,ALL,WAEC,College of Education,ward,Ewu II,South South,Edo,Esan Central,Ewu II,,80,237,173,74,68,4,0,64,99,6,1.8
+2023/2024,Male,ALL,NECO,University,ward,Ewu II,South South,Edo,Esan Central,Ewu II,,103,305,222,95,88,5,0,83,127,7,1.8
+2023/2024,Male,ALL,NECO,Polytechnic,ward,Ewu II,South South,Edo,Esan Central,Ewu II,,47,139,101,43,40,2,0,38,58,3,1.8
+2023/2024,Male,ALL,NECO,College of Education,ward,Ewu II,South South,Edo,Esan Central,Ewu II,,38,111,81,35,32,2,0,30,46,3,1.8
+2023/2024,Male,ALL,NABTEB,University,ward,Ewu II,South South,Edo,Esan Central,Ewu II,,32,95,69,30,27,1,0,26,39,3,1.8
+2023/2024,Male,ALL,NABTEB,Polytechnic,ward,Ewu II,South South,Edo,Esan Central,Ewu II,,15,43,31,13,12,1,0,12,18,1,1.8
+2023/2024,Male,ALL,NABTEB,College of Education,ward,Ewu II,South South,Edo,Esan Central,Ewu II,,12,34,25,11,10,1,0,9,14,1,1.8
+2023/2024,Male,Disabled,WAEC,University,ward,Ewu II,South South,Edo,Esan Central,Ewu II,,14,42,31,13,12,1,0,11,18,1,1.8
+2023/2024,Male,Disabled,WAEC,Polytechnic,ward,Ewu II,South South,Edo,Esan Central,Ewu II,,7,19,14,6,6,0,0,5,8,0,1.8
+2023/2024,Male,Disabled,WAEC,College of Education,ward,Ewu II,South South,Edo,Esan Central,Ewu II,,5,15,11,5,4,0,0,4,6,1,1.8
+2023/2024,Male,Disabled,NECO,University,ward,Ewu II,South South,Edo,Esan Central,Ewu II,,7,20,14,6,6,0,0,6,8,0,1.8
+2023/2024,Male,Disabled,NECO,Polytechnic,ward,Ewu II,South South,Edo,Esan Central,Ewu II,,3,9,7,3,3,0,0,2,4,0,1.8
+2023/2024,Male,Disabled,NECO,College of Education,ward,Ewu II,South South,Edo,Esan Central,Ewu II,,2,7,5,2,2,0,0,2,3,0,1.8
+2023/2024,Male,Disabled,NABTEB,University,ward,Ewu II,South South,Edo,Esan Central,Ewu II,,2,6,4,2,2,0,0,2,2,0,1.8
+2023/2024,Male,Disabled,NABTEB,Polytechnic,ward,Ewu II,South South,Edo,Esan Central,Ewu II,,1,3,2,1,1,0,0,1,1,0,1.8
+2023/2024,Male,Disabled,NABTEB,College of Education,ward,Ewu II,South South,Edo,Esan Central,Ewu II,,1,2,2,1,1,0,0,0,1,0,1.8
+2023/2024,Male,ALL,WAEC,University,ward,Ikekato,South South,Edo,Esan Central,Ikekato,,477,1408,1025,439,404,22,0,383,586,35,1.8
+2023/2024,Male,ALL,WAEC,Polytechnic,ward,Ikekato,South South,Edo,Esan Central,Ikekato,,217,640,466,199,184,10,0,174,267,15,1.8
+2023/2024,Male,ALL,WAEC,College of Education,ward,Ikekato,South South,Edo,Esan Central,Ikekato,,173,512,373,160,147,8,0,139,213,13,1.8
+2023/2024,Male,ALL,NECO,University,ward,Ikekato,South South,Edo,Esan Central,Ikekato,,223,659,480,205,189,10,0,179,275,16,1.8
+2023/2024,Male,ALL,NECO,Polytechnic,ward,Ikekato,South South,Edo,Esan Central,Ikekato,,101,299,218,93,86,5,0,81,125,7,1.8
+2023/2024,Male,ALL,NECO,College of Education,ward,Ikekato,South South,Edo,Esan Central,Ikekato,,81,240,174,75,69,4,0,66,99,6,1.8
+2023/2024,Male,ALL,NABTEB,University,ward,Ikekato,South South,Edo,Esan Central,Ikekato,,69,204,149,64,59,3,0,55,85,5,1.8
+2023/2024,Male,ALL,NABTEB,Polytechnic,ward,Ikekato,South South,Edo,Esan Central,Ikekato,,31,93,68,29,27,1,0,25,39,2,1.8
+2023/2024,Male,ALL,NABTEB,College of Education,ward,Ikekato,South South,Edo,Esan Central,Ikekato,,25,74,54,23,21,1,0,20,31,2,1.8
+2023/2024,Male,Disabled,WAEC,University,ward,Ikekato,South South,Edo,Esan Central,Ikekato,,31,92,67,29,26,1,0,25,38,3,1.8
+2023/2024,Male,Disabled,WAEC,Polytechnic,ward,Ikekato,South South,Edo,Esan Central,Ikekato,,14,42,30,13,12,1,0,12,17,1,1.8
+2023/2024,Male,Disabled,WAEC,College of Education,ward,Ikekato,South South,Edo,Esan Central,Ikekato,,11,33,24,10,10,1,0,9,14,0,1.8
+2023/2024,Male,Disabled,NECO,University,ward,Ikekato,South South,Edo,Esan Central,Ikekato,,15,43,31,13,12,1,0,12,18,1,1.8
+2023/2024,Male,Disabled,NECO,Polytechnic,ward,Ikekato,South South,Edo,Esan Central,Ikekato,,7,19,14,6,6,0,0,5,8,0,1.8
+2023/2024,Male,Disabled,NECO,College of Education,ward,Ikekato,South South,Edo,Esan Central,Ikekato,,5,16,11,5,4,0,0,5,6,1,1.8
+2023/2024,Male,Disabled,NABTEB,University,ward,Ikekato,South South,Edo,Esan Central,Ikekato,,5,13,10,4,4,0,0,3,6,0,1.8
+2023/2024,Male,Disabled,NABTEB,Polytechnic,ward,Ikekato,South South,Edo,Esan Central,Ikekato,,2,6,4,2,2,0,0,2,2,0,1.8
+2023/2024,Male,Disabled,NABTEB,College of Education,ward,Ikekato,South South,Edo,Esan Central,Ikekato,,2,5,4,2,1,0,0,1,2,1,1.8
+2023/2024,Male,ALL,WAEC,University,ward,Anwain,South South,Edo,Etsako West,Anwain,,260,768,559,239,221,12,0,209,320,18,1.8
+2023/2024,Male,ALL,WAEC,Polytechnic,ward,Anwain,South South,Edo,Etsako West,Anwain,,118,349,254,109,100,6,0,95,145,9,1.8
+2023/2024,Male,ALL,WAEC,College of Education,ward,Anwain,South South,Edo,Etsako West,Anwain,,95,279,203,87,80,4,0,76,116,7,1.8
+2023/2024,Male,ALL,NECO,University,ward,Anwain,South South,Edo,Etsako West,Anwain,,122,359,261,112,103,6,0,98,149,9,1.8
+2023/2024,Male,ALL,NECO,Polytechnic,ward,Anwain,South South,Edo,Etsako West,Anwain,,55,163,119,51,47,3,0,44,68,4,1.8
+2023/2024,Male,ALL,NECO,College of Education,ward,Anwain,South South,Edo,Etsako West,Anwain,,44,131,95,41,38,2,0,36,54,3,1.8
+2023/2024,Male,ALL,NABTEB,University,ward,Anwain,South South,Edo,Etsako West,Anwain,,38,111,81,35,32,2,0,30,46,3,1.8
+2023/2024,Male,ALL,NABTEB,Polytechnic,ward,Anwain,South South,Edo,Etsako West,Anwain,,17,51,37,16,15,1,0,14,21,1,1.8
+2023/2024,Male,ALL,NABTEB,College of Education,ward,Anwain,South South,Edo,Etsako West,Anwain,,14,41,30,13,12,1,0,11,17,1,1.8
+2023/2024,Male,Disabled,WAEC,University,ward,Anwain,South South,Edo,Etsako West,Anwain,,17,50,36,16,14,1,0,14,20,2,1.8
+2023/2024,Male,Disabled,WAEC,Polytechnic,ward,Anwain,South South,Edo,Etsako West,Anwain,,8,23,17,7,7,0,0,6,10,0,1.8
+2023/2024,Male,Disabled,WAEC,College of Education,ward,Anwain,South South,Edo,Etsako West,Anwain,,6,18,13,6,5,0,0,5,7,1,1.8
+2023/2024,Male,Disabled,NECO,University,ward,Anwain,South South,Edo,Etsako West,Anwain,,8,23,17,7,7,0,0,6,10,0,1.8
+2023/2024,Male,Disabled,NECO,Polytechnic,ward,Anwain,South South,Edo,Etsako West,Anwain,,4,11,8,3,3,0,0,3,5,0,1.8
+2023/2024,Male,Disabled,NECO,College of Education,ward,Anwain,South South,Edo,Etsako West,Anwain,,3,8,6,3,2,0,0,2,3,1,1.8
+2023/2024,Male,Disabled,NABTEB,University,ward,Anwain,South South,Edo,Etsako West,Anwain,,2,7,5,2,2,0,0,2,3,0,1.8
+2023/2024,Male,Disabled,NABTEB,Polytechnic,ward,Anwain,South South,Edo,Etsako West,Anwain,,1,3,2,1,1,0,0,1,1,0,1.8
+2023/2024,Male,Disabled,NABTEB,College of Education,ward,Anwain,South South,Edo,Etsako West,Anwain,,1,3,2,1,1,0,0,1,1,0,1.8
+2023/2024,Male,ALL,WAEC,University,ward,Auchi,South South,Edo,Etsako West,Auchi,,305,901,656,281,258,14,0,245,375,23,1.8
+2023/2024,Male,ALL,WAEC,Polytechnic,ward,Auchi,South South,Edo,Etsako West,Auchi,,139,409,298,128,117,6,0,111,170,11,1.8
+2023/2024,Male,ALL,WAEC,College of Education,ward,Auchi,South South,Edo,Etsako West,Auchi,,111,327,238,102,94,5,0,89,136,8,1.8
+2023/2024,Male,ALL,NECO,University,ward,Auchi,South South,Edo,Etsako West,Auchi,,143,421,307,131,121,7,0,114,176,10,1.8
+2023/2024,Male,ALL,NECO,Polytechnic,ward,Auchi,South South,Edo,Etsako West,Auchi,,65,191,139,60,55,3,0,52,79,5,1.8
+2023/2024,Male,ALL,NECO,College of Education,ward,Auchi,South South,Edo,Etsako West,Auchi,,52,153,112,48,44,2,0,41,64,4,1.8
+2023/2024,Male,ALL,NABTEB,University,ward,Auchi,South South,Edo,Etsako West,Auchi,,44,131,95,41,38,2,0,36,54,3,1.8
+2023/2024,Male,ALL,NABTEB,Polytechnic,ward,Auchi,South South,Edo,Etsako West,Auchi,,20,59,43,19,17,1,0,16,24,2,1.8
+2023/2024,Male,ALL,NABTEB,College of Education,ward,Auchi,South South,Edo,Etsako West,Auchi,,16,48,35,15,14,1,0,13,20,1,1.8
+2023/2024,Male,Disabled,WAEC,University,ward,Auchi,South South,Edo,Etsako West,Auchi,,20,59,43,18,17,1,0,16,25,1,1.8
+2023/2024,Male,Disabled,WAEC,Polytechnic,ward,Auchi,South South,Edo,Etsako West,Auchi,,9,27,19,8,8,0,0,8,11,0,1.8
+2023/2024,Male,Disabled,WAEC,College of Education,ward,Auchi,South South,Edo,Etsako West,Auchi,,7,21,15,7,6,0,0,6,8,1,1.8
+2023/2024,Male,Disabled,NECO,University,ward,Auchi,South South,Edo,Etsako West,Auchi,,9,27,20,9,8,0,0,7,11,1,1.8
+2023/2024,Male,Disabled,NECO,Polytechnic,ward,Auchi,South South,Edo,Etsako West,Auchi,,4,12,9,4,4,0,0,3,5,0,1.8
+2023/2024,Male,Disabled,NECO,College of Education,ward,Auchi,South South,Edo,Etsako West,Auchi,,3,10,7,3,3,0,0,3,4,0,1.8
+2023/2024,Male,Disabled,NABTEB,University,ward,Auchi,South South,Edo,Etsako West,Auchi,,3,8,6,3,2,0,0,2,3,1,1.8
+2023/2024,Male,Disabled,NABTEB,Polytechnic,ward,Auchi,South South,Edo,Etsako West,Auchi,,1,4,3,1,1,0,0,1,2,0,1.8
+2023/2024,Male,Disabled,NABTEB,College of Education,ward,Auchi,South South,Edo,Etsako West,Auchi,,1,3,2,1,1,0,0,1,1,0,1.8
+2023/2024,Male,ALL,WAEC,University,ward,Auchi I,South South,Edo,Etsako West,Auchi I,,346,1021,743,318,293,16,0,278,425,25,1.8
+2023/2024,Male,ALL,WAEC,Polytechnic,ward,Auchi I,South South,Edo,Etsako West,Auchi I,,157,464,338,145,133,7,0,126,193,12,1.8
+2023/2024,Male,ALL,WAEC,College of Education,ward,Auchi I,South South,Edo,Etsako West,Auchi I,,126,371,270,116,107,6,0,101,154,9,1.8
+2023/2024,Male,ALL,NECO,University,ward,Auchi I,South South,Edo,Etsako West,Auchi I,,162,478,348,149,137,8,0,130,199,12,1.8
+2023/2024,Male,ALL,NECO,Polytechnic,ward,Auchi I,South South,Edo,Etsako West,Auchi I,,74,217,158,68,62,3,0,59,90,6,1.8
+2023/2024,Male,ALL,NECO,College of Education,ward,Auchi I,South South,Edo,Etsako West,Auchi I,,59,174,126,54,50,3,0,48,72,4,1.8
+2023/2024,Male,ALL,NABTEB,University,ward,Auchi I,South South,Edo,Etsako West,Auchi I,,50,148,108,46,43,2,0,40,62,3,1.8
+2023/2024,Male,ALL,NABTEB,Polytechnic,ward,Auchi I,South South,Edo,Etsako West,Auchi I,,23,67,49,21,19,1,0,18,28,2,1.8
+2023/2024,Male,ALL,NABTEB,College of Education,ward,Auchi I,South South,Edo,Etsako West,Auchi I,,18,54,39,17,15,1,0,15,22,2,1.8
+2023/2024,Male,Disabled,WAEC,University,ward,Auchi I,South South,Edo,Etsako West,Auchi I,,22,66,48,21,19,1,0,18,27,2,1.8
+2023/2024,Male,Disabled,WAEC,Polytechnic,ward,Auchi I,South South,Edo,Etsako West,Auchi I,,10,30,22,9,9,0,0,8,13,0,1.8
+2023/2024,Male,Disabled,WAEC,College of Education,ward,Auchi I,South South,Edo,Etsako West,Auchi I,,8,24,18,8,7,0,0,6,10,1,1.8
+2023/2024,Male,Disabled,NECO,University,ward,Auchi I,South South,Edo,Etsako West,Auchi I,,11,31,23,10,9,0,0,8,13,1,1.8
+2023/2024,Male,Disabled,NECO,Polytechnic,ward,Auchi I,South South,Edo,Etsako West,Auchi I,,5,14,10,4,4,0,0,4,6,0,1.8
+2023/2024,Male,Disabled,NECO,College of Education,ward,Auchi I,South South,Edo,Etsako West,Auchi I,,4,11,8,4,3,0,0,3,4,1,1.8
+2023/2024,Male,Disabled,NABTEB,University,ward,Auchi I,South South,Edo,Etsako West,Auchi I,,3,10,7,3,3,0,0,3,4,0,1.8
+2023/2024,Male,Disabled,NABTEB,Polytechnic,ward,Auchi I,South South,Edo,Etsako West,Auchi I,,1,4,3,1,1,0,0,1,2,0,1.8
+2023/2024,Male,Disabled,NABTEB,College of Education,ward,Auchi I,South South,Edo,Etsako West,Auchi I,,1,4,3,1,1,0,0,1,2,0,1.8
+2024/2025,Female,ALL,WAEC,University,ward,Gra/Etete,South South,Edo,Oredo,Gra/Etete,,152,453,328,136,125,52,0,125,184,11,1.8
+2024/2025,Female,ALL,WAEC,Polytechnic,ward,Gra/Etete,South South,Edo,Oredo,Gra/Etete,,69,206,149,61,57,24,0,57,84,5,1.8
+2024/2025,Female,ALL,WAEC,College of Education,ward,Gra/Etete,South South,Edo,Oredo,Gra/Etete,,55,165,119,50,46,19,0,46,66,4,1.8
+2024/2025,Female,ALL,NECO,University,ward,Gra/Etete,South South,Edo,Oredo,Gra/Etete,,71,212,153,63,59,25,0,59,86,5,1.8
+2024/2025,Female,ALL,NECO,Polytechnic,ward,Gra/Etete,South South,Edo,Oredo,Gra/Etete,,32,96,70,29,26,11,0,26,39,3,1.8
+2024/2025,Female,ALL,NECO,College of Education,ward,Gra/Etete,South South,Edo,Oredo,Gra/Etete,,26,77,56,23,21,9,0,21,31,2,1.8
+2024/2025,Female,ALL,NABTEB,University,ward,Gra/Etete,South South,Edo,Oredo,Gra/Etete,,22,66,48,20,19,8,0,18,27,1,1.8
+2024/2025,Female,ALL,NABTEB,Polytechnic,ward,Gra/Etete,South South,Edo,Oredo,Gra/Etete,,10,30,22,9,8,3,0,8,13,1,1.8
+2024/2025,Female,ALL,NABTEB,College of Education,ward,Gra/Etete,South South,Edo,Oredo,Gra/Etete,,8,24,17,7,7,3,0,7,10,0,1.8
+2024/2025,Female,Disabled,WAEC,University,ward,Gra/Etete,South South,Edo,Oredo,Gra/Etete,,10,29,21,9,8,3,0,8,12,1,1.8
+2024/2025,Female,Disabled,WAEC,Polytechnic,ward,Gra/Etete,South South,Edo,Oredo,Gra/Etete,,5,13,10,4,4,2,0,3,6,0,1.8
+2024/2025,Female,Disabled,WAEC,College of Education,ward,Gra/Etete,South South,Edo,Oredo,Gra/Etete,,4,11,8,3,3,1,0,3,5,0,1.8
+2024/2025,Female,Disabled,NECO,University,ward,Gra/Etete,South South,Edo,Oredo,Gra/Etete,,5,14,10,4,4,2,0,4,6,0,1.8
+2024/2025,Female,Disabled,NECO,Polytechnic,ward,Gra/Etete,South South,Edo,Oredo,Gra/Etete,,2,6,5,2,2,1,0,1,3,0,1.8
+2024/2025,Female,Disabled,NECO,College of Education,ward,Gra/Etete,South South,Edo,Oredo,Gra/Etete,,2,5,4,2,1,0,0,1,2,1,1.8
+2024/2025,Female,Disabled,NABTEB,University,ward,Gra/Etete,South South,Edo,Oredo,Gra/Etete,,1,4,3,1,1,0,0,1,2,0,1.8
+2024/2025,Female,Disabled,NABTEB,Polytechnic,ward,Gra/Etete,South South,Edo,Oredo,Gra/Etete,,1,2,1,1,1,0,0,1,0,0,1.8
+2024/2025,Female,Disabled,NABTEB,College of Education,ward,Gra/Etete,South South,Edo,Oredo,Gra/Etete,,1,2,1,0,0,0,0,1,1,0,1.8
+2024/2025,Female,ALL,WAEC,University,ward,Ibiwe/ Iwegie/ Ugbague,South South,Edo,Oredo,Ibiwe/ Iwegie/ Ugbague,,224,666,483,200,184,77,0,183,271,16,1.8
+2024/2025,Female,ALL,WAEC,Polytechnic,ward,Ibiwe/ Iwegie/ Ugbague,South South,Edo,Oredo,Ibiwe/ Iwegie/ Ugbague,,102,303,220,91,84,35,0,83,124,7,1.8
+2024/2025,Female,ALL,WAEC,College of Education,ward,Ibiwe/ Iwegie/ Ugbague,South South,Edo,Oredo,Ibiwe/ Iwegie/ Ugbague,,81,242,176,73,67,28,0,66,99,6,1.8
+2024/2025,Female,ALL,NECO,University,ward,Ibiwe/ Iwegie/ Ugbague,South South,Edo,Oredo,Ibiwe/ Iwegie/ Ugbague,,105,312,226,94,86,36,0,86,127,8,1.8
+2024/2025,Female,ALL,NECO,Polytechnic,ward,Ibiwe/ Iwegie/ Ugbague,South South,Edo,Oredo,Ibiwe/ Iwegie/ Ugbague,,48,142,103,43,39,16,0,39,58,4,1.8
+2024/2025,Female,ALL,NECO,College of Education,ward,Ibiwe/ Iwegie/ Ugbague,South South,Edo,Oredo,Ibiwe/ Iwegie/ Ugbague,,38,113,82,34,31,13,0,31,46,3,1.8
+2024/2025,Female,ALL,NABTEB,University,ward,Ibiwe/ Iwegie/ Ugbague,South South,Edo,Oredo,Ibiwe/ Iwegie/ Ugbague,,33,97,70,29,26,11,0,27,39,3,1.8
+2024/2025,Female,ALL,NABTEB,Polytechnic,ward,Ibiwe/ Iwegie/ Ugbague,South South,Edo,Oredo,Ibiwe/ Iwegie/ Ugbague,,15,44,32,14,12,5,0,12,18,2,1.8
+2024/2025,Female,ALL,NABTEB,College of Education,ward,Ibiwe/ Iwegie/ Ugbague,South South,Edo,Oredo,Ibiwe/ Iwegie/ Ugbague,,12,35,26,11,10,4,0,9,15,1,1.8
+2024/2025,Female,Disabled,WAEC,University,ward,Ibiwe/ Iwegie/ Ugbague,South South,Edo,Oredo,Ibiwe/ Iwegie/ Ugbague,,15,43,31,13,12,5,0,12,18,1,1.8
+2024/2025,Female,Disabled,WAEC,Polytechnic,ward,Ibiwe/ Iwegie/ Ugbague,South South,Edo,Oredo,Ibiwe/ Iwegie/ Ugbague,,7,20,14,6,6,2,0,6,8,0,1.8
+2024/2025,Female,Disabled,WAEC,College of Education,ward,Ibiwe/ Iwegie/ Ugbague,South South,Edo,Oredo,Ibiwe/ Iwegie/ Ugbague,,5,16,11,5,4,2,0,5,6,1,1.8
+2024/2025,Female,Disabled,NECO,University,ward,Ibiwe/ Iwegie/ Ugbague,South South,Edo,Oredo,Ibiwe/ Iwegie/ Ugbague,,7,20,15,6,6,2,0,5,9,0,1.8
+2024/2025,Female,Disabled,NECO,Polytechnic,ward,Ibiwe/ Iwegie/ Ugbague,South South,Edo,Oredo,Ibiwe/ Iwegie/ Ugbague,,3,9,7,3,3,1,0,2,4,0,1.8
+2024/2025,Female,Disabled,NECO,College of Education,ward,Ibiwe/ Iwegie/ Ugbague,South South,Edo,Oredo,Ibiwe/ Iwegie/ Ugbague,,2,7,5,2,2,1,0,2,3,0,1.8
+2024/2025,Female,Disabled,NABTEB,University,ward,Ibiwe/ Iwegie/ Ugbague,South South,Edo,Oredo,Ibiwe/ Iwegie/ Ugbague,,2,6,5,2,2,1,0,1,3,0,1.8
+2024/2025,Female,Disabled,NABTEB,Polytechnic,ward,Ibiwe/ Iwegie/ Ugbague,South South,Edo,Oredo,Ibiwe/ Iwegie/ Ugbague,,1,3,2,1,1,0,0,1,1,0,1.8
+2024/2025,Female,Disabled,NABTEB,College of Education,ward,Ibiwe/ Iwegie/ Ugbague,South South,Edo,Oredo,Ibiwe/ Iwegie/ Ugbague,,1,2,2,1,1,0,0,0,1,0,1.8
+2024/2025,Female,ALL,WAEC,University,ward,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,South South,Edo,Oredo,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,,90,268,194,81,74,31,0,74,108,7,1.8
+2024/2025,Female,ALL,WAEC,Polytechnic,ward,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,South South,Edo,Oredo,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,,41,122,88,37,34,14,0,34,49,3,1.8
+2024/2025,Female,ALL,WAEC,College of Education,ward,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,South South,Edo,Oredo,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,,33,97,71,29,27,11,0,26,40,2,1.8
+2024/2025,Female,ALL,NECO,University,ward,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,South South,Edo,Oredo,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,,42,125,91,38,35,15,0,34,51,3,1.8
+2024/2025,Female,ALL,NECO,Polytechnic,ward,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,South South,Edo,Oredo,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,,19,57,41,18,16,7,0,16,22,2,1.8
+2024/2025,Female,ALL,NECO,College of Education,ward,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,South South,Edo,Oredo,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,,15,46,33,14,13,5,0,13,19,1,1.8
+2024/2025,Female,ALL,NABTEB,University,ward,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,South South,Edo,Oredo,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,,13,39,28,12,11,5,0,11,16,1,1.8
+2024/2025,Female,ALL,NABTEB,Polytechnic,ward,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,South South,Edo,Oredo,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,,6,18,13,5,5,2,0,5,8,0,1.8
+2024/2025,Female,ALL,NABTEB,College of Education,ward,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,South South,Edo,Oredo,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,,5,14,10,4,4,2,0,4,6,0,1.8
+2024/2025,Female,Disabled,WAEC,University,ward,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,South South,Edo,Oredo,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,,6,17,13,5,5,2,0,4,8,0,1.8
+2024/2025,Female,Disabled,WAEC,Polytechnic,ward,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,South South,Edo,Oredo,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,,3,8,6,2,2,1,0,2,4,0,1.8
+2024/2025,Female,Disabled,WAEC,College of Education,ward,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,South South,Edo,Oredo,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,,2,6,5,2,2,1,0,1,3,0,1.8
+2024/2025,Female,Disabled,NECO,University,ward,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,South South,Edo,Oredo,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,,3,8,6,3,2,1,0,2,3,1,1.8
+2024/2025,Female,Disabled,NECO,Polytechnic,ward,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,South South,Edo,Oredo,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,,1,4,3,1,1,0,0,1,2,0,1.8
+2024/2025,Female,Disabled,NECO,College of Education,ward,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,South South,Edo,Oredo,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,,1,3,2,1,1,0,0,1,1,0,1.8
+2024/2025,Female,Disabled,NABTEB,University,ward,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,South South,Edo,Oredo,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,,1,3,2,1,1,0,0,1,1,0,1.8
+2024/2025,Female,Disabled,NABTEB,Polytechnic,ward,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,South South,Edo,Oredo,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,,0,1,1,0,0,0,0,0,1,0,1.8
+2024/2025,Female,Disabled,NABTEB,College of Education,ward,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,South South,Edo,Oredo,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,,0,1,1,0,0,0,0,0,1,0,1.8
+2024/2025,Female,ALL,WAEC,University,ward,Emai I,South South,Edo,Owan East,Emai I,,122,361,262,109,101,42,0,99,146,9,1.8
+2024/2025,Female,ALL,WAEC,Polytechnic,ward,Emai I,South South,Edo,Owan East,Emai I,,55,164,119,50,46,19,0,45,66,4,1.8
+2024/2025,Female,ALL,WAEC,College of Education,ward,Emai I,South South,Edo,Owan East,Emai I,,44,131,95,40,36,15,0,36,53,4,1.8
+2024/2025,Female,ALL,NECO,University,ward,Emai I,South South,Edo,Owan East,Emai I,,57,169,123,51,47,20,0,46,69,4,1.8
+2024/2025,Female,ALL,NECO,Polytechnic,ward,Emai I,South South,Edo,Owan East,Emai I,,26,77,56,23,21,9,0,21,31,2,1.8
+2024/2025,Female,ALL,NECO,College of Education,ward,Emai I,South South,Edo,Owan East,Emai I,,21,61,45,19,17,7,0,16,25,2,1.8
+2024/2025,Female,ALL,NABTEB,University,ward,Emai I,South South,Edo,Owan East,Emai I,,18,52,38,16,15,6,0,14,21,1,1.8
+2024/2025,Female,ALL,NABTEB,Polytechnic,ward,Emai I,South South,Edo,Owan East,Emai I,,8,24,17,7,7,3,0,7,10,0,1.8
+2024/2025,Female,ALL,NABTEB,College of Education,ward,Emai I,South South,Edo,Owan East,Emai I,,6,19,14,6,5,2,0,5,8,1,1.8
+2024/2025,Female,Disabled,WAEC,University,ward,Emai I,South South,Edo,Owan East,Emai I,,8,23,17,7,7,3,0,6,10,0,1.8
+2024/2025,Female,Disabled,WAEC,Polytechnic,ward,Emai I,South South,Edo,Owan East,Emai I,,4,11,8,3,3,1,0,3,5,0,1.8
+2024/2025,Female,Disabled,WAEC,College of Education,ward,Emai I,South South,Edo,Owan East,Emai I,,3,9,6,3,2,1,0,3,3,1,1.8
+2024/2025,Female,Disabled,NECO,University,ward,Emai I,South South,Edo,Owan East,Emai I,,4,11,8,3,3,1,0,3,5,0,1.8
+2024/2025,Female,Disabled,NECO,Polytechnic,ward,Emai I,South South,Edo,Owan East,Emai I,,2,5,4,2,1,0,0,1,2,1,1.8
+2024/2025,Female,Disabled,NECO,College of Education,ward,Emai I,South South,Edo,Owan East,Emai I,,1,4,3,1,1,0,0,1,2,0,1.8
+2024/2025,Female,Disabled,NABTEB,University,ward,Emai I,South South,Edo,Owan East,Emai I,,1,3,2,1,1,0,0,1,1,0,1.8
+2024/2025,Female,Disabled,NABTEB,Polytechnic,ward,Emai I,South South,Edo,Owan East,Emai I,,1,2,1,0,0,0,0,1,1,0,1.8
+2024/2025,Female,Disabled,NABTEB,College of Education,ward,Emai I,South South,Edo,Owan East,Emai I,,0,1,1,0,0,0,0,0,1,0,1.8
+2024/2025,Female,ALL,WAEC,University,ward,Emai II,South South,Edo,Owan East,Emai II,,159,473,343,142,131,55,0,130,192,12,1.8
+2024/2025,Female,ALL,WAEC,Polytechnic,ward,Emai II,South South,Edo,Owan East,Emai II,,72,215,156,64,60,25,0,59,88,5,1.8
+2024/2025,Female,ALL,WAEC,College of Education,ward,Emai II,South South,Edo,Owan East,Emai II,,58,172,125,52,48,20,0,47,70,4,1.8
+2024/2025,Female,ALL,NECO,University,ward,Emai II,South South,Edo,Owan East,Emai II,,74,221,160,66,61,26,0,61,90,5,1.8
+2024/2025,Female,ALL,NECO,Polytechnic,ward,Emai II,South South,Edo,Owan East,Emai II,,34,101,73,30,27,11,0,28,41,3,1.8
+2024/2025,Female,ALL,NECO,College of Education,ward,Emai II,South South,Edo,Owan East,Emai II,,27,80,58,24,22,9,0,22,32,2,1.8
+2024/2025,Female,ALL,NABTEB,University,ward,Emai II,South South,Edo,Owan East,Emai II,,23,69,50,20,19,8,0,19,28,2,1.8
+2024/2025,Female,ALL,NABTEB,Polytechnic,ward,Emai II,South South,Edo,Owan East,Emai II,,11,31,23,10,9,4,0,8,13,1,1.8
+2024/2025,Female,ALL,NABTEB,College of Education,ward,Emai II,South South,Edo,Owan East,Emai II,,8,25,18,8,7,3,0,7,10,1,1.8
+2024/2025,Female,Disabled,WAEC,University,ward,Emai II,South South,Edo,Owan East,Emai II,,10,31,22,9,9,4,0,9,13,0,1.8
+2024/2025,Female,Disabled,WAEC,Polytechnic,ward,Emai II,South South,Edo,Owan East,Emai II,,5,14,10,4,4,2,0,4,6,0,1.8
+2024/2025,Female,Disabled,WAEC,College of Education,ward,Emai II,South South,Edo,Owan East,Emai II,,4,11,8,3,3,1,0,3,5,0,1.8
+2024/2025,Female,Disabled,NECO,University,ward,Emai II,South South,Edo,Owan East,Emai II,,5,14,10,4,4,2,0,4,6,0,1.8
+2024/2025,Female,Disabled,NECO,Polytechnic,ward,Emai II,South South,Edo,Owan East,Emai II,,2,7,5,2,2,1,0,2,3,0,1.8
+2024/2025,Female,Disabled,NECO,College of Education,ward,Emai II,South South,Edo,Owan East,Emai II,,2,5,4,2,1,0,0,1,2,1,1.8
+2024/2025,Female,Disabled,NABTEB,University,ward,Emai II,South South,Edo,Owan East,Emai II,,2,4,3,1,1,0,0,1,2,0,1.8
+2024/2025,Female,Disabled,NABTEB,Polytechnic,ward,Emai II,South South,Edo,Owan East,Emai II,,1,2,1,1,1,0,0,1,0,0,1.8
+2024/2025,Female,Disabled,NABTEB,College of Education,ward,Emai II,South South,Edo,Owan East,Emai II,,1,2,1,1,0,0,0,1,0,1,1.8
+2024/2025,Female,ALL,WAEC,University,ward,Igue/Ikao,South South,Edo,Owan East,Igue/Ikao,,195,579,420,174,160,67,0,159,236,14,1.8
+2024/2025,Female,ALL,WAEC,Polytechnic,ward,Igue/Ikao,South South,Edo,Owan East,Igue/Ikao,,89,263,191,79,73,31,0,72,107,6,1.8
+2024/2025,Female,ALL,WAEC,College of Education,ward,Igue/Ikao,South South,Edo,Owan East,Igue/Ikao,,71,211,153,63,59,25,0,58,86,5,1.8
+2024/2025,Female,ALL,NECO,University,ward,Igue/Ikao,South South,Edo,Owan East,Igue/Ikao,,91,271,197,81,75,32,0,74,111,6,1.8
+2024/2025,Female,ALL,NECO,Polytechnic,ward,Igue/Ikao,South South,Edo,Owan East,Igue/Ikao,,41,123,89,37,34,14,0,34,50,3,1.8
+2024/2025,Female,ALL,NECO,College of Education,ward,Igue/Ikao,South South,Edo,Owan East,Igue/Ikao,,33,98,71,29,27,11,0,27,40,2,1.8
+2024/2025,Female,ALL,NABTEB,University,ward,Igue/Ikao,South South,Edo,Owan East,Igue/Ikao,,28,84,61,25,23,10,0,23,34,2,1.8
+2024/2025,Female,ALL,NABTEB,Polytechnic,ward,Igue/Ikao,South South,Edo,Owan East,Igue/Ikao,,13,38,28,12,11,5,0,10,16,1,1.8
+2024/2025,Female,ALL,NABTEB,College of Education,ward,Igue/Ikao,South South,Edo,Owan East,Igue/Ikao,,10,31,22,9,9,4,0,9,13,0,1.8
+2024/2025,Female,Disabled,WAEC,University,ward,Igue/Ikao,South South,Edo,Owan East,Igue/Ikao,,13,38,27,12,11,5,0,11,15,1,1.8
+2024/2025,Female,Disabled,WAEC,Polytechnic,ward,Igue/Ikao,South South,Edo,Owan East,Igue/Ikao,,6,17,12,5,5,2,0,5,7,0,1.8
+2024/2025,Female,Disabled,WAEC,College of Education,ward,Igue/Ikao,South South,Edo,Owan East,Igue/Ikao,,5,14,10,4,4,2,0,4,6,0,1.8
+2024/2025,Female,Disabled,NECO,University,ward,Igue/Ikao,South South,Edo,Owan East,Igue/Ikao,,6,18,13,5,5,2,0,5,8,0,1.8
+2024/2025,Female,Disabled,NECO,Polytechnic,ward,Igue/Ikao,South South,Edo,Owan East,Igue/Ikao,,3,8,6,2,2,1,0,2,4,0,1.8
+2024/2025,Female,Disabled,NECO,College of Education,ward,Igue/Ikao,South South,Edo,Owan East,Igue/Ikao,,2,6,5,2,2,1,0,1,3,0,1.8
+2024/2025,Female,Disabled,NABTEB,University,ward,Igue/Ikao,South South,Edo,Owan East,Igue/Ikao,,2,5,4,2,2,1,0,1,2,0,1.8
+2024/2025,Female,Disabled,NABTEB,Polytechnic,ward,Igue/Ikao,South South,Edo,Owan East,Igue/Ikao,,1,2,2,1,1,0,0,0,1,0,1.8
+2024/2025,Female,Disabled,NABTEB,College of Education,ward,Igue/Ikao,South South,Edo,Owan East,Igue/Ikao,,1,2,1,1,1,0,0,1,0,0,1.8
+2024/2025,Female,ALL,WAEC,University,ward,Ewu I,South South,Edo,Esan Central,Ewu I,,208,618,448,186,171,72,0,170,251,16,1.8
+2024/2025,Female,ALL,WAEC,Polytechnic,ward,Ewu I,South South,Edo,Esan Central,Ewu I,,95,281,204,85,78,33,0,77,114,7,1.8
+2024/2025,Female,ALL,WAEC,College of Education,ward,Ewu I,South South,Edo,Esan Central,Ewu I,,76,225,163,67,62,26,0,62,92,5,1.8
+2024/2025,Female,ALL,NECO,University,ward,Ewu I,South South,Edo,Esan Central,Ewu I,,97,289,210,87,80,34,0,79,118,7,1.8
+2024/2025,Female,ALL,NECO,Polytechnic,ward,Ewu I,South South,Edo,Esan Central,Ewu I,,44,131,95,40,36,15,0,36,53,4,1.8
+2024/2025,Female,ALL,NECO,College of Education,ward,Ewu I,South South,Edo,Esan Central,Ewu I,,35,105,76,31,29,12,0,29,43,2,1.8
+2024/2025,Female,ALL,NABTEB,University,ward,Ewu I,South South,Edo,Esan Central,Ewu I,,30,90,65,27,24,10,0,25,36,3,1.8
+2024/2025,Female,ALL,NABTEB,Polytechnic,ward,Ewu I,South South,Edo,Esan Central,Ewu I,,14,41,30,13,12,5,0,11,17,1,1.8
+2024/2025,Female,ALL,NABTEB,College of Education,ward,Ewu I,South South,Edo,Esan Central,Ewu I,,11,33,24,10,9,4,0,9,14,1,1.8
+2024/2025,Female,Disabled,WAEC,University,ward,Ewu I,South South,Edo,Esan Central,Ewu I,,14,40,29,12,11,5,0,11,17,1,1.8
+2024/2025,Female,Disabled,WAEC,Polytechnic,ward,Ewu I,South South,Edo,Esan Central,Ewu I,,6,18,13,6,5,2,0,5,7,1,1.8
+2024/2025,Female,Disabled,WAEC,College of Education,ward,Ewu I,South South,Edo,Esan Central,Ewu I,,5,15,11,5,4,2,0,4,6,1,1.8
+2024/2025,Female,Disabled,NECO,University,ward,Ewu I,South South,Edo,Esan Central,Ewu I,,6,19,14,6,5,2,0,5,8,1,1.8
+2024/2025,Female,Disabled,NECO,Polytechnic,ward,Ewu I,South South,Edo,Esan Central,Ewu I,,3,9,6,3,2,1,0,3,3,1,1.8
+2024/2025,Female,Disabled,NECO,College of Education,ward,Ewu I,South South,Edo,Esan Central,Ewu I,,2,7,5,2,2,1,0,2,3,0,1.8
+2024/2025,Female,Disabled,NABTEB,University,ward,Ewu I,South South,Edo,Esan Central,Ewu I,,2,6,4,2,2,1,0,2,2,0,1.8
+2024/2025,Female,Disabled,NABTEB,Polytechnic,ward,Ewu I,South South,Edo,Esan Central,Ewu I,,1,3,2,1,1,0,0,1,1,0,1.8
+2024/2025,Female,Disabled,NABTEB,College of Education,ward,Ewu I,South South,Edo,Esan Central,Ewu I,,1,2,2,1,1,0,0,0,1,0,1.8
+2024/2025,Female,ALL,WAEC,University,ward,Ewu II,South South,Edo,Esan Central,Ewu II,,118,351,254,105,98,41,0,97,142,8,1.8
+2024/2025,Female,ALL,WAEC,Polytechnic,ward,Ewu II,South South,Edo,Esan Central,Ewu II,,54,159,116,48,44,18,0,43,65,4,1.8
+2024/2025,Female,ALL,WAEC,College of Education,ward,Ewu II,South South,Edo,Esan Central,Ewu II,,43,127,93,38,35,15,0,34,53,3,1.8
+2024/2025,Female,ALL,NECO,University,ward,Ewu II,South South,Edo,Esan Central,Ewu II,,55,164,119,50,46,19,0,45,66,4,1.8
+2024/2025,Female,ALL,NECO,Polytechnic,ward,Ewu II,South South,Edo,Esan Central,Ewu II,,25,75,54,22,20,9,0,21,30,2,1.8
+2024/2025,Female,ALL,NECO,College of Education,ward,Ewu II,South South,Edo,Esan Central,Ewu II,,20,60,43,18,17,7,0,17,24,1,1.8
+2024/2025,Female,ALL,NABTEB,University,ward,Ewu II,South South,Edo,Esan Central,Ewu II,,17,51,37,16,14,6,0,14,20,2,1.8
+2024/2025,Female,ALL,NABTEB,Polytechnic,ward,Ewu II,South South,Edo,Esan Central,Ewu II,,8,23,17,7,7,3,0,6,10,0,1.8
+2024/2025,Female,ALL,NABTEB,College of Education,ward,Ewu II,South South,Edo,Esan Central,Ewu II,,6,19,13,6,5,2,0,6,7,1,1.8
+2024/2025,Female,Disabled,WAEC,University,ward,Ewu II,South South,Edo,Esan Central,Ewu II,,8,23,17,7,6,2,0,6,10,1,1.8
+2024/2025,Female,Disabled,WAEC,Polytechnic,ward,Ewu II,South South,Edo,Esan Central,Ewu II,,3,10,8,3,3,1,0,2,5,0,1.8
+2024/2025,Female,Disabled,WAEC,College of Education,ward,Ewu II,South South,Edo,Esan Central,Ewu II,,3,8,6,3,2,1,0,2,3,1,1.8
+2024/2025,Female,Disabled,NECO,University,ward,Ewu II,South South,Edo,Esan Central,Ewu II,,4,11,8,3,3,1,0,3,5,0,1.8
+2024/2025,Female,Disabled,NECO,Polytechnic,ward,Ewu II,South South,Edo,Esan Central,Ewu II,,2,5,4,1,1,0,0,1,3,0,1.8
+2024/2025,Female,Disabled,NECO,College of Education,ward,Ewu II,South South,Edo,Esan Central,Ewu II,,1,4,3,1,1,0,0,1,2,0,1.8
+2024/2025,Female,Disabled,NABTEB,University,ward,Ewu II,South South,Edo,Esan Central,Ewu II,,1,3,2,1,1,0,0,1,1,0,1.8
+2024/2025,Female,Disabled,NABTEB,Polytechnic,ward,Ewu II,South South,Edo,Esan Central,Ewu II,,1,2,1,0,0,0,0,1,1,0,1.8
+2024/2025,Female,Disabled,NABTEB,College of Education,ward,Ewu II,South South,Edo,Esan Central,Ewu II,,0,1,1,0,0,0,0,0,1,0,1.8
+2024/2025,Female,ALL,WAEC,University,ward,Ikekato,South South,Edo,Esan Central,Ikekato,,255,757,549,227,209,88,0,208,308,19,1.8
+2024/2025,Female,ALL,WAEC,Polytechnic,ward,Ikekato,South South,Edo,Esan Central,Ikekato,,116,344,250,103,95,40,0,94,141,9,1.8
+2024/2025,Female,ALL,WAEC,College of Education,ward,Ikekato,South South,Edo,Esan Central,Ikekato,,93,275,200,83,76,32,0,75,112,7,1.8
+2024/2025,Female,ALL,NECO,University,ward,Ikekato,South South,Edo,Esan Central,Ikekato,,119,354,257,106,98,41,0,97,144,9,1.8
+2024/2025,Female,ALL,NECO,Polytechnic,ward,Ikekato,South South,Edo,Esan Central,Ikekato,,54,161,117,49,45,19,0,44,65,4,1.8
+2024/2025,Female,ALL,NECO,College of Education,ward,Ikekato,South South,Edo,Esan Central,Ikekato,,43,129,93,39,35,15,0,36,52,4,1.8
+2024/2025,Female,ALL,NABTEB,University,ward,Ikekato,South South,Edo,Esan Central,Ikekato,,37,110,80,33,30,13,0,30,45,3,1.8
+2024/2025,Female,ALL,NABTEB,Polytechnic,ward,Ikekato,South South,Edo,Esan Central,Ikekato,,17,50,36,15,14,6,0,14,20,1,1.8
+2024/2025,Female,ALL,NABTEB,College of Education,ward,Ikekato,South South,Edo,Esan Central,Ikekato,,13,40,29,12,11,5,0,11,17,1,1.8
+2024/2025,Female,Disabled,WAEC,University,ward,Ikekato,South South,Edo,Esan Central,Ikekato,,17,49,36,15,14,6,0,13,20,1,1.8
+2024/2025,Female,Disabled,WAEC,Polytechnic,ward,Ikekato,South South,Edo,Esan Central,Ikekato,,8,22,16,7,6,2,0,6,9,1,1.8
+2024/2025,Female,Disabled,WAEC,College of Education,ward,Ikekato,South South,Edo,Esan Central,Ikekato,,6,18,13,6,5,2,0,5,7,1,1.8
+2024/2025,Female,Disabled,NECO,University,ward,Ikekato,South South,Edo,Esan Central,Ikekato,,8,23,17,7,7,3,0,6,10,0,1.8
+2024/2025,Female,Disabled,NECO,Polytechnic,ward,Ikekato,South South,Edo,Esan Central,Ikekato,,4,10,8,3,3,1,0,2,5,0,1.8
+2024/2025,Female,Disabled,NECO,College of Education,ward,Ikekato,South South,Edo,Esan Central,Ikekato,,3,8,6,3,2,1,0,2,3,1,1.8
+2024/2025,Female,Disabled,NABTEB,University,ward,Ikekato,South South,Edo,Esan Central,Ikekato,,2,7,5,2,2,1,0,2,3,0,1.8
+2024/2025,Female,Disabled,NABTEB,Polytechnic,ward,Ikekato,South South,Edo,Esan Central,Ikekato,,1,3,2,1,1,0,0,1,1,0,1.8
+2024/2025,Female,Disabled,NABTEB,College of Education,ward,Ikekato,South South,Edo,Esan Central,Ikekato,,1,3,2,1,1,0,0,1,1,0,1.8
+2024/2025,Female,ALL,WAEC,University,ward,Anwain,South South,Edo,Etsako West,Anwain,,139,413,299,124,114,48,0,114,168,10,1.8
+2024/2025,Female,ALL,WAEC,Polytechnic,ward,Anwain,South South,Edo,Etsako West,Anwain,,63,188,136,57,52,22,0,52,76,5,1.8
+2024/2025,Female,ALL,WAEC,College of Education,ward,Anwain,South South,Edo,Etsako West,Anwain,,50,150,109,45,42,18,0,41,61,3,1.8
+2024/2025,Female,ALL,NECO,University,ward,Anwain,South South,Edo,Etsako West,Anwain,,65,193,140,58,54,23,0,53,79,4,1.8
+2024/2025,Female,ALL,NECO,Polytechnic,ward,Anwain,South South,Edo,Etsako West,Anwain,,30,88,64,26,24,10,0,24,36,2,1.8
+2024/2025,Female,ALL,NECO,College of Education,ward,Anwain,South South,Edo,Etsako West,Anwain,,24,70,51,21,20,8,0,19,28,2,1.8
+2024/2025,Female,ALL,NABTEB,University,ward,Anwain,South South,Edo,Etsako West,Anwain,,20,60,43,18,17,7,0,17,24,1,1.8
+2024/2025,Female,ALL,NABTEB,Polytechnic,ward,Anwain,South South,Edo,Etsako West,Anwain,,9,27,20,8,8,3,0,7,12,0,1.8
+2024/2025,Female,ALL,NABTEB,College of Education,ward,Anwain,South South,Edo,Etsako West,Anwain,,7,22,16,7,6,2,0,6,9,1,1.8
+2024/2025,Female,Disabled,WAEC,University,ward,Anwain,South South,Edo,Etsako West,Anwain,,9,27,19,8,8,3,0,8,11,0,1.8
+2024/2025,Female,Disabled,WAEC,Polytechnic,ward,Anwain,South South,Edo,Etsako West,Anwain,,4,12,9,4,3,1,0,3,5,1,1.8
+2024/2025,Female,Disabled,WAEC,College of Education,ward,Anwain,South South,Edo,Etsako West,Anwain,,3,10,7,3,3,1,0,3,4,0,1.8
+2024/2025,Female,Disabled,NECO,University,ward,Anwain,South South,Edo,Etsako West,Anwain,,4,13,9,4,4,2,0,4,5,0,1.8
+2024/2025,Female,Disabled,NECO,Polytechnic,ward,Anwain,South South,Edo,Etsako West,Anwain,,2,6,4,2,2,1,0,2,2,0,1.8
+2024/2025,Female,Disabled,NECO,College of Education,ward,Anwain,South South,Edo,Etsako West,Anwain,,2,5,3,1,1,0,0,2,2,0,1.8
+2024/2025,Female,Disabled,NABTEB,University,ward,Anwain,South South,Edo,Etsako West,Anwain,,1,4,3,1,1,0,0,1,2,0,1.8
+2024/2025,Female,Disabled,NABTEB,Polytechnic,ward,Anwain,South South,Edo,Etsako West,Anwain,,1,2,1,1,1,0,0,1,0,0,1.8
+2024/2025,Female,Disabled,NABTEB,College of Education,ward,Anwain,South South,Edo,Etsako West,Anwain,,0,1,1,0,0,0,0,0,1,0,1.8
+2024/2025,Female,ALL,WAEC,University,ward,Auchi,South South,Edo,Etsako West,Auchi,,163,484,351,145,134,56,0,133,197,12,1.8
+2024/2025,Female,ALL,WAEC,Polytechnic,ward,Auchi,South South,Edo,Etsako West,Auchi,,74,220,160,66,60,25,0,60,90,6,1.8
+2024/2025,Female,ALL,WAEC,College of Education,ward,Auchi,South South,Edo,Etsako West,Auchi,,59,176,128,53,49,20,0,48,72,4,1.8
+2024/2025,Female,ALL,NECO,University,ward,Auchi,South South,Edo,Etsako West,Auchi,,76,226,164,68,62,26,0,62,92,6,1.8
+2024/2025,Female,ALL,NECO,Polytechnic,ward,Auchi,South South,Edo,Etsako West,Auchi,,35,103,75,31,28,12,0,28,42,3,1.8
+2024/2025,Female,ALL,NECO,College of Education,ward,Auchi,South South,Edo,Etsako West,Auchi,,28,82,60,24,22,9,0,22,34,2,1.8
+2024/2025,Female,ALL,NABTEB,University,ward,Auchi,South South,Edo,Etsako West,Auchi,,24,70,51,21,20,8,0,19,28,2,1.8
+2024/2025,Female,ALL,NABTEB,Polytechnic,ward,Auchi,South South,Edo,Etsako West,Auchi,,11,32,23,10,9,4,0,9,13,1,1.8
+2024/2025,Female,ALL,NABTEB,College of Education,ward,Auchi,South South,Edo,Etsako West,Auchi,,9,26,19,8,7,3,0,7,11,1,1.8
+2024/2025,Female,Disabled,WAEC,University,ward,Auchi,South South,Edo,Etsako West,Auchi,,11,31,23,10,9,4,0,8,13,1,1.8
+2024/2025,Female,Disabled,WAEC,Polytechnic,ward,Auchi,South South,Edo,Etsako West,Auchi,,5,14,10,4,4,2,0,4,6,0,1.8
+2024/2025,Female,Disabled,WAEC,College of Education,ward,Auchi,South South,Edo,Etsako West,Auchi,,4,11,8,4,3,1,0,3,4,1,1.8
+2024/2025,Female,Disabled,NECO,University,ward,Auchi,South South,Edo,Etsako West,Auchi,,5,15,11,5,4,2,0,4,6,1,1.8
+2024/2025,Female,Disabled,NECO,Polytechnic,ward,Auchi,South South,Edo,Etsako West,Auchi,,2,7,5,2,2,1,0,2,3,0,1.8
+2024/2025,Female,Disabled,NECO,College of Education,ward,Auchi,South South,Edo,Etsako West,Auchi,,2,5,4,2,2,1,0,1,2,0,1.8
+2024/2025,Female,Disabled,NABTEB,University,ward,Auchi,South South,Edo,Etsako West,Auchi,,2,5,3,1,1,0,0,2,2,0,1.8
+2024/2025,Female,Disabled,NABTEB,Polytechnic,ward,Auchi,South South,Edo,Etsako West,Auchi,,1,2,2,1,1,0,0,0,1,0,1.8
+2024/2025,Female,Disabled,NABTEB,College of Education,ward,Auchi,South South,Edo,Etsako West,Auchi,,1,2,1,1,0,0,0,1,0,1,1.8
+2024/2025,Female,ALL,WAEC,University,ward,Auchi I,South South,Edo,Etsako West,Auchi I,,184,549,398,165,151,64,0,151,223,14,1.8
+2024/2025,Female,ALL,WAEC,Polytechnic,ward,Auchi I,South South,Edo,Etsako West,Auchi I,,84,249,181,75,69,29,0,68,101,6,1.8
+2024/2025,Female,ALL,WAEC,College of Education,ward,Auchi I,South South,Edo,Etsako West,Auchi I,,67,200,145,60,56,23,0,55,81,5,1.8
+2024/2025,Female,ALL,NECO,University,ward,Auchi I,South South,Edo,Etsako West,Auchi I,,86,257,186,77,71,30,0,71,104,6,1.8
+2024/2025,Female,ALL,NECO,Polytechnic,ward,Auchi I,South South,Edo,Etsako West,Auchi I,,39,117,85,35,32,14,0,32,48,3,1.8
+2024/2025,Female,ALL,NECO,College of Education,ward,Auchi I,South South,Edo,Etsako West,Auchi I,,31,93,68,28,25,11,0,25,38,3,1.8
+2024/2025,Female,ALL,NABTEB,University,ward,Auchi I,South South,Edo,Etsako West,Auchi I,,27,80,58,24,22,9,0,22,32,2,1.8
+2024/2025,Female,ALL,NABTEB,Polytechnic,ward,Auchi I,South South,Edo,Etsako West,Auchi I,,12,36,26,11,10,4,0,10,15,1,1.8
+2024/2025,Female,ALL,NABTEB,College of Education,ward,Auchi I,South South,Edo,Etsako West,Auchi I,,10,29,21,9,8,3,0,8,12,1,1.8
+2024/2025,Female,Disabled,WAEC,University,ward,Auchi I,South South,Edo,Etsako West,Auchi I,,12,36,26,11,10,4,0,10,15,1,1.8
+2024/2025,Female,Disabled,WAEC,Polytechnic,ward,Auchi I,South South,Edo,Etsako West,Auchi I,,5,16,12,5,5,2,0,4,7,0,1.8
+2024/2025,Female,Disabled,WAEC,College of Education,ward,Auchi I,South South,Edo,Etsako West,Auchi I,,4,13,9,4,4,2,0,4,5,0,1.8
+2024/2025,Female,Disabled,NECO,University,ward,Auchi I,South South,Edo,Etsako West,Auchi I,,6,17,12,5,5,2,0,5,7,0,1.8
+2024/2025,Female,Disabled,NECO,Polytechnic,ward,Auchi I,South South,Edo,Etsako West,Auchi I,,3,8,5,2,2,1,0,3,3,0,1.8
+2024/2025,Female,Disabled,NECO,College of Education,ward,Auchi I,South South,Edo,Etsako West,Auchi I,,2,6,4,2,2,1,0,2,2,0,1.8
+2024/2025,Female,Disabled,NABTEB,University,ward,Auchi I,South South,Edo,Etsako West,Auchi I,,2,5,4,2,1,0,0,1,2,1,1.8
+2024/2025,Female,Disabled,NABTEB,Polytechnic,ward,Auchi I,South South,Edo,Etsako West,Auchi I,,1,2,2,1,1,0,0,0,1,0,1.8
+2024/2025,Female,Disabled,NABTEB,College of Education,ward,Auchi I,South South,Edo,Etsako West,Auchi I,,1,2,1,1,1,0,0,1,0,0,1.8
+2024/2025,Male,ALL,WAEC,University,ward,Gra/Etete,South South,Edo,Oredo,Gra/Etete,,297,882,640,265,244,102,0,242,359,21,1.8
+2024/2025,Male,ALL,WAEC,Polytechnic,ward,Gra/Etete,South South,Edo,Oredo,Gra/Etete,,135,401,291,121,111,47,0,110,163,10,1.8
+2024/2025,Male,ALL,WAEC,College of Education,ward,Gra/Etete,South South,Edo,Oredo,Gra/Etete,,108,321,233,97,89,37,0,88,131,8,1.8
+2024/2025,Male,ALL,NECO,University,ward,Gra/Etete,South South,Edo,Oredo,Gra/Etete,,139,413,299,124,114,48,0,114,168,10,1.8
+2024/2025,Male,ALL,NECO,Polytechnic,ward,Gra/Etete,South South,Edo,Oredo,Gra/Etete,,63,188,136,57,52,22,0,52,76,5,1.8
+2024/2025,Male,ALL,NECO,College of Education,ward,Gra/Etete,South South,Edo,Oredo,Gra/Etete,,51,150,109,45,42,18,0,41,61,3,1.8
+2024/2025,Male,ALL,NABTEB,University,ward,Gra/Etete,South South,Edo,Oredo,Gra/Etete,,43,128,93,39,35,15,0,35,52,4,1.8
+2024/2025,Male,ALL,NABTEB,Polytechnic,ward,Gra/Etete,South South,Edo,Oredo,Gra/Etete,,20,58,42,18,17,7,0,16,23,1,1.8
+2024/2025,Male,ALL,NABTEB,College of Education,ward,Gra/Etete,South South,Edo,Oredo,Gra/Etete,,16,47,34,14,13,5,0,13,20,1,1.8
+2024/2025,Male,Disabled,WAEC,University,ward,Gra/Etete,South South,Edo,Oredo,Gra/Etete,,19,57,42,18,16,7,0,15,23,2,1.8
+2024/2025,Male,Disabled,WAEC,Polytechnic,ward,Gra/Etete,South South,Edo,Oredo,Gra/Etete,,9,26,19,8,7,3,0,7,11,1,1.8
+2024/2025,Male,Disabled,WAEC,College of Education,ward,Gra/Etete,South South,Edo,Oredo,Gra/Etete,,7,21,15,6,6,2,0,6,9,0,1.8
+2024/2025,Male,Disabled,NECO,University,ward,Gra/Etete,South South,Edo,Oredo,Gra/Etete,,9,27,19,8,8,3,0,8,11,0,1.8
+2024/2025,Male,Disabled,NECO,Polytechnic,ward,Gra/Etete,South South,Edo,Oredo,Gra/Etete,,4,12,9,4,3,1,0,3,5,1,1.8
+2024/2025,Male,Disabled,NECO,College of Education,ward,Gra/Etete,South South,Edo,Oredo,Gra/Etete,,3,10,7,3,3,1,0,3,4,0,1.8
+2024/2025,Male,Disabled,NABTEB,University,ward,Gra/Etete,South South,Edo,Oredo,Gra/Etete,,3,8,6,3,2,1,0,2,3,1,1.8
+2024/2025,Male,Disabled,NABTEB,Polytechnic,ward,Gra/Etete,South South,Edo,Oredo,Gra/Etete,,1,4,3,1,1,0,0,1,2,0,1.8
+2024/2025,Male,Disabled,NABTEB,College of Education,ward,Gra/Etete,South South,Edo,Oredo,Gra/Etete,,1,3,2,1,1,0,0,1,1,0,1.8
+2024/2025,Male,ALL,WAEC,University,ward,Ibiwe/ Iwegie/ Ugbague,South South,Edo,Oredo,Ibiwe/ Iwegie/ Ugbague,,437,1299,943,390,359,151,0,356,530,31,1.8
+2024/2025,Male,ALL,WAEC,Polytechnic,ward,Ibiwe/ Iwegie/ Ugbague,South South,Edo,Oredo,Ibiwe/ Iwegie/ Ugbague,,199,591,428,178,163,68,0,163,240,15,1.8
+2024/2025,Male,ALL,WAEC,College of Education,ward,Ibiwe/ Iwegie/ Ugbague,South South,Edo,Oredo,Ibiwe/ Iwegie/ Ugbague,,159,472,343,142,131,55,0,129,192,12,1.8
+2024/2025,Male,ALL,NECO,University,ward,Ibiwe/ Iwegie/ Ugbague,South South,Edo,Oredo,Ibiwe/ Iwegie/ Ugbague,,204,608,441,182,168,70,0,167,248,15,1.8
+2024/2025,Male,ALL,NECO,Polytechnic,ward,Ibiwe/ Iwegie/ Ugbague,South South,Edo,Oredo,Ibiwe/ Iwegie/ Ugbague,,93,276,200,83,76,32,0,76,112,7,1.8
+2024/2025,Male,ALL,NECO,College of Education,ward,Ibiwe/ Iwegie/ Ugbague,South South,Edo,Oredo,Ibiwe/ Iwegie/ Ugbague,,74,221,160,66,61,26,0,61,90,5,1.8
+2024/2025,Male,ALL,NABTEB,University,ward,Ibiwe/ Iwegie/ Ugbague,South South,Edo,Oredo,Ibiwe/ Iwegie/ Ugbague,,63,189,137,57,52,22,0,52,77,5,1.8
+2024/2025,Male,ALL,NABTEB,Polytechnic,ward,Ibiwe/ Iwegie/ Ugbague,South South,Edo,Oredo,Ibiwe/ Iwegie/ Ugbague,,29,86,62,25,23,10,0,24,35,2,1.8
+2024/2025,Male,ALL,NABTEB,College of Education,ward,Ibiwe/ Iwegie/ Ugbague,South South,Edo,Oredo,Ibiwe/ Iwegie/ Ugbague,,23,69,50,20,19,8,0,19,28,2,1.8
+2024/2025,Male,Disabled,WAEC,University,ward,Ibiwe/ Iwegie/ Ugbague,South South,Edo,Oredo,Ibiwe/ Iwegie/ Ugbague,,28,84,61,25,23,10,0,23,34,2,1.8
+2024/2025,Male,Disabled,WAEC,Polytechnic,ward,Ibiwe/ Iwegie/ Ugbague,South South,Edo,Oredo,Ibiwe/ Iwegie/ Ugbague,,13,38,28,12,11,5,0,10,16,1,1.8
+2024/2025,Male,Disabled,WAEC,College of Education,ward,Ibiwe/ Iwegie/ Ugbague,South South,Edo,Oredo,Ibiwe/ Iwegie/ Ugbague,,10,31,22,9,9,4,0,9,13,0,1.8
+2024/2025,Male,Disabled,NECO,University,ward,Ibiwe/ Iwegie/ Ugbague,South South,Edo,Oredo,Ibiwe/ Iwegie/ Ugbague,,13,40,29,12,11,5,0,11,17,1,1.8
+2024/2025,Male,Disabled,NECO,Polytechnic,ward,Ibiwe/ Iwegie/ Ugbague,South South,Edo,Oredo,Ibiwe/ Iwegie/ Ugbague,,6,18,13,6,5,2,0,5,7,1,1.8
+2024/2025,Male,Disabled,NECO,College of Education,ward,Ibiwe/ Iwegie/ Ugbague,South South,Edo,Oredo,Ibiwe/ Iwegie/ Ugbague,,5,14,10,4,4,2,0,4,6,0,1.8
+2024/2025,Male,Disabled,NABTEB,University,ward,Ibiwe/ Iwegie/ Ugbague,South South,Edo,Oredo,Ibiwe/ Iwegie/ Ugbague,,4,12,9,4,3,1,0,3,5,1,1.8
+2024/2025,Male,Disabled,NABTEB,Polytechnic,ward,Ibiwe/ Iwegie/ Ugbague,South South,Edo,Oredo,Ibiwe/ Iwegie/ Ugbague,,2,6,4,2,2,1,0,2,2,0,1.8
+2024/2025,Male,Disabled,NABTEB,College of Education,ward,Ibiwe/ Iwegie/ Ugbague,South South,Edo,Oredo,Ibiwe/ Iwegie/ Ugbague,,1,4,3,1,1,0,0,1,2,0,1.8
+2024/2025,Male,ALL,WAEC,University,ward,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,South South,Edo,Oredo,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,,176,522,379,157,144,61,0,143,213,13,1.8
+2024/2025,Male,ALL,WAEC,Polytechnic,ward,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,South South,Edo,Oredo,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,,80,237,172,71,65,27,0,65,97,6,1.8
+2024/2025,Male,ALL,WAEC,College of Education,ward,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,South South,Edo,Oredo,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,,64,190,138,58,53,22,0,52,77,5,1.8
+2024/2025,Male,ALL,NECO,University,ward,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,South South,Edo,Oredo,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,,82,244,177,73,67,28,0,67,100,6,1.8
+2024/2025,Male,ALL,NECO,Polytechnic,ward,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,South South,Edo,Oredo,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,,37,111,80,33,31,13,0,31,45,2,1.8
+2024/2025,Male,ALL,NECO,College of Education,ward,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,South South,Edo,Oredo,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,,30,89,64,26,24,10,0,25,36,2,1.8
+2024/2025,Male,ALL,NABTEB,University,ward,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,South South,Edo,Oredo,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,,26,76,55,22,21,9,0,21,31,1,1.8
+2024/2025,Male,ALL,NABTEB,Polytechnic,ward,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,South South,Edo,Oredo,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,,12,34,25,11,10,4,0,9,14,1,1.8
+2024/2025,Male,ALL,NABTEB,College of Education,ward,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,South South,Edo,Oredo,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,,9,28,20,8,8,3,0,8,12,0,1.8
+2024/2025,Male,Disabled,WAEC,University,ward,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,South South,Edo,Oredo,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,,11,34,25,10,10,4,0,9,15,0,1.8
+2024/2025,Male,Disabled,WAEC,Polytechnic,ward,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,South South,Edo,Oredo,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,,5,15,11,5,4,2,0,4,6,1,1.8
+2024/2025,Male,Disabled,WAEC,College of Education,ward,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,South South,Edo,Oredo,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,,4,12,9,4,4,2,0,3,5,0,1.8
+2024/2025,Male,Disabled,NECO,University,ward,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,South South,Edo,Oredo,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,,5,16,12,5,5,2,0,4,7,0,1.8
+2024/2025,Male,Disabled,NECO,Polytechnic,ward,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,South South,Edo,Oredo,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,,2,7,5,2,2,1,0,2,3,0,1.8
+2024/2025,Male,Disabled,NECO,College of Education,ward,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,South South,Edo,Oredo,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,,2,6,4,2,2,1,0,2,2,0,1.8
+2024/2025,Male,Disabled,NABTEB,University,ward,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,South South,Edo,Oredo,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,,2,5,4,2,1,0,0,1,2,1,1.8
+2024/2025,Male,Disabled,NABTEB,Polytechnic,ward,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,South South,Edo,Oredo,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,,1,2,2,1,1,0,0,0,1,0,1.8
+2024/2025,Male,Disabled,NABTEB,College of Education,ward,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,South South,Edo,Oredo,Ihogbe/ Isekhere/ Oreoghene/ Ibiwe/ Ice Road,,1,2,1,1,1,0,0,1,0,0,1.8
+2024/2025,Male,ALL,WAEC,University,ward,Emai I,South South,Edo,Owan East,Emai I,,237,705,511,212,195,82,0,194,287,17,1.8
+2024/2025,Male,ALL,WAEC,Polytechnic,ward,Emai I,South South,Edo,Owan East,Emai I,,108,320,232,97,89,37,0,88,130,8,1.8
+2024/2025,Male,ALL,WAEC,College of Education,ward,Emai I,South South,Edo,Owan East,Emai I,,86,256,186,77,71,30,0,70,104,6,1.8
+2024/2025,Male,ALL,NECO,University,ward,Emai I,South South,Edo,Owan East,Emai I,,111,330,239,100,91,38,0,91,134,9,1.8
+2024/2025,Male,ALL,NECO,Polytechnic,ward,Emai I,South South,Edo,Owan East,Emai I,,50,150,109,45,41,17,0,41,61,4,1.8
+2024/2025,Male,ALL,NECO,College of Education,ward,Emai I,South South,Edo,Owan East,Emai I,,40,120,87,36,33,14,0,33,49,3,1.8
+2024/2025,Male,ALL,NABTEB,University,ward,Emai I,South South,Edo,Owan East,Emai I,,34,102,74,31,28,12,0,28,41,3,1.8
+2024/2025,Male,ALL,NABTEB,Polytechnic,ward,Emai I,South South,Edo,Owan East,Emai I,,16,46,34,14,13,5,0,12,20,1,1.8
+2024/2025,Male,ALL,NABTEB,College of Education,ward,Emai I,South South,Edo,Owan East,Emai I,,13,37,27,11,11,5,0,10,16,0,1.8
+2024/2025,Male,Disabled,WAEC,University,ward,Emai I,South South,Edo,Owan East,Emai I,,15,46,33,14,13,5,0,13,19,1,1.8
+2024/2025,Male,Disabled,WAEC,Polytechnic,ward,Emai I,South South,Edo,Owan East,Emai I,,7,21,15,6,6,2,0,6,9,0,1.8
+2024/2025,Male,Disabled,WAEC,College of Education,ward,Emai I,South South,Edo,Owan East,Emai I,,6,17,12,5,5,2,0,5,7,0,1.8
+2024/2025,Male,Disabled,NECO,University,ward,Emai I,South South,Edo,Owan East,Emai I,,7,21,16,7,6,2,0,5,9,1,1.8
+2024/2025,Male,Disabled,NECO,Polytechnic,ward,Emai I,South South,Edo,Owan East,Emai I,,3,10,7,3,3,1,0,3,4,0,1.8
+2024/2025,Male,Disabled,NECO,College of Education,ward,Emai I,South South,Edo,Owan East,Emai I,,3,8,6,2,2,1,0,2,4,0,1.8
+2024/2025,Male,Disabled,NABTEB,University,ward,Emai I,South South,Edo,Owan East,Emai I,,2,7,5,2,2,1,0,2,3,0,1.8
+2024/2025,Male,Disabled,NABTEB,Polytechnic,ward,Emai I,South South,Edo,Owan East,Emai I,,1,3,2,1,1,0,0,1,1,0,1.8
+2024/2025,Male,Disabled,NABTEB,College of Education,ward,Emai I,South South,Edo,Owan East,Emai I,,1,2,2,1,1,0,0,0,1,0,1.8
+2024/2025,Male,ALL,WAEC,University,ward,Emai II,South South,Edo,Owan East,Emai II,,311,922,669,277,256,107,0,253,376,21,1.8
+2024/2025,Male,ALL,WAEC,Polytechnic,ward,Emai II,South South,Edo,Owan East,Emai II,,141,419,304,126,116,49,0,115,171,10,1.8
+2024/2025,Male,ALL,WAEC,College of Education,ward,Emai II,South South,Edo,Owan East,Emai II,,113,335,243,101,93,39,0,92,137,8,1.8
+2024/2025,Male,ALL,NECO,University,ward,Emai II,South South,Edo,Owan East,Emai II,,145,431,313,130,119,50,0,118,176,11,1.8
+2024/2025,Male,ALL,NECO,Polytechnic,ward,Emai II,South South,Edo,Owan East,Emai II,,66,196,142,59,55,23,0,54,80,4,1.8
+2024/2025,Male,ALL,NECO,College of Education,ward,Emai II,South South,Edo,Owan East,Emai II,,53,157,114,47,43,18,0,43,64,4,1.8
+2024/2025,Male,ALL,NABTEB,University,ward,Emai II,South South,Edo,Owan East,Emai II,,45,134,97,40,37,16,0,37,55,3,1.8
+2024/2025,Male,ALL,NABTEB,Polytechnic,ward,Emai II,South South,Edo,Owan East,Emai II,,20,61,44,19,17,7,0,17,24,2,1.8
+2024/2025,Male,ALL,NABTEB,College of Education,ward,Emai II,South South,Edo,Owan East,Emai II,,16,49,35,15,14,6,0,14,20,1,1.8
+2024/2025,Male,Disabled,WAEC,University,ward,Emai II,South South,Edo,Owan East,Emai II,,20,60,43,18,17,7,0,17,24,1,1.8
+2024/2025,Male,Disabled,WAEC,Polytechnic,ward,Emai II,South South,Edo,Owan East,Emai II,,9,27,20,8,8,3,0,7,12,0,1.8
+2024/2025,Male,Disabled,WAEC,College of Education,ward,Emai II,South South,Edo,Owan East,Emai II,,7,22,16,7,6,2,0,6,9,1,1.8
+2024/2025,Male,Disabled,NECO,University,ward,Emai II,South South,Edo,Owan East,Emai II,,9,28,20,9,8,3,0,8,11,1,1.8
+2024/2025,Male,Disabled,NECO,Polytechnic,ward,Emai II,South South,Edo,Owan East,Emai II,,4,13,9,4,4,2,0,4,5,0,1.8
+2024/2025,Male,Disabled,NECO,College of Education,ward,Emai II,South South,Edo,Owan East,Emai II,,3,10,7,3,3,1,0,3,4,0,1.8
+2024/2025,Male,Disabled,NABTEB,University,ward,Emai II,South South,Edo,Owan East,Emai II,,3,9,6,3,2,1,0,3,3,1,1.8
+2024/2025,Male,Disabled,NABTEB,Polytechnic,ward,Emai II,South South,Edo,Owan East,Emai II,,1,4,3,1,1,0,0,1,2,0,1.8
+2024/2025,Male,Disabled,NABTEB,College of Education,ward,Emai II,South South,Edo,Owan East,Emai II,,1,3,2,1,1,0,0,1,1,0,1.8
+2024/2025,Male,ALL,WAEC,University,ward,Igue/Ikao,South South,Edo,Owan East,Igue/Ikao,,380,1130,819,340,313,132,0,311,460,26,1.8
+2024/2025,Male,ALL,WAEC,Polytechnic,ward,Igue/Ikao,South South,Edo,Owan East,Igue/Ikao,,173,514,372,154,142,60,0,142,209,12,1.8
+2024/2025,Male,ALL,WAEC,College of Education,ward,Igue/Ikao,South South,Edo,Owan East,Igue/Ikao,,138,411,298,124,114,48,0,113,167,10,1.8
+2024/2025,Male,ALL,NECO,University,ward,Igue/Ikao,South South,Edo,Owan East,Igue/Ikao,,178,528,383,159,146,61,0,145,215,13,1.8
+2024/2025,Male,ALL,NECO,Polytechnic,ward,Igue/Ikao,South South,Edo,Owan East,Igue/Ikao,,81,240,174,72,66,28,0,66,98,6,1.8
+2024/2025,Male,ALL,NECO,College of Education,ward,Igue/Ikao,South South,Edo,Owan East,Igue/Ikao,,65,192,139,58,54,23,0,53,78,4,1.8
+2024/2025,Male,ALL,NABTEB,University,ward,Igue/Ikao,South South,Edo,Owan East,Igue/Ikao,,55,164,119,50,46,19,0,45,66,4,1.8
+2024/2025,Male,ALL,NABTEB,Polytechnic,ward,Igue/Ikao,South South,Edo,Owan East,Igue/Ikao,,25,75,54,22,20,9,0,21,30,2,1.8
+2024/2025,Male,ALL,NABTEB,College of Education,ward,Igue/Ikao,South South,Edo,Owan East,Igue/Ikao,,20,60,43,18,17,7,0,17,24,1,1.8
+2024/2025,Male,Disabled,WAEC,University,ward,Igue/Ikao,South South,Edo,Owan East,Igue/Ikao,,25,73,53,22,20,9,0,20,29,2,1.8
+2024/2025,Male,Disabled,WAEC,Polytechnic,ward,Igue/Ikao,South South,Edo,Owan East,Igue/Ikao,,11,33,24,10,9,4,0,9,14,1,1.8
+2024/2025,Male,Disabled,WAEC,College of Education,ward,Igue/Ikao,South South,Edo,Owan East,Igue/Ikao,,9,27,19,8,8,3,0,8,11,0,1.8
+2024/2025,Male,Disabled,NECO,University,ward,Igue/Ikao,South South,Edo,Owan East,Igue/Ikao,,12,34,25,11,10,4,0,9,14,1,1.8
+2024/2025,Male,Disabled,NECO,Polytechnic,ward,Igue/Ikao,South South,Edo,Owan East,Igue/Ikao,,5,16,11,5,4,2,0,5,6,1,1.8
+2024/2025,Male,Disabled,NECO,College of Education,ward,Igue/Ikao,South South,Edo,Owan East,Igue/Ikao,,4,12,9,4,4,2,0,3,5,0,1.8
+2024/2025,Male,Disabled,NABTEB,University,ward,Igue/Ikao,South South,Edo,Owan East,Igue/Ikao,,4,11,8,3,3,1,0,3,5,0,1.8
+2024/2025,Male,Disabled,NABTEB,Polytechnic,ward,Igue/Ikao,South South,Edo,Owan East,Igue/Ikao,,2,5,4,1,1,0,0,1,3,0,1.8
+2024/2025,Male,Disabled,NABTEB,College of Education,ward,Igue/Ikao,South South,Edo,Owan East,Igue/Ikao,,1,4,3,1,1,0,0,1,2,0,1.8
+2024/2025,Male,ALL,WAEC,University,ward,Ewu I,South South,Edo,Esan Central,Ewu I,,406,1205,874,363,334,140,0,331,490,29,1.8
+2024/2025,Male,ALL,WAEC,Polytechnic,ward,Ewu I,South South,Edo,Esan Central,Ewu I,,184,548,397,165,151,64,0,151,222,14,1.8
+2024/2025,Male,ALL,WAEC,College of Education,ward,Ewu I,South South,Edo,Esan Central,Ewu I,,148,438,318,132,121,51,0,120,179,11,1.8
+2024/2025,Male,ALL,NECO,University,ward,Ewu I,South South,Edo,Esan Central,Ewu I,,190,564,409,170,156,66,0,155,229,14,1.8
+2024/2025,Male,ALL,NECO,Polytechnic,ward,Ewu I,South South,Edo,Esan Central,Ewu I,,86,256,186,77,71,30,0,70,104,6,1.8
+2024/2025,Male,ALL,NECO,College of Education,ward,Ewu I,South South,Edo,Esan Central,Ewu I,,69,205,149,61,57,24,0,56,84,5,1.8
+2024/2025,Male,ALL,NABTEB,University,ward,Ewu I,South South,Edo,Esan Central,Ewu I,,59,175,127,53,49,20,0,48,71,4,1.8
+2024/2025,Male,ALL,NABTEB,Polytechnic,ward,Ewu I,South South,Edo,Esan Central,Ewu I,,27,80,58,24,22,9,0,22,32,2,1.8
+2024/2025,Male,ALL,NABTEB,College of Education,ward,Ewu I,South South,Edo,Esan Central,Ewu I,,21,64,46,20,18,7,0,18,25,2,1.8
+2024/2025,Male,Disabled,WAEC,University,ward,Ewu I,South South,Edo,Esan Central,Ewu I,,26,78,57,23,21,9,0,21,32,2,1.8
+2024/2025,Male,Disabled,WAEC,Polytechnic,ward,Ewu I,South South,Edo,Esan Central,Ewu I,,12,36,26,11,10,4,0,10,15,1,1.8
+2024/2025,Male,Disabled,WAEC,College of Education,ward,Ewu I,South South,Edo,Esan Central,Ewu I,,10,28,21,9,8,3,0,7,12,1,1.8
+2024/2025,Male,Disabled,NECO,University,ward,Ewu I,South South,Edo,Esan Central,Ewu I,,12,37,27,11,10,4,0,10,16,1,1.8
+2024/2025,Male,Disabled,NECO,Polytechnic,ward,Ewu I,South South,Edo,Esan Central,Ewu I,,6,17,12,5,5,2,0,5,7,0,1.8
+2024/2025,Male,Disabled,NECO,College of Education,ward,Ewu I,South South,Edo,Esan Central,Ewu I,,4,13,10,4,4,2,0,3,6,0,1.8
+2024/2025,Male,Disabled,NABTEB,University,ward,Ewu I,South South,Edo,Esan Central,Ewu I,,4,11,8,4,3,1,0,3,4,1,1.8
+2024/2025,Male,Disabled,NABTEB,Polytechnic,ward,Ewu I,South South,Edo,Esan Central,Ewu I,,2,5,4,2,1,0,0,1,2,1,1.8
+2024/2025,Male,Disabled,NABTEB,College of Education,ward,Ewu I,South South,Edo,Esan Central,Ewu I,,1,4,3,1,1,0,0,1,2,0,1.8
+2024/2025,Male,ALL,WAEC,University,ward,Ewu II,South South,Edo,Esan Central,Ewu II,,230,684,496,206,189,80,0,188,278,17,1.8
+2024/2025,Male,ALL,WAEC,Polytechnic,ward,Ewu II,South South,Edo,Esan Central,Ewu II,,105,311,225,94,86,36,0,86,126,8,1.8
+2024/2025,Male,ALL,WAEC,College of Education,ward,Ewu II,South South,Edo,Esan Central,Ewu II,,84,249,180,75,69,29,0,69,101,6,1.8
+2024/2025,Male,ALL,NECO,University,ward,Ewu II,South South,Edo,Esan Central,Ewu II,,108,320,232,97,89,37,0,88,130,8,1.8
+2024/2025,Male,ALL,NECO,Polytechnic,ward,Ewu II,South South,Edo,Esan Central,Ewu II,,49,145,105,44,40,17,0,40,59,4,1.8
+2024/2025,Male,ALL,NECO,College of Education,ward,Ewu II,South South,Edo,Esan Central,Ewu II,,39,116,84,35,32,14,0,32,47,3,1.8
+2024/2025,Male,ALL,NABTEB,University,ward,Ewu II,South South,Edo,Esan Central,Ewu II,,33,99,72,30,27,11,0,27,40,3,1.8
+2024/2025,Male,ALL,NABTEB,Polytechnic,ward,Ewu II,South South,Edo,Esan Central,Ewu II,,15,45,33,14,13,5,0,12,19,1,1.8
+2024/2025,Male,ALL,NABTEB,College of Education,ward,Ewu II,South South,Edo,Esan Central,Ewu II,,12,36,26,11,10,4,0,10,15,1,1.8
+2024/2025,Male,Disabled,WAEC,University,ward,Ewu II,South South,Edo,Esan Central,Ewu II,,15,44,32,14,13,5,0,12,18,1,1.8
+2024/2025,Male,Disabled,WAEC,Polytechnic,ward,Ewu II,South South,Edo,Esan Central,Ewu II,,7,20,15,6,6,2,0,5,9,0,1.8
+2024/2025,Male,Disabled,WAEC,College of Education,ward,Ewu II,South South,Edo,Esan Central,Ewu II,,5,16,12,5,5,2,0,4,7,0,1.8
+2024/2025,Male,Disabled,NECO,University,ward,Ewu II,South South,Edo,Esan Central,Ewu II,,7,21,15,6,6,2,0,6,9,0,1.8
+2024/2025,Male,Disabled,NECO,Polytechnic,ward,Ewu II,South South,Edo,Esan Central,Ewu II,,3,9,7,3,3,1,0,2,4,0,1.8
+2024/2025,Male,Disabled,NECO,College of Education,ward,Ewu II,South South,Edo,Esan Central,Ewu II,,3,8,5,2,2,1,0,3,3,0,1.8
+2024/2025,Male,Disabled,NABTEB,University,ward,Ewu II,South South,Edo,Esan Central,Ewu II,,2,6,5,2,2,1,0,1,3,0,1.8
+2024/2025,Male,Disabled,NABTEB,Polytechnic,ward,Ewu II,South South,Edo,Esan Central,Ewu II,,1,3,2,1,1,0,0,1,1,0,1.8
+2024/2025,Male,Disabled,NABTEB,College of Education,ward,Ewu II,South South,Edo,Esan Central,Ewu II,,1,2,2,1,1,0,0,0,1,0,1.8
+2024/2025,Male,ALL,WAEC,University,ward,Ikekato,South South,Edo,Esan Central,Ikekato,,497,1477,1071,444,409,172,0,406,601,35,1.8
+2024/2025,Male,ALL,WAEC,Polytechnic,ward,Ikekato,South South,Edo,Esan Central,Ikekato,,226,671,487,202,185,78,0,184,273,17,1.8
+2024/2025,Male,ALL,WAEC,College of Education,ward,Ikekato,South South,Edo,Esan Central,Ikekato,,181,537,389,162,148,62,0,148,218,14,1.8
+2024/2025,Male,ALL,NECO,University,ward,Ikekato,South South,Edo,Esan Central,Ikekato,,232,691,501,208,191,80,0,190,281,17,1.8
+2024/2025,Male,ALL,NECO,Polytechnic,ward,Ikekato,South South,Edo,Esan Central,Ikekato,,106,314,228,95,87,36,0,86,128,8,1.8
+2024/2025,Male,ALL,NECO,College of Education,ward,Ikekato,South South,Edo,Esan Central,Ikekato,,85,251,182,75,69,29,0,69,102,6,1.8
+2024/2025,Male,ALL,NABTEB,University,ward,Ikekato,South South,Edo,Esan Central,Ikekato,,72,214,155,64,60,25,0,59,87,5,1.8
+2024/2025,Male,ALL,NABTEB,Polytechnic,ward,Ikekato,South South,Edo,Esan Central,Ikekato,,33,97,71,29,27,11,0,26,40,2,1.8
+2024/2025,Male,ALL,NABTEB,College of Education,ward,Ikekato,South South,Edo,Esan Central,Ikekato,,26,78,57,23,21,9,0,21,32,2,1.8
+2024/2025,Male,Disabled,WAEC,University,ward,Ikekato,South South,Edo,Esan Central,Ikekato,,32,96,70,29,26,11,0,26,39,3,1.8
+2024/2025,Male,Disabled,WAEC,Polytechnic,ward,Ikekato,South South,Edo,Esan Central,Ikekato,,15,44,32,13,12,5,0,12,19,1,1.8
+2024/2025,Male,Disabled,WAEC,College of Education,ward,Ikekato,South South,Edo,Esan Central,Ikekato,,12,35,25,11,10,4,0,10,14,1,1.8
+2024/2025,Male,Disabled,NECO,University,ward,Ikekato,South South,Edo,Esan Central,Ikekato,,15,45,33,14,13,5,0,12,19,1,1.8
+2024/2025,Male,Disabled,NECO,Polytechnic,ward,Ikekato,South South,Edo,Esan Central,Ikekato,,7,20,15,6,6,2,0,5,9,0,1.8
+2024/2025,Male,Disabled,NECO,College of Education,ward,Ikekato,South South,Edo,Esan Central,Ikekato,,5,16,12,5,5,2,0,4,7,0,1.8
+2024/2025,Male,Disabled,NABTEB,University,ward,Ikekato,South South,Edo,Esan Central,Ikekato,,5,14,10,4,4,2,0,4,6,0,1.8
+2024/2025,Male,Disabled,NABTEB,Polytechnic,ward,Ikekato,South South,Edo,Esan Central,Ikekato,,2,6,5,2,2,1,0,1,3,0,1.8
+2024/2025,Male,Disabled,NABTEB,College of Education,ward,Ikekato,South South,Edo,Esan Central,Ikekato,,2,5,4,2,1,0,0,1,2,1,1.8
+2024/2025,Male,ALL,WAEC,University,ward,Anwain,South South,Edo,Etsako West,Anwain,,271,805,584,242,222,93,0,221,328,20,1.8
+2024/2025,Male,ALL,WAEC,Polytechnic,ward,Anwain,South South,Edo,Etsako West,Anwain,,123,366,265,110,101,43,0,101,148,9,1.8
+2024/2025,Male,ALL,WAEC,College of Education,ward,Anwain,South South,Edo,Etsako West,Anwain,,98,293,212,88,81,34,0,81,119,7,1.8
+2024/2025,Male,ALL,NECO,University,ward,Anwain,South South,Edo,Etsako West,Anwain,,127,376,273,113,104,44,0,103,153,9,1.8
+2024/2025,Male,ALL,NECO,Polytechnic,ward,Anwain,South South,Edo,Etsako West,Anwain,,58,171,124,52,48,20,0,47,69,4,1.8
+2024/2025,Male,ALL,NECO,College of Education,ward,Anwain,South South,Edo,Etsako West,Anwain,,46,137,99,41,38,16,0,38,56,3,1.8
+2024/2025,Male,ALL,NABTEB,University,ward,Anwain,South South,Edo,Etsako West,Anwain,,39,117,85,35,32,14,0,32,48,3,1.8
+2024/2025,Male,ALL,NABTEB,Polytechnic,ward,Anwain,South South,Edo,Etsako West,Anwain,,18,53,39,16,15,6,0,14,22,1,1.8
+2024/2025,Male,ALL,NABTEB,College of Education,ward,Anwain,South South,Edo,Etsako West,Anwain,,14,42,31,13,12,5,0,11,18,1,1.8
+2024/2025,Male,Disabled,WAEC,University,ward,Anwain,South South,Edo,Etsako West,Anwain,,18,52,38,16,15,6,0,14,21,1,1.8
+2024/2025,Male,Disabled,WAEC,Polytechnic,ward,Anwain,South South,Edo,Etsako West,Anwain,,8,24,17,7,7,3,0,7,10,0,1.8
+2024/2025,Male,Disabled,WAEC,College of Education,ward,Anwain,South South,Edo,Etsako West,Anwain,,6,19,14,6,5,2,0,5,8,1,1.8
+2024/2025,Male,Disabled,NECO,University,ward,Anwain,South South,Edo,Etsako West,Anwain,,8,24,18,8,7,3,0,6,10,1,1.8
+2024/2025,Male,Disabled,NECO,Polytechnic,ward,Anwain,South South,Edo,Etsako West,Anwain,,4,11,8,3,3,1,0,3,5,0,1.8
+2024/2025,Male,Disabled,NECO,College of Education,ward,Anwain,South South,Edo,Etsako West,Anwain,,3,9,6,3,3,1,0,3,3,0,1.8
+2024/2025,Male,Disabled,NABTEB,University,ward,Anwain,South South,Edo,Etsako West,Anwain,,3,8,6,2,2,1,0,2,4,0,1.8
+2024/2025,Male,Disabled,NABTEB,Polytechnic,ward,Anwain,South South,Edo,Etsako West,Anwain,,1,3,3,1,1,0,0,0,2,0,1.8
+2024/2025,Male,Disabled,NABTEB,College of Education,ward,Anwain,South South,Edo,Etsako West,Anwain,,1,3,2,1,1,0,0,1,1,0,1.8
+2024/2025,Male,ALL,WAEC,University,ward,Auchi,South South,Edo,Etsako West,Auchi,,318,944,685,284,262,110,0,259,384,22,1.8
+2024/2025,Male,ALL,WAEC,Polytechnic,ward,Auchi,South South,Edo,Etsako West,Auchi,,144,429,311,129,119,50,0,118,175,10,1.8
+2024/2025,Male,ALL,WAEC,College of Education,ward,Auchi,South South,Edo,Etsako West,Auchi,,116,343,249,103,95,40,0,94,140,9,1.8
+2024/2025,Male,ALL,NECO,University,ward,Auchi,South South,Edo,Etsako West,Auchi,,149,442,320,133,122,51,0,122,180,11,1.8
+2024/2025,Male,ALL,NECO,Polytechnic,ward,Auchi,South South,Edo,Etsako West,Auchi,,68,201,146,60,56,23,0,55,82,5,1.8
+2024/2025,Male,ALL,NECO,College of Education,ward,Auchi,South South,Edo,Etsako West,Auchi,,54,161,116,49,45,19,0,45,64,4,1.8
+2024/2025,Male,ALL,NABTEB,University,ward,Auchi,South South,Edo,Etsako West,Auchi,,46,137,99,41,38,16,0,38,56,3,1.8
+2024/2025,Male,ALL,NABTEB,Polytechnic,ward,Auchi,South South,Edo,Etsako West,Auchi,,21,62,45,19,18,7,0,17,25,1,1.8
+2024/2025,Male,ALL,NABTEB,College of Education,ward,Auchi,South South,Edo,Etsako West,Auchi,,17,50,36,15,14,6,0,14,20,1,1.8
+2024/2025,Male,Disabled,WAEC,University,ward,Auchi,South South,Edo,Etsako West,Auchi,,21,61,45,19,17,7,0,16,25,2,1.8
+2024/2025,Male,Disabled,WAEC,Polytechnic,ward,Auchi,South South,Edo,Etsako West,Auchi,,9,28,20,9,8,3,0,8,11,1,1.8
+2024/2025,Male,Disabled,WAEC,College of Education,ward,Auchi,South South,Edo,Etsako West,Auchi,,8,22,16,7,6,2,0,6,9,1,1.8
+2024/2025,Male,Disabled,NECO,University,ward,Auchi,South South,Edo,Etsako West,Auchi,,10,29,21,9,8,3,0,8,12,1,1.8
+2024/2025,Male,Disabled,NECO,Polytechnic,ward,Auchi,South South,Edo,Etsako West,Auchi,,4,13,9,4,4,2,0,4,5,0,1.8
+2024/2025,Male,Disabled,NECO,College of Education,ward,Auchi,South South,Edo,Etsako West,Auchi,,4,10,8,3,3,1,0,2,5,0,1.8
+2024/2025,Male,Disabled,NABTEB,University,ward,Auchi,South South,Edo,Etsako West,Auchi,,3,9,6,3,3,1,0,3,3,0,1.8
+2024/2025,Male,Disabled,NABTEB,Polytechnic,ward,Auchi,South South,Edo,Etsako West,Auchi,,1,4,3,1,1,0,0,1,2,0,1.8
+2024/2025,Male,Disabled,NABTEB,College of Education,ward,Auchi,South South,Edo,Etsako West,Auchi,,1,3,2,1,1,0,0,1,1,0,1.8
+2024/2025,Male,ALL,WAEC,University,ward,Auchi I,South South,Edo,Etsako West,Auchi I,,360,1070,776,322,296,124,0,294,435,26,1.8
+2024/2025,Male,ALL,WAEC,Polytechnic,ward,Auchi I,South South,Edo,Etsako West,Auchi I,,164,487,353,146,135,57,0,134,198,12,1.8
+2024/2025,Male,ALL,WAEC,College of Education,ward,Auchi I,South South,Edo,Etsako West,Auchi I,,131,389,282,117,107,45,0,107,158,10,1.8
+2024/2025,Male,ALL,NECO,University,ward,Auchi I,South South,Edo,Etsako West,Auchi I,,168,501,363,150,139,58,0,138,204,12,1.8
+2024/2025,Male,ALL,NECO,Polytechnic,ward,Auchi I,South South,Edo,Etsako West,Auchi I,,77,228,165,68,63,27,0,63,93,5,1.8
+2024/2025,Male,ALL,NECO,College of Education,ward,Auchi I,South South,Edo,Etsako West,Auchi I,,61,182,132,55,51,21,0,50,74,4,1.8
+2024/2025,Male,ALL,NABTEB,University,ward,Auchi I,South South,Edo,Etsako West,Auchi I,,52,155,113,47,43,18,0,42,63,4,1.8
+2024/2025,Male,ALL,NABTEB,Polytechnic,ward,Auchi I,South South,Edo,Etsako West,Auchi I,,24,71,51,21,20,8,0,20,28,2,1.8
+2024/2025,Male,ALL,NABTEB,College of Education,ward,Auchi I,South South,Edo,Etsako West,Auchi I,,19,57,41,17,16,7,0,16,23,1,1.8
+2024/2025,Male,Disabled,WAEC,University,ward,Auchi I,South South,Edo,Etsako West,Auchi I,,23,70,50,20,20,8,0,20,28,1,1.8
+2024/2025,Male,Disabled,WAEC,Polytechnic,ward,Auchi I,South South,Edo,Etsako West,Auchi I,,11,32,23,10,9,4,0,9,13,1,1.8
+2024/2025,Male,Disabled,WAEC,College of Education,ward,Auchi I,South South,Edo,Etsako West,Auchi I,,9,25,18,8,7,3,0,7,10,1,1.8
+2024/2025,Male,Disabled,NECO,University,ward,Auchi I,South South,Edo,Etsako West,Auchi I,,11,33,24,10,9,4,0,9,14,1,1.8
+2024/2025,Male,Disabled,NECO,Polytechnic,ward,Auchi I,South South,Edo,Etsako West,Auchi I,,5,15,11,5,4,2,0,4,6,1,1.8
+2024/2025,Male,Disabled,NECO,College of Education,ward,Auchi I,South South,Edo,Etsako West,Auchi I,,4,12,9,4,3,1,0,3,5,1,1.8
+2024/2025,Male,Disabled,NABTEB,University,ward,Auchi I,South South,Edo,Etsako West,Auchi I,,3,10,7,3,3,1,0,3,4,0,1.8
+2024/2025,Male,Disabled,NABTEB,Polytechnic,ward,Auchi I,South South,Edo,Etsako West,Auchi I,,2,5,3,1,1,0,0,2,2,0,1.8
+2024/2025,Male,Disabled,NABTEB,College of Education,ward,Auchi I,South South,Edo,Etsako West,Auchi I,,1,4,3,1,1,0,0,1,2,0,1.8

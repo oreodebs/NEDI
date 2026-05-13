@@ -1,0 +1,401 @@
+session,gender,disability,school_type,school_level,class_grade,qualification_group,qualification_status,loc_level,loc_label,zone,state,lga,ward,school,student_count,teacher_count,pupil_teacher_ratio
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Osogbo,South West,Osun,Osogbo,,,8369,91,91.967
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Osogbo,South West,Osun,Osogbo,,,543,6,90.5
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Osogbo,South West,Osun,Osogbo,,,2935,35,83.8571
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Osogbo,South West,Osun,Osogbo,,,181,2,90.5
+2024/2025,Female,ALL,Public,JSS,,Qualified,Qualified,lga,Osogbo,South West,Osun,Osogbo,,,2609,30,86.9667
+2024/2025,Female,Disabled,Public,JSS,,Qualified,Qualified,lga,Osogbo,South West,Osun,Osogbo,,,181,2,90.5
+2024/2025,Female,ALL,Public,JSS,,Unqualified,Unqualified,lga,Osogbo,South West,Osun,Osogbo,,,906,11,82.3636
+2024/2025,Female,Disabled,Public,JSS,,Unqualified,Unqualified,lga,Osogbo,South West,Osun,Osogbo,,,72,1,72.0
+2024/2025,Female,ALL,Public,SSS,,Qualified,Qualified,lga,Osogbo,South West,Osun,Osogbo,,,2464,27,91.2593
+2024/2025,Female,Disabled,Public,SSS,,Qualified,Qualified,lga,Osogbo,South West,Osun,Osogbo,,,145,2,72.5
+2024/2025,Female,ALL,Public,SSS,,Unqualified,Unqualified,lga,Osogbo,South West,Osun,Osogbo,,,870,11,79.0909
+2024/2025,Female,Disabled,Public,SSS,,Unqualified,Unqualified,lga,Osogbo,South West,Osun,Osogbo,,,72,1,72.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Osogbo,South West,Osun,Osogbo,,,580,8,72.5
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Osogbo,South West,Osun,Osogbo,,,36,1,36.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Osogbo,South West,Osun,Osogbo,,,217,3,72.3333
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Osogbo,South West,Osun,Osogbo,,,0,0,0.0
+2024/2025,Female,ALL,Public,Vocational,,Qualified,Qualified,lga,Osogbo,South West,Osun,Osogbo,,,435,5,87.0
+2024/2025,Female,Disabled,Public,Vocational,,Qualified,Qualified,lga,Osogbo,South West,Osun,Osogbo,,,36,1,36.0
+2024/2025,Female,ALL,Public,Vocational,,Unqualified,Unqualified,lga,Osogbo,South West,Osun,Osogbo,,,145,2,72.5
+2024/2025,Female,Disabled,Public,Vocational,,Unqualified,Unqualified,lga,Osogbo,South West,Osun,Osogbo,,,0,0,0.0
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Ife Central,South West,Osun,Ife Central,,,4927,61,80.7705
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Ife Central,South West,Osun,Ife Central,,,326,4,81.5
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Ife Central,South West,Osun,Ife Central,,,1739,18,96.6111
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Ife Central,South West,Osun,Ife Central,,,109,1,109.0
+2024/2025,Female,ALL,Public,JSS,,Qualified,Qualified,lga,Ife Central,South West,Osun,Ife Central,,,1522,22,69.1818
+2024/2025,Female,Disabled,Public,JSS,,Qualified,Qualified,lga,Ife Central,South West,Osun,Ife Central,,,109,2,54.5
+2024/2025,Female,ALL,Public,JSS,,Unqualified,Unqualified,lga,Ife Central,South West,Osun,Ife Central,,,543,7,77.5714
+2024/2025,Female,Disabled,Public,JSS,,Unqualified,Unqualified,lga,Ife Central,South West,Osun,Ife Central,,,36,1,36.0
+2024/2025,Female,ALL,Public,SSS,,Qualified,Qualified,lga,Ife Central,South West,Osun,Ife Central,,,1449,16,90.5625
+2024/2025,Female,Disabled,Public,SSS,,Qualified,Qualified,lga,Ife Central,South West,Osun,Ife Central,,,109,1,109.0
+2024/2025,Female,ALL,Public,SSS,,Unqualified,Unqualified,lga,Ife Central,South West,Osun,Ife Central,,,507,7,72.4286
+2024/2025,Female,Disabled,Public,SSS,,Unqualified,Unqualified,lga,Ife Central,South West,Osun,Ife Central,,,36,1,36.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Ife Central,South West,Osun,Ife Central,,,326,4,81.5
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Ife Central,South West,Osun,Ife Central,,,36,1,36.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Ife Central,South West,Osun,Ife Central,,,109,2,54.5
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Ife Central,South West,Osun,Ife Central,,,0,0,0.0
+2024/2025,Female,ALL,Public,Vocational,,Qualified,Qualified,lga,Ife Central,South West,Osun,Ife Central,,,254,3,84.6667
+2024/2025,Female,Disabled,Public,Vocational,,Qualified,Qualified,lga,Ife Central,South West,Osun,Ife Central,,,0,0,0.0
+2024/2025,Female,ALL,Public,Vocational,,Unqualified,Unqualified,lga,Ife Central,South West,Osun,Ife Central,,,72,1,72.0
+2024/2025,Female,Disabled,Public,Vocational,,Unqualified,Unqualified,lga,Ife Central,South West,Osun,Ife Central,,,0,0,0.0
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Ilesha East,South West,Osun,Ilesha East,,,5688,66,86.1818
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Ilesha East,South West,Osun,Ilesha East,,,362,4,90.5
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Ilesha East,South West,Osun,Ilesha East,,,1993,25,79.72
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Ilesha East,South West,Osun,Ilesha East,,,145,2,72.5
+2024/2025,Female,ALL,Public,JSS,,Qualified,Qualified,lga,Ilesha East,South West,Osun,Ilesha East,,,1775,19,93.4211
+2024/2025,Female,Disabled,Public,JSS,,Qualified,Qualified,lga,Ilesha East,South West,Osun,Ilesha East,,,109,1,109.0
+2024/2025,Female,ALL,Public,JSS,,Unqualified,Unqualified,lga,Ilesha East,South West,Osun,Ilesha East,,,616,7,88.0
+2024/2025,Female,Disabled,Public,JSS,,Unqualified,Unqualified,lga,Ilesha East,South West,Osun,Ilesha East,,,36,1,36.0
+2024/2025,Female,ALL,Public,SSS,,Qualified,Qualified,lga,Ilesha East,South West,Osun,Ilesha East,,,1667,19,87.7368
+2024/2025,Female,Disabled,Public,SSS,,Qualified,Qualified,lga,Ilesha East,South West,Osun,Ilesha East,,,109,1,109.0
+2024/2025,Female,ALL,Public,SSS,,Unqualified,Unqualified,lga,Ilesha East,South West,Osun,Ilesha East,,,580,7,82.8571
+2024/2025,Female,Disabled,Public,SSS,,Unqualified,Unqualified,lga,Ilesha East,South West,Osun,Ilesha East,,,36,1,36.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Ilesha East,South West,Osun,Ilesha East,,,399,4,99.75
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Ilesha East,South West,Osun,Ilesha East,,,36,1,36.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Ilesha East,South West,Osun,Ilesha East,,,145,2,72.5
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Ilesha East,South West,Osun,Ilesha East,,,0,0,0.0
+2024/2025,Female,ALL,Public,Vocational,,Qualified,Qualified,lga,Ilesha East,South West,Osun,Ilesha East,,,290,4,72.5
+2024/2025,Female,Disabled,Public,Vocational,,Qualified,Qualified,lga,Ilesha East,South West,Osun,Ilesha East,,,36,1,36.0
+2024/2025,Female,ALL,Public,Vocational,,Unqualified,Unqualified,lga,Ilesha East,South West,Osun,Ilesha East,,,109,1,109.0
+2024/2025,Female,Disabled,Public,Vocational,,Unqualified,Unqualified,lga,Ilesha East,South West,Osun,Ilesha East,,,0,0,0.0
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Ilesha West,South West,Osun,Ilesha West,,,8333,98,85.0306
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Ilesha West,South West,Osun,Ilesha West,,,543,7,77.5714
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Ilesha West,South West,Osun,Ilesha West,,,2935,33,88.9394
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Ilesha West,South West,Osun,Ilesha West,,,181,2,90.5
+2024/2025,Female,ALL,Public,JSS,,Qualified,Qualified,lga,Ilesha West,South West,Osun,Ilesha West,,,2572,34,75.6471
+2024/2025,Female,Disabled,Public,JSS,,Qualified,Qualified,lga,Ilesha West,South West,Osun,Ilesha West,,,181,3,60.3333
+2024/2025,Female,ALL,Public,JSS,,Unqualified,Unqualified,lga,Ilesha West,South West,Osun,Ilesha West,,,906,10,90.6
+2024/2025,Female,Disabled,Public,JSS,,Unqualified,Unqualified,lga,Ilesha West,South West,Osun,Ilesha West,,,72,1,72.0
+2024/2025,Female,ALL,Public,SSS,,Qualified,Qualified,lga,Ilesha West,South West,Osun,Ilesha West,,,2427,26,93.3462
+2024/2025,Female,Disabled,Public,SSS,,Qualified,Qualified,lga,Ilesha West,South West,Osun,Ilesha West,,,145,2,72.5
+2024/2025,Female,ALL,Public,SSS,,Unqualified,Unqualified,lga,Ilesha West,South West,Osun,Ilesha West,,,870,10,87.0
+2024/2025,Female,Disabled,Public,SSS,,Unqualified,Unqualified,lga,Ilesha West,South West,Osun,Ilesha West,,,72,1,72.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Ilesha West,South West,Osun,Ilesha West,,,580,8,72.5
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Ilesha West,South West,Osun,Ilesha West,,,36,1,36.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Ilesha West,South West,Osun,Ilesha West,,,217,3,72.3333
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Ilesha West,South West,Osun,Ilesha West,,,0,0,0.0
+2024/2025,Female,ALL,Public,Vocational,,Qualified,Qualified,lga,Ilesha West,South West,Osun,Ilesha West,,,435,6,72.5
+2024/2025,Female,Disabled,Public,Vocational,,Qualified,Qualified,lga,Ilesha West,South West,Osun,Ilesha West,,,36,1,36.0
+2024/2025,Female,ALL,Public,Vocational,,Unqualified,Unqualified,lga,Ilesha West,South West,Osun,Ilesha West,,,145,2,72.5
+2024/2025,Female,Disabled,Public,Vocational,,Unqualified,Unqualified,lga,Ilesha West,South West,Osun,Ilesha West,,,0,0,0.0
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Ede North,South West,Osun,Ede North,,,4420,53,83.3962
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Ede North,South West,Osun,Ede North,,,290,4,72.5
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Ede North,South West,Osun,Ede North,,,1558,19,82.0
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Ede North,South West,Osun,Ede North,,,109,2,54.5
+2024/2025,Female,ALL,Public,JSS,,Qualified,Qualified,lga,Ede North,South West,Osun,Ede North,,,1377,17,81.0
+2024/2025,Female,Disabled,Public,JSS,,Qualified,Qualified,lga,Ede North,South West,Osun,Ede North,,,72,1,72.0
+2024/2025,Female,ALL,Public,JSS,,Unqualified,Unqualified,lga,Ede North,South West,Osun,Ede North,,,471,7,67.2857
+2024/2025,Female,Disabled,Public,JSS,,Unqualified,Unqualified,lga,Ede North,South West,Osun,Ede North,,,36,1,36.0
+2024/2025,Female,ALL,Public,SSS,,Qualified,Qualified,lga,Ede North,South West,Osun,Ede North,,,1304,17,76.7059
+2024/2025,Female,Disabled,Public,SSS,,Qualified,Qualified,lga,Ede North,South West,Osun,Ede North,,,72,1,72.0
+2024/2025,Female,ALL,Public,SSS,,Unqualified,Unqualified,lga,Ede North,South West,Osun,Ede North,,,471,5,94.2
+2024/2025,Female,Disabled,Public,SSS,,Unqualified,Unqualified,lga,Ede North,South West,Osun,Ede North,,,36,1,36.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Ede North,South West,Osun,Ede North,,,290,3,96.6667
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Ede North,South West,Osun,Ede North,,,36,1,36.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Ede North,South West,Osun,Ede North,,,109,2,54.5
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Ede North,South West,Osun,Ede North,,,0,0,0.0
+2024/2025,Female,ALL,Public,Vocational,,Qualified,Qualified,lga,Ede North,South West,Osun,Ede North,,,217,3,72.3333
+2024/2025,Female,Disabled,Public,Vocational,,Qualified,Qualified,lga,Ede North,South West,Osun,Ede North,,,0,0,0.0
+2024/2025,Female,ALL,Public,Vocational,,Unqualified,Unqualified,lga,Ede North,South West,Osun,Ede North,,,72,1,72.0
+2024/2025,Female,Disabled,Public,Vocational,,Unqualified,Unqualified,lga,Ede North,South West,Osun,Ede North,,,0,0,0.0
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Osogbo,South West,Osun,Osogbo,,,9057,94,96.3511
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Osogbo,South West,Osun,Osogbo,,,580,6,96.6667
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Osogbo,South West,Osun,Osogbo,,,3188,48,66.4167
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Osogbo,South West,Osun,Osogbo,,,217,3,72.3333
+2024/2025,Male,ALL,Public,JSS,,Qualified,Qualified,lga,Osogbo,South West,Osun,Osogbo,,,2826,36,78.5
+2024/2025,Male,Disabled,Public,JSS,,Qualified,Qualified,lga,Osogbo,South West,Osun,Osogbo,,,181,2,90.5
+2024/2025,Male,ALL,Public,JSS,,Unqualified,Unqualified,lga,Osogbo,South West,Osun,Osogbo,,,978,11,88.9091
+2024/2025,Male,Disabled,Public,JSS,,Unqualified,Unqualified,lga,Osogbo,South West,Osun,Osogbo,,,72,1,72.0
+2024/2025,Male,ALL,Public,SSS,,Qualified,Qualified,lga,Osogbo,South West,Osun,Osogbo,,,2645,39,67.8205
+2024/2025,Male,Disabled,Public,SSS,,Qualified,Qualified,lga,Osogbo,South West,Osun,Osogbo,,,181,3,60.3333
+2024/2025,Male,ALL,Public,SSS,,Unqualified,Unqualified,lga,Osogbo,South West,Osun,Osogbo,,,942,13,72.4615
+2024/2025,Male,Disabled,Public,SSS,,Unqualified,Unqualified,lga,Osogbo,South West,Osun,Osogbo,,,72,1,72.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Osogbo,South West,Osun,Osogbo,,,616,7,88.0
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Osogbo,South West,Osun,Osogbo,,,36,1,36.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Osogbo,South West,Osun,Osogbo,,,217,3,72.3333
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Osogbo,South West,Osun,Osogbo,,,0,0,0.0
+2024/2025,Male,ALL,Public,Vocational,,Qualified,Qualified,lga,Osogbo,South West,Osun,Osogbo,,,471,5,94.2
+2024/2025,Male,Disabled,Public,Vocational,,Qualified,Qualified,lga,Osogbo,South West,Osun,Osogbo,,,36,1,36.0
+2024/2025,Male,ALL,Public,Vocational,,Unqualified,Unqualified,lga,Osogbo,South West,Osun,Osogbo,,,181,2,90.5
+2024/2025,Male,Disabled,Public,Vocational,,Unqualified,Unqualified,lga,Osogbo,South West,Osun,Osogbo,,,0,0,0.0
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Ife Central,South West,Osun,Ife Central,,,5326,80,66.575
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Ife Central,South West,Osun,Ife Central,,,362,6,60.3333
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Ife Central,South West,Osun,Ife Central,,,1884,20,94.2
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Ife Central,South West,Osun,Ife Central,,,109,1,109.0
+2024/2025,Male,ALL,Public,JSS,,Qualified,Qualified,lga,Ife Central,South West,Osun,Ife Central,,,1667,21,79.381
+2024/2025,Male,Disabled,Public,JSS,,Qualified,Qualified,lga,Ife Central,South West,Osun,Ife Central,,,109,2,54.5
+2024/2025,Male,ALL,Public,JSS,,Unqualified,Unqualified,lga,Ife Central,South West,Osun,Ife Central,,,580,8,72.5
+2024/2025,Male,Disabled,Public,JSS,,Unqualified,Unqualified,lga,Ife Central,South West,Osun,Ife Central,,,36,1,36.0
+2024/2025,Male,ALL,Public,SSS,,Qualified,Qualified,lga,Ife Central,South West,Osun,Ife Central,,,1558,18,86.5556
+2024/2025,Male,Disabled,Public,SSS,,Qualified,Qualified,lga,Ife Central,South West,Osun,Ife Central,,,109,1,109.0
+2024/2025,Male,ALL,Public,SSS,,Unqualified,Unqualified,lga,Ife Central,South West,Osun,Ife Central,,,543,6,90.5
+2024/2025,Male,Disabled,Public,SSS,,Unqualified,Unqualified,lga,Ife Central,South West,Osun,Ife Central,,,36,1,36.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Ife Central,South West,Osun,Ife Central,,,362,5,72.4
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Ife Central,South West,Osun,Ife Central,,,36,1,36.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Ife Central,South West,Osun,Ife Central,,,145,2,72.5
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Ife Central,South West,Osun,Ife Central,,,0,0,0.0
+2024/2025,Male,ALL,Public,Vocational,,Qualified,Qualified,lga,Ife Central,South West,Osun,Ife Central,,,290,4,72.5
+2024/2025,Male,Disabled,Public,Vocational,,Qualified,Qualified,lga,Ife Central,South West,Osun,Ife Central,,,36,1,36.0
+2024/2025,Male,ALL,Public,Vocational,,Unqualified,Unqualified,lga,Ife Central,South West,Osun,Ife Central,,,109,1,109.0
+2024/2025,Male,Disabled,Public,Vocational,,Unqualified,Unqualified,lga,Ife Central,South West,Osun,Ife Central,,,0,0,0.0
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Ilesha East,South West,Osun,Ilesha East,,,6159,85,72.4588
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Ilesha East,South West,Osun,Ilesha East,,,399,6,66.5
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Ilesha East,South West,Osun,Ilesha East,,,2174,22,98.8182
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Ilesha East,South West,Osun,Ilesha East,,,145,2,72.5
+2024/2025,Male,ALL,Public,JSS,,Qualified,Qualified,lga,Ilesha East,South West,Osun,Ilesha East,,,1920,22,87.2727
+2024/2025,Male,Disabled,Public,JSS,,Qualified,Qualified,lga,Ilesha East,South West,Osun,Ilesha East,,,109,1,109.0
+2024/2025,Male,ALL,Public,JSS,,Unqualified,Unqualified,lga,Ilesha East,South West,Osun,Ilesha East,,,652,7,93.1429
+2024/2025,Male,Disabled,Public,JSS,,Unqualified,Unqualified,lga,Ilesha East,South West,Osun,Ilesha East,,,36,1,36.0
+2024/2025,Male,ALL,Public,SSS,,Qualified,Qualified,lga,Ilesha East,South West,Osun,Ilesha East,,,1811,25,72.44
+2024/2025,Male,Disabled,Public,SSS,,Qualified,Qualified,lga,Ilesha East,South West,Osun,Ilesha East,,,109,2,54.5
+2024/2025,Male,ALL,Public,SSS,,Unqualified,Unqualified,lga,Ilesha East,South West,Osun,Ilesha East,,,616,8,77.0
+2024/2025,Male,Disabled,Public,SSS,,Unqualified,Unqualified,lga,Ilesha East,South West,Osun,Ilesha East,,,36,1,36.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Ilesha East,South West,Osun,Ilesha East,,,435,6,72.5
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Ilesha East,South West,Osun,Ilesha East,,,36,1,36.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Ilesha East,South West,Osun,Ilesha East,,,145,2,72.5
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Ilesha East,South West,Osun,Ilesha East,,,0,0,0.0
+2024/2025,Male,ALL,Public,Vocational,,Qualified,Qualified,lga,Ilesha East,South West,Osun,Ilesha East,,,326,5,65.2
+2024/2025,Male,Disabled,Public,Vocational,,Qualified,Qualified,lga,Ilesha East,South West,Osun,Ilesha East,,,36,1,36.0
+2024/2025,Male,ALL,Public,Vocational,,Unqualified,Unqualified,lga,Ilesha East,South West,Osun,Ilesha East,,,109,1,109.0
+2024/2025,Male,Disabled,Public,Vocational,,Unqualified,Unqualified,lga,Ilesha East,South West,Osun,Ilesha East,,,0,0,0.0
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Ilesha West,South West,Osun,Ilesha West,,,8985,93,96.6129
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Ilesha West,South West,Osun,Ilesha West,,,580,6,96.6667
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Ilesha West,South West,Osun,Ilesha West,,,3152,48,65.6667
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Ilesha West,South West,Osun,Ilesha West,,,217,3,72.3333
+2024/2025,Male,ALL,Public,JSS,,Qualified,Qualified,lga,Ilesha West,South West,Osun,Ilesha West,,,2790,38,73.4211
+2024/2025,Male,Disabled,Public,JSS,,Qualified,Qualified,lga,Ilesha West,South West,Osun,Ilesha West,,,181,3,60.3333
+2024/2025,Male,ALL,Public,JSS,,Unqualified,Unqualified,lga,Ilesha West,South West,Osun,Ilesha West,,,978,10,97.8
+2024/2025,Male,Disabled,Public,JSS,,Unqualified,Unqualified,lga,Ilesha West,South West,Osun,Ilesha West,,,72,1,72.0
+2024/2025,Male,ALL,Public,SSS,,Qualified,Qualified,lga,Ilesha West,South West,Osun,Ilesha West,,,2645,38,69.6053
+2024/2025,Male,Disabled,Public,SSS,,Qualified,Qualified,lga,Ilesha West,South West,Osun,Ilesha West,,,181,3,60.3333
+2024/2025,Male,ALL,Public,SSS,,Unqualified,Unqualified,lga,Ilesha West,South West,Osun,Ilesha West,,,942,11,85.6364
+2024/2025,Male,Disabled,Public,SSS,,Unqualified,Unqualified,lga,Ilesha West,South West,Osun,Ilesha West,,,72,1,72.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Ilesha West,South West,Osun,Ilesha West,,,616,8,77.0
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Ilesha West,South West,Osun,Ilesha West,,,36,1,36.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Ilesha West,South West,Osun,Ilesha West,,,217,3,72.3333
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Ilesha West,South West,Osun,Ilesha West,,,0,0,0.0
+2024/2025,Male,ALL,Public,Vocational,,Qualified,Qualified,lga,Ilesha West,South West,Osun,Ilesha West,,,471,6,78.5
+2024/2025,Male,Disabled,Public,Vocational,,Qualified,Qualified,lga,Ilesha West,South West,Osun,Ilesha West,,,36,1,36.0
+2024/2025,Male,ALL,Public,Vocational,,Unqualified,Unqualified,lga,Ilesha West,South West,Osun,Ilesha West,,,181,2,90.5
+2024/2025,Male,Disabled,Public,Vocational,,Unqualified,Unqualified,lga,Ilesha West,South West,Osun,Ilesha West,,,0,0,0.0
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Ede North,South West,Osun,Ede North,,,4782,53,90.2264
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Ede North,South West,Osun,Ede North,,,326,4,81.5
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Ede North,South West,Osun,Ede North,,,1667,19,87.7368
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Ede North,South West,Osun,Ede North,,,109,1,109.0
+2024/2025,Male,ALL,Public,JSS,,Qualified,Qualified,lga,Ede North,South West,Osun,Ede North,,,1485,23,64.5652
+2024/2025,Male,Disabled,Public,JSS,,Qualified,Qualified,lga,Ede North,South West,Osun,Ede North,,,109,2,54.5
+2024/2025,Male,ALL,Public,JSS,,Unqualified,Unqualified,lga,Ede North,South West,Osun,Ede North,,,507,6,84.5
+2024/2025,Male,Disabled,Public,JSS,,Unqualified,Unqualified,lga,Ede North,South West,Osun,Ede North,,,36,1,36.0
+2024/2025,Male,ALL,Public,SSS,,Qualified,Qualified,lga,Ede North,South West,Osun,Ede North,,,1413,15,94.2
+2024/2025,Male,Disabled,Public,SSS,,Qualified,Qualified,lga,Ede North,South West,Osun,Ede North,,,109,1,109.0
+2024/2025,Male,ALL,Public,SSS,,Unqualified,Unqualified,lga,Ede North,South West,Osun,Ede North,,,507,8,63.375
+2024/2025,Male,Disabled,Public,SSS,,Unqualified,Unqualified,lga,Ede North,South West,Osun,Ede North,,,36,1,36.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Ede North,South West,Osun,Ede North,,,326,4,81.5
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Ede North,South West,Osun,Ede North,,,36,1,36.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Ede North,South West,Osun,Ede North,,,109,1,109.0
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Ede North,South West,Osun,Ede North,,,0,0,0.0
+2024/2025,Male,ALL,Public,Vocational,,Qualified,Qualified,lga,Ede North,South West,Osun,Ede North,,,254,3,84.6667
+2024/2025,Male,Disabled,Public,Vocational,,Qualified,Qualified,lga,Ede North,South West,Osun,Ede North,,,0,0,0.0
+2024/2025,Male,ALL,Public,Vocational,,Unqualified,Unqualified,lga,Ede North,South West,Osun,Ede North,,,72,1,72.0
+2024/2025,Male,Disabled,Public,Vocational,,Unqualified,Unqualified,lga,Ede North,South West,Osun,Ede North,,,0,0,0.0
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Osogbo,South West,Osun,Osogbo,,,13369,190,70.3632
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Osogbo,South West,Osun,Osogbo,,,870,12,72.5
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Osogbo,South West,Osun,Osogbo,,,4710,60,78.5
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Osogbo,South West,Osun,Osogbo,,,290,4,72.5
+2024/2025,Female,ALL,Private,JSS,,Qualified,Qualified,lga,Osogbo,South West,Osun,Osogbo,,,4166,70,59.5143
+2024/2025,Female,Disabled,Private,JSS,,Qualified,Qualified,lga,Osogbo,South West,Osun,Osogbo,,,254,4,63.5
+2024/2025,Female,ALL,Private,JSS,,Unqualified,Unqualified,lga,Osogbo,South West,Osun,Osogbo,,,1449,18,80.5
+2024/2025,Female,Disabled,Private,JSS,,Unqualified,Unqualified,lga,Osogbo,South West,Osun,Osogbo,,,109,2,54.5
+2024/2025,Female,ALL,Private,SSS,,Qualified,Qualified,lga,Osogbo,South West,Osun,Osogbo,,,3913,75,52.1733
+2024/2025,Female,Disabled,Private,SSS,,Qualified,Qualified,lga,Osogbo,South West,Osun,Osogbo,,,254,5,50.8
+2024/2025,Female,ALL,Private,SSS,,Unqualified,Unqualified,lga,Osogbo,South West,Osun,Osogbo,,,1377,18,76.5
+2024/2025,Female,Disabled,Private,SSS,,Unqualified,Unqualified,lga,Osogbo,South West,Osun,Osogbo,,,72,1,72.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Osogbo,South West,Osun,Osogbo,,,906,12,75.5
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Osogbo,South West,Osun,Osogbo,,,72,1,72.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Osogbo,South West,Osun,Osogbo,,,326,5,65.2
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Osogbo,South West,Osun,Osogbo,,,36,1,36.0
+2024/2025,Female,ALL,Private,Vocational,,Qualified,Qualified,lga,Osogbo,South West,Osun,Osogbo,,,688,11,62.5455
+2024/2025,Female,Disabled,Private,Vocational,,Qualified,Qualified,lga,Osogbo,South West,Osun,Osogbo,,,36,1,36.0
+2024/2025,Female,ALL,Private,Vocational,,Unqualified,Unqualified,lga,Osogbo,South West,Osun,Osogbo,,,254,4,63.5
+2024/2025,Female,Disabled,Private,Vocational,,Unqualified,Unqualified,lga,Osogbo,South West,Osun,Osogbo,,,0,0,0.0
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Ife Central,South West,Osun,Ife Central,,,7898,131,60.2901
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Ife Central,South West,Osun,Ife Central,,,507,9,56.3333
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Ife Central,South West,Osun,Ife Central,,,2753,46,59.8478
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Ife Central,South West,Osun,Ife Central,,,181,3,60.3333
+2024/2025,Female,ALL,Private,JSS,,Qualified,Qualified,lga,Ife Central,South West,Osun,Ife Central,,,2464,34,72.4706
+2024/2025,Female,Disabled,Private,JSS,,Qualified,Qualified,lga,Ife Central,South West,Osun,Ife Central,,,145,2,72.5
+2024/2025,Female,ALL,Private,JSS,,Unqualified,Unqualified,lga,Ife Central,South West,Osun,Ife Central,,,870,16,54.375
+2024/2025,Female,Disabled,Private,JSS,,Unqualified,Unqualified,lga,Ife Central,South West,Osun,Ife Central,,,72,2,36.0
+2024/2025,Female,ALL,Private,SSS,,Qualified,Qualified,lga,Ife Central,South West,Osun,Ife Central,,,2319,31,74.8065
+2024/2025,Female,Disabled,Private,SSS,,Qualified,Qualified,lga,Ife Central,South West,Osun,Ife Central,,,145,2,72.5
+2024/2025,Female,ALL,Private,SSS,,Unqualified,Unqualified,lga,Ife Central,South West,Osun,Ife Central,,,797,11,72.4545
+2024/2025,Female,Disabled,Private,SSS,,Unqualified,Unqualified,lga,Ife Central,South West,Osun,Ife Central,,,36,1,36.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Ife Central,South West,Osun,Ife Central,,,543,9,60.3333
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Ife Central,South West,Osun,Ife Central,,,36,1,36.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Ife Central,South West,Osun,Ife Central,,,181,3,60.3333
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Ife Central,South West,Osun,Ife Central,,,0,0,0.0
+2024/2025,Female,ALL,Private,Vocational,,Qualified,Qualified,lga,Ife Central,South West,Osun,Ife Central,,,399,5,79.8
+2024/2025,Female,Disabled,Private,Vocational,,Qualified,Qualified,lga,Ife Central,South West,Osun,Ife Central,,,36,1,36.0
+2024/2025,Female,ALL,Private,Vocational,,Unqualified,Unqualified,lga,Ife Central,South West,Osun,Ife Central,,,145,3,48.3333
+2024/2025,Female,Disabled,Private,Vocational,,Unqualified,Unqualified,lga,Ife Central,South West,Osun,Ife Central,,,0,0,0.0
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Ilesha East,South West,Osun,Ilesha East,,,9094,142,64.0423
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Ilesha East,South West,Osun,Ilesha East,,,580,9,64.4444
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Ilesha East,South West,Osun,Ilesha East,,,3188,61,52.2623
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Ilesha East,South West,Osun,Ilesha East,,,217,4,54.25
+2024/2025,Female,ALL,Private,JSS,,Qualified,Qualified,lga,Ilesha East,South West,Osun,Ilesha East,,,2826,43,65.7209
+2024/2025,Female,Disabled,Private,JSS,,Qualified,Qualified,lga,Ilesha East,South West,Osun,Ilesha East,,,181,3,60.3333
+2024/2025,Female,ALL,Private,JSS,,Unqualified,Unqualified,lga,Ilesha East,South West,Osun,Ilesha East,,,978,17,57.5294
+2024/2025,Female,Disabled,Private,JSS,,Unqualified,Unqualified,lga,Ilesha East,South West,Osun,Ilesha East,,,72,2,36.0
+2024/2025,Female,ALL,Private,SSS,,Qualified,Qualified,lga,Ilesha East,South West,Osun,Ilesha East,,,2645,49,53.9796
+2024/2025,Female,Disabled,Private,SSS,,Qualified,Qualified,lga,Ilesha East,South West,Osun,Ilesha East,,,181,4,45.25
+2024/2025,Female,ALL,Private,SSS,,Unqualified,Unqualified,lga,Ilesha East,South West,Osun,Ilesha East,,,942,11,85.6364
+2024/2025,Female,Disabled,Private,SSS,,Unqualified,Unqualified,lga,Ilesha East,South West,Osun,Ilesha East,,,72,1,72.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Ilesha East,South West,Osun,Ilesha East,,,616,11,56.0
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Ilesha East,South West,Osun,Ilesha East,,,36,1,36.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Ilesha East,South West,Osun,Ilesha East,,,217,3,72.3333
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Ilesha East,South West,Osun,Ilesha East,,,0,0,0.0
+2024/2025,Female,ALL,Private,Vocational,,Qualified,Qualified,lga,Ilesha East,South West,Osun,Ilesha East,,,471,7,67.2857
+2024/2025,Female,Disabled,Private,Vocational,,Qualified,Qualified,lga,Ilesha East,South West,Osun,Ilesha East,,,36,1,36.0
+2024/2025,Female,ALL,Private,Vocational,,Unqualified,Unqualified,lga,Ilesha East,South West,Osun,Ilesha East,,,181,3,60.3333
+2024/2025,Female,Disabled,Private,Vocational,,Unqualified,Unqualified,lga,Ilesha East,South West,Osun,Ilesha East,,,0,0,0.0
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Ilesha West,South West,Osun,Ilesha West,,,13296,240,55.4
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Ilesha West,South West,Osun,Ilesha West,,,870,16,54.375
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Ilesha West,South West,Osun,Ilesha West,,,4674,62,75.3871
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Ilesha West,South West,Osun,Ilesha West,,,290,4,72.5
+2024/2025,Female,ALL,Private,JSS,,Qualified,Qualified,lga,Ilesha West,South West,Osun,Ilesha West,,,4130,67,61.6418
+2024/2025,Female,Disabled,Private,JSS,,Qualified,Qualified,lga,Ilesha West,South West,Osun,Ilesha West,,,254,4,63.5
+2024/2025,Female,ALL,Private,JSS,,Unqualified,Unqualified,lga,Ilesha West,South West,Osun,Ilesha West,,,1449,23,63.0
+2024/2025,Female,Disabled,Private,JSS,,Unqualified,Unqualified,lga,Ilesha West,South West,Osun,Ilesha West,,,109,2,54.5
+2024/2025,Female,ALL,Private,SSS,,Qualified,Qualified,lga,Ilesha West,South West,Osun,Ilesha West,,,3877,54,71.7963
+2024/2025,Female,Disabled,Private,SSS,,Qualified,Qualified,lga,Ilesha West,South West,Osun,Ilesha West,,,254,4,63.5
+2024/2025,Female,ALL,Private,SSS,,Unqualified,Unqualified,lga,Ilesha West,South West,Osun,Ilesha West,,,1377,28,49.1786
+2024/2025,Female,Disabled,Private,SSS,,Unqualified,Unqualified,lga,Ilesha West,South West,Osun,Ilesha West,,,72,2,36.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Ilesha West,South West,Osun,Ilesha West,,,906,14,64.7143
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Ilesha West,South West,Osun,Ilesha West,,,72,1,72.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Ilesha West,South West,Osun,Ilesha West,,,326,5,65.2
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Ilesha West,South West,Osun,Ilesha West,,,36,1,36.0
+2024/2025,Female,ALL,Private,Vocational,,Qualified,Qualified,lga,Ilesha West,South West,Osun,Ilesha West,,,688,11,62.5455
+2024/2025,Female,Disabled,Private,Vocational,,Qualified,Qualified,lga,Ilesha West,South West,Osun,Ilesha West,,,36,1,36.0
+2024/2025,Female,ALL,Private,Vocational,,Unqualified,Unqualified,lga,Ilesha West,South West,Osun,Ilesha West,,,254,4,63.5
+2024/2025,Female,Disabled,Private,Vocational,,Unqualified,Unqualified,lga,Ilesha West,South West,Osun,Ilesha West,,,0,0,0.0
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Ede North,South West,Osun,Ede North,,,7065,125,56.52
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Ede North,South West,Osun,Ede North,,,471,8,58.875
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Ede North,South West,Osun,Ede North,,,2464,43,57.3023
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Ede North,South West,Osun,Ede North,,,145,3,48.3333
+2024/2025,Female,ALL,Private,JSS,,Qualified,Qualified,lga,Ede North,South West,Osun,Ede North,,,2174,30,72.4667
+2024/2025,Female,Disabled,Private,JSS,,Qualified,Qualified,lga,Ede North,South West,Osun,Ede North,,,145,2,72.5
+2024/2025,Female,ALL,Private,JSS,,Unqualified,Unqualified,lga,Ede North,South West,Osun,Ede North,,,761,14,54.3571
+2024/2025,Female,Disabled,Private,JSS,,Unqualified,Unqualified,lga,Ede North,South West,Osun,Ede North,,,36,1,36.0
+2024/2025,Female,ALL,Private,SSS,,Qualified,Qualified,lga,Ede North,South West,Osun,Ede North,,,2065,35,59.0
+2024/2025,Female,Disabled,Private,SSS,,Qualified,Qualified,lga,Ede North,South West,Osun,Ede North,,,145,3,48.3333
+2024/2025,Female,ALL,Private,SSS,,Unqualified,Unqualified,lga,Ede North,South West,Osun,Ede North,,,725,9,80.5556
+2024/2025,Female,Disabled,Private,SSS,,Unqualified,Unqualified,lga,Ede North,South West,Osun,Ede North,,,36,1,36.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Ede North,South West,Osun,Ede North,,,471,7,67.2857
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Ede North,South West,Osun,Ede North,,,36,1,36.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Ede North,South West,Osun,Ede North,,,181,3,60.3333
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Ede North,South West,Osun,Ede North,,,0,0,0.0
+2024/2025,Female,ALL,Private,Vocational,,Qualified,Qualified,lga,Ede North,South West,Osun,Ede North,,,362,6,60.3333
+2024/2025,Female,Disabled,Private,Vocational,,Qualified,Qualified,lga,Ede North,South West,Osun,Ede North,,,36,1,36.0
+2024/2025,Female,ALL,Private,Vocational,,Unqualified,Unqualified,lga,Ede North,South West,Osun,Ede North,,,145,3,48.3333
+2024/2025,Female,Disabled,Private,Vocational,,Unqualified,Unqualified,lga,Ede North,South West,Osun,Ede North,,,0,0,0.0
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Osogbo,South West,Osun,Osogbo,,,9202,144,63.9028
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Osogbo,South West,Osun,Osogbo,,,616,10,61.6
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Osogbo,South West,Osun,Osogbo,,,3224,61,52.8525
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Osogbo,South West,Osun,Osogbo,,,217,4,54.25
+2024/2025,Male,ALL,Private,JSS,,Qualified,Qualified,lga,Osogbo,South West,Osun,Osogbo,,,2862,42,68.1429
+2024/2025,Male,Disabled,Private,JSS,,Qualified,Qualified,lga,Osogbo,South West,Osun,Osogbo,,,181,3,60.3333
+2024/2025,Male,ALL,Private,JSS,,Unqualified,Unqualified,lga,Osogbo,South West,Osun,Osogbo,,,1014,14,72.4286
+2024/2025,Male,Disabled,Private,JSS,,Unqualified,Unqualified,lga,Osogbo,South West,Osun,Osogbo,,,72,1,72.0
+2024/2025,Male,ALL,Private,SSS,,Qualified,Qualified,lga,Osogbo,South West,Osun,Osogbo,,,2681,35,76.6
+2024/2025,Male,Disabled,Private,SSS,,Qualified,Qualified,lga,Osogbo,South West,Osun,Osogbo,,,181,3,60.3333
+2024/2025,Male,ALL,Private,SSS,,Unqualified,Unqualified,lga,Osogbo,South West,Osun,Osogbo,,,942,12,78.5
+2024/2025,Male,Disabled,Private,SSS,,Unqualified,Unqualified,lga,Osogbo,South West,Osun,Osogbo,,,72,1,72.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Osogbo,South West,Osun,Osogbo,,,652,10,65.2
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Osogbo,South West,Osun,Osogbo,,,36,1,36.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Osogbo,South West,Osun,Osogbo,,,217,4,54.25
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Osogbo,South West,Osun,Osogbo,,,0,0,0.0
+2024/2025,Male,ALL,Private,Vocational,,Qualified,Qualified,lga,Osogbo,South West,Osun,Osogbo,,,471,9,52.3333
+2024/2025,Male,Disabled,Private,Vocational,,Qualified,Qualified,lga,Osogbo,South West,Osun,Osogbo,,,36,1,36.0
+2024/2025,Male,ALL,Private,Vocational,,Unqualified,Unqualified,lga,Osogbo,South West,Osun,Osogbo,,,181,3,60.3333
+2024/2025,Male,Disabled,Private,Vocational,,Unqualified,Unqualified,lga,Osogbo,South West,Osun,Osogbo,,,0,0,0.0
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Ife Central,South West,Osun,Ife Central,,,5398,78,69.2051
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Ife Central,South West,Osun,Ife Central,,,362,5,72.4
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Ife Central,South West,Osun,Ife Central,,,1884,29,64.9655
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Ife Central,South West,Osun,Ife Central,,,109,2,54.5
+2024/2025,Male,ALL,Private,JSS,,Qualified,Qualified,lga,Ife Central,South West,Osun,Ife Central,,,1667,28,59.5357
+2024/2025,Male,Disabled,Private,JSS,,Qualified,Qualified,lga,Ife Central,South West,Osun,Ife Central,,,109,2,54.5
+2024/2025,Male,ALL,Private,JSS,,Unqualified,Unqualified,lga,Ife Central,South West,Osun,Ife Central,,,580,10,58.0
+2024/2025,Male,Disabled,Private,JSS,,Unqualified,Unqualified,lga,Ife Central,South West,Osun,Ife Central,,,36,1,36.0
+2024/2025,Male,ALL,Private,SSS,,Qualified,Qualified,lga,Ife Central,South West,Osun,Ife Central,,,1594,19,83.8947
+2024/2025,Male,Disabled,Private,SSS,,Qualified,Qualified,lga,Ife Central,South West,Osun,Ife Central,,,109,2,54.5
+2024/2025,Male,ALL,Private,SSS,,Unqualified,Unqualified,lga,Ife Central,South West,Osun,Ife Central,,,543,9,60.3333
+2024/2025,Male,Disabled,Private,SSS,,Unqualified,Unqualified,lga,Ife Central,South West,Osun,Ife Central,,,36,1,36.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Ife Central,South West,Osun,Ife Central,,,362,5,72.4
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Ife Central,South West,Osun,Ife Central,,,36,1,36.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Ife Central,South West,Osun,Ife Central,,,145,3,48.3333
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Ife Central,South West,Osun,Ife Central,,,0,0,0.0
+2024/2025,Male,ALL,Private,Vocational,,Qualified,Qualified,lga,Ife Central,South West,Osun,Ife Central,,,290,5,58.0
+2024/2025,Male,Disabled,Private,Vocational,,Qualified,Qualified,lga,Ife Central,South West,Osun,Ife Central,,,36,1,36.0
+2024/2025,Male,ALL,Private,Vocational,,Unqualified,Unqualified,lga,Ife Central,South West,Osun,Ife Central,,,109,2,54.5
+2024/2025,Male,Disabled,Private,Vocational,,Unqualified,Unqualified,lga,Ife Central,South West,Osun,Ife Central,,,0,0,0.0
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Ilesha East,South West,Osun,Ilesha East,,,6268,81,77.3827
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Ilesha East,South West,Osun,Ilesha East,,,399,5,79.8
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Ilesha East,South West,Osun,Ilesha East,,,2210,41,53.9024
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Ilesha East,South West,Osun,Ilesha East,,,145,3,48.3333
+2024/2025,Male,ALL,Private,JSS,,Qualified,Qualified,lga,Ilesha East,South West,Osun,Ilesha East,,,1956,32,61.125
+2024/2025,Male,Disabled,Private,JSS,,Qualified,Qualified,lga,Ilesha East,South West,Osun,Ilesha East,,,145,3,48.3333
+2024/2025,Male,ALL,Private,JSS,,Unqualified,Unqualified,lga,Ilesha East,South West,Osun,Ilesha East,,,688,9,76.4444
+2024/2025,Male,Disabled,Private,JSS,,Unqualified,Unqualified,lga,Ilesha East,South West,Osun,Ilesha East,,,36,1,36.0
+2024/2025,Male,ALL,Private,SSS,,Qualified,Qualified,lga,Ilesha East,South West,Osun,Ilesha East,,,1848,28,66.0
+2024/2025,Male,Disabled,Private,SSS,,Qualified,Qualified,lga,Ilesha East,South West,Osun,Ilesha East,,,109,2,54.5
+2024/2025,Male,ALL,Private,SSS,,Unqualified,Unqualified,lga,Ilesha East,South West,Osun,Ilesha East,,,652,9,72.4444
+2024/2025,Male,Disabled,Private,SSS,,Unqualified,Unqualified,lga,Ilesha East,South West,Osun,Ilesha East,,,36,1,36.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Ilesha East,South West,Osun,Ilesha East,,,435,8,54.375
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Ilesha East,South West,Osun,Ilesha East,,,36,1,36.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Ilesha East,South West,Osun,Ilesha East,,,145,2,72.5
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Ilesha East,South West,Osun,Ilesha East,,,0,0,0.0
+2024/2025,Male,ALL,Private,Vocational,,Qualified,Qualified,lga,Ilesha East,South West,Osun,Ilesha East,,,326,4,81.5
+2024/2025,Male,Disabled,Private,Vocational,,Qualified,Qualified,lga,Ilesha East,South West,Osun,Ilesha East,,,36,1,36.0
+2024/2025,Male,ALL,Private,Vocational,,Unqualified,Unqualified,lga,Ilesha East,South West,Osun,Ilesha East,,,109,2,54.5
+2024/2025,Male,Disabled,Private,Vocational,,Unqualified,Unqualified,lga,Ilesha East,South West,Osun,Ilesha East,,,0,0,0.0
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Ilesha West,South West,Osun,Ilesha West,,,9130,148,61.6892
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Ilesha West,South West,Osun,Ilesha West,,,580,10,58.0
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Ilesha West,South West,Osun,Ilesha West,,,3224,44,73.2727
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Ilesha West,South West,Osun,Ilesha West,,,217,3,72.3333
+2024/2025,Male,ALL,Private,JSS,,Qualified,Qualified,lga,Ilesha West,South West,Osun,Ilesha West,,,2826,36,78.5
+2024/2025,Male,Disabled,Private,JSS,,Qualified,Qualified,lga,Ilesha West,South West,Osun,Ilesha West,,,181,2,90.5
+2024/2025,Male,ALL,Private,JSS,,Unqualified,Unqualified,lga,Ilesha West,South West,Osun,Ilesha West,,,978,16,61.125
+2024/2025,Male,Disabled,Private,JSS,,Unqualified,Unqualified,lga,Ilesha West,South West,Osun,Ilesha West,,,72,1,72.0
+2024/2025,Male,ALL,Private,SSS,,Qualified,Qualified,lga,Ilesha West,South West,Osun,Ilesha West,,,2681,40,67.025
+2024/2025,Male,Disabled,Private,SSS,,Qualified,Qualified,lga,Ilesha West,South West,Osun,Ilesha West,,,181,3,60.3333
+2024/2025,Male,ALL,Private,SSS,,Unqualified,Unqualified,lga,Ilesha West,South West,Osun,Ilesha West,,,942,14,67.2857
+2024/2025,Male,Disabled,Private,SSS,,Unqualified,Unqualified,lga,Ilesha West,South West,Osun,Ilesha West,,,72,1,72.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Ilesha West,South West,Osun,Ilesha West,,,616,11,56.0
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Ilesha West,South West,Osun,Ilesha West,,,36,1,36.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Ilesha West,South West,Osun,Ilesha West,,,217,4,54.25
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Ilesha West,South West,Osun,Ilesha West,,,0,0,0.0
+2024/2025,Male,ALL,Private,Vocational,,Qualified,Qualified,lga,Ilesha West,South West,Osun,Ilesha West,,,471,7,67.2857
+2024/2025,Male,Disabled,Private,Vocational,,Qualified,Qualified,lga,Ilesha West,South West,Osun,Ilesha West,,,36,1,36.0
+2024/2025,Male,ALL,Private,Vocational,,Unqualified,Unqualified,lga,Ilesha West,South West,Osun,Ilesha West,,,181,4,45.25
+2024/2025,Male,Disabled,Private,Vocational,,Unqualified,Unqualified,lga,Ilesha West,South West,Osun,Ilesha West,,,0,0,0.0
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Ede North,South West,Osun,Ede North,,,4855,63,77.0635
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Ede North,South West,Osun,Ede North,,,326,4,81.5
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Ede North,South West,Osun,Ede North,,,1703,21,81.0952
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Ede North,South West,Osun,Ede North,,,109,2,54.5
+2024/2025,Male,ALL,Private,JSS,,Qualified,Qualified,lga,Ede North,South West,Osun,Ede North,,,1522,20,76.1
+2024/2025,Male,Disabled,Private,JSS,,Qualified,Qualified,lga,Ede North,South West,Osun,Ede North,,,109,2,54.5
+2024/2025,Male,ALL,Private,JSS,,Unqualified,Unqualified,lga,Ede North,South West,Osun,Ede North,,,543,8,67.875
+2024/2025,Male,Disabled,Private,JSS,,Unqualified,Unqualified,lga,Ede North,South West,Osun,Ede North,,,36,1,36.0
+2024/2025,Male,ALL,Private,SSS,,Qualified,Qualified,lga,Ede North,South West,Osun,Ede North,,,1413,23,61.4348
+2024/2025,Male,Disabled,Private,SSS,,Qualified,Qualified,lga,Ede North,South West,Osun,Ede North,,,109,2,54.5
+2024/2025,Male,ALL,Private,SSS,,Unqualified,Unqualified,lga,Ede North,South West,Osun,Ede North,,,507,7,72.4286
+2024/2025,Male,Disabled,Private,SSS,,Unqualified,Unqualified,lga,Ede North,South West,Osun,Ede North,,,36,1,36.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Ede North,South West,Osun,Ede North,,,326,4,81.5
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Ede North,South West,Osun,Ede North,,,36,1,36.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Ede North,South West,Osun,Ede North,,,109,2,54.5
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Ede North,South West,Osun,Ede North,,,0,0,0.0
+2024/2025,Male,ALL,Private,Vocational,,Qualified,Qualified,lga,Ede North,South West,Osun,Ede North,,,254,3,84.6667
+2024/2025,Male,Disabled,Private,Vocational,,Qualified,Qualified,lga,Ede North,South West,Osun,Ede North,,,0,0,0.0
+2024/2025,Male,ALL,Private,Vocational,,Unqualified,Unqualified,lga,Ede North,South West,Osun,Ede North,,,72,1,72.0
+2024/2025,Male,Disabled,Private,Vocational,,Unqualified,Unqualified,lga,Ede North,South West,Osun,Ede North,,,0,0,0.0

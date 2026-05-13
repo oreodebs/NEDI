@@ -1,0 +1,561 @@
+session,gender,disability,school_type,school_level,class_grade,key_entry_level,loc_level,loc_label,zone,state,lga,ward,school,student_count,is_o_level_student,school_count,classroom_count,computer_count,avg_students_per_school,learners_per_classroom,students_per_computer,usable_classroom_count,laboratory_count,computer_access_count,water_source_count,handwashing_facility_count,toilet_count,infrastructure_score
+2024/2025,Female,ALL,Private,Adult & Non-Formal,IQS/IQTE,,lga,Ankpa,North Central,Kogi,Ankpa,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,ALL,Private,JSS,JSS1,JSS1,lga,Ankpa,North Central,Kogi,Ankpa,,,229,0,6,38,5,38.1667,6.0263,45.8,16,11,5,16,0,22,49.71
+2024/2025,Female,ALL,Private,JSS,JSS2,,lga,Ankpa,North Central,Kogi,Ankpa,,,216,0,5,38,5,43.2,5.6842,43.2,22,16,5,16,0,22,55.43
+2024/2025,Female,ALL,Private,JSS,JSS3,,lga,Ankpa,North Central,Kogi,Ankpa,,,210,0,5,33,5,42.0,6.3636,42.0,16,11,5,11,0,22,52.67
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Ankpa,North Central,Kogi,Ankpa,,,651,0,16,142,55,40.6875,4.5845,11.8364,82,44,44,38,0,71,46.95
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 2,,lga,Ankpa,North Central,Kogi,Ankpa,,,626,0,16,137,55,39.125,4.5693,11.3818,77,44,33,44,0,88,47.04
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 3,,lga,Ankpa,North Central,Kogi,Ankpa,,,608,0,15,99,49,40.5333,6.1414,12.4082,44,38,33,38,0,55,45.11
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 4,,lga,Ankpa,North Central,Kogi,Ankpa,,,589,0,15,137,49,39.2667,4.2993,12.0204,66,55,27,33,0,77,42.17
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 5,,lga,Ankpa,North Central,Kogi,Ankpa,,,593,0,15,159,49,39.5333,3.7296,12.102,88,66,33,55,0,104,49.7
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 6,,lga,Ankpa,North Central,Kogi,Ankpa,,,593,0,15,109,49,39.5333,5.4404,12.102,66,33,38,27,0,55,46.84
+2024/2025,Female,ALL,Private,SSS,SSS1,SSS1,lga,Ankpa,North Central,Kogi,Ankpa,,,152,152,4,38,5,38.0,4.0,30.4,16,11,5,16,0,27,52.57
+2024/2025,Female,ALL,Private,SSS,SSS2,,lga,Ankpa,North Central,Kogi,Ankpa,,,139,139,3,33,5,46.3333,4.2121,27.8,16,11,5,11,0,22,52.67
+2024/2025,Female,ALL,Private,SSS,SSS3,,lga,Ankpa,North Central,Kogi,Ankpa,,,132,132,3,27,5,44.0,4.8889,26.4,16,11,5,11,0,16,56.0
+2024/2025,Female,ALL,Private,Vocational,Tech/Voc,,lga,Ankpa,North Central,Kogi,Ankpa,,,16,0,0,5,5,0.0,3.2,3.2,0,0,5,0,0,5,36.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal,IQS/IQTE,,lga,Ankpa,North Central,Kogi,Ankpa,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,ALL,Public,JSS,JSS1,JSS1,lga,Ankpa,North Central,Kogi,Ankpa,,,814,0,15,109,33,54.2667,7.4679,24.6667,44,38,22,27,0,55,40.07
+2024/2025,Female,ALL,Public,JSS,JSS2,,lga,Ankpa,North Central,Kogi,Ankpa,,,768,0,14,120,33,54.8571,6.4,23.2727,49,44,22,44,0,71,44.12
+2024/2025,Female,ALL,Public,JSS,JSS3,,lga,Ankpa,North Central,Kogi,Ankpa,,,745,0,14,93,27,53.2143,8.0108,27.5926,55,38,22,22,0,66,52.09
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Ankpa,North Central,Kogi,Ankpa,,,2309,0,44,361,115,52.4773,6.3961,20.0783,159,109,104,99,5,208,46.42
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 2,,lga,Ankpa,North Central,Kogi,Ankpa,,,2218,0,42,323,109,52.8095,6.8669,20.3486,159,131,93,109,5,153,47.29
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 3,,lga,Ankpa,North Central,Kogi,Ankpa,,,2154,0,41,307,104,52.5366,7.0163,20.7115,131,93,88,109,5,170,46.05
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 4,,lga,Ankpa,North Central,Kogi,Ankpa,,,2089,0,39,345,104,53.5641,6.0551,20.0865,153,109,88,126,5,175,45.85
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 5,,lga,Ankpa,North Central,Kogi,Ankpa,,,2102,0,40,307,104,52.55,6.8469,20.2115,131,99,71,93,5,159,42.16
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 6,,lga,Ankpa,North Central,Kogi,Ankpa,,,2102,0,40,279,104,52.55,7.5341,20.2115,137,82,82,88,5,131,44.47
+2024/2025,Female,ALL,Public,SSS,SSS1,SSS1,lga,Ankpa,North Central,Kogi,Ankpa,,,539,539,10,82,16,53.9,6.5732,33.6875,38,33,11,27,0,44,44.53
+2024/2025,Female,ALL,Public,SSS,SSS2,,lga,Ankpa,North Central,Kogi,Ankpa,,,494,494,9,66,16,54.8889,7.4848,30.875,38,22,11,16,0,44,48.33
+2024/2025,Female,ALL,Public,SSS,SSS3,,lga,Ankpa,North Central,Kogi,Ankpa,,,464,464,9,60,16,51.5556,7.7333,29.0,22,22,11,16,0,44,44.12
+2024/2025,Female,ALL,Public,Vocational,Tech/Voc,,lga,Ankpa,North Central,Kogi,Ankpa,,,57,0,1,11,5,57.0,5.1818,11.4,5,5,5,5,0,5,54.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal,IQS/IQTE,,lga,Ankpa,North Central,Kogi,Ankpa,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,ALL,Private,JSS,JSS1,JSS1,lga,Ankpa,North Central,Kogi,Ankpa,,,216,0,5,38,5,43.2,5.6842,43.2,16,11,5,16,0,22,49.71
+2024/2025,Male,ALL,Private,JSS,JSS2,,lga,Ankpa,North Central,Kogi,Ankpa,,,204,0,5,38,5,40.8,5.3684,40.8,22,16,5,16,0,22,55.43
+2024/2025,Male,ALL,Private,JSS,JSS3,,lga,Ankpa,North Central,Kogi,Ankpa,,,197,0,5,33,5,39.4,5.9697,39.4,16,11,5,11,0,22,52.67
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Ankpa,North Central,Kogi,Ankpa,,,645,0,16,142,55,40.3125,4.5423,11.7273,82,44,44,38,0,71,46.95
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 2,,lga,Ankpa,North Central,Kogi,Ankpa,,,619,0,16,137,55,38.6875,4.5182,11.2545,77,44,33,44,0,88,47.04
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 3,,lga,Ankpa,North Central,Kogi,Ankpa,,,601,0,15,93,49,40.0667,6.4624,12.2653,38,33,33,33,0,49,42.67
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 4,,lga,Ankpa,North Central,Kogi,Ankpa,,,583,0,15,137,49,38.8667,4.2555,11.898,66,55,27,33,0,77,42.17
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 5,,lga,Ankpa,North Central,Kogi,Ankpa,,,587,0,15,159,49,39.1333,3.6918,11.9796,88,66,33,55,0,104,49.7
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 6,,lga,Ankpa,North Central,Kogi,Ankpa,,,587,0,15,109,49,39.1333,5.3853,11.9796,66,33,38,27,0,55,46.84
+2024/2025,Male,ALL,Private,SSS,SSS1,SSS1,lga,Ankpa,North Central,Kogi,Ankpa,,,158,158,4,38,5,39.5,4.1579,31.6,16,11,5,16,0,27,52.57
+2024/2025,Male,ALL,Private,SSS,SSS2,,lga,Ankpa,North Central,Kogi,Ankpa,,,145,145,4,33,5,36.25,4.3939,29.0,16,11,5,11,0,22,52.67
+2024/2025,Male,ALL,Private,SSS,SSS3,,lga,Ankpa,North Central,Kogi,Ankpa,,,135,135,3,27,5,45.0,5.0,27.0,16,11,5,11,0,16,56.0
+2024/2025,Male,ALL,Private,Vocational,Tech/Voc,,lga,Ankpa,North Central,Kogi,Ankpa,,,28,0,1,11,5,28.0,2.5455,5.6,5,5,5,5,0,5,54.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal,IQS/IQTE,,lga,Ankpa,North Central,Kogi,Ankpa,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,ALL,Public,JSS,JSS1,JSS1,lga,Ankpa,North Central,Kogi,Ankpa,,,767,0,14,104,33,54.7857,7.375,23.2424,38,38,22,27,0,55,40.14
+2024/2025,Male,ALL,Public,JSS,JSS2,,lga,Ankpa,North Central,Kogi,Ankpa,,,724,0,14,109,27,51.7143,6.6422,26.8148,44,38,16,38,0,66,42.6
+2024/2025,Male,ALL,Public,JSS,JSS3,,lga,Ankpa,North Central,Kogi,Ankpa,,,701,0,13,88,27,53.9231,7.9659,25.963,49,33,22,22,0,60,50.8
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Ankpa,North Central,Kogi,Ankpa,,,2286,0,43,356,109,53.1628,6.4213,20.9725,153,109,99,99,5,208,46.4
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 2,,lga,Ankpa,North Central,Kogi,Ankpa,,,2196,0,41,323,109,53.561,6.7988,20.1468,159,131,93,109,5,153,47.29
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 3,,lga,Ankpa,North Central,Kogi,Ankpa,,,2132,0,40,301,104,53.3,7.0831,20.5,131,93,88,109,5,170,46.64
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 4,,lga,Ankpa,North Central,Kogi,Ankpa,,,2068,0,39,339,99,53.0256,6.1003,20.8889,148,104,82,126,5,175,45.59
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 5,,lga,Ankpa,North Central,Kogi,Ankpa,,,2080,0,39,301,104,53.3333,6.9103,20.0,126,99,71,93,5,153,41.86
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 6,,lga,Ankpa,North Central,Kogi,Ankpa,,,2080,0,39,279,104,53.3333,7.4552,20.0,137,82,82,88,5,131,44.47
+2024/2025,Male,ALL,Public,SSS,SSS1,SSS1,lga,Ankpa,North Central,Kogi,Ankpa,,,558,558,11,82,16,50.7273,6.8049,34.875,38,33,11,27,0,44,44.53
+2024/2025,Male,ALL,Public,SSS,SSS2,,lga,Ankpa,North Central,Kogi,Ankpa,,,512,512,10,66,16,51.2,7.7576,32.0,38,22,11,16,0,44,48.33
+2024/2025,Male,ALL,Public,SSS,SSS3,,lga,Ankpa,North Central,Kogi,Ankpa,,,481,481,9,60,16,53.4444,8.0167,30.0625,22,22,11,16,0,44,44.12
+2024/2025,Male,ALL,Public,Vocational,Tech/Voc,,lga,Ankpa,North Central,Kogi,Ankpa,,,100,0,2,22,5,50.0,4.5455,20.0,11,5,5,5,0,16,52.0
+2024/2025,Female,Disabled,Private,Adult & Non-Formal,IQS/IQTE,,lga,Ankpa,North Central,Kogi,Ankpa,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,Disabled,Private,JSS,JSS1,JSS1,lga,Ankpa,North Central,Kogi,Ankpa,,,15,0,0,5,5,0.0,3.0,3.0,0,0,5,0,0,5,36.0
+2024/2025,Female,Disabled,Private,JSS,JSS2,,lga,Ankpa,North Central,Kogi,Ankpa,,,14,0,0,5,5,0.0,2.8,2.8,5,0,5,0,0,5,64.0
+2024/2025,Female,Disabled,Private,JSS,JSS3,,lga,Ankpa,North Central,Kogi,Ankpa,,,14,0,0,5,5,0.0,2.8,2.8,0,0,5,0,0,5,36.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Ankpa,North Central,Kogi,Ankpa,,,42,0,1,11,5,42.0,3.8182,8.4,5,5,5,5,0,5,54.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 2,,lga,Ankpa,North Central,Kogi,Ankpa,,,41,0,1,11,5,41.0,3.7273,8.2,5,5,5,5,0,5,54.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 3,,lga,Ankpa,North Central,Kogi,Ankpa,,,39,0,1,5,5,39.0,7.8,7.8,0,0,5,0,0,5,36.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 4,,lga,Ankpa,North Central,Kogi,Ankpa,,,38,0,1,11,5,38.0,3.4545,7.6,5,5,5,5,0,5,54.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 5,,lga,Ankpa,North Central,Kogi,Ankpa,,,38,0,1,11,5,38.0,3.4545,7.6,5,5,5,5,0,5,54.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 6,,lga,Ankpa,North Central,Kogi,Ankpa,,,38,0,1,5,5,38.0,7.6,7.6,5,0,5,0,0,5,64.0
+2024/2025,Female,Disabled,Private,SSS,SSS1,SSS1,lga,Ankpa,North Central,Kogi,Ankpa,,,10,10,0,5,5,0.0,2.0,2.0,0,0,5,0,0,5,36.0
+2024/2025,Female,Disabled,Private,SSS,SSS2,,lga,Ankpa,North Central,Kogi,Ankpa,,,9,9,0,5,5,0.0,1.8,1.8,5,0,5,0,0,5,64.0
+2024/2025,Female,Disabled,Private,SSS,SSS3,,lga,Ankpa,North Central,Kogi,Ankpa,,,9,9,0,5,5,0.0,1.8,1.8,5,0,5,0,0,5,64.0
+2024/2025,Female,Disabled,Private,Vocational,Tech/Voc,,lga,Ankpa,North Central,Kogi,Ankpa,,,1,0,0,5,5,0.0,0.2,0.2,0,0,5,0,0,5,36.0
+2024/2025,Female,Disabled,Public,Adult & Non-Formal,IQS/IQTE,,lga,Ankpa,North Central,Kogi,Ankpa,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,Disabled,Public,JSS,JSS1,JSS1,lga,Ankpa,North Central,Kogi,Ankpa,,,53,0,1,5,5,53.0,10.6,10.6,0,0,5,0,0,5,36.0
+2024/2025,Female,Disabled,Public,JSS,JSS2,,lga,Ankpa,North Central,Kogi,Ankpa,,,50,0,1,5,5,50.0,10.0,10.0,0,0,5,0,0,5,36.0
+2024/2025,Female,Disabled,Public,JSS,JSS3,,lga,Ankpa,North Central,Kogi,Ankpa,,,48,0,1,5,5,48.0,9.6,9.6,5,0,5,0,0,5,64.0
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Ankpa,North Central,Kogi,Ankpa,,,150,0,3,22,5,50.0,6.8182,30.0,11,5,5,5,0,11,47.0
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 2,,lga,Ankpa,North Central,Kogi,Ankpa,,,144,0,3,22,5,48.0,6.5455,28.8,11,11,5,5,0,11,50.0
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 3,,lga,Ankpa,North Central,Kogi,Ankpa,,,139,0,3,22,5,46.3333,6.3182,27.8,11,5,5,5,0,11,47.0
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 4,,lga,Ankpa,North Central,Kogi,Ankpa,,,136,0,3,22,5,45.3333,6.1818,27.2,11,5,5,5,0,11,47.0
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 5,,lga,Ankpa,North Central,Kogi,Ankpa,,,137,0,3,22,5,45.6667,6.2273,27.4,11,5,5,5,0,11,47.0
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 6,,lga,Ankpa,North Central,Kogi,Ankpa,,,137,0,3,16,5,45.6667,8.5625,27.4,5,5,5,5,0,5,41.33
+2024/2025,Female,Disabled,Public,SSS,SSS1,SSS1,lga,Ankpa,North Central,Kogi,Ankpa,,,35,35,1,5,5,35.0,7.0,7.0,0,0,5,0,0,5,36.0
+2024/2025,Female,Disabled,Public,SSS,SSS2,,lga,Ankpa,North Central,Kogi,Ankpa,,,32,32,1,5,5,32.0,6.4,6.4,5,0,5,0,0,5,64.0
+2024/2025,Female,Disabled,Public,SSS,SSS3,,lga,Ankpa,North Central,Kogi,Ankpa,,,30,30,1,5,5,30.0,6.0,6.0,0,0,5,0,0,5,36.0
+2024/2025,Female,Disabled,Public,Vocational,Tech/Voc,,lga,Ankpa,North Central,Kogi,Ankpa,,,3,0,0,5,5,0.0,0.6,0.6,0,0,5,0,0,5,36.0
+2024/2025,Male,Disabled,Private,Adult & Non-Formal,IQS/IQTE,,lga,Ankpa,North Central,Kogi,Ankpa,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,Disabled,Private,JSS,JSS1,JSS1,lga,Ankpa,North Central,Kogi,Ankpa,,,14,0,0,5,5,0.0,2.8,2.8,0,0,5,0,0,5,36.0
+2024/2025,Male,Disabled,Private,JSS,JSS2,,lga,Ankpa,North Central,Kogi,Ankpa,,,13,0,0,5,5,0.0,2.6,2.6,5,0,5,0,0,5,64.0
+2024/2025,Male,Disabled,Private,JSS,JSS3,,lga,Ankpa,North Central,Kogi,Ankpa,,,13,0,0,5,5,0.0,2.6,2.6,0,0,5,0,0,5,36.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Ankpa,North Central,Kogi,Ankpa,,,42,0,1,11,5,42.0,3.8182,8.4,5,5,5,5,0,5,54.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 2,,lga,Ankpa,North Central,Kogi,Ankpa,,,40,0,1,11,5,40.0,3.6364,8.0,5,5,5,5,0,5,54.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 3,,lga,Ankpa,North Central,Kogi,Ankpa,,,39,0,1,5,5,39.0,7.8,7.8,0,0,5,0,0,5,36.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 4,,lga,Ankpa,North Central,Kogi,Ankpa,,,38,0,1,11,5,38.0,3.4545,7.6,5,5,5,5,0,5,54.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 5,,lga,Ankpa,North Central,Kogi,Ankpa,,,38,0,1,11,5,38.0,3.4545,7.6,5,5,5,5,0,5,54.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 6,,lga,Ankpa,North Central,Kogi,Ankpa,,,38,0,1,5,5,38.0,7.6,7.6,5,0,5,0,0,5,64.0
+2024/2025,Male,Disabled,Private,SSS,SSS1,SSS1,lga,Ankpa,North Central,Kogi,Ankpa,,,10,10,0,5,5,0.0,2.0,2.0,0,0,5,0,0,5,36.0
+2024/2025,Male,Disabled,Private,SSS,SSS2,,lga,Ankpa,North Central,Kogi,Ankpa,,,10,10,0,5,5,0.0,2.0,2.0,5,0,5,0,0,5,64.0
+2024/2025,Male,Disabled,Private,SSS,SSS3,,lga,Ankpa,North Central,Kogi,Ankpa,,,9,9,0,5,5,0.0,1.8,1.8,5,0,5,0,0,5,64.0
+2024/2025,Male,Disabled,Private,Vocational,Tech/Voc,,lga,Ankpa,North Central,Kogi,Ankpa,,,2,0,0,5,5,0.0,0.4,0.4,0,0,5,0,0,5,36.0
+2024/2025,Male,Disabled,Public,Adult & Non-Formal,IQS/IQTE,,lga,Ankpa,North Central,Kogi,Ankpa,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,Disabled,Public,JSS,JSS1,JSS1,lga,Ankpa,North Central,Kogi,Ankpa,,,50,0,1,5,5,50.0,10.0,10.0,0,0,5,0,0,5,36.0
+2024/2025,Male,Disabled,Public,JSS,JSS2,,lga,Ankpa,North Central,Kogi,Ankpa,,,47,0,1,5,5,47.0,9.4,9.4,0,0,5,0,0,5,36.0
+2024/2025,Male,Disabled,Public,JSS,JSS3,,lga,Ankpa,North Central,Kogi,Ankpa,,,46,0,1,5,5,46.0,9.2,9.2,5,0,5,0,0,5,64.0
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Ankpa,North Central,Kogi,Ankpa,,,149,0,3,22,5,49.6667,6.7727,29.8,11,5,5,5,0,11,47.0
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 2,,lga,Ankpa,North Central,Kogi,Ankpa,,,143,0,3,22,5,47.6667,6.5,28.6,11,11,5,5,0,11,50.0
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 3,,lga,Ankpa,North Central,Kogi,Ankpa,,,139,0,3,22,5,46.3333,6.3182,27.8,11,5,5,5,0,11,47.0
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 4,,lga,Ankpa,North Central,Kogi,Ankpa,,,134,0,3,22,5,44.6667,6.0909,26.8,11,5,5,5,0,11,47.0
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 5,,lga,Ankpa,North Central,Kogi,Ankpa,,,135,0,3,22,5,45.0,6.1364,27.0,11,5,5,5,0,11,47.0
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 6,,lga,Ankpa,North Central,Kogi,Ankpa,,,135,0,3,16,5,45.0,8.4375,27.0,5,5,5,5,0,5,41.33
+2024/2025,Male,Disabled,Public,SSS,SSS1,SSS1,lga,Ankpa,North Central,Kogi,Ankpa,,,36,36,1,5,5,36.0,7.2,7.2,0,0,5,0,0,5,36.0
+2024/2025,Male,Disabled,Public,SSS,SSS2,,lga,Ankpa,North Central,Kogi,Ankpa,,,33,33,1,5,5,33.0,6.6,6.6,5,0,5,0,0,5,64.0
+2024/2025,Male,Disabled,Public,SSS,SSS3,,lga,Ankpa,North Central,Kogi,Ankpa,,,31,31,1,5,5,31.0,6.2,6.2,0,0,5,0,0,5,36.0
+2024/2025,Male,Disabled,Public,Vocational,Tech/Voc,,lga,Ankpa,North Central,Kogi,Ankpa,,,6,0,0,5,5,0.0,1.2,1.2,0,0,5,0,0,5,36.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal,IQS/IQTE,,lga,Idah,North Central,Kogi,Idah,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,ALL,Private,JSS,JSS1,JSS1,lga,Idah,North Central,Kogi,Idah,,,344,0,9,66,22,38.2222,5.2121,15.6364,27,22,16,16,0,33,41.67
+2024/2025,Female,ALL,Private,JSS,JSS2,,lga,Idah,North Central,Kogi,Idah,,,324,0,8,77,22,40.5,4.2078,14.7273,33,27,16,22,0,49,45.71
+2024/2025,Female,ALL,Private,JSS,JSS3,,lga,Idah,North Central,Kogi,Idah,,,314,0,8,77,22,39.25,4.0779,14.2727,27,22,11,22,0,44,37.43
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Idah,North Central,Kogi,Idah,,,976,0,24,159,33,40.6667,6.1384,29.5758,93,60,22,49,0,104,49.7
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 2,,lga,Idah,North Central,Kogi,Idah,,,937,0,24,186,33,39.0417,5.0376,28.3939,99,71,22,60,0,109,47.02
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 3,,lga,Idah,North Central,Kogi,Idah,,,910,0,23,142,33,39.5652,6.4085,27.5758,77,55,22,44,0,82,46.82
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 4,,lga,Idah,North Central,Kogi,Idah,,,882,0,22,197,27,40.0909,4.4772,32.6667,99,77,22,55,0,93,45.36
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 5,,lga,Idah,North Central,Kogi,Idah,,,887,0,22,203,27,40.3182,4.3695,32.8519,82,60,22,71,0,115,44.69
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 6,,lga,Idah,North Central,Kogi,Idah,,,887,0,22,224,27,40.3182,3.9598,32.8519,120,82,22,55,5,159,50.46
+2024/2025,Female,ALL,Private,SSS,SSS1,SSS1,lga,Idah,North Central,Kogi,Idah,,,228,228,6,33,16,38.0,6.9091,14.25,16,11,11,11,0,22,47.33
+2024/2025,Female,ALL,Private,SSS,SSS2,,lga,Idah,North Central,Kogi,Idah,,,209,209,5,33,11,41.8,6.3333,19.0,16,11,5,11,0,16,41.33
+2024/2025,Female,ALL,Private,SSS,SSS3,,lga,Idah,North Central,Kogi,Idah,,,196,196,5,33,11,39.2,5.9394,17.8182,16,11,5,11,0,22,44.67
+2024/2025,Female,ALL,Private,Vocational,Tech/Voc,,lga,Idah,North Central,Kogi,Idah,,,24,0,1,11,5,24.0,2.1818,4.8,5,5,5,5,0,5,54.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal,IQS/IQTE,,lga,Idah,North Central,Kogi,Idah,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,ALL,Public,JSS,JSS1,JSS1,lga,Idah,North Central,Kogi,Idah,,,1219,0,23,159,49,53.0,7.6667,24.8776,71,55,33,44,0,109,45.56
+2024/2025,Female,ALL,Public,JSS,JSS2,,lga,Idah,North Central,Kogi,Idah,,,1149,0,22,159,44,52.2273,7.2264,26.1136,77,66,38,38,0,93,48.07
+2024/2025,Female,ALL,Public,JSS,JSS3,,lga,Idah,North Central,Kogi,Idah,,,1114,0,21,148,44,53.0476,7.527,25.3182,77,60,27,38,0,82,44.67
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Idah,North Central,Kogi,Idah,,,3459,0,65,640,192,53.2154,5.4047,18.0156,345,241,148,203,5,416,50.05
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 2,,lga,Idah,North Central,Kogi,Idah,,,3323,0,63,520,186,52.746,6.3904,17.8656,224,181,142,131,5,279,43.35
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 3,,lga,Idah,North Central,Kogi,Idah,,,3226,0,61,421,181,52.8852,7.6627,17.8232,170,170,115,99,5,230,41.04
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 4,,lga,Idah,North Central,Kogi,Idah,,,3128,0,59,449,175,53.0169,6.9666,17.8743,170,186,131,109,5,279,44.0
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 5,,lga,Idah,North Central,Kogi,Idah,,,3148,0,59,427,175,53.3559,7.3724,17.9886,213,131,159,109,5,235,47.42
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 6,,lga,Idah,North Central,Kogi,Idah,,,3148,0,59,706,175,53.3559,4.4589,17.9886,328,290,148,203,5,454,48.97
+2024/2025,Female,ALL,Public,SSS,SSS1,SSS1,lga,Idah,North Central,Kogi,Idah,,,808,808,15,153,27,53.8667,5.281,29.9259,88,55,22,55,0,93,50.94
+2024/2025,Female,ALL,Public,SSS,SSS2,,lga,Idah,North Central,Kogi,Idah,,,740,740,14,99,27,52.8571,7.4747,27.4074,60,33,16,38,0,49,46.93
+2024/2025,Female,ALL,Public,SSS,SSS3,,lga,Idah,North Central,Kogi,Idah,,,695,695,13,99,27,53.4615,7.0202,25.7407,60,44,16,33,0,60,49.6
+2024/2025,Female,ALL,Public,Vocational,Tech/Voc,,lga,Idah,North Central,Kogi,Idah,,,86,0,2,16,5,43.0,5.375,17.2,5,5,5,5,0,11,48.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal,IQS/IQTE,,lga,Idah,North Central,Kogi,Idah,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,ALL,Private,JSS,JSS1,JSS1,lga,Idah,North Central,Kogi,Idah,,,324,0,8,60,22,40.5,5.4,14.7273,22,22,16,16,0,33,41.82
+2024/2025,Male,ALL,Private,JSS,JSS2,,lga,Idah,North Central,Kogi,Idah,,,305,0,8,71,16,38.125,4.2958,19.0625,33,27,11,22,0,49,46.97
+2024/2025,Male,ALL,Private,JSS,JSS3,,lga,Idah,North Central,Kogi,Idah,,,296,0,7,71,16,42.2857,4.169,18.5,27,22,11,22,0,38,40.82
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Idah,North Central,Kogi,Idah,,,965,0,24,159,33,40.2083,6.0692,29.2424,93,60,22,49,0,104,49.7
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 2,,lga,Idah,North Central,Kogi,Idah,,,927,0,23,186,33,40.3043,4.9839,28.0909,99,71,22,60,0,109,47.02
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 3,,lga,Idah,North Central,Kogi,Idah,,,900,0,23,142,27,39.1304,6.338,33.3333,77,55,16,44,0,82,45.75
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 4,,lga,Idah,North Central,Kogi,Idah,,,873,0,22,192,27,39.6818,4.5469,32.3333,99,71,22,49,0,93,45.49
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 5,,lga,Idah,North Central,Kogi,Idah,,,878,0,22,203,27,39.9091,4.3251,32.5185,82,60,22,71,0,115,44.69
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 6,,lga,Idah,North Central,Kogi,Idah,,,878,0,22,224,27,39.9091,3.9196,32.5185,120,82,22,55,5,159,50.46
+2024/2025,Male,ALL,Private,SSS,SSS1,SSS1,lga,Idah,North Central,Kogi,Idah,,,236,236,6,33,16,39.3333,7.1515,14.75,16,11,11,11,0,22,47.33
+2024/2025,Male,ALL,Private,SSS,SSS2,,lga,Idah,North Central,Kogi,Idah,,,216,216,5,33,16,43.2,6.5455,13.5,16,11,11,11,0,16,44.0
+2024/2025,Male,ALL,Private,SSS,SSS3,,lga,Idah,North Central,Kogi,Idah,,,203,203,5,33,11,40.6,6.1515,18.4545,16,11,5,11,0,22,44.67
+2024/2025,Male,ALL,Private,Vocational,Tech/Voc,,lga,Idah,North Central,Kogi,Idah,,,42,0,1,16,5,42.0,2.625,8.4,11,5,5,5,0,11,57.33
+2024/2025,Male,ALL,Public,Adult & Non-Formal,IQS/IQTE,,lga,Idah,North Central,Kogi,Idah,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,ALL,Public,JSS,JSS1,JSS1,lga,Idah,North Central,Kogi,Idah,,,1149,0,22,148,44,52.2273,7.7635,26.1136,66,49,27,38,0,99,43.93
+2024/2025,Male,ALL,Public,JSS,JSS2,,lga,Idah,North Central,Kogi,Idah,,,1083,0,20,148,44,54.15,7.3176,24.6136,71,60,38,38,0,88,48.37
+2024/2025,Male,ALL,Public,JSS,JSS3,,lga,Idah,North Central,Kogi,Idah,,,1050,0,20,137,44,52.5,7.6642,23.8636,71,55,27,38,0,77,45.04
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Idah,North Central,Kogi,Idah,,,3423,0,65,635,192,52.6615,5.3906,17.8281,345,235,148,203,5,411,50.1
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 2,,lga,Idah,North Central,Kogi,Idah,,,3288,0,62,515,186,53.0323,6.3845,17.6774,219,181,142,131,5,274,43.17
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 3,,lga,Idah,North Central,Kogi,Idah,,,3192,0,60,416,181,53.2,7.6731,17.6354,164,170,115,99,5,230,41.08
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 4,,lga,Idah,North Central,Kogi,Idah,,,3096,0,58,443,175,53.3793,6.9887,17.6914,170,181,131,109,5,279,44.25
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 5,,lga,Idah,North Central,Kogi,Idah,,,3115,0,59,427,175,52.7966,7.2951,17.8,213,131,159,109,5,235,47.42
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 6,,lga,Idah,North Central,Kogi,Idah,,,3115,0,59,695,175,52.7966,4.482,17.8,323,285,148,197,5,443,48.78
+2024/2025,Male,ALL,Public,SSS,SSS1,SSS1,lga,Idah,North Central,Kogi,Idah,,,836,836,16,153,33,52.25,5.4641,25.3333,88,55,22,55,0,93,48.81
+2024/2025,Male,ALL,Public,SSS,SSS2,,lga,Idah,North Central,Kogi,Idah,,,765,765,14,104,27,54.6429,7.3558,28.3333,60,33,16,38,0,55,46.02
+2024/2025,Male,ALL,Public,SSS,SSS3,,lga,Idah,North Central,Kogi,Idah,,,720,720,14,99,27,51.4286,7.2727,26.6667,60,44,16,33,0,60,49.6
+2024/2025,Male,ALL,Public,Vocational,Tech/Voc,,lga,Idah,North Central,Kogi,Idah,,,148,0,3,27,11,49.3333,5.4815,13.4545,11,11,5,5,0,16,39.2
+2024/2025,Female,Disabled,Private,Adult & Non-Formal,IQS/IQTE,,lga,Idah,North Central,Kogi,Idah,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,Disabled,Private,JSS,JSS1,JSS1,lga,Idah,North Central,Kogi,Idah,,,23,0,1,5,5,23.0,4.6,4.6,0,0,5,0,0,5,36.0
+2024/2025,Female,Disabled,Private,JSS,JSS2,,lga,Idah,North Central,Kogi,Idah,,,21,0,1,5,5,21.0,4.2,4.2,0,0,5,0,0,5,36.0
+2024/2025,Female,Disabled,Private,JSS,JSS3,,lga,Idah,North Central,Kogi,Idah,,,21,0,1,5,5,21.0,4.2,4.2,0,0,5,0,0,5,36.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Idah,North Central,Kogi,Idah,,,63,0,2,11,5,31.5,5.7273,12.6,5,5,5,5,0,5,54.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 2,,lga,Idah,North Central,Kogi,Idah,,,61,0,2,11,5,30.5,5.5455,12.2,5,5,5,5,0,5,54.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 3,,lga,Idah,North Central,Kogi,Idah,,,59,0,1,11,5,59.0,5.3636,11.8,5,5,5,5,0,5,54.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 4,,lga,Idah,North Central,Kogi,Idah,,,57,0,1,11,5,57.0,5.1818,11.4,5,5,5,5,0,5,54.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 5,,lga,Idah,North Central,Kogi,Idah,,,58,0,1,16,5,58.0,3.625,11.6,5,5,5,5,0,11,48.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 6,,lga,Idah,North Central,Kogi,Idah,,,58,0,1,16,5,58.0,3.625,11.6,11,5,5,5,0,11,57.33
+2024/2025,Female,Disabled,Private,SSS,SSS1,SSS1,lga,Idah,North Central,Kogi,Idah,,,15,15,0,5,5,0.0,3.0,3.0,5,0,5,0,0,5,64.0
+2024/2025,Female,Disabled,Private,SSS,SSS2,,lga,Idah,North Central,Kogi,Idah,,,14,14,0,5,5,0.0,2.8,2.8,5,0,5,0,0,5,64.0
+2024/2025,Female,Disabled,Private,SSS,SSS3,,lga,Idah,North Central,Kogi,Idah,,,13,13,0,5,5,0.0,2.6,2.6,0,0,5,0,0,5,36.0
+2024/2025,Female,Disabled,Private,Vocational,Tech/Voc,,lga,Idah,North Central,Kogi,Idah,,,2,0,0,5,5,0.0,0.4,0.4,5,0,5,0,0,5,64.0
+2024/2025,Female,Disabled,Public,Adult & Non-Formal,IQS/IQTE,,lga,Idah,North Central,Kogi,Idah,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,Disabled,Public,JSS,JSS1,JSS1,lga,Idah,North Central,Kogi,Idah,,,80,0,2,11,5,40.0,7.2727,16.0,5,5,5,5,0,5,54.0
+2024/2025,Female,Disabled,Public,JSS,JSS2,,lga,Idah,North Central,Kogi,Idah,,,74,0,1,11,5,74.0,6.7273,14.8,5,5,5,0,0,5,46.0
+2024/2025,Female,Disabled,Public,JSS,JSS3,,lga,Idah,North Central,Kogi,Idah,,,73,0,1,11,5,73.0,6.6364,14.6,5,5,5,5,0,5,54.0
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Idah,North Central,Kogi,Idah,,,225,0,4,44,11,56.25,5.1136,20.4545,22,16,11,16,0,27,53.0
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 2,,lga,Idah,North Central,Kogi,Idah,,,216,0,4,33,11,54.0,6.5455,19.6364,16,11,11,11,0,16,49.33
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 3,,lga,Idah,North Central,Kogi,Idah,,,210,0,4,27,11,52.5,7.7778,19.0909,11,11,5,5,0,16,39.2
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 4,,lga,Idah,North Central,Kogi,Idah,,,203,0,4,27,11,50.75,7.5185,18.4545,11,11,11,5,0,16,47.2
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 5,,lga,Idah,North Central,Kogi,Idah,,,204,0,4,27,11,51.0,7.5556,18.5455,16,11,11,5,0,16,52.8
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 6,,lga,Idah,North Central,Kogi,Idah,,,204,0,4,49,11,51.0,4.1633,18.5455,22,22,11,16,0,33,52.44
+2024/2025,Female,Disabled,Public,SSS,SSS1,SSS1,lga,Idah,North Central,Kogi,Idah,,,53,53,1,5,5,53.0,10.6,10.6,5,0,5,0,0,5,64.0
+2024/2025,Female,Disabled,Public,SSS,SSS2,,lga,Idah,North Central,Kogi,Idah,,,48,48,1,5,5,48.0,9.6,9.6,5,0,5,0,0,5,64.0
+2024/2025,Female,Disabled,Public,SSS,SSS3,,lga,Idah,North Central,Kogi,Idah,,,45,45,1,5,5,45.0,9.0,9.0,5,0,5,0,0,5,64.0
+2024/2025,Female,Disabled,Public,Vocational,Tech/Voc,,lga,Idah,North Central,Kogi,Idah,,,5,0,0,5,5,0.0,1.0,1.0,0,0,5,0,0,5,36.0
+2024/2025,Male,Disabled,Private,Adult & Non-Formal,IQS/IQTE,,lga,Idah,North Central,Kogi,Idah,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,Disabled,Private,JSS,JSS1,JSS1,lga,Idah,North Central,Kogi,Idah,,,21,0,1,5,5,21.0,4.2,4.2,0,0,5,0,0,5,36.0
+2024/2025,Male,Disabled,Private,JSS,JSS2,,lga,Idah,North Central,Kogi,Idah,,,20,0,0,5,5,0.0,4.0,4.0,0,0,5,0,0,5,36.0
+2024/2025,Male,Disabled,Private,JSS,JSS3,,lga,Idah,North Central,Kogi,Idah,,,19,0,0,5,5,0.0,3.8,3.8,0,0,5,0,0,5,36.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Idah,North Central,Kogi,Idah,,,62,0,2,11,5,31.0,5.6364,12.4,5,5,5,5,0,5,54.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 2,,lga,Idah,North Central,Kogi,Idah,,,61,0,2,11,5,30.5,5.5455,12.2,5,5,5,5,0,5,54.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 3,,lga,Idah,North Central,Kogi,Idah,,,59,0,1,11,5,59.0,5.3636,11.8,5,5,5,5,0,5,54.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 4,,lga,Idah,North Central,Kogi,Idah,,,57,0,1,11,5,57.0,5.1818,11.4,5,5,5,5,0,5,54.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 5,,lga,Idah,North Central,Kogi,Idah,,,57,0,1,11,5,57.0,5.1818,11.4,5,5,5,5,0,5,54.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 6,,lga,Idah,North Central,Kogi,Idah,,,57,0,1,16,5,57.0,3.5625,11.4,11,5,5,5,0,11,57.33
+2024/2025,Male,Disabled,Private,SSS,SSS1,SSS1,lga,Idah,North Central,Kogi,Idah,,,16,16,0,5,5,0.0,3.2,3.2,5,0,5,0,0,5,64.0
+2024/2025,Male,Disabled,Private,SSS,SSS2,,lga,Idah,North Central,Kogi,Idah,,,14,14,0,5,5,0.0,2.8,2.8,5,0,5,0,0,5,64.0
+2024/2025,Male,Disabled,Private,SSS,SSS3,,lga,Idah,North Central,Kogi,Idah,,,13,13,0,5,5,0.0,2.6,2.6,0,0,5,0,0,5,36.0
+2024/2025,Male,Disabled,Private,Vocational,Tech/Voc,,lga,Idah,North Central,Kogi,Idah,,,3,0,0,5,5,0.0,0.6,0.6,5,0,5,0,0,5,64.0
+2024/2025,Male,Disabled,Public,Adult & Non-Formal,IQS/IQTE,,lga,Idah,North Central,Kogi,Idah,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,Disabled,Public,JSS,JSS1,JSS1,lga,Idah,North Central,Kogi,Idah,,,74,0,1,11,5,74.0,6.7273,14.8,5,5,5,5,0,5,54.0
+2024/2025,Male,Disabled,Public,JSS,JSS2,,lga,Idah,North Central,Kogi,Idah,,,70,0,1,11,5,70.0,6.3636,14.0,5,5,5,0,0,5,46.0
+2024/2025,Male,Disabled,Public,JSS,JSS3,,lga,Idah,North Central,Kogi,Idah,,,68,0,1,5,5,68.0,13.6,13.6,5,0,5,0,0,5,64.0
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Idah,North Central,Kogi,Idah,,,223,0,4,44,11,55.75,5.0682,20.2727,22,16,11,16,0,27,53.0
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 2,,lga,Idah,North Central,Kogi,Idah,,,213,0,4,33,11,53.25,6.4545,19.3636,16,11,11,11,0,16,49.33
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 3,,lga,Idah,North Central,Kogi,Idah,,,207,0,4,27,11,51.75,7.6667,18.8182,11,11,5,5,0,16,39.2
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 4,,lga,Idah,North Central,Kogi,Idah,,,201,0,4,27,11,50.25,7.4444,18.2727,11,11,11,5,0,16,47.2
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 5,,lga,Idah,North Central,Kogi,Idah,,,203,0,4,27,11,50.75,7.5185,18.4545,16,11,11,5,0,16,52.8
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 6,,lga,Idah,North Central,Kogi,Idah,,,203,0,4,44,11,50.75,4.6136,18.4545,22,16,11,11,0,27,51.0
+2024/2025,Male,Disabled,Public,SSS,SSS1,SSS1,lga,Idah,North Central,Kogi,Idah,,,55,55,1,11,5,55.0,5.0,11.0,5,5,5,5,0,5,54.0
+2024/2025,Male,Disabled,Public,SSS,SSS2,,lga,Idah,North Central,Kogi,Idah,,,49,49,1,5,5,49.0,9.8,9.8,5,0,5,0,0,5,64.0
+2024/2025,Male,Disabled,Public,SSS,SSS3,,lga,Idah,North Central,Kogi,Idah,,,47,47,1,5,5,47.0,9.4,9.4,5,0,5,0,0,5,64.0
+2024/2025,Male,Disabled,Public,Vocational,Tech/Voc,,lga,Idah,North Central,Kogi,Idah,,,10,0,0,5,5,0.0,2.0,2.0,0,0,5,0,0,5,36.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal,IQS/IQTE,,lga,Kabba/Bunu,North Central,Kogi,Kabba/Bunu,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,ALL,Private,JSS,JSS1,JSS1,lga,Kabba/Bunu,North Central,Kogi,Kabba/Bunu,,,242,0,6,38,22,40.3333,6.3684,11.0,22,11,16,11,0,27,50.29
+2024/2025,Female,ALL,Private,JSS,JSS2,,lga,Kabba/Bunu,North Central,Kogi,Kabba/Bunu,,,228,0,6,44,22,38.0,5.1818,10.3636,27,11,16,11,0,33,51.5
+2024/2025,Female,ALL,Private,JSS,JSS3,,lga,Kabba/Bunu,North Central,Kogi,Kabba/Bunu,,,221,0,6,38,22,36.8333,5.8158,10.0455,16,11,11,11,0,22,39.43
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Kabba/Bunu,North Central,Kogi,Kabba/Bunu,,,685,0,17,181,22,40.2941,3.7845,31.1364,71,66,22,55,0,131,50.79
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 2,,lga,Kabba/Bunu,North Central,Kogi,Kabba/Bunu,,,658,0,17,126,22,38.7059,5.2222,29.9091,71,49,16,44,0,77,50.26
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 3,,lga,Kabba/Bunu,North Central,Kogi,Kabba/Bunu,,,639,0,16,142,22,39.9375,4.5,29.0455,71,44,11,38,0,77,40.77
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 4,,lga,Kabba/Bunu,North Central,Kogi,Kabba/Bunu,,,620,0,16,120,22,38.75,5.1667,28.1818,55,38,11,44,0,82,44.0
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 5,,lga,Kabba/Bunu,North Central,Kogi,Kabba/Bunu,,,623,0,16,104,22,38.9375,5.9904,28.3182,49,33,22,38,0,60,50.53
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 6,,lga,Kabba/Bunu,North Central,Kogi,Kabba/Bunu,,,623,0,16,137,22,38.9375,4.5474,28.3182,71,55,22,49,0,82,53.12
+2024/2025,Female,ALL,Private,SSS,SSS1,SSS1,lga,Kabba/Bunu,North Central,Kogi,Kabba/Bunu,,,160,160,4,27,5,40.0,5.9259,32.0,11,11,5,11,0,16,50.4
+2024/2025,Female,ALL,Private,SSS,SSS2,,lga,Kabba/Bunu,North Central,Kogi,Kabba/Bunu,,,146,146,4,22,5,36.5,6.6364,29.2,11,5,5,5,0,16,52.0
+2024/2025,Female,ALL,Private,SSS,SSS3,,lga,Kabba/Bunu,North Central,Kogi,Kabba/Bunu,,,138,138,3,27,5,46.0,5.1111,27.6,16,11,5,5,0,16,52.8
+2024/2025,Female,ALL,Private,Vocational,Tech/Voc,,lga,Kabba/Bunu,North Central,Kogi,Kabba/Bunu,,,16,0,0,5,5,0.0,3.2,3.2,0,0,5,0,0,5,36.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal,IQS/IQTE,,lga,Kabba/Bunu,North Central,Kogi,Kabba/Bunu,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,ALL,Public,JSS,JSS1,JSS1,lga,Kabba/Bunu,North Central,Kogi,Kabba/Bunu,,,856,0,16,148,71,53.5,5.7838,12.0563,77,44,44,38,0,99,45.4
+2024/2025,Female,ALL,Public,JSS,JSS2,,lga,Kabba/Bunu,North Central,Kogi,Kabba/Bunu,,,807,0,15,115,66,53.8,7.0174,12.2273,60,33,44,38,0,55,43.62
+2024/2025,Female,ALL,Public,JSS,JSS3,,lga,Kabba/Bunu,North Central,Kogi,Kabba/Bunu,,,783,0,15,115,66,52.2,6.8087,11.8636,49,38,55,33,0,71,46.29
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Kabba/Bunu,North Central,Kogi,Kabba/Bunu,,,2430,0,46,361,77,52.8261,6.7313,31.5584,137,126,55,99,5,192,41.31
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 2,,lga,Kabba/Bunu,North Central,Kogi,Kabba/Bunu,,,2333,0,44,328,77,53.0227,7.1128,30.2987,153,109,60,104,5,175,45.5
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 3,,lga,Kabba/Bunu,North Central,Kogi,Kabba/Bunu,,,2265,0,43,421,71,52.6744,5.38,31.9014,181,115,66,142,5,279,48.8
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 4,,lga,Kabba/Bunu,North Central,Kogi,Kabba/Bunu,,,2197,0,41,290,71,53.5854,7.5759,30.9437,137,93,55,77,5,175,45.82
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 5,,lga,Kabba/Bunu,North Central,Kogi,Kabba/Bunu,,,2210,0,42,454,71,52.619,4.8678,31.1268,208,192,49,148,5,257,45.58
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 6,,lga,Kabba/Bunu,North Central,Kogi,Kabba/Bunu,,,2210,0,42,290,71,52.619,7.6207,31.1268,148,109,55,93,5,148,46.57
+2024/2025,Female,ALL,Public,SSS,SSS1,SSS1,lga,Kabba/Bunu,North Central,Kogi,Kabba/Bunu,,,567,567,11,77,22,51.5455,7.3636,25.7727,44,33,16,16,0,55,50.86
+2024/2025,Female,ALL,Public,SSS,SSS2,,lga,Kabba/Bunu,North Central,Kogi,Kabba/Bunu,,,520,520,10,82,22,52.0,6.3415,23.6364,38,22,16,22,0,38,41.87
+2024/2025,Female,ALL,Public,SSS,SSS3,,lga,Kabba/Bunu,North Central,Kogi,Kabba/Bunu,,,488,488,9,66,22,54.2222,7.3939,22.1818,33,22,16,22,0,44,48.67
+2024/2025,Female,ALL,Public,Vocational,Tech/Voc,,lga,Kabba/Bunu,North Central,Kogi,Kabba/Bunu,,,61,0,1,11,5,61.0,5.5455,12.2,5,5,5,5,0,5,54.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal,IQS/IQTE,,lga,Kabba/Bunu,North Central,Kogi,Kabba/Bunu,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,ALL,Private,JSS,JSS1,JSS1,lga,Kabba/Bunu,North Central,Kogi,Kabba/Bunu,,,228,0,6,38,22,38.0,6.0,10.3636,22,11,16,11,0,27,50.29
+2024/2025,Male,ALL,Private,JSS,JSS2,,lga,Kabba/Bunu,North Central,Kogi,Kabba/Bunu,,,215,0,5,44,22,43.0,4.8864,9.7727,27,11,16,11,0,33,51.5
+2024/2025,Male,ALL,Private,JSS,JSS3,,lga,Kabba/Bunu,North Central,Kogi,Kabba/Bunu,,,208,0,5,38,16,41.6,5.4737,13.0,16,11,11,11,0,22,42.1
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Kabba/Bunu,North Central,Kogi,Kabba/Bunu,,,678,0,17,181,22,39.8824,3.7459,30.8182,71,66,22,55,0,131,50.79
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 2,,lga,Kabba/Bunu,North Central,Kogi,Kabba/Bunu,,,652,0,16,120,22,40.75,5.4333,29.6364,66,49,16,38,0,77,50.0
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 3,,lga,Kabba/Bunu,North Central,Kogi,Kabba/Bunu,,,632,0,16,142,22,39.5,4.4507,28.7273,71,44,11,38,0,77,40.77
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 4,,lga,Kabba/Bunu,North Central,Kogi,Kabba/Bunu,,,613,0,15,120,22,40.8667,5.1083,27.8636,55,38,11,44,0,82,44.0
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 5,,lga,Kabba/Bunu,North Central,Kogi,Kabba/Bunu,,,617,0,15,104,22,41.1333,5.9327,28.0455,49,33,22,38,0,60,50.53
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 6,,lga,Kabba/Bunu,North Central,Kogi,Kabba/Bunu,,,617,0,15,137,22,41.1333,4.5036,28.0455,71,55,22,49,0,82,53.12
+2024/2025,Male,ALL,Private,SSS,SSS1,SSS1,lga,Kabba/Bunu,North Central,Kogi,Kabba/Bunu,,,165,165,4,27,5,41.25,6.1111,33.0,11,11,5,11,0,16,50.4
+2024/2025,Male,ALL,Private,SSS,SSS2,,lga,Kabba/Bunu,North Central,Kogi,Kabba/Bunu,,,152,152,4,27,5,38.0,5.6296,30.4,11,11,5,11,0,22,54.4
+2024/2025,Male,ALL,Private,SSS,SSS3,,lga,Kabba/Bunu,North Central,Kogi,Kabba/Bunu,,,143,143,4,27,5,35.75,5.2963,28.6,16,11,5,5,0,16,52.8
+2024/2025,Male,ALL,Private,Vocational,Tech/Voc,,lga,Kabba/Bunu,North Central,Kogi,Kabba/Bunu,,,29,0,1,5,5,29.0,5.8,5.8,0,0,5,0,0,5,36.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal,IQS/IQTE,,lga,Kabba/Bunu,North Central,Kogi,Kabba/Bunu,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,ALL,Public,JSS,JSS1,JSS1,lga,Kabba/Bunu,North Central,Kogi,Kabba/Bunu,,,807,0,15,137,66,53.8,5.8905,12.2273,71,38,38,33,0,93,44.69
+2024/2025,Male,ALL,Public,JSS,JSS2,,lga,Kabba/Bunu,North Central,Kogi,Kabba/Bunu,,,761,0,14,109,66,54.3571,6.9817,11.5303,55,33,44,33,0,55,43.07
+2024/2025,Male,ALL,Public,JSS,JSS3,,lga,Kabba/Bunu,North Central,Kogi,Kabba/Bunu,,,738,0,14,104,60,52.7143,7.0962,12.3,44,33,49,33,0,66,46.35
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Kabba/Bunu,North Central,Kogi,Kabba/Bunu,,,2404,0,45,356,77,53.4222,6.7528,31.2208,137,120,55,93,5,186,41.03
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 2,,lga,Kabba/Bunu,North Central,Kogi,Kabba/Bunu,,,2310,0,44,323,71,52.5,7.1517,32.5352,153,109,55,104,5,175,45.8
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 3,,lga,Kabba/Bunu,North Central,Kogi,Kabba/Bunu,,,2242,0,42,416,71,53.381,5.3894,31.5775,175,115,66,142,5,274,48.61
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 4,,lga,Kabba/Bunu,North Central,Kogi,Kabba/Bunu,,,2174,0,41,290,71,53.0244,7.4966,30.6197,137,93,55,77,5,175,45.82
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 5,,lga,Kabba/Bunu,North Central,Kogi,Kabba/Bunu,,,2188,0,41,449,71,53.3659,4.8731,30.8169,203,186,49,148,5,252,45.27
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 6,,lga,Kabba/Bunu,North Central,Kogi,Kabba/Bunu,,,2188,0,41,285,71,53.3659,7.6772,30.8169,148,109,55,93,5,142,46.85
+2024/2025,Male,ALL,Public,SSS,SSS1,SSS1,lga,Kabba/Bunu,North Central,Kogi,Kabba/Bunu,,,587,587,11,82,27,53.3636,7.1585,21.7407,49,33,16,22,0,55,48.8
+2024/2025,Male,ALL,Public,SSS,SSS2,,lga,Kabba/Bunu,North Central,Kogi,Kabba/Bunu,,,538,538,10,88,22,53.8,6.1136,24.4545,38,27,16,22,0,44,42.0
+2024/2025,Male,ALL,Public,SSS,SSS3,,lga,Kabba/Bunu,North Central,Kogi,Kabba/Bunu,,,506,506,10,71,22,50.6,7.1268,23.0,33,22,16,22,0,49,47.38
+2024/2025,Male,ALL,Public,Vocational,Tech/Voc,,lga,Kabba/Bunu,North Central,Kogi,Kabba/Bunu,,,104,0,2,16,5,52.0,6.5,20.8,11,5,5,5,0,11,57.33
+2024/2025,Female,Disabled,Private,Adult & Non-Formal,IQS/IQTE,,lga,Kabba/Bunu,North Central,Kogi,Kabba/Bunu,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,Disabled,Private,JSS,JSS1,JSS1,lga,Kabba/Bunu,North Central,Kogi,Kabba/Bunu,,,16,0,0,5,5,0.0,3.2,3.2,5,0,5,0,0,5,64.0
+2024/2025,Female,Disabled,Private,JSS,JSS2,,lga,Kabba/Bunu,North Central,Kogi,Kabba/Bunu,,,15,0,0,5,5,0.0,3.0,3.0,5,0,5,0,0,5,64.0
+2024/2025,Female,Disabled,Private,JSS,JSS3,,lga,Kabba/Bunu,North Central,Kogi,Kabba/Bunu,,,15,0,0,5,5,0.0,3.0,3.0,0,0,5,0,0,5,36.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Kabba/Bunu,North Central,Kogi,Kabba/Bunu,,,44,0,1,11,5,44.0,4.0,8.8,5,5,5,5,0,5,54.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 2,,lga,Kabba/Bunu,North Central,Kogi,Kabba/Bunu,,,42,0,1,11,5,42.0,3.8182,8.4,5,5,5,5,0,5,54.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 3,,lga,Kabba/Bunu,North Central,Kogi,Kabba/Bunu,,,42,0,1,11,5,42.0,3.8182,8.4,5,5,5,5,0,5,54.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 4,,lga,Kabba/Bunu,North Central,Kogi,Kabba/Bunu,,,41,0,1,11,5,41.0,3.7273,8.2,5,5,5,5,0,5,54.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 5,,lga,Kabba/Bunu,North Central,Kogi,Kabba/Bunu,,,41,0,1,5,5,41.0,8.2,8.2,0,0,5,0,0,5,36.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 6,,lga,Kabba/Bunu,North Central,Kogi,Kabba/Bunu,,,41,0,1,11,5,41.0,3.7273,8.2,5,5,5,5,0,5,54.0
+2024/2025,Female,Disabled,Private,SSS,SSS1,SSS1,lga,Kabba/Bunu,North Central,Kogi,Kabba/Bunu,,,10,10,0,5,5,0.0,2.0,2.0,0,0,5,0,0,5,36.0
+2024/2025,Female,Disabled,Private,SSS,SSS2,,lga,Kabba/Bunu,North Central,Kogi,Kabba/Bunu,,,10,10,0,5,5,0.0,2.0,2.0,0,0,5,0,0,5,36.0
+2024/2025,Female,Disabled,Private,SSS,SSS3,,lga,Kabba/Bunu,North Central,Kogi,Kabba/Bunu,,,9,9,0,5,5,0.0,1.8,1.8,5,0,5,0,0,5,64.0
+2024/2025,Female,Disabled,Private,Vocational,Tech/Voc,,lga,Kabba/Bunu,North Central,Kogi,Kabba/Bunu,,,1,0,0,5,5,0.0,0.2,0.2,0,0,5,0,0,5,36.0
+2024/2025,Female,Disabled,Public,Adult & Non-Formal,IQS/IQTE,,lga,Kabba/Bunu,North Central,Kogi,Kabba/Bunu,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,Disabled,Public,JSS,JSS1,JSS1,lga,Kabba/Bunu,North Central,Kogi,Kabba/Bunu,,,55,0,1,11,5,55.0,5.0,11.0,5,5,5,5,0,5,54.0
+2024/2025,Female,Disabled,Public,JSS,JSS2,,lga,Kabba/Bunu,North Central,Kogi,Kabba/Bunu,,,53,0,1,5,5,53.0,10.6,10.6,5,0,5,0,0,0,44.0
+2024/2025,Female,Disabled,Public,JSS,JSS3,,lga,Kabba/Bunu,North Central,Kogi,Kabba/Bunu,,,51,0,1,5,5,51.0,10.2,10.2,0,0,5,0,0,5,36.0
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Kabba/Bunu,North Central,Kogi,Kabba/Bunu,,,158,0,3,22,5,52.6667,7.1818,31.6,11,5,5,5,0,11,47.0
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 2,,lga,Kabba/Bunu,North Central,Kogi,Kabba/Bunu,,,152,0,3,22,5,50.6667,6.9091,30.4,11,5,5,5,0,11,47.0
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 3,,lga,Kabba/Bunu,North Central,Kogi,Kabba/Bunu,,,147,0,3,27,5,49.0,5.4444,29.4,11,5,5,11,0,16,48.0
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 4,,lga,Kabba/Bunu,North Central,Kogi,Kabba/Bunu,,,142,0,3,22,5,47.3333,6.4545,28.4,11,5,5,5,0,11,47.0
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 5,,lga,Kabba/Bunu,North Central,Kogi,Kabba/Bunu,,,144,0,3,33,5,48.0,4.3636,28.8,16,16,5,11,0,16,51.33
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 6,,lga,Kabba/Bunu,North Central,Kogi,Kabba/Bunu,,,144,0,3,22,5,48.0,6.5455,28.8,11,11,5,5,0,11,50.0
+2024/2025,Female,Disabled,Public,SSS,SSS1,SSS1,lga,Kabba/Bunu,North Central,Kogi,Kabba/Bunu,,,37,37,1,5,5,37.0,7.4,7.4,5,0,5,0,0,5,64.0
+2024/2025,Female,Disabled,Public,SSS,SSS2,,lga,Kabba/Bunu,North Central,Kogi,Kabba/Bunu,,,34,34,1,5,5,34.0,6.8,6.8,0,0,5,0,0,0,16.0
+2024/2025,Female,Disabled,Public,SSS,SSS3,,lga,Kabba/Bunu,North Central,Kogi,Kabba/Bunu,,,32,32,1,5,5,32.0,6.4,6.4,0,0,5,0,0,5,36.0
+2024/2025,Female,Disabled,Public,Vocational,Tech/Voc,,lga,Kabba/Bunu,North Central,Kogi,Kabba/Bunu,,,4,0,0,5,5,0.0,0.8,0.8,5,0,5,0,0,5,64.0
+2024/2025,Male,Disabled,Private,Adult & Non-Formal,IQS/IQTE,,lga,Kabba/Bunu,North Central,Kogi,Kabba/Bunu,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,Disabled,Private,JSS,JSS1,JSS1,lga,Kabba/Bunu,North Central,Kogi,Kabba/Bunu,,,15,0,0,5,5,0.0,3.0,3.0,5,0,5,0,0,5,64.0
+2024/2025,Male,Disabled,Private,JSS,JSS2,,lga,Kabba/Bunu,North Central,Kogi,Kabba/Bunu,,,14,0,0,5,5,0.0,2.8,2.8,5,0,5,0,0,5,64.0
+2024/2025,Male,Disabled,Private,JSS,JSS3,,lga,Kabba/Bunu,North Central,Kogi,Kabba/Bunu,,,14,0,0,5,5,0.0,2.8,2.8,0,0,5,0,0,5,36.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Kabba/Bunu,North Central,Kogi,Kabba/Bunu,,,44,0,1,11,5,44.0,4.0,8.8,5,5,5,5,0,5,54.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 2,,lga,Kabba/Bunu,North Central,Kogi,Kabba/Bunu,,,42,0,1,11,5,42.0,3.8182,8.4,5,5,5,5,0,5,54.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 3,,lga,Kabba/Bunu,North Central,Kogi,Kabba/Bunu,,,42,0,1,11,5,42.0,3.8182,8.4,5,5,5,5,0,5,54.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 4,,lga,Kabba/Bunu,North Central,Kogi,Kabba/Bunu,,,40,0,1,11,5,40.0,3.6364,8.0,5,5,5,5,0,5,54.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 5,,lga,Kabba/Bunu,North Central,Kogi,Kabba/Bunu,,,41,0,1,5,5,41.0,8.2,8.2,0,0,5,0,0,5,36.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 6,,lga,Kabba/Bunu,North Central,Kogi,Kabba/Bunu,,,40,0,1,11,5,40.0,3.6364,8.0,5,5,5,5,0,5,54.0
+2024/2025,Male,Disabled,Private,SSS,SSS1,SSS1,lga,Kabba/Bunu,North Central,Kogi,Kabba/Bunu,,,10,10,0,5,5,0.0,2.0,2.0,0,0,5,0,0,5,36.0
+2024/2025,Male,Disabled,Private,SSS,SSS2,,lga,Kabba/Bunu,North Central,Kogi,Kabba/Bunu,,,10,10,0,5,5,0.0,2.0,2.0,0,0,5,0,0,5,36.0
+2024/2025,Male,Disabled,Private,SSS,SSS3,,lga,Kabba/Bunu,North Central,Kogi,Kabba/Bunu,,,10,10,0,5,5,0.0,2.0,2.0,5,0,5,0,0,5,64.0
+2024/2025,Male,Disabled,Private,Vocational,Tech/Voc,,lga,Kabba/Bunu,North Central,Kogi,Kabba/Bunu,,,2,0,0,5,5,0.0,0.4,0.4,0,0,5,0,0,5,36.0
+2024/2025,Male,Disabled,Public,Adult & Non-Formal,IQS/IQTE,,lga,Kabba/Bunu,North Central,Kogi,Kabba/Bunu,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,Disabled,Public,JSS,JSS1,JSS1,lga,Kabba/Bunu,North Central,Kogi,Kabba/Bunu,,,53,0,1,11,5,53.0,4.8182,10.6,5,5,5,5,0,5,54.0
+2024/2025,Male,Disabled,Public,JSS,JSS2,,lga,Kabba/Bunu,North Central,Kogi,Kabba/Bunu,,,49,0,1,5,5,49.0,9.8,9.8,5,0,5,0,0,0,44.0
+2024/2025,Male,Disabled,Public,JSS,JSS3,,lga,Kabba/Bunu,North Central,Kogi,Kabba/Bunu,,,48,0,1,5,5,48.0,9.6,9.6,0,0,5,0,0,5,36.0
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Kabba/Bunu,North Central,Kogi,Kabba/Bunu,,,157,0,3,22,5,52.3333,7.1364,31.4,11,5,5,5,0,11,47.0
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 2,,lga,Kabba/Bunu,North Central,Kogi,Kabba/Bunu,,,151,0,3,22,5,50.3333,6.8636,30.2,11,5,5,5,0,11,47.0
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 3,,lga,Kabba/Bunu,North Central,Kogi,Kabba/Bunu,,,145,0,3,27,5,48.3333,5.3704,29.0,11,5,5,11,0,16,48.0
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 4,,lga,Kabba/Bunu,North Central,Kogi,Kabba/Bunu,,,141,0,3,22,5,47.0,6.4091,28.2,11,5,5,5,0,11,47.0
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 5,,lga,Kabba/Bunu,North Central,Kogi,Kabba/Bunu,,,142,0,3,27,5,47.3333,5.2593,28.4,11,11,5,11,0,16,50.4
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 6,,lga,Kabba/Bunu,North Central,Kogi,Kabba/Bunu,,,142,0,3,16,5,47.3333,8.875,28.4,11,5,5,5,0,11,57.33
+2024/2025,Male,Disabled,Public,SSS,SSS1,SSS1,lga,Kabba/Bunu,North Central,Kogi,Kabba/Bunu,,,38,38,1,5,5,38.0,7.6,7.6,5,0,5,0,0,5,64.0
+2024/2025,Male,Disabled,Public,SSS,SSS2,,lga,Kabba/Bunu,North Central,Kogi,Kabba/Bunu,,,35,35,1,5,5,35.0,7.0,7.0,0,0,5,0,0,0,16.0
+2024/2025,Male,Disabled,Public,SSS,SSS3,,lga,Kabba/Bunu,North Central,Kogi,Kabba/Bunu,,,33,33,1,5,5,33.0,6.6,6.6,0,0,5,0,0,5,36.0
+2024/2025,Male,Disabled,Public,Vocational,Tech/Voc,,lga,Kabba/Bunu,North Central,Kogi,Kabba/Bunu,,,7,0,0,5,5,0.0,1.4,1.4,5,0,5,0,0,5,64.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal,IQS/IQTE,,lga,Lokoja,North Central,Kogi,Lokoja,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,ALL,Private,JSS,JSS1,JSS1,lga,Lokoja,North Central,Kogi,Lokoja,,,133,0,3,22,11,44.3333,6.0455,12.0909,11,5,11,5,0,11,47.0
+2024/2025,Female,ALL,Private,JSS,JSS2,,lga,Lokoja,North Central,Kogi,Lokoja,,,126,0,3,27,11,42.0,4.6667,11.4545,11,11,11,5,0,16,47.2
+2024/2025,Female,ALL,Private,JSS,JSS3,,lga,Lokoja,North Central,Kogi,Lokoja,,,122,0,3,16,11,40.6667,7.625,11.0909,5,5,11,5,0,11,48.0
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Lokoja,North Central,Kogi,Lokoja,,,378,0,9,77,11,42.0,4.9091,34.3636,44,22,11,22,0,38,50.0
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 2,,lga,Lokoja,North Central,Kogi,Lokoja,,,363,0,9,66,11,40.3333,5.5,33.0,38,16,5,16,0,44,44.67
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 3,,lga,Lokoja,North Central,Kogi,Lokoja,,,352,0,9,82,11,39.1111,4.2927,32.0,38,27,11,27,0,38,47.73
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 4,,lga,Lokoja,North Central,Kogi,Lokoja,,,342,0,9,60,11,38.0,5.7,31.0909,33,22,5,16,0,33,42.91
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 5,,lga,Lokoja,North Central,Kogi,Lokoja,,,344,0,9,71,11,38.2222,4.8451,31.2727,27,27,11,27,0,49,51.38
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 6,,lga,Lokoja,North Central,Kogi,Lokoja,,,344,0,9,82,11,38.2222,4.1951,31.2727,38,27,11,22,0,49,49.33
+2024/2025,Female,ALL,Private,SSS,SSS1,SSS1,lga,Lokoja,North Central,Kogi,Lokoja,,,88,88,2,16,5,44.0,5.5,17.6,5,5,5,5,0,5,41.33
+2024/2025,Female,ALL,Private,SSS,SSS2,,lga,Lokoja,North Central,Kogi,Lokoja,,,81,81,2,11,5,40.5,7.3636,16.2,5,5,5,5,0,5,54.0
+2024/2025,Female,ALL,Private,SSS,SSS3,,lga,Lokoja,North Central,Kogi,Lokoja,,,76,76,2,11,5,38.0,6.9091,15.2,5,5,5,5,0,5,54.0
+2024/2025,Female,ALL,Private,Vocational,Tech/Voc,,lga,Lokoja,North Central,Kogi,Lokoja,,,10,0,0,5,5,0.0,2.0,2.0,5,0,5,0,0,5,64.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal,IQS/IQTE,,lga,Lokoja,North Central,Kogi,Lokoja,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,ALL,Public,JSS,JSS1,JSS1,lga,Lokoja,North Central,Kogi,Lokoja,,,472,0,9,60,16,52.4444,7.8667,29.5,27,27,16,22,0,33,50.91
+2024/2025,Female,ALL,Public,JSS,JSS2,,lga,Lokoja,North Central,Kogi,Lokoja,,,445,0,8,55,16,55.625,8.0909,27.8125,27,22,11,22,0,33,47.87
+2024/2025,Female,ALL,Public,JSS,JSS3,,lga,Lokoja,North Central,Kogi,Lokoja,,,431,0,8,55,16,53.875,7.8364,26.9375,22,16,16,16,0,33,47.6
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Lokoja,North Central,Kogi,Lokoja,,,1339,0,25,175,82,53.56,7.6514,16.3293,104,55,55,44,0,126,49.42
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 2,,lga,Lokoja,North Central,Kogi,Lokoja,,,1286,0,24,203,82,53.5833,6.335,15.6829,109,55,66,66,0,137,49.88
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 3,,lga,Lokoja,North Central,Kogi,Lokoja,,,1248,0,24,213,77,52.0,5.8592,16.2078,109,66,55,66,0,137,47.22
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 4,,lga,Lokoja,North Central,Kogi,Lokoja,,,1210,0,23,197,77,52.6087,6.1421,15.7143,104,82,60,55,0,142,51.24
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 5,,lga,Lokoja,North Central,Kogi,Lokoja,,,1218,0,23,159,77,52.9565,7.6604,15.8182,71,60,66,55,0,93,48.06
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 6,,lga,Lokoja,North Central,Kogi,Lokoja,,,1218,0,23,159,77,52.9565,7.6604,15.8182,60,49,66,49,0,77,42.68
+2024/2025,Female,ALL,Public,SSS,SSS1,SSS1,lga,Lokoja,North Central,Kogi,Lokoja,,,313,313,6,38,33,52.1667,8.2368,9.4848,22,16,22,11,0,22,47.81
+2024/2025,Female,ALL,Public,SSS,SSS2,,lga,Lokoja,North Central,Kogi,Lokoja,,,287,287,5,55,27,57.4,5.2182,10.6296,27,16,22,16,0,33,47.2
+2024/2025,Female,ALL,Public,SSS,SSS3,,lga,Lokoja,North Central,Kogi,Lokoja,,,269,269,5,44,27,53.8,6.1136,9.963,22,16,16,11,0,22,42.1
+2024/2025,Female,ALL,Public,Vocational,Tech/Voc,,lga,Lokoja,North Central,Kogi,Lokoja,,,33,0,1,5,5,33.0,6.6,6.6,0,0,5,0,0,5,36.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal,IQS/IQTE,,lga,Lokoja,North Central,Kogi,Lokoja,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,ALL,Private,JSS,JSS1,JSS1,lga,Lokoja,North Central,Kogi,Lokoja,,,126,0,3,22,11,42.0,5.7273,11.4545,11,5,11,5,0,11,47.0
+2024/2025,Male,ALL,Private,JSS,JSS2,,lga,Lokoja,North Central,Kogi,Lokoja,,,119,0,3,27,11,39.6667,4.4074,10.8182,11,11,11,5,0,16,47.2
+2024/2025,Male,ALL,Private,JSS,JSS3,,lga,Lokoja,North Central,Kogi,Lokoja,,,115,0,3,16,5,38.3333,7.1875,23.0,5,5,5,5,0,11,48.0
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Lokoja,North Central,Kogi,Lokoja,,,374,0,9,77,11,41.5556,4.8571,34.0,44,22,11,22,0,38,50.0
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 2,,lga,Lokoja,North Central,Kogi,Lokoja,,,359,0,9,66,11,39.8889,5.4394,32.6364,38,16,5,16,0,44,44.67
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 3,,lga,Lokoja,North Central,Kogi,Lokoja,,,349,0,9,82,11,38.7778,4.2561,31.7273,38,27,11,27,0,38,47.73
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 4,,lga,Lokoja,North Central,Kogi,Lokoja,,,338,0,8,55,11,42.25,6.1455,30.7273,27,22,5,16,0,33,43.6
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 5,,lga,Lokoja,North Central,Kogi,Lokoja,,,340,0,9,71,11,37.7778,4.7887,30.9091,27,27,11,27,0,49,51.38
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 6,,lga,Lokoja,North Central,Kogi,Lokoja,,,340,0,9,82,11,37.7778,4.1463,30.9091,38,27,11,22,0,49,49.33
+2024/2025,Male,ALL,Private,SSS,SSS1,SSS1,lga,Lokoja,North Central,Kogi,Lokoja,,,91,91,2,16,5,45.5,5.6875,18.2,5,5,5,5,0,5,41.33
+2024/2025,Male,ALL,Private,SSS,SSS2,,lga,Lokoja,North Central,Kogi,Lokoja,,,84,84,2,16,5,42.0,5.25,16.8,5,5,5,5,0,5,41.33
+2024/2025,Male,ALL,Private,SSS,SSS3,,lga,Lokoja,North Central,Kogi,Lokoja,,,79,79,2,11,5,39.5,7.1818,15.8,5,5,5,5,0,5,54.0
+2024/2025,Male,ALL,Private,Vocational,Tech/Voc,,lga,Lokoja,North Central,Kogi,Lokoja,,,16,0,0,5,5,0.0,3.2,3.2,5,0,5,0,0,5,64.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal,IQS/IQTE,,lga,Lokoja,North Central,Kogi,Lokoja,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,ALL,Public,JSS,JSS1,JSS1,lga,Lokoja,North Central,Kogi,Lokoja,,,445,0,8,60,16,55.625,7.4167,27.8125,27,27,16,22,0,33,50.91
+2024/2025,Male,ALL,Public,JSS,JSS2,,lga,Lokoja,North Central,Kogi,Lokoja,,,419,0,8,49,16,52.375,8.551,26.1875,22,22,11,16,0,27,44.89
+2024/2025,Male,ALL,Public,JSS,JSS3,,lga,Lokoja,North Central,Kogi,Lokoja,,,407,0,8,49,16,50.875,8.3061,25.4375,22,16,16,16,0,33,51.11
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Lokoja,North Central,Kogi,Lokoja,,,1325,0,25,170,82,53.0,7.7941,16.1585,99,55,55,44,0,120,49.12
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 2,,lga,Lokoja,North Central,Kogi,Lokoja,,,1272,0,24,203,77,53.0,6.266,16.5195,109,55,60,66,0,137,49.65
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 3,,lga,Lokoja,North Central,Kogi,Lokoja,,,1235,0,23,213,77,53.6957,5.7981,16.039,109,66,55,66,0,137,47.22
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 4,,lga,Lokoja,North Central,Kogi,Lokoja,,,1197,0,23,197,77,52.0435,6.0761,15.5455,104,82,60,55,0,142,51.24
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 5,,lga,Lokoja,North Central,Kogi,Lokoja,,,1205,0,23,159,77,52.3913,7.5786,15.6494,71,60,66,55,0,93,48.06
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 6,,lga,Lokoja,North Central,Kogi,Lokoja,,,1205,0,23,159,77,52.3913,7.5786,15.6494,60,49,66,49,0,77,42.68
+2024/2025,Male,ALL,Public,SSS,SSS1,SSS1,lga,Lokoja,North Central,Kogi,Lokoja,,,324,324,6,38,33,54.0,8.5263,9.8182,22,16,22,11,0,22,47.81
+2024/2025,Male,ALL,Public,SSS,SSS2,,lga,Lokoja,North Central,Kogi,Lokoja,,,297,297,6,55,33,49.5,5.4,9.0,27,16,27,16,0,33,47.73
+2024/2025,Male,ALL,Public,SSS,SSS3,,lga,Lokoja,North Central,Kogi,Lokoja,,,279,279,5,44,27,55.8,6.3409,10.3333,22,16,16,11,0,22,42.1
+2024/2025,Male,ALL,Public,Vocational,Tech/Voc,,lga,Lokoja,North Central,Kogi,Lokoja,,,57,0,1,11,5,57.0,5.1818,11.4,5,5,5,5,0,5,54.0
+2024/2025,Female,Disabled,Private,Adult & Non-Formal,IQS/IQTE,,lga,Lokoja,North Central,Kogi,Lokoja,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,Disabled,Private,JSS,JSS1,JSS1,lga,Lokoja,North Central,Kogi,Lokoja,,,9,0,0,5,5,0.0,1.8,1.8,0,0,5,0,0,0,16.0
+2024/2025,Female,Disabled,Private,JSS,JSS2,,lga,Lokoja,North Central,Kogi,Lokoja,,,8,0,0,5,5,0.0,1.6,1.6,0,0,5,0,0,5,36.0
+2024/2025,Female,Disabled,Private,JSS,JSS3,,lga,Lokoja,North Central,Kogi,Lokoja,,,8,0,0,5,5,0.0,1.6,1.6,0,0,5,0,0,5,36.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Lokoja,North Central,Kogi,Lokoja,,,24,0,1,5,5,24.0,4.8,4.8,5,0,5,0,0,5,64.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 2,,lga,Lokoja,North Central,Kogi,Lokoja,,,23,0,1,5,5,23.0,4.6,4.6,5,0,5,0,0,5,64.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 3,,lga,Lokoja,North Central,Kogi,Lokoja,,,23,0,1,5,5,23.0,4.6,4.6,0,0,5,0,0,0,16.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 4,,lga,Lokoja,North Central,Kogi,Lokoja,,,23,0,1,5,5,23.0,4.6,4.6,5,0,5,0,0,5,64.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 5,,lga,Lokoja,North Central,Kogi,Lokoja,,,23,0,1,5,5,23.0,4.6,4.6,0,0,5,0,0,5,36.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 6,,lga,Lokoja,North Central,Kogi,Lokoja,,,23,0,1,5,5,23.0,4.6,4.6,0,0,5,0,0,5,36.0
+2024/2025,Female,Disabled,Private,SSS,SSS1,SSS1,lga,Lokoja,North Central,Kogi,Lokoja,,,6,6,0,5,5,0.0,1.2,1.2,0,0,5,0,0,0,16.0
+2024/2025,Female,Disabled,Private,SSS,SSS2,,lga,Lokoja,North Central,Kogi,Lokoja,,,5,5,0,5,5,0.0,1.0,1.0,0,0,5,0,0,0,16.0
+2024/2025,Female,Disabled,Private,SSS,SSS3,,lga,Lokoja,North Central,Kogi,Lokoja,,,5,5,0,5,5,0.0,1.0,1.0,0,0,5,0,0,5,36.0
+2024/2025,Female,Disabled,Private,Vocational,Tech/Voc,,lga,Lokoja,North Central,Kogi,Lokoja,,,1,0,0,5,5,0.0,0.2,0.2,5,0,5,0,0,5,64.0
+2024/2025,Female,Disabled,Public,Adult & Non-Formal,IQS/IQTE,,lga,Lokoja,North Central,Kogi,Lokoja,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,Disabled,Public,JSS,JSS1,JSS1,lga,Lokoja,North Central,Kogi,Lokoja,,,30,0,1,5,5,30.0,6.0,6.0,0,0,5,0,0,5,36.0
+2024/2025,Female,Disabled,Public,JSS,JSS2,,lga,Lokoja,North Central,Kogi,Lokoja,,,29,0,1,5,5,29.0,5.8,5.8,0,0,5,0,0,5,36.0
+2024/2025,Female,Disabled,Public,JSS,JSS3,,lga,Lokoja,North Central,Kogi,Lokoja,,,28,0,1,5,5,28.0,5.6,5.6,0,0,5,0,0,5,36.0
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Lokoja,North Central,Kogi,Lokoja,,,87,0,2,11,5,43.5,7.9091,17.4,5,5,5,0,0,5,46.0
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 2,,lga,Lokoja,North Central,Kogi,Lokoja,,,84,0,2,16,5,42.0,5.25,16.8,11,5,5,5,0,11,57.33
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 3,,lga,Lokoja,North Central,Kogi,Lokoja,,,81,0,2,16,5,40.5,5.0625,16.2,11,5,5,5,0,11,57.33
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 4,,lga,Lokoja,North Central,Kogi,Lokoja,,,79,0,1,11,5,79.0,7.1818,15.8,5,5,5,5,0,5,54.0
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 5,,lga,Lokoja,North Central,Kogi,Lokoja,,,79,0,1,11,5,79.0,7.1818,15.8,5,5,5,5,0,5,54.0
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 6,,lga,Lokoja,North Central,Kogi,Lokoja,,,79,0,1,11,5,79.0,7.1818,15.8,5,5,5,5,0,5,54.0
+2024/2025,Female,Disabled,Public,SSS,SSS1,SSS1,lga,Lokoja,North Central,Kogi,Lokoja,,,20,20,0,5,5,0.0,4.0,4.0,5,0,5,0,0,5,64.0
+2024/2025,Female,Disabled,Public,SSS,SSS2,,lga,Lokoja,North Central,Kogi,Lokoja,,,19,19,0,5,5,0.0,3.8,3.8,0,0,5,0,0,5,36.0
+2024/2025,Female,Disabled,Public,SSS,SSS3,,lga,Lokoja,North Central,Kogi,Lokoja,,,17,17,0,5,5,0.0,3.4,3.4,5,0,5,0,0,0,44.0
+2024/2025,Female,Disabled,Public,Vocational,Tech/Voc,,lga,Lokoja,North Central,Kogi,Lokoja,,,2,0,0,5,5,0.0,0.4,0.4,0,0,5,0,0,5,36.0
+2024/2025,Male,Disabled,Private,Adult & Non-Formal,IQS/IQTE,,lga,Lokoja,North Central,Kogi,Lokoja,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,Disabled,Private,JSS,JSS1,JSS1,lga,Lokoja,North Central,Kogi,Lokoja,,,8,0,0,5,5,0.0,1.6,1.6,0,0,5,0,0,0,16.0
+2024/2025,Male,Disabled,Private,JSS,JSS2,,lga,Lokoja,North Central,Kogi,Lokoja,,,8,0,0,5,5,0.0,1.6,1.6,0,0,5,0,0,5,36.0
+2024/2025,Male,Disabled,Private,JSS,JSS3,,lga,Lokoja,North Central,Kogi,Lokoja,,,8,0,0,5,5,0.0,1.6,1.6,0,0,5,0,0,5,36.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Lokoja,North Central,Kogi,Lokoja,,,24,0,1,5,5,24.0,4.8,4.8,5,0,5,0,0,5,64.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 2,,lga,Lokoja,North Central,Kogi,Lokoja,,,23,0,1,5,5,23.0,4.6,4.6,5,0,5,0,0,5,64.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 3,,lga,Lokoja,North Central,Kogi,Lokoja,,,23,0,1,5,5,23.0,4.6,4.6,0,0,5,0,0,0,16.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 4,,lga,Lokoja,North Central,Kogi,Lokoja,,,22,0,1,5,5,22.0,4.4,4.4,5,0,5,0,0,5,64.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 5,,lga,Lokoja,North Central,Kogi,Lokoja,,,23,0,1,5,5,23.0,4.6,4.6,0,0,5,0,0,5,36.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 6,,lga,Lokoja,North Central,Kogi,Lokoja,,,23,0,1,5,5,23.0,4.6,4.6,0,0,5,0,0,5,36.0
+2024/2025,Male,Disabled,Private,SSS,SSS1,SSS1,lga,Lokoja,North Central,Kogi,Lokoja,,,6,6,0,5,5,0.0,1.2,1.2,0,0,5,0,0,0,16.0
+2024/2025,Male,Disabled,Private,SSS,SSS2,,lga,Lokoja,North Central,Kogi,Lokoja,,,5,5,0,5,5,0.0,1.0,1.0,0,0,5,0,0,0,16.0
+2024/2025,Male,Disabled,Private,SSS,SSS3,,lga,Lokoja,North Central,Kogi,Lokoja,,,5,5,0,5,5,0.0,1.0,1.0,0,0,5,0,0,5,36.0
+2024/2025,Male,Disabled,Private,Vocational,Tech/Voc,,lga,Lokoja,North Central,Kogi,Lokoja,,,1,0,0,5,5,0.0,0.2,0.2,5,0,5,0,0,5,64.0
+2024/2025,Male,Disabled,Public,Adult & Non-Formal,IQS/IQTE,,lga,Lokoja,North Central,Kogi,Lokoja,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,Disabled,Public,JSS,JSS1,JSS1,lga,Lokoja,North Central,Kogi,Lokoja,,,29,0,1,5,5,29.0,5.8,5.8,0,0,5,0,0,5,36.0
+2024/2025,Male,Disabled,Public,JSS,JSS2,,lga,Lokoja,North Central,Kogi,Lokoja,,,27,0,1,5,5,27.0,5.4,5.4,0,0,5,0,0,5,36.0
+2024/2025,Male,Disabled,Public,JSS,JSS3,,lga,Lokoja,North Central,Kogi,Lokoja,,,27,0,1,5,5,27.0,5.4,5.4,0,0,5,0,0,5,36.0
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Lokoja,North Central,Kogi,Lokoja,,,86,0,2,11,5,43.0,7.8182,17.2,5,5,5,0,0,5,46.0
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 2,,lga,Lokoja,North Central,Kogi,Lokoja,,,83,0,2,11,5,41.5,7.5455,16.6,5,5,5,5,0,5,54.0
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 3,,lga,Lokoja,North Central,Kogi,Lokoja,,,81,0,2,16,5,40.5,5.0625,16.2,11,5,5,5,0,11,57.33
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 4,,lga,Lokoja,North Central,Kogi,Lokoja,,,78,0,1,11,5,78.0,7.0909,15.6,5,5,5,5,0,5,54.0
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 5,,lga,Lokoja,North Central,Kogi,Lokoja,,,79,0,1,11,5,79.0,7.1818,15.8,5,5,5,5,0,5,54.0
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 6,,lga,Lokoja,North Central,Kogi,Lokoja,,,78,0,1,11,5,78.0,7.0909,15.6,5,5,5,5,0,5,54.0
+2024/2025,Male,Disabled,Public,SSS,SSS1,SSS1,lga,Lokoja,North Central,Kogi,Lokoja,,,21,21,0,5,5,0.0,4.2,4.2,5,0,5,0,0,5,64.0
+2024/2025,Male,Disabled,Public,SSS,SSS2,,lga,Lokoja,North Central,Kogi,Lokoja,,,19,19,0,5,5,0.0,3.8,3.8,0,0,5,0,0,5,36.0
+2024/2025,Male,Disabled,Public,SSS,SSS3,,lga,Lokoja,North Central,Kogi,Lokoja,,,18,18,0,5,5,0.0,3.6,3.6,5,0,5,0,0,0,44.0
+2024/2025,Male,Disabled,Public,Vocational,Tech/Voc,,lga,Lokoja,North Central,Kogi,Lokoja,,,3,0,0,5,5,0.0,0.6,0.6,0,0,5,0,0,5,36.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal,IQS/IQTE,,lga,Okene,North Central,Kogi,Okene,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,ALL,Private,JSS,JSS1,JSS1,lga,Okene,North Central,Kogi,Okene,,,255,0,6,44,33,42.5,5.7955,7.7273,22,16,22,16,0,27,47.67
+2024/2025,Female,ALL,Private,JSS,JSS2,,lga,Okene,North Central,Kogi,Okene,,,241,0,6,33,33,40.1667,7.303,7.303,16,11,22,11,0,22,47.33
+2024/2025,Female,ALL,Private,JSS,JSS3,,lga,Okene,North Central,Kogi,Okene,,,233,0,6,33,33,38.8333,7.0606,7.0606,16,11,22,11,0,22,47.33
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Okene,North Central,Kogi,Okene,,,724,0,18,126,27,40.2222,5.746,26.8148,71,38,22,33,0,71,47.76
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 2,,lga,Okene,North Central,Kogi,Okene,,,695,0,17,126,27,40.8824,5.5159,25.7407,55,38,22,44,0,71,45.5
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 3,,lga,Okene,North Central,Kogi,Okene,,,675,0,17,126,27,39.7059,5.3571,25.0,66,38,16,33,0,66,42.47
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 4,,lga,Okene,North Central,Kogi,Okene,,,655,0,16,148,27,40.9375,4.4257,24.2593,71,44,22,49,0,93,47.76
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 5,,lga,Okene,North Central,Kogi,Okene,,,659,0,17,164,27,38.7647,4.0183,24.4074,66,49,22,44,0,115,45.87
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 6,,lga,Okene,North Central,Kogi,Okene,,,659,0,17,126,27,38.7647,5.2302,24.4074,71,55,22,33,0,60,47.58
+2024/2025,Female,ALL,Private,SSS,SSS1,SSS1,lga,Okene,North Central,Kogi,Okene,,,169,169,4,27,5,42.25,6.2593,33.8,11,5,5,11,0,16,48.0
+2024/2025,Female,ALL,Private,SSS,SSS2,,lga,Okene,North Central,Kogi,Okene,,,155,155,4,27,5,38.75,5.7407,31.0,11,11,5,11,0,16,50.4
+2024/2025,Female,ALL,Private,SSS,SSS3,,lga,Okene,North Central,Kogi,Okene,,,145,145,4,33,5,36.25,4.3939,29.0,22,11,5,11,0,22,57.33
+2024/2025,Female,ALL,Private,Vocational,Tech/Voc,,lga,Okene,North Central,Kogi,Okene,,,18,0,0,5,5,0.0,3.6,3.6,0,0,5,0,0,5,36.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal,IQS/IQTE,,lga,Okene,North Central,Kogi,Okene,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,ALL,Public,JSS,JSS1,JSS1,lga,Okene,North Central,Kogi,Okene,,,904,0,17,109,104,53.1765,8.2936,8.6923,66,38,77,27,0,49,45.79
+2024/2025,Female,ALL,Public,JSS,JSS2,,lga,Okene,North Central,Kogi,Okene,,,853,0,16,126,99,53.3125,6.7698,8.6162,71,44,71,38,0,71,47.73
+2024/2025,Female,ALL,Public,JSS,JSS3,,lga,Okene,North Central,Kogi,Okene,,,827,0,16,104,93,51.6875,7.9519,8.8925,55,27,71,27,0,66,46.97
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Okene,North Central,Kogi,Okene,,,2566,0,48,411,296,53.4583,6.2433,8.6689,219,131,175,137,5,203,43.56
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 2,,lga,Okene,North Central,Kogi,Okene,,,2466,0,47,356,285,52.4681,6.927,8.6526,137,137,213,93,5,219,44.0
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 3,,lga,Okene,North Central,Kogi,Okene,,,2393,0,45,328,274,53.1778,7.2957,8.7336,181,120,159,104,5,181,45.28
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 4,,lga,Okene,North Central,Kogi,Okene,,,2321,0,44,323,268,52.75,7.1858,8.6604,186,109,235,88,5,186,50.24
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 5,,lga,Okene,North Central,Kogi,Okene,,,2336,0,44,432,268,53.0909,5.4074,8.7164,252,181,224,148,5,219,50.4
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 6,,lga,Okene,North Central,Kogi,Okene,,,2336,0,44,339,268,53.0909,6.8909,8.7164,142,131,208,104,5,192,45.12
+2024/2025,Female,ALL,Public,SSS,SSS1,SSS1,lga,Okene,North Central,Kogi,Okene,,,599,599,11,93,22,54.4545,6.4409,27.2273,49,38,11,22,0,55,43.29
+2024/2025,Female,ALL,Public,SSS,SSS2,,lga,Okene,North Central,Kogi,Okene,,,549,549,10,77,16,54.9,7.1299,34.3125,38,27,11,22,0,38,43.52
+2024/2025,Female,ALL,Public,SSS,SSS3,,lga,Okene,North Central,Kogi,Okene,,,516,516,10,77,16,51.6,6.7013,32.25,44,27,11,22,0,44,46.95
+2024/2025,Female,ALL,Public,Vocational,Tech/Voc,,lga,Okene,North Central,Kogi,Okene,,,64,0,1,16,5,64.0,4.0,12.8,5,5,5,5,0,11,48.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal,IQS/IQTE,,lga,Okene,North Central,Kogi,Okene,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,ALL,Private,JSS,JSS1,JSS1,lga,Okene,North Central,Kogi,Okene,,,241,0,6,38,33,40.1667,6.3421,7.303,22,16,22,11,0,22,47.81
+2024/2025,Male,ALL,Private,JSS,JSS2,,lga,Okene,North Central,Kogi,Okene,,,227,0,6,27,27,37.8333,8.4074,8.4074,16,11,16,11,0,16,49.6
+2024/2025,Male,ALL,Private,JSS,JSS3,,lga,Okene,North Central,Kogi,Okene,,,220,0,6,33,27,36.6667,6.6667,8.1481,16,11,16,11,0,22,46.27
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Okene,North Central,Kogi,Okene,,,716,0,18,126,27,39.7778,5.6825,26.5185,71,38,22,33,0,71,47.76
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 2,,lga,Okene,North Central,Kogi,Okene,,,688,0,17,126,27,40.4706,5.4603,25.4815,55,38,22,44,0,71,45.5
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 3,,lga,Okene,North Central,Kogi,Okene,,,668,0,17,126,27,39.2941,5.3016,24.7407,66,38,16,33,0,66,42.47
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 4,,lga,Okene,North Central,Kogi,Okene,,,648,0,16,148,27,40.5,4.3784,24.0,71,44,22,49,0,93,47.76
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 5,,lga,Okene,North Central,Kogi,Okene,,,652,0,16,164,27,40.75,3.9756,24.1481,66,49,22,44,0,115,45.87
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 6,,lga,Okene,North Central,Kogi,Okene,,,652,0,16,126,27,40.75,5.1746,24.1481,71,55,22,33,0,60,47.58
+2024/2025,Male,ALL,Private,SSS,SSS1,SSS1,lga,Okene,North Central,Kogi,Okene,,,175,175,4,27,5,43.75,6.4815,35.0,11,5,5,11,0,16,48.0
+2024/2025,Male,ALL,Private,SSS,SSS2,,lga,Okene,North Central,Kogi,Okene,,,160,160,4,27,5,40.0,5.9259,32.0,11,11,5,11,0,16,50.4
+2024/2025,Male,ALL,Private,SSS,SSS3,,lga,Okene,North Central,Kogi,Okene,,,151,151,4,33,5,37.75,4.5758,30.2,22,11,5,11,0,22,57.33
+2024/2025,Male,ALL,Private,Vocational,Tech/Voc,,lga,Okene,North Central,Kogi,Okene,,,31,0,1,11,5,31.0,2.8182,6.2,5,5,5,5,0,5,54.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal,IQS/IQTE,,lga,Okene,North Central,Kogi,Okene,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,ALL,Public,JSS,JSS1,JSS1,lga,Okene,North Central,Kogi,Okene,,,853,0,16,104,99,53.3125,8.2019,8.6162,60,38,77,27,0,49,46.76
+2024/2025,Male,ALL,Public,JSS,JSS2,,lga,Okene,North Central,Kogi,Okene,,,804,0,15,120,93,53.6,6.7,8.6452,71,44,66,38,0,71,49.11
+2024/2025,Male,ALL,Public,JSS,JSS3,,lga,Okene,North Central,Kogi,Okene,,,780,0,15,99,88,52.0,7.8788,8.8636,49,27,66,27,0,66,47.11
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Okene,North Central,Kogi,Okene,,,2539,0,48,405,290,52.8958,6.2691,8.7552,219,126,170,131,5,197,43.25
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 2,,lga,Okene,North Central,Kogi,Okene,,,2440,0,46,350,279,53.0435,6.9714,8.7455,137,131,208,93,5,213,43.92
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 3,,lga,Okene,North Central,Kogi,Okene,,,2369,0,45,323,274,52.6444,7.3344,8.646,181,115,159,104,5,181,45.69
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 4,,lga,Okene,North Central,Kogi,Okene,,,2297,0,43,323,263,53.4186,7.1115,8.7338,186,109,230,88,5,186,50.2
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 5,,lga,Okene,North Central,Kogi,Okene,,,2312,0,44,427,268,52.5455,5.4145,8.6269,252,181,224,148,5,219,50.87
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 6,,lga,Okene,North Central,Kogi,Okene,,,2312,0,44,334,268,52.5455,6.9222,8.6269,142,131,208,104,5,192,45.65
+2024/2025,Male,ALL,Public,SSS,SSS1,SSS1,lga,Okene,North Central,Kogi,Okene,,,620,620,12,99,22,51.6667,6.2626,28.1818,55,44,11,22,0,60,44.67
+2024/2025,Male,ALL,Public,SSS,SSS2,,lga,Okene,North Central,Kogi,Okene,,,568,568,11,77,16,51.6364,7.3766,35.5,38,27,11,22,0,38,43.52
+2024/2025,Male,ALL,Public,SSS,SSS3,,lga,Okene,North Central,Kogi,Okene,,,533,533,10,77,16,53.3,6.9221,33.3125,44,27,11,22,0,44,46.95
+2024/2025,Male,ALL,Public,Vocational,Tech/Voc,,lga,Okene,North Central,Kogi,Okene,,,110,0,2,22,5,55.0,5.0,22.0,11,5,5,5,0,16,52.0
+2024/2025,Female,Disabled,Private,Adult & Non-Formal,IQS/IQTE,,lga,Okene,North Central,Kogi,Okene,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,Disabled,Private,JSS,JSS1,JSS1,lga,Okene,North Central,Kogi,Okene,,,16,0,0,5,5,0.0,3.2,3.2,5,0,5,0,0,5,64.0
+2024/2025,Female,Disabled,Private,JSS,JSS2,,lga,Okene,North Central,Kogi,Okene,,,16,0,0,5,5,0.0,3.2,3.2,5,0,5,0,0,5,64.0
+2024/2025,Female,Disabled,Private,JSS,JSS3,,lga,Okene,North Central,Kogi,Okene,,,15,0,0,5,5,0.0,3.0,3.0,0,0,5,0,0,5,36.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Okene,North Central,Kogi,Okene,,,47,0,1,11,5,47.0,4.2727,9.4,5,5,5,5,0,5,54.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 2,,lga,Okene,North Central,Kogi,Okene,,,45,0,1,11,5,45.0,4.0909,9.0,5,5,5,5,0,5,54.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 3,,lga,Okene,North Central,Kogi,Okene,,,44,0,1,11,5,44.0,4.0,8.8,5,5,5,5,0,5,54.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 4,,lga,Okene,North Central,Kogi,Okene,,,42,0,1,11,5,42.0,3.8182,8.4,5,5,5,5,0,5,54.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 5,,lga,Okene,North Central,Kogi,Okene,,,43,0,1,11,5,43.0,3.9091,8.6,5,5,5,5,0,5,54.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 6,,lga,Okene,North Central,Kogi,Okene,,,43,0,1,11,5,43.0,3.9091,8.6,5,5,5,0,0,5,46.0
+2024/2025,Female,Disabled,Private,SSS,SSS1,SSS1,lga,Okene,North Central,Kogi,Okene,,,11,11,0,5,5,0.0,2.2,2.2,0,0,5,0,0,5,36.0
+2024/2025,Female,Disabled,Private,SSS,SSS2,,lga,Okene,North Central,Kogi,Okene,,,10,10,0,5,5,0.0,2.0,2.0,0,0,5,0,0,5,36.0
+2024/2025,Female,Disabled,Private,SSS,SSS3,,lga,Okene,North Central,Kogi,Okene,,,10,10,0,5,5,0.0,2.0,2.0,5,0,5,0,0,5,64.0
+2024/2025,Female,Disabled,Private,Vocational,Tech/Voc,,lga,Okene,North Central,Kogi,Okene,,,1,0,0,5,5,0.0,0.2,0.2,0,0,5,0,0,5,36.0
+2024/2025,Female,Disabled,Public,Adult & Non-Formal,IQS/IQTE,,lga,Okene,North Central,Kogi,Okene,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,Disabled,Public,JSS,JSS1,JSS1,lga,Okene,North Central,Kogi,Okene,,,59,0,1,5,5,59.0,11.8,11.8,5,0,5,0,0,0,44.0
+2024/2025,Female,Disabled,Public,JSS,JSS2,,lga,Okene,North Central,Kogi,Okene,,,55,0,1,5,5,55.0,11.0,11.0,5,0,5,0,0,5,64.0
+2024/2025,Female,Disabled,Public,JSS,JSS3,,lga,Okene,North Central,Kogi,Okene,,,54,0,1,5,5,54.0,10.8,10.8,5,0,5,0,0,5,64.0
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Okene,North Central,Kogi,Okene,,,167,0,3,27,22,55.6667,6.1852,7.5909,16,11,11,11,0,11,44.0
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 2,,lga,Okene,North Central,Kogi,Okene,,,160,0,3,22,16,53.3333,7.2727,10.0,11,11,11,5,0,11,44.67
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 3,,lga,Okene,North Central,Kogi,Okene,,,156,0,3,22,16,52.0,7.0909,9.75,11,5,11,5,0,11,41.67
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 4,,lga,Okene,North Central,Kogi,Okene,,,151,0,3,22,16,50.3333,6.8636,9.4375,11,5,16,5,0,11,47.0
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 5,,lga,Okene,North Central,Kogi,Okene,,,152,0,3,27,16,50.6667,5.6296,9.5,16,11,16,11,0,16,56.0
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 6,,lga,Okene,North Central,Kogi,Okene,,,152,0,3,22,16,50.6667,6.9091,9.5,11,11,11,5,0,11,44.67
+2024/2025,Female,Disabled,Public,SSS,SSS1,SSS1,lga,Okene,North Central,Kogi,Okene,,,39,39,1,5,5,39.0,7.8,7.8,5,0,5,0,0,5,64.0
+2024/2025,Female,Disabled,Public,SSS,SSS2,,lga,Okene,North Central,Kogi,Okene,,,35,35,1,5,5,35.0,7.0,7.0,5,0,5,0,0,5,64.0
+2024/2025,Female,Disabled,Public,SSS,SSS3,,lga,Okene,North Central,Kogi,Okene,,,34,34,1,5,5,34.0,6.8,6.8,5,0,5,0,0,5,64.0
+2024/2025,Female,Disabled,Public,Vocational,Tech/Voc,,lga,Okene,North Central,Kogi,Okene,,,4,0,0,5,5,0.0,0.8,0.8,0,0,5,0,0,5,36.0
+2024/2025,Male,Disabled,Private,Adult & Non-Formal,IQS/IQTE,,lga,Okene,North Central,Kogi,Okene,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,Disabled,Private,JSS,JSS1,JSS1,lga,Okene,North Central,Kogi,Okene,,,16,0,0,5,5,0.0,3.2,3.2,5,0,5,0,0,5,64.0
+2024/2025,Male,Disabled,Private,JSS,JSS2,,lga,Okene,North Central,Kogi,Okene,,,15,0,0,5,5,0.0,3.0,3.0,5,0,5,0,0,5,64.0
+2024/2025,Male,Disabled,Private,JSS,JSS3,,lga,Okene,North Central,Kogi,Okene,,,15,0,0,5,5,0.0,3.0,3.0,0,0,5,0,0,5,36.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Okene,North Central,Kogi,Okene,,,47,0,1,11,5,47.0,4.2727,9.4,5,5,5,5,0,5,54.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 2,,lga,Okene,North Central,Kogi,Okene,,,45,0,1,11,5,45.0,4.0909,9.0,5,5,5,5,0,5,54.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 3,,lga,Okene,North Central,Kogi,Okene,,,43,0,1,11,5,43.0,3.9091,8.6,5,5,5,5,0,5,54.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 4,,lga,Okene,North Central,Kogi,Okene,,,42,0,1,11,5,42.0,3.8182,8.4,5,5,5,5,0,5,54.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 5,,lga,Okene,North Central,Kogi,Okene,,,42,0,1,11,5,42.0,3.8182,8.4,5,5,5,5,0,5,54.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 6,,lga,Okene,North Central,Kogi,Okene,,,42,0,1,11,5,42.0,3.8182,8.4,5,5,5,0,0,5,46.0
+2024/2025,Male,Disabled,Private,SSS,SSS1,SSS1,lga,Okene,North Central,Kogi,Okene,,,11,11,0,5,5,0.0,2.2,2.2,0,0,5,0,0,5,36.0
+2024/2025,Male,Disabled,Private,SSS,SSS2,,lga,Okene,North Central,Kogi,Okene,,,10,10,0,5,5,0.0,2.0,2.0,0,0,5,0,0,5,36.0
+2024/2025,Male,Disabled,Private,SSS,SSS3,,lga,Okene,North Central,Kogi,Okene,,,10,10,0,5,5,0.0,2.0,2.0,5,0,5,0,0,5,64.0
+2024/2025,Male,Disabled,Private,Vocational,Tech/Voc,,lga,Okene,North Central,Kogi,Okene,,,2,0,0,5,5,0.0,0.4,0.4,0,0,5,0,0,5,36.0
+2024/2025,Male,Disabled,Public,Adult & Non-Formal,IQS/IQTE,,lga,Okene,North Central,Kogi,Okene,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,Disabled,Public,JSS,JSS1,JSS1,lga,Okene,North Central,Kogi,Okene,,,55,0,1,5,5,55.0,11.0,11.0,5,0,5,0,0,0,44.0
+2024/2025,Male,Disabled,Public,JSS,JSS2,,lga,Okene,North Central,Kogi,Okene,,,52,0,1,5,5,52.0,10.4,10.4,5,0,5,0,0,5,64.0
+2024/2025,Male,Disabled,Public,JSS,JSS3,,lga,Okene,North Central,Kogi,Okene,,,51,0,1,5,5,51.0,10.2,10.2,5,0,5,0,0,5,64.0
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Okene,North Central,Kogi,Okene,,,165,0,3,27,16,55.0,6.1111,10.3125,16,11,11,11,0,11,46.67
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 2,,lga,Okene,North Central,Kogi,Okene,,,158,0,3,22,16,52.6667,7.1818,9.875,11,11,11,5,0,11,44.67
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 3,,lga,Okene,North Central,Kogi,Okene,,,154,0,3,22,16,51.3333,7.0,9.625,11,5,11,5,0,11,41.67
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 4,,lga,Okene,North Central,Kogi,Okene,,,149,0,3,22,16,49.6667,6.7727,9.3125,11,5,16,5,0,11,47.0
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 5,,lga,Okene,North Central,Kogi,Okene,,,150,0,3,27,16,50.0,5.5556,9.375,16,11,16,11,0,16,56.0
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 6,,lga,Okene,North Central,Kogi,Okene,,,151,0,3,22,16,50.3333,6.8636,9.4375,11,11,11,5,0,11,44.67
+2024/2025,Male,Disabled,Public,SSS,SSS1,SSS1,lga,Okene,North Central,Kogi,Okene,,,41,41,1,5,5,41.0,8.2,8.2,5,0,5,0,0,5,64.0
+2024/2025,Male,Disabled,Public,SSS,SSS2,,lga,Okene,North Central,Kogi,Okene,,,37,37,1,5,5,37.0,7.4,7.4,5,0,5,0,0,5,64.0
+2024/2025,Male,Disabled,Public,SSS,SSS3,,lga,Okene,North Central,Kogi,Okene,,,35,35,1,5,5,35.0,7.0,7.0,5,0,5,0,0,5,64.0
+2024/2025,Male,Disabled,Public,Vocational,Tech/Voc,,lga,Okene,North Central,Kogi,Okene,,,7,0,0,5,5,0.0,1.4,1.4,0,0,5,0,0,5,36.0

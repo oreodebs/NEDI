@@ -1,0 +1,541 @@
+session,gender,disability,exam_body,institution_type,loc_level,loc_label,zone,state,lga,ward,school,ss3_total,o_level_candidates,utme_participants,admitted_students,matriculated_students,delayed_transition_students,loss_ss3_to_olevel,loss_olevel_to_utme,loss_utme_to_admitted,loss_admitted_to_matriculated,median_time_to_matriculation_years
+2022/2023,Female,ALL,WAEC,University,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,681,2044,1479,620,569,31,0,565,859,51,1.8
+2022/2023,Female,ALL,WAEC,Polytechnic,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,310,929,672,282,259,14,0,257,390,23,1.8
+2022/2023,Female,ALL,WAEC,College of Education,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,248,743,538,225,207,11,0,205,313,18,1.8
+2022/2023,Female,ALL,NECO,University,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,319,956,692,290,266,15,0,264,402,24,1.8
+2022/2023,Female,ALL,NECO,Polytechnic,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,145,434,314,132,121,7,0,120,182,11,1.8
+2022/2023,Female,ALL,NECO,College of Education,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,116,348,252,105,97,5,0,96,147,8,1.8
+2022/2023,Female,ALL,NABTEB,University,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,99,297,215,90,83,5,0,82,125,7,1.8
+2022/2023,Female,ALL,NABTEB,Polytechnic,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,45,135,98,41,38,2,0,37,57,3,1.8
+2022/2023,Female,ALL,NABTEB,College of Education,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,36,108,78,33,30,2,0,30,45,3,1.8
+2022/2023,Female,Disabled,WAEC,University,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,44,133,96,40,37,2,0,37,56,3,1.8
+2022/2023,Female,Disabled,WAEC,Polytechnic,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,20,60,44,18,17,1,0,16,26,1,1.8
+2022/2023,Female,Disabled,WAEC,College of Education,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,16,48,35,15,13,1,0,13,20,2,1.8
+2022/2023,Female,Disabled,NECO,University,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,21,62,45,19,17,1,0,17,26,2,1.8
+2022/2023,Female,Disabled,NECO,Polytechnic,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,9,28,20,9,8,0,0,8,11,1,1.8
+2022/2023,Female,Disabled,NECO,College of Education,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,8,23,16,7,6,0,0,7,9,1,1.8
+2022/2023,Female,Disabled,NABTEB,University,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,6,19,14,6,5,0,0,5,8,1,1.8
+2022/2023,Female,Disabled,NABTEB,Polytechnic,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,3,9,6,3,2,0,0,3,3,1,1.8
+2022/2023,Female,Disabled,NABTEB,College of Education,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,2,7,5,2,2,0,0,2,3,0,1.8
+2022/2023,Female,ALL,WAEC,University,lga,Argungu,North West,Kebbi,Argungu,,,581,1744,1262,529,486,27,0,482,733,43,1.8
+2022/2023,Female,ALL,WAEC,Polytechnic,lga,Argungu,North West,Kebbi,Argungu,,,264,793,574,240,221,12,0,219,334,19,1.8
+2022/2023,Female,ALL,WAEC,College of Education,lga,Argungu,North West,Kebbi,Argungu,,,211,634,459,192,177,10,0,175,267,15,1.8
+2022/2023,Female,ALL,NECO,University,lga,Argungu,North West,Kebbi,Argungu,,,272,816,590,247,227,12,0,226,343,20,1.8
+2022/2023,Female,ALL,NECO,Polytechnic,lga,Argungu,North West,Kebbi,Argungu,,,124,371,268,112,103,6,0,103,156,9,1.8
+2022/2023,Female,ALL,NECO,College of Education,lga,Argungu,North West,Kebbi,Argungu,,,99,297,215,90,83,5,0,82,125,7,1.8
+2022/2023,Female,ALL,NABTEB,University,lga,Argungu,North West,Kebbi,Argungu,,,84,253,183,77,70,4,0,70,106,7,1.8
+2022/2023,Female,ALL,NABTEB,Polytechnic,lga,Argungu,North West,Kebbi,Argungu,,,38,115,83,35,32,2,0,32,48,3,1.8
+2022/2023,Female,ALL,NABTEB,College of Education,lga,Argungu,North West,Kebbi,Argungu,,,31,92,67,28,26,1,0,25,39,2,1.8
+2022/2023,Female,Disabled,WAEC,University,lga,Argungu,North West,Kebbi,Argungu,,,38,113,82,34,32,2,0,31,48,2,1.8
+2022/2023,Female,Disabled,WAEC,Polytechnic,lga,Argungu,North West,Kebbi,Argungu,,,17,52,37,16,14,1,0,15,21,2,1.8
+2022/2023,Female,Disabled,WAEC,College of Education,lga,Argungu,North West,Kebbi,Argungu,,,14,41,30,12,11,1,0,11,18,1,1.8
+2022/2023,Female,Disabled,NECO,University,lga,Argungu,North West,Kebbi,Argungu,,,18,53,38,16,15,1,0,15,22,1,1.8
+2022/2023,Female,Disabled,NECO,Polytechnic,lga,Argungu,North West,Kebbi,Argungu,,,8,24,17,7,7,0,0,7,10,0,1.8
+2022/2023,Female,Disabled,NECO,College of Education,lga,Argungu,North West,Kebbi,Argungu,,,6,19,14,6,5,0,0,5,8,1,1.8
+2022/2023,Female,Disabled,NABTEB,University,lga,Argungu,North West,Kebbi,Argungu,,,5,16,12,5,5,0,0,4,7,0,1.8
+2022/2023,Female,Disabled,NABTEB,Polytechnic,lga,Argungu,North West,Kebbi,Argungu,,,2,7,5,2,2,0,0,2,3,0,1.8
+2022/2023,Female,Disabled,NABTEB,College of Education,lga,Argungu,North West,Kebbi,Argungu,,,2,6,4,2,2,0,0,2,2,0,1.8
+2022/2023,Female,ALL,WAEC,University,lga,Yauri,North West,Kebbi,Yauri,,,543,1630,1180,494,454,25,0,450,686,40,1.8
+2022/2023,Female,ALL,WAEC,Polytechnic,lga,Yauri,North West,Kebbi,Yauri,,,247,741,536,225,206,11,0,205,311,19,1.8
+2022/2023,Female,ALL,WAEC,College of Education,lga,Yauri,North West,Kebbi,Yauri,,,198,593,429,180,165,9,0,164,249,15,1.8
+2022/2023,Female,ALL,NECO,University,lga,Yauri,North West,Kebbi,Yauri,,,254,762,552,231,212,12,0,210,321,19,1.8
+2022/2023,Female,ALL,NECO,Polytechnic,lga,Yauri,North West,Kebbi,Yauri,,,115,347,251,105,96,5,0,96,146,9,1.8
+2022/2023,Female,ALL,NECO,College of Education,lga,Yauri,North West,Kebbi,Yauri,,,92,277,201,84,77,4,0,76,117,7,1.8
+2022/2023,Female,ALL,NABTEB,University,lga,Yauri,North West,Kebbi,Yauri,,,79,237,171,72,66,4,0,66,99,6,1.8
+2022/2023,Female,ALL,NABTEB,Polytechnic,lga,Yauri,North West,Kebbi,Yauri,,,36,108,78,33,30,2,0,30,45,3,1.8
+2022/2023,Female,ALL,NABTEB,College of Education,lga,Yauri,North West,Kebbi,Yauri,,,29,86,62,26,24,1,0,24,36,2,1.8
+2022/2023,Female,Disabled,WAEC,University,lga,Yauri,North West,Kebbi,Yauri,,,35,106,77,32,30,2,0,29,45,2,1.8
+2022/2023,Female,Disabled,WAEC,Polytechnic,lga,Yauri,North West,Kebbi,Yauri,,,16,48,35,15,13,1,0,13,20,2,1.8
+2022/2023,Female,Disabled,WAEC,College of Education,lga,Yauri,North West,Kebbi,Yauri,,,13,39,28,12,11,1,0,11,16,1,1.8
+2022/2023,Female,Disabled,NECO,University,lga,Yauri,North West,Kebbi,Yauri,,,17,50,36,15,14,1,0,14,21,1,1.8
+2022/2023,Female,Disabled,NECO,Polytechnic,lga,Yauri,North West,Kebbi,Yauri,,,8,23,16,7,6,0,0,7,9,1,1.8
+2022/2023,Female,Disabled,NECO,College of Education,lga,Yauri,North West,Kebbi,Yauri,,,6,18,13,5,5,0,0,5,8,0,1.8
+2022/2023,Female,Disabled,NABTEB,University,lga,Yauri,North West,Kebbi,Yauri,,,5,15,11,5,4,0,0,4,6,1,1.8
+2022/2023,Female,Disabled,NABTEB,Polytechnic,lga,Yauri,North West,Kebbi,Yauri,,,2,7,5,2,2,0,0,2,3,0,1.8
+2022/2023,Female,Disabled,NABTEB,College of Education,lga,Yauri,North West,Kebbi,Yauri,,,2,6,4,2,2,0,0,2,2,0,1.8
+2022/2023,Female,ALL,WAEC,University,lga,Zuru,North West,Kebbi,Zuru,,,400,1201,869,364,335,18,0,332,505,29,1.8
+2022/2023,Female,ALL,WAEC,Polytechnic,lga,Zuru,North West,Kebbi,Zuru,,,182,546,395,165,152,8,0,151,230,13,1.8
+2022/2023,Female,ALL,WAEC,College of Education,lga,Zuru,North West,Kebbi,Zuru,,,146,437,316,132,122,7,0,121,184,10,1.8
+2022/2023,Female,ALL,NECO,University,lga,Zuru,North West,Kebbi,Zuru,,,187,562,406,170,156,9,0,156,236,14,1.8
+2022/2023,Female,ALL,NECO,Polytechnic,lga,Zuru,North West,Kebbi,Zuru,,,85,255,185,77,71,4,0,70,108,6,1.8
+2022/2023,Female,ALL,NECO,College of Education,lga,Zuru,North West,Kebbi,Zuru,,,68,204,148,62,57,3,0,56,86,5,1.8
+2022/2023,Female,ALL,NABTEB,University,lga,Zuru,North West,Kebbi,Zuru,,,58,174,126,53,49,3,0,48,73,4,1.8
+2022/2023,Female,ALL,NABTEB,Polytechnic,lga,Zuru,North West,Kebbi,Zuru,,,26,79,57,24,22,1,0,22,33,2,1.8
+2022/2023,Female,ALL,NABTEB,College of Education,lga,Zuru,North West,Kebbi,Zuru,,,21,63,46,19,18,1,0,17,27,1,1.8
+2022/2023,Female,Disabled,WAEC,University,lga,Zuru,North West,Kebbi,Zuru,,,26,78,56,24,22,1,0,22,32,2,1.8
+2022/2023,Female,Disabled,WAEC,Polytechnic,lga,Zuru,North West,Kebbi,Zuru,,,12,35,26,11,10,1,0,9,15,1,1.8
+2022/2023,Female,Disabled,WAEC,College of Education,lga,Zuru,North West,Kebbi,Zuru,,,9,28,21,9,8,0,0,7,12,1,1.8
+2022/2023,Female,Disabled,NECO,University,lga,Zuru,North West,Kebbi,Zuru,,,12,37,26,11,10,1,0,11,15,1,1.8
+2022/2023,Female,Disabled,NECO,Polytechnic,lga,Zuru,North West,Kebbi,Zuru,,,6,17,12,5,5,0,0,5,7,0,1.8
+2022/2023,Female,Disabled,NECO,College of Education,lga,Zuru,North West,Kebbi,Zuru,,,4,13,10,4,4,0,0,3,6,0,1.8
+2022/2023,Female,Disabled,NABTEB,University,lga,Zuru,North West,Kebbi,Zuru,,,4,11,8,3,3,0,0,3,5,0,1.8
+2022/2023,Female,Disabled,NABTEB,Polytechnic,lga,Zuru,North West,Kebbi,Zuru,,,2,5,4,2,1,0,0,1,2,1,1.8
+2022/2023,Female,Disabled,NABTEB,College of Education,lga,Zuru,North West,Kebbi,Zuru,,,1,4,3,1,1,0,0,1,2,0,1.8
+2022/2023,Female,ALL,WAEC,University,lga,Kalgo,North West,Kebbi,Kalgo,,,702,2107,1525,639,587,32,0,582,886,52,1.8
+2022/2023,Female,ALL,WAEC,Polytechnic,lga,Kalgo,North West,Kebbi,Kalgo,,,319,958,693,290,267,15,0,265,403,23,1.8
+2022/2023,Female,ALL,WAEC,College of Education,lga,Kalgo,North West,Kebbi,Kalgo,,,255,766,555,232,213,12,0,211,323,19,1.8
+2022/2023,Female,ALL,NECO,University,lga,Kalgo,North West,Kebbi,Kalgo,,,329,986,713,299,274,15,0,273,414,25,1.8
+2022/2023,Female,ALL,NECO,Polytechnic,lga,Kalgo,North West,Kebbi,Kalgo,,,149,448,324,136,125,7,0,124,188,11,1.8
+2022/2023,Female,ALL,NECO,College of Education,lga,Kalgo,North West,Kebbi,Kalgo,,,119,358,259,109,100,6,0,99,150,9,1.8
+2022/2023,Female,ALL,NABTEB,University,lga,Kalgo,North West,Kebbi,Kalgo,,,102,306,221,93,85,5,0,85,128,8,1.8
+2022/2023,Female,ALL,NABTEB,Polytechnic,lga,Kalgo,North West,Kebbi,Kalgo,,,46,139,101,42,39,2,0,38,59,3,1.8
+2022/2023,Female,ALL,NABTEB,College of Education,lga,Kalgo,North West,Kebbi,Kalgo,,,37,111,80,34,31,2,0,31,46,3,1.8
+2022/2023,Female,Disabled,WAEC,University,lga,Kalgo,North West,Kebbi,Kalgo,,,46,137,99,42,38,2,0,38,57,4,1.8
+2022/2023,Female,Disabled,WAEC,Polytechnic,lga,Kalgo,North West,Kebbi,Kalgo,,,21,62,45,19,17,1,0,17,26,2,1.8
+2022/2023,Female,Disabled,WAEC,College of Education,lga,Kalgo,North West,Kebbi,Kalgo,,,17,50,36,15,14,1,0,14,21,1,1.8
+2022/2023,Female,Disabled,NECO,University,lga,Kalgo,North West,Kebbi,Kalgo,,,21,64,46,19,18,1,0,18,27,1,1.8
+2022/2023,Female,Disabled,NECO,Polytechnic,lga,Kalgo,North West,Kebbi,Kalgo,,,10,29,21,9,8,0,0,8,12,1,1.8
+2022/2023,Female,Disabled,NECO,College of Education,lga,Kalgo,North West,Kebbi,Kalgo,,,8,23,17,7,6,0,0,6,10,1,1.8
+2022/2023,Female,Disabled,NABTEB,University,lga,Kalgo,North West,Kebbi,Kalgo,,,7,20,14,6,6,0,0,6,8,0,1.8
+2022/2023,Female,Disabled,NABTEB,Polytechnic,lga,Kalgo,North West,Kebbi,Kalgo,,,3,9,7,3,3,0,0,2,4,0,1.8
+2022/2023,Female,Disabled,NABTEB,College of Education,lga,Kalgo,North West,Kebbi,Kalgo,,,2,7,5,2,2,0,0,2,3,0,1.8
+2022/2023,Male,ALL,WAEC,University,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,948,2843,2057,862,791,44,0,786,1195,71,1.8
+2022/2023,Male,ALL,WAEC,Polytechnic,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,431,1292,935,392,360,20,0,357,543,32,1.8
+2022/2023,Male,ALL,WAEC,College of Education,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,345,1034,748,313,288,16,0,286,435,25,1.8
+2022/2023,Male,ALL,NECO,University,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,443,1330,962,403,370,20,0,368,559,33,1.8
+2022/2023,Male,ALL,NECO,Polytechnic,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,201,604,437,183,168,9,0,167,254,15,1.8
+2022/2023,Male,ALL,NECO,College of Education,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,161,483,350,147,135,7,0,133,203,12,1.8
+2022/2023,Male,ALL,NABTEB,University,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,138,413,299,125,115,6,0,114,174,10,1.8
+2022/2023,Male,ALL,NABTEB,Polytechnic,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,63,188,136,57,52,3,0,52,79,5,1.8
+2022/2023,Male,ALL,NABTEB,College of Education,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,50,150,109,45,42,2,0,41,64,3,1.8
+2022/2023,Male,Disabled,WAEC,University,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,62,185,134,56,51,3,0,51,78,5,1.8
+2022/2023,Male,Disabled,WAEC,Polytechnic,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,28,84,61,25,23,1,0,23,36,2,1.8
+2022/2023,Male,Disabled,WAEC,College of Education,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,22,67,49,20,19,1,0,18,29,1,1.8
+2022/2023,Male,Disabled,NECO,University,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,29,86,63,26,24,1,0,23,37,2,1.8
+2022/2023,Male,Disabled,NECO,Polytechnic,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,13,39,28,12,11,1,0,11,16,1,1.8
+2022/2023,Male,Disabled,NECO,College of Education,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,10,31,23,10,9,0,0,8,13,1,1.8
+2022/2023,Male,Disabled,NABTEB,University,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,9,27,19,8,7,0,0,8,11,1,1.8
+2022/2023,Male,Disabled,NABTEB,Polytechnic,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,4,12,9,4,3,0,0,3,5,1,1.8
+2022/2023,Male,Disabled,NABTEB,College of Education,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,3,10,7,3,3,0,0,3,4,0,1.8
+2022/2023,Male,ALL,WAEC,University,lga,Argungu,North West,Kebbi,Argungu,,,809,2426,1755,735,676,37,0,671,1020,59,1.8
+2022/2023,Male,ALL,WAEC,Polytechnic,lga,Argungu,North West,Kebbi,Argungu,,,368,1103,798,334,307,17,0,305,464,27,1.8
+2022/2023,Male,ALL,WAEC,College of Education,lga,Argungu,North West,Kebbi,Argungu,,,294,882,638,267,246,14,0,244,371,21,1.8
+2022/2023,Male,ALL,NECO,University,lga,Argungu,North West,Kebbi,Argungu,,,378,1135,821,344,316,17,0,314,477,28,1.8
+2022/2023,Male,ALL,NECO,Polytechnic,lga,Argungu,North West,Kebbi,Argungu,,,172,516,373,156,144,8,0,143,217,12,1.8
+2022/2023,Male,ALL,NECO,College of Education,lga,Argungu,North West,Kebbi,Argungu,,,138,413,299,125,115,6,0,114,174,10,1.8
+2022/2023,Male,ALL,NABTEB,University,lga,Argungu,North West,Kebbi,Argungu,,,117,352,255,107,98,5,0,97,148,9,1.8
+2022/2023,Male,ALL,NABTEB,Polytechnic,lga,Argungu,North West,Kebbi,Argungu,,,53,160,116,49,45,2,0,44,67,4,1.8
+2022/2023,Male,ALL,NABTEB,College of Education,lga,Argungu,North West,Kebbi,Argungu,,,43,128,93,39,36,2,0,35,54,3,1.8
+2022/2023,Male,Disabled,WAEC,University,lga,Argungu,North West,Kebbi,Argungu,,,53,158,114,48,44,2,0,44,66,4,1.8
+2022/2023,Male,Disabled,WAEC,Polytechnic,lga,Argungu,North West,Kebbi,Argungu,,,24,72,52,22,20,1,0,20,30,2,1.8
+2022/2023,Male,Disabled,WAEC,College of Education,lga,Argungu,North West,Kebbi,Argungu,,,19,57,41,17,16,1,0,16,24,1,1.8
+2022/2023,Male,Disabled,NECO,University,lga,Argungu,North West,Kebbi,Argungu,,,25,74,53,22,21,1,0,21,31,1,1.8
+2022/2023,Male,Disabled,NECO,Polytechnic,lga,Argungu,North West,Kebbi,Argungu,,,11,34,24,10,9,0,0,10,14,1,1.8
+2022/2023,Male,Disabled,NECO,College of Education,lga,Argungu,North West,Kebbi,Argungu,,,9,27,19,8,7,0,0,8,11,1,1.8
+2022/2023,Male,Disabled,NABTEB,University,lga,Argungu,North West,Kebbi,Argungu,,,8,23,17,7,6,0,0,6,10,1,1.8
+2022/2023,Male,Disabled,NABTEB,Polytechnic,lga,Argungu,North West,Kebbi,Argungu,,,3,10,8,3,3,0,0,2,5,0,1.8
+2022/2023,Male,Disabled,NABTEB,College of Education,lga,Argungu,North West,Kebbi,Argungu,,,3,8,6,3,2,0,0,2,3,1,1.8
+2022/2023,Male,ALL,WAEC,University,lga,Yauri,North West,Kebbi,Yauri,,,756,2267,1641,687,632,35,0,626,954,55,1.8
+2022/2023,Male,ALL,WAEC,Polytechnic,lga,Yauri,North West,Kebbi,Yauri,,,343,1030,746,312,287,16,0,284,434,25,1.8
+2022/2023,Male,ALL,WAEC,College of Education,lga,Yauri,North West,Kebbi,Yauri,,,275,824,597,250,230,13,0,227,347,20,1.8
+2022/2023,Male,ALL,NECO,University,lga,Yauri,North West,Kebbi,Yauri,,,353,1060,767,321,295,16,0,293,446,26,1.8
+2022/2023,Male,ALL,NECO,Polytechnic,lga,Yauri,North West,Kebbi,Yauri,,,161,482,349,146,134,7,0,133,203,12,1.8
+2022/2023,Male,ALL,NECO,College of Education,lga,Yauri,North West,Kebbi,Yauri,,,129,386,279,117,107,6,0,107,162,10,1.8
+2022/2023,Male,ALL,NABTEB,University,lga,Yauri,North West,Kebbi,Yauri,,,110,329,238,100,92,5,0,91,138,8,1.8
+2022/2023,Male,ALL,NABTEB,Polytechnic,lga,Yauri,North West,Kebbi,Yauri,,,50,150,108,45,42,2,0,42,63,3,1.8
+2022/2023,Male,ALL,NABTEB,College of Education,lga,Yauri,North West,Kebbi,Yauri,,,40,120,87,36,33,2,0,33,51,3,1.8
+2022/2023,Male,Disabled,WAEC,University,lga,Yauri,North West,Kebbi,Yauri,,,49,147,107,45,41,2,0,40,62,4,1.8
+2022/2023,Male,Disabled,WAEC,Polytechnic,lga,Yauri,North West,Kebbi,Yauri,,,22,67,48,20,19,1,0,19,28,1,1.8
+2022/2023,Male,Disabled,WAEC,College of Education,lga,Yauri,North West,Kebbi,Yauri,,,18,54,39,16,15,1,0,15,23,1,1.8
+2022/2023,Male,Disabled,NECO,University,lga,Yauri,North West,Kebbi,Yauri,,,23,69,50,21,19,1,0,19,29,2,1.8
+2022/2023,Male,Disabled,NECO,Polytechnic,lga,Yauri,North West,Kebbi,Yauri,,,10,31,23,9,9,0,0,8,14,0,1.8
+2022/2023,Male,Disabled,NECO,College of Education,lga,Yauri,North West,Kebbi,Yauri,,,8,25,18,8,7,0,0,7,10,1,1.8
+2022/2023,Male,Disabled,NABTEB,University,lga,Yauri,North West,Kebbi,Yauri,,,7,21,15,6,6,0,0,6,9,0,1.8
+2022/2023,Male,Disabled,NABTEB,Polytechnic,lga,Yauri,North West,Kebbi,Yauri,,,3,10,7,3,3,0,0,3,4,0,1.8
+2022/2023,Male,Disabled,NABTEB,College of Education,lga,Yauri,North West,Kebbi,Yauri,,,3,8,6,2,2,0,0,2,4,0,1.8
+2022/2023,Male,ALL,WAEC,University,lga,Zuru,North West,Kebbi,Zuru,,,557,1670,1209,506,465,26,0,461,703,41,1.8
+2022/2023,Male,ALL,WAEC,Polytechnic,lga,Zuru,North West,Kebbi,Zuru,,,253,759,549,230,211,12,0,210,319,19,1.8
+2022/2023,Male,ALL,WAEC,College of Education,lga,Zuru,North West,Kebbi,Zuru,,,202,607,439,184,169,9,0,168,255,15,1.8
+2022/2023,Male,ALL,NECO,University,lga,Zuru,North West,Kebbi,Zuru,,,260,781,565,237,218,12,0,216,328,19,1.8
+2022/2023,Male,ALL,NECO,Polytechnic,lga,Zuru,North West,Kebbi,Zuru,,,118,355,257,108,99,5,0,98,149,9,1.8
+2022/2023,Male,ALL,NECO,College of Education,lga,Zuru,North West,Kebbi,Zuru,,,95,284,206,86,79,4,0,78,120,7,1.8
+2022/2023,Male,ALL,NABTEB,University,lga,Zuru,North West,Kebbi,Zuru,,,81,242,175,74,68,4,0,67,101,6,1.8
+2022/2023,Male,ALL,NABTEB,Polytechnic,lga,Zuru,North West,Kebbi,Zuru,,,37,110,80,33,31,2,0,30,47,2,1.8
+2022/2023,Male,ALL,NABTEB,College of Education,lga,Zuru,North West,Kebbi,Zuru,,,29,88,64,27,25,1,0,24,37,2,1.8
+2022/2023,Male,Disabled,WAEC,University,lga,Zuru,North West,Kebbi,Zuru,,,36,109,79,33,30,2,0,30,46,3,1.8
+2022/2023,Male,Disabled,WAEC,Polytechnic,lga,Zuru,North West,Kebbi,Zuru,,,16,49,36,15,14,1,0,13,21,1,1.8
+2022/2023,Male,Disabled,WAEC,College of Education,lga,Zuru,North West,Kebbi,Zuru,,,13,39,29,12,11,1,0,10,17,1,1.8
+2022/2023,Male,Disabled,NECO,University,lga,Zuru,North West,Kebbi,Zuru,,,17,51,37,15,14,1,0,14,22,1,1.8
+2022/2023,Male,Disabled,NECO,Polytechnic,lga,Zuru,North West,Kebbi,Zuru,,,8,23,17,7,6,0,0,6,10,1,1.8
+2022/2023,Male,Disabled,NECO,College of Education,lga,Zuru,North West,Kebbi,Zuru,,,6,18,13,6,5,0,0,5,7,1,1.8
+2022/2023,Male,Disabled,NABTEB,University,lga,Zuru,North West,Kebbi,Zuru,,,5,16,11,5,4,0,0,5,6,1,1.8
+2022/2023,Male,Disabled,NABTEB,Polytechnic,lga,Zuru,North West,Kebbi,Zuru,,,2,7,5,2,2,0,0,2,3,0,1.8
+2022/2023,Male,Disabled,NABTEB,College of Education,lga,Zuru,North West,Kebbi,Zuru,,,2,6,4,2,2,0,0,2,2,0,1.8
+2022/2023,Male,ALL,WAEC,University,lga,Kalgo,North West,Kebbi,Kalgo,,,977,2931,2121,888,816,45,0,810,1233,72,1.8
+2022/2023,Male,ALL,WAEC,Polytechnic,lga,Kalgo,North West,Kebbi,Kalgo,,,444,1332,964,404,371,20,0,368,560,33,1.8
+2022/2023,Male,ALL,WAEC,College of Education,lga,Kalgo,North West,Kebbi,Kalgo,,,355,1066,771,323,297,16,0,295,448,26,1.8
+2022/2023,Male,ALL,NECO,University,lga,Kalgo,North West,Kebbi,Kalgo,,,457,1371,992,415,382,21,0,379,577,33,1.8
+2022/2023,Male,ALL,NECO,Polytechnic,lga,Kalgo,North West,Kebbi,Kalgo,,,208,623,451,189,174,10,0,172,262,15,1.8
+2022/2023,Male,ALL,NECO,College of Education,lga,Kalgo,North West,Kebbi,Kalgo,,,166,499,361,151,139,8,0,138,210,12,1.8
+2022/2023,Male,ALL,NABTEB,University,lga,Kalgo,North West,Kebbi,Kalgo,,,142,425,308,129,119,7,0,117,179,10,1.8
+2022/2023,Male,ALL,NABTEB,Polytechnic,lga,Kalgo,North West,Kebbi,Kalgo,,,64,193,140,59,54,3,0,53,81,5,1.8
+2022/2023,Male,ALL,NABTEB,College of Education,lga,Kalgo,North West,Kebbi,Kalgo,,,52,155,112,47,43,2,0,43,65,4,1.8
+2022/2023,Male,Disabled,WAEC,University,lga,Kalgo,North West,Kebbi,Kalgo,,,64,191,138,58,53,3,0,53,80,5,1.8
+2022/2023,Male,Disabled,WAEC,Polytechnic,lga,Kalgo,North West,Kebbi,Kalgo,,,29,87,63,26,24,1,0,24,37,2,1.8
+2022/2023,Male,Disabled,WAEC,College of Education,lga,Kalgo,North West,Kebbi,Kalgo,,,23,69,50,21,19,1,0,19,29,2,1.8
+2022/2023,Male,Disabled,NECO,University,lga,Kalgo,North West,Kebbi,Kalgo,,,30,89,64,27,25,1,0,25,37,2,1.8
+2022/2023,Male,Disabled,NECO,Polytechnic,lga,Kalgo,North West,Kebbi,Kalgo,,,14,41,29,12,11,1,0,12,17,1,1.8
+2022/2023,Male,Disabled,NECO,College of Education,lga,Kalgo,North West,Kebbi,Kalgo,,,11,32,23,10,9,0,0,9,13,1,1.8
+2022/2023,Male,Disabled,NABTEB,University,lga,Kalgo,North West,Kebbi,Kalgo,,,9,28,20,8,8,0,0,8,12,0,1.8
+2022/2023,Male,Disabled,NABTEB,Polytechnic,lga,Kalgo,North West,Kebbi,Kalgo,,,4,13,9,4,4,0,0,4,5,0,1.8
+2022/2023,Male,Disabled,NABTEB,College of Education,lga,Kalgo,North West,Kebbi,Kalgo,,,3,10,7,3,3,0,0,3,4,0,1.8
+2023/2024,Female,ALL,WAEC,University,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,719,2121,1544,661,609,33,0,577,883,52,1.8
+2023/2024,Female,ALL,WAEC,Polytechnic,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,327,964,702,301,277,15,0,262,401,24,1.8
+2023/2024,Female,ALL,WAEC,College of Education,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,261,771,562,240,221,12,0,209,322,19,1.8
+2023/2024,Female,ALL,NECO,University,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,336,992,722,309,285,16,0,270,413,24,1.8
+2023/2024,Female,ALL,NECO,Polytechnic,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,153,451,328,141,129,7,0,123,187,12,1.8
+2023/2024,Female,ALL,NECO,College of Education,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,122,361,263,112,104,6,0,98,151,8,1.8
+2023/2024,Female,ALL,NABTEB,University,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,104,308,224,96,88,5,0,84,128,8,1.8
+2023/2024,Female,ALL,NABTEB,Polytechnic,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,47,140,102,44,40,2,0,38,58,4,1.8
+2023/2024,Female,ALL,NABTEB,College of Education,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,38,112,82,35,32,2,0,30,47,3,1.8
+2023/2024,Female,Disabled,WAEC,University,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,47,138,100,43,40,2,0,38,57,3,1.8
+2023/2024,Female,Disabled,WAEC,Polytechnic,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,21,63,46,20,18,1,0,17,26,2,1.8
+2023/2024,Female,Disabled,WAEC,College of Education,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,17,50,37,16,14,1,0,13,21,2,1.8
+2023/2024,Female,Disabled,NECO,University,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,22,64,47,20,19,1,0,17,27,1,1.8
+2023/2024,Female,Disabled,NECO,Polytechnic,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,10,29,21,9,8,0,0,8,12,1,1.8
+2023/2024,Female,Disabled,NECO,College of Education,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,8,23,17,7,7,0,0,6,10,0,1.8
+2023/2024,Female,Disabled,NABTEB,University,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,7,20,15,6,6,0,0,5,9,0,1.8
+2023/2024,Female,Disabled,NABTEB,Polytechnic,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,3,9,7,3,3,0,0,2,4,0,1.8
+2023/2024,Female,Disabled,NABTEB,College of Education,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,2,7,5,2,2,0,0,2,3,0,1.8
+2023/2024,Female,ALL,WAEC,University,lga,Argungu,North West,Kebbi,Argungu,,,613,1810,1318,564,520,29,0,492,754,44,1.8
+2023/2024,Female,ALL,WAEC,Polytechnic,lga,Argungu,North West,Kebbi,Argungu,,,279,823,599,257,236,13,0,224,342,21,1.8
+2023/2024,Female,ALL,WAEC,College of Education,lga,Argungu,North West,Kebbi,Argungu,,,223,658,479,205,189,10,0,179,274,16,1.8
+2023/2024,Female,ALL,NECO,University,lga,Argungu,North West,Kebbi,Argungu,,,287,847,616,264,243,13,0,231,352,21,1.8
+2023/2024,Female,ALL,NECO,Polytechnic,lga,Argungu,North West,Kebbi,Argungu,,,130,385,280,120,110,6,0,105,160,10,1.8
+2023/2024,Female,ALL,NECO,College of Education,lga,Argungu,North West,Kebbi,Argungu,,,104,308,224,96,88,5,0,84,128,8,1.8
+2023/2024,Female,ALL,NABTEB,University,lga,Argungu,North West,Kebbi,Argungu,,,89,263,191,82,75,4,0,72,109,7,1.8
+2023/2024,Female,ALL,NABTEB,Polytechnic,lga,Argungu,North West,Kebbi,Argungu,,,40,119,87,37,34,2,0,32,50,3,1.8
+2023/2024,Female,ALL,NABTEB,College of Education,lga,Argungu,North West,Kebbi,Argungu,,,32,96,70,30,27,1,0,26,40,3,1.8
+2023/2024,Female,Disabled,WAEC,University,lga,Argungu,North West,Kebbi,Argungu,,,40,118,86,37,34,2,0,32,49,3,1.8
+2023/2024,Female,Disabled,WAEC,Polytechnic,lga,Argungu,North West,Kebbi,Argungu,,,18,53,39,17,15,1,0,14,22,2,1.8
+2023/2024,Female,Disabled,WAEC,College of Education,lga,Argungu,North West,Kebbi,Argungu,,,14,43,31,13,12,1,0,12,18,1,1.8
+2023/2024,Female,Disabled,NECO,University,lga,Argungu,North West,Kebbi,Argungu,,,19,55,40,17,16,1,0,15,23,1,1.8
+2023/2024,Female,Disabled,NECO,Polytechnic,lga,Argungu,North West,Kebbi,Argungu,,,8,25,18,8,7,0,0,7,10,1,1.8
+2023/2024,Female,Disabled,NECO,College of Education,lga,Argungu,North West,Kebbi,Argungu,,,7,20,15,6,6,0,0,5,9,0,1.8
+2023/2024,Female,Disabled,NABTEB,University,lga,Argungu,North West,Kebbi,Argungu,,,6,17,12,5,5,0,0,5,7,0,1.8
+2023/2024,Female,Disabled,NABTEB,Polytechnic,lga,Argungu,North West,Kebbi,Argungu,,,3,8,6,2,2,0,0,2,4,0,1.8
+2023/2024,Female,Disabled,NABTEB,College of Education,lga,Argungu,North West,Kebbi,Argungu,,,2,6,5,2,2,0,0,1,3,0,1.8
+2023/2024,Female,ALL,WAEC,University,lga,Yauri,North West,Kebbi,Yauri,,,573,1692,1232,528,486,27,0,460,704,42,1.8
+2023/2024,Female,ALL,WAEC,Polytechnic,lga,Yauri,North West,Kebbi,Yauri,,,261,769,560,240,221,12,0,209,320,19,1.8
+2023/2024,Female,ALL,WAEC,College of Education,lga,Yauri,North West,Kebbi,Yauri,,,208,615,448,192,177,10,0,167,256,15,1.8
+2023/2024,Female,ALL,NECO,University,lga,Yauri,North West,Kebbi,Yauri,,,268,791,576,247,227,12,0,215,329,20,1.8
+2023/2024,Female,ALL,NECO,Polytechnic,lga,Yauri,North West,Kebbi,Yauri,,,122,360,262,112,103,6,0,98,150,9,1.8
+2023/2024,Female,ALL,NECO,College of Education,lga,Yauri,North West,Kebbi,Yauri,,,97,288,209,90,83,5,0,79,119,7,1.8
+2023/2024,Female,ALL,NABTEB,University,lga,Yauri,North West,Kebbi,Yauri,,,83,246,179,77,71,4,0,67,102,6,1.8
+2023/2024,Female,ALL,NABTEB,Polytechnic,lga,Yauri,North West,Kebbi,Yauri,,,38,112,81,35,32,2,0,31,46,3,1.8
+2023/2024,Female,ALL,NABTEB,College of Education,lga,Yauri,North West,Kebbi,Yauri,,,30,89,65,28,26,1,0,24,37,2,1.8
+2023/2024,Female,Disabled,WAEC,University,lga,Yauri,North West,Kebbi,Yauri,,,37,110,80,34,32,2,0,30,46,2,1.8
+2023/2024,Female,Disabled,WAEC,Polytechnic,lga,Yauri,North West,Kebbi,Yauri,,,17,50,36,16,14,1,0,14,20,2,1.8
+2023/2024,Female,Disabled,WAEC,College of Education,lga,Yauri,North West,Kebbi,Yauri,,,14,40,29,12,11,1,0,11,17,1,1.8
+2023/2024,Female,Disabled,NECO,University,lga,Yauri,North West,Kebbi,Yauri,,,17,51,37,16,15,1,0,14,21,1,1.8
+2023/2024,Female,Disabled,NECO,Polytechnic,lga,Yauri,North West,Kebbi,Yauri,,,8,23,17,7,7,0,0,6,10,0,1.8
+2023/2024,Female,Disabled,NECO,College of Education,lga,Yauri,North West,Kebbi,Yauri,,,6,19,14,6,5,0,0,5,8,1,1.8
+2023/2024,Female,Disabled,NABTEB,University,lga,Yauri,North West,Kebbi,Yauri,,,5,16,12,5,5,0,0,4,7,0,1.8
+2023/2024,Female,Disabled,NABTEB,Polytechnic,lga,Yauri,North West,Kebbi,Yauri,,,2,7,5,2,2,0,0,2,3,0,1.8
+2023/2024,Female,Disabled,NABTEB,College of Education,lga,Yauri,North West,Kebbi,Yauri,,,2,6,4,2,2,0,0,2,2,0,1.8
+2023/2024,Female,ALL,WAEC,University,lga,Zuru,North West,Kebbi,Zuru,,,422,1246,907,388,358,20,0,339,519,30,1.8
+2023/2024,Female,ALL,WAEC,Polytechnic,lga,Zuru,North West,Kebbi,Zuru,,,192,567,412,177,163,9,0,155,235,14,1.8
+2023/2024,Female,ALL,WAEC,College of Education,lga,Zuru,North West,Kebbi,Zuru,,,154,453,330,141,130,7,0,123,189,11,1.8
+2023/2024,Female,ALL,NECO,University,lga,Zuru,North West,Kebbi,Zuru,,,197,583,424,182,167,9,0,159,242,15,1.8
+2023/2024,Female,ALL,NECO,Polytechnic,lga,Zuru,North West,Kebbi,Zuru,,,90,265,193,83,76,4,0,72,110,7,1.8
+2023/2024,Female,ALL,NECO,College of Education,lga,Zuru,North West,Kebbi,Zuru,,,72,212,154,66,61,3,0,58,88,5,1.8
+2023/2024,Female,ALL,NABTEB,University,lga,Zuru,North West,Kebbi,Zuru,,,61,181,132,56,52,3,0,49,76,4,1.8
+2023/2024,Female,ALL,NABTEB,Polytechnic,lga,Zuru,North West,Kebbi,Zuru,,,28,82,60,26,24,1,0,22,34,2,1.8
+2023/2024,Female,ALL,NABTEB,College of Education,lga,Zuru,North West,Kebbi,Zuru,,,22,66,48,21,19,1,0,18,27,2,1.8
+2023/2024,Female,Disabled,WAEC,University,lga,Zuru,North West,Kebbi,Zuru,,,27,81,59,25,23,1,0,22,34,2,1.8
+2023/2024,Female,Disabled,WAEC,Polytechnic,lga,Zuru,North West,Kebbi,Zuru,,,12,37,27,11,11,1,0,10,16,0,1.8
+2023/2024,Female,Disabled,WAEC,College of Education,lga,Zuru,North West,Kebbi,Zuru,,,10,29,21,9,8,0,0,8,12,1,1.8
+2023/2024,Female,Disabled,NECO,University,lga,Zuru,North West,Kebbi,Zuru,,,13,38,28,12,11,1,0,10,16,1,1.8
+2023/2024,Female,Disabled,NECO,Polytechnic,lga,Zuru,North West,Kebbi,Zuru,,,6,17,13,5,5,0,0,4,8,0,1.8
+2023/2024,Female,Disabled,NECO,College of Education,lga,Zuru,North West,Kebbi,Zuru,,,5,14,10,4,4,0,0,4,6,0,1.8
+2023/2024,Female,Disabled,NABTEB,University,lga,Zuru,North West,Kebbi,Zuru,,,4,12,9,4,3,0,0,3,5,1,1.8
+2023/2024,Female,Disabled,NABTEB,Polytechnic,lga,Zuru,North West,Kebbi,Zuru,,,2,5,4,2,2,0,0,1,2,0,1.8
+2023/2024,Female,Disabled,NABTEB,College of Education,lga,Zuru,North West,Kebbi,Zuru,,,1,4,3,1,1,0,0,1,2,0,1.8
+2023/2024,Female,ALL,WAEC,University,lga,Kalgo,North West,Kebbi,Kalgo,,,741,2188,1592,682,628,35,0,596,910,54,1.8
+2023/2024,Female,ALL,WAEC,Polytechnic,lga,Kalgo,North West,Kebbi,Kalgo,,,337,994,724,310,286,16,0,270,414,24,1.8
+2023/2024,Female,ALL,WAEC,College of Education,lga,Kalgo,North West,Kebbi,Kalgo,,,269,795,579,248,228,13,0,216,331,20,1.8
+2023/2024,Female,ALL,NECO,University,lga,Kalgo,North West,Kebbi,Kalgo,,,347,1023,745,319,294,16,0,278,426,25,1.8
+2023/2024,Female,ALL,NECO,Polytechnic,lga,Kalgo,North West,Kebbi,Kalgo,,,158,465,339,145,134,7,0,126,194,11,1.8
+2023/2024,Female,ALL,NECO,College of Education,lga,Kalgo,North West,Kebbi,Kalgo,,,126,372,271,116,107,6,0,101,155,9,1.8
+2023/2024,Female,ALL,NABTEB,University,lga,Kalgo,North West,Kebbi,Kalgo,,,108,318,231,99,91,5,0,87,132,8,1.8
+2023/2024,Female,ALL,NABTEB,Polytechnic,lga,Kalgo,North West,Kebbi,Kalgo,,,49,144,105,45,41,2,0,39,60,4,1.8
+2023/2024,Female,ALL,NABTEB,College of Education,lga,Kalgo,North West,Kebbi,Kalgo,,,39,115,84,36,33,2,0,31,48,3,1.8
+2023/2024,Female,Disabled,WAEC,University,lga,Kalgo,North West,Kebbi,Kalgo,,,48,142,104,44,41,2,0,38,60,3,1.8
+2023/2024,Female,Disabled,WAEC,Polytechnic,lga,Kalgo,North West,Kebbi,Kalgo,,,22,65,47,20,19,1,0,18,27,1,1.8
+2023/2024,Female,Disabled,WAEC,College of Education,lga,Kalgo,North West,Kebbi,Kalgo,,,18,52,38,16,15,1,0,14,22,1,1.8
+2023/2024,Female,Disabled,NECO,University,lga,Kalgo,North West,Kebbi,Kalgo,,,23,67,48,21,19,1,0,19,27,2,1.8
+2023/2024,Female,Disabled,NECO,Polytechnic,lga,Kalgo,North West,Kebbi,Kalgo,,,10,30,22,9,9,0,0,8,13,0,1.8
+2023/2024,Female,Disabled,NECO,College of Education,lga,Kalgo,North West,Kebbi,Kalgo,,,8,24,18,8,7,0,0,6,10,1,1.8
+2023/2024,Female,Disabled,NABTEB,University,lga,Kalgo,North West,Kebbi,Kalgo,,,7,21,15,6,6,0,0,6,9,0,1.8
+2023/2024,Female,Disabled,NABTEB,Polytechnic,lga,Kalgo,North West,Kebbi,Kalgo,,,3,9,7,3,3,0,0,2,4,0,1.8
+2023/2024,Female,Disabled,NABTEB,College of Education,lga,Kalgo,North West,Kebbi,Kalgo,,,3,8,5,2,2,0,0,3,3,0,1.8
+2023/2024,Male,ALL,WAEC,University,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,1000,2951,2148,920,847,47,0,803,1228,73,1.8
+2023/2024,Male,ALL,WAEC,Polytechnic,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,454,1341,976,418,385,21,0,365,558,33,1.8
+2023/2024,Male,ALL,WAEC,College of Education,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,364,1073,781,334,308,17,0,292,447,26,1.8
+2023/2024,Male,ALL,NECO,University,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,468,1380,1005,430,396,22,0,375,575,34,1.8
+2023/2024,Male,ALL,NECO,Polytechnic,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,213,627,457,196,180,10,0,170,261,16,1.8
+2023/2024,Male,ALL,NECO,College of Education,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,170,502,365,156,144,8,0,137,209,12,1.8
+2023/2024,Male,ALL,NABTEB,University,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,145,428,312,134,123,7,0,116,178,11,1.8
+2023/2024,Male,ALL,NABTEB,Polytechnic,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,66,195,142,61,56,3,0,53,81,5,1.8
+2023/2024,Male,ALL,NABTEB,College of Education,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,53,156,113,49,45,2,0,43,64,4,1.8
+2023/2024,Male,Disabled,WAEC,University,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,65,192,140,60,55,3,0,52,80,5,1.8
+2023/2024,Male,Disabled,WAEC,Polytechnic,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,30,87,63,27,25,1,0,24,36,2,1.8
+2023/2024,Male,Disabled,WAEC,College of Education,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,24,70,51,22,20,1,0,19,29,2,1.8
+2023/2024,Male,Disabled,NECO,University,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,30,90,65,28,26,1,0,25,37,2,1.8
+2023/2024,Male,Disabled,NECO,Polytechnic,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,14,41,30,13,12,1,0,11,17,1,1.8
+2023/2024,Male,Disabled,NECO,College of Education,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,11,33,24,10,9,0,0,9,14,1,1.8
+2023/2024,Male,Disabled,NABTEB,University,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,9,28,20,9,8,0,0,8,11,1,1.8
+2023/2024,Male,Disabled,NABTEB,Polytechnic,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,4,13,9,4,4,0,0,4,5,0,1.8
+2023/2024,Male,Disabled,NABTEB,College of Education,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,3,10,7,3,3,0,0,3,4,0,1.8
+2023/2024,Male,ALL,WAEC,University,lga,Argungu,North West,Kebbi,Argungu,,,853,2518,1833,785,723,40,0,685,1048,62,1.8
+2023/2024,Male,ALL,WAEC,Polytechnic,lga,Argungu,North West,Kebbi,Argungu,,,388,1144,833,357,329,18,0,311,476,28,1.8
+2023/2024,Male,ALL,WAEC,College of Education,lga,Argungu,North West,Kebbi,Argungu,,,310,915,666,285,263,14,0,249,381,22,1.8
+2023/2024,Male,ALL,NECO,University,lga,Argungu,North West,Kebbi,Argungu,,,399,1178,857,367,338,19,0,321,490,29,1.8
+2023/2024,Male,ALL,NECO,Polytechnic,lga,Argungu,North West,Kebbi,Argungu,,,181,535,390,167,154,8,0,145,223,13,1.8
+2023/2024,Male,ALL,NECO,College of Education,lga,Argungu,North West,Kebbi,Argungu,,,145,428,312,133,123,7,0,116,179,10,1.8
+2023/2024,Male,ALL,NABTEB,University,lga,Argungu,North West,Kebbi,Argungu,,,124,365,266,114,105,6,0,99,152,9,1.8
+2023/2024,Male,ALL,NABTEB,Polytechnic,lga,Argungu,North West,Kebbi,Argungu,,,56,166,121,52,48,3,0,45,69,4,1.8
+2023/2024,Male,ALL,NABTEB,College of Education,lga,Argungu,North West,Kebbi,Argungu,,,45,133,97,41,38,2,0,36,56,3,1.8
+2023/2024,Male,Disabled,WAEC,University,lga,Argungu,North West,Kebbi,Argungu,,,55,164,119,51,47,3,0,45,68,4,1.8
+2023/2024,Male,Disabled,WAEC,Polytechnic,lga,Argungu,North West,Kebbi,Argungu,,,25,74,54,23,21,1,0,20,31,2,1.8
+2023/2024,Male,Disabled,WAEC,College of Education,lga,Argungu,North West,Kebbi,Argungu,,,20,60,43,19,17,1,0,17,24,2,1.8
+2023/2024,Male,Disabled,NECO,University,lga,Argungu,North West,Kebbi,Argungu,,,26,77,56,24,22,1,0,21,32,2,1.8
+2023/2024,Male,Disabled,NECO,Polytechnic,lga,Argungu,North West,Kebbi,Argungu,,,12,35,25,11,10,1,0,10,14,1,1.8
+2023/2024,Male,Disabled,NECO,College of Education,lga,Argungu,North West,Kebbi,Argungu,,,9,28,20,9,8,0,0,8,11,1,1.8
+2023/2024,Male,Disabled,NABTEB,University,lga,Argungu,North West,Kebbi,Argungu,,,8,24,17,7,7,0,0,7,10,0,1.8
+2023/2024,Male,Disabled,NABTEB,Polytechnic,lga,Argungu,North West,Kebbi,Argungu,,,4,11,8,3,3,0,0,3,5,0,1.8
+2023/2024,Male,Disabled,NABTEB,College of Education,lga,Argungu,North West,Kebbi,Argungu,,,3,9,6,3,2,0,0,3,3,1,1.8
+2023/2024,Male,ALL,WAEC,University,lga,Yauri,North West,Kebbi,Yauri,,,797,2354,1713,733,676,37,0,641,980,57,1.8
+2023/2024,Male,ALL,WAEC,Polytechnic,lga,Yauri,North West,Kebbi,Yauri,,,362,1070,779,333,307,17,0,291,446,26,1.8
+2023/2024,Male,ALL,WAEC,College of Education,lga,Yauri,North West,Kebbi,Yauri,,,290,856,623,267,246,14,0,233,356,21,1.8
+2023/2024,Male,ALL,NECO,University,lga,Yauri,North West,Kebbi,Yauri,,,373,1101,801,343,316,17,0,300,458,27,1.8
+2023/2024,Male,ALL,NECO,Polytechnic,lga,Yauri,North West,Kebbi,Yauri,,,170,500,364,156,144,8,0,136,208,12,1.8
+2023/2024,Male,ALL,NECO,College of Education,lga,Yauri,North West,Kebbi,Yauri,,,136,400,291,125,115,6,0,109,166,10,1.8
+2023/2024,Male,ALL,NABTEB,University,lga,Yauri,North West,Kebbi,Yauri,,,116,342,249,106,98,5,0,93,143,8,1.8
+2023/2024,Male,ALL,NABTEB,Polytechnic,lga,Yauri,North West,Kebbi,Yauri,,,53,155,113,48,45,2,0,42,65,3,1.8
+2023/2024,Male,ALL,NABTEB,College of Education,lga,Yauri,North West,Kebbi,Yauri,,,42,124,90,39,36,2,0,34,51,3,1.8
+2023/2024,Male,Disabled,WAEC,University,lga,Yauri,North West,Kebbi,Yauri,,,52,153,111,48,44,2,0,42,63,4,1.8
+2023/2024,Male,Disabled,WAEC,Polytechnic,lga,Yauri,North West,Kebbi,Yauri,,,24,70,51,22,20,1,0,19,29,2,1.8
+2023/2024,Male,Disabled,WAEC,College of Education,lga,Yauri,North West,Kebbi,Yauri,,,19,56,40,17,16,1,0,16,23,1,1.8
+2023/2024,Male,Disabled,NECO,University,lga,Yauri,North West,Kebbi,Yauri,,,24,72,52,22,21,1,0,20,30,1,1.8
+2023/2024,Male,Disabled,NECO,Polytechnic,lga,Yauri,North West,Kebbi,Yauri,,,11,33,24,10,9,0,0,9,14,1,1.8
+2023/2024,Male,Disabled,NECO,College of Education,lga,Yauri,North West,Kebbi,Yauri,,,9,26,19,8,7,0,0,7,11,1,1.8
+2023/2024,Male,Disabled,NABTEB,University,lga,Yauri,North West,Kebbi,Yauri,,,8,22,16,7,6,0,0,6,9,1,1.8
+2023/2024,Male,Disabled,NABTEB,Polytechnic,lga,Yauri,North West,Kebbi,Yauri,,,3,10,7,3,3,0,0,3,4,0,1.8
+2023/2024,Male,Disabled,NABTEB,College of Education,lga,Yauri,North West,Kebbi,Yauri,,,3,8,6,3,2,0,0,2,3,1,1.8
+2023/2024,Male,ALL,WAEC,University,lga,Zuru,North West,Kebbi,Zuru,,,587,1733,1262,540,498,27,0,471,722,42,1.8
+2023/2024,Male,ALL,WAEC,Polytechnic,lga,Zuru,North West,Kebbi,Zuru,,,267,788,574,246,226,12,0,214,328,20,1.8
+2023/2024,Male,ALL,WAEC,College of Education,lga,Zuru,North West,Kebbi,Zuru,,,214,630,459,197,181,10,0,171,262,16,1.8
+2023/2024,Male,ALL,NECO,University,lga,Zuru,North West,Kebbi,Zuru,,,275,811,590,253,233,13,0,221,337,20,1.8
+2023/2024,Male,ALL,NECO,Polytechnic,lga,Zuru,North West,Kebbi,Zuru,,,125,369,268,115,106,6,0,101,153,9,1.8
+2023/2024,Male,ALL,NECO,College of Education,lga,Zuru,North West,Kebbi,Zuru,,,100,295,215,92,85,5,0,80,123,7,1.8
+2023/2024,Male,ALL,NABTEB,University,lga,Zuru,North West,Kebbi,Zuru,,,85,252,183,78,72,4,0,69,105,6,1.8
+2023/2024,Male,ALL,NABTEB,Polytechnic,lga,Zuru,North West,Kebbi,Zuru,,,39,114,83,36,33,2,0,31,47,3,1.8
+2023/2024,Male,ALL,NABTEB,College of Education,lga,Zuru,North West,Kebbi,Zuru,,,31,91,67,29,26,1,0,24,38,3,1.8
+2023/2024,Male,Disabled,WAEC,University,lga,Zuru,North West,Kebbi,Zuru,,,38,113,82,35,32,2,0,31,47,3,1.8
+2023/2024,Male,Disabled,WAEC,Polytechnic,lga,Zuru,North West,Kebbi,Zuru,,,17,51,37,16,15,1,0,14,21,1,1.8
+2023/2024,Male,Disabled,WAEC,College of Education,lga,Zuru,North West,Kebbi,Zuru,,,14,41,30,13,12,1,0,11,17,1,1.8
+2023/2024,Male,Disabled,NECO,University,lga,Zuru,North West,Kebbi,Zuru,,,18,53,38,16,15,1,0,15,22,1,1.8
+2023/2024,Male,Disabled,NECO,Polytechnic,lga,Zuru,North West,Kebbi,Zuru,,,8,24,17,7,7,0,0,7,10,0,1.8
+2023/2024,Male,Disabled,NECO,College of Education,lga,Zuru,North West,Kebbi,Zuru,,,6,19,14,6,6,0,0,5,8,0,1.8
+2023/2024,Male,Disabled,NABTEB,University,lga,Zuru,North West,Kebbi,Zuru,,,6,16,12,5,5,0,0,4,7,0,1.8
+2023/2024,Male,Disabled,NABTEB,Polytechnic,lga,Zuru,North West,Kebbi,Zuru,,,3,7,5,2,2,0,0,2,3,0,1.8
+2023/2024,Male,Disabled,NABTEB,College of Education,lga,Zuru,North West,Kebbi,Zuru,,,2,6,4,2,2,0,0,2,2,0,1.8
+2023/2024,Male,ALL,WAEC,University,lga,Kalgo,North West,Kebbi,Kalgo,,,1031,3042,2215,948,874,48,0,827,1267,74,1.8
+2023/2024,Male,ALL,WAEC,Polytechnic,lga,Kalgo,North West,Kebbi,Kalgo,,,469,1383,1007,431,397,22,0,376,576,34,1.8
+2023/2024,Male,ALL,WAEC,College of Education,lga,Kalgo,North West,Kebbi,Kalgo,,,375,1106,805,345,318,17,0,301,460,27,1.8
+2023/2024,Male,ALL,NECO,University,lga,Kalgo,North West,Kebbi,Kalgo,,,482,1423,1036,444,409,22,0,387,592,35,1.8
+2023/2024,Male,ALL,NECO,Polytechnic,lga,Kalgo,North West,Kebbi,Kalgo,,,219,647,471,202,186,10,0,176,269,16,1.8
+2023/2024,Male,ALL,NECO,College of Education,lga,Kalgo,North West,Kebbi,Kalgo,,,175,517,377,161,149,8,0,140,216,12,1.8
+2023/2024,Male,ALL,NABTEB,University,lga,Kalgo,North West,Kebbi,Kalgo,,,150,442,322,138,127,7,0,120,184,11,1.8
+2023/2024,Male,ALL,NABTEB,Polytechnic,lga,Kalgo,North West,Kebbi,Kalgo,,,68,201,146,63,58,3,0,55,83,5,1.8
+2023/2024,Male,ALL,NABTEB,College of Education,lga,Kalgo,North West,Kebbi,Kalgo,,,54,161,117,50,46,3,0,44,67,4,1.8
+2023/2024,Male,Disabled,WAEC,University,lga,Kalgo,North West,Kebbi,Kalgo,,,67,198,144,62,57,3,0,54,82,5,1.8
+2023/2024,Male,Disabled,WAEC,Polytechnic,lga,Kalgo,North West,Kebbi,Kalgo,,,30,90,65,28,26,1,0,25,37,2,1.8
+2023/2024,Male,Disabled,WAEC,College of Education,lga,Kalgo,North West,Kebbi,Kalgo,,,24,72,52,22,21,1,0,20,30,1,1.8
+2023/2024,Male,Disabled,NECO,University,lga,Kalgo,North West,Kebbi,Kalgo,,,31,92,67,29,27,1,0,25,38,2,1.8
+2023/2024,Male,Disabled,NECO,Polytechnic,lga,Kalgo,North West,Kebbi,Kalgo,,,14,42,31,13,12,1,0,11,18,1,1.8
+2023/2024,Male,Disabled,NECO,College of Education,lga,Kalgo,North West,Kebbi,Kalgo,,,11,34,24,10,10,1,0,10,14,0,1.8
+2023/2024,Male,Disabled,NABTEB,University,lga,Kalgo,North West,Kebbi,Kalgo,,,10,29,21,9,8,0,0,8,12,1,1.8
+2023/2024,Male,Disabled,NABTEB,Polytechnic,lga,Kalgo,North West,Kebbi,Kalgo,,,4,13,9,4,4,0,0,4,5,0,1.8
+2023/2024,Male,Disabled,NABTEB,College of Education,lga,Kalgo,North West,Kebbi,Kalgo,,,4,10,8,3,3,0,0,2,5,0,1.8
+2024/2025,Female,ALL,WAEC,University,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,748,2224,1613,669,616,259,0,611,905,54,1.8
+2024/2025,Female,ALL,WAEC,Polytechnic,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,340,1011,733,304,280,118,0,278,411,24,1.8
+2024/2025,Female,ALL,WAEC,College of Education,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,272,809,587,243,223,94,0,222,330,20,1.8
+2024/2025,Female,ALL,NECO,University,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,350,1040,755,313,288,121,0,285,423,25,1.8
+2024/2025,Female,ALL,NECO,Polytechnic,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,159,473,343,142,131,55,0,130,192,12,1.8
+2024/2025,Female,ALL,NECO,College of Education,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,127,378,274,114,104,44,0,104,153,10,1.8
+2024/2025,Female,ALL,NABTEB,University,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,109,323,234,98,90,38,0,89,131,8,1.8
+2024/2025,Female,ALL,NABTEB,Polytechnic,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,49,147,106,44,41,17,0,41,60,3,1.8
+2024/2025,Female,ALL,NABTEB,College of Education,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,40,117,85,35,32,14,0,32,48,3,1.8
+2024/2025,Female,Disabled,WAEC,University,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,49,145,105,44,40,17,0,40,59,4,1.8
+2024/2025,Female,Disabled,WAEC,Polytechnic,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,22,66,48,20,19,8,0,18,27,1,1.8
+2024/2025,Female,Disabled,WAEC,College of Education,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,18,53,38,16,15,6,0,15,21,1,1.8
+2024/2025,Female,Disabled,NECO,University,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,23,68,49,20,19,8,0,19,27,2,1.8
+2024/2025,Female,Disabled,NECO,Polytechnic,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,10,31,22,9,9,4,0,9,13,0,1.8
+2024/2025,Female,Disabled,NECO,College of Education,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,8,25,18,8,7,3,0,7,10,1,1.8
+2024/2025,Female,Disabled,NABTEB,University,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,7,21,15,6,6,2,0,6,9,0,1.8
+2024/2025,Female,Disabled,NABTEB,Polytechnic,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,3,10,7,3,3,1,0,3,4,0,1.8
+2024/2025,Female,Disabled,NABTEB,College of Education,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,3,8,6,2,2,1,0,2,4,0,1.8
+2024/2025,Female,ALL,WAEC,University,lga,Argungu,North West,Kebbi,Argungu,,,639,1898,1377,571,525,221,0,521,773,46,1.8
+2024/2025,Female,ALL,WAEC,Polytechnic,lga,Argungu,North West,Kebbi,Argungu,,,290,863,626,260,239,100,0,237,351,20,1.8
+2024/2025,Female,ALL,WAEC,College of Education,lga,Argungu,North West,Kebbi,Argungu,,,232,690,501,208,191,80,0,189,281,17,1.8
+2024/2025,Female,ALL,NECO,University,lga,Argungu,North West,Kebbi,Argungu,,,299,888,644,267,246,103,0,244,361,21,1.8
+2024/2025,Female,ALL,NECO,Polytechnic,lga,Argungu,North West,Kebbi,Argungu,,,136,403,293,121,111,47,0,110,165,10,1.8
+2024/2025,Female,ALL,NECO,College of Education,lga,Argungu,North West,Kebbi,Argungu,,,109,323,234,98,90,38,0,89,131,8,1.8
+2024/2025,Female,ALL,NABTEB,University,lga,Argungu,North West,Kebbi,Argungu,,,93,275,200,83,76,32,0,75,112,7,1.8
+2024/2025,Female,ALL,NABTEB,Polytechnic,lga,Argungu,North West,Kebbi,Argungu,,,42,125,91,38,35,15,0,34,51,3,1.8
+2024/2025,Female,ALL,NABTEB,College of Education,lga,Argungu,North West,Kebbi,Argungu,,,34,100,73,30,27,11,0,27,41,3,1.8
+2024/2025,Female,Disabled,WAEC,University,lga,Argungu,North West,Kebbi,Argungu,,,42,123,89,37,34,14,0,34,50,3,1.8
+2024/2025,Female,Disabled,WAEC,Polytechnic,lga,Argungu,North West,Kebbi,Argungu,,,19,56,41,17,16,7,0,15,23,1,1.8
+2024/2025,Female,Disabled,WAEC,College of Education,lga,Argungu,North West,Kebbi,Argungu,,,15,45,33,14,13,5,0,12,19,1,1.8
+2024/2025,Female,Disabled,NECO,University,lga,Argungu,North West,Kebbi,Argungu,,,19,58,42,18,16,7,0,16,23,2,1.8
+2024/2025,Female,Disabled,NECO,Polytechnic,lga,Argungu,North West,Kebbi,Argungu,,,9,26,19,8,7,3,0,7,11,1,1.8
+2024/2025,Female,Disabled,NECO,College of Education,lga,Argungu,North West,Kebbi,Argungu,,,7,21,15,6,6,2,0,6,9,0,1.8
+2024/2025,Female,Disabled,NABTEB,University,lga,Argungu,North West,Kebbi,Argungu,,,6,18,13,6,5,2,0,5,7,1,1.8
+2024/2025,Female,Disabled,NABTEB,Polytechnic,lga,Argungu,North West,Kebbi,Argungu,,,3,8,6,3,2,1,0,2,3,1,1.8
+2024/2025,Female,Disabled,NABTEB,College of Education,lga,Argungu,North West,Kebbi,Argungu,,,2,7,5,2,2,1,0,2,3,0,1.8
+2024/2025,Female,ALL,WAEC,University,lga,Yauri,North West,Kebbi,Yauri,,,597,1774,1287,534,491,206,0,487,722,43,1.8
+2024/2025,Female,ALL,WAEC,Polytechnic,lga,Yauri,North West,Kebbi,Yauri,,,271,806,585,243,223,94,0,221,328,20,1.8
+2024/2025,Female,ALL,WAEC,College of Education,lga,Yauri,North West,Kebbi,Yauri,,,217,645,468,194,179,75,0,177,262,16,1.8
+2024/2025,Female,ALL,NECO,University,lga,Yauri,North West,Kebbi,Yauri,,,279,830,602,250,229,96,0,228,338,20,1.8
+2024/2025,Female,ALL,NECO,Polytechnic,lga,Yauri,North West,Kebbi,Yauri,,,127,377,274,113,104,44,0,103,154,9,1.8
+2024/2025,Female,ALL,NECO,College of Education,lga,Yauri,North West,Kebbi,Yauri,,,102,302,219,91,84,35,0,83,123,7,1.8
+2024/2025,Female,ALL,NABTEB,University,lga,Yauri,North West,Kebbi,Yauri,,,87,257,187,77,71,30,0,70,105,6,1.8
+2024/2025,Female,ALL,NABTEB,Polytechnic,lga,Yauri,North West,Kebbi,Yauri,,,39,117,85,35,32,14,0,32,48,3,1.8
+2024/2025,Female,ALL,NABTEB,College of Education,lga,Yauri,North West,Kebbi,Yauri,,,32,94,68,28,26,11,0,26,38,2,1.8
+2024/2025,Female,Disabled,WAEC,University,lga,Yauri,North West,Kebbi,Yauri,,,39,115,84,35,32,14,0,31,47,3,1.8
+2024/2025,Female,Disabled,WAEC,Polytechnic,lga,Yauri,North West,Kebbi,Yauri,,,18,52,38,16,15,6,0,14,21,1,1.8
+2024/2025,Female,Disabled,WAEC,College of Education,lga,Yauri,North West,Kebbi,Yauri,,,14,42,30,13,12,5,0,12,17,1,1.8
+2024/2025,Female,Disabled,NECO,University,lga,Yauri,North West,Kebbi,Yauri,,,18,54,39,17,15,6,0,15,21,2,1.8
+2024/2025,Female,Disabled,NECO,Polytechnic,lga,Yauri,North West,Kebbi,Yauri,,,8,25,18,8,7,3,0,7,10,1,1.8
+2024/2025,Female,Disabled,NECO,College of Education,lga,Yauri,North West,Kebbi,Yauri,,,7,20,14,6,6,2,0,6,8,0,1.8
+2024/2025,Female,Disabled,NABTEB,University,lga,Yauri,North West,Kebbi,Yauri,,,6,17,12,5,5,2,0,5,7,0,1.8
+2024/2025,Female,Disabled,NABTEB,Polytechnic,lga,Yauri,North West,Kebbi,Yauri,,,3,8,6,2,2,1,0,2,4,0,1.8
+2024/2025,Female,Disabled,NABTEB,College of Education,lga,Yauri,North West,Kebbi,Yauri,,,2,6,4,2,2,1,0,2,2,0,1.8
+2024/2025,Female,ALL,WAEC,University,lga,Zuru,North West,Kebbi,Zuru,,,440,1307,948,393,362,152,0,359,532,31,1.8
+2024/2025,Female,ALL,WAEC,Polytechnic,lga,Zuru,North West,Kebbi,Zuru,,,200,594,431,179,164,69,0,163,242,15,1.8
+2024/2025,Female,ALL,WAEC,College of Education,lga,Zuru,North West,Kebbi,Zuru,,,160,475,345,142,132,55,0,130,194,11,1.8
+2024/2025,Female,ALL,NECO,University,lga,Zuru,North West,Kebbi,Zuru,,,206,611,443,183,169,71,0,168,249,15,1.8
+2024/2025,Female,ALL,NECO,Polytechnic,lga,Zuru,North West,Kebbi,Zuru,,,94,278,201,84,77,32,0,77,112,7,1.8
+2024/2025,Female,ALL,NECO,College of Education,lga,Zuru,North West,Kebbi,Zuru,,,75,222,161,66,61,26,0,61,91,5,1.8
+2024/2025,Female,ALL,NABTEB,University,lga,Zuru,North West,Kebbi,Zuru,,,64,190,138,57,53,22,0,52,78,4,1.8
+2024/2025,Female,ALL,NABTEB,Polytechnic,lga,Zuru,North West,Kebbi,Zuru,,,29,86,63,26,23,10,0,23,35,3,1.8
+2024/2025,Female,ALL,NABTEB,College of Education,lga,Zuru,North West,Kebbi,Zuru,,,23,69,50,20,20,8,0,19,28,1,1.8
+2024/2025,Female,Disabled,WAEC,University,lga,Zuru,North West,Kebbi,Zuru,,,29,85,62,25,23,10,0,23,35,2,1.8
+2024/2025,Female,Disabled,WAEC,Polytechnic,lga,Zuru,North West,Kebbi,Zuru,,,13,39,28,12,11,5,0,11,16,1,1.8
+2024/2025,Female,Disabled,WAEC,College of Education,lga,Zuru,North West,Kebbi,Zuru,,,10,31,22,10,9,4,0,9,12,1,1.8
+2024/2025,Female,Disabled,NECO,University,lga,Zuru,North West,Kebbi,Zuru,,,13,40,29,12,11,5,0,11,17,1,1.8
+2024/2025,Female,Disabled,NECO,Polytechnic,lga,Zuru,North West,Kebbi,Zuru,,,6,18,13,6,5,2,0,5,7,1,1.8
+2024/2025,Female,Disabled,NECO,College of Education,lga,Zuru,North West,Kebbi,Zuru,,,5,14,10,4,4,2,0,4,6,0,1.8
+2024/2025,Female,Disabled,NABTEB,University,lga,Zuru,North West,Kebbi,Zuru,,,4,12,9,4,3,1,0,3,5,1,1.8
+2024/2025,Female,Disabled,NABTEB,Polytechnic,lga,Zuru,North West,Kebbi,Zuru,,,2,6,4,2,2,1,0,2,2,0,1.8
+2024/2025,Female,Disabled,NABTEB,College of Education,lga,Zuru,North West,Kebbi,Zuru,,,2,4,3,1,1,0,0,1,2,0,1.8
+2024/2025,Female,ALL,WAEC,University,lga,Kalgo,North West,Kebbi,Kalgo,,,772,2293,1663,690,634,266,0,630,933,56,1.8
+2024/2025,Female,ALL,WAEC,Polytechnic,lga,Kalgo,North West,Kebbi,Kalgo,,,351,1042,756,313,289,121,0,286,424,24,1.8
+2024/2025,Female,ALL,WAEC,College of Education,lga,Kalgo,North West,Kebbi,Kalgo,,,281,834,605,251,230,97,0,229,340,20,1.8
+2024/2025,Female,ALL,NECO,University,lga,Kalgo,North West,Kebbi,Kalgo,,,361,1073,778,323,297,125,0,295,436,26,1.8
+2024/2025,Female,ALL,NECO,Polytechnic,lga,Kalgo,North West,Kebbi,Kalgo,,,164,488,354,146,135,57,0,134,199,12,1.8
+2024/2025,Female,ALL,NECO,College of Education,lga,Kalgo,North West,Kebbi,Kalgo,,,131,390,283,117,108,45,0,107,159,9,1.8
+2024/2025,Female,ALL,NABTEB,University,lga,Kalgo,North West,Kebbi,Kalgo,,,112,333,241,101,92,39,0,92,135,9,1.8
+2024/2025,Female,ALL,NABTEB,Polytechnic,lga,Kalgo,North West,Kebbi,Kalgo,,,51,151,110,46,42,18,0,41,61,4,1.8
+2024/2025,Female,ALL,NABTEB,College of Education,lga,Kalgo,North West,Kebbi,Kalgo,,,41,121,88,36,33,14,0,33,50,3,1.8
+2024/2025,Female,Disabled,WAEC,University,lga,Kalgo,North West,Kebbi,Kalgo,,,50,149,108,45,41,17,0,41,60,4,1.8
+2024/2025,Female,Disabled,WAEC,Polytechnic,lga,Kalgo,North West,Kebbi,Kalgo,,,23,68,49,20,19,8,0,19,27,2,1.8
+2024/2025,Female,Disabled,WAEC,College of Education,lga,Kalgo,North West,Kebbi,Kalgo,,,18,54,39,17,15,6,0,15,21,2,1.8
+2024/2025,Female,Disabled,NECO,University,lga,Kalgo,North West,Kebbi,Kalgo,,,23,70,51,20,20,8,0,19,29,1,1.8
+2024/2025,Female,Disabled,NECO,Polytechnic,lga,Kalgo,North West,Kebbi,Kalgo,,,11,32,23,10,9,4,0,9,13,1,1.8
+2024/2025,Female,Disabled,NECO,College of Education,lga,Kalgo,North West,Kebbi,Kalgo,,,9,25,18,8,7,3,0,7,10,1,1.8
+2024/2025,Female,Disabled,NABTEB,University,lga,Kalgo,North West,Kebbi,Kalgo,,,7,22,16,7,6,2,0,6,9,1,1.8
+2024/2025,Female,Disabled,NABTEB,Polytechnic,lga,Kalgo,North West,Kebbi,Kalgo,,,3,10,7,3,3,1,0,3,4,0,1.8
+2024/2025,Female,Disabled,NABTEB,College of Education,lga,Kalgo,North West,Kebbi,Kalgo,,,3,8,6,2,2,1,0,2,4,0,1.8
+2024/2025,Male,ALL,WAEC,University,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,1041,3094,2244,931,856,359,0,850,1259,75,1.8
+2024/2025,Male,ALL,WAEC,Polytechnic,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,473,1406,1020,423,389,164,0,386,572,34,1.8
+2024/2025,Male,ALL,WAEC,College of Education,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,379,1125,816,339,311,131,0,309,458,27,1.8
+2024/2025,Male,ALL,NECO,University,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,487,1447,1050,435,400,168,0,397,589,35,1.8
+2024/2025,Male,ALL,NECO,Polytechnic,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,221,658,477,198,182,77,0,181,267,16,1.8
+2024/2025,Male,ALL,NECO,College of Education,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,177,526,382,158,145,61,0,144,215,13,1.8
+2024/2025,Male,ALL,NABTEB,University,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,151,449,326,135,124,52,0,123,183,11,1.8
+2024/2025,Male,ALL,NABTEB,Polytechnic,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,69,204,148,61,57,24,0,56,83,5,1.8
+2024/2025,Male,ALL,NABTEB,College of Education,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,55,163,118,49,45,19,0,45,66,4,1.8
+2024/2025,Male,Disabled,WAEC,University,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,68,201,146,60,56,23,0,55,82,5,1.8
+2024/2025,Male,Disabled,WAEC,Polytechnic,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,31,91,66,27,25,11,0,25,37,2,1.8
+2024/2025,Male,Disabled,WAEC,College of Education,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,25,73,53,22,20,9,0,20,29,2,1.8
+2024/2025,Male,Disabled,NECO,University,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,32,94,68,28,26,11,0,26,38,2,1.8
+2024/2025,Male,Disabled,NECO,Polytechnic,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,14,43,31,13,12,5,0,12,18,1,1.8
+2024/2025,Male,Disabled,NECO,College of Education,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,12,34,25,11,10,4,0,9,14,1,1.8
+2024/2025,Male,Disabled,NABTEB,University,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,10,29,21,9,8,3,0,8,12,1,1.8
+2024/2025,Male,Disabled,NABTEB,Polytechnic,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,4,13,10,4,4,2,0,3,6,0,1.8
+2024/2025,Male,Disabled,NABTEB,College of Education,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,4,11,8,3,3,1,0,3,5,0,1.8
+2024/2025,Male,ALL,WAEC,University,lga,Argungu,North West,Kebbi,Argungu,,,888,2640,1915,794,730,307,0,725,1074,64,1.8
+2024/2025,Male,ALL,WAEC,Polytechnic,lga,Argungu,North West,Kebbi,Argungu,,,404,1200,870,361,332,139,0,330,488,29,1.8
+2024/2025,Male,ALL,WAEC,College of Education,lga,Argungu,North West,Kebbi,Argungu,,,323,960,696,289,265,111,0,264,390,23,1.8
+2024/2025,Male,ALL,NECO,University,lga,Argungu,North West,Kebbi,Argungu,,,415,1235,896,372,342,143,0,339,503,30,1.8
+2024/2025,Male,ALL,NECO,Polytechnic,lga,Argungu,North West,Kebbi,Argungu,,,189,561,407,169,155,65,0,154,228,14,1.8
+2024/2025,Male,ALL,NECO,College of Education,lga,Argungu,North West,Kebbi,Argungu,,,151,449,326,135,124,52,0,123,183,11,1.8
+2024/2025,Male,ALL,NABTEB,University,lga,Argungu,North West,Kebbi,Argungu,,,129,383,278,115,106,45,0,105,156,9,1.8
+2024/2025,Male,ALL,NABTEB,Polytechnic,lga,Argungu,North West,Kebbi,Argungu,,,59,174,126,53,48,20,0,48,70,5,1.8
+2024/2025,Male,ALL,NABTEB,College of Education,lga,Argungu,North West,Kebbi,Argungu,,,47,139,101,42,39,16,0,38,57,3,1.8
+2024/2025,Male,Disabled,WAEC,University,lga,Argungu,North West,Kebbi,Argungu,,,58,172,124,52,48,20,0,48,69,4,1.8
+2024/2025,Male,Disabled,WAEC,Polytechnic,lga,Argungu,North West,Kebbi,Argungu,,,26,78,57,23,21,9,0,21,32,2,1.8
+2024/2025,Male,Disabled,WAEC,College of Education,lga,Argungu,North West,Kebbi,Argungu,,,21,62,45,19,18,7,0,17,25,1,1.8
+2024/2025,Male,Disabled,NECO,University,lga,Argungu,North West,Kebbi,Argungu,,,27,80,58,24,22,9,0,22,32,2,1.8
+2024/2025,Male,Disabled,NECO,Polytechnic,lga,Argungu,North West,Kebbi,Argungu,,,12,36,26,11,10,4,0,10,15,1,1.8
+2024/2025,Male,Disabled,NECO,College of Education,lga,Argungu,North West,Kebbi,Argungu,,,10,29,21,9,8,3,0,8,12,1,1.8
+2024/2025,Male,Disabled,NABTEB,University,lga,Argungu,North West,Kebbi,Argungu,,,8,25,18,8,7,3,0,7,10,1,1.8
+2024/2025,Male,Disabled,NABTEB,Polytechnic,lga,Argungu,North West,Kebbi,Argungu,,,4,11,8,3,3,1,0,3,5,0,1.8
+2024/2025,Male,Disabled,NABTEB,College of Education,lga,Argungu,North West,Kebbi,Argungu,,,3,9,7,3,3,1,0,2,4,0,1.8
+2024/2025,Male,ALL,WAEC,University,lga,Yauri,North West,Kebbi,Yauri,,,831,2467,1790,743,683,287,0,677,1004,60,1.8
+2024/2025,Male,ALL,WAEC,Polytechnic,lga,Yauri,North West,Kebbi,Yauri,,,378,1121,813,338,310,130,0,308,456,27,1.8
+2024/2025,Male,ALL,WAEC,College of Education,lga,Yauri,North West,Kebbi,Yauri,,,302,897,651,270,248,104,0,246,365,22,1.8
+2024/2025,Male,ALL,NECO,University,lga,Yauri,North West,Kebbi,Yauri,,,389,1154,837,347,319,134,0,317,469,28,1.8
+2024/2025,Male,ALL,NECO,Polytechnic,lga,Yauri,North West,Kebbi,Yauri,,,177,525,380,158,145,61,0,145,213,13,1.8
+2024/2025,Male,ALL,NECO,College of Education,lga,Yauri,North West,Kebbi,Yauri,,,141,420,304,126,116,49,0,116,171,10,1.8
+2024/2025,Male,ALL,NABTEB,University,lga,Yauri,North West,Kebbi,Yauri,,,121,358,260,107,100,42,0,98,146,8,1.8
+2024/2025,Male,ALL,NABTEB,Polytechnic,lga,Yauri,North West,Kebbi,Yauri,,,55,163,118,49,45,19,0,45,66,4,1.8
+2024/2025,Male,ALL,NABTEB,College of Education,lga,Yauri,North West,Kebbi,Yauri,,,44,130,94,39,36,15,0,36,53,3,1.8
+2024/2025,Male,Disabled,WAEC,University,lga,Yauri,North West,Kebbi,Yauri,,,54,160,116,48,44,18,0,44,65,4,1.8
+2024/2025,Male,Disabled,WAEC,Polytechnic,lga,Yauri,North West,Kebbi,Yauri,,,25,73,53,21,20,9,0,20,30,1,1.8
+2024/2025,Male,Disabled,WAEC,College of Education,lga,Yauri,North West,Kebbi,Yauri,,,20,58,42,18,17,7,0,16,23,1,1.8
+2024/2025,Male,Disabled,NECO,University,lga,Yauri,North West,Kebbi,Yauri,,,25,75,54,22,20,9,0,21,30,2,1.8
+2024/2025,Male,Disabled,NECO,Polytechnic,lga,Yauri,North West,Kebbi,Yauri,,,11,34,25,11,10,4,0,9,14,1,1.8
+2024/2025,Male,Disabled,NECO,College of Education,lga,Yauri,North West,Kebbi,Yauri,,,9,27,20,8,8,3,0,7,12,0,1.8
+2024/2025,Male,Disabled,NABTEB,University,lga,Yauri,North West,Kebbi,Yauri,,,8,23,17,7,7,3,0,6,10,0,1.8
+2024/2025,Male,Disabled,NABTEB,Polytechnic,lga,Yauri,North West,Kebbi,Yauri,,,4,11,8,3,3,1,0,3,5,0,1.8
+2024/2025,Male,Disabled,NABTEB,College of Education,lga,Yauri,North West,Kebbi,Yauri,,,3,8,6,3,2,1,0,2,3,1,1.8
+2024/2025,Male,ALL,WAEC,University,lga,Zuru,North West,Kebbi,Zuru,,,612,1817,1318,546,504,211,0,499,740,43,1.8
+2024/2025,Male,ALL,WAEC,Polytechnic,lga,Zuru,North West,Kebbi,Zuru,,,278,826,599,249,228,96,0,227,336,20,1.8
+2024/2025,Male,ALL,WAEC,College of Education,lga,Zuru,North West,Kebbi,Zuru,,,222,661,479,199,182,77,0,182,268,17,1.8
+2024/2025,Male,ALL,NECO,University,lga,Zuru,North West,Kebbi,Zuru,,,286,850,617,256,235,99,0,233,346,20,1.8
+2024/2025,Male,ALL,NECO,Polytechnic,lga,Zuru,North West,Kebbi,Zuru,,,130,386,280,116,107,45,0,106,157,9,1.8
+2024/2025,Male,ALL,NECO,College of Education,lga,Zuru,North West,Kebbi,Zuru,,,104,309,224,93,86,36,0,85,126,7,1.8
+2024/2025,Male,ALL,NABTEB,University,lga,Zuru,North West,Kebbi,Zuru,,,89,264,191,79,73,31,0,73,107,6,1.8
+2024/2025,Male,ALL,NABTEB,Polytechnic,lga,Zuru,North West,Kebbi,Zuru,,,40,120,87,36,33,14,0,33,49,3,1.8
+2024/2025,Male,ALL,NABTEB,College of Education,lga,Zuru,North West,Kebbi,Zuru,,,32,96,70,29,26,11,0,26,39,3,1.8
+2024/2025,Male,Disabled,WAEC,University,lga,Zuru,North West,Kebbi,Zuru,,,40,118,86,35,33,14,0,32,49,2,1.8
+2024/2025,Male,Disabled,WAEC,Polytechnic,lga,Zuru,North West,Kebbi,Zuru,,,18,54,39,17,15,6,0,15,21,2,1.8
+2024/2025,Male,Disabled,WAEC,College of Education,lga,Zuru,North West,Kebbi,Zuru,,,14,43,31,13,12,5,0,12,18,1,1.8
+2024/2025,Male,Disabled,NECO,University,lga,Zuru,North West,Kebbi,Zuru,,,19,55,40,17,16,7,0,15,22,1,1.8
+2024/2025,Male,Disabled,NECO,Polytechnic,lga,Zuru,North West,Kebbi,Zuru,,,8,25,18,8,7,3,0,7,10,1,1.8
+2024/2025,Male,Disabled,NECO,College of Education,lga,Zuru,North West,Kebbi,Zuru,,,7,20,15,6,6,2,0,5,9,0,1.8
+2024/2025,Male,Disabled,NABTEB,University,lga,Zuru,North West,Kebbi,Zuru,,,6,17,12,5,5,2,0,5,7,0,1.8
+2024/2025,Male,Disabled,NABTEB,Polytechnic,lga,Zuru,North West,Kebbi,Zuru,,,3,8,6,2,2,1,0,2,4,0,1.8
+2024/2025,Male,Disabled,NABTEB,College of Education,lga,Zuru,North West,Kebbi,Zuru,,,2,6,5,2,2,1,0,1,3,0,1.8
+2024/2025,Male,ALL,WAEC,University,lga,Kalgo,North West,Kebbi,Kalgo,,,1073,3190,2314,959,883,371,0,876,1299,76,1.8
+2024/2025,Male,ALL,WAEC,Polytechnic,lga,Kalgo,North West,Kebbi,Kalgo,,,488,1450,1052,436,401,168,0,398,590,35,1.8
+2024/2025,Male,ALL,WAEC,College of Education,lga,Kalgo,North West,Kebbi,Kalgo,,,390,1160,841,349,321,135,0,319,471,28,1.8
+2024/2025,Male,ALL,NECO,University,lga,Kalgo,North West,Kebbi,Kalgo,,,502,1492,1082,449,413,173,0,410,607,36,1.8
+2024/2025,Male,ALL,NECO,Polytechnic,lga,Kalgo,North West,Kebbi,Kalgo,,,228,678,492,204,187,79,0,186,276,17,1.8
+2024/2025,Male,ALL,NECO,College of Education,lga,Kalgo,North West,Kebbi,Kalgo,,,183,543,394,163,150,63,0,149,222,13,1.8
+2024/2025,Male,ALL,NABTEB,University,lga,Kalgo,North West,Kebbi,Kalgo,,,156,463,336,140,128,54,0,127,188,12,1.8
+2024/2025,Male,ALL,NABTEB,Polytechnic,lga,Kalgo,North West,Kebbi,Kalgo,,,71,210,153,63,59,25,0,57,86,5,1.8
+2024/2025,Male,ALL,NABTEB,College of Education,lga,Kalgo,North West,Kebbi,Kalgo,,,57,168,122,51,47,20,0,46,68,4,1.8
+2024/2025,Male,Disabled,WAEC,University,lga,Kalgo,North West,Kebbi,Kalgo,,,70,207,150,62,58,24,0,57,84,5,1.8
+2024/2025,Male,Disabled,WAEC,Polytechnic,lga,Kalgo,North West,Kebbi,Kalgo,,,32,94,68,28,26,11,0,26,38,2,1.8
+2024/2025,Male,Disabled,WAEC,College of Education,lga,Kalgo,North West,Kebbi,Kalgo,,,25,75,55,22,20,9,0,20,31,2,1.8
+2024/2025,Male,Disabled,NECO,University,lga,Kalgo,North West,Kebbi,Kalgo,,,33,97,70,29,27,11,0,27,39,2,1.8
+2024/2025,Male,Disabled,NECO,Polytechnic,lga,Kalgo,North West,Kebbi,Kalgo,,,15,44,32,14,13,5,0,12,18,1,1.8
+2024/2025,Male,Disabled,NECO,College of Education,lga,Kalgo,North West,Kebbi,Kalgo,,,12,35,26,11,10,4,0,9,15,1,1.8
+2024/2025,Male,Disabled,NABTEB,University,lga,Kalgo,North West,Kebbi,Kalgo,,,10,30,22,9,9,4,0,8,13,0,1.8
+2024/2025,Male,Disabled,NABTEB,Polytechnic,lga,Kalgo,North West,Kebbi,Kalgo,,,5,14,10,4,4,2,0,4,6,0,1.8
+2024/2025,Male,Disabled,NABTEB,College of Education,lga,Kalgo,North West,Kebbi,Kalgo,,,4,11,8,3,3,1,0,3,5,0,1.8

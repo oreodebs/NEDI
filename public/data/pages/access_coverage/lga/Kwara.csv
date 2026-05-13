@@ -1,0 +1,561 @@
+session,gender,disability,school_type,school_level,class_grade,key_entry_level,loc_level,loc_label,zone,state,lga,ward,school,student_count,is_o_level_student,school_count,classroom_count,computer_count,avg_students_per_school,learners_per_classroom,students_per_computer,usable_classroom_count,laboratory_count,computer_access_count,water_source_count,handwashing_facility_count,toilet_count,infrastructure_score
+2024/2025,Female,ALL,Private,Adult & Non-Formal,IQS/IQTE,,lga,Edu,North Central,Kwara,Edu,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,ALL,Private,JSS,JSS1,JSS1,lga,Edu,North Central,Kwara,Edu,,,476,0,7,42,19,68.0,11.3333,25.0526,19,15,11,15,0,19,41.6
+2024/2025,Female,ALL,Private,JSS,JSS2,,lga,Edu,North Central,Kwara,Edu,,,449,0,7,38,19,64.1429,11.8158,23.6316,15,11,11,11,0,23,41.2
+2024/2025,Female,ALL,Private,JSS,JSS3,,lga,Edu,North Central,Kwara,Edu,,,435,0,6,38,19,72.5,11.4474,22.8947,15,11,11,15,0,26,44.8
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Edu,North Central,Kwara,Edu,,,1350,0,20,155,26,67.5,8.7097,51.9231,83,53,15,64,4,72,44.36
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 2,,lga,Edu,North Central,Kwara,Edu,,,1297,0,19,140,26,68.2632,9.2643,49.8846,60,49,15,49,4,76,42.12
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 3,,lga,Edu,North Central,Kwara,Edu,,,1259,0,19,140,26,66.2632,8.9929,48.4231,72,42,19,49,0,98,49.05
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 4,,lga,Edu,North Central,Kwara,Edu,,,1221,0,18,144,23,67.8333,8.4792,53.087,87,49,15,57,0,79,49.09
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 5,,lga,Edu,North Central,Kwara,Edu,,,1229,0,18,147,23,68.2778,8.3605,53.4348,68,49,15,45,4,83,44.0
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 6,,lga,Edu,North Central,Kwara,Edu,,,1229,0,18,140,23,68.2778,8.7786,53.4348,57,60,11,45,0,79,41.08
+2024/2025,Female,ALL,Private,SSS,SSS1,SSS1,lga,Edu,North Central,Kwara,Edu,,,316,316,5,53,8,63.2,5.9623,39.5,34,19,4,23,0,26,47.14
+2024/2025,Female,ALL,Private,SSS,SSS2,,lga,Edu,North Central,Kwara,Edu,,,290,290,4,26,8,72.5,11.1538,36.25,15,11,4,11,0,11,44.57
+2024/2025,Female,ALL,Private,SSS,SSS3,,lga,Edu,North Central,Kwara,Edu,,,271,271,4,30,8,67.75,9.0333,33.875,15,11,4,11,0,19,45.0
+2024/2025,Female,ALL,Private,Vocational,Tech/Voc,,lga,Edu,North Central,Kwara,Edu,,,33,0,0,8,4,0.0,4.125,8.25,4,4,0,4,0,4,38.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal,IQS/IQTE,,lga,Edu,North Central,Kwara,Edu,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,ALL,Public,JSS,JSS1,JSS1,lga,Edu,North Central,Kwara,Edu,,,1687,0,19,121,30,88.7895,13.9421,56.2333,60,45,19,49,0,79,48.12
+2024/2025,Female,ALL,Public,JSS,JSS2,,lga,Edu,North Central,Kwara,Edu,,,1590,0,18,121,30,88.3333,13.1405,53.0,68,49,15,57,4,64,47.0
+2024/2025,Female,ALL,Public,JSS,JSS3,,lga,Edu,North Central,Kwara,Edu,,,1543,0,17,140,30,90.7647,11.0214,51.4333,68,53,19,53,0,79,45.57
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Edu,North Central,Kwara,Edu,,,4787,0,53,499,102,90.3208,9.5932,46.9314,310,178,57,200,8,261,47.56
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 2,,lga,Edu,North Central,Kwara,Edu,,,4598,0,51,355,98,90.1569,12.9521,46.9184,212,144,53,128,4,181,46.23
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 3,,lga,Edu,North Central,Kwara,Edu,,,4464,0,50,325,94,89.28,13.7354,47.4894,162,91,42,125,4,178,41.55
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 4,,lga,Edu,North Central,Kwara,Edu,,,4330,0,48,347,91,90.2083,12.4784,47.5824,162,98,60,128,4,227,46.19
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 5,,lga,Edu,North Central,Kwara,Edu,,,4356,0,49,363,94,88.898,12.0,46.3404,193,140,53,174,8,193,46.92
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 6,,lga,Edu,North Central,Kwara,Edu,,,4356,0,49,313,94,88.898,13.9169,46.3404,185,91,42,117,4,185,44.92
+2024/2025,Female,ALL,Public,SSS,SSS1,SSS1,lga,Edu,North Central,Kwara,Edu,,,1118,1118,12,79,19,93.1667,14.1519,58.8421,42,34,8,26,0,49,43.92
+2024/2025,Female,ALL,Public,SSS,SSS2,,lga,Edu,North Central,Kwara,Edu,,,1024,1024,11,98,19,93.0909,10.449,53.8947,53,30,11,45,0,64,48.83
+2024/2025,Female,ALL,Public,SSS,SSS3,,lga,Edu,North Central,Kwara,Edu,,,962,962,11,76,19,87.4545,12.6579,50.6316,38,30,11,26,0,53,48.0
+2024/2025,Female,ALL,Public,Vocational,Tech/Voc,,lga,Edu,North Central,Kwara,Edu,,,119,0,1,15,4,119.0,7.9333,29.75,8,8,0,8,0,8,38.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal,IQS/IQTE,,lga,Edu,North Central,Kwara,Edu,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,ALL,Private,JSS,JSS1,JSS1,lga,Edu,North Central,Kwara,Edu,,,515,0,8,45,23,64.375,11.4444,22.3913,23,15,11,15,0,23,41.33
+2024/2025,Male,ALL,Private,JSS,JSS2,,lga,Edu,North Central,Kwara,Edu,,,485,0,7,42,19,69.2857,11.5476,25.5263,19,11,11,15,0,23,42.33
+2024/2025,Male,ALL,Private,JSS,JSS3,,lga,Edu,North Central,Kwara,Edu,,,470,0,7,42,19,67.1429,11.1905,24.7368,19,11,11,15,0,26,44.15
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Edu,North Central,Kwara,Edu,,,1531,0,23,174,30,66.5652,8.7989,51.0333,94,57,15,76,4,79,43.39
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 2,,lga,Edu,North Central,Kwara,Edu,,,1471,0,22,159,30,66.8636,9.2516,49.0333,68,53,15,53,4,87,40.48
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 3,,lga,Edu,North Central,Kwara,Edu,,,1429,0,21,155,26,68.0476,9.2194,54.9615,79,49,19,57,4,106,49.28
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 4,,lga,Edu,North Central,Kwara,Edu,,,1385,0,21,162,26,65.9524,8.5494,53.2692,98,53,15,64,4,91,47.65
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 5,,lga,Edu,North Central,Kwara,Edu,,,1393,0,21,166,26,66.3333,8.3916,53.5769,76,57,15,53,4,94,42.6
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 6,,lga,Edu,North Central,Kwara,Edu,,,1393,0,21,155,26,66.3333,8.9871,53.5769,64,64,11,49,4,87,39.93
+2024/2025,Male,ALL,Private,SSS,SSS1,SSS1,lga,Edu,North Central,Kwara,Edu,,,374,374,6,60,8,62.3333,6.2333,46.75,38,23,4,26,0,30,47.0
+2024/2025,Male,ALL,Private,SSS,SSS2,,lga,Edu,North Central,Kwara,Edu,,,343,343,5,30,8,68.6,11.4333,42.875,19,11,4,11,0,15,46.0
+2024/2025,Male,ALL,Private,SSS,SSS3,,lga,Edu,North Central,Kwara,Edu,,,322,322,5,34,8,64.4,9.4706,40.25,19,15,4,15,0,23,49.33
+2024/2025,Male,ALL,Private,Vocational,Tech/Voc,,lga,Edu,North Central,Kwara,Edu,,,67,0,1,11,4,67.0,6.0909,16.75,4,4,0,4,0,8,32.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal,IQS/IQTE,,lga,Edu,North Central,Kwara,Edu,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,ALL,Public,JSS,JSS1,JSS1,lga,Edu,North Central,Kwara,Edu,,,1823,0,20,132,34,91.15,13.8106,53.6176,64,53,19,53,4,87,47.06
+2024/2025,Male,ALL,Public,JSS,JSS2,,lga,Edu,North Central,Kwara,Edu,,,1718,0,19,132,34,90.4211,13.0152,50.5294,76,53,19,60,4,72,48.09
+2024/2025,Male,ALL,Public,JSS,JSS3,,lga,Edu,North Central,Kwara,Edu,,,1667,0,19,151,30,87.7368,11.0397,55.5667,72,57,19,57,0,87,45.3
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Edu,North Central,Kwara,Edu,,,5429,0,61,567,117,89.0,9.575,46.4017,351,200,68,227,8,298,47.93
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 2,,lga,Edu,North Central,Kwara,Edu,,,5216,0,58,404,113,89.931,12.9109,46.1593,242,162,64,144,4,204,46.49
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 3,,lga,Edu,North Central,Kwara,Edu,,,5063,0,57,366,110,88.8246,13.8333,46.0273,181,102,49,144,8,204,41.94
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 4,,lga,Edu,North Central,Kwara,Edu,,,4910,0,55,393,106,89.2727,12.4936,46.3208,185,110,68,144,4,253,45.63
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 5,,lga,Edu,North Central,Kwara,Edu,,,4941,0,55,412,106,89.8364,11.9927,46.6132,219,159,57,196,8,219,46.52
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 6,,lga,Edu,North Central,Kwara,Edu,,,4941,0,55,355,106,89.8364,13.9183,46.6132,208,102,49,132,4,212,45.22
+2024/2025,Male,ALL,Public,SSS,SSS1,SSS1,lga,Edu,North Central,Kwara,Edu,,,1325,1325,15,94,23,88.3333,14.0957,57.6087,49,38,11,30,0,57,44.48
+2024/2025,Male,ALL,Public,SSS,SSS2,,lga,Edu,North Central,Kwara,Edu,,,1215,1215,14,117,23,86.7857,10.3846,52.8261,60,38,15,53,4,79,50.02
+2024/2025,Male,ALL,Public,SSS,SSS3,,lga,Edu,North Central,Kwara,Edu,,,1141,1141,13,87,23,87.7692,13.1149,49.6087,42,34,11,30,0,60,45.57
+2024/2025,Male,ALL,Public,Vocational,Tech/Voc,,lga,Edu,North Central,Kwara,Edu,,,235,0,3,26,8,78.3333,9.0385,29.375,11,11,4,11,0,11,40.57
+2024/2025,Female,Disabled,Private,Adult & Non-Formal,IQS/IQTE,,lga,Edu,North Central,Kwara,Edu,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,Disabled,Private,JSS,JSS1,JSS1,lga,Edu,North Central,Kwara,Edu,,,31,0,0,4,4,0.0,7.75,7.75,0,0,4,0,0,0,16.0
+2024/2025,Female,Disabled,Private,JSS,JSS2,,lga,Edu,North Central,Kwara,Edu,,,29,0,0,4,4,0.0,7.25,7.25,0,0,4,0,0,4,36.0
+2024/2025,Female,Disabled,Private,JSS,JSS3,,lga,Edu,North Central,Kwara,Edu,,,28,0,0,4,4,0.0,7.0,7.0,0,0,4,0,0,4,36.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Edu,North Central,Kwara,Edu,,,88,0,1,11,4,88.0,8.0,22.0,8,4,4,4,0,4,50.67
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 2,,lga,Edu,North Central,Kwara,Edu,,,85,0,1,8,4,85.0,10.625,21.25,4,4,4,4,0,4,54.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 3,,lga,Edu,North Central,Kwara,Edu,,,82,0,1,8,4,82.0,10.25,20.5,4,4,4,4,0,4,54.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 4,,lga,Edu,North Central,Kwara,Edu,,,80,0,1,8,4,80.0,10.0,20.0,4,4,4,4,0,4,54.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 5,,lga,Edu,North Central,Kwara,Edu,,,80,0,1,11,4,80.0,7.2727,20.0,4,4,4,4,0,8,48.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 6,,lga,Edu,North Central,Kwara,Edu,,,80,0,1,8,4,80.0,10.0,20.0,4,4,0,4,0,4,38.0
+2024/2025,Female,Disabled,Private,SSS,SSS1,SSS1,lga,Edu,North Central,Kwara,Edu,,,20,20,0,4,4,0.0,5.0,5.0,4,0,4,0,0,0,44.0
+2024/2025,Female,Disabled,Private,SSS,SSS2,,lga,Edu,North Central,Kwara,Edu,,,19,19,0,4,4,0.0,4.75,4.75,4,0,0,0,0,0,28.0
+2024/2025,Female,Disabled,Private,SSS,SSS3,,lga,Edu,North Central,Kwara,Edu,,,17,17,0,4,4,0.0,4.25,4.25,4,0,0,0,0,4,48.0
+2024/2025,Female,Disabled,Private,Vocational,Tech/Voc,,lga,Edu,North Central,Kwara,Edu,,,2,0,0,4,4,0.0,0.5,0.5,0,0,0,0,0,4,20.0
+2024/2025,Female,Disabled,Public,Adult & Non-Formal,IQS/IQTE,,lga,Edu,North Central,Kwara,Edu,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,Disabled,Public,JSS,JSS1,JSS1,lga,Edu,North Central,Kwara,Edu,,,110,0,1,8,4,110.0,13.75,27.5,4,4,4,4,0,4,54.0
+2024/2025,Female,Disabled,Public,JSS,JSS2,,lga,Edu,North Central,Kwara,Edu,,,103,0,1,8,4,103.0,12.875,25.75,4,4,4,4,0,4,54.0
+2024/2025,Female,Disabled,Public,JSS,JSS3,,lga,Edu,North Central,Kwara,Edu,,,100,0,1,8,4,100.0,12.5,25.0,4,4,4,4,0,4,54.0
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Edu,North Central,Kwara,Edu,,,311,0,3,34,8,103.6667,9.1471,38.875,23,11,4,15,0,19,48.89
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 2,,lga,Edu,North Central,Kwara,Edu,,,299,0,3,23,8,99.6667,13.0,37.375,15,8,4,8,0,11,46.0
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 3,,lga,Edu,North Central,Kwara,Edu,,,291,0,3,23,8,97.0,12.6522,36.375,11,8,4,8,0,11,41.33
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 4,,lga,Edu,North Central,Kwara,Edu,,,281,0,3,23,8,93.6667,12.2174,35.125,11,8,4,8,0,15,44.67
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 5,,lga,Edu,North Central,Kwara,Edu,,,283,0,3,23,8,94.3333,12.3043,35.375,11,8,4,11,0,11,44.0
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 6,,lga,Edu,North Central,Kwara,Edu,,,283,0,3,19,8,94.3333,14.8947,35.375,11,4,4,8,0,11,45.6
+2024/2025,Female,Disabled,Public,SSS,SSS1,SSS1,lga,Edu,North Central,Kwara,Edu,,,73,73,1,8,4,73.0,9.125,18.25,4,4,0,4,0,4,38.0
+2024/2025,Female,Disabled,Public,SSS,SSS2,,lga,Edu,North Central,Kwara,Edu,,,67,67,1,8,4,67.0,8.375,16.75,4,4,4,4,0,4,54.0
+2024/2025,Female,Disabled,Public,SSS,SSS3,,lga,Edu,North Central,Kwara,Edu,,,63,63,1,4,4,63.0,15.75,15.75,0,0,4,0,0,4,36.0
+2024/2025,Female,Disabled,Public,Vocational,Tech/Voc,,lga,Edu,North Central,Kwara,Edu,,,8,0,0,4,4,0.0,2.0,2.0,0,0,0,0,0,0,0.0
+2024/2025,Male,Disabled,Private,Adult & Non-Formal,IQS/IQTE,,lga,Edu,North Central,Kwara,Edu,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,Disabled,Private,JSS,JSS1,JSS1,lga,Edu,North Central,Kwara,Edu,,,33,0,0,4,4,0.0,8.25,8.25,0,0,4,0,0,0,16.0
+2024/2025,Male,Disabled,Private,JSS,JSS2,,lga,Edu,North Central,Kwara,Edu,,,31,0,0,4,4,0.0,7.75,7.75,0,0,4,0,0,4,36.0
+2024/2025,Male,Disabled,Private,JSS,JSS3,,lga,Edu,North Central,Kwara,Edu,,,30,0,0,4,4,0.0,7.5,7.5,0,0,4,0,0,4,36.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Edu,North Central,Kwara,Edu,,,99,0,1,11,4,99.0,9.0,24.75,8,4,4,4,0,4,50.67
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 2,,lga,Edu,North Central,Kwara,Edu,,,95,0,1,11,4,95.0,8.6364,23.75,4,4,4,4,0,8,48.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 3,,lga,Edu,North Central,Kwara,Edu,,,93,0,1,11,4,93.0,8.4545,23.25,8,4,4,4,0,8,57.33
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 4,,lga,Edu,North Central,Kwara,Edu,,,90,0,1,11,4,90.0,8.1818,22.5,8,4,4,4,0,8,57.33
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 5,,lga,Edu,North Central,Kwara,Edu,,,91,0,1,11,4,91.0,8.2727,22.75,4,4,4,4,0,8,48.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 6,,lga,Edu,North Central,Kwara,Edu,,,91,0,1,11,4,91.0,8.2727,22.75,4,4,0,4,0,8,32.0
+2024/2025,Male,Disabled,Private,SSS,SSS1,SSS1,lga,Edu,North Central,Kwara,Edu,,,24,24,0,4,4,0.0,6.0,6.0,4,0,4,0,0,0,44.0
+2024/2025,Male,Disabled,Private,SSS,SSS2,,lga,Edu,North Central,Kwara,Edu,,,22,22,0,4,4,0.0,5.5,5.5,4,0,0,0,0,0,28.0
+2024/2025,Male,Disabled,Private,SSS,SSS3,,lga,Edu,North Central,Kwara,Edu,,,21,21,0,4,4,0.0,5.25,5.25,4,0,0,0,0,4,48.0
+2024/2025,Male,Disabled,Private,Vocational,Tech/Voc,,lga,Edu,North Central,Kwara,Edu,,,4,0,0,4,4,0.0,1.0,1.0,0,0,0,0,0,4,20.0
+2024/2025,Male,Disabled,Public,Adult & Non-Formal,IQS/IQTE,,lga,Edu,North Central,Kwara,Edu,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,Disabled,Public,JSS,JSS1,JSS1,lga,Edu,North Central,Kwara,Edu,,,118,0,1,8,4,118.0,14.75,29.5,4,4,4,4,0,4,54.0
+2024/2025,Male,Disabled,Public,JSS,JSS2,,lga,Edu,North Central,Kwara,Edu,,,112,0,1,8,4,112.0,14.0,28.0,4,4,4,4,0,4,54.0
+2024/2025,Male,Disabled,Public,JSS,JSS3,,lga,Edu,North Central,Kwara,Edu,,,108,0,1,11,4,108.0,9.8182,27.0,4,4,4,4,0,8,48.0
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Edu,North Central,Kwara,Edu,,,353,0,4,38,8,88.25,9.2895,44.125,23,15,4,15,0,19,46.0
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 2,,lga,Edu,North Central,Kwara,Edu,,,339,0,4,26,8,84.75,13.0385,42.375,15,11,4,11,0,15,47.43
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 3,,lga,Edu,North Central,Kwara,Edu,,,329,0,4,23,8,82.25,14.3043,41.125,11,8,4,8,0,11,41.33
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 4,,lga,Edu,North Central,Kwara,Edu,,,319,0,4,26,8,79.75,12.2692,39.875,11,8,4,11,0,19,44.57
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 5,,lga,Edu,North Central,Kwara,Edu,,,321,0,4,26,8,80.25,12.3462,40.125,15,11,4,11,0,15,47.43
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 6,,lga,Edu,North Central,Kwara,Edu,,,321,0,4,23,8,80.25,13.9565,40.125,15,8,4,8,0,15,49.33
+2024/2025,Male,Disabled,Public,SSS,SSS1,SSS1,lga,Edu,North Central,Kwara,Edu,,,86,86,1,8,4,86.0,10.75,21.5,4,4,0,4,0,4,38.0
+2024/2025,Male,Disabled,Public,SSS,SSS2,,lga,Edu,North Central,Kwara,Edu,,,79,79,1,8,4,79.0,9.875,19.75,4,4,4,4,0,4,54.0
+2024/2025,Male,Disabled,Public,SSS,SSS3,,lga,Edu,North Central,Kwara,Edu,,,75,75,1,8,4,75.0,9.375,18.75,4,4,4,4,0,4,54.0
+2024/2025,Male,Disabled,Public,Vocational,Tech/Voc,,lga,Edu,North Central,Kwara,Edu,,,15,0,0,4,4,0.0,3.75,3.75,0,0,0,0,0,0,0.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal,IQS/IQTE,,lga,Ekiti,North Central,Kwara,Ekiti,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,ALL,Private,JSS,JSS1,JSS1,lga,Ekiti,North Central,Kwara,Ekiti,,,320,0,5,30,11,64.0,10.6667,29.0909,11,11,8,11,0,23,46.67
+2024/2025,Female,ALL,Private,JSS,JSS2,,lga,Ekiti,North Central,Kwara,Ekiti,,,302,0,4,23,11,75.5,13.1304,27.4545,11,11,8,8,0,15,49.33
+2024/2025,Female,ALL,Private,JSS,JSS3,,lga,Ekiti,North Central,Kwara,Ekiti,,,293,0,4,26,11,73.25,11.2692,26.6364,15,8,8,11,0,15,48.38
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Ekiti,North Central,Kwara,Ekiti,,,907,0,13,91,23,69.7692,9.967,39.4348,57,34,11,34,0,60,49.33
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 2,,lga,Ekiti,North Central,Kwara,Ekiti,,,872,0,13,76,23,67.0769,11.4737,37.913,34,23,15,26,0,42,43.47
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 3,,lga,Ekiti,North Central,Kwara,Ekiti,,,846,0,13,94,23,65.0769,9.0,36.7826,57,34,15,45,0,57,51.47
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 4,,lga,Ekiti,North Central,Kwara,Ekiti,,,821,0,12,113,19,68.4167,7.2655,43.2105,68,42,11,38,4,68,48.4
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 5,,lga,Ekiti,North Central,Kwara,Ekiti,,,826,0,12,83,19,68.8333,9.9518,43.4737,49,26,11,42,0,57,51.6
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 6,,lga,Ekiti,North Central,Kwara,Ekiti,,,826,0,12,128,19,68.8333,6.4531,43.4737,76,38,11,42,0,76,46.54
+2024/2025,Female,ALL,Private,SSS,SSS1,SSS1,lga,Ekiti,North Central,Kwara,Ekiti,,,212,212,3,23,4,70.6667,9.2174,53.0,11,8,4,8,0,15,52.67
+2024/2025,Female,ALL,Private,SSS,SSS2,,lga,Ekiti,North Central,Kwara,Ekiti,,,195,195,3,23,4,65.0,8.4783,48.75,11,8,0,8,0,11,33.33
+2024/2025,Female,ALL,Private,SSS,SSS3,,lga,Ekiti,North Central,Kwara,Ekiti,,,183,183,3,23,4,61.0,7.9565,45.75,11,8,0,8,0,15,36.67
+2024/2025,Female,ALL,Private,Vocational,Tech/Voc,,lga,Ekiti,North Central,Kwara,Ekiti,,,22,0,0,4,4,0.0,5.5,5.5,4,0,0,0,0,4,48.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal,IQS/IQTE,,lga,Ekiti,North Central,Kwara,Ekiti,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,ALL,Public,JSS,JSS1,JSS1,lga,Ekiti,North Central,Kwara,Ekiti,,,1134,0,13,94,26,87.2308,12.0638,43.6154,57,30,15,42,0,45,46.42
+2024/2025,Female,ALL,Public,JSS,JSS2,,lga,Ekiti,North Central,Kwara,Ekiti,,,1069,0,12,117,23,89.0833,9.1368,46.4783,53,34,15,42,0,83,46.67
+2024/2025,Female,ALL,Public,JSS,JSS3,,lga,Ekiti,North Central,Kwara,Ekiti,,,1037,0,12,83,23,86.4167,12.494,45.087,42,26,15,34,0,53,47.76
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Ekiti,North Central,Kwara,Ekiti,,,3216,0,36,321,151,89.3333,10.0187,21.298,140,102,98,132,4,215,46.49
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 2,,lga,Ekiti,North Central,Kwara,Ekiti,,,3090,0,35,310,144,88.2857,9.9677,21.4583,162,106,64,144,4,181,45.16
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 3,,lga,Ekiti,North Central,Kwara,Ekiti,,,2999,0,34,332,140,88.2059,9.0331,21.4214,196,125,64,113,4,208,46.44
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 4,,lga,Ekiti,North Central,Kwara,Ekiti,,,2910,0,33,279,136,88.1818,10.4301,21.3971,162,79,72,125,4,178,48.07
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 5,,lga,Ekiti,North Central,Kwara,Ekiti,,,2928,0,33,306,136,88.7273,9.5686,21.5294,128,87,87,113,4,212,45.23
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 6,,lga,Ekiti,North Central,Kwara,Ekiti,,,2928,0,33,325,136,88.7273,9.0092,21.5294,200,136,72,117,4,230,50.77
+2024/2025,Female,ALL,Public,SSS,SSS1,SSS1,lga,Ekiti,North Central,Kwara,Ekiti,,,751,751,8,72,23,93.875,10.4306,32.6522,30,26,11,23,0,34,38.74
+2024/2025,Female,ALL,Public,SSS,SSS2,,lga,Ekiti,North Central,Kwara,Ekiti,,,689,689,8,68,23,86.125,10.1324,29.9565,34,26,11,30,0,34,43.78
+2024/2025,Female,ALL,Public,SSS,SSS3,,lga,Ekiti,North Central,Kwara,Ekiti,,,647,647,7,68,23,92.4286,9.5147,28.1304,34,26,11,23,0,34,42.0
+2024/2025,Female,ALL,Public,Vocational,Tech/Voc,,lga,Ekiti,North Central,Kwara,Ekiti,,,80,0,1,11,4,80.0,7.2727,20.0,4,4,4,4,0,8,48.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal,IQS/IQTE,,lga,Ekiti,North Central,Kwara,Ekiti,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,ALL,Private,JSS,JSS1,JSS1,lga,Ekiti,North Central,Kwara,Ekiti,,,346,0,5,34,11,69.2,10.1765,31.4545,15,11,8,11,0,23,45.78
+2024/2025,Male,ALL,Private,JSS,JSS2,,lga,Ekiti,North Central,Kwara,Ekiti,,,326,0,5,26,11,65.2,12.5385,29.6364,11,11,8,8,0,19,46.67
+2024/2025,Male,ALL,Private,JSS,JSS3,,lga,Ekiti,North Central,Kwara,Ekiti,,,316,0,5,30,11,63.2,10.5333,28.7273,15,11,8,11,0,19,47.67
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Ekiti,North Central,Kwara,Ekiti,,,1029,0,15,106,26,68.6,9.7075,39.5769,64,38,15,38,0,72,49.71
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 2,,lga,Ekiti,North Central,Kwara,Ekiti,,,989,0,15,87,23,65.9333,11.3678,43.0,38,26,15,34,0,49,44.06
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 3,,lga,Ekiti,North Central,Kwara,Ekiti,,,959,0,14,106,23,68.5,9.0472,41.6957,64,38,15,49,0,64,51.52
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 4,,lga,Ekiti,North Central,Kwara,Ekiti,,,931,0,14,128,23,66.5,7.2734,40.4783,79,49,11,45,4,79,48.12
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 5,,lga,Ekiti,North Central,Kwara,Ekiti,,,936,0,14,91,23,66.8571,10.2857,40.6957,53,30,15,45,0,60,52.33
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 6,,lga,Ekiti,North Central,Kwara,Ekiti,,,936,0,14,144,23,66.8571,6.5,40.6957,87,42,11,45,0,83,45.05
+2024/2025,Male,ALL,Private,SSS,SSS1,SSS1,lga,Ekiti,North Central,Kwara,Ekiti,,,251,251,4,26,4,62.75,9.6538,62.75,15,11,4,11,0,15,55.43
+2024/2025,Male,ALL,Private,SSS,SSS2,,lga,Ekiti,North Central,Kwara,Ekiti,,,231,231,3,26,4,77.0,8.8846,57.75,11,8,0,11,0,11,30.86
+2024/2025,Male,ALL,Private,SSS,SSS3,,lga,Ekiti,North Central,Kwara,Ekiti,,,217,217,3,26,4,72.3333,8.3462,54.25,15,8,0,11,0,15,37.71
+2024/2025,Male,ALL,Private,Vocational,Tech/Voc,,lga,Ekiti,North Central,Kwara,Ekiti,,,44,0,1,8,4,44.0,5.5,11.0,4,4,0,4,0,4,38.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal,IQS/IQTE,,lga,Ekiti,North Central,Kwara,Ekiti,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,ALL,Public,JSS,JSS1,JSS1,lga,Ekiti,North Central,Kwara,Ekiti,,,1225,0,14,102,26,87.5,12.0098,47.1154,60,34,15,45,0,49,46.48
+2024/2025,Male,ALL,Public,JSS,JSS2,,lga,Ekiti,North Central,Kwara,Ekiti,,,1155,0,13,128,26,88.8462,9.0234,44.4231,57,38,15,45,0,91,44.79
+2024/2025,Male,ALL,Public,JSS,JSS3,,lga,Ekiti,North Central,Kwara,Ekiti,,,1120,0,13,87,26,86.1538,12.8736,43.0769,42,30,15,38,0,53,45.84
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Ekiti,North Central,Kwara,Ekiti,,,3648,0,41,363,170,88.9756,10.0496,21.4588,159,117,110,147,8,245,46.64
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 2,,lga,Ekiti,North Central,Kwara,Ekiti,,,3504,0,39,351,162,89.8462,9.9829,21.6296,181,121,72,162,4,204,44.75
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 3,,lga,Ekiti,North Central,Kwara,Ekiti,,,3402,0,38,374,159,89.5263,9.0963,21.3962,219,140,72,128,4,234,46.23
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 4,,lga,Ekiti,North Central,Kwara,Ekiti,,,3299,0,37,317,155,89.1622,10.4069,21.2839,185,91,83,140,4,204,48.35
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 5,,lga,Ekiti,North Central,Kwara,Ekiti,,,3320,0,37,344,155,89.7297,9.6512,21.4194,144,94,98,125,8,238,44.96
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 6,,lga,Ekiti,North Central,Kwara,Ekiti,,,3320,0,37,370,155,89.7297,8.973,21.4194,230,155,79,132,8,264,50.81
+2024/2025,Male,ALL,Public,SSS,SSS1,SSS1,lga,Ekiti,North Central,Kwara,Ekiti,,,891,891,10,83,30,89.1,10.7349,29.7,38,30,11,26,0,38,37.27
+2024/2025,Male,ALL,Public,SSS,SSS2,,lga,Ekiti,North Central,Kwara,Ekiti,,,817,817,9,83,26,90.7778,9.8434,31.4231,42,34,11,38,0,42,43.04
+2024/2025,Male,ALL,Public,SSS,SSS3,,lga,Ekiti,North Central,Kwara,Ekiti,,,767,767,9,79,26,85.2222,9.7089,29.5,38,30,11,26,0,38,39.62
+2024/2025,Male,ALL,Public,Vocational,Tech/Voc,,lga,Ekiti,North Central,Kwara,Ekiti,,,158,0,2,23,4,79.0,6.8696,39.5,11,8,4,8,0,15,52.67
+2024/2025,Female,Disabled,Private,Adult & Non-Formal,IQS/IQTE,,lga,Ekiti,North Central,Kwara,Ekiti,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,Disabled,Private,JSS,JSS1,JSS1,lga,Ekiti,North Central,Kwara,Ekiti,,,21,0,0,4,4,0.0,5.25,5.25,0,0,4,0,0,4,36.0
+2024/2025,Female,Disabled,Private,JSS,JSS2,,lga,Ekiti,North Central,Kwara,Ekiti,,,19,0,0,4,4,0.0,4.75,4.75,0,0,4,0,0,4,36.0
+2024/2025,Female,Disabled,Private,JSS,JSS3,,lga,Ekiti,North Central,Kwara,Ekiti,,,19,0,0,4,4,0.0,4.75,4.75,4,0,4,0,0,4,64.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Ekiti,North Central,Kwara,Ekiti,,,60,0,1,8,4,60.0,7.5,15.0,4,4,4,4,0,4,54.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 2,,lga,Ekiti,North Central,Kwara,Ekiti,,,56,0,1,4,4,56.0,14.0,14.0,0,0,4,0,0,4,36.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 3,,lga,Ekiti,North Central,Kwara,Ekiti,,,55,0,1,8,4,55.0,6.875,13.75,4,4,4,4,0,4,54.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 4,,lga,Ekiti,North Central,Kwara,Ekiti,,,53,0,1,8,4,53.0,6.625,13.25,4,4,4,4,0,4,54.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 5,,lga,Ekiti,North Central,Kwara,Ekiti,,,53,0,1,4,4,53.0,13.25,13.25,4,0,4,0,0,4,64.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 6,,lga,Ekiti,North Central,Kwara,Ekiti,,,53,0,1,8,4,53.0,6.625,13.25,4,4,4,4,0,4,54.0
+2024/2025,Female,Disabled,Private,SSS,SSS1,SSS1,lga,Ekiti,North Central,Kwara,Ekiti,,,14,14,0,4,4,0.0,3.5,3.5,4,0,4,0,0,4,64.0
+2024/2025,Female,Disabled,Private,SSS,SSS2,,lga,Ekiti,North Central,Kwara,Ekiti,,,13,13,0,4,4,0.0,3.25,3.25,0,0,0,0,0,0,0.0
+2024/2025,Female,Disabled,Private,SSS,SSS3,,lga,Ekiti,North Central,Kwara,Ekiti,,,12,12,0,4,4,0.0,3.0,3.0,4,0,0,0,0,4,48.0
+2024/2025,Female,Disabled,Private,Vocational,Tech/Voc,,lga,Ekiti,North Central,Kwara,Ekiti,,,1,0,0,4,4,0.0,0.25,0.25,4,0,0,0,0,4,48.0
+2024/2025,Female,Disabled,Public,Adult & Non-Formal,IQS/IQTE,,lga,Ekiti,North Central,Kwara,Ekiti,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,Disabled,Public,JSS,JSS1,JSS1,lga,Ekiti,North Central,Kwara,Ekiti,,,74,0,1,8,4,74.0,9.25,18.5,4,4,4,4,0,4,54.0
+2024/2025,Female,Disabled,Public,JSS,JSS2,,lga,Ekiti,North Central,Kwara,Ekiti,,,70,0,1,8,4,70.0,8.75,17.5,4,4,4,4,0,4,54.0
+2024/2025,Female,Disabled,Public,JSS,JSS3,,lga,Ekiti,North Central,Kwara,Ekiti,,,68,0,1,8,4,68.0,8.5,17.0,4,4,4,4,0,4,54.0
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Ekiti,North Central,Kwara,Ekiti,,,209,0,2,19,11,104.5,11.0,19.0,8,8,8,8,0,11,45.07
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 2,,lga,Ekiti,North Central,Kwara,Ekiti,,,201,0,2,19,8,100.5,10.5789,25.125,11,8,4,8,0,11,48.0
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 3,,lga,Ekiti,North Central,Kwara,Ekiti,,,195,0,2,23,8,97.5,8.4783,24.375,15,8,4,8,0,15,49.33
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 4,,lga,Ekiti,North Central,Kwara,Ekiti,,,189,0,2,19,8,94.5,9.9474,23.625,11,4,4,8,0,11,45.6
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 5,,lga,Ekiti,North Central,Kwara,Ekiti,,,191,0,2,19,8,95.5,10.0526,23.875,8,4,4,8,0,11,40.0
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 6,,lga,Ekiti,North Central,Kwara,Ekiti,,,191,0,2,23,8,95.5,8.3043,23.875,15,11,4,8,0,15,51.33
+2024/2025,Female,Disabled,Public,SSS,SSS1,SSS1,lga,Ekiti,North Central,Kwara,Ekiti,,,48,48,1,4,4,48.0,12.0,12.0,0,0,0,0,0,0,0.0
+2024/2025,Female,Disabled,Public,SSS,SSS2,,lga,Ekiti,North Central,Kwara,Ekiti,,,44,44,0,4,4,0.0,11.0,11.0,0,0,0,0,0,0,0.0
+2024/2025,Female,Disabled,Public,SSS,SSS3,,lga,Ekiti,North Central,Kwara,Ekiti,,,42,42,0,4,4,0.0,10.5,10.5,0,0,0,0,0,0,0.0
+2024/2025,Female,Disabled,Public,Vocational,Tech/Voc,,lga,Ekiti,North Central,Kwara,Ekiti,,,5,0,0,4,4,0.0,1.25,1.25,0,0,4,0,0,4,36.0
+2024/2025,Male,Disabled,Private,Adult & Non-Formal,IQS/IQTE,,lga,Ekiti,North Central,Kwara,Ekiti,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,Disabled,Private,JSS,JSS1,JSS1,lga,Ekiti,North Central,Kwara,Ekiti,,,22,0,0,4,4,0.0,5.5,5.5,0,0,4,0,0,4,36.0
+2024/2025,Male,Disabled,Private,JSS,JSS2,,lga,Ekiti,North Central,Kwara,Ekiti,,,21,0,0,4,4,0.0,5.25,5.25,0,0,4,0,0,4,36.0
+2024/2025,Male,Disabled,Private,JSS,JSS3,,lga,Ekiti,North Central,Kwara,Ekiti,,,20,0,0,4,4,0.0,5.0,5.0,4,0,4,0,0,4,64.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Ekiti,North Central,Kwara,Ekiti,,,67,0,1,8,4,67.0,8.375,16.75,4,4,4,4,0,4,54.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 2,,lga,Ekiti,North Central,Kwara,Ekiti,,,65,0,1,4,4,65.0,16.25,16.25,0,0,4,0,0,4,36.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 3,,lga,Ekiti,North Central,Kwara,Ekiti,,,63,0,1,8,4,63.0,7.875,15.75,4,4,4,4,0,4,54.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 4,,lga,Ekiti,North Central,Kwara,Ekiti,,,61,0,1,8,4,61.0,7.625,15.25,4,4,4,4,0,4,54.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 5,,lga,Ekiti,North Central,Kwara,Ekiti,,,61,0,1,8,4,61.0,7.625,15.25,4,4,4,4,0,4,54.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 6,,lga,Ekiti,North Central,Kwara,Ekiti,,,61,0,1,8,4,61.0,7.625,15.25,4,4,4,4,0,4,54.0
+2024/2025,Male,Disabled,Private,SSS,SSS1,SSS1,lga,Ekiti,North Central,Kwara,Ekiti,,,16,16,0,4,4,0.0,4.0,4.0,4,0,4,0,0,4,64.0
+2024/2025,Male,Disabled,Private,SSS,SSS2,,lga,Ekiti,North Central,Kwara,Ekiti,,,15,15,0,4,4,0.0,3.75,3.75,0,0,0,0,0,0,0.0
+2024/2025,Male,Disabled,Private,SSS,SSS3,,lga,Ekiti,North Central,Kwara,Ekiti,,,14,14,0,4,4,0.0,3.5,3.5,4,0,0,0,0,4,48.0
+2024/2025,Male,Disabled,Private,Vocational,Tech/Voc,,lga,Ekiti,North Central,Kwara,Ekiti,,,3,0,0,4,4,0.0,0.75,0.75,4,0,0,0,0,4,48.0
+2024/2025,Male,Disabled,Public,Adult & Non-Formal,IQS/IQTE,,lga,Ekiti,North Central,Kwara,Ekiti,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,Disabled,Public,JSS,JSS1,JSS1,lga,Ekiti,North Central,Kwara,Ekiti,,,80,0,1,8,4,80.0,10.0,20.0,4,4,4,4,0,4,54.0
+2024/2025,Male,Disabled,Public,JSS,JSS2,,lga,Ekiti,North Central,Kwara,Ekiti,,,75,0,1,8,4,75.0,9.375,18.75,4,4,4,4,0,4,54.0
+2024/2025,Male,Disabled,Public,JSS,JSS3,,lga,Ekiti,North Central,Kwara,Ekiti,,,73,0,1,8,4,73.0,9.125,18.25,4,4,4,4,0,4,54.0
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Ekiti,North Central,Kwara,Ekiti,,,237,0,3,23,11,79.0,10.3043,21.5455,11,8,8,8,0,15,47.33
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 2,,lga,Ekiti,North Central,Kwara,Ekiti,,,228,0,3,23,11,76.0,9.913,20.7273,11,8,4,11,0,11,41.33
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 3,,lga,Ekiti,North Central,Kwara,Ekiti,,,221,0,2,23,11,110.5,9.6087,20.0909,15,8,4,8,0,15,46.67
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 4,,lga,Ekiti,North Central,Kwara,Ekiti,,,214,0,2,19,11,107.0,11.2632,19.4545,11,4,8,8,0,11,48.27
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 5,,lga,Ekiti,North Central,Kwara,Ekiti,,,216,0,2,23,11,108.0,9.3913,19.6364,11,8,8,8,0,15,47.33
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 6,,lga,Ekiti,North Central,Kwara,Ekiti,,,216,0,2,23,11,108.0,9.3913,19.6364,15,11,8,8,0,15,54.0
+2024/2025,Male,Disabled,Public,SSS,SSS1,SSS1,lga,Ekiti,North Central,Kwara,Ekiti,,,58,58,1,8,4,58.0,7.25,14.5,4,4,0,4,0,4,38.0
+2024/2025,Male,Disabled,Public,SSS,SSS2,,lga,Ekiti,North Central,Kwara,Ekiti,,,53,53,1,8,4,53.0,6.625,13.25,4,4,0,4,0,4,38.0
+2024/2025,Male,Disabled,Public,SSS,SSS3,,lga,Ekiti,North Central,Kwara,Ekiti,,,49,49,1,4,4,49.0,12.25,12.25,0,0,0,0,0,0,0.0
+2024/2025,Male,Disabled,Public,Vocational,Tech/Voc,,lga,Ekiti,North Central,Kwara,Ekiti,,,10,0,0,4,4,0.0,2.5,2.5,0,0,4,0,0,4,36.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal,IQS/IQTE,,lga,Ilorin East,North Central,Kwara,Ilorin East,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,ALL,Private,JSS,JSS1,JSS1,lga,Ilorin East,North Central,Kwara,Ilorin East,,,532,0,8,68,23,66.5,7.8235,23.1304,34,26,15,23,0,34,44.67
+2024/2025,Female,ALL,Private,JSS,JSS2,,lga,Ilorin East,North Central,Kwara,Ilorin East,,,501,0,7,49,19,71.5714,10.2245,26.3684,26,19,11,19,0,34,49.29
+2024/2025,Female,ALL,Private,JSS,JSS3,,lga,Ilorin East,North Central,Kwara,Ilorin East,,,486,0,7,53,19,69.4286,9.1698,25.5789,23,23,11,19,0,30,43.89
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Ilorin East,North Central,Kwara,Ilorin East,,,1508,0,22,178,91,68.5455,8.4719,16.5714,87,57,42,68,4,128,45.63
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 2,,lga,Ilorin East,North Central,Kwara,Ilorin East,,,1450,0,22,193,87,65.9091,7.513,16.6667,91,64,53,60,4,102,42.68
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 3,,lga,Ilorin East,North Central,Kwara,Ilorin East,,,1406,0,21,193,87,66.9524,7.285,16.1609,102,64,45,79,4,128,47.25
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 4,,lga,Ilorin East,North Central,Kwara,Ilorin East,,,1364,0,20,140,83,68.2,9.7429,16.4337,83,57,42,45,0,79,46.05
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 5,,lga,Ilorin East,North Central,Kwara,Ilorin East,,,1373,0,20,144,83,68.65,9.5347,16.5422,72,49,45,64,4,68,43.67
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 6,,lga,Ilorin East,North Central,Kwara,Ilorin East,,,1373,0,20,128,83,68.65,10.7266,16.5422,60,42,49,45,0,64,42.16
+2024/2025,Female,ALL,Private,SSS,SSS1,SSS1,lga,Ilorin East,North Central,Kwara,Ilorin East,,,352,352,5,38,26,70.4,9.2632,13.5385,23,11,19,15,0,19,48.23
+2024/2025,Female,ALL,Private,SSS,SSS2,,lga,Ilorin East,North Central,Kwara,Ilorin East,,,323,323,5,38,26,64.6,8.5,12.4231,19,15,15,15,0,23,46.34
+2024/2025,Female,ALL,Private,SSS,SSS3,,lga,Ilorin East,North Central,Kwara,Ilorin East,,,304,304,5,42,23,60.8,7.2381,13.2174,23,15,11,15,0,26,46.18
+2024/2025,Female,ALL,Private,Vocational,Tech/Voc,,lga,Ilorin East,North Central,Kwara,Ilorin East,,,37,0,1,4,4,37.0,9.25,9.25,4,0,4,0,0,4,64.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal,IQS/IQTE,,lga,Ilorin East,North Central,Kwara,Ilorin East,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,ALL,Public,JSS,JSS1,JSS1,lga,Ilorin East,North Central,Kwara,Ilorin East,,,1885,0,21,155,60,89.7619,12.1613,31.4167,83,64,30,57,4,83,44.78
+2024/2025,Female,ALL,Public,JSS,JSS2,,lga,Ilorin East,North Central,Kwara,Ilorin East,,,1777,0,20,128,60,88.85,13.8828,29.6167,68,49,38,60,4,72,48.35
+2024/2025,Female,ALL,Public,JSS,JSS3,,lga,Ilorin East,North Central,Kwara,Ilorin East,,,1723,0,19,128,57,90.6842,13.4609,30.2281,64,45,38,53,0,68,46.08
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Ilorin East,North Central,Kwara,Ilorin East,,,5348,0,60,502,159,89.1333,10.6534,33.6352,298,147,94,174,8,245,45.1
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 2,,lga,Ilorin East,North Central,Kwara,Ilorin East,,,5138,0,57,400,155,90.1404,12.845,33.1484,185,147,94,132,8,283,46.7
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 3,,lga,Ilorin East,North Central,Kwara,Ilorin East,,,4988,0,56,574,151,89.0714,8.6899,33.0331,325,200,87,189,8,400,48.54
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 4,,lga,Ilorin East,North Central,Kwara,Ilorin East,,,4838,0,54,389,144,89.5926,12.437,33.5972,204,155,83,181,8,204,46.82
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 5,,lga,Ilorin East,North Central,Kwara,Ilorin East,,,4868,0,54,582,147,90.1481,8.3643,33.1156,310,193,79,257,11,366,47.32
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 6,,lga,Ilorin East,North Central,Kwara,Ilorin East,,,4868,0,54,589,147,90.1481,8.2649,33.1156,366,174,98,283,8,332,50.69
+2024/2025,Female,ALL,Public,SSS,SSS1,SSS1,lga,Ilorin East,North Central,Kwara,Ilorin East,,,1249,1249,14,94,60,89.2143,13.2872,20.8167,53,38,34,34,0,53,46.44
+2024/2025,Female,ALL,Public,SSS,SSS2,,lga,Ilorin East,North Central,Kwara,Ilorin East,,,1145,1145,13,87,53,88.0769,13.1609,21.6038,42,34,26,38,0,42,42.61
+2024/2025,Female,ALL,Public,SSS,SSS3,,lga,Ilorin East,North Central,Kwara,Ilorin East,,,1075,1075,12,91,53,89.5833,11.8132,20.283,49,34,30,38,0,45,45.48
+2024/2025,Female,ALL,Public,Vocational,Tech/Voc,,lga,Ilorin East,North Central,Kwara,Ilorin East,,,133,0,1,15,8,133.0,8.8667,16.625,8,4,4,4,0,11,44.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal,IQS/IQTE,,lga,Ilorin East,North Central,Kwara,Ilorin East,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,ALL,Private,JSS,JSS1,JSS1,lga,Ilorin East,North Central,Kwara,Ilorin East,,,574,0,9,72,23,63.7778,7.9722,24.9565,34,26,15,23,0,38,43.93
+2024/2025,Male,ALL,Private,JSS,JSS2,,lga,Ilorin East,North Central,Kwara,Ilorin East,,,542,0,8,53,23,67.75,10.2264,23.5652,30,19,15,19,0,38,50.95
+2024/2025,Male,ALL,Private,JSS,JSS3,,lga,Ilorin East,North Central,Kwara,Ilorin East,,,526,0,8,57,23,65.75,9.2281,22.8696,26,23,11,19,0,30,41.87
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Ilorin East,North Central,Kwara,Ilorin East,,,1711,0,25,204,102,68.44,8.3873,16.7745,98,64,45,79,4,147,45.19
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 2,,lga,Ilorin East,North Central,Kwara,Ilorin East,,,1643,0,24,219,98,68.4583,7.5023,16.7653,102,72,60,72,4,117,42.88
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 3,,lga,Ilorin East,North Central,Kwara,Ilorin East,,,1596,0,24,219,98,66.5,7.2877,16.2857,117,76,53,91,4,144,47.58
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 4,,lga,Ilorin East,North Central,Kwara,Ilorin East,,,1548,0,23,155,94,67.3043,9.9871,16.4681,91,64,49,49,4,87,46.17
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 5,,lga,Ilorin East,North Central,Kwara,Ilorin East,,,1558,0,23,162,94,67.7391,9.6173,16.5745,83,53,53,72,4,76,43.75
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 6,,lga,Ilorin East,North Central,Kwara,Ilorin East,,,1558,0,23,144,94,67.7391,10.8194,16.5745,64,49,57,49,0,72,41.71
+2024/2025,Male,ALL,Private,SSS,SSS1,SSS1,lga,Ilorin East,North Central,Kwara,Ilorin East,,,418,418,6,45,30,69.6667,9.2889,13.9333,26,15,19,15,0,23,45.67
+2024/2025,Male,ALL,Private,SSS,SSS2,,lga,Ilorin East,North Central,Kwara,Ilorin East,,,382,382,6,45,30,63.6667,8.4889,12.7333,23,19,19,19,0,30,49.0
+2024/2025,Male,ALL,Private,SSS,SSS3,,lga,Ilorin East,North Central,Kwara,Ilorin East,,,359,359,5,49,26,71.8,7.3265,13.8077,30,19,15,19,0,30,49.45
+2024/2025,Male,ALL,Private,Vocational,Tech/Voc,,lga,Ilorin East,North Central,Kwara,Ilorin East,,,74,0,1,11,4,74.0,6.7273,18.5,8,4,4,4,0,8,57.33
+2024/2025,Male,ALL,Public,Adult & Non-Formal,IQS/IQTE,,lga,Ilorin East,North Central,Kwara,Ilorin East,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,ALL,Public,JSS,JSS1,JSS1,lga,Ilorin East,North Central,Kwara,Ilorin East,,,2036,0,23,166,68,88.5217,12.2651,29.9412,91,68,34,60,4,91,45.09
+2024/2025,Male,ALL,Public,JSS,JSS2,,lga,Ilorin East,North Central,Kwara,Ilorin East,,,1920,0,21,140,64,91.4286,13.7143,30.0,72,57,42,64,4,79,48.52
+2024/2025,Male,ALL,Public,JSS,JSS3,,lga,Ilorin East,North Central,Kwara,Ilorin East,,,1861,0,21,140,60,88.619,13.2929,31.0167,72,49,38,57,4,72,45.57
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Ilorin East,North Central,Kwara,Ilorin East,,,6066,0,68,570,181,89.2059,10.6421,33.5138,340,166,110,196,8,279,45.27
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 2,,lga,Ilorin East,North Central,Kwara,Ilorin East,,,5827,0,65,457,174,89.6462,12.7505,33.4885,212,166,106,147,8,325,46.57
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 3,,lga,Ilorin East,North Central,Kwara,Ilorin East,,,5657,0,63,650,170,89.7937,8.7031,33.2765,366,227,98,215,8,453,48.57
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 4,,lga,Ilorin East,North Central,Kwara,Ilorin East,,,5486,0,61,442,162,89.9344,12.4118,33.8642,230,178,94,208,8,230,46.81
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 5,,lga,Ilorin East,North Central,Kwara,Ilorin East,,,5521,0,62,657,166,89.0484,8.4033,33.259,351,219,91,291,11,412,47.44
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 6,,lga,Ilorin East,North Central,Kwara,Ilorin East,,,5521,0,62,668,166,89.0484,8.265,33.259,415,196,110,321,11,378,50.59
+2024/2025,Male,ALL,Public,SSS,SSS1,SSS1,lga,Ilorin East,North Central,Kwara,Ilorin East,,,1481,1481,17,113,72,87.1176,13.1062,20.5694,60,45,42,42,4,64,46.46
+2024/2025,Male,ALL,Public,SSS,SSS2,,lga,Ilorin East,North Central,Kwara,Ilorin East,,,1357,1357,15,106,64,90.4667,12.8019,21.2031,49,42,30,45,0,53,42.1
+2024/2025,Male,ALL,Public,SSS,SSS3,,lga,Ilorin East,North Central,Kwara,Ilorin East,,,1275,1275,14,110,60,91.0714,11.5909,21.25,60,38,34,49,0,53,45.41
+2024/2025,Male,ALL,Public,Vocational,Tech/Voc,,lga,Ilorin East,North Central,Kwara,Ilorin East,,,262,0,3,34,15,87.3333,7.7059,17.4667,19,11,11,11,0,23,50.22
+2024/2025,Female,Disabled,Private,Adult & Non-Formal,IQS/IQTE,,lga,Ilorin East,North Central,Kwara,Ilorin East,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,Disabled,Private,JSS,JSS1,JSS1,lga,Ilorin East,North Central,Kwara,Ilorin East,,,34,0,1,4,4,34.0,8.5,8.5,0,0,4,0,0,4,36.0
+2024/2025,Female,Disabled,Private,JSS,JSS2,,lga,Ilorin East,North Central,Kwara,Ilorin East,,,32,0,0,4,4,0.0,8.0,8.0,4,0,4,0,0,4,64.0
+2024/2025,Female,Disabled,Private,JSS,JSS3,,lga,Ilorin East,North Central,Kwara,Ilorin East,,,31,0,0,4,4,0.0,7.75,7.75,0,0,4,0,0,4,36.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Ilorin East,North Central,Kwara,Ilorin East,,,98,0,1,11,8,98.0,8.9091,12.25,4,4,4,4,0,8,40.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 2,,lga,Ilorin East,North Central,Kwara,Ilorin East,,,94,0,1,11,8,94.0,8.5455,11.75,4,4,4,4,0,8,40.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 3,,lga,Ilorin East,North Central,Kwara,Ilorin East,,,92,0,1,11,4,92.0,8.3636,23.0,8,4,4,4,0,8,57.33
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 4,,lga,Ilorin East,North Central,Kwara,Ilorin East,,,89,0,1,8,4,89.0,11.125,22.25,4,4,4,4,0,4,54.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 5,,lga,Ilorin East,North Central,Kwara,Ilorin East,,,89,0,1,8,4,89.0,11.125,22.25,4,4,4,4,0,4,54.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 6,,lga,Ilorin East,North Central,Kwara,Ilorin East,,,90,0,1,8,4,90.0,11.25,22.5,4,4,4,4,0,4,54.0
+2024/2025,Female,Disabled,Private,SSS,SSS1,SSS1,lga,Ilorin East,North Central,Kwara,Ilorin East,,,23,23,0,4,4,0.0,5.75,5.75,4,0,4,0,0,0,44.0
+2024/2025,Female,Disabled,Private,SSS,SSS2,,lga,Ilorin East,North Central,Kwara,Ilorin East,,,21,21,0,4,4,0.0,5.25,5.25,0,0,4,0,0,4,36.0
+2024/2025,Female,Disabled,Private,SSS,SSS3,,lga,Ilorin East,North Central,Kwara,Ilorin East,,,20,20,0,4,4,0.0,5.0,5.0,4,0,4,0,0,4,64.0
+2024/2025,Female,Disabled,Private,Vocational,Tech/Voc,,lga,Ilorin East,North Central,Kwara,Ilorin East,,,2,0,0,4,4,0.0,0.5,0.5,4,0,4,0,0,4,64.0
+2024/2025,Female,Disabled,Public,Adult & Non-Formal,IQS/IQTE,,lga,Ilorin East,North Central,Kwara,Ilorin East,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,Disabled,Public,JSS,JSS1,JSS1,lga,Ilorin East,North Central,Kwara,Ilorin East,,,122,0,1,11,4,122.0,11.0909,30.5,8,4,4,4,0,8,57.33
+2024/2025,Female,Disabled,Public,JSS,JSS2,,lga,Ilorin East,North Central,Kwara,Ilorin East,,,115,0,1,8,4,115.0,14.375,28.75,4,4,4,4,0,4,54.0
+2024/2025,Female,Disabled,Public,JSS,JSS3,,lga,Ilorin East,North Central,Kwara,Ilorin East,,,112,0,1,8,4,112.0,14.0,28.0,4,4,4,4,0,4,54.0
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Ilorin East,North Central,Kwara,Ilorin East,,,348,0,4,34,11,87.0,10.2353,31.6364,19,11,8,11,0,15,44.44
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 2,,lga,Ilorin East,North Central,Kwara,Ilorin East,,,334,0,4,26,11,83.5,12.8462,30.3636,11,11,8,8,0,19,46.67
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 3,,lga,Ilorin East,North Central,Kwara,Ilorin East,,,324,0,4,38,11,81.0,8.5263,29.4545,23,11,8,11,0,26,49.87
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 4,,lga,Ilorin East,North Central,Kwara,Ilorin East,,,315,0,4,26,8,78.75,12.1154,39.375,15,11,4,11,0,15,47.43
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 5,,lga,Ilorin East,North Central,Kwara,Ilorin East,,,317,0,4,38,11,79.25,8.3421,28.8182,19,11,8,15,0,23,46.67
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 6,,lga,Ilorin East,North Central,Kwara,Ilorin East,,,317,0,4,38,11,79.25,8.3421,28.8182,23,11,8,19,0,23,51.07
+2024/2025,Female,Disabled,Public,SSS,SSS1,SSS1,lga,Ilorin East,North Central,Kwara,Ilorin East,,,81,81,1,8,4,81.0,10.125,20.25,4,4,4,4,0,4,54.0
+2024/2025,Female,Disabled,Public,SSS,SSS2,,lga,Ilorin East,North Central,Kwara,Ilorin East,,,75,75,1,8,4,75.0,9.375,18.75,4,4,0,4,0,4,38.0
+2024/2025,Female,Disabled,Public,SSS,SSS3,,lga,Ilorin East,North Central,Kwara,Ilorin East,,,70,70,1,8,4,70.0,8.75,17.5,4,4,4,4,0,4,54.0
+2024/2025,Female,Disabled,Public,Vocational,Tech/Voc,,lga,Ilorin East,North Central,Kwara,Ilorin East,,,9,0,0,4,4,0.0,2.25,2.25,4,0,4,0,0,4,64.0
+2024/2025,Male,Disabled,Private,Adult & Non-Formal,IQS/IQTE,,lga,Ilorin East,North Central,Kwara,Ilorin East,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,Disabled,Private,JSS,JSS1,JSS1,lga,Ilorin East,North Central,Kwara,Ilorin East,,,37,0,1,4,4,37.0,9.25,9.25,0,0,4,0,0,4,36.0
+2024/2025,Male,Disabled,Private,JSS,JSS2,,lga,Ilorin East,North Central,Kwara,Ilorin East,,,35,0,1,4,4,35.0,8.75,8.75,4,0,4,0,0,4,64.0
+2024/2025,Male,Disabled,Private,JSS,JSS3,,lga,Ilorin East,North Central,Kwara,Ilorin East,,,34,0,1,4,4,34.0,8.5,8.5,0,0,4,0,0,4,36.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Ilorin East,North Central,Kwara,Ilorin East,,,111,0,2,11,8,55.5,10.0909,13.875,4,4,4,4,0,8,40.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 2,,lga,Ilorin East,North Central,Kwara,Ilorin East,,,107,0,2,15,8,53.5,7.1333,13.375,8,4,4,4,0,8,39.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 3,,lga,Ilorin East,North Central,Kwara,Ilorin East,,,104,0,2,15,8,52.0,6.9333,13.0,8,4,4,8,0,11,48.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 4,,lga,Ilorin East,North Central,Kwara,Ilorin East,,,101,0,1,11,8,101.0,9.1818,12.625,8,4,4,4,0,8,49.33
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 5,,lga,Ilorin East,North Central,Kwara,Ilorin East,,,101,0,2,11,8,50.5,9.1818,12.625,8,4,4,4,0,4,42.67
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 6,,lga,Ilorin East,North Central,Kwara,Ilorin East,,,102,0,2,11,8,51.0,9.2727,12.75,4,4,4,4,0,8,40.0
+2024/2025,Male,Disabled,Private,SSS,SSS1,SSS1,lga,Ilorin East,North Central,Kwara,Ilorin East,,,27,27,0,4,4,0.0,6.75,6.75,4,0,4,0,0,0,44.0
+2024/2025,Male,Disabled,Private,SSS,SSS2,,lga,Ilorin East,North Central,Kwara,Ilorin East,,,25,25,0,4,4,0.0,6.25,6.25,0,0,4,0,0,4,36.0
+2024/2025,Male,Disabled,Private,SSS,SSS3,,lga,Ilorin East,North Central,Kwara,Ilorin East,,,23,23,0,4,4,0.0,5.75,5.75,4,0,4,0,0,4,64.0
+2024/2025,Male,Disabled,Private,Vocational,Tech/Voc,,lga,Ilorin East,North Central,Kwara,Ilorin East,,,5,0,0,4,4,0.0,1.25,1.25,4,0,4,0,0,4,64.0
+2024/2025,Male,Disabled,Public,Adult & Non-Formal,IQS/IQTE,,lga,Ilorin East,North Central,Kwara,Ilorin East,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,Disabled,Public,JSS,JSS1,JSS1,lga,Ilorin East,North Central,Kwara,Ilorin East,,,132,0,1,11,4,132.0,12.0,33.0,8,4,4,4,0,8,57.33
+2024/2025,Male,Disabled,Public,JSS,JSS2,,lga,Ilorin East,North Central,Kwara,Ilorin East,,,125,0,1,11,4,125.0,11.3636,31.25,8,4,4,4,0,8,57.33
+2024/2025,Male,Disabled,Public,JSS,JSS3,,lga,Ilorin East,North Central,Kwara,Ilorin East,,,121,0,1,11,4,121.0,11.0,30.25,8,4,4,4,0,8,57.33
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Ilorin East,North Central,Kwara,Ilorin East,,,394,0,4,38,11,98.5,10.3684,35.8182,23,11,8,11,0,19,45.87
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 2,,lga,Ilorin East,North Central,Kwara,Ilorin East,,,378,0,4,30,11,94.5,12.6,34.3636,15,11,8,11,0,23,50.17
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 3,,lga,Ilorin East,North Central,Kwara,Ilorin East,,,367,0,4,42,11,91.75,8.7381,33.3636,23,15,8,15,0,30,50.67
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 4,,lga,Ilorin East,North Central,Kwara,Ilorin East,,,356,0,4,30,11,89.0,11.8667,32.3636,15,11,8,15,0,15,47.17
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 5,,lga,Ilorin East,North Central,Kwara,Ilorin East,,,359,0,4,42,11,89.75,8.5476,32.6364,23,15,8,19,0,26,50.3
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 6,,lga,Ilorin East,North Central,Kwara,Ilorin East,,,358,0,4,42,11,89.5,8.5238,32.5455,26,11,8,19,0,23,49.94
+2024/2025,Male,Disabled,Public,SSS,SSS1,SSS1,lga,Ilorin East,North Central,Kwara,Ilorin East,,,96,96,1,8,4,96.0,12.0,24.0,4,4,4,4,0,4,54.0
+2024/2025,Male,Disabled,Public,SSS,SSS2,,lga,Ilorin East,North Central,Kwara,Ilorin East,,,88,88,1,8,4,88.0,11.0,22.0,4,4,0,4,0,4,38.0
+2024/2025,Male,Disabled,Public,SSS,SSS3,,lga,Ilorin East,North Central,Kwara,Ilorin East,,,83,83,1,8,4,83.0,10.375,20.75,4,4,4,4,0,4,54.0
+2024/2025,Male,Disabled,Public,Vocational,Tech/Voc,,lga,Ilorin East,North Central,Kwara,Ilorin East,,,17,0,0,4,4,0.0,4.25,4.25,4,0,4,0,0,4,64.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal,IQS/IQTE,,lga,Ilorin West,North Central,Kwara,Ilorin West,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,ALL,Private,JSS,JSS1,JSS1,lga,Ilorin West,North Central,Kwara,Ilorin West,,,644,0,10,76,19,64.4,8.4737,33.8947,38,23,8,26,0,53,43.6
+2024/2025,Female,ALL,Private,JSS,JSS2,,lga,Ilorin West,North Central,Kwara,Ilorin West,,,606,0,9,72,15,67.3333,8.4167,40.4,45,26,11,30,0,45,53.47
+2024/2025,Female,ALL,Private,JSS,JSS3,,lga,Ilorin West,North Central,Kwara,Ilorin West,,,588,0,9,68,15,65.3333,8.6471,39.2,38,23,8,30,0,45,48.0
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Ilorin West,North Central,Kwara,Ilorin West,,,1826,0,27,212,147,67.6296,8.6132,12.4218,91,68,94,87,4,121,44.26
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 2,,lga,Ilorin West,North Central,Kwara,Ilorin West,,,1754,0,26,185,140,67.4615,9.4811,12.5286,113,64,76,83,4,87,46.69
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 3,,lga,Ilorin West,North Central,Kwara,Ilorin West,,,1703,0,25,219,136,68.12,7.7763,12.5221,136,87,68,98,4,102,46.76
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 4,,lga,Ilorin West,North Central,Kwara,Ilorin West,,,1653,0,25,200,132,66.12,8.265,12.5227,121,83,83,79,4,136,52.02
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 5,,lga,Ilorin West,North Central,Kwara,Ilorin West,,,1663,0,25,215,132,66.52,7.7349,12.5985,98,72,72,83,4,136,44.41
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 6,,lga,Ilorin West,North Central,Kwara,Ilorin West,,,1663,0,25,245,132,66.52,6.7878,12.5985,121,102,60,110,4,144,45.04
+2024/2025,Female,ALL,Private,SSS,SSS1,SSS1,lga,Ilorin West,North Central,Kwara,Ilorin West,,,427,427,6,57,19,71.1667,7.4912,22.4737,34,19,11,19,0,34,47.73
+2024/2025,Female,ALL,Private,SSS,SSS2,,lga,Ilorin West,North Central,Kwara,Ilorin West,,,390,390,6,42,19,65.0,9.2857,20.5263,26,15,11,15,0,23,48.51
+2024/2025,Female,ALL,Private,SSS,SSS3,,lga,Ilorin West,North Central,Kwara,Ilorin West,,,367,367,5,38,19,73.4,9.6579,19.3158,19,15,8,15,0,23,43.6
+2024/2025,Female,ALL,Private,Vocational,Tech/Voc,,lga,Ilorin West,North Central,Kwara,Ilorin West,,,45,0,1,8,4,45.0,5.625,11.25,4,4,0,4,0,4,38.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal,IQS/IQTE,,lga,Ilorin West,North Central,Kwara,Ilorin West,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,ALL,Public,JSS,JSS1,JSS1,lga,Ilorin West,North Central,Kwara,Ilorin West,,,2282,0,26,238,49,87.7692,9.5882,46.5714,147,83,23,98,4,155,48.65
+2024/2025,Female,ALL,Public,JSS,JSS2,,lga,Ilorin West,North Central,Kwara,Ilorin West,,,2152,0,24,155,45,89.6667,13.8839,47.8222,72,49,26,49,4,98,44.07
+2024/2025,Female,ALL,Public,JSS,JSS3,,lga,Ilorin West,North Central,Kwara,Ilorin West,,,2086,0,23,189,45,90.6957,11.037,46.3556,102,53,23,72,4,102,43.52
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Ilorin West,North Central,Kwara,Ilorin West,,,6477,0,72,740,434,89.9583,8.7527,14.924,385,317,223,261,11,404,44.6
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 2,,lga,Ilorin West,North Central,Kwara,Ilorin West,,,6223,0,70,582,415,88.9,10.6924,14.9952,242,212,189,204,8,317,39.9
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 3,,lga,Ilorin West,North Central,Kwara,Ilorin West,,,6040,0,68,521,404,88.8235,11.5931,14.9505,313,185,261,174,8,306,48.61
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 4,,lga,Ilorin West,North Central,Kwara,Ilorin West,,,5859,0,65,593,393,90.1385,9.8803,14.9084,268,253,234,230,8,400,47.14
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 5,,lga,Ilorin West,North Central,Kwara,Ilorin West,,,5895,0,66,434,393,89.3182,13.5829,15.0,181,147,178,147,8,287,41.77
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 6,,lga,Ilorin West,North Central,Kwara,Ilorin West,,,5895,0,66,631,393,89.3182,9.3423,15.0,344,268,200,249,11,351,46.12
+2024/2025,Female,ALL,Public,SSS,SSS1,SSS1,lga,Ilorin West,North Central,Kwara,Ilorin West,,,1512,1512,17,121,64,88.9412,12.4959,23.625,68,49,30,45,4,83,48.15
+2024/2025,Female,ALL,Public,SSS,SSS2,,lga,Ilorin West,North Central,Kwara,Ilorin West,,,1386,1386,15,110,57,92.4,12.6,24.3158,60,42,38,45,0,60,48.32
+2024/2025,Female,ALL,Public,SSS,SSS3,,lga,Ilorin West,North Central,Kwara,Ilorin West,,,1302,1302,15,132,53,86.8,9.8636,24.566,57,53,26,64,0,72,43.43
+2024/2025,Female,ALL,Public,Vocational,Tech/Voc,,lga,Ilorin West,North Central,Kwara,Ilorin West,,,160,0,2,19,8,80.0,8.4211,20.0,11,8,4,8,0,11,48.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal,IQS/IQTE,,lga,Ilorin West,North Central,Kwara,Ilorin West,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,ALL,Private,JSS,JSS1,JSS1,lga,Ilorin West,North Central,Kwara,Ilorin West,,,695,0,10,79,19,69.5,8.7975,36.5789,38,23,8,26,0,57,42.78
+2024/2025,Male,ALL,Private,JSS,JSS2,,lga,Ilorin West,North Central,Kwara,Ilorin West,,,656,0,10,79,19,65.6,8.3038,34.5263,49,30,11,34,0,53,51.7
+2024/2025,Male,ALL,Private,JSS,JSS3,,lga,Ilorin West,North Central,Kwara,Ilorin West,,,636,0,9,72,19,70.6667,8.8333,33.4737,38,23,8,34,0,49,46.19
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Ilorin West,North Central,Kwara,Ilorin West,,,2072,0,31,242,166,66.8387,8.562,12.4819,102,79,110,98,4,136,44.17
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 2,,lga,Ilorin West,North Central,Kwara,Ilorin West,,,1991,0,30,208,159,66.3667,9.5721,12.522,128,72,83,91,4,98,46.42
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 3,,lga,Ilorin West,North Central,Kwara,Ilorin West,,,1932,0,29,245,155,66.6207,7.8857,12.4645,155,94,79,110,4,113,46.96
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 4,,lga,Ilorin West,North Central,Kwara,Ilorin West,,,1873,0,28,227,151,66.8929,8.2511,12.404,140,94,94,87,4,155,52.2
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 5,,lga,Ilorin West,North Central,Kwara,Ilorin West,,,1886,0,28,245,151,67.3571,7.698,12.4901,113,79,83,94,4,155,44.49
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 6,,lga,Ilorin West,North Central,Kwara,Ilorin West,,,1886,0,28,279,151,67.3571,6.7599,12.4901,140,117,68,125,4,162,45.09
+2024/2025,Male,ALL,Private,SSS,SSS1,SSS1,lga,Ilorin West,North Central,Kwara,Ilorin West,,,505,505,8,64,23,63.125,7.8906,21.9565,38,23,15,19,0,38,47.84
+2024/2025,Male,ALL,Private,SSS,SSS2,,lga,Ilorin West,North Central,Kwara,Ilorin West,,,463,463,7,49,23,66.1429,9.449,20.1304,30,19,11,15,0,26,45.54
+2024/2025,Male,ALL,Private,SSS,SSS3,,lga,Ilorin West,North Central,Kwara,Ilorin West,,,436,436,6,45,19,72.6667,9.6889,22.9474,23,19,8,19,0,30,45.4
+2024/2025,Male,ALL,Private,Vocational,Tech/Voc,,lga,Ilorin West,North Central,Kwara,Ilorin West,,,90,0,1,15,4,90.0,6.0,22.5,8,4,0,4,0,8,31.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal,IQS/IQTE,,lga,Ilorin West,North Central,Kwara,Ilorin West,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,ALL,Public,JSS,JSS1,JSS1,lga,Ilorin West,North Central,Kwara,Ilorin West,,,2466,0,28,257,53,88.0714,9.5953,46.5283,159,91,23,106,4,166,48.03
+2024/2025,Male,ALL,Public,JSS,JSS2,,lga,Ilorin West,North Central,Kwara,Ilorin West,,,2324,0,26,166,49,89.3846,14.0,47.4286,79,53,26,53,4,106,43.8
+2024/2025,Male,ALL,Public,JSS,JSS3,,lga,Ilorin West,North Central,Kwara,Ilorin West,,,2255,0,25,204,49,90.2,11.0539,46.0204,110,57,23,79,4,110,42.87
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Ilorin West,North Central,Kwara,Ilorin West,,,7347,0,82,838,491,89.5976,8.7673,14.9633,434,359,249,295,11,457,44.39
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 2,,lga,Ilorin West,North Central,Kwara,Ilorin West,,,7058,0,79,661,472,89.3418,10.6778,14.9534,276,238,215,230,11,363,39.98
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 3,,lga,Ilorin West,North Central,Kwara,Ilorin West,,,6851,0,77,593,457,88.974,11.5531,14.9912,359,212,295,196,8,351,48.79
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 4,,lga,Ilorin West,North Central,Kwara,Ilorin West,,,6645,0,74,672,446,89.7973,9.8884,14.8991,306,287,268,261,8,457,47.38
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 5,,lga,Ilorin West,North Central,Kwara,Ilorin West,,,6686,0,75,491,446,89.1467,13.6171,14.991,204,166,200,170,8,325,41.77
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 6,,lga,Ilorin West,North Central,Kwara,Ilorin West,,,6686,0,75,718,446,89.1467,9.312,14.991,393,306,230,283,11,400,46.31
+2024/2025,Male,ALL,Public,SSS,SSS1,SSS1,lga,Ilorin West,North Central,Kwara,Ilorin West,,,1793,1793,20,144,76,89.65,12.4514,23.5921,79,57,34,53,4,102,47.73
+2024/2025,Male,ALL,Public,SSS,SSS2,,lga,Ilorin West,North Central,Kwara,Ilorin West,,,1643,1643,18,128,68,91.2778,12.8359,24.1618,72,49,42,53,4,72,48.01
+2024/2025,Male,ALL,Public,SSS,SSS3,,lga,Ilorin West,North Central,Kwara,Ilorin West,,,1544,1544,17,155,64,90.8235,9.9613,24.125,64,64,30,76,4,83,42.85
+2024/2025,Male,ALL,Public,Vocational,Tech/Voc,,lga,Ilorin West,North Central,Kwara,Ilorin West,,,318,0,4,42,11,79.5,7.5714,28.9091,23,11,8,15,0,23,45.94
+2024/2025,Female,Disabled,Private,Adult & Non-Formal,IQS/IQTE,,lga,Ilorin West,North Central,Kwara,Ilorin West,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,Disabled,Private,JSS,JSS1,JSS1,lga,Ilorin West,North Central,Kwara,Ilorin West,,,41,0,1,4,4,41.0,10.25,10.25,0,0,0,0,0,4,20.0
+2024/2025,Female,Disabled,Private,JSS,JSS2,,lga,Ilorin West,North Central,Kwara,Ilorin West,,,39,0,1,4,4,39.0,9.75,9.75,4,0,4,0,0,4,64.0
+2024/2025,Female,Disabled,Private,JSS,JSS3,,lga,Ilorin West,North Central,Kwara,Ilorin West,,,38,0,1,4,4,38.0,9.5,9.5,4,0,0,0,0,4,48.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Ilorin West,North Central,Kwara,Ilorin West,,,119,0,2,15,11,59.5,7.9333,10.8182,8,4,8,8,0,8,45.67
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 2,,lga,Ilorin West,North Central,Kwara,Ilorin West,,,114,0,2,11,8,57.0,10.3636,14.25,8,4,4,4,0,4,42.67
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 3,,lga,Ilorin West,North Central,Kwara,Ilorin West,,,111,0,2,15,8,55.5,7.4,13.875,8,8,4,8,0,8,46.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 4,,lga,Ilorin West,North Central,Kwara,Ilorin West,,,108,0,2,11,8,54.0,9.8182,13.5,8,4,4,4,0,8,49.33
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 5,,lga,Ilorin West,North Central,Kwara,Ilorin West,,,108,0,2,15,8,54.0,7.2,13.5,8,4,4,8,0,11,48.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 6,,lga,Ilorin West,North Central,Kwara,Ilorin West,,,108,0,2,15,8,54.0,7.2,13.5,8,8,4,8,0,8,46.0
+2024/2025,Female,Disabled,Private,SSS,SSS1,SSS1,lga,Ilorin West,North Central,Kwara,Ilorin West,,,27,27,0,4,4,0.0,6.75,6.75,4,0,4,0,0,4,64.0
+2024/2025,Female,Disabled,Private,SSS,SSS2,,lga,Ilorin West,North Central,Kwara,Ilorin West,,,25,25,0,4,4,0.0,6.25,6.25,4,0,4,0,0,4,64.0
+2024/2025,Female,Disabled,Private,SSS,SSS3,,lga,Ilorin West,North Central,Kwara,Ilorin West,,,24,24,0,4,4,0.0,6.0,6.0,4,0,0,0,0,4,48.0
+2024/2025,Female,Disabled,Private,Vocational,Tech/Voc,,lga,Ilorin West,North Central,Kwara,Ilorin West,,,3,0,0,4,4,0.0,0.75,0.75,4,0,0,0,0,4,48.0
+2024/2025,Female,Disabled,Public,Adult & Non-Formal,IQS/IQTE,,lga,Ilorin West,North Central,Kwara,Ilorin West,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,Disabled,Public,JSS,JSS1,JSS1,lga,Ilorin West,North Central,Kwara,Ilorin West,,,148,0,2,15,4,74.0,9.8667,37.0,8,4,0,8,0,11,40.0
+2024/2025,Female,Disabled,Public,JSS,JSS2,,lga,Ilorin West,North Central,Kwara,Ilorin West,,,140,0,2,11,4,70.0,12.7273,35.0,4,4,4,4,0,8,48.0
+2024/2025,Female,Disabled,Public,JSS,JSS3,,lga,Ilorin West,North Central,Kwara,Ilorin West,,,135,0,2,11,4,67.5,12.2727,33.75,8,4,0,4,0,8,41.33
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Ilorin West,North Central,Kwara,Ilorin West,,,421,0,5,49,26,84.2,8.5918,16.1923,26,23,15,19,0,26,46.68
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 2,,lga,Ilorin West,North Central,Kwara,Ilorin West,,,405,0,5,38,26,81.0,10.6579,15.5769,15,15,11,11,0,19,37.66
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 3,,lga,Ilorin West,North Central,Kwara,Ilorin West,,,392,0,4,34,26,98.0,11.5294,15.0769,19,11,19,11,0,19,47.43
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 4,,lga,Ilorin West,North Central,Kwara,Ilorin West,,,380,0,4,38,26,95.0,10.0,14.6154,19,15,15,15,0,26,48.34
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 5,,lga,Ilorin West,North Central,Kwara,Ilorin West,,,382,0,4,26,26,95.5,14.6923,14.6923,11,8,11,8,0,19,41.14
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 6,,lga,Ilorin West,North Central,Kwara,Ilorin West,,,383,0,4,42,26,95.75,9.119,14.7308,23,19,15,15,0,23,46.6
+2024/2025,Female,Disabled,Public,SSS,SSS1,SSS1,lga,Ilorin West,North Central,Kwara,Ilorin West,,,98,98,1,8,4,98.0,12.25,24.5,4,4,0,4,0,4,38.0
+2024/2025,Female,Disabled,Public,SSS,SSS2,,lga,Ilorin West,North Central,Kwara,Ilorin West,,,90,90,1,8,4,90.0,11.25,22.5,4,4,4,4,0,4,54.0
+2024/2025,Female,Disabled,Public,SSS,SSS3,,lga,Ilorin West,North Central,Kwara,Ilorin West,,,85,85,1,8,4,85.0,10.625,21.25,4,4,0,4,0,4,38.0
+2024/2025,Female,Disabled,Public,Vocational,Tech/Voc,,lga,Ilorin West,North Central,Kwara,Ilorin West,,,10,0,0,4,4,0.0,2.5,2.5,4,0,4,0,0,4,64.0
+2024/2025,Male,Disabled,Private,Adult & Non-Formal,IQS/IQTE,,lga,Ilorin West,North Central,Kwara,Ilorin West,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,Disabled,Private,JSS,JSS1,JSS1,lga,Ilorin West,North Central,Kwara,Ilorin West,,,45,0,1,8,4,45.0,5.625,11.25,4,4,0,4,0,4,38.0
+2024/2025,Male,Disabled,Private,JSS,JSS2,,lga,Ilorin West,North Central,Kwara,Ilorin West,,,42,0,1,4,4,42.0,10.5,10.5,4,0,4,0,0,4,64.0
+2024/2025,Male,Disabled,Private,JSS,JSS3,,lga,Ilorin West,North Central,Kwara,Ilorin West,,,41,0,1,4,4,41.0,10.25,10.25,4,0,0,0,0,4,48.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Ilorin West,North Central,Kwara,Ilorin West,,,135,0,2,15,11,67.5,9.0,12.2727,8,4,8,8,0,8,45.67
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 2,,lga,Ilorin West,North Central,Kwara,Ilorin West,,,129,0,2,15,11,64.5,8.6,11.7273,8,4,8,8,0,8,45.67
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 3,,lga,Ilorin West,North Central,Kwara,Ilorin West,,,126,0,2,15,11,63.0,8.4,11.4545,8,8,8,8,0,8,48.67
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 4,,lga,Ilorin West,North Central,Kwara,Ilorin West,,,122,0,2,15,11,61.0,8.1333,11.0909,8,8,8,8,0,11,53.67
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 5,,lga,Ilorin West,North Central,Kwara,Ilorin West,,,123,0,2,15,11,61.5,8.2,11.1818,8,4,8,8,0,11,50.67
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 6,,lga,Ilorin West,North Central,Kwara,Ilorin West,,,122,0,2,19,11,61.0,6.4211,11.0909,8,8,4,8,0,11,39.73
+2024/2025,Male,Disabled,Private,SSS,SSS1,SSS1,lga,Ilorin West,North Central,Kwara,Ilorin West,,,33,33,0,4,4,0.0,8.25,8.25,4,0,4,0,0,4,64.0
+2024/2025,Male,Disabled,Private,SSS,SSS2,,lga,Ilorin West,North Central,Kwara,Ilorin West,,,30,30,0,4,4,0.0,7.5,7.5,4,0,4,0,0,4,64.0
+2024/2025,Male,Disabled,Private,SSS,SSS3,,lga,Ilorin West,North Central,Kwara,Ilorin West,,,28,28,0,4,4,0.0,7.0,7.0,4,0,0,0,0,4,48.0
+2024/2025,Male,Disabled,Private,Vocational,Tech/Voc,,lga,Ilorin West,North Central,Kwara,Ilorin West,,,6,0,0,4,4,0.0,1.5,1.5,4,0,0,0,0,4,48.0
+2024/2025,Male,Disabled,Public,Adult & Non-Formal,IQS/IQTE,,lga,Ilorin West,North Central,Kwara,Ilorin West,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,Disabled,Public,JSS,JSS1,JSS1,lga,Ilorin West,North Central,Kwara,Ilorin West,,,160,0,2,15,4,80.0,10.6667,40.0,8,4,0,8,0,11,40.0
+2024/2025,Male,Disabled,Public,JSS,JSS2,,lga,Ilorin West,North Central,Kwara,Ilorin West,,,151,0,2,11,4,75.5,13.7273,37.75,4,4,4,4,0,8,48.0
+2024/2025,Male,Disabled,Public,JSS,JSS3,,lga,Ilorin West,North Central,Kwara,Ilorin West,,,146,0,2,15,4,73.0,9.7333,36.5,8,4,0,8,0,8,35.0
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Ilorin West,North Central,Kwara,Ilorin West,,,477,0,5,53,30,95.4,9.0,15.9,26,23,15,19,0,30,44.29
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 2,,lga,Ilorin West,North Central,Kwara,Ilorin West,,,459,0,5,42,30,91.8,10.9286,15.3,19,15,15,15,0,23,41.82
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 3,,lga,Ilorin West,North Central,Kwara,Ilorin West,,,445,0,5,38,30,89.0,11.7105,14.8333,23,15,19,11,0,23,48.4
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 4,,lga,Ilorin West,North Central,Kwara,Ilorin West,,,432,0,5,45,30,86.4,9.6,14.4,19,19,19,19,0,30,46.67
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 5,,lga,Ilorin West,North Central,Kwara,Ilorin West,,,435,0,5,30,30,87.0,14.5,14.5,11,11,15,11,0,19,41.5
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 6,,lga,Ilorin West,North Central,Kwara,Ilorin West,,,435,0,5,45,30,87.0,9.6667,14.5,26,19,15,19,0,26,47.67
+2024/2025,Male,Disabled,Public,SSS,SSS1,SSS1,lga,Ilorin West,North Central,Kwara,Ilorin West,,,117,117,1,11,4,117.0,10.6364,29.25,8,4,0,4,0,8,41.33
+2024/2025,Male,Disabled,Public,SSS,SSS2,,lga,Ilorin West,North Central,Kwara,Ilorin West,,,107,107,1,8,4,107.0,13.375,26.75,4,4,4,4,0,4,54.0
+2024/2025,Male,Disabled,Public,SSS,SSS3,,lga,Ilorin West,North Central,Kwara,Ilorin West,,,100,100,1,11,4,100.0,9.0909,25.0,4,4,0,4,0,8,32.0
+2024/2025,Male,Disabled,Public,Vocational,Tech/Voc,,lga,Ilorin West,North Central,Kwara,Ilorin West,,,20,0,0,4,4,0.0,5.0,5.0,4,0,4,0,0,4,64.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal,IQS/IQTE,,lga,Offa,North Central,Kwara,Offa,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,ALL,Private,JSS,JSS1,JSS1,lga,Offa,North Central,Kwara,Offa,,,658,0,10,60,15,65.8,10.9667,43.8667,23,23,8,26,0,42,43.75
+2024/2025,Female,ALL,Private,JSS,JSS2,,lga,Offa,North Central,Kwara,Offa,,,620,0,9,76,11,68.8889,8.1579,56.3636,42,23,4,26,0,49,42.93
+2024/2025,Female,ALL,Private,JSS,JSS3,,lga,Offa,North Central,Kwara,Offa,,,601,0,9,68,11,66.7778,8.8382,54.6364,34,19,8,26,0,34,44.22
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Offa,North Central,Kwara,Offa,,,1867,0,28,272,45,66.6786,6.864,41.4889,113,117,26,117,4,128,42.61
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 2,,lga,Offa,North Central,Kwara,Offa,,,1795,0,27,264,45,66.4815,6.7992,39.8889,136,79,23,128,4,155,45.6
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 3,,lga,Offa,North Central,Kwara,Offa,,,1741,0,26,170,45,66.9615,10.2412,38.6889,83,53,23,57,4,106,43.38
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 4,,lga,Offa,North Central,Kwara,Offa,,,1689,0,25,227,42,67.56,7.4405,40.2143,98,83,23,72,4,147,43.46
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 5,,lga,Offa,North Central,Kwara,Offa,,,1700,0,25,219,42,68.0,7.7626,40.4762,110,91,23,72,4,151,46.87
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 6,,lga,Offa,North Central,Kwara,Offa,,,1700,0,25,212,42,68.0,8.0189,40.4762,106,68,23,68,4,125,43.66
+2024/2025,Female,ALL,Private,SSS,SSS1,SSS1,lga,Offa,North Central,Kwara,Offa,,,436,436,6,49,15,72.6667,8.898,29.0667,23,15,8,15,0,30,41.85
+2024/2025,Female,ALL,Private,SSS,SSS2,,lga,Offa,North Central,Kwara,Offa,,,400,400,6,38,15,66.6667,10.5263,26.6667,23,15,11,19,0,23,53.6
+2024/2025,Female,ALL,Private,SSS,SSS3,,lga,Offa,North Central,Kwara,Offa,,,375,375,6,49,15,62.5,7.6531,25.0,26,15,8,15,0,30,44.0
+2024/2025,Female,ALL,Private,Vocational,Tech/Voc,,lga,Offa,North Central,Kwara,Offa,,,46,0,1,8,4,46.0,5.75,11.5,4,4,4,4,0,4,54.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal,IQS/IQTE,,lga,Offa,North Central,Kwara,Offa,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,ALL,Public,JSS,JSS1,JSS1,lga,Offa,North Central,Kwara,Offa,,,2334,0,26,151,72,89.7692,15.457,32.4167,79,45,34,72,4,79,44.18
+2024/2025,Female,ALL,Public,JSS,JSS2,,lga,Offa,North Central,Kwara,Offa,,,2200,0,25,155,68,88.0,14.1935,32.3529,76,53,42,68,4,76,44.51
+2024/2025,Female,ALL,Public,JSS,JSS3,,lga,Offa,North Central,Kwara,Offa,,,2133,0,24,215,68,88.875,9.9209,31.3676,128,91,45,102,4,144,53.47
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Offa,North Central,Kwara,Offa,,,6621,0,74,517,200,89.473,12.8066,33.105,317,170,87,245,8,325,48.32
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 2,,lga,Offa,North Central,Kwara,Offa,,,6361,0,71,567,193,89.5915,11.2187,32.9585,332,212,121,215,8,310,48.07
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 3,,lga,Offa,North Central,Kwara,Offa,,,6175,0,69,483,189,89.4928,12.7847,32.672,264,140,87,166,8,291,43.8
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 4,,lga,Offa,North Central,Kwara,Offa,,,5989,0,67,570,181,89.3881,10.507,33.0884,336,234,98,242,11,313,48.03
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 5,,lga,Offa,North Central,Kwara,Offa,,,6026,0,67,510,181,89.9403,11.8157,33.2928,242,151,83,230,8,310,43.66
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 6,,lga,Offa,North Central,Kwara,Offa,,,6026,0,67,453,181,89.9403,13.3024,33.2928,227,140,76,144,8,261,41.07
+2024/2025,Female,ALL,Public,SSS,SSS1,SSS1,lga,Offa,North Central,Kwara,Offa,,,1546,1546,17,113,102,90.9412,13.6814,15.1569,60,45,45,45,0,72,45.91
+2024/2025,Female,ALL,Public,SSS,SSS2,,lga,Offa,North Central,Kwara,Offa,,,1416,1416,16,113,94,88.5,12.531,15.0638,64,42,60,49,0,57,47.44
+2024/2025,Female,ALL,Public,SSS,SSS3,,lga,Offa,North Central,Kwara,Offa,,,1332,1332,15,125,87,88.8,10.656,15.3103,76,53,42,38,0,83,47.89
+2024/2025,Female,ALL,Public,Vocational,Tech/Voc,,lga,Offa,North Central,Kwara,Offa,,,164,0,2,19,8,82.0,8.6316,20.5,11,8,4,8,0,11,48.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal,IQS/IQTE,,lga,Offa,North Central,Kwara,Offa,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,ALL,Private,JSS,JSS1,JSS1,lga,Offa,North Central,Kwara,Offa,,,711,0,11,64,15,64.6364,11.1094,47.4,26,23,8,30,0,45,45.41
+2024/2025,Male,ALL,Private,JSS,JSS2,,lga,Offa,North Central,Kwara,Offa,,,670,0,10,79,15,67.0,8.481,44.6667,42,26,8,26,0,53,45.33
+2024/2025,Male,ALL,Private,JSS,JSS3,,lga,Offa,North Central,Kwara,Offa,,,650,0,10,72,15,65.0,9.0278,43.3333,34,23,8,26,0,34,40.42
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Offa,North Central,Kwara,Offa,,,2118,0,31,310,53,68.3226,6.8323,39.9623,128,132,30,136,4,144,42.26
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 2,,lga,Offa,North Central,Kwara,Offa,,,2034,0,30,302,49,67.8,6.7351,41.5102,155,91,23,144,4,174,44.53
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 3,,lga,Offa,North Central,Kwara,Offa,,,1975,0,29,193,49,68.1034,10.2332,40.3061,94,57,26,64,4,121,43.91
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 4,,lga,Offa,North Central,Kwara,Offa,,,1916,0,28,257,49,68.4286,7.4553,39.102,110,94,26,79,4,170,43.26
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 5,,lga,Offa,North Central,Kwara,Offa,,,1927,0,29,249,49,66.4483,7.739,39.3265,125,102,26,83,4,174,46.92
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 6,,lga,Offa,North Central,Kwara,Offa,,,1927,0,29,242,49,66.4483,7.9628,39.3265,121,79,26,79,4,144,43.8
+2024/2025,Male,ALL,Private,SSS,SSS1,SSS1,lga,Offa,North Central,Kwara,Offa,,,517,517,8,57,19,64.625,9.0702,27.2105,26,15,11,19,0,34,43.2
+2024/2025,Male,ALL,Private,SSS,SSS2,,lga,Offa,North Central,Kwara,Offa,,,473,473,7,45,19,67.5714,10.5111,24.8947,26,19,11,23,0,30,52.27
+2024/2025,Male,ALL,Private,SSS,SSS3,,lga,Offa,North Central,Kwara,Offa,,,445,445,7,60,19,63.5714,7.4167,23.4211,34,19,8,19,0,38,43.4
+2024/2025,Male,ALL,Private,Vocational,Tech/Voc,,lga,Offa,North Central,Kwara,Offa,,,92,0,1,19,4,92.0,4.8421,23.0,11,4,4,8,0,8,49.6
+2024/2025,Male,ALL,Public,Adult & Non-Formal,IQS/IQTE,,lga,Offa,North Central,Kwara,Offa,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,ALL,Public,JSS,JSS1,JSS1,lga,Offa,North Central,Kwara,Offa,,,2521,0,28,162,79,90.0357,15.5617,31.9114,87,49,38,79,4,87,44.92
+2024/2025,Male,ALL,Public,JSS,JSS2,,lga,Offa,North Central,Kwara,Offa,,,2377,0,27,166,76,88.037,14.3193,31.2763,79,57,45,76,4,83,44.51
+2024/2025,Male,ALL,Public,JSS,JSS3,,lga,Offa,North Central,Kwara,Offa,,,2305,0,26,234,72,88.6538,9.8504,32.0139,140,98,49,113,4,155,53.79
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Offa,North Central,Kwara,Offa,,,7509,0,84,585,227,89.3929,12.8359,33.0793,359,189,98,279,8,366,48.22
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 2,,lga,Offa,North Central,Kwara,Offa,,,7214,0,81,642,219,89.0617,11.2368,32.9406,374,238,140,245,11,351,48.16
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 3,,lga,Offa,North Central,Kwara,Offa,,,7003,0,78,548,212,89.7821,12.7792,33.033,302,159,94,185,11,329,43.64
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 4,,lga,Offa,North Central,Kwara,Offa,,,6792,0,76,646,208,89.3684,10.5139,32.6538,381,264,113,272,11,359,48.17
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 5,,lga,Offa,North Central,Kwara,Offa,,,6834,0,76,578,208,89.9211,11.8235,32.8558,276,170,98,261,11,351,43.98
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 6,,lga,Offa,North Central,Kwara,Offa,,,6834,0,76,514,208,89.9211,13.2957,32.8558,257,159,87,162,8,295,41.04
+2024/2025,Male,ALL,Public,SSS,SSS1,SSS1,lga,Offa,North Central,Kwara,Offa,,,1833,1833,20,136,121,91.65,13.4779,15.1488,72,53,53,53,4,87,45.67
+2024/2025,Male,ALL,Public,SSS,SSS2,,lga,Offa,North Central,Kwara,Offa,,,1680,1680,19,136,110,88.4211,12.3529,15.2727,76,49,72,57,0,68,47.04
+2024/2025,Male,ALL,Public,SSS,SSS3,,lga,Offa,North Central,Kwara,Offa,,,1578,1578,18,147,106,87.6667,10.7347,14.8868,91,60,53,45,4,98,48.62
+2024/2025,Male,ALL,Public,Vocational,Tech/Voc,,lga,Offa,North Central,Kwara,Offa,,,325,0,4,42,11,81.25,7.7381,29.5455,26,15,8,19,0,23,51.03
+2024/2025,Female,Disabled,Private,Adult & Non-Formal,IQS/IQTE,,lga,Offa,North Central,Kwara,Offa,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,Disabled,Private,JSS,JSS1,JSS1,lga,Offa,North Central,Kwara,Offa,,,42,0,1,4,4,42.0,10.5,10.5,0,0,4,0,0,4,36.0
+2024/2025,Female,Disabled,Private,JSS,JSS2,,lga,Offa,North Central,Kwara,Offa,,,40,0,1,4,4,40.0,10.0,10.0,4,0,0,0,0,4,48.0
+2024/2025,Female,Disabled,Private,JSS,JSS3,,lga,Offa,North Central,Kwara,Offa,,,39,0,1,4,4,39.0,9.75,9.75,0,0,4,0,0,0,16.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Offa,North Central,Kwara,Offa,,,121,0,2,19,4,60.5,6.3684,30.25,8,8,4,8,0,8,46.4
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 2,,lga,Offa,North Central,Kwara,Offa,,,117,0,2,19,4,58.5,6.1579,29.25,11,8,0,8,0,11,40.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 3,,lga,Offa,North Central,Kwara,Offa,,,113,0,2,11,4,56.5,10.2727,28.25,4,4,4,4,0,8,48.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 4,,lga,Offa,North Central,Kwara,Offa,,,110,0,2,15,4,55.0,7.3333,27.5,8,4,4,4,0,11,52.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 5,,lga,Offa,North Central,Kwara,Offa,,,110,0,2,15,4,55.0,7.3333,27.5,8,8,4,4,0,11,55.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 6,,lga,Offa,North Central,Kwara,Offa,,,111,0,2,15,4,55.5,7.4,27.75,8,4,4,4,0,8,47.0
+2024/2025,Female,Disabled,Private,SSS,SSS1,SSS1,lga,Offa,North Central,Kwara,Offa,,,28,28,0,4,4,0.0,7.0,7.0,0,0,4,0,0,4,36.0
+2024/2025,Female,Disabled,Private,SSS,SSS2,,lga,Offa,North Central,Kwara,Offa,,,26,26,0,4,4,0.0,6.5,6.5,4,0,4,0,0,4,64.0
+2024/2025,Female,Disabled,Private,SSS,SSS3,,lga,Offa,North Central,Kwara,Offa,,,24,24,0,4,4,0.0,6.0,6.0,4,0,0,0,0,4,48.0
+2024/2025,Female,Disabled,Private,Vocational,Tech/Voc,,lga,Offa,North Central,Kwara,Offa,,,3,0,0,4,4,0.0,0.75,0.75,4,0,4,0,0,0,44.0
+2024/2025,Female,Disabled,Public,Adult & Non-Formal,IQS/IQTE,,lga,Offa,North Central,Kwara,Offa,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,Disabled,Public,JSS,JSS1,JSS1,lga,Offa,North Central,Kwara,Offa,,,151,0,2,11,4,75.5,13.7273,37.75,8,4,0,4,0,8,41.33
+2024/2025,Female,Disabled,Public,JSS,JSS2,,lga,Offa,North Central,Kwara,Offa,,,143,0,2,11,4,71.5,13.0,35.75,4,4,4,4,0,4,41.33
+2024/2025,Female,Disabled,Public,JSS,JSS3,,lga,Offa,North Central,Kwara,Offa,,,138,0,2,15,4,69.0,9.2,34.5,8,8,4,8,0,11,59.0
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Offa,North Central,Kwara,Offa,,,431,0,5,34,11,86.2,12.6765,39.1818,23,11,4,15,0,23,48.44
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 2,,lga,Offa,North Central,Kwara,Offa,,,414,0,5,38,11,82.8,10.8947,37.6364,23,15,8,15,0,19,48.67
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 3,,lga,Offa,North Central,Kwara,Offa,,,402,0,4,30,11,100.5,13.4,36.5455,15,8,4,11,0,19,40.83
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 4,,lga,Offa,North Central,Kwara,Offa,,,389,0,4,38,11,97.25,10.2368,35.3636,23,15,8,15,0,23,50.67
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 5,,lga,Offa,North Central,Kwara,Offa,,,392,0,4,34,11,98.0,11.5294,35.6364,15,11,4,15,0,19,40.0
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 6,,lga,Offa,North Central,Kwara,Offa,,,392,0,4,30,11,98.0,13.0667,35.6364,15,8,4,11,0,19,40.83
+2024/2025,Female,Disabled,Public,SSS,SSS1,SSS1,lga,Offa,North Central,Kwara,Offa,,,101,101,1,8,8,101.0,12.625,12.625,4,4,4,4,0,4,46.0
+2024/2025,Female,Disabled,Public,SSS,SSS2,,lga,Offa,North Central,Kwara,Offa,,,92,92,1,8,8,92.0,11.5,11.5,4,4,4,4,0,4,46.0
+2024/2025,Female,Disabled,Public,SSS,SSS3,,lga,Offa,North Central,Kwara,Offa,,,87,87,1,8,8,87.0,10.875,10.875,4,4,4,4,0,4,46.0
+2024/2025,Female,Disabled,Public,Vocational,Tech/Voc,,lga,Offa,North Central,Kwara,Offa,,,11,0,0,4,4,0.0,2.75,2.75,4,0,4,0,0,4,64.0
+2024/2025,Male,Disabled,Private,Adult & Non-Formal,IQS/IQTE,,lga,Offa,North Central,Kwara,Offa,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,Disabled,Private,JSS,JSS1,JSS1,lga,Offa,North Central,Kwara,Offa,,,46,0,1,4,4,46.0,11.5,11.5,0,0,4,0,0,4,36.0
+2024/2025,Male,Disabled,Private,JSS,JSS2,,lga,Offa,North Central,Kwara,Offa,,,43,0,1,8,4,43.0,5.375,10.75,4,4,0,4,0,4,38.0
+2024/2025,Male,Disabled,Private,JSS,JSS3,,lga,Offa,North Central,Kwara,Offa,,,42,0,1,4,4,42.0,10.5,10.5,0,0,4,0,0,0,16.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Offa,North Central,Kwara,Offa,,,138,0,2,19,4,69.0,7.2632,34.5,8,8,4,8,0,8,46.4
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 2,,lga,Offa,North Central,Kwara,Offa,,,132,0,2,19,4,66.0,6.9474,33.0,11,8,0,8,0,11,40.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 3,,lga,Offa,North Central,Kwara,Offa,,,128,0,2,11,4,64.0,11.6364,32.0,4,4,4,4,0,8,48.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 4,,lga,Offa,North Central,Kwara,Offa,,,125,0,2,15,4,62.5,8.3333,31.25,8,4,4,4,0,11,52.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 5,,lga,Offa,North Central,Kwara,Offa,,,125,0,2,15,4,62.5,8.3333,31.25,8,8,4,4,0,11,55.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 6,,lga,Offa,North Central,Kwara,Offa,,,125,0,2,15,4,62.5,8.3333,31.25,8,4,4,4,0,8,47.0
+2024/2025,Male,Disabled,Private,SSS,SSS1,SSS1,lga,Offa,North Central,Kwara,Offa,,,33,33,0,4,4,0.0,8.25,8.25,0,0,4,0,0,4,36.0
+2024/2025,Male,Disabled,Private,SSS,SSS2,,lga,Offa,North Central,Kwara,Offa,,,30,30,0,4,4,0.0,7.5,7.5,4,0,4,0,0,4,64.0
+2024/2025,Male,Disabled,Private,SSS,SSS3,,lga,Offa,North Central,Kwara,Offa,,,29,29,0,4,4,0.0,7.25,7.25,4,0,0,0,0,4,48.0
+2024/2025,Male,Disabled,Private,Vocational,Tech/Voc,,lga,Offa,North Central,Kwara,Offa,,,6,0,0,4,4,0.0,1.5,1.5,4,0,4,0,0,0,44.0
+2024/2025,Male,Disabled,Public,Adult & Non-Formal,IQS/IQTE,,lga,Offa,North Central,Kwara,Offa,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,Disabled,Public,JSS,JSS1,JSS1,lga,Offa,North Central,Kwara,Offa,,,163,0,2,11,4,81.5,14.8182,40.75,8,4,0,4,0,8,41.33
+2024/2025,Male,Disabled,Public,JSS,JSS2,,lga,Offa,North Central,Kwara,Offa,,,154,0,2,11,4,77.0,14.0,38.5,4,4,4,4,0,4,41.33
+2024/2025,Male,Disabled,Public,JSS,JSS3,,lga,Offa,North Central,Kwara,Offa,,,150,0,2,15,4,75.0,10.0,37.5,8,8,4,8,0,11,59.0
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Offa,North Central,Kwara,Offa,,,488,0,5,38,15,97.6,12.8421,32.5333,23,11,8,19,0,23,48.4
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 2,,lga,Offa,North Central,Kwara,Offa,,,469,0,5,42,15,93.8,11.1667,31.2667,23,15,11,15,0,23,48.36
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 3,,lga,Offa,North Central,Kwara,Offa,,,455,0,5,34,15,91.0,13.3824,30.3333,19,11,8,11,0,19,44.0
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 4,,lga,Offa,North Central,Kwara,Offa,,,442,0,5,42,15,88.4,10.5238,29.4667,23,15,8,19,0,23,45.82
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 5,,lga,Offa,North Central,Kwara,Offa,,,445,0,5,38,15,89.0,11.7105,29.6667,19,11,8,19,0,23,45.6
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 6,,lga,Offa,North Central,Kwara,Offa,,,444,0,5,34,15,88.8,13.0588,29.6,15,11,8,11,0,19,40.89
+2024/2025,Male,Disabled,Public,SSS,SSS1,SSS1,lga,Offa,North Central,Kwara,Offa,,,119,119,1,8,8,119.0,14.875,14.875,4,4,4,4,0,4,46.0
+2024/2025,Male,Disabled,Public,SSS,SSS2,,lga,Offa,North Central,Kwara,Offa,,,109,109,1,8,8,109.0,13.625,13.625,4,4,4,4,0,4,46.0
+2024/2025,Male,Disabled,Public,SSS,SSS3,,lga,Offa,North Central,Kwara,Offa,,,103,103,1,11,8,103.0,9.3636,12.875,8,4,4,4,0,8,49.33
+2024/2025,Male,Disabled,Public,Vocational,Tech/Voc,,lga,Offa,North Central,Kwara,Offa,,,21,0,0,4,4,0.0,5.25,5.25,4,0,4,0,0,4,64.0

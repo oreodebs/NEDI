@@ -1,0 +1,1201 @@
+session,gender,disability,school_type,school_level,class_grade,qualification_group,qualification_status,loc_level,loc_label,zone,state,lga,ward,school,student_count,teacher_count,pupil_teacher_ratio
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,ward,Bolori I,North East,Borno,Maiduguri,Bolori I,,6798,161,42.2236
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,ward,Bolori I,North East,Borno,Maiduguri,Bolori I,,429,10,42.9
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Bolori I,North East,Borno,Maiduguri,Bolori I,,2409,69,34.913
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Bolori I,North East,Borno,Maiduguri,Bolori I,,165,5,33.0
+2024/2025,Female,ALL,Public,JSS,,Qualified,Qualified,ward,Bolori I,North East,Borno,Maiduguri,Bolori I,,2112,61,34.623
+2024/2025,Female,Disabled,Public,JSS,,Qualified,Qualified,ward,Bolori I,North East,Borno,Maiduguri,Bolori I,,132,4,33.0
+2024/2025,Female,ALL,Public,JSS,,Unqualified,Unqualified,ward,Bolori I,North East,Borno,Maiduguri,Bolori I,,759,16,47.4375
+2024/2025,Female,Disabled,Public,JSS,,Unqualified,Unqualified,ward,Bolori I,North East,Borno,Maiduguri,Bolori I,,33,1,33.0
+2024/2025,Female,ALL,Public,SSS,,Qualified,Qualified,ward,Bolori I,North East,Borno,Maiduguri,Bolori I,,2013,56,35.9464
+2024/2025,Female,Disabled,Public,SSS,,Qualified,Qualified,ward,Bolori I,North East,Borno,Maiduguri,Bolori I,,132,4,33.0
+2024/2025,Female,ALL,Public,SSS,,Unqualified,Unqualified,ward,Bolori I,North East,Borno,Maiduguri,Bolori I,,693,17,40.7647
+2024/2025,Female,Disabled,Public,SSS,,Unqualified,Unqualified,ward,Bolori I,North East,Borno,Maiduguri,Bolori I,,33,1,33.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,ward,Bolori I,North East,Borno,Maiduguri,Bolori I,,462,10,46.2
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,ward,Bolori I,North East,Borno,Maiduguri,Bolori I,,33,1,33.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Bolori I,North East,Borno,Maiduguri,Bolori I,,165,5,33.0
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Bolori I,North East,Borno,Maiduguri,Bolori I,,0,0,0.0
+2024/2025,Female,ALL,Public,Vocational,,Qualified,Qualified,ward,Bolori I,North East,Borno,Maiduguri,Bolori I,,363,10,36.3
+2024/2025,Female,Disabled,Public,Vocational,,Qualified,Qualified,ward,Bolori I,North East,Borno,Maiduguri,Bolori I,,33,1,33.0
+2024/2025,Female,ALL,Public,Vocational,,Unqualified,Unqualified,ward,Bolori I,North East,Borno,Maiduguri,Bolori I,,132,4,33.0
+2024/2025,Female,Disabled,Public,Vocational,,Unqualified,Unqualified,ward,Bolori I,North East,Borno,Maiduguri,Bolori I,,0,0,0.0
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,ward,Bolori II,North East,Borno,Maiduguri,Bolori II,,3663,121,30.2727
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,ward,Bolori II,North East,Borno,Maiduguri,Bolori II,,231,8,28.875
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Bolori II,North East,Borno,Maiduguri,Bolori II,,1287,31,41.5161
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Bolori II,North East,Borno,Maiduguri,Bolori II,,99,2,49.5
+2024/2025,Female,ALL,Public,JSS,,Qualified,Qualified,ward,Bolori II,North East,Borno,Maiduguri,Bolori II,,1122,24,46.75
+2024/2025,Female,Disabled,Public,JSS,,Qualified,Qualified,ward,Bolori II,North East,Borno,Maiduguri,Bolori II,,66,1,66.0
+2024/2025,Female,ALL,Public,JSS,,Unqualified,Unqualified,ward,Bolori II,North East,Borno,Maiduguri,Bolori II,,396,12,33.0
+2024/2025,Female,Disabled,Public,JSS,,Unqualified,Unqualified,ward,Bolori II,North East,Borno,Maiduguri,Bolori II,,33,1,33.0
+2024/2025,Female,ALL,Public,SSS,,Qualified,Qualified,ward,Bolori II,North East,Borno,Maiduguri,Bolori II,,1056,30,35.2
+2024/2025,Female,Disabled,Public,SSS,,Qualified,Qualified,ward,Bolori II,North East,Borno,Maiduguri,Bolori II,,66,2,33.0
+2024/2025,Female,ALL,Public,SSS,,Unqualified,Unqualified,ward,Bolori II,North East,Borno,Maiduguri,Bolori II,,363,9,40.3333
+2024/2025,Female,Disabled,Public,SSS,,Unqualified,Unqualified,ward,Bolori II,North East,Borno,Maiduguri,Bolori II,,33,1,33.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,ward,Bolori II,North East,Borno,Maiduguri,Bolori II,,264,8,33.0
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,ward,Bolori II,North East,Borno,Maiduguri,Bolori II,,33,1,33.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Bolori II,North East,Borno,Maiduguri,Bolori II,,99,2,49.5
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Bolori II,North East,Borno,Maiduguri,Bolori II,,0,0,0.0
+2024/2025,Female,ALL,Public,Vocational,,Qualified,Qualified,ward,Bolori II,North East,Borno,Maiduguri,Bolori II,,198,5,39.6
+2024/2025,Female,Disabled,Public,Vocational,,Qualified,Qualified,ward,Bolori II,North East,Borno,Maiduguri,Bolori II,,0,0,0.0
+2024/2025,Female,ALL,Public,Vocational,,Unqualified,Unqualified,ward,Bolori II,North East,Borno,Maiduguri,Bolori II,,66,2,33.0
+2024/2025,Female,Disabled,Public,Vocational,,Unqualified,Unqualified,ward,Bolori II,North East,Borno,Maiduguri,Bolori II,,0,0,0.0
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,ward,Bulablin,North East,Borno,Maiduguri,Bulablin,,4125,95,43.4211
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,ward,Bulablin,North East,Borno,Maiduguri,Bulablin,,264,6,44.0
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Bulablin,North East,Borno,Maiduguri,Bulablin,,1452,40,36.3
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Bulablin,North East,Borno,Maiduguri,Bulablin,,99,3,33.0
+2024/2025,Female,ALL,Public,JSS,,Qualified,Qualified,ward,Bulablin,North East,Borno,Maiduguri,Bulablin,,1287,37,34.7838
+2024/2025,Female,Disabled,Public,JSS,,Qualified,Qualified,ward,Bulablin,North East,Borno,Maiduguri,Bulablin,,99,3,33.0
+2024/2025,Female,ALL,Public,JSS,,Unqualified,Unqualified,ward,Bulablin,North East,Borno,Maiduguri,Bulablin,,462,13,35.5385
+2024/2025,Female,Disabled,Public,JSS,,Unqualified,Unqualified,ward,Bulablin,North East,Borno,Maiduguri,Bulablin,,33,1,33.0
+2024/2025,Female,ALL,Public,SSS,,Qualified,Qualified,ward,Bulablin,North East,Borno,Maiduguri,Bulablin,,1221,32,38.1562
+2024/2025,Female,Disabled,Public,SSS,,Qualified,Qualified,ward,Bulablin,North East,Borno,Maiduguri,Bulablin,,66,2,33.0
+2024/2025,Female,ALL,Public,SSS,,Unqualified,Unqualified,ward,Bulablin,North East,Borno,Maiduguri,Bulablin,,429,10,42.9
+2024/2025,Female,Disabled,Public,SSS,,Unqualified,Unqualified,ward,Bulablin,North East,Borno,Maiduguri,Bulablin,,33,1,33.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,ward,Bulablin,North East,Borno,Maiduguri,Bulablin,,297,7,42.4286
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,ward,Bulablin,North East,Borno,Maiduguri,Bulablin,,33,1,33.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Bulablin,North East,Borno,Maiduguri,Bulablin,,99,2,49.5
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Bulablin,North East,Borno,Maiduguri,Bulablin,,0,0,0.0
+2024/2025,Female,ALL,Public,Vocational,,Qualified,Qualified,ward,Bulablin,North East,Borno,Maiduguri,Bulablin,,198,5,39.6
+2024/2025,Female,Disabled,Public,Vocational,,Qualified,Qualified,ward,Bulablin,North East,Borno,Maiduguri,Bulablin,,0,0,0.0
+2024/2025,Female,ALL,Public,Vocational,,Unqualified,Unqualified,ward,Bulablin,North East,Borno,Maiduguri,Bulablin,,66,2,33.0
+2024/2025,Female,Disabled,Public,Vocational,,Unqualified,Unqualified,ward,Bulablin,North East,Borno,Maiduguri,Bulablin,,0,0,0.0
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,ward,Alau,North East,Borno,Jere,Alau,,5115,147,34.7959
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,ward,Alau,North East,Borno,Jere,Alau,,330,9,36.6667
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Alau,North East,Borno,Jere,Alau,,1782,50,35.64
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Alau,North East,Borno,Jere,Alau,,132,4,33.0
+2024/2025,Female,ALL,Public,JSS,,Qualified,Qualified,ward,Alau,North East,Borno,Jere,Alau,,1584,43,36.8372
+2024/2025,Female,Disabled,Public,JSS,,Qualified,Qualified,ward,Alau,North East,Borno,Jere,Alau,,99,3,33.0
+2024/2025,Female,ALL,Public,JSS,,Unqualified,Unqualified,ward,Alau,North East,Borno,Jere,Alau,,561,18,31.1667
+2024/2025,Female,Disabled,Public,JSS,,Unqualified,Unqualified,ward,Alau,North East,Borno,Jere,Alau,,33,1,33.0
+2024/2025,Female,ALL,Public,SSS,,Qualified,Qualified,ward,Alau,North East,Borno,Jere,Alau,,1485,39,38.0769
+2024/2025,Female,Disabled,Public,SSS,,Qualified,Qualified,ward,Alau,North East,Borno,Jere,Alau,,99,3,33.0
+2024/2025,Female,ALL,Public,SSS,,Unqualified,Unqualified,ward,Alau,North East,Borno,Jere,Alau,,528,15,35.2
+2024/2025,Female,Disabled,Public,SSS,,Unqualified,Unqualified,ward,Alau,North East,Borno,Jere,Alau,,33,1,33.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,ward,Alau,North East,Borno,Jere,Alau,,363,11,33.0
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,ward,Alau,North East,Borno,Jere,Alau,,33,1,33.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Alau,North East,Borno,Jere,Alau,,132,4,33.0
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Alau,North East,Borno,Jere,Alau,,0,0,0.0
+2024/2025,Female,ALL,Public,Vocational,,Qualified,Qualified,ward,Alau,North East,Borno,Jere,Alau,,264,8,33.0
+2024/2025,Female,Disabled,Public,Vocational,,Qualified,Qualified,ward,Alau,North East,Borno,Jere,Alau,,33,1,33.0
+2024/2025,Female,ALL,Public,Vocational,,Unqualified,Unqualified,ward,Alau,North East,Borno,Jere,Alau,,99,3,33.0
+2024/2025,Female,Disabled,Public,Vocational,,Unqualified,Unqualified,ward,Alau,North East,Borno,Jere,Alau,,0,0,0.0
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,ward,Bale Galtimari,North East,Borno,Jere,Bale Galtimari,,3531,81,43.5926
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,ward,Bale Galtimari,North East,Borno,Jere,Bale Galtimari,,231,5,46.2
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Bale Galtimari,North East,Borno,Jere,Bale Galtimari,,1254,34,36.8824
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Bale Galtimari,North East,Borno,Jere,Bale Galtimari,,66,2,33.0
+2024/2025,Female,ALL,Public,JSS,,Qualified,Qualified,ward,Bale Galtimari,North East,Borno,Jere,Bale Galtimari,,1089,32,34.0312
+2024/2025,Female,Disabled,Public,JSS,,Qualified,Qualified,ward,Bale Galtimari,North East,Borno,Jere,Bale Galtimari,,66,2,33.0
+2024/2025,Female,ALL,Public,JSS,,Unqualified,Unqualified,ward,Bale Galtimari,North East,Borno,Jere,Bale Galtimari,,396,11,36.0
+2024/2025,Female,Disabled,Public,JSS,,Unqualified,Unqualified,ward,Bale Galtimari,North East,Borno,Jere,Bale Galtimari,,33,1,33.0
+2024/2025,Female,ALL,Public,SSS,,Qualified,Qualified,ward,Bale Galtimari,North East,Borno,Jere,Bale Galtimari,,1023,33,31.0
+2024/2025,Female,Disabled,Public,SSS,,Qualified,Qualified,ward,Bale Galtimari,North East,Borno,Jere,Bale Galtimari,,66,2,33.0
+2024/2025,Female,ALL,Public,SSS,,Unqualified,Unqualified,ward,Bale Galtimari,North East,Borno,Jere,Bale Galtimari,,363,9,40.3333
+2024/2025,Female,Disabled,Public,SSS,,Unqualified,Unqualified,ward,Bale Galtimari,North East,Borno,Jere,Bale Galtimari,,33,1,33.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,ward,Bale Galtimari,North East,Borno,Jere,Bale Galtimari,,231,6,38.5
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,ward,Bale Galtimari,North East,Borno,Jere,Bale Galtimari,,0,0,0.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Bale Galtimari,North East,Borno,Jere,Bale Galtimari,,99,3,33.0
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Bale Galtimari,North East,Borno,Jere,Bale Galtimari,,0,0,0.0
+2024/2025,Female,ALL,Public,Vocational,,Qualified,Qualified,ward,Bale Galtimari,North East,Borno,Jere,Bale Galtimari,,198,6,33.0
+2024/2025,Female,Disabled,Public,Vocational,,Qualified,Qualified,ward,Bale Galtimari,North East,Borno,Jere,Bale Galtimari,,0,0,0.0
+2024/2025,Female,ALL,Public,Vocational,,Unqualified,Unqualified,ward,Bale Galtimari,North East,Borno,Jere,Bale Galtimari,,66,2,33.0
+2024/2025,Female,Disabled,Public,Vocational,,Unqualified,Unqualified,ward,Bale Galtimari,North East,Borno,Jere,Bale Galtimari,,0,0,0.0
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,ward,Dala lawanti,North East,Borno,Jere,Dala lawanti,,7722,167,46.2395
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,ward,Dala lawanti,North East,Borno,Jere,Dala lawanti,,495,11,45.0
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Dala lawanti,North East,Borno,Jere,Dala lawanti,,2706,63,42.9524
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Dala lawanti,North East,Borno,Jere,Dala lawanti,,165,4,41.25
+2024/2025,Female,ALL,Public,JSS,,Qualified,Qualified,ward,Dala lawanti,North East,Borno,Jere,Dala lawanti,,2409,76,31.6974
+2024/2025,Female,Disabled,Public,JSS,,Qualified,Qualified,ward,Dala lawanti,North East,Borno,Jere,Dala lawanti,,165,5,33.0
+2024/2025,Female,ALL,Public,JSS,,Unqualified,Unqualified,ward,Dala lawanti,North East,Borno,Jere,Dala lawanti,,858,25,34.32
+2024/2025,Female,Disabled,Public,JSS,,Unqualified,Unqualified,ward,Dala lawanti,North East,Borno,Jere,Dala lawanti,,66,2,33.0
+2024/2025,Female,ALL,Public,SSS,,Qualified,Qualified,ward,Dala lawanti,North East,Borno,Jere,Dala lawanti,,2277,68,33.4853
+2024/2025,Female,Disabled,Public,SSS,,Qualified,Qualified,ward,Dala lawanti,North East,Borno,Jere,Dala lawanti,,132,4,33.0
+2024/2025,Female,ALL,Public,SSS,,Unqualified,Unqualified,ward,Dala lawanti,North East,Borno,Jere,Dala lawanti,,792,22,36.0
+2024/2025,Female,Disabled,Public,SSS,,Unqualified,Unqualified,ward,Dala lawanti,North East,Borno,Jere,Dala lawanti,,66,2,33.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,ward,Dala lawanti,North East,Borno,Jere,Dala lawanti,,528,12,44.0
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,ward,Dala lawanti,North East,Borno,Jere,Dala lawanti,,33,1,33.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Dala lawanti,North East,Borno,Jere,Dala lawanti,,198,6,33.0
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Dala lawanti,North East,Borno,Jere,Dala lawanti,,0,0,0.0
+2024/2025,Female,ALL,Public,Vocational,,Qualified,Qualified,ward,Dala lawanti,North East,Borno,Jere,Dala lawanti,,396,11,36.0
+2024/2025,Female,Disabled,Public,Vocational,,Qualified,Qualified,ward,Dala lawanti,North East,Borno,Jere,Dala lawanti,,33,1,33.0
+2024/2025,Female,ALL,Public,Vocational,,Unqualified,Unqualified,ward,Dala lawanti,North East,Borno,Jere,Dala lawanti,,132,4,33.0
+2024/2025,Female,Disabled,Public,Vocational,,Unqualified,Unqualified,ward,Dala lawanti,North East,Borno,Jere,Dala lawanti,,0,0,0.0
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,ward,Buratai,North East,Borno,Biu,Buratai,,3531,119,29.6723
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,ward,Buratai,North East,Borno,Biu,Buratai,,231,8,28.875
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Buratai,North East,Borno,Biu,Buratai,,1254,37,33.8919
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Buratai,North East,Borno,Biu,Buratai,,66,2,33.0
+2024/2025,Female,ALL,Public,JSS,,Qualified,Qualified,ward,Buratai,North East,Borno,Biu,Buratai,,1089,32,34.0312
+2024/2025,Female,Disabled,Public,JSS,,Qualified,Qualified,ward,Buratai,North East,Borno,Biu,Buratai,,66,2,33.0
+2024/2025,Female,ALL,Public,JSS,,Unqualified,Unqualified,ward,Buratai,North East,Borno,Biu,Buratai,,396,9,44.0
+2024/2025,Female,Disabled,Public,JSS,,Unqualified,Unqualified,ward,Buratai,North East,Borno,Biu,Buratai,,33,1,33.0
+2024/2025,Female,ALL,Public,SSS,,Qualified,Qualified,ward,Buratai,North East,Borno,Biu,Buratai,,1023,22,46.5
+2024/2025,Female,Disabled,Public,SSS,,Qualified,Qualified,ward,Buratai,North East,Borno,Biu,Buratai,,66,1,66.0
+2024/2025,Female,ALL,Public,SSS,,Unqualified,Unqualified,ward,Buratai,North East,Borno,Biu,Buratai,,363,10,36.3
+2024/2025,Female,Disabled,Public,SSS,,Unqualified,Unqualified,ward,Buratai,North East,Borno,Biu,Buratai,,33,1,33.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,ward,Buratai,North East,Borno,Biu,Buratai,,231,7,33.0
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,ward,Buratai,North East,Borno,Biu,Buratai,,0,0,0.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Buratai,North East,Borno,Biu,Buratai,,99,3,33.0
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Buratai,North East,Borno,Biu,Buratai,,0,0,0.0
+2024/2025,Female,ALL,Public,Vocational,,Qualified,Qualified,ward,Buratai,North East,Borno,Biu,Buratai,,198,5,39.6
+2024/2025,Female,Disabled,Public,Vocational,,Qualified,Qualified,ward,Buratai,North East,Borno,Biu,Buratai,,0,0,0.0
+2024/2025,Female,ALL,Public,Vocational,,Unqualified,Unqualified,ward,Buratai,North East,Borno,Biu,Buratai,,66,2,33.0
+2024/2025,Female,Disabled,Public,Vocational,,Unqualified,Unqualified,ward,Buratai,North East,Borno,Biu,Buratai,,0,0,0.0
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,ward,Dadin Kowa,North East,Borno,Biu,Dadin Kowa,,4422,139,31.8129
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,ward,Dadin Kowa,North East,Borno,Biu,Dadin Kowa,,297,9,33.0
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Dadin Kowa,North East,Borno,Biu,Dadin Kowa,,1551,38,40.8158
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Dadin Kowa,North East,Borno,Biu,Dadin Kowa,,99,2,49.5
+2024/2025,Female,ALL,Public,JSS,,Qualified,Qualified,ward,Dadin Kowa,North East,Borno,Biu,Dadin Kowa,,1386,33,42.0
+2024/2025,Female,Disabled,Public,JSS,,Qualified,Qualified,ward,Dadin Kowa,North East,Borno,Biu,Dadin Kowa,,99,2,49.5
+2024/2025,Female,ALL,Public,JSS,,Unqualified,Unqualified,ward,Dadin Kowa,North East,Borno,Biu,Dadin Kowa,,495,17,29.1176
+2024/2025,Female,Disabled,Public,JSS,,Unqualified,Unqualified,ward,Dadin Kowa,North East,Borno,Biu,Dadin Kowa,,33,1,33.0
+2024/2025,Female,ALL,Public,SSS,,Qualified,Qualified,ward,Dadin Kowa,North East,Borno,Biu,Dadin Kowa,,1287,34,37.8529
+2024/2025,Female,Disabled,Public,SSS,,Qualified,Qualified,ward,Dadin Kowa,North East,Borno,Biu,Dadin Kowa,,99,3,33.0
+2024/2025,Female,ALL,Public,SSS,,Unqualified,Unqualified,ward,Dadin Kowa,North East,Borno,Biu,Dadin Kowa,,462,15,30.8
+2024/2025,Female,Disabled,Public,SSS,,Unqualified,Unqualified,ward,Dadin Kowa,North East,Borno,Biu,Dadin Kowa,,33,1,33.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,ward,Dadin Kowa,North East,Borno,Biu,Dadin Kowa,,297,7,42.4286
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,ward,Dadin Kowa,North East,Borno,Biu,Dadin Kowa,,33,1,33.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Dadin Kowa,North East,Borno,Biu,Dadin Kowa,,99,3,33.0
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Dadin Kowa,North East,Borno,Biu,Dadin Kowa,,0,0,0.0
+2024/2025,Female,ALL,Public,Vocational,,Qualified,Qualified,ward,Dadin Kowa,North East,Borno,Biu,Dadin Kowa,,231,7,33.0
+2024/2025,Female,Disabled,Public,Vocational,,Qualified,Qualified,ward,Dadin Kowa,North East,Borno,Biu,Dadin Kowa,,0,0,0.0
+2024/2025,Female,ALL,Public,Vocational,,Unqualified,Unqualified,ward,Dadin Kowa,North East,Borno,Biu,Dadin Kowa,,66,2,33.0
+2024/2025,Female,Disabled,Public,Vocational,,Unqualified,Unqualified,ward,Dadin Kowa,North East,Borno,Biu,Dadin Kowa,,0,0,0.0
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,ward,Dugja,North East,Borno,Biu,Dugja,,8481,235,36.0894
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,ward,Dugja,North East,Borno,Biu,Dugja,,561,16,35.0625
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Dugja,North East,Borno,Biu,Dugja,,2970,84,35.3571
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Dugja,North East,Borno,Biu,Dugja,,198,6,33.0
+2024/2025,Female,ALL,Public,JSS,,Qualified,Qualified,ward,Dugja,North East,Borno,Biu,Dugja,,2640,73,36.1644
+2024/2025,Female,Disabled,Public,JSS,,Qualified,Qualified,ward,Dugja,North East,Borno,Biu,Dugja,,165,5,33.0
+2024/2025,Female,ALL,Public,JSS,,Unqualified,Unqualified,ward,Dugja,North East,Borno,Biu,Dugja,,924,25,36.96
+2024/2025,Female,Disabled,Public,JSS,,Unqualified,Unqualified,ward,Dugja,North East,Borno,Biu,Dugja,,66,2,33.0
+2024/2025,Female,ALL,Public,SSS,,Qualified,Qualified,ward,Dugja,North East,Borno,Biu,Dugja,,2475,77,32.1429
+2024/2025,Female,Disabled,Public,SSS,,Qualified,Qualified,ward,Dugja,North East,Borno,Biu,Dugja,,165,5,33.0
+2024/2025,Female,ALL,Public,SSS,,Unqualified,Unqualified,ward,Dugja,North East,Borno,Biu,Dugja,,858,19,45.1579
+2024/2025,Female,Disabled,Public,SSS,,Unqualified,Unqualified,ward,Dugja,North East,Borno,Biu,Dugja,,66,1,66.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,ward,Dugja,North East,Borno,Biu,Dugja,,594,13,45.6923
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,ward,Dugja,North East,Borno,Biu,Dugja,,33,1,33.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Dugja,North East,Borno,Biu,Dugja,,198,4,49.5
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Dugja,North East,Borno,Biu,Dugja,,0,0,0.0
+2024/2025,Female,ALL,Public,Vocational,,Qualified,Qualified,ward,Dugja,North East,Borno,Biu,Dugja,,429,13,33.0
+2024/2025,Female,Disabled,Public,Vocational,,Qualified,Qualified,ward,Dugja,North East,Borno,Biu,Dugja,,33,1,33.0
+2024/2025,Female,ALL,Public,Vocational,,Unqualified,Unqualified,ward,Dugja,North East,Borno,Biu,Dugja,,165,5,33.0
+2024/2025,Female,Disabled,Public,Vocational,,Unqualified,Unqualified,ward,Dugja,North East,Borno,Biu,Dugja,,0,0,0.0
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,ward,Ashigashiya,North East,Borno,Gwoza,Ashigashiya,,4356,105,41.4857
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,ward,Ashigashiya,North East,Borno,Gwoza,Ashigashiya,,297,7,42.4286
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Ashigashiya,North East,Borno,Gwoza,Ashigashiya,,1518,52,29.1923
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Ashigashiya,North East,Borno,Gwoza,Ashigashiya,,99,3,33.0
+2024/2025,Female,ALL,Public,JSS,,Qualified,Qualified,ward,Ashigashiya,North East,Borno,Gwoza,Ashigashiya,,1353,35,38.6571
+2024/2025,Female,Disabled,Public,JSS,,Qualified,Qualified,ward,Ashigashiya,North East,Borno,Gwoza,Ashigashiya,,99,3,33.0
+2024/2025,Female,ALL,Public,JSS,,Unqualified,Unqualified,ward,Ashigashiya,North East,Borno,Gwoza,Ashigashiya,,462,14,33.0
+2024/2025,Female,Disabled,Public,JSS,,Unqualified,Unqualified,ward,Ashigashiya,North East,Borno,Gwoza,Ashigashiya,,33,1,33.0
+2024/2025,Female,ALL,Public,SSS,,Qualified,Qualified,ward,Ashigashiya,North East,Borno,Gwoza,Ashigashiya,,1287,29,44.3793
+2024/2025,Female,Disabled,Public,SSS,,Qualified,Qualified,ward,Ashigashiya,North East,Borno,Gwoza,Ashigashiya,,99,2,49.5
+2024/2025,Female,ALL,Public,SSS,,Unqualified,Unqualified,ward,Ashigashiya,North East,Borno,Gwoza,Ashigashiya,,462,14,33.0
+2024/2025,Female,Disabled,Public,SSS,,Unqualified,Unqualified,ward,Ashigashiya,North East,Borno,Gwoza,Ashigashiya,,33,1,33.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,ward,Ashigashiya,North East,Borno,Gwoza,Ashigashiya,,297,7,42.4286
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,ward,Ashigashiya,North East,Borno,Gwoza,Ashigashiya,,33,1,33.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Ashigashiya,North East,Borno,Gwoza,Ashigashiya,,99,3,33.0
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Ashigashiya,North East,Borno,Gwoza,Ashigashiya,,0,0,0.0
+2024/2025,Female,ALL,Public,Vocational,,Qualified,Qualified,ward,Ashigashiya,North East,Borno,Gwoza,Ashigashiya,,231,7,33.0
+2024/2025,Female,Disabled,Public,Vocational,,Qualified,Qualified,ward,Ashigashiya,North East,Borno,Gwoza,Ashigashiya,,0,0,0.0
+2024/2025,Female,ALL,Public,Vocational,,Unqualified,Unqualified,ward,Ashigashiya,North East,Borno,Gwoza,Ashigashiya,,66,2,33.0
+2024/2025,Female,Disabled,Public,Vocational,,Unqualified,Unqualified,ward,Ashigashiya,North East,Borno,Gwoza,Ashigashiya,,0,0,0.0
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,ward,Bita / Izge,North East,Borno,Gwoza,Bita / Izge,,5874,137,42.8759
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,ward,Bita / Izge,North East,Borno,Gwoza,Bita / Izge,,396,9,44.0
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Bita / Izge,North East,Borno,Gwoza,Bita / Izge,,2079,67,31.0299
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Bita / Izge,North East,Borno,Gwoza,Bita / Izge,,132,4,33.0
+2024/2025,Female,ALL,Public,JSS,,Qualified,Qualified,ward,Bita / Izge,North East,Borno,Gwoza,Bita / Izge,,1815,41,44.2683
+2024/2025,Female,Disabled,Public,JSS,,Qualified,Qualified,ward,Bita / Izge,North East,Borno,Gwoza,Bita / Izge,,132,3,44.0
+2024/2025,Female,ALL,Public,JSS,,Unqualified,Unqualified,ward,Bita / Izge,North East,Borno,Gwoza,Bita / Izge,,627,20,31.35
+2024/2025,Female,Disabled,Public,JSS,,Unqualified,Unqualified,ward,Bita / Izge,North East,Borno,Gwoza,Bita / Izge,,33,1,33.0
+2024/2025,Female,ALL,Public,SSS,,Qualified,Qualified,ward,Bita / Izge,North East,Borno,Gwoza,Bita / Izge,,1716,40,42.9
+2024/2025,Female,Disabled,Public,SSS,,Qualified,Qualified,ward,Bita / Izge,North East,Borno,Gwoza,Bita / Izge,,99,2,49.5
+2024/2025,Female,ALL,Public,SSS,,Unqualified,Unqualified,ward,Bita / Izge,North East,Borno,Gwoza,Bita / Izge,,594,19,31.2632
+2024/2025,Female,Disabled,Public,SSS,,Unqualified,Unqualified,ward,Bita / Izge,North East,Borno,Gwoza,Bita / Izge,,33,1,33.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,ward,Bita / Izge,North East,Borno,Gwoza,Bita / Izge,,396,10,39.6
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,ward,Bita / Izge,North East,Borno,Gwoza,Bita / Izge,,33,1,33.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Bita / Izge,North East,Borno,Gwoza,Bita / Izge,,132,3,44.0
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Bita / Izge,North East,Borno,Gwoza,Bita / Izge,,0,0,0.0
+2024/2025,Female,ALL,Public,Vocational,,Qualified,Qualified,ward,Bita / Izge,North East,Borno,Gwoza,Bita / Izge,,297,9,33.0
+2024/2025,Female,Disabled,Public,Vocational,,Qualified,Qualified,ward,Bita / Izge,North East,Borno,Gwoza,Bita / Izge,,33,1,33.0
+2024/2025,Female,ALL,Public,Vocational,,Unqualified,Unqualified,ward,Bita / Izge,North East,Borno,Gwoza,Bita / Izge,,99,3,33.0
+2024/2025,Female,Disabled,Public,Vocational,,Unqualified,Unqualified,ward,Bita / Izge,North East,Borno,Gwoza,Bita / Izge,,0,0,0.0
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,ward,Dure / Wala / Warabe,North East,Borno,Gwoza,Dure / Wala / Warabe,,8085,279,28.9785
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,ward,Dure / Wala / Warabe,North East,Borno,Gwoza,Dure / Wala / Warabe,,528,18,29.3333
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Dure / Wala / Warabe,North East,Borno,Gwoza,Dure / Wala / Warabe,,2838,79,35.9241
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Dure / Wala / Warabe,North East,Borno,Gwoza,Dure / Wala / Warabe,,198,6,33.0
+2024/2025,Female,ALL,Public,JSS,,Qualified,Qualified,ward,Dure / Wala / Warabe,North East,Borno,Gwoza,Dure / Wala / Warabe,,2508,63,39.8095
+2024/2025,Female,Disabled,Public,JSS,,Qualified,Qualified,ward,Dure / Wala / Warabe,North East,Borno,Gwoza,Dure / Wala / Warabe,,165,4,41.25
+2024/2025,Female,ALL,Public,JSS,,Unqualified,Unqualified,ward,Dure / Wala / Warabe,North East,Borno,Gwoza,Dure / Wala / Warabe,,891,27,33.0
+2024/2025,Female,Disabled,Public,JSS,,Unqualified,Unqualified,ward,Dure / Wala / Warabe,North East,Borno,Gwoza,Dure / Wala / Warabe,,66,2,33.0
+2024/2025,Female,ALL,Public,SSS,,Qualified,Qualified,ward,Dure / Wala / Warabe,North East,Borno,Gwoza,Dure / Wala / Warabe,,2376,57,41.6842
+2024/2025,Female,Disabled,Public,SSS,,Qualified,Qualified,ward,Dure / Wala / Warabe,North East,Borno,Gwoza,Dure / Wala / Warabe,,165,4,41.25
+2024/2025,Female,ALL,Public,SSS,,Unqualified,Unqualified,ward,Dure / Wala / Warabe,North East,Borno,Gwoza,Dure / Wala / Warabe,,825,21,39.2857
+2024/2025,Female,Disabled,Public,SSS,,Unqualified,Unqualified,ward,Dure / Wala / Warabe,North East,Borno,Gwoza,Dure / Wala / Warabe,,66,2,33.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,ward,Dure / Wala / Warabe,North East,Borno,Gwoza,Dure / Wala / Warabe,,561,15,37.4
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,ward,Dure / Wala / Warabe,North East,Borno,Gwoza,Dure / Wala / Warabe,,33,1,33.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Dure / Wala / Warabe,North East,Borno,Gwoza,Dure / Wala / Warabe,,198,6,33.0
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Dure / Wala / Warabe,North East,Borno,Gwoza,Dure / Wala / Warabe,,0,0,0.0
+2024/2025,Female,ALL,Public,Vocational,,Qualified,Qualified,ward,Dure / Wala / Warabe,North East,Borno,Gwoza,Dure / Wala / Warabe,,429,14,30.6429
+2024/2025,Female,Disabled,Public,Vocational,,Qualified,Qualified,ward,Dure / Wala / Warabe,North East,Borno,Gwoza,Dure / Wala / Warabe,,33,1,33.0
+2024/2025,Female,ALL,Public,Vocational,,Unqualified,Unqualified,ward,Dure / Wala / Warabe,North East,Borno,Gwoza,Dure / Wala / Warabe,,132,4,33.0
+2024/2025,Female,Disabled,Public,Vocational,,Unqualified,Unqualified,ward,Dure / Wala / Warabe,North East,Borno,Gwoza,Dure / Wala / Warabe,,0,0,0.0
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,ward,Chibok Garu,North East,Borno,Chibok,Chibok Garu,,4389,113,38.8407
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,ward,Chibok Garu,North East,Borno,Chibok,Chibok Garu,,297,8,37.125
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Chibok Garu,North East,Borno,Chibok,Chibok Garu,,1551,42,36.9286
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Chibok Garu,North East,Borno,Chibok,Chibok Garu,,99,3,33.0
+2024/2025,Female,ALL,Public,JSS,,Qualified,Qualified,ward,Chibok Garu,North East,Borno,Chibok,Chibok Garu,,1353,36,37.5833
+2024/2025,Female,Disabled,Public,JSS,,Qualified,Qualified,ward,Chibok Garu,North East,Borno,Chibok,Chibok Garu,,99,3,33.0
+2024/2025,Female,ALL,Public,JSS,,Unqualified,Unqualified,ward,Chibok Garu,North East,Borno,Chibok,Chibok Garu,,495,13,38.0769
+2024/2025,Female,Disabled,Public,JSS,,Unqualified,Unqualified,ward,Chibok Garu,North East,Borno,Chibok,Chibok Garu,,33,1,33.0
+2024/2025,Female,ALL,Public,SSS,,Qualified,Qualified,ward,Chibok Garu,North East,Borno,Chibok,Chibok Garu,,1287,34,37.8529
+2024/2025,Female,Disabled,Public,SSS,,Qualified,Qualified,ward,Chibok Garu,North East,Borno,Chibok,Chibok Garu,,99,3,33.0
+2024/2025,Female,ALL,Public,SSS,,Unqualified,Unqualified,ward,Chibok Garu,North East,Borno,Chibok,Chibok Garu,,462,11,42.0
+2024/2025,Female,Disabled,Public,SSS,,Unqualified,Unqualified,ward,Chibok Garu,North East,Borno,Chibok,Chibok Garu,,33,1,33.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,ward,Chibok Garu,North East,Borno,Chibok,Chibok Garu,,297,8,37.125
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,ward,Chibok Garu,North East,Borno,Chibok,Chibok Garu,,33,1,33.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Chibok Garu,North East,Borno,Chibok,Chibok Garu,,99,2,49.5
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Chibok Garu,North East,Borno,Chibok,Chibok Garu,,0,0,0.0
+2024/2025,Female,ALL,Public,Vocational,,Qualified,Qualified,ward,Chibok Garu,North East,Borno,Chibok,Chibok Garu,,231,6,38.5
+2024/2025,Female,Disabled,Public,Vocational,,Qualified,Qualified,ward,Chibok Garu,North East,Borno,Chibok,Chibok Garu,,0,0,0.0
+2024/2025,Female,ALL,Public,Vocational,,Unqualified,Unqualified,ward,Chibok Garu,North East,Borno,Chibok,Chibok Garu,,66,2,33.0
+2024/2025,Female,Disabled,Public,Vocational,,Unqualified,Unqualified,ward,Chibok Garu,North East,Borno,Chibok,Chibok Garu,,0,0,0.0
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,ward,Chibok Likama,North East,Borno,Chibok,Chibok Likama,,10956,248,44.1774
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,ward,Chibok Likama,North East,Borno,Chibok,Chibok Likama,,726,16,45.375
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Chibok Likama,North East,Borno,Chibok,Chibok Likama,,3861,101,38.2277
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Chibok Likama,North East,Borno,Chibok,Chibok Likama,,264,7,37.7143
+2024/2025,Female,ALL,Public,JSS,,Qualified,Qualified,ward,Chibok Likama,North East,Borno,Chibok,Chibok Likama,,3399,90,37.7667
+2024/2025,Female,Disabled,Public,JSS,,Qualified,Qualified,ward,Chibok Likama,North East,Borno,Chibok,Chibok Likama,,231,6,38.5
+2024/2025,Female,ALL,Public,JSS,,Unqualified,Unqualified,ward,Chibok Likama,North East,Borno,Chibok,Chibok Likama,,1188,40,29.7
+2024/2025,Female,Disabled,Public,JSS,,Unqualified,Unqualified,ward,Chibok Likama,North East,Borno,Chibok,Chibok Likama,,66,2,33.0
+2024/2025,Female,ALL,Public,SSS,,Qualified,Qualified,ward,Chibok Likama,North East,Borno,Chibok,Chibok Likama,,3201,94,34.0532
+2024/2025,Female,Disabled,Public,SSS,,Qualified,Qualified,ward,Chibok Likama,North East,Borno,Chibok,Chibok Likama,,198,6,33.0
+2024/2025,Female,ALL,Public,SSS,,Unqualified,Unqualified,ward,Chibok Likama,North East,Borno,Chibok,Chibok Likama,,1122,34,33.0
+2024/2025,Female,Disabled,Public,SSS,,Unqualified,Unqualified,ward,Chibok Likama,North East,Borno,Chibok,Chibok Likama,,66,2,33.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,ward,Chibok Likama,North East,Borno,Chibok,Chibok Likama,,759,18,42.1667
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,ward,Chibok Likama,North East,Borno,Chibok,Chibok Likama,,33,1,33.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Chibok Likama,North East,Borno,Chibok,Chibok Likama,,264,8,33.0
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Chibok Likama,North East,Borno,Chibok,Chibok Likama,,33,1,33.0
+2024/2025,Female,ALL,Public,Vocational,,Qualified,Qualified,ward,Chibok Likama,North East,Borno,Chibok,Chibok Likama,,561,12,46.75
+2024/2025,Female,Disabled,Public,Vocational,,Qualified,Qualified,ward,Chibok Likama,North East,Borno,Chibok,Chibok Likama,,33,1,33.0
+2024/2025,Female,ALL,Public,Vocational,,Unqualified,Unqualified,ward,Chibok Likama,North East,Borno,Chibok,Chibok Likama,,198,7,28.2857
+2024/2025,Female,Disabled,Public,Vocational,,Unqualified,Unqualified,ward,Chibok Likama,North East,Borno,Chibok,Chibok Likama,,0,0,0.0
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,ward,Chibok Wuntaku,North East,Borno,Chibok,Chibok Wuntaku,,5775,152,37.9934
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,ward,Chibok Wuntaku,North East,Borno,Chibok,Chibok Wuntaku,,363,10,36.3
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Chibok Wuntaku,North East,Borno,Chibok,Chibok Wuntaku,,2013,49,41.0816
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Chibok Wuntaku,North East,Borno,Chibok,Chibok Wuntaku,,132,3,44.0
+2024/2025,Female,ALL,Public,JSS,,Qualified,Qualified,ward,Chibok Wuntaku,North East,Borno,Chibok,Chibok Wuntaku,,1782,39,45.6923
+2024/2025,Female,Disabled,Public,JSS,,Qualified,Qualified,ward,Chibok Wuntaku,North East,Borno,Chibok,Chibok Wuntaku,,132,3,44.0
+2024/2025,Female,ALL,Public,JSS,,Unqualified,Unqualified,ward,Chibok Wuntaku,North East,Borno,Chibok,Chibok Wuntaku,,627,17,36.8824
+2024/2025,Female,Disabled,Public,JSS,,Unqualified,Unqualified,ward,Chibok Wuntaku,North East,Borno,Chibok,Chibok Wuntaku,,33,1,33.0
+2024/2025,Female,ALL,Public,SSS,,Qualified,Qualified,ward,Chibok Wuntaku,North East,Borno,Chibok,Chibok Wuntaku,,1683,43,39.1395
+2024/2025,Female,Disabled,Public,SSS,,Qualified,Qualified,ward,Chibok Wuntaku,North East,Borno,Chibok,Chibok Wuntaku,,99,3,33.0
+2024/2025,Female,ALL,Public,SSS,,Unqualified,Unqualified,ward,Chibok Wuntaku,North East,Borno,Chibok,Chibok Wuntaku,,594,13,45.6923
+2024/2025,Female,Disabled,Public,SSS,,Unqualified,Unqualified,ward,Chibok Wuntaku,North East,Borno,Chibok,Chibok Wuntaku,,33,1,33.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,ward,Chibok Wuntaku,North East,Borno,Chibok,Chibok Wuntaku,,396,10,39.6
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,ward,Chibok Wuntaku,North East,Borno,Chibok,Chibok Wuntaku,,33,1,33.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Chibok Wuntaku,North East,Borno,Chibok,Chibok Wuntaku,,132,4,33.0
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Chibok Wuntaku,North East,Borno,Chibok,Chibok Wuntaku,,0,0,0.0
+2024/2025,Female,ALL,Public,Vocational,,Qualified,Qualified,ward,Chibok Wuntaku,North East,Borno,Chibok,Chibok Wuntaku,,297,8,37.125
+2024/2025,Female,Disabled,Public,Vocational,,Qualified,Qualified,ward,Chibok Wuntaku,North East,Borno,Chibok,Chibok Wuntaku,,33,1,33.0
+2024/2025,Female,ALL,Public,Vocational,,Unqualified,Unqualified,ward,Chibok Wuntaku,North East,Borno,Chibok,Chibok Wuntaku,,99,2,49.5
+2024/2025,Female,Disabled,Public,Vocational,,Unqualified,Unqualified,ward,Chibok Wuntaku,North East,Borno,Chibok,Chibok Wuntaku,,0,0,0.0
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,ward,Bolori I,North East,Borno,Maiduguri,Bolori I,,7326,155,47.2645
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,ward,Bolori I,North East,Borno,Maiduguri,Bolori I,,462,10,46.2
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Bolori I,North East,Borno,Maiduguri,Bolori I,,2574,70,36.7714
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Bolori I,North East,Borno,Maiduguri,Bolori I,,165,4,41.25
+2024/2025,Male,ALL,Public,JSS,,Qualified,Qualified,ward,Bolori I,North East,Borno,Maiduguri,Bolori I,,2277,68,33.4853
+2024/2025,Male,Disabled,Public,JSS,,Qualified,Qualified,ward,Bolori I,North East,Borno,Maiduguri,Bolori I,,132,4,33.0
+2024/2025,Male,ALL,Public,JSS,,Unqualified,Unqualified,ward,Bolori I,North East,Borno,Maiduguri,Bolori I,,792,18,44.0
+2024/2025,Male,Disabled,Public,JSS,,Unqualified,Unqualified,ward,Bolori I,North East,Borno,Maiduguri,Bolori I,,66,1,66.0
+2024/2025,Male,ALL,Public,SSS,,Qualified,Qualified,ward,Bolori I,North East,Borno,Maiduguri,Bolori I,,2145,63,34.0476
+2024/2025,Male,Disabled,Public,SSS,,Qualified,Qualified,ward,Bolori I,North East,Borno,Maiduguri,Bolori I,,132,4,33.0
+2024/2025,Male,ALL,Public,SSS,,Unqualified,Unqualified,ward,Bolori I,North East,Borno,Maiduguri,Bolori I,,759,22,34.5
+2024/2025,Male,Disabled,Public,SSS,,Unqualified,Unqualified,ward,Bolori I,North East,Borno,Maiduguri,Bolori I,,33,1,33.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,ward,Bolori I,North East,Borno,Maiduguri,Bolori I,,495,12,41.25
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,ward,Bolori I,North East,Borno,Maiduguri,Bolori I,,33,1,33.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Bolori I,North East,Borno,Maiduguri,Bolori I,,165,5,33.0
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Bolori I,North East,Borno,Maiduguri,Bolori I,,0,0,0.0
+2024/2025,Male,ALL,Public,Vocational,,Qualified,Qualified,ward,Bolori I,North East,Borno,Maiduguri,Bolori I,,363,10,36.3
+2024/2025,Male,Disabled,Public,Vocational,,Qualified,Qualified,ward,Bolori I,North East,Borno,Maiduguri,Bolori I,,33,1,33.0
+2024/2025,Male,ALL,Public,Vocational,,Unqualified,Unqualified,ward,Bolori I,North East,Borno,Maiduguri,Bolori I,,132,4,33.0
+2024/2025,Male,Disabled,Public,Vocational,,Unqualified,Unqualified,ward,Bolori I,North East,Borno,Maiduguri,Bolori I,,0,0,0.0
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,ward,Bolori II,North East,Borno,Maiduguri,Bolori II,,3927,102,38.5
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,ward,Bolori II,North East,Borno,Maiduguri,Bolori II,,264,7,37.7143
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Bolori II,North East,Borno,Maiduguri,Bolori II,,1386,38,36.4737
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Bolori II,North East,Borno,Maiduguri,Bolori II,,99,3,33.0
+2024/2025,Male,ALL,Public,JSS,,Qualified,Qualified,ward,Bolori II,North East,Borno,Maiduguri,Bolori II,,1221,30,40.7
+2024/2025,Male,Disabled,Public,JSS,,Qualified,Qualified,ward,Bolori II,North East,Borno,Maiduguri,Bolori II,,66,2,33.0
+2024/2025,Male,ALL,Public,JSS,,Unqualified,Unqualified,ward,Bolori II,North East,Borno,Maiduguri,Bolori II,,429,13,33.0
+2024/2025,Male,Disabled,Public,JSS,,Unqualified,Unqualified,ward,Bolori II,North East,Borno,Maiduguri,Bolori II,,33,1,33.0
+2024/2025,Male,ALL,Public,SSS,,Qualified,Qualified,ward,Bolori II,North East,Borno,Maiduguri,Bolori II,,1155,25,46.2
+2024/2025,Male,Disabled,Public,SSS,,Qualified,Qualified,ward,Bolori II,North East,Borno,Maiduguri,Bolori II,,66,1,66.0
+2024/2025,Male,ALL,Public,SSS,,Unqualified,Unqualified,ward,Bolori II,North East,Borno,Maiduguri,Bolori II,,396,9,44.0
+2024/2025,Male,Disabled,Public,SSS,,Unqualified,Unqualified,ward,Bolori II,North East,Borno,Maiduguri,Bolori II,,33,1,33.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,ward,Bolori II,North East,Borno,Maiduguri,Bolori II,,264,7,37.7143
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,ward,Bolori II,North East,Borno,Maiduguri,Bolori II,,33,1,33.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Bolori II,North East,Borno,Maiduguri,Bolori II,,99,2,49.5
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Bolori II,North East,Borno,Maiduguri,Bolori II,,0,0,0.0
+2024/2025,Male,ALL,Public,Vocational,,Qualified,Qualified,ward,Bolori II,North East,Borno,Maiduguri,Bolori II,,198,5,39.6
+2024/2025,Male,Disabled,Public,Vocational,,Qualified,Qualified,ward,Bolori II,North East,Borno,Maiduguri,Bolori II,,0,0,0.0
+2024/2025,Male,ALL,Public,Vocational,,Unqualified,Unqualified,ward,Bolori II,North East,Borno,Maiduguri,Bolori II,,66,1,66.0
+2024/2025,Male,Disabled,Public,Vocational,,Unqualified,Unqualified,ward,Bolori II,North East,Borno,Maiduguri,Bolori II,,0,0,0.0
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,ward,Bulablin,North East,Borno,Maiduguri,Bulablin,,4455,110,40.5
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,ward,Bulablin,North East,Borno,Maiduguri,Bulablin,,297,7,42.4286
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Bulablin,North East,Borno,Maiduguri,Bulablin,,1551,38,40.8158
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Bulablin,North East,Borno,Maiduguri,Bulablin,,99,2,49.5
+2024/2025,Male,ALL,Public,JSS,,Qualified,Qualified,ward,Bulablin,North East,Borno,Maiduguri,Bulablin,,1386,31,44.7097
+2024/2025,Male,Disabled,Public,JSS,,Qualified,Qualified,ward,Bulablin,North East,Borno,Maiduguri,Bulablin,,99,2,49.5
+2024/2025,Male,ALL,Public,JSS,,Unqualified,Unqualified,ward,Bulablin,North East,Borno,Maiduguri,Bulablin,,495,12,41.25
+2024/2025,Male,Disabled,Public,JSS,,Unqualified,Unqualified,ward,Bulablin,North East,Borno,Maiduguri,Bulablin,,33,1,33.0
+2024/2025,Male,ALL,Public,SSS,,Qualified,Qualified,ward,Bulablin,North East,Borno,Maiduguri,Bulablin,,1320,29,45.5172
+2024/2025,Male,Disabled,Public,SSS,,Qualified,Qualified,ward,Bulablin,North East,Borno,Maiduguri,Bulablin,,99,2,49.5
+2024/2025,Male,ALL,Public,SSS,,Unqualified,Unqualified,ward,Bulablin,North East,Borno,Maiduguri,Bulablin,,462,11,42.0
+2024/2025,Male,Disabled,Public,SSS,,Unqualified,Unqualified,ward,Bulablin,North East,Borno,Maiduguri,Bulablin,,33,1,33.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,ward,Bulablin,North East,Borno,Maiduguri,Bulablin,,297,9,33.0
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,ward,Bulablin,North East,Borno,Maiduguri,Bulablin,,33,1,33.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Bulablin,North East,Borno,Maiduguri,Bulablin,,99,3,33.0
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Bulablin,North East,Borno,Maiduguri,Bulablin,,0,0,0.0
+2024/2025,Male,ALL,Public,Vocational,,Qualified,Qualified,ward,Bulablin,North East,Borno,Maiduguri,Bulablin,,231,6,38.5
+2024/2025,Male,Disabled,Public,Vocational,,Qualified,Qualified,ward,Bulablin,North East,Borno,Maiduguri,Bulablin,,0,0,0.0
+2024/2025,Male,ALL,Public,Vocational,,Unqualified,Unqualified,ward,Bulablin,North East,Borno,Maiduguri,Bulablin,,66,1,66.0
+2024/2025,Male,Disabled,Public,Vocational,,Unqualified,Unqualified,ward,Bulablin,North East,Borno,Maiduguri,Bulablin,,0,0,0.0
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,ward,Alau,North East,Borno,Jere,Alau,,5511,132,41.75
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,ward,Alau,North East,Borno,Jere,Alau,,363,9,40.3333
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Alau,North East,Borno,Jere,Alau,,1947,47,41.4255
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Alau,North East,Borno,Jere,Alau,,132,3,44.0
+2024/2025,Male,ALL,Public,JSS,,Qualified,Qualified,ward,Alau,North East,Borno,Jere,Alau,,1716,51,33.6471
+2024/2025,Male,Disabled,Public,JSS,,Qualified,Qualified,ward,Alau,North East,Borno,Jere,Alau,,99,3,33.0
+2024/2025,Male,ALL,Public,JSS,,Unqualified,Unqualified,ward,Alau,North East,Borno,Jere,Alau,,594,14,42.4286
+2024/2025,Male,Disabled,Public,JSS,,Unqualified,Unqualified,ward,Alau,North East,Borno,Jere,Alau,,33,1,33.0
+2024/2025,Male,ALL,Public,SSS,,Qualified,Qualified,ward,Alau,North East,Borno,Jere,Alau,,1617,37,43.7027
+2024/2025,Male,Disabled,Public,SSS,,Qualified,Qualified,ward,Alau,North East,Borno,Jere,Alau,,99,2,49.5
+2024/2025,Male,ALL,Public,SSS,,Unqualified,Unqualified,ward,Alau,North East,Borno,Jere,Alau,,561,14,40.0714
+2024/2025,Male,Disabled,Public,SSS,,Unqualified,Unqualified,ward,Alau,North East,Borno,Jere,Alau,,33,1,33.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,ward,Alau,North East,Borno,Jere,Alau,,396,10,39.6
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,ward,Alau,North East,Borno,Jere,Alau,,33,1,33.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Alau,North East,Borno,Jere,Alau,,132,4,33.0
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Alau,North East,Borno,Jere,Alau,,0,0,0.0
+2024/2025,Male,ALL,Public,Vocational,,Qualified,Qualified,ward,Alau,North East,Borno,Jere,Alau,,297,9,33.0
+2024/2025,Male,Disabled,Public,Vocational,,Qualified,Qualified,ward,Alau,North East,Borno,Jere,Alau,,33,1,33.0
+2024/2025,Male,ALL,Public,Vocational,,Unqualified,Unqualified,ward,Alau,North East,Borno,Jere,Alau,,99,3,33.0
+2024/2025,Male,Disabled,Public,Vocational,,Unqualified,Unqualified,ward,Alau,North East,Borno,Jere,Alau,,0,0,0.0
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,ward,Bale Galtimari,North East,Borno,Jere,Bale Galtimari,,3795,114,33.2895
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,ward,Bale Galtimari,North East,Borno,Jere,Bale Galtimari,,231,7,33.0
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Bale Galtimari,North East,Borno,Jere,Bale Galtimari,,1320,40,33.0
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Bale Galtimari,North East,Borno,Jere,Bale Galtimari,,99,3,33.0
+2024/2025,Male,ALL,Public,JSS,,Qualified,Qualified,ward,Bale Galtimari,North East,Borno,Jere,Bale Galtimari,,1188,26,45.6923
+2024/2025,Male,Disabled,Public,JSS,,Qualified,Qualified,ward,Bale Galtimari,North East,Borno,Jere,Bale Galtimari,,66,1,66.0
+2024/2025,Male,ALL,Public,JSS,,Unqualified,Unqualified,ward,Bale Galtimari,North East,Borno,Jere,Bale Galtimari,,429,10,42.9
+2024/2025,Male,Disabled,Public,JSS,,Unqualified,Unqualified,ward,Bale Galtimari,North East,Borno,Jere,Bale Galtimari,,33,1,33.0
+2024/2025,Male,ALL,Public,SSS,,Qualified,Qualified,ward,Bale Galtimari,North East,Borno,Jere,Bale Galtimari,,1122,29,38.6897
+2024/2025,Male,Disabled,Public,SSS,,Qualified,Qualified,ward,Bale Galtimari,North East,Borno,Jere,Bale Galtimari,,66,2,33.0
+2024/2025,Male,ALL,Public,SSS,,Unqualified,Unqualified,ward,Bale Galtimari,North East,Borno,Jere,Bale Galtimari,,396,13,30.4615
+2024/2025,Male,Disabled,Public,SSS,,Unqualified,Unqualified,ward,Bale Galtimari,North East,Borno,Jere,Bale Galtimari,,33,1,33.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,ward,Bale Galtimari,North East,Borno,Jere,Bale Galtimari,,264,8,33.0
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,ward,Bale Galtimari,North East,Borno,Jere,Bale Galtimari,,33,1,33.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Bale Galtimari,North East,Borno,Jere,Bale Galtimari,,99,3,33.0
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Bale Galtimari,North East,Borno,Jere,Bale Galtimari,,0,0,0.0
+2024/2025,Male,ALL,Public,Vocational,,Qualified,Qualified,ward,Bale Galtimari,North East,Borno,Jere,Bale Galtimari,,198,5,39.6
+2024/2025,Male,Disabled,Public,Vocational,,Qualified,Qualified,ward,Bale Galtimari,North East,Borno,Jere,Bale Galtimari,,0,0,0.0
+2024/2025,Male,ALL,Public,Vocational,,Unqualified,Unqualified,ward,Bale Galtimari,North East,Borno,Jere,Bale Galtimari,,66,2,33.0
+2024/2025,Male,Disabled,Public,Vocational,,Unqualified,Unqualified,ward,Bale Galtimari,North East,Borno,Jere,Bale Galtimari,,0,0,0.0
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,ward,Dala lawanti,North East,Borno,Jere,Dala lawanti,,8316,220,37.8
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,ward,Dala lawanti,North East,Borno,Jere,Dala lawanti,,528,14,37.7143
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Dala lawanti,North East,Borno,Jere,Dala lawanti,,2937,80,36.7125
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Dala lawanti,North East,Borno,Jere,Dala lawanti,,198,5,39.6
+2024/2025,Male,ALL,Public,JSS,,Qualified,Qualified,ward,Dala lawanti,North East,Borno,Jere,Dala lawanti,,2574,74,34.7838
+2024/2025,Male,Disabled,Public,JSS,,Qualified,Qualified,ward,Dala lawanti,North East,Borno,Jere,Dala lawanti,,165,5,33.0
+2024/2025,Male,ALL,Public,JSS,,Unqualified,Unqualified,ward,Dala lawanti,North East,Borno,Jere,Dala lawanti,,924,25,36.96
+2024/2025,Male,Disabled,Public,JSS,,Unqualified,Unqualified,ward,Dala lawanti,North East,Borno,Jere,Dala lawanti,,66,2,33.0
+2024/2025,Male,ALL,Public,SSS,,Qualified,Qualified,ward,Dala lawanti,North East,Borno,Jere,Dala lawanti,,2442,53,46.0755
+2024/2025,Male,Disabled,Public,SSS,,Qualified,Qualified,ward,Dala lawanti,North East,Borno,Jere,Dala lawanti,,165,4,41.25
+2024/2025,Male,ALL,Public,SSS,,Unqualified,Unqualified,ward,Dala lawanti,North East,Borno,Jere,Dala lawanti,,858,21,40.8571
+2024/2025,Male,Disabled,Public,SSS,,Unqualified,Unqualified,ward,Dala lawanti,North East,Borno,Jere,Dala lawanti,,66,2,33.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,ward,Dala lawanti,North East,Borno,Jere,Dala lawanti,,561,15,37.4
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,ward,Dala lawanti,North East,Borno,Jere,Dala lawanti,,33,1,33.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Dala lawanti,North East,Borno,Jere,Dala lawanti,,198,6,33.0
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Dala lawanti,North East,Borno,Jere,Dala lawanti,,0,0,0.0
+2024/2025,Male,ALL,Public,Vocational,,Qualified,Qualified,ward,Dala lawanti,North East,Borno,Jere,Dala lawanti,,429,11,39.0
+2024/2025,Male,Disabled,Public,Vocational,,Qualified,Qualified,ward,Dala lawanti,North East,Borno,Jere,Dala lawanti,,33,1,33.0
+2024/2025,Male,ALL,Public,Vocational,,Unqualified,Unqualified,ward,Dala lawanti,North East,Borno,Jere,Dala lawanti,,165,5,33.0
+2024/2025,Male,Disabled,Public,Vocational,,Unqualified,Unqualified,ward,Dala lawanti,North East,Borno,Jere,Dala lawanti,,0,0,0.0
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,ward,Buratai,North East,Borno,Biu,Buratai,,3795,117,32.4359
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,ward,Buratai,North East,Borno,Biu,Buratai,,231,7,33.0
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Buratai,North East,Borno,Biu,Buratai,,1353,36,37.5833
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Buratai,North East,Borno,Biu,Buratai,,99,3,33.0
+2024/2025,Male,ALL,Public,JSS,,Qualified,Qualified,ward,Buratai,North East,Borno,Biu,Buratai,,1188,28,42.4286
+2024/2025,Male,Disabled,Public,JSS,,Qualified,Qualified,ward,Buratai,North East,Borno,Biu,Buratai,,66,2,33.0
+2024/2025,Male,ALL,Public,JSS,,Unqualified,Unqualified,ward,Buratai,North East,Borno,Biu,Buratai,,429,13,33.0
+2024/2025,Male,Disabled,Public,JSS,,Unqualified,Unqualified,ward,Buratai,North East,Borno,Biu,Buratai,,33,1,33.0
+2024/2025,Male,ALL,Public,SSS,,Qualified,Qualified,ward,Buratai,North East,Borno,Biu,Buratai,,1122,26,43.1538
+2024/2025,Male,Disabled,Public,SSS,,Qualified,Qualified,ward,Buratai,North East,Borno,Biu,Buratai,,66,2,33.0
+2024/2025,Male,ALL,Public,SSS,,Unqualified,Unqualified,ward,Buratai,North East,Borno,Biu,Buratai,,396,9,44.0
+2024/2025,Male,Disabled,Public,SSS,,Unqualified,Unqualified,ward,Buratai,North East,Borno,Biu,Buratai,,33,1,33.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,ward,Buratai,North East,Borno,Biu,Buratai,,264,7,37.7143
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,ward,Buratai,North East,Borno,Biu,Buratai,,33,1,33.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Buratai,North East,Borno,Biu,Buratai,,99,3,33.0
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Buratai,North East,Borno,Biu,Buratai,,0,0,0.0
+2024/2025,Male,ALL,Public,Vocational,,Qualified,Qualified,ward,Buratai,North East,Borno,Biu,Buratai,,198,5,39.6
+2024/2025,Male,Disabled,Public,Vocational,,Qualified,Qualified,ward,Buratai,North East,Borno,Biu,Buratai,,0,0,0.0
+2024/2025,Male,ALL,Public,Vocational,,Unqualified,Unqualified,ward,Buratai,North East,Borno,Biu,Buratai,,66,2,33.0
+2024/2025,Male,Disabled,Public,Vocational,,Unqualified,Unqualified,ward,Buratai,North East,Borno,Biu,Buratai,,0,0,0.0
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,ward,Dadin Kowa,North East,Borno,Biu,Dadin Kowa,,4785,141,33.9362
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,ward,Dadin Kowa,North East,Borno,Biu,Dadin Kowa,,297,9,33.0
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Dadin Kowa,North East,Borno,Biu,Dadin Kowa,,1683,56,30.0536
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Dadin Kowa,North East,Borno,Biu,Dadin Kowa,,99,3,33.0
+2024/2025,Male,ALL,Public,JSS,,Qualified,Qualified,ward,Dadin Kowa,North East,Borno,Biu,Dadin Kowa,,1485,44,33.75
+2024/2025,Male,Disabled,Public,JSS,,Qualified,Qualified,ward,Dadin Kowa,North East,Borno,Biu,Dadin Kowa,,99,3,33.0
+2024/2025,Male,ALL,Public,JSS,,Unqualified,Unqualified,ward,Dadin Kowa,North East,Borno,Biu,Dadin Kowa,,528,12,44.0
+2024/2025,Male,Disabled,Public,JSS,,Unqualified,Unqualified,ward,Dadin Kowa,North East,Borno,Biu,Dadin Kowa,,33,1,33.0
+2024/2025,Male,ALL,Public,SSS,,Qualified,Qualified,ward,Dadin Kowa,North East,Borno,Biu,Dadin Kowa,,1386,37,37.4595
+2024/2025,Male,Disabled,Public,SSS,,Qualified,Qualified,ward,Dadin Kowa,North East,Borno,Biu,Dadin Kowa,,99,3,33.0
+2024/2025,Male,ALL,Public,SSS,,Unqualified,Unqualified,ward,Dadin Kowa,North East,Borno,Biu,Dadin Kowa,,495,14,35.3571
+2024/2025,Male,Disabled,Public,SSS,,Unqualified,Unqualified,ward,Dadin Kowa,North East,Borno,Biu,Dadin Kowa,,33,1,33.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,ward,Dadin Kowa,North East,Borno,Biu,Dadin Kowa,,330,10,33.0
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,ward,Dadin Kowa,North East,Borno,Biu,Dadin Kowa,,33,1,33.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Dadin Kowa,North East,Borno,Biu,Dadin Kowa,,132,4,33.0
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Dadin Kowa,North East,Borno,Biu,Dadin Kowa,,0,0,0.0
+2024/2025,Male,ALL,Public,Vocational,,Qualified,Qualified,ward,Dadin Kowa,North East,Borno,Biu,Dadin Kowa,,231,5,46.2
+2024/2025,Male,Disabled,Public,Vocational,,Qualified,Qualified,ward,Dadin Kowa,North East,Borno,Biu,Dadin Kowa,,0,0,0.0
+2024/2025,Male,ALL,Public,Vocational,,Unqualified,Unqualified,ward,Dadin Kowa,North East,Borno,Biu,Dadin Kowa,,99,3,33.0
+2024/2025,Male,Disabled,Public,Vocational,,Unqualified,Unqualified,ward,Dadin Kowa,North East,Borno,Biu,Dadin Kowa,,0,0,0.0
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,ward,Dugja,North East,Borno,Biu,Dugja,,9141,196,46.6378
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,ward,Dugja,North East,Borno,Biu,Dugja,,594,13,45.6923
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Dugja,North East,Borno,Biu,Dugja,,3201,104,30.7788
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Dugja,North East,Borno,Biu,Dugja,,198,6,33.0
+2024/2025,Male,ALL,Public,JSS,,Qualified,Qualified,ward,Dugja,North East,Borno,Biu,Dugja,,2838,72,39.4167
+2024/2025,Male,Disabled,Public,JSS,,Qualified,Qualified,ward,Dugja,North East,Borno,Biu,Dugja,,198,5,39.6
+2024/2025,Male,ALL,Public,JSS,,Unqualified,Unqualified,ward,Dugja,North East,Borno,Biu,Dugja,,990,27,36.6667
+2024/2025,Male,Disabled,Public,JSS,,Unqualified,Unqualified,ward,Dugja,North East,Borno,Biu,Dugja,,66,2,33.0
+2024/2025,Male,ALL,Public,SSS,,Qualified,Qualified,ward,Dugja,North East,Borno,Biu,Dugja,,2673,66,40.5
+2024/2025,Male,Disabled,Public,SSS,,Qualified,Qualified,ward,Dugja,North East,Borno,Biu,Dugja,,165,4,41.25
+2024/2025,Male,ALL,Public,SSS,,Unqualified,Unqualified,ward,Dugja,North East,Borno,Biu,Dugja,,957,29,33.0
+2024/2025,Male,Disabled,Public,SSS,,Unqualified,Unqualified,ward,Dugja,North East,Borno,Biu,Dugja,,66,2,33.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,ward,Dugja,North East,Borno,Biu,Dugja,,627,14,44.7857
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,ward,Dugja,North East,Borno,Biu,Dugja,,33,1,33.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Dugja,North East,Borno,Biu,Dugja,,231,7,33.0
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Dugja,North East,Borno,Biu,Dugja,,0,0,0.0
+2024/2025,Male,ALL,Public,Vocational,,Qualified,Qualified,ward,Dugja,North East,Borno,Biu,Dugja,,462,11,42.0
+2024/2025,Male,Disabled,Public,Vocational,,Qualified,Qualified,ward,Dugja,North East,Borno,Biu,Dugja,,33,1,33.0
+2024/2025,Male,ALL,Public,Vocational,,Unqualified,Unqualified,ward,Dugja,North East,Borno,Biu,Dugja,,165,5,33.0
+2024/2025,Male,Disabled,Public,Vocational,,Unqualified,Unqualified,ward,Dugja,North East,Borno,Biu,Dugja,,0,0,0.0
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,ward,Ashigashiya,North East,Borno,Gwoza,Ashigashiya,,4686,149,31.4497
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,ward,Ashigashiya,North East,Borno,Gwoza,Ashigashiya,,297,9,33.0
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Ashigashiya,North East,Borno,Gwoza,Ashigashiya,,1650,39,42.3077
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Ashigashiya,North East,Borno,Gwoza,Ashigashiya,,99,2,49.5
+2024/2025,Male,ALL,Public,JSS,,Qualified,Qualified,ward,Ashigashiya,North East,Borno,Gwoza,Ashigashiya,,1452,43,33.7674
+2024/2025,Male,Disabled,Public,JSS,,Qualified,Qualified,ward,Ashigashiya,North East,Borno,Gwoza,Ashigashiya,,99,3,33.0
+2024/2025,Male,ALL,Public,JSS,,Unqualified,Unqualified,ward,Ashigashiya,North East,Borno,Gwoza,Ashigashiya,,495,12,41.25
+2024/2025,Male,Disabled,Public,JSS,,Unqualified,Unqualified,ward,Ashigashiya,North East,Borno,Gwoza,Ashigashiya,,33,1,33.0
+2024/2025,Male,ALL,Public,SSS,,Qualified,Qualified,ward,Ashigashiya,North East,Borno,Gwoza,Ashigashiya,,1386,38,36.4737
+2024/2025,Male,Disabled,Public,SSS,,Qualified,Qualified,ward,Ashigashiya,North East,Borno,Gwoza,Ashigashiya,,99,3,33.0
+2024/2025,Male,ALL,Public,SSS,,Unqualified,Unqualified,ward,Ashigashiya,North East,Borno,Gwoza,Ashigashiya,,495,15,33.0
+2024/2025,Male,Disabled,Public,SSS,,Unqualified,Unqualified,ward,Ashigashiya,North East,Borno,Gwoza,Ashigashiya,,33,1,33.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,ward,Ashigashiya,North East,Borno,Gwoza,Ashigashiya,,330,10,33.0
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,ward,Ashigashiya,North East,Borno,Gwoza,Ashigashiya,,33,1,33.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Ashigashiya,North East,Borno,Gwoza,Ashigashiya,,99,2,49.5
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Ashigashiya,North East,Borno,Gwoza,Ashigashiya,,0,0,0.0
+2024/2025,Male,ALL,Public,Vocational,,Qualified,Qualified,ward,Ashigashiya,North East,Borno,Gwoza,Ashigashiya,,231,8,28.875
+2024/2025,Male,Disabled,Public,Vocational,,Qualified,Qualified,ward,Ashigashiya,North East,Borno,Gwoza,Ashigashiya,,0,0,0.0
+2024/2025,Male,ALL,Public,Vocational,,Unqualified,Unqualified,ward,Ashigashiya,North East,Borno,Gwoza,Ashigashiya,,99,3,33.0
+2024/2025,Male,Disabled,Public,Vocational,,Unqualified,Unqualified,ward,Ashigashiya,North East,Borno,Gwoza,Ashigashiya,,0,0,0.0
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,ward,Bita / Izge,North East,Borno,Gwoza,Bita / Izge,,6336,171,37.0526
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,ward,Bita / Izge,North East,Borno,Gwoza,Bita / Izge,,396,11,36.0
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Bita / Izge,North East,Borno,Gwoza,Bita / Izge,,2244,49,45.7959
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Bita / Izge,North East,Borno,Gwoza,Bita / Izge,,132,3,44.0
+2024/2025,Male,ALL,Public,JSS,,Qualified,Qualified,ward,Bita / Izge,North East,Borno,Gwoza,Bita / Izge,,1980,60,33.0
+2024/2025,Male,Disabled,Public,JSS,,Qualified,Qualified,ward,Bita / Izge,North East,Borno,Gwoza,Bita / Izge,,132,4,33.0
+2024/2025,Male,ALL,Public,JSS,,Unqualified,Unqualified,ward,Bita / Izge,North East,Borno,Gwoza,Bita / Izge,,693,16,43.3125
+2024/2025,Male,Disabled,Public,JSS,,Unqualified,Unqualified,ward,Bita / Izge,North East,Borno,Gwoza,Bita / Izge,,33,1,33.0
+2024/2025,Male,ALL,Public,SSS,,Qualified,Qualified,ward,Bita / Izge,North East,Borno,Gwoza,Bita / Izge,,1848,42,44.0
+2024/2025,Male,Disabled,Public,SSS,,Qualified,Qualified,ward,Bita / Izge,North East,Borno,Gwoza,Bita / Izge,,132,3,44.0
+2024/2025,Male,ALL,Public,SSS,,Unqualified,Unqualified,ward,Bita / Izge,North East,Borno,Gwoza,Bita / Izge,,660,14,47.1429
+2024/2025,Male,Disabled,Public,SSS,,Unqualified,Unqualified,ward,Bita / Izge,North East,Borno,Gwoza,Bita / Izge,,33,1,33.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,ward,Bita / Izge,North East,Borno,Gwoza,Bita / Izge,,429,13,33.0
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,ward,Bita / Izge,North East,Borno,Gwoza,Bita / Izge,,33,1,33.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Bita / Izge,North East,Borno,Gwoza,Bita / Izge,,165,5,33.0
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Bita / Izge,North East,Borno,Gwoza,Bita / Izge,,0,0,0.0
+2024/2025,Male,ALL,Public,Vocational,,Qualified,Qualified,ward,Bita / Izge,North East,Borno,Gwoza,Bita / Izge,,330,11,30.0
+2024/2025,Male,Disabled,Public,Vocational,,Qualified,Qualified,ward,Bita / Izge,North East,Borno,Gwoza,Bita / Izge,,33,1,33.0
+2024/2025,Male,ALL,Public,Vocational,,Unqualified,Unqualified,ward,Bita / Izge,North East,Borno,Gwoza,Bita / Izge,,99,2,49.5
+2024/2025,Male,Disabled,Public,Vocational,,Unqualified,Unqualified,ward,Bita / Izge,North East,Borno,Gwoza,Bita / Izge,,0,0,0.0
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,ward,Dure / Wala / Warabe,North East,Borno,Gwoza,Dure / Wala / Warabe,,8712,191,45.6126
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,ward,Dure / Wala / Warabe,North East,Borno,Gwoza,Dure / Wala / Warabe,,561,12,46.75
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Dure / Wala / Warabe,North East,Borno,Gwoza,Dure / Wala / Warabe,,3069,72,42.625
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Dure / Wala / Warabe,North East,Borno,Gwoza,Dure / Wala / Warabe,,198,5,39.6
+2024/2025,Male,ALL,Public,JSS,,Qualified,Qualified,ward,Dure / Wala / Warabe,North East,Borno,Gwoza,Dure / Wala / Warabe,,2706,68,39.7941
+2024/2025,Male,Disabled,Public,JSS,,Qualified,Qualified,ward,Dure / Wala / Warabe,North East,Borno,Gwoza,Dure / Wala / Warabe,,165,4,41.25
+2024/2025,Male,ALL,Public,JSS,,Unqualified,Unqualified,ward,Dure / Wala / Warabe,North East,Borno,Gwoza,Dure / Wala / Warabe,,957,30,31.9
+2024/2025,Male,Disabled,Public,JSS,,Unqualified,Unqualified,ward,Dure / Wala / Warabe,North East,Borno,Gwoza,Dure / Wala / Warabe,,66,2,33.0
+2024/2025,Male,ALL,Public,SSS,,Qualified,Qualified,ward,Dure / Wala / Warabe,North East,Borno,Gwoza,Dure / Wala / Warabe,,2541,59,43.0678
+2024/2025,Male,Disabled,Public,SSS,,Qualified,Qualified,ward,Dure / Wala / Warabe,North East,Borno,Gwoza,Dure / Wala / Warabe,,165,4,41.25
+2024/2025,Male,ALL,Public,SSS,,Unqualified,Unqualified,ward,Dure / Wala / Warabe,North East,Borno,Gwoza,Dure / Wala / Warabe,,891,25,35.64
+2024/2025,Male,Disabled,Public,SSS,,Unqualified,Unqualified,ward,Dure / Wala / Warabe,North East,Borno,Gwoza,Dure / Wala / Warabe,,66,2,33.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,ward,Dure / Wala / Warabe,North East,Borno,Gwoza,Dure / Wala / Warabe,,594,14,42.4286
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,ward,Dure / Wala / Warabe,North East,Borno,Gwoza,Dure / Wala / Warabe,,33,1,33.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Dure / Wala / Warabe,North East,Borno,Gwoza,Dure / Wala / Warabe,,198,5,39.6
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Dure / Wala / Warabe,North East,Borno,Gwoza,Dure / Wala / Warabe,,0,0,0.0
+2024/2025,Male,ALL,Public,Vocational,,Qualified,Qualified,ward,Dure / Wala / Warabe,North East,Borno,Gwoza,Dure / Wala / Warabe,,462,15,30.8
+2024/2025,Male,Disabled,Public,Vocational,,Qualified,Qualified,ward,Dure / Wala / Warabe,North East,Borno,Gwoza,Dure / Wala / Warabe,,33,1,33.0
+2024/2025,Male,ALL,Public,Vocational,,Unqualified,Unqualified,ward,Dure / Wala / Warabe,North East,Borno,Gwoza,Dure / Wala / Warabe,,165,4,41.25
+2024/2025,Male,Disabled,Public,Vocational,,Unqualified,Unqualified,ward,Dure / Wala / Warabe,North East,Borno,Gwoza,Dure / Wala / Warabe,,0,0,0.0
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,ward,Chibok Garu,North East,Borno,Chibok,Chibok Garu,,4752,131,36.2748
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,ward,Chibok Garu,North East,Borno,Chibok,Chibok Garu,,297,8,37.125
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Chibok Garu,North East,Borno,Chibok,Chibok Garu,,1683,43,39.1395
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Chibok Garu,North East,Borno,Chibok,Chibok Garu,,99,3,33.0
+2024/2025,Male,ALL,Public,JSS,,Qualified,Qualified,ward,Chibok Garu,North East,Borno,Chibok,Chibok Garu,,1485,45,33.0
+2024/2025,Male,Disabled,Public,JSS,,Qualified,Qualified,ward,Chibok Garu,North East,Borno,Chibok,Chibok Garu,,99,3,33.0
+2024/2025,Male,ALL,Public,JSS,,Unqualified,Unqualified,ward,Chibok Garu,North East,Borno,Chibok,Chibok Garu,,528,14,37.7143
+2024/2025,Male,Disabled,Public,JSS,,Unqualified,Unqualified,ward,Chibok Garu,North East,Borno,Chibok,Chibok Garu,,33,1,33.0
+2024/2025,Male,ALL,Public,SSS,,Qualified,Qualified,ward,Chibok Garu,North East,Borno,Chibok,Chibok Garu,,1386,34,40.7647
+2024/2025,Male,Disabled,Public,SSS,,Qualified,Qualified,ward,Chibok Garu,North East,Borno,Chibok,Chibok Garu,,99,2,49.5
+2024/2025,Male,ALL,Public,SSS,,Unqualified,Unqualified,ward,Chibok Garu,North East,Borno,Chibok,Chibok Garu,,495,16,30.9375
+2024/2025,Male,Disabled,Public,SSS,,Unqualified,Unqualified,ward,Chibok Garu,North East,Borno,Chibok,Chibok Garu,,33,1,33.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,ward,Chibok Garu,North East,Borno,Chibok,Chibok Garu,,330,10,33.0
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,ward,Chibok Garu,North East,Borno,Chibok,Chibok Garu,,33,1,33.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Chibok Garu,North East,Borno,Chibok,Chibok Garu,,99,3,33.0
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Chibok Garu,North East,Borno,Chibok,Chibok Garu,,0,0,0.0
+2024/2025,Male,ALL,Public,Vocational,,Qualified,Qualified,ward,Chibok Garu,North East,Borno,Chibok,Chibok Garu,,231,5,46.2
+2024/2025,Male,Disabled,Public,Vocational,,Qualified,Qualified,ward,Chibok Garu,North East,Borno,Chibok,Chibok Garu,,0,0,0.0
+2024/2025,Male,ALL,Public,Vocational,,Unqualified,Unqualified,ward,Chibok Garu,North East,Borno,Chibok,Chibok Garu,,99,2,49.5
+2024/2025,Male,Disabled,Public,Vocational,,Unqualified,Unqualified,ward,Chibok Garu,North East,Borno,Chibok,Chibok Garu,,0,0,0.0
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,ward,Chibok Likama,North East,Borno,Chibok,Chibok Likama,,11814,341,34.6452
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,ward,Chibok Likama,North East,Borno,Chibok,Chibok Likama,,759,22,34.5
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Chibok Likama,North East,Borno,Chibok,Chibok Likama,,4158,95,43.7684
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Chibok Likama,North East,Borno,Chibok,Chibok Likama,,264,6,44.0
+2024/2025,Male,ALL,Public,JSS,,Qualified,Qualified,ward,Chibok Likama,North East,Borno,Chibok,Chibok Likama,,3663,108,33.9167
+2024/2025,Male,Disabled,Public,JSS,,Qualified,Qualified,ward,Chibok Likama,North East,Borno,Chibok,Chibok Likama,,231,7,33.0
+2024/2025,Male,ALL,Public,JSS,,Unqualified,Unqualified,ward,Chibok Likama,North East,Borno,Chibok,Chibok Likama,,1287,34,37.8529
+2024/2025,Male,Disabled,Public,JSS,,Unqualified,Unqualified,ward,Chibok Likama,North East,Borno,Chibok,Chibok Likama,,99,3,33.0
+2024/2025,Male,ALL,Public,SSS,,Qualified,Qualified,ward,Chibok Likama,North East,Borno,Chibok,Chibok Likama,,3465,102,33.9706
+2024/2025,Male,Disabled,Public,SSS,,Qualified,Qualified,ward,Chibok Likama,North East,Borno,Chibok,Chibok Likama,,231,7,33.0
+2024/2025,Male,ALL,Public,SSS,,Unqualified,Unqualified,ward,Chibok Likama,North East,Borno,Chibok,Chibok Likama,,1221,40,30.525
+2024/2025,Male,Disabled,Public,SSS,,Unqualified,Unqualified,ward,Chibok Likama,North East,Borno,Chibok,Chibok Likama,,66,2,33.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,ward,Chibok Likama,North East,Borno,Chibok,Chibok Likama,,825,19,43.4211
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,ward,Chibok Likama,North East,Borno,Chibok,Chibok Likama,,66,1,66.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Chibok Likama,North East,Borno,Chibok,Chibok Likama,,297,7,42.4286
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Chibok Likama,North East,Borno,Chibok,Chibok Likama,,33,1,33.0
+2024/2025,Male,ALL,Public,Vocational,,Qualified,Qualified,ward,Chibok Likama,North East,Borno,Chibok,Chibok Likama,,627,14,44.7857
+2024/2025,Male,Disabled,Public,Vocational,,Qualified,Qualified,ward,Chibok Likama,North East,Borno,Chibok,Chibok Likama,,33,1,33.0
+2024/2025,Male,ALL,Public,Vocational,,Unqualified,Unqualified,ward,Chibok Likama,North East,Borno,Chibok,Chibok Likama,,231,7,33.0
+2024/2025,Male,Disabled,Public,Vocational,,Unqualified,Unqualified,ward,Chibok Likama,North East,Borno,Chibok,Chibok Likama,,0,0,0.0
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,ward,Chibok Wuntaku,North East,Borno,Chibok,Chibok Wuntaku,,6204,158,39.2658
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,ward,Chibok Wuntaku,North East,Borno,Chibok,Chibok Wuntaku,,396,10,39.6
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Chibok Wuntaku,North East,Borno,Chibok,Chibok Wuntaku,,2178,53,41.0943
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Chibok Wuntaku,North East,Borno,Chibok,Chibok Wuntaku,,132,3,44.0
+2024/2025,Male,ALL,Public,JSS,,Qualified,Qualified,ward,Chibok Wuntaku,North East,Borno,Chibok,Chibok Wuntaku,,1914,55,34.8
+2024/2025,Male,Disabled,Public,JSS,,Qualified,Qualified,ward,Chibok Wuntaku,North East,Borno,Chibok,Chibok Wuntaku,,132,4,33.0
+2024/2025,Male,ALL,Public,JSS,,Unqualified,Unqualified,ward,Chibok Wuntaku,North East,Borno,Chibok,Chibok Wuntaku,,693,20,34.65
+2024/2025,Male,Disabled,Public,JSS,,Unqualified,Unqualified,ward,Chibok Wuntaku,North East,Borno,Chibok,Chibok Wuntaku,,33,1,33.0
+2024/2025,Male,ALL,Public,SSS,,Qualified,Qualified,ward,Chibok Wuntaku,North East,Borno,Chibok,Chibok Wuntaku,,1815,41,44.2683
+2024/2025,Male,Disabled,Public,SSS,,Qualified,Qualified,ward,Chibok Wuntaku,North East,Borno,Chibok,Chibok Wuntaku,,132,3,44.0
+2024/2025,Male,ALL,Public,SSS,,Unqualified,Unqualified,ward,Chibok Wuntaku,North East,Borno,Chibok,Chibok Wuntaku,,627,17,36.8824
+2024/2025,Male,Disabled,Public,SSS,,Unqualified,Unqualified,ward,Chibok Wuntaku,North East,Borno,Chibok,Chibok Wuntaku,,33,1,33.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,ward,Chibok Wuntaku,North East,Borno,Chibok,Chibok Wuntaku,,429,11,39.0
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,ward,Chibok Wuntaku,North East,Borno,Chibok,Chibok Wuntaku,,33,1,33.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Chibok Wuntaku,North East,Borno,Chibok,Chibok Wuntaku,,165,4,41.25
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Chibok Wuntaku,North East,Borno,Chibok,Chibok Wuntaku,,0,0,0.0
+2024/2025,Male,ALL,Public,Vocational,,Qualified,Qualified,ward,Chibok Wuntaku,North East,Borno,Chibok,Chibok Wuntaku,,330,11,30.0
+2024/2025,Male,Disabled,Public,Vocational,,Qualified,Qualified,ward,Chibok Wuntaku,North East,Borno,Chibok,Chibok Wuntaku,,33,1,33.0
+2024/2025,Male,ALL,Public,Vocational,,Unqualified,Unqualified,ward,Chibok Wuntaku,North East,Borno,Chibok,Chibok Wuntaku,,99,3,33.0
+2024/2025,Male,Disabled,Public,Vocational,,Unqualified,Unqualified,ward,Chibok Wuntaku,North East,Borno,Chibok,Chibok Wuntaku,,0,0,0.0
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,ward,Bolori I,North East,Borno,Maiduguri,Bolori I,,10857,320,33.9281
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,ward,Bolori I,North East,Borno,Maiduguri,Bolori I,,693,20,34.65
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Bolori I,North East,Borno,Maiduguri,Bolori I,,3828,155,24.6968
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Bolori I,North East,Borno,Maiduguri,Bolori I,,264,11,24.0
+2024/2025,Female,ALL,Private,JSS,,Qualified,Qualified,ward,Bolori I,North East,Borno,Maiduguri,Bolori I,,3366,109,30.8807
+2024/2025,Female,Disabled,Private,JSS,,Qualified,Qualified,ward,Bolori I,North East,Borno,Maiduguri,Bolori I,,231,7,33.0
+2024/2025,Female,ALL,Private,JSS,,Unqualified,Unqualified,ward,Bolori I,North East,Borno,Maiduguri,Bolori I,,1188,31,38.3226
+2024/2025,Female,Disabled,Private,JSS,,Unqualified,Unqualified,ward,Bolori I,North East,Borno,Maiduguri,Bolori I,,66,2,33.0
+2024/2025,Female,ALL,Private,SSS,,Qualified,Qualified,ward,Bolori I,North East,Borno,Maiduguri,Bolori I,,3168,118,26.8475
+2024/2025,Female,Disabled,Private,SSS,,Qualified,Qualified,ward,Bolori I,North East,Borno,Maiduguri,Bolori I,,198,7,28.2857
+2024/2025,Female,ALL,Private,SSS,,Unqualified,Unqualified,ward,Bolori I,North East,Borno,Maiduguri,Bolori I,,1122,35,32.0571
+2024/2025,Female,Disabled,Private,SSS,,Unqualified,Unqualified,ward,Bolori I,North East,Borno,Maiduguri,Bolori I,,66,2,33.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,ward,Bolori I,North East,Borno,Maiduguri,Bolori I,,759,23,33.0
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,ward,Bolori I,North East,Borno,Maiduguri,Bolori I,,33,1,33.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Bolori I,North East,Borno,Maiduguri,Bolori I,,264,9,29.3333
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Bolori I,North East,Borno,Maiduguri,Bolori I,,33,1,33.0
+2024/2025,Female,ALL,Private,Vocational,,Qualified,Qualified,ward,Bolori I,North East,Borno,Maiduguri,Bolori I,,561,14,40.0714
+2024/2025,Female,Disabled,Private,Vocational,,Qualified,Qualified,ward,Bolori I,North East,Borno,Maiduguri,Bolori I,,33,1,33.0
+2024/2025,Female,ALL,Private,Vocational,,Unqualified,Unqualified,ward,Bolori I,North East,Borno,Maiduguri,Bolori I,,198,7,28.2857
+2024/2025,Female,Disabled,Private,Vocational,,Unqualified,Unqualified,ward,Bolori I,North East,Borno,Maiduguri,Bolori I,,0,0,0.0
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,ward,Bolori II,North East,Borno,Maiduguri,Bolori II,,5808,187,31.0588
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,ward,Bolori II,North East,Borno,Maiduguri,Bolori II,,363,12,30.25
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Bolori II,North East,Borno,Maiduguri,Bolori II,,2046,66,31.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Bolori II,North East,Borno,Maiduguri,Bolori II,,132,4,33.0
+2024/2025,Female,ALL,Private,JSS,,Qualified,Qualified,ward,Bolori II,North East,Borno,Maiduguri,Bolori II,,1815,60,30.25
+2024/2025,Female,Disabled,Private,JSS,,Qualified,Qualified,ward,Bolori II,North East,Borno,Maiduguri,Bolori II,,132,4,33.0
+2024/2025,Female,ALL,Private,JSS,,Unqualified,Unqualified,ward,Bolori II,North East,Borno,Maiduguri,Bolori II,,627,16,39.1875
+2024/2025,Female,Disabled,Private,JSS,,Unqualified,Unqualified,ward,Bolori II,North East,Borno,Maiduguri,Bolori II,,33,1,33.0
+2024/2025,Female,ALL,Private,SSS,,Qualified,Qualified,ward,Bolori II,North East,Borno,Maiduguri,Bolori II,,1716,69,24.8696
+2024/2025,Female,Disabled,Private,SSS,,Qualified,Qualified,ward,Bolori II,North East,Borno,Maiduguri,Bolori II,,99,4,24.75
+2024/2025,Female,ALL,Private,SSS,,Unqualified,Unqualified,ward,Bolori II,North East,Borno,Maiduguri,Bolori II,,594,22,27.0
+2024/2025,Female,Disabled,Private,SSS,,Unqualified,Unqualified,ward,Bolori II,North East,Borno,Maiduguri,Bolori II,,33,1,33.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,ward,Bolori II,North East,Borno,Maiduguri,Bolori II,,396,11,36.0
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,ward,Bolori II,North East,Borno,Maiduguri,Bolori II,,33,1,33.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Bolori II,North East,Borno,Maiduguri,Bolori II,,132,5,26.4
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Bolori II,North East,Borno,Maiduguri,Bolori II,,0,0,0.0
+2024/2025,Female,ALL,Private,Vocational,,Qualified,Qualified,ward,Bolori II,North East,Borno,Maiduguri,Bolori II,,297,8,37.125
+2024/2025,Female,Disabled,Private,Vocational,,Qualified,Qualified,ward,Bolori II,North East,Borno,Maiduguri,Bolori II,,33,1,33.0
+2024/2025,Female,ALL,Private,Vocational,,Unqualified,Unqualified,ward,Bolori II,North East,Borno,Maiduguri,Bolori II,,99,3,33.0
+2024/2025,Female,Disabled,Private,Vocational,,Unqualified,Unqualified,ward,Bolori II,North East,Borno,Maiduguri,Bolori II,,0,0,0.0
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,ward,Bulablin,North East,Borno,Maiduguri,Bulablin,,6567,175,37.5257
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,ward,Bulablin,North East,Borno,Maiduguri,Bulablin,,429,11,39.0
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Bulablin,North East,Borno,Maiduguri,Bulablin,,2310,63,36.6667
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Bulablin,North East,Borno,Maiduguri,Bulablin,,165,5,33.0
+2024/2025,Female,ALL,Private,JSS,,Qualified,Qualified,ward,Bulablin,North East,Borno,Maiduguri,Bulablin,,2046,72,28.4167
+2024/2025,Female,Disabled,Private,JSS,,Qualified,Qualified,ward,Bulablin,North East,Borno,Maiduguri,Bulablin,,132,5,26.4
+2024/2025,Female,ALL,Private,JSS,,Unqualified,Unqualified,ward,Bulablin,North East,Borno,Maiduguri,Bulablin,,726,24,30.25
+2024/2025,Female,Disabled,Private,JSS,,Unqualified,Unqualified,ward,Bulablin,North East,Borno,Maiduguri,Bulablin,,33,1,33.0
+2024/2025,Female,ALL,Private,SSS,,Qualified,Qualified,ward,Bulablin,North East,Borno,Maiduguri,Bulablin,,1914,57,33.5789
+2024/2025,Female,Disabled,Private,SSS,,Qualified,Qualified,ward,Bulablin,North East,Borno,Maiduguri,Bulablin,,132,4,33.0
+2024/2025,Female,ALL,Private,SSS,,Unqualified,Unqualified,ward,Bulablin,North East,Borno,Maiduguri,Bulablin,,693,20,34.65
+2024/2025,Female,Disabled,Private,SSS,,Unqualified,Unqualified,ward,Bulablin,North East,Borno,Maiduguri,Bulablin,,33,1,33.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,ward,Bulablin,North East,Borno,Maiduguri,Bulablin,,462,17,27.1765
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,ward,Bulablin,North East,Borno,Maiduguri,Bulablin,,33,1,33.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Bulablin,North East,Borno,Maiduguri,Bulablin,,165,6,27.5
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Bulablin,North East,Borno,Maiduguri,Bulablin,,0,0,0.0
+2024/2025,Female,ALL,Private,Vocational,,Qualified,Qualified,ward,Bulablin,North East,Borno,Maiduguri,Bulablin,,330,11,30.0
+2024/2025,Female,Disabled,Private,Vocational,,Qualified,Qualified,ward,Bulablin,North East,Borno,Maiduguri,Bulablin,,33,1,33.0
+2024/2025,Female,ALL,Private,Vocational,,Unqualified,Unqualified,ward,Bulablin,North East,Borno,Maiduguri,Bulablin,,132,5,26.4
+2024/2025,Female,Disabled,Private,Vocational,,Unqualified,Unqualified,ward,Bulablin,North East,Borno,Maiduguri,Bulablin,,0,0,0.0
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,ward,Alau,North East,Borno,Jere,Alau,,8151,324,25.1574
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,ward,Alau,North East,Borno,Jere,Alau,,528,21,25.1429
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Alau,North East,Borno,Jere,Alau,,2871,94,30.5426
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Alau,North East,Borno,Jere,Alau,,198,7,28.2857
+2024/2025,Female,ALL,Private,JSS,,Qualified,Qualified,ward,Alau,North East,Borno,Jere,Alau,,2541,92,27.6196
+2024/2025,Female,Disabled,Private,JSS,,Qualified,Qualified,ward,Alau,North East,Borno,Jere,Alau,,165,6,27.5
+2024/2025,Female,ALL,Private,JSS,,Unqualified,Unqualified,ward,Alau,North East,Borno,Jere,Alau,,891,39,22.8462
+2024/2025,Female,Disabled,Private,JSS,,Unqualified,Unqualified,ward,Alau,North East,Borno,Jere,Alau,,66,3,22.0
+2024/2025,Female,ALL,Private,SSS,,Qualified,Qualified,ward,Alau,North East,Borno,Jere,Alau,,2376,63,37.7143
+2024/2025,Female,Disabled,Private,SSS,,Qualified,Qualified,ward,Alau,North East,Borno,Jere,Alau,,165,4,41.25
+2024/2025,Female,ALL,Private,SSS,,Unqualified,Unqualified,ward,Alau,North East,Borno,Jere,Alau,,825,29,28.4483
+2024/2025,Female,Disabled,Private,SSS,,Unqualified,Unqualified,ward,Alau,North East,Borno,Jere,Alau,,66,2,33.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,ward,Alau,North East,Borno,Jere,Alau,,561,17,33.0
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,ward,Alau,North East,Borno,Jere,Alau,,33,1,33.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Alau,North East,Borno,Jere,Alau,,198,8,24.75
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Alau,North East,Borno,Jere,Alau,,0,0,0.0
+2024/2025,Female,ALL,Private,Vocational,,Qualified,Qualified,ward,Alau,North East,Borno,Jere,Alau,,429,13,33.0
+2024/2025,Female,Disabled,Private,Vocational,,Qualified,Qualified,ward,Alau,North East,Borno,Jere,Alau,,33,1,33.0
+2024/2025,Female,ALL,Private,Vocational,,Unqualified,Unqualified,ward,Alau,North East,Borno,Jere,Alau,,132,5,26.4
+2024/2025,Female,Disabled,Private,Vocational,,Unqualified,Unqualified,ward,Alau,North East,Borno,Jere,Alau,,0,0,0.0
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,ward,Bale Galtimari,North East,Borno,Jere,Bale Galtimari,,5610,179,31.3408
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,ward,Bale Galtimari,North East,Borno,Jere,Bale Galtimari,,363,12,30.25
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Bale Galtimari,North East,Borno,Jere,Bale Galtimari,,1980,60,33.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Bale Galtimari,North East,Borno,Jere,Bale Galtimari,,132,4,33.0
+2024/2025,Female,ALL,Private,JSS,,Qualified,Qualified,ward,Bale Galtimari,North East,Borno,Jere,Bale Galtimari,,1749,57,30.6842
+2024/2025,Female,Disabled,Private,JSS,,Qualified,Qualified,ward,Bale Galtimari,North East,Borno,Jere,Bale Galtimari,,99,3,33.0
+2024/2025,Female,ALL,Private,JSS,,Unqualified,Unqualified,ward,Bale Galtimari,North East,Borno,Jere,Bale Galtimari,,627,19,33.0
+2024/2025,Female,Disabled,Private,JSS,,Unqualified,Unqualified,ward,Bale Galtimari,North East,Borno,Jere,Bale Galtimari,,33,1,33.0
+2024/2025,Female,ALL,Private,SSS,,Qualified,Qualified,ward,Bale Galtimari,North East,Borno,Jere,Bale Galtimari,,1650,51,32.3529
+2024/2025,Female,Disabled,Private,SSS,,Qualified,Qualified,ward,Bale Galtimari,North East,Borno,Jere,Bale Galtimari,,99,3,33.0
+2024/2025,Female,ALL,Private,SSS,,Unqualified,Unqualified,ward,Bale Galtimari,North East,Borno,Jere,Bale Galtimari,,594,23,25.8261
+2024/2025,Female,Disabled,Private,SSS,,Unqualified,Unqualified,ward,Bale Galtimari,North East,Borno,Jere,Bale Galtimari,,33,1,33.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,ward,Bale Galtimari,North East,Borno,Jere,Bale Galtimari,,396,15,26.4
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,ward,Bale Galtimari,North East,Borno,Jere,Bale Galtimari,,33,1,33.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Bale Galtimari,North East,Borno,Jere,Bale Galtimari,,132,4,33.0
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Bale Galtimari,North East,Borno,Jere,Bale Galtimari,,0,0,0.0
+2024/2025,Female,ALL,Private,Vocational,,Qualified,Qualified,ward,Bale Galtimari,North East,Borno,Jere,Bale Galtimari,,297,10,29.7
+2024/2025,Female,Disabled,Private,Vocational,,Qualified,Qualified,ward,Bale Galtimari,North East,Borno,Jere,Bale Galtimari,,33,1,33.0
+2024/2025,Female,ALL,Private,Vocational,,Unqualified,Unqualified,ward,Bale Galtimari,North East,Borno,Jere,Bale Galtimari,,99,3,33.0
+2024/2025,Female,Disabled,Private,Vocational,,Unqualified,Unqualified,ward,Bale Galtimari,North East,Borno,Jere,Bale Galtimari,,0,0,0.0
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,ward,Dala lawanti,North East,Borno,Jere,Dala lawanti,,12309,452,27.2323
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,ward,Dala lawanti,North East,Borno,Jere,Dala lawanti,,792,29,27.3103
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Dala lawanti,North East,Borno,Jere,Dala lawanti,,4323,132,32.75
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Dala lawanti,North East,Borno,Jere,Dala lawanti,,297,9,33.0
+2024/2025,Female,ALL,Private,JSS,,Qualified,Qualified,ward,Dala lawanti,North East,Borno,Jere,Dala lawanti,,3828,130,29.4462
+2024/2025,Female,Disabled,Private,JSS,,Qualified,Qualified,ward,Dala lawanti,North East,Borno,Jere,Dala lawanti,,264,9,29.3333
+2024/2025,Female,ALL,Private,JSS,,Unqualified,Unqualified,ward,Dala lawanti,North East,Borno,Jere,Dala lawanti,,1353,51,26.5294
+2024/2025,Female,Disabled,Private,JSS,,Unqualified,Unqualified,ward,Dala lawanti,North East,Borno,Jere,Dala lawanti,,99,4,24.75
+2024/2025,Female,ALL,Private,SSS,,Qualified,Qualified,ward,Dala lawanti,North East,Borno,Jere,Dala lawanti,,3597,134,26.8433
+2024/2025,Female,Disabled,Private,SSS,,Qualified,Qualified,ward,Dala lawanti,North East,Borno,Jere,Dala lawanti,,231,9,25.6667
+2024/2025,Female,ALL,Private,SSS,,Unqualified,Unqualified,ward,Dala lawanti,North East,Borno,Jere,Dala lawanti,,1254,46,27.2609
+2024/2025,Female,Disabled,Private,SSS,,Unqualified,Unqualified,ward,Dala lawanti,North East,Borno,Jere,Dala lawanti,,66,2,33.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,ward,Dala lawanti,North East,Borno,Jere,Dala lawanti,,858,38,22.5789
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,ward,Dala lawanti,North East,Borno,Jere,Dala lawanti,,66,3,22.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Dala lawanti,North East,Borno,Jere,Dala lawanti,,297,11,27.0
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Dala lawanti,North East,Borno,Jere,Dala lawanti,,33,1,33.0
+2024/2025,Female,ALL,Private,Vocational,,Qualified,Qualified,ward,Dala lawanti,North East,Borno,Jere,Dala lawanti,,627,18,34.8333
+2024/2025,Female,Disabled,Private,Vocational,,Qualified,Qualified,ward,Dala lawanti,North East,Borno,Jere,Dala lawanti,,33,1,33.0
+2024/2025,Female,ALL,Private,Vocational,,Unqualified,Unqualified,ward,Dala lawanti,North East,Borno,Jere,Dala lawanti,,231,9,25.6667
+2024/2025,Female,Disabled,Private,Vocational,,Unqualified,Unqualified,ward,Dala lawanti,North East,Borno,Jere,Dala lawanti,,0,0,0.0
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,ward,Buratai,North East,Borno,Biu,Buratai,,5610,180,31.1667
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,ward,Buratai,North East,Borno,Biu,Buratai,,363,12,30.25
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Buratai,North East,Borno,Biu,Buratai,,1980,56,35.3571
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Buratai,North East,Borno,Biu,Buratai,,132,4,33.0
+2024/2025,Female,ALL,Private,JSS,,Qualified,Qualified,ward,Buratai,North East,Borno,Biu,Buratai,,1749,52,33.6346
+2024/2025,Female,Disabled,Private,JSS,,Qualified,Qualified,ward,Buratai,North East,Borno,Biu,Buratai,,99,3,33.0
+2024/2025,Female,ALL,Private,JSS,,Unqualified,Unqualified,ward,Buratai,North East,Borno,Biu,Buratai,,627,20,31.35
+2024/2025,Female,Disabled,Private,JSS,,Unqualified,Unqualified,ward,Buratai,North East,Borno,Biu,Buratai,,33,1,33.0
+2024/2025,Female,ALL,Private,SSS,,Qualified,Qualified,ward,Buratai,North East,Borno,Biu,Buratai,,1650,52,31.7308
+2024/2025,Female,Disabled,Private,SSS,,Qualified,Qualified,ward,Buratai,North East,Borno,Biu,Buratai,,99,3,33.0
+2024/2025,Female,ALL,Private,SSS,,Unqualified,Unqualified,ward,Buratai,North East,Borno,Biu,Buratai,,594,16,37.125
+2024/2025,Female,Disabled,Private,SSS,,Unqualified,Unqualified,ward,Buratai,North East,Borno,Biu,Buratai,,33,1,33.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,ward,Buratai,North East,Borno,Biu,Buratai,,396,13,30.4615
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,ward,Buratai,North East,Borno,Biu,Buratai,,33,1,33.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Buratai,North East,Borno,Biu,Buratai,,132,5,26.4
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Buratai,North East,Borno,Biu,Buratai,,0,0,0.0
+2024/2025,Female,ALL,Private,Vocational,,Qualified,Qualified,ward,Buratai,North East,Borno,Biu,Buratai,,297,12,24.75
+2024/2025,Female,Disabled,Private,Vocational,,Qualified,Qualified,ward,Buratai,North East,Borno,Biu,Buratai,,33,1,33.0
+2024/2025,Female,ALL,Private,Vocational,,Unqualified,Unqualified,ward,Buratai,North East,Borno,Biu,Buratai,,99,3,33.0
+2024/2025,Female,Disabled,Private,Vocational,,Unqualified,Unqualified,ward,Buratai,North East,Borno,Biu,Buratai,,0,0,0.0
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,ward,Dadin Kowa,North East,Borno,Biu,Dadin Kowa,,7062,221,31.9548
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,ward,Dadin Kowa,North East,Borno,Biu,Dadin Kowa,,462,14,33.0
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Dadin Kowa,North East,Borno,Biu,Dadin Kowa,,2475,67,36.9403
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Dadin Kowa,North East,Borno,Biu,Dadin Kowa,,165,5,33.0
+2024/2025,Female,ALL,Private,JSS,,Qualified,Qualified,ward,Dadin Kowa,North East,Borno,Biu,Dadin Kowa,,2178,84,25.9286
+2024/2025,Female,Disabled,Private,JSS,,Qualified,Qualified,ward,Dadin Kowa,North East,Borno,Biu,Dadin Kowa,,132,5,26.4
+2024/2025,Female,ALL,Private,JSS,,Unqualified,Unqualified,ward,Dadin Kowa,North East,Borno,Biu,Dadin Kowa,,759,26,29.1923
+2024/2025,Female,Disabled,Private,JSS,,Unqualified,Unqualified,ward,Dadin Kowa,North East,Borno,Biu,Dadin Kowa,,33,1,33.0
+2024/2025,Female,ALL,Private,SSS,,Qualified,Qualified,ward,Dadin Kowa,North East,Borno,Biu,Dadin Kowa,,2079,61,34.082
+2024/2025,Female,Disabled,Private,SSS,,Qualified,Qualified,ward,Dadin Kowa,North East,Borno,Biu,Dadin Kowa,,132,4,33.0
+2024/2025,Female,ALL,Private,SSS,,Unqualified,Unqualified,ward,Dadin Kowa,North East,Borno,Biu,Dadin Kowa,,726,22,33.0
+2024/2025,Female,Disabled,Private,SSS,,Unqualified,Unqualified,ward,Dadin Kowa,North East,Borno,Biu,Dadin Kowa,,33,1,33.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,ward,Dadin Kowa,North East,Borno,Biu,Dadin Kowa,,495,15,33.0
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,ward,Dadin Kowa,North East,Borno,Biu,Dadin Kowa,,33,1,33.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Dadin Kowa,North East,Borno,Biu,Dadin Kowa,,165,7,23.5714
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Dadin Kowa,North East,Borno,Biu,Dadin Kowa,,0,0,0.0
+2024/2025,Female,ALL,Private,Vocational,,Qualified,Qualified,ward,Dadin Kowa,North East,Borno,Biu,Dadin Kowa,,363,13,27.9231
+2024/2025,Female,Disabled,Private,Vocational,,Qualified,Qualified,ward,Dadin Kowa,North East,Borno,Biu,Dadin Kowa,,33,1,33.0
+2024/2025,Female,ALL,Private,Vocational,,Unqualified,Unqualified,ward,Dadin Kowa,North East,Borno,Biu,Dadin Kowa,,132,5,26.4
+2024/2025,Female,Disabled,Private,Vocational,,Unqualified,Unqualified,ward,Dadin Kowa,North East,Borno,Biu,Dadin Kowa,,0,0,0.0
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,ward,Dugja,North East,Borno,Biu,Dugja,,13530,385,35.1429
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,ward,Dugja,North East,Borno,Biu,Dugja,,891,25,35.64
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Dugja,North East,Borno,Biu,Dugja,,4752,132,36.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Dugja,North East,Borno,Biu,Dugja,,297,8,37.125
+2024/2025,Female,ALL,Private,JSS,,Qualified,Qualified,ward,Dugja,North East,Borno,Biu,Dugja,,4191,150,27.94
+2024/2025,Female,Disabled,Private,JSS,,Qualified,Qualified,ward,Dugja,North East,Borno,Biu,Dugja,,264,9,29.3333
+2024/2025,Female,ALL,Private,JSS,,Unqualified,Unqualified,ward,Dugja,North East,Borno,Biu,Dugja,,1485,39,38.0769
+2024/2025,Female,Disabled,Private,JSS,,Unqualified,Unqualified,ward,Dugja,North East,Borno,Biu,Dugja,,99,3,33.0
+2024/2025,Female,ALL,Private,SSS,,Qualified,Qualified,ward,Dugja,North East,Borno,Biu,Dugja,,3960,125,31.68
+2024/2025,Female,Disabled,Private,SSS,,Qualified,Qualified,ward,Dugja,North East,Borno,Biu,Dugja,,264,8,33.0
+2024/2025,Female,ALL,Private,SSS,,Unqualified,Unqualified,ward,Dugja,North East,Borno,Biu,Dugja,,1386,46,30.1304
+2024/2025,Female,Disabled,Private,SSS,,Unqualified,Unqualified,ward,Dugja,North East,Borno,Biu,Dugja,,99,3,33.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,ward,Dugja,North East,Borno,Biu,Dugja,,924,33,28.0
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,ward,Dugja,North East,Borno,Biu,Dugja,,66,2,33.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Dugja,North East,Borno,Biu,Dugja,,330,10,33.0
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Dugja,North East,Borno,Biu,Dugja,,33,1,33.0
+2024/2025,Female,ALL,Private,Vocational,,Qualified,Qualified,ward,Dugja,North East,Borno,Biu,Dugja,,693,20,34.65
+2024/2025,Female,Disabled,Private,Vocational,,Qualified,Qualified,ward,Dugja,North East,Borno,Biu,Dugja,,33,1,33.0
+2024/2025,Female,ALL,Private,Vocational,,Unqualified,Unqualified,ward,Dugja,North East,Borno,Biu,Dugja,,231,9,25.6667
+2024/2025,Female,Disabled,Private,Vocational,,Unqualified,Unqualified,ward,Dugja,North East,Borno,Biu,Dugja,,0,0,0.0
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,ward,Ashigashiya,North East,Borno,Gwoza,Ashigashiya,,6930,192,36.0938
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,ward,Ashigashiya,North East,Borno,Gwoza,Ashigashiya,,462,13,35.5385
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Ashigashiya,North East,Borno,Gwoza,Ashigashiya,,2442,92,26.5435
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Ashigashiya,North East,Borno,Gwoza,Ashigashiya,,165,6,27.5
+2024/2025,Female,ALL,Private,JSS,,Qualified,Qualified,ward,Ashigashiya,North East,Borno,Gwoza,Ashigashiya,,2145,72,29.7917
+2024/2025,Female,Disabled,Private,JSS,,Qualified,Qualified,ward,Ashigashiya,North East,Borno,Gwoza,Ashigashiya,,132,4,33.0
+2024/2025,Female,ALL,Private,JSS,,Unqualified,Unqualified,ward,Ashigashiya,North East,Borno,Gwoza,Ashigashiya,,759,24,31.625
+2024/2025,Female,Disabled,Private,JSS,,Unqualified,Unqualified,ward,Ashigashiya,North East,Borno,Gwoza,Ashigashiya,,33,1,33.0
+2024/2025,Female,ALL,Private,SSS,,Qualified,Qualified,ward,Ashigashiya,North East,Borno,Gwoza,Ashigashiya,,2046,70,29.2286
+2024/2025,Female,Disabled,Private,SSS,,Qualified,Qualified,ward,Ashigashiya,North East,Borno,Gwoza,Ashigashiya,,132,5,26.4
+2024/2025,Female,ALL,Private,SSS,,Unqualified,Unqualified,ward,Ashigashiya,North East,Borno,Gwoza,Ashigashiya,,726,27,26.8889
+2024/2025,Female,Disabled,Private,SSS,,Unqualified,Unqualified,ward,Ashigashiya,North East,Borno,Gwoza,Ashigashiya,,33,1,33.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,ward,Ashigashiya,North East,Borno,Gwoza,Ashigashiya,,495,17,29.1176
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,ward,Ashigashiya,North East,Borno,Gwoza,Ashigashiya,,33,1,33.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Ashigashiya,North East,Borno,Gwoza,Ashigashiya,,165,6,27.5
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Ashigashiya,North East,Borno,Gwoza,Ashigashiya,,0,0,0.0
+2024/2025,Female,ALL,Private,Vocational,,Qualified,Qualified,ward,Ashigashiya,North East,Borno,Gwoza,Ashigashiya,,363,11,33.0
+2024/2025,Female,Disabled,Private,Vocational,,Qualified,Qualified,ward,Ashigashiya,North East,Borno,Gwoza,Ashigashiya,,33,1,33.0
+2024/2025,Female,ALL,Private,Vocational,,Unqualified,Unqualified,ward,Ashigashiya,North East,Borno,Gwoza,Ashigashiya,,132,3,44.0
+2024/2025,Female,Disabled,Private,Vocational,,Unqualified,Unqualified,ward,Ashigashiya,North East,Borno,Gwoza,Ashigashiya,,0,0,0.0
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,ward,Bita / Izge,North East,Borno,Gwoza,Bita / Izge,,9372,394,23.7868
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,ward,Bita / Izge,North East,Borno,Gwoza,Bita / Izge,,594,25,23.76
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Bita / Izge,North East,Borno,Gwoza,Bita / Izge,,3300,100,33.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Bita / Izge,North East,Borno,Gwoza,Bita / Izge,,198,6,33.0
+2024/2025,Female,ALL,Private,JSS,,Qualified,Qualified,ward,Bita / Izge,North East,Borno,Gwoza,Bita / Izge,,2904,103,28.1942
+2024/2025,Female,Disabled,Private,JSS,,Qualified,Qualified,ward,Bita / Izge,North East,Borno,Gwoza,Bita / Izge,,198,7,28.2857
+2024/2025,Female,ALL,Private,JSS,,Unqualified,Unqualified,ward,Bita / Izge,North East,Borno,Gwoza,Bita / Izge,,1023,29,35.2759
+2024/2025,Female,Disabled,Private,JSS,,Unqualified,Unqualified,ward,Bita / Izge,North East,Borno,Gwoza,Bita / Izge,,66,2,33.0
+2024/2025,Female,ALL,Private,SSS,,Qualified,Qualified,ward,Bita / Izge,North East,Borno,Gwoza,Bita / Izge,,2739,81,33.8148
+2024/2025,Female,Disabled,Private,SSS,,Qualified,Qualified,ward,Bita / Izge,North East,Borno,Gwoza,Bita / Izge,,165,5,33.0
+2024/2025,Female,ALL,Private,SSS,,Unqualified,Unqualified,ward,Bita / Izge,North East,Borno,Gwoza,Bita / Izge,,957,26,36.8077
+2024/2025,Female,Disabled,Private,SSS,,Unqualified,Unqualified,ward,Bita / Izge,North East,Borno,Gwoza,Bita / Izge,,66,2,33.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,ward,Bita / Izge,North East,Borno,Gwoza,Bita / Izge,,660,28,23.5714
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,ward,Bita / Izge,North East,Borno,Gwoza,Bita / Izge,,33,1,33.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Bita / Izge,North East,Borno,Gwoza,Bita / Izge,,231,6,38.5
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Bita / Izge,North East,Borno,Gwoza,Bita / Izge,,0,0,0.0
+2024/2025,Female,ALL,Private,Vocational,,Qualified,Qualified,ward,Bita / Izge,North East,Borno,Gwoza,Bita / Izge,,495,18,27.5
+2024/2025,Female,Disabled,Private,Vocational,,Qualified,Qualified,ward,Bita / Izge,North East,Borno,Gwoza,Bita / Izge,,33,1,33.0
+2024/2025,Female,ALL,Private,Vocational,,Unqualified,Unqualified,ward,Bita / Izge,North East,Borno,Gwoza,Bita / Izge,,165,5,33.0
+2024/2025,Female,Disabled,Private,Vocational,,Unqualified,Unqualified,ward,Bita / Izge,North East,Borno,Gwoza,Bita / Izge,,0,0,0.0
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,ward,Dure / Wala / Warabe,North East,Borno,Gwoza,Dure / Wala / Warabe,,12903,338,38.1746
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,ward,Dure / Wala / Warabe,North East,Borno,Gwoza,Dure / Wala / Warabe,,825,22,37.5
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Dure / Wala / Warabe,North East,Borno,Gwoza,Dure / Wala / Warabe,,4521,158,28.6139
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Dure / Wala / Warabe,North East,Borno,Gwoza,Dure / Wala / Warabe,,297,10,29.7
+2024/2025,Female,ALL,Private,JSS,,Qualified,Qualified,ward,Dure / Wala / Warabe,North East,Borno,Gwoza,Dure / Wala / Warabe,,3993,105,38.0286
+2024/2025,Female,Disabled,Private,JSS,,Qualified,Qualified,ward,Dure / Wala / Warabe,North East,Borno,Gwoza,Dure / Wala / Warabe,,264,7,37.7143
+2024/2025,Female,ALL,Private,JSS,,Unqualified,Unqualified,ward,Dure / Wala / Warabe,North East,Borno,Gwoza,Dure / Wala / Warabe,,1419,46,30.8478
+2024/2025,Female,Disabled,Private,JSS,,Unqualified,Unqualified,ward,Dure / Wala / Warabe,North East,Borno,Gwoza,Dure / Wala / Warabe,,99,3,33.0
+2024/2025,Female,ALL,Private,SSS,,Qualified,Qualified,ward,Dure / Wala / Warabe,North East,Borno,Gwoza,Dure / Wala / Warabe,,3795,134,28.3209
+2024/2025,Female,Disabled,Private,SSS,,Qualified,Qualified,ward,Dure / Wala / Warabe,North East,Borno,Gwoza,Dure / Wala / Warabe,,231,8,28.875
+2024/2025,Female,ALL,Private,SSS,,Unqualified,Unqualified,ward,Dure / Wala / Warabe,North East,Borno,Gwoza,Dure / Wala / Warabe,,1320,44,30.0
+2024/2025,Female,Disabled,Private,SSS,,Unqualified,Unqualified,ward,Dure / Wala / Warabe,North East,Borno,Gwoza,Dure / Wala / Warabe,,99,3,33.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,ward,Dure / Wala / Warabe,North East,Borno,Gwoza,Dure / Wala / Warabe,,891,25,35.64
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,ward,Dure / Wala / Warabe,North East,Borno,Gwoza,Dure / Wala / Warabe,,66,2,33.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Dure / Wala / Warabe,North East,Borno,Gwoza,Dure / Wala / Warabe,,297,10,29.7
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Dure / Wala / Warabe,North East,Borno,Gwoza,Dure / Wala / Warabe,,33,1,33.0
+2024/2025,Female,ALL,Private,Vocational,,Qualified,Qualified,ward,Dure / Wala / Warabe,North East,Borno,Gwoza,Dure / Wala / Warabe,,660,25,26.4
+2024/2025,Female,Disabled,Private,Vocational,,Qualified,Qualified,ward,Dure / Wala / Warabe,North East,Borno,Gwoza,Dure / Wala / Warabe,,33,1,33.0
+2024/2025,Female,ALL,Private,Vocational,,Unqualified,Unqualified,ward,Dure / Wala / Warabe,North East,Borno,Gwoza,Dure / Wala / Warabe,,231,8,28.875
+2024/2025,Female,Disabled,Private,Vocational,,Unqualified,Unqualified,ward,Dure / Wala / Warabe,North East,Borno,Gwoza,Dure / Wala / Warabe,,0,0,0.0
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,ward,Chibok Garu,North East,Borno,Chibok,Chibok Garu,,7029,308,22.8214
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,ward,Chibok Garu,North East,Borno,Chibok,Chibok Garu,,462,20,23.1
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Chibok Garu,North East,Borno,Chibok,Chibok Garu,,2475,91,27.1978
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Chibok Garu,North East,Borno,Chibok,Chibok Garu,,165,6,27.5
+2024/2025,Female,ALL,Private,JSS,,Qualified,Qualified,ward,Chibok Garu,North East,Borno,Chibok,Chibok Garu,,2178,77,28.2857
+2024/2025,Female,Disabled,Private,JSS,,Qualified,Qualified,ward,Chibok Garu,North East,Borno,Chibok,Chibok Garu,,132,5,26.4
+2024/2025,Female,ALL,Private,JSS,,Unqualified,Unqualified,ward,Chibok Garu,North East,Borno,Chibok,Chibok Garu,,759,27,28.1111
+2024/2025,Female,Disabled,Private,JSS,,Unqualified,Unqualified,ward,Chibok Garu,North East,Borno,Chibok,Chibok Garu,,33,1,33.0
+2024/2025,Female,ALL,Private,SSS,,Qualified,Qualified,ward,Chibok Garu,North East,Borno,Chibok,Chibok Garu,,2046,63,32.4762
+2024/2025,Female,Disabled,Private,SSS,,Qualified,Qualified,ward,Chibok Garu,North East,Borno,Chibok,Chibok Garu,,132,4,33.0
+2024/2025,Female,ALL,Private,SSS,,Unqualified,Unqualified,ward,Chibok Garu,North East,Borno,Chibok,Chibok Garu,,726,28,25.9286
+2024/2025,Female,Disabled,Private,SSS,,Unqualified,Unqualified,ward,Chibok Garu,North East,Borno,Chibok,Chibok Garu,,33,1,33.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,ward,Chibok Garu,North East,Borno,Chibok,Chibok Garu,,495,15,33.0
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,ward,Chibok Garu,North East,Borno,Chibok,Chibok Garu,,33,1,33.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Chibok Garu,North East,Borno,Chibok,Chibok Garu,,165,5,33.0
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Chibok Garu,North East,Borno,Chibok,Chibok Garu,,0,0,0.0
+2024/2025,Female,ALL,Private,Vocational,,Qualified,Qualified,ward,Chibok Garu,North East,Borno,Chibok,Chibok Garu,,363,13,27.9231
+2024/2025,Female,Disabled,Private,Vocational,,Qualified,Qualified,ward,Chibok Garu,North East,Borno,Chibok,Chibok Garu,,33,1,33.0
+2024/2025,Female,ALL,Private,Vocational,,Unqualified,Unqualified,ward,Chibok Garu,North East,Borno,Chibok,Chibok Garu,,132,4,33.0
+2024/2025,Female,Disabled,Private,Vocational,,Unqualified,Unqualified,ward,Chibok Garu,North East,Borno,Chibok,Chibok Garu,,0,0,0.0
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,ward,Chibok Likama,North East,Borno,Chibok,Chibok Likama,,17490,546,32.033
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,ward,Chibok Likama,North East,Borno,Chibok,Chibok Likama,,1122,35,32.0571
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Chibok Likama,North East,Borno,Chibok,Chibok Likama,,6138,221,27.7738
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Chibok Likama,North East,Borno,Chibok,Chibok Likama,,396,14,28.2857
+2024/2025,Female,ALL,Private,JSS,,Qualified,Qualified,ward,Chibok Likama,North East,Borno,Chibok,Chibok Likama,,5445,145,37.5517
+2024/2025,Female,Disabled,Private,JSS,,Qualified,Qualified,ward,Chibok Likama,North East,Borno,Chibok,Chibok Likama,,363,10,36.3
+2024/2025,Female,ALL,Private,JSS,,Unqualified,Unqualified,ward,Chibok Likama,North East,Borno,Chibok,Chibok Likama,,1914,62,30.871
+2024/2025,Female,Disabled,Private,JSS,,Unqualified,Unqualified,ward,Chibok Likama,North East,Borno,Chibok,Chibok Likama,,132,4,33.0
+2024/2025,Female,ALL,Private,SSS,,Qualified,Qualified,ward,Chibok Likama,North East,Borno,Chibok,Chibok Likama,,5115,156,32.7885
+2024/2025,Female,Disabled,Private,SSS,,Qualified,Qualified,ward,Chibok Likama,North East,Borno,Chibok,Chibok Likama,,330,10,33.0
+2024/2025,Female,ALL,Private,SSS,,Unqualified,Unqualified,ward,Chibok Likama,North East,Borno,Chibok,Chibok Likama,,1815,74,24.527
+2024/2025,Female,Disabled,Private,SSS,,Unqualified,Unqualified,ward,Chibok Likama,North East,Borno,Chibok,Chibok Likama,,132,5,26.4
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,ward,Chibok Likama,North East,Borno,Chibok,Chibok Likama,,1221,41,29.7805
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,ward,Chibok Likama,North East,Borno,Chibok,Chibok Likama,,66,2,33.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Chibok Likama,North East,Borno,Chibok,Chibok Likama,,429,14,30.6429
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Chibok Likama,North East,Borno,Chibok,Chibok Likama,,33,1,33.0
+2024/2025,Female,ALL,Private,Vocational,,Qualified,Qualified,ward,Chibok Likama,North East,Borno,Chibok,Chibok Likama,,891,29,30.7241
+2024/2025,Female,Disabled,Private,Vocational,,Qualified,Qualified,ward,Chibok Likama,North East,Borno,Chibok,Chibok Likama,,66,2,33.0
+2024/2025,Female,ALL,Private,Vocational,,Unqualified,Unqualified,ward,Chibok Likama,North East,Borno,Chibok,Chibok Likama,,330,9,36.6667
+2024/2025,Female,Disabled,Private,Vocational,,Unqualified,Unqualified,ward,Chibok Likama,North East,Borno,Chibok,Chibok Likama,,33,1,33.0
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,ward,Chibok Wuntaku,North East,Borno,Chibok,Chibok Wuntaku,,9207,324,28.4167
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,ward,Chibok Wuntaku,North East,Borno,Chibok,Chibok Wuntaku,,594,21,28.2857
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Chibok Wuntaku,North East,Borno,Chibok,Chibok Wuntaku,,3234,98,33.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Chibok Wuntaku,North East,Borno,Chibok,Chibok Wuntaku,,198,6,33.0
+2024/2025,Female,ALL,Private,JSS,,Qualified,Qualified,ward,Chibok Wuntaku,North East,Borno,Chibok,Chibok Wuntaku,,2871,79,36.3418
+2024/2025,Female,Disabled,Private,JSS,,Qualified,Qualified,ward,Chibok Wuntaku,North East,Borno,Chibok,Chibok Wuntaku,,198,5,39.6
+2024/2025,Female,ALL,Private,JSS,,Unqualified,Unqualified,ward,Chibok Wuntaku,North East,Borno,Chibok,Chibok Wuntaku,,990,32,30.9375
+2024/2025,Female,Disabled,Private,JSS,,Unqualified,Unqualified,ward,Chibok Wuntaku,North East,Borno,Chibok,Chibok Wuntaku,,66,2,33.0
+2024/2025,Female,ALL,Private,SSS,,Qualified,Qualified,ward,Chibok Wuntaku,North East,Borno,Chibok,Chibok Wuntaku,,2706,86,31.4651
+2024/2025,Female,Disabled,Private,SSS,,Qualified,Qualified,ward,Chibok Wuntaku,North East,Borno,Chibok,Chibok Wuntaku,,165,5,33.0
+2024/2025,Female,ALL,Private,SSS,,Unqualified,Unqualified,ward,Chibok Wuntaku,North East,Borno,Chibok,Chibok Wuntaku,,957,36,26.5833
+2024/2025,Female,Disabled,Private,SSS,,Unqualified,Unqualified,ward,Chibok Wuntaku,North East,Borno,Chibok,Chibok Wuntaku,,66,2,33.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,ward,Chibok Wuntaku,North East,Borno,Chibok,Chibok Wuntaku,,627,27,23.2222
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,ward,Chibok Wuntaku,North East,Borno,Chibok,Chibok Wuntaku,,33,1,33.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Chibok Wuntaku,North East,Borno,Chibok,Chibok Wuntaku,,231,7,33.0
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Chibok Wuntaku,North East,Borno,Chibok,Chibok Wuntaku,,0,0,0.0
+2024/2025,Female,ALL,Private,Vocational,,Qualified,Qualified,ward,Chibok Wuntaku,North East,Borno,Chibok,Chibok Wuntaku,,462,13,35.5385
+2024/2025,Female,Disabled,Private,Vocational,,Qualified,Qualified,ward,Chibok Wuntaku,North East,Borno,Chibok,Chibok Wuntaku,,33,1,33.0
+2024/2025,Female,ALL,Private,Vocational,,Unqualified,Unqualified,ward,Chibok Wuntaku,North East,Borno,Chibok,Chibok Wuntaku,,165,7,23.5714
+2024/2025,Female,Disabled,Private,Vocational,,Unqualified,Unqualified,ward,Chibok Wuntaku,North East,Borno,Chibok,Chibok Wuntaku,,0,0,0.0
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,ward,Bolori I,North East,Borno,Maiduguri,Bolori I,,7458,221,33.7466
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,ward,Bolori I,North East,Borno,Maiduguri,Bolori I,,495,15,33.0
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Bolori I,North East,Borno,Maiduguri,Bolori I,,2607,101,25.8119
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Bolori I,North East,Borno,Maiduguri,Bolori I,,165,6,27.5
+2024/2025,Male,ALL,Private,JSS,,Qualified,Qualified,ward,Bolori I,North East,Borno,Maiduguri,Bolori I,,2310,104,22.2115
+2024/2025,Male,Disabled,Private,JSS,,Qualified,Qualified,ward,Bolori I,North East,Borno,Maiduguri,Bolori I,,165,7,23.5714
+2024/2025,Male,ALL,Private,JSS,,Unqualified,Unqualified,ward,Bolori I,North East,Borno,Maiduguri,Bolori I,,825,24,34.375
+2024/2025,Male,Disabled,Private,JSS,,Unqualified,Unqualified,ward,Bolori I,North East,Borno,Maiduguri,Bolori I,,66,2,33.0
+2024/2025,Male,ALL,Private,SSS,,Qualified,Qualified,ward,Bolori I,North East,Borno,Maiduguri,Bolori I,,2178,82,26.561
+2024/2025,Male,Disabled,Private,SSS,,Qualified,Qualified,ward,Bolori I,North East,Borno,Maiduguri,Bolori I,,132,5,26.4
+2024/2025,Male,ALL,Private,SSS,,Unqualified,Unqualified,ward,Bolori I,North East,Borno,Maiduguri,Bolori I,,759,22,34.5
+2024/2025,Male,Disabled,Private,SSS,,Unqualified,Unqualified,ward,Bolori I,North East,Borno,Maiduguri,Bolori I,,33,1,33.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,ward,Bolori I,North East,Borno,Maiduguri,Bolori I,,528,14,37.7143
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,ward,Bolori I,North East,Borno,Maiduguri,Bolori I,,33,1,33.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Bolori I,North East,Borno,Maiduguri,Bolori I,,165,5,33.0
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Bolori I,North East,Borno,Maiduguri,Bolori I,,0,0,0.0
+2024/2025,Male,ALL,Private,Vocational,,Qualified,Qualified,ward,Bolori I,North East,Borno,Maiduguri,Bolori I,,396,12,33.0
+2024/2025,Male,Disabled,Private,Vocational,,Qualified,Qualified,ward,Bolori I,North East,Borno,Maiduguri,Bolori I,,33,1,33.0
+2024/2025,Male,ALL,Private,Vocational,,Unqualified,Unqualified,ward,Bolori I,North East,Borno,Maiduguri,Bolori I,,132,4,33.0
+2024/2025,Male,Disabled,Private,Vocational,,Unqualified,Unqualified,ward,Bolori I,North East,Borno,Maiduguri,Bolori I,,0,0,0.0
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,ward,Bolori II,North East,Borno,Maiduguri,Bolori II,,3993,140,28.5214
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,ward,Bolori II,North East,Borno,Maiduguri,Bolori II,,264,9,29.3333
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Bolori II,North East,Borno,Maiduguri,Bolori II,,1419,39,36.3846
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Bolori II,North East,Borno,Maiduguri,Bolori II,,99,3,33.0
+2024/2025,Male,ALL,Private,JSS,,Qualified,Qualified,ward,Bolori II,North East,Borno,Maiduguri,Bolori II,,1254,51,24.5882
+2024/2025,Male,Disabled,Private,JSS,,Qualified,Qualified,ward,Bolori II,North East,Borno,Maiduguri,Bolori II,,66,3,22.0
+2024/2025,Male,ALL,Private,JSS,,Unqualified,Unqualified,ward,Bolori II,North East,Borno,Maiduguri,Bolori II,,429,17,25.2353
+2024/2025,Male,Disabled,Private,JSS,,Unqualified,Unqualified,ward,Bolori II,North East,Borno,Maiduguri,Bolori II,,33,1,33.0
+2024/2025,Male,ALL,Private,SSS,,Qualified,Qualified,ward,Bolori II,North East,Borno,Maiduguri,Bolori II,,1188,36,33.0
+2024/2025,Male,Disabled,Private,SSS,,Qualified,Qualified,ward,Bolori II,North East,Borno,Maiduguri,Bolori II,,66,2,33.0
+2024/2025,Male,ALL,Private,SSS,,Unqualified,Unqualified,ward,Bolori II,North East,Borno,Maiduguri,Bolori II,,429,17,25.2353
+2024/2025,Male,Disabled,Private,SSS,,Unqualified,Unqualified,ward,Bolori II,North East,Borno,Maiduguri,Bolori II,,33,1,33.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,ward,Bolori II,North East,Borno,Maiduguri,Bolori II,,264,8,33.0
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,ward,Bolori II,North East,Borno,Maiduguri,Bolori II,,33,1,33.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Bolori II,North East,Borno,Maiduguri,Bolori II,,99,4,24.75
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Bolori II,North East,Borno,Maiduguri,Bolori II,,0,0,0.0
+2024/2025,Male,ALL,Private,Vocational,,Qualified,Qualified,ward,Bolori II,North East,Borno,Maiduguri,Bolori II,,198,7,28.2857
+2024/2025,Male,Disabled,Private,Vocational,,Qualified,Qualified,ward,Bolori II,North East,Borno,Maiduguri,Bolori II,,0,0,0.0
+2024/2025,Male,ALL,Private,Vocational,,Unqualified,Unqualified,ward,Bolori II,North East,Borno,Maiduguri,Bolori II,,66,2,33.0
+2024/2025,Male,Disabled,Private,Vocational,,Unqualified,Unqualified,ward,Bolori II,North East,Borno,Maiduguri,Bolori II,,0,0,0.0
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,ward,Bulablin,North East,Borno,Maiduguri,Bulablin,,4521,161,28.0807
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,ward,Bulablin,North East,Borno,Maiduguri,Bulablin,,297,11,27.0
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Bulablin,North East,Borno,Maiduguri,Bulablin,,1584,59,26.8475
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Bulablin,North East,Borno,Maiduguri,Bulablin,,99,4,24.75
+2024/2025,Male,ALL,Private,JSS,,Qualified,Qualified,ward,Bulablin,North East,Borno,Maiduguri,Bulablin,,1386,59,23.4915
+2024/2025,Male,Disabled,Private,JSS,,Qualified,Qualified,ward,Bulablin,North East,Borno,Maiduguri,Bulablin,,99,4,24.75
+2024/2025,Male,ALL,Private,JSS,,Unqualified,Unqualified,ward,Bulablin,North East,Borno,Maiduguri,Bulablin,,495,17,29.1176
+2024/2025,Male,Disabled,Private,JSS,,Unqualified,Unqualified,ward,Bulablin,North East,Borno,Maiduguri,Bulablin,,33,1,33.0
+2024/2025,Male,ALL,Private,SSS,,Qualified,Qualified,ward,Bulablin,North East,Borno,Maiduguri,Bulablin,,1320,53,24.9057
+2024/2025,Male,Disabled,Private,SSS,,Qualified,Qualified,ward,Bulablin,North East,Borno,Maiduguri,Bulablin,,99,4,24.75
+2024/2025,Male,ALL,Private,SSS,,Unqualified,Unqualified,ward,Bulablin,North East,Borno,Maiduguri,Bulablin,,462,15,30.8
+2024/2025,Male,Disabled,Private,SSS,,Unqualified,Unqualified,ward,Bulablin,North East,Borno,Maiduguri,Bulablin,,33,1,33.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,ward,Bulablin,North East,Borno,Maiduguri,Bulablin,,297,11,27.0
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,ward,Bulablin,North East,Borno,Maiduguri,Bulablin,,33,1,33.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Bulablin,North East,Borno,Maiduguri,Bulablin,,99,3,33.0
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Bulablin,North East,Borno,Maiduguri,Bulablin,,0,0,0.0
+2024/2025,Male,ALL,Private,Vocational,,Qualified,Qualified,ward,Bulablin,North East,Borno,Maiduguri,Bulablin,,231,7,33.0
+2024/2025,Male,Disabled,Private,Vocational,,Qualified,Qualified,ward,Bulablin,North East,Borno,Maiduguri,Bulablin,,0,0,0.0
+2024/2025,Male,ALL,Private,Vocational,,Unqualified,Unqualified,ward,Bulablin,North East,Borno,Maiduguri,Bulablin,,66,2,33.0
+2024/2025,Male,Disabled,Private,Vocational,,Unqualified,Unqualified,ward,Bulablin,North East,Borno,Maiduguri,Bulablin,,0,0,0.0
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,ward,Alau,North East,Borno,Jere,Alau,,5610,247,22.7126
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,ward,Alau,North East,Borno,Jere,Alau,,363,16,22.6875
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Alau,North East,Borno,Jere,Alau,,1980,52,38.0769
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Alau,North East,Borno,Jere,Alau,,132,3,44.0
+2024/2025,Male,ALL,Private,JSS,,Qualified,Qualified,ward,Alau,North East,Borno,Jere,Alau,,1749,56,31.2321
+2024/2025,Male,Disabled,Private,JSS,,Qualified,Qualified,ward,Alau,North East,Borno,Jere,Alau,,99,3,33.0
+2024/2025,Male,ALL,Private,JSS,,Unqualified,Unqualified,ward,Alau,North East,Borno,Jere,Alau,,627,17,36.8824
+2024/2025,Male,Disabled,Private,JSS,,Unqualified,Unqualified,ward,Alau,North East,Borno,Jere,Alau,,33,1,33.0
+2024/2025,Male,ALL,Private,SSS,,Qualified,Qualified,ward,Alau,North East,Borno,Jere,Alau,,1650,50,33.0
+2024/2025,Male,Disabled,Private,SSS,,Qualified,Qualified,ward,Alau,North East,Borno,Jere,Alau,,99,3,33.0
+2024/2025,Male,ALL,Private,SSS,,Unqualified,Unqualified,ward,Alau,North East,Borno,Jere,Alau,,594,22,27.0
+2024/2025,Male,Disabled,Private,SSS,,Unqualified,Unqualified,ward,Alau,North East,Borno,Jere,Alau,,33,1,33.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,ward,Alau,North East,Borno,Jere,Alau,,396,14,28.2857
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,ward,Alau,North East,Borno,Jere,Alau,,33,1,33.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Alau,North East,Borno,Jere,Alau,,132,5,26.4
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Alau,North East,Borno,Jere,Alau,,0,0,0.0
+2024/2025,Male,ALL,Private,Vocational,,Qualified,Qualified,ward,Alau,North East,Borno,Jere,Alau,,297,11,27.0
+2024/2025,Male,Disabled,Private,Vocational,,Qualified,Qualified,ward,Alau,North East,Borno,Jere,Alau,,33,1,33.0
+2024/2025,Male,ALL,Private,Vocational,,Unqualified,Unqualified,ward,Alau,North East,Borno,Jere,Alau,,99,4,24.75
+2024/2025,Male,Disabled,Private,Vocational,,Unqualified,Unqualified,ward,Alau,North East,Borno,Jere,Alau,,0,0,0.0
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,ward,Bale Galtimari,North East,Borno,Jere,Bale Galtimari,,3861,134,28.8134
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,ward,Bale Galtimari,North East,Borno,Jere,Bale Galtimari,,264,9,29.3333
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Bale Galtimari,North East,Borno,Jere,Bale Galtimari,,1353,45,30.0667
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Bale Galtimari,North East,Borno,Jere,Bale Galtimari,,99,3,33.0
+2024/2025,Male,ALL,Private,JSS,,Qualified,Qualified,ward,Bale Galtimari,North East,Borno,Jere,Bale Galtimari,,1188,39,30.4615
+2024/2025,Male,Disabled,Private,JSS,,Qualified,Qualified,ward,Bale Galtimari,North East,Borno,Jere,Bale Galtimari,,66,2,33.0
+2024/2025,Male,ALL,Private,JSS,,Unqualified,Unqualified,ward,Bale Galtimari,North East,Borno,Jere,Bale Galtimari,,429,13,33.0
+2024/2025,Male,Disabled,Private,JSS,,Unqualified,Unqualified,ward,Bale Galtimari,North East,Borno,Jere,Bale Galtimari,,33,1,33.0
+2024/2025,Male,ALL,Private,SSS,,Qualified,Qualified,ward,Bale Galtimari,North East,Borno,Jere,Bale Galtimari,,1122,35,32.0571
+2024/2025,Male,Disabled,Private,SSS,,Qualified,Qualified,ward,Bale Galtimari,North East,Borno,Jere,Bale Galtimari,,66,2,33.0
+2024/2025,Male,ALL,Private,SSS,,Unqualified,Unqualified,ward,Bale Galtimari,North East,Borno,Jere,Bale Galtimari,,396,11,36.0
+2024/2025,Male,Disabled,Private,SSS,,Unqualified,Unqualified,ward,Bale Galtimari,North East,Borno,Jere,Bale Galtimari,,33,1,33.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,ward,Bale Galtimari,North East,Borno,Jere,Bale Galtimari,,264,7,37.7143
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,ward,Bale Galtimari,North East,Borno,Jere,Bale Galtimari,,33,1,33.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Bale Galtimari,North East,Borno,Jere,Bale Galtimari,,99,3,33.0
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Bale Galtimari,North East,Borno,Jere,Bale Galtimari,,0,0,0.0
+2024/2025,Male,ALL,Private,Vocational,,Qualified,Qualified,ward,Bale Galtimari,North East,Borno,Jere,Bale Galtimari,,198,5,39.6
+2024/2025,Male,Disabled,Private,Vocational,,Qualified,Qualified,ward,Bale Galtimari,North East,Borno,Jere,Bale Galtimari,,0,0,0.0
+2024/2025,Male,ALL,Private,Vocational,,Unqualified,Unqualified,ward,Bale Galtimari,North East,Borno,Jere,Bale Galtimari,,66,2,33.0
+2024/2025,Male,Disabled,Private,Vocational,,Unqualified,Unqualified,ward,Bale Galtimari,North East,Borno,Jere,Bale Galtimari,,0,0,0.0
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,ward,Dala lawanti,North East,Borno,Jere,Dala lawanti,,8481,254,33.3898
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,ward,Dala lawanti,North East,Borno,Jere,Dala lawanti,,561,17,33.0
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Dala lawanti,North East,Borno,Jere,Dala lawanti,,2970,97,30.6186
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Dala lawanti,North East,Borno,Jere,Dala lawanti,,198,7,28.2857
+2024/2025,Male,ALL,Private,JSS,,Qualified,Qualified,ward,Dala lawanti,North East,Borno,Jere,Dala lawanti,,2640,71,37.1831
+2024/2025,Male,Disabled,Private,JSS,,Qualified,Qualified,ward,Dala lawanti,North East,Borno,Jere,Dala lawanti,,165,4,41.25
+2024/2025,Male,ALL,Private,JSS,,Unqualified,Unqualified,ward,Dala lawanti,North East,Borno,Jere,Dala lawanti,,924,37,24.973
+2024/2025,Male,Disabled,Private,JSS,,Unqualified,Unqualified,ward,Dala lawanti,North East,Borno,Jere,Dala lawanti,,66,3,22.0
+2024/2025,Male,ALL,Private,SSS,,Qualified,Qualified,ward,Dala lawanti,North East,Borno,Jere,Dala lawanti,,2475,94,26.3298
+2024/2025,Male,Disabled,Private,SSS,,Qualified,Qualified,ward,Dala lawanti,North East,Borno,Jere,Dala lawanti,,165,6,27.5
+2024/2025,Male,ALL,Private,SSS,,Unqualified,Unqualified,ward,Dala lawanti,North East,Borno,Jere,Dala lawanti,,858,38,22.5789
+2024/2025,Male,Disabled,Private,SSS,,Unqualified,Unqualified,ward,Dala lawanti,North East,Borno,Jere,Dala lawanti,,66,3,22.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,ward,Dala lawanti,North East,Borno,Jere,Dala lawanti,,594,16,37.125
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,ward,Dala lawanti,North East,Borno,Jere,Dala lawanti,,33,1,33.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Dala lawanti,North East,Borno,Jere,Dala lawanti,,198,6,33.0
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Dala lawanti,North East,Borno,Jere,Dala lawanti,,0,0,0.0
+2024/2025,Male,ALL,Private,Vocational,,Qualified,Qualified,ward,Dala lawanti,North East,Borno,Jere,Dala lawanti,,429,14,30.6429
+2024/2025,Male,Disabled,Private,Vocational,,Qualified,Qualified,ward,Dala lawanti,North East,Borno,Jere,Dala lawanti,,33,1,33.0
+2024/2025,Male,ALL,Private,Vocational,,Unqualified,Unqualified,ward,Dala lawanti,North East,Borno,Jere,Dala lawanti,,165,5,33.0
+2024/2025,Male,Disabled,Private,Vocational,,Unqualified,Unqualified,ward,Dala lawanti,North East,Borno,Jere,Dala lawanti,,0,0,0.0
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,ward,Buratai,North East,Borno,Biu,Buratai,,3861,153,25.2353
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,ward,Buratai,North East,Borno,Biu,Buratai,,264,11,24.0
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Buratai,North East,Borno,Biu,Buratai,,1353,51,26.5294
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Buratai,North East,Borno,Biu,Buratai,,99,4,24.75
+2024/2025,Male,ALL,Private,JSS,,Qualified,Qualified,ward,Buratai,North East,Borno,Biu,Buratai,,1188,39,30.4615
+2024/2025,Male,Disabled,Private,JSS,,Qualified,Qualified,ward,Buratai,North East,Borno,Biu,Buratai,,66,2,33.0
+2024/2025,Male,ALL,Private,JSS,,Unqualified,Unqualified,ward,Buratai,North East,Borno,Biu,Buratai,,429,14,30.6429
+2024/2025,Male,Disabled,Private,JSS,,Unqualified,Unqualified,ward,Buratai,North East,Borno,Biu,Buratai,,33,1,33.0
+2024/2025,Male,ALL,Private,SSS,,Qualified,Qualified,ward,Buratai,North East,Borno,Biu,Buratai,,1122,30,37.4
+2024/2025,Male,Disabled,Private,SSS,,Qualified,Qualified,ward,Buratai,North East,Borno,Biu,Buratai,,66,2,33.0
+2024/2025,Male,ALL,Private,SSS,,Unqualified,Unqualified,ward,Buratai,North East,Borno,Biu,Buratai,,396,14,28.2857
+2024/2025,Male,Disabled,Private,SSS,,Unqualified,Unqualified,ward,Buratai,North East,Borno,Biu,Buratai,,33,1,33.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,ward,Buratai,North East,Borno,Biu,Buratai,,264,7,37.7143
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,ward,Buratai,North East,Borno,Biu,Buratai,,33,1,33.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Buratai,North East,Borno,Biu,Buratai,,99,4,24.75
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Buratai,North East,Borno,Biu,Buratai,,0,0,0.0
+2024/2025,Male,ALL,Private,Vocational,,Qualified,Qualified,ward,Buratai,North East,Borno,Biu,Buratai,,198,7,28.2857
+2024/2025,Male,Disabled,Private,Vocational,,Qualified,Qualified,ward,Buratai,North East,Borno,Biu,Buratai,,0,0,0.0
+2024/2025,Male,ALL,Private,Vocational,,Unqualified,Unqualified,ward,Buratai,North East,Borno,Biu,Buratai,,66,3,22.0
+2024/2025,Male,Disabled,Private,Vocational,,Unqualified,Unqualified,ward,Buratai,North East,Borno,Biu,Buratai,,0,0,0.0
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,ward,Dadin Kowa,North East,Borno,Biu,Dadin Kowa,,4851,206,23.5485
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,ward,Dadin Kowa,North East,Borno,Biu,Dadin Kowa,,330,14,23.5714
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Dadin Kowa,North East,Borno,Biu,Dadin Kowa,,1716,52,33.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Dadin Kowa,North East,Borno,Biu,Dadin Kowa,,99,3,33.0
+2024/2025,Male,ALL,Private,JSS,,Qualified,Qualified,ward,Dadin Kowa,North East,Borno,Biu,Dadin Kowa,,1518,43,35.3023
+2024/2025,Male,Disabled,Private,JSS,,Qualified,Qualified,ward,Dadin Kowa,North East,Borno,Biu,Dadin Kowa,,99,3,33.0
+2024/2025,Male,ALL,Private,JSS,,Unqualified,Unqualified,ward,Dadin Kowa,North East,Borno,Biu,Dadin Kowa,,528,23,22.9565
+2024/2025,Male,Disabled,Private,JSS,,Unqualified,Unqualified,ward,Dadin Kowa,North East,Borno,Biu,Dadin Kowa,,33,1,33.0
+2024/2025,Male,ALL,Private,SSS,,Qualified,Qualified,ward,Dadin Kowa,North East,Borno,Biu,Dadin Kowa,,1419,43,33.0
+2024/2025,Male,Disabled,Private,SSS,,Qualified,Qualified,ward,Dadin Kowa,North East,Borno,Biu,Dadin Kowa,,99,3,33.0
+2024/2025,Male,ALL,Private,SSS,,Unqualified,Unqualified,ward,Dadin Kowa,North East,Borno,Biu,Dadin Kowa,,495,14,35.3571
+2024/2025,Male,Disabled,Private,SSS,,Unqualified,Unqualified,ward,Dadin Kowa,North East,Borno,Biu,Dadin Kowa,,33,1,33.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,ward,Dadin Kowa,North East,Borno,Biu,Dadin Kowa,,330,9,36.6667
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,ward,Dadin Kowa,North East,Borno,Biu,Dadin Kowa,,33,1,33.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Dadin Kowa,North East,Borno,Biu,Dadin Kowa,,132,4,33.0
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Dadin Kowa,North East,Borno,Biu,Dadin Kowa,,0,0,0.0
+2024/2025,Male,ALL,Private,Vocational,,Qualified,Qualified,ward,Dadin Kowa,North East,Borno,Biu,Dadin Kowa,,264,10,26.4
+2024/2025,Male,Disabled,Private,Vocational,,Qualified,Qualified,ward,Dadin Kowa,North East,Borno,Biu,Dadin Kowa,,33,1,33.0
+2024/2025,Male,ALL,Private,Vocational,,Unqualified,Unqualified,ward,Dadin Kowa,North East,Borno,Biu,Dadin Kowa,,99,3,33.0
+2024/2025,Male,Disabled,Private,Vocational,,Unqualified,Unqualified,ward,Dadin Kowa,North East,Borno,Biu,Dadin Kowa,,0,0,0.0
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,ward,Dugja,North East,Borno,Biu,Dugja,,9306,333,27.9459
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,ward,Dugja,North East,Borno,Biu,Dugja,,594,21,28.2857
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Dugja,North East,Borno,Biu,Dugja,,3267,94,34.7553
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Dugja,North East,Borno,Biu,Dugja,,198,6,33.0
+2024/2025,Male,ALL,Private,JSS,,Qualified,Qualified,ward,Dugja,North East,Borno,Biu,Dugja,,2904,85,34.1647
+2024/2025,Male,Disabled,Private,JSS,,Qualified,Qualified,ward,Dugja,North East,Borno,Biu,Dugja,,198,6,33.0
+2024/2025,Male,ALL,Private,JSS,,Unqualified,Unqualified,ward,Dugja,North East,Borno,Biu,Dugja,,1023,34,30.0882
+2024/2025,Male,Disabled,Private,JSS,,Unqualified,Unqualified,ward,Dugja,North East,Borno,Biu,Dugja,,66,2,33.0
+2024/2025,Male,ALL,Private,SSS,,Qualified,Qualified,ward,Dugja,North East,Borno,Biu,Dugja,,2739,87,31.4828
+2024/2025,Male,Disabled,Private,SSS,,Qualified,Qualified,ward,Dugja,North East,Borno,Biu,Dugja,,165,5,33.0
+2024/2025,Male,ALL,Private,SSS,,Unqualified,Unqualified,ward,Dugja,North East,Borno,Biu,Dugja,,957,40,23.925
+2024/2025,Male,Disabled,Private,SSS,,Unqualified,Unqualified,ward,Dugja,North East,Borno,Biu,Dugja,,66,3,22.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,ward,Dugja,North East,Borno,Biu,Dugja,,627,24,26.125
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,ward,Dugja,North East,Borno,Biu,Dugja,,33,1,33.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Dugja,North East,Borno,Biu,Dugja,,231,6,38.5
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Dugja,North East,Borno,Biu,Dugja,,0,0,0.0
+2024/2025,Male,ALL,Private,Vocational,,Qualified,Qualified,ward,Dugja,North East,Borno,Biu,Dugja,,495,14,35.3571
+2024/2025,Male,Disabled,Private,Vocational,,Qualified,Qualified,ward,Dugja,North East,Borno,Biu,Dugja,,33,1,33.0
+2024/2025,Male,ALL,Private,Vocational,,Unqualified,Unqualified,ward,Dugja,North East,Borno,Biu,Dugja,,165,5,33.0
+2024/2025,Male,Disabled,Private,Vocational,,Unqualified,Unqualified,ward,Dugja,North East,Borno,Biu,Dugja,,0,0,0.0
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,ward,Ashigashiya,North East,Borno,Gwoza,Ashigashiya,,4785,165,29.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,ward,Ashigashiya,North East,Borno,Gwoza,Ashigashiya,,297,10,29.7
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Ashigashiya,North East,Borno,Gwoza,Ashigashiya,,1683,55,30.6
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Ashigashiya,North East,Borno,Gwoza,Ashigashiya,,99,3,33.0
+2024/2025,Male,ALL,Private,JSS,,Qualified,Qualified,ward,Ashigashiya,North East,Borno,Gwoza,Ashigashiya,,1485,46,32.2826
+2024/2025,Male,Disabled,Private,JSS,,Qualified,Qualified,ward,Ashigashiya,North East,Borno,Gwoza,Ashigashiya,,99,3,33.0
+2024/2025,Male,ALL,Private,JSS,,Unqualified,Unqualified,ward,Ashigashiya,North East,Borno,Gwoza,Ashigashiya,,528,16,33.0
+2024/2025,Male,Disabled,Private,JSS,,Unqualified,Unqualified,ward,Ashigashiya,North East,Borno,Gwoza,Ashigashiya,,33,1,33.0
+2024/2025,Male,ALL,Private,SSS,,Qualified,Qualified,ward,Ashigashiya,North East,Borno,Gwoza,Ashigashiya,,1386,41,33.8049
+2024/2025,Male,Disabled,Private,SSS,,Qualified,Qualified,ward,Ashigashiya,North East,Borno,Gwoza,Ashigashiya,,99,3,33.0
+2024/2025,Male,ALL,Private,SSS,,Unqualified,Unqualified,ward,Ashigashiya,North East,Borno,Gwoza,Ashigashiya,,495,18,27.5
+2024/2025,Male,Disabled,Private,SSS,,Unqualified,Unqualified,ward,Ashigashiya,North East,Borno,Gwoza,Ashigashiya,,33,1,33.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,ward,Ashigashiya,North East,Borno,Gwoza,Ashigashiya,,330,13,25.3846
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,ward,Ashigashiya,North East,Borno,Gwoza,Ashigashiya,,33,1,33.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Ashigashiya,North East,Borno,Gwoza,Ashigashiya,,132,3,44.0
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Ashigashiya,North East,Borno,Gwoza,Ashigashiya,,0,0,0.0
+2024/2025,Male,ALL,Private,Vocational,,Qualified,Qualified,ward,Ashigashiya,North East,Borno,Gwoza,Ashigashiya,,231,7,33.0
+2024/2025,Male,Disabled,Private,Vocational,,Qualified,Qualified,ward,Ashigashiya,North East,Borno,Gwoza,Ashigashiya,,0,0,0.0
+2024/2025,Male,ALL,Private,Vocational,,Unqualified,Unqualified,ward,Ashigashiya,North East,Borno,Gwoza,Ashigashiya,,99,3,33.0
+2024/2025,Male,Disabled,Private,Vocational,,Unqualified,Unqualified,ward,Ashigashiya,North East,Borno,Gwoza,Ashigashiya,,0,0,0.0
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,ward,Bita / Izge,North East,Borno,Gwoza,Bita / Izge,,6468,217,29.8065
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,ward,Bita / Izge,North East,Borno,Gwoza,Bita / Izge,,429,14,30.6429
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Bita / Izge,North East,Borno,Gwoza,Bita / Izge,,2277,83,27.4337
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Bita / Izge,North East,Borno,Gwoza,Bita / Izge,,132,5,26.4
+2024/2025,Male,ALL,Private,JSS,,Qualified,Qualified,ward,Bita / Izge,North East,Borno,Gwoza,Bita / Izge,,2013,53,37.9811
+2024/2025,Male,Disabled,Private,JSS,,Qualified,Qualified,ward,Bita / Izge,North East,Borno,Gwoza,Bita / Izge,,132,3,44.0
+2024/2025,Male,ALL,Private,JSS,,Unqualified,Unqualified,ward,Bita / Izge,North East,Borno,Gwoza,Bita / Izge,,693,27,25.6667
+2024/2025,Male,Disabled,Private,JSS,,Unqualified,Unqualified,ward,Bita / Izge,North East,Borno,Gwoza,Bita / Izge,,33,1,33.0
+2024/2025,Male,ALL,Private,SSS,,Qualified,Qualified,ward,Bita / Izge,North East,Borno,Gwoza,Bita / Izge,,1881,60,31.35
+2024/2025,Male,Disabled,Private,SSS,,Qualified,Qualified,ward,Bita / Izge,North East,Borno,Gwoza,Bita / Izge,,132,4,33.0
+2024/2025,Male,ALL,Private,SSS,,Unqualified,Unqualified,ward,Bita / Izge,North East,Borno,Gwoza,Bita / Izge,,660,25,26.4
+2024/2025,Male,Disabled,Private,SSS,,Unqualified,Unqualified,ward,Bita / Izge,North East,Borno,Gwoza,Bita / Izge,,33,1,33.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,ward,Bita / Izge,North East,Borno,Gwoza,Bita / Izge,,429,14,30.6429
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,ward,Bita / Izge,North East,Borno,Gwoza,Bita / Izge,,33,1,33.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Bita / Izge,North East,Borno,Gwoza,Bita / Izge,,165,6,27.5
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Bita / Izge,North East,Borno,Gwoza,Bita / Izge,,0,0,0.0
+2024/2025,Male,ALL,Private,Vocational,,Qualified,Qualified,ward,Bita / Izge,North East,Borno,Gwoza,Bita / Izge,,330,9,36.6667
+2024/2025,Male,Disabled,Private,Vocational,,Qualified,Qualified,ward,Bita / Izge,North East,Borno,Gwoza,Bita / Izge,,33,1,33.0
+2024/2025,Male,ALL,Private,Vocational,,Unqualified,Unqualified,ward,Bita / Izge,North East,Borno,Gwoza,Bita / Izge,,132,4,33.0
+2024/2025,Male,Disabled,Private,Vocational,,Unqualified,Unqualified,ward,Bita / Izge,North East,Borno,Gwoza,Bita / Izge,,0,0,0.0
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,ward,Dure / Wala / Warabe,North East,Borno,Gwoza,Dure / Wala / Warabe,,8877,294,30.1939
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,ward,Dure / Wala / Warabe,North East,Borno,Gwoza,Dure / Wala / Warabe,,561,19,29.5263
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Dure / Wala / Warabe,North East,Borno,Gwoza,Dure / Wala / Warabe,,3102,117,26.5128
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Dure / Wala / Warabe,North East,Borno,Gwoza,Dure / Wala / Warabe,,198,7,28.2857
+2024/2025,Male,ALL,Private,JSS,,Qualified,Qualified,ward,Dure / Wala / Warabe,North East,Borno,Gwoza,Dure / Wala / Warabe,,2739,112,24.4554
+2024/2025,Male,Disabled,Private,JSS,,Qualified,Qualified,ward,Dure / Wala / Warabe,North East,Borno,Gwoza,Dure / Wala / Warabe,,165,7,23.5714
+2024/2025,Male,ALL,Private,JSS,,Unqualified,Unqualified,ward,Dure / Wala / Warabe,North East,Borno,Gwoza,Dure / Wala / Warabe,,957,37,25.8649
+2024/2025,Male,Disabled,Private,JSS,,Unqualified,Unqualified,ward,Dure / Wala / Warabe,North East,Borno,Gwoza,Dure / Wala / Warabe,,66,2,33.0
+2024/2025,Male,ALL,Private,SSS,,Qualified,Qualified,ward,Dure / Wala / Warabe,North East,Borno,Gwoza,Dure / Wala / Warabe,,2607,85,30.6706
+2024/2025,Male,Disabled,Private,SSS,,Qualified,Qualified,ward,Dure / Wala / Warabe,North East,Borno,Gwoza,Dure / Wala / Warabe,,165,5,33.0
+2024/2025,Male,ALL,Private,SSS,,Unqualified,Unqualified,ward,Dure / Wala / Warabe,North East,Borno,Gwoza,Dure / Wala / Warabe,,924,36,25.6667
+2024/2025,Male,Disabled,Private,SSS,,Unqualified,Unqualified,ward,Dure / Wala / Warabe,North East,Borno,Gwoza,Dure / Wala / Warabe,,66,3,22.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,ward,Dure / Wala / Warabe,North East,Borno,Gwoza,Dure / Wala / Warabe,,627,19,33.0
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,ward,Dure / Wala / Warabe,North East,Borno,Gwoza,Dure / Wala / Warabe,,33,1,33.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Dure / Wala / Warabe,North East,Borno,Gwoza,Dure / Wala / Warabe,,231,8,28.875
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Dure / Wala / Warabe,North East,Borno,Gwoza,Dure / Wala / Warabe,,0,0,0.0
+2024/2025,Male,ALL,Private,Vocational,,Qualified,Qualified,ward,Dure / Wala / Warabe,North East,Borno,Gwoza,Dure / Wala / Warabe,,462,16,28.875
+2024/2025,Male,Disabled,Private,Vocational,,Qualified,Qualified,ward,Dure / Wala / Warabe,North East,Borno,Gwoza,Dure / Wala / Warabe,,33,1,33.0
+2024/2025,Male,ALL,Private,Vocational,,Unqualified,Unqualified,ward,Dure / Wala / Warabe,North East,Borno,Gwoza,Dure / Wala / Warabe,,165,5,33.0
+2024/2025,Male,Disabled,Private,Vocational,,Unqualified,Unqualified,ward,Dure / Wala / Warabe,North East,Borno,Gwoza,Dure / Wala / Warabe,,0,0,0.0
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,ward,Chibok Garu,North East,Borno,Chibok,Chibok Garu,,4818,119,40.4874
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,ward,Chibok Garu,North East,Borno,Chibok,Chibok Garu,,297,7,42.4286
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Chibok Garu,North East,Borno,Chibok,Chibok Garu,,1683,66,25.5
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Chibok Garu,North East,Borno,Chibok,Chibok Garu,,99,4,24.75
+2024/2025,Male,ALL,Private,JSS,,Qualified,Qualified,ward,Chibok Garu,North East,Borno,Chibok,Chibok Garu,,1485,43,34.5349
+2024/2025,Male,Disabled,Private,JSS,,Qualified,Qualified,ward,Chibok Garu,North East,Borno,Chibok,Chibok Garu,,99,3,33.0
+2024/2025,Male,ALL,Private,JSS,,Unqualified,Unqualified,ward,Chibok Garu,North East,Borno,Chibok,Chibok Garu,,528,16,33.0
+2024/2025,Male,Disabled,Private,JSS,,Unqualified,Unqualified,ward,Chibok Garu,North East,Borno,Chibok,Chibok Garu,,33,1,33.0
+2024/2025,Male,ALL,Private,SSS,,Qualified,Qualified,ward,Chibok Garu,North East,Borno,Chibok,Chibok Garu,,1419,52,27.2885
+2024/2025,Male,Disabled,Private,SSS,,Qualified,Qualified,ward,Chibok Garu,North East,Borno,Chibok,Chibok Garu,,99,4,24.75
+2024/2025,Male,ALL,Private,SSS,,Unqualified,Unqualified,ward,Chibok Garu,North East,Borno,Chibok,Chibok Garu,,495,13,38.0769
+2024/2025,Male,Disabled,Private,SSS,,Unqualified,Unqualified,ward,Chibok Garu,North East,Borno,Chibok,Chibok Garu,,33,1,33.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,ward,Chibok Garu,North East,Borno,Chibok,Chibok Garu,,330,12,27.5
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,ward,Chibok Garu,North East,Borno,Chibok,Chibok Garu,,33,1,33.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Chibok Garu,North East,Borno,Chibok,Chibok Garu,,132,5,26.4
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Chibok Garu,North East,Borno,Chibok,Chibok Garu,,0,0,0.0
+2024/2025,Male,ALL,Private,Vocational,,Qualified,Qualified,ward,Chibok Garu,North East,Borno,Chibok,Chibok Garu,,264,7,37.7143
+2024/2025,Male,Disabled,Private,Vocational,,Qualified,Qualified,ward,Chibok Garu,North East,Borno,Chibok,Chibok Garu,,33,1,33.0
+2024/2025,Male,ALL,Private,Vocational,,Unqualified,Unqualified,ward,Chibok Garu,North East,Borno,Chibok,Chibok Garu,,99,4,24.75
+2024/2025,Male,Disabled,Private,Vocational,,Unqualified,Unqualified,ward,Chibok Garu,North East,Borno,Chibok,Chibok Garu,,0,0,0.0
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,ward,Chibok Likama,North East,Borno,Chibok,Chibok Likama,,12012,418,28.7368
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,ward,Chibok Likama,North East,Borno,Chibok,Chibok Likama,,792,28,28.2857
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Chibok Likama,North East,Borno,Chibok,Chibok Likama,,4224,134,31.5224
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Chibok Likama,North East,Borno,Chibok,Chibok Likama,,264,8,33.0
+2024/2025,Male,ALL,Private,JSS,,Qualified,Qualified,ward,Chibok Likama,North East,Borno,Chibok,Chibok Likama,,3729,110,33.9
+2024/2025,Male,Disabled,Private,JSS,,Qualified,Qualified,ward,Chibok Likama,North East,Borno,Chibok,Chibok Likama,,231,7,33.0
+2024/2025,Male,ALL,Private,JSS,,Unqualified,Unqualified,ward,Chibok Likama,North East,Borno,Chibok,Chibok Likama,,1320,41,32.1951
+2024/2025,Male,Disabled,Private,JSS,,Unqualified,Unqualified,ward,Chibok Likama,North East,Borno,Chibok,Chibok Likama,,99,3,33.0
+2024/2025,Male,ALL,Private,SSS,,Qualified,Qualified,ward,Chibok Likama,North East,Borno,Chibok,Chibok Likama,,3531,112,31.5268
+2024/2025,Male,Disabled,Private,SSS,,Qualified,Qualified,ward,Chibok Likama,North East,Borno,Chibok,Chibok Likama,,231,7,33.0
+2024/2025,Male,ALL,Private,SSS,,Unqualified,Unqualified,ward,Chibok Likama,North East,Borno,Chibok,Chibok Likama,,1254,31,40.4516
+2024/2025,Male,Disabled,Private,SSS,,Unqualified,Unqualified,ward,Chibok Likama,North East,Borno,Chibok,Chibok Likama,,66,2,33.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,ward,Chibok Likama,North East,Borno,Chibok,Chibok Likama,,825,23,35.8696
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,ward,Chibok Likama,North East,Borno,Chibok,Chibok Likama,,66,2,33.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Chibok Likama,North East,Borno,Chibok,Chibok Likama,,297,12,24.75
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Chibok Likama,North East,Borno,Chibok,Chibok Likama,,33,1,33.0
+2024/2025,Male,ALL,Private,Vocational,,Qualified,Qualified,ward,Chibok Likama,North East,Borno,Chibok,Chibok Likama,,627,21,29.8571
+2024/2025,Male,Disabled,Private,Vocational,,Qualified,Qualified,ward,Chibok Likama,North East,Borno,Chibok,Chibok Likama,,33,1,33.0
+2024/2025,Male,ALL,Private,Vocational,,Unqualified,Unqualified,ward,Chibok Likama,North East,Borno,Chibok,Chibok Likama,,231,7,33.0
+2024/2025,Male,Disabled,Private,Vocational,,Unqualified,Unqualified,ward,Chibok Likama,North East,Borno,Chibok,Chibok Likama,,0,0,0.0
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,ward,Chibok Wuntaku,North East,Borno,Chibok,Chibok Wuntaku,,6336,245,25.8612
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,ward,Chibok Wuntaku,North East,Borno,Chibok,Chibok Wuntaku,,396,15,26.4
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Chibok Wuntaku,North East,Borno,Chibok,Chibok Wuntaku,,2211,73,30.2877
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Chibok Wuntaku,North East,Borno,Chibok,Chibok Wuntaku,,132,4,33.0
+2024/2025,Male,ALL,Private,JSS,,Qualified,Qualified,ward,Chibok Wuntaku,North East,Borno,Chibok,Chibok Wuntaku,,1980,62,31.9355
+2024/2025,Male,Disabled,Private,JSS,,Qualified,Qualified,ward,Chibok Wuntaku,North East,Borno,Chibok,Chibok Wuntaku,,132,4,33.0
+2024/2025,Male,ALL,Private,JSS,,Unqualified,Unqualified,ward,Chibok Wuntaku,North East,Borno,Chibok,Chibok Wuntaku,,693,28,24.75
+2024/2025,Male,Disabled,Private,JSS,,Unqualified,Unqualified,ward,Chibok Wuntaku,North East,Borno,Chibok,Chibok Wuntaku,,33,1,33.0
+2024/2025,Male,ALL,Private,SSS,,Qualified,Qualified,ward,Chibok Wuntaku,North East,Borno,Chibok,Chibok Wuntaku,,1848,77,24.0
+2024/2025,Male,Disabled,Private,SSS,,Qualified,Qualified,ward,Chibok Wuntaku,North East,Borno,Chibok,Chibok Wuntaku,,132,5,26.4
+2024/2025,Male,ALL,Private,SSS,,Unqualified,Unqualified,ward,Chibok Wuntaku,North East,Borno,Chibok,Chibok Wuntaku,,660,26,25.3846
+2024/2025,Male,Disabled,Private,SSS,,Unqualified,Unqualified,ward,Chibok Wuntaku,North East,Borno,Chibok,Chibok Wuntaku,,33,1,33.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,ward,Chibok Wuntaku,North East,Borno,Chibok,Chibok Wuntaku,,429,14,30.6429
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,ward,Chibok Wuntaku,North East,Borno,Chibok,Chibok Wuntaku,,33,1,33.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Chibok Wuntaku,North East,Borno,Chibok,Chibok Wuntaku,,165,6,27.5
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Chibok Wuntaku,North East,Borno,Chibok,Chibok Wuntaku,,0,0,0.0
+2024/2025,Male,ALL,Private,Vocational,,Qualified,Qualified,ward,Chibok Wuntaku,North East,Borno,Chibok,Chibok Wuntaku,,330,10,33.0
+2024/2025,Male,Disabled,Private,Vocational,,Qualified,Qualified,ward,Chibok Wuntaku,North East,Borno,Chibok,Chibok Wuntaku,,33,1,33.0
+2024/2025,Male,ALL,Private,Vocational,,Unqualified,Unqualified,ward,Chibok Wuntaku,North East,Borno,Chibok,Chibok Wuntaku,,99,3,33.0
+2024/2025,Male,Disabled,Private,Vocational,,Unqualified,Unqualified,ward,Chibok Wuntaku,North East,Borno,Chibok,Chibok Wuntaku,,0,0,0.0

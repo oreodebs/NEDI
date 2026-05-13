@@ -1,0 +1,401 @@
+session,gender,disability,school_type,school_level,class_grade,qualification_group,qualification_status,loc_level,loc_label,zone,state,lga,ward,school,student_count,teacher_count,pupil_teacher_ratio
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Jos North,North Central,Plateau,Jos North,,,11624,142,81.8592
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Jos North,North Central,Plateau,Jos North,,,747,9,83.0
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Jos North,North Central,Plateau,Jos North,,,4088,56,73.0
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Jos North,North Central,Plateau,Jos North,,,249,3,83.0
+2024/2025,Female,ALL,Public,JSS,,Qualified,Qualified,lga,Jos North,North Central,Plateau,Jos North,,,3626,41,88.439
+2024/2025,Female,Disabled,Public,JSS,,Qualified,Qualified,lga,Jos North,North Central,Plateau,Jos North,,,249,3,83.0
+2024/2025,Female,ALL,Public,JSS,,Unqualified,Unqualified,lga,Jos North,North Central,Plateau,Jos North,,,1280,17,75.2941
+2024/2025,Female,Disabled,Public,JSS,,Unqualified,Unqualified,lga,Jos North,North Central,Plateau,Jos North,,,71,1,71.0
+2024/2025,Female,ALL,Public,SSS,,Qualified,Qualified,lga,Jos North,North Central,Plateau,Jos North,,,3413,42,81.2619
+2024/2025,Female,Disabled,Public,SSS,,Qualified,Qualified,lga,Jos North,North Central,Plateau,Jos North,,,213,2,106.5
+2024/2025,Female,ALL,Public,SSS,,Unqualified,Unqualified,lga,Jos North,North Central,Plateau,Jos North,,,1209,16,75.5625
+2024/2025,Female,Disabled,Public,SSS,,Unqualified,Unqualified,lga,Jos North,North Central,Plateau,Jos North,,,71,1,71.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Jos North,North Central,Plateau,Jos North,,,818,11,74.3636
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Jos North,North Central,Plateau,Jos North,,,36,0,0.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Jos North,North Central,Plateau,Jos North,,,284,3,94.6667
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Jos North,North Central,Plateau,Jos North,,,36,0,0.0
+2024/2025,Female,ALL,Public,Vocational,,Qualified,Qualified,lga,Jos North,North Central,Plateau,Jos North,,,604,6,100.6667
+2024/2025,Female,Disabled,Public,Vocational,,Qualified,Qualified,lga,Jos North,North Central,Plateau,Jos North,,,36,0,0.0
+2024/2025,Female,ALL,Public,Vocational,,Unqualified,Unqualified,lga,Jos North,North Central,Plateau,Jos North,,,213,2,106.5
+2024/2025,Female,Disabled,Public,Vocational,,Unqualified,Unqualified,lga,Jos North,North Central,Plateau,Jos North,,,0,0,0.0
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Jos South,North Central,Plateau,Jos South,,,20831,304,68.523
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Jos South,North Central,Plateau,Jos South,,,1351,20,67.55
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Jos South,North Central,Plateau,Jos South,,,7323,72,101.7083
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Jos South,North Central,Plateau,Jos South,,,462,4,115.5
+2024/2025,Female,ALL,Public,JSS,,Qualified,Qualified,lga,Jos South,North Central,Plateau,Jos South,,,6470,70,92.4286
+2024/2025,Female,Disabled,Public,JSS,,Qualified,Qualified,lga,Jos South,North Central,Plateau,Jos South,,,427,4,106.75
+2024/2025,Female,ALL,Public,JSS,,Unqualified,Unqualified,lga,Jos South,North Central,Plateau,Jos South,,,2275,25,91.0
+2024/2025,Female,Disabled,Public,JSS,,Unqualified,Unqualified,lga,Jos South,North Central,Plateau,Jos South,,,142,1,142.0
+2024/2025,Female,ALL,Public,SSS,,Qualified,Qualified,lga,Jos South,North Central,Plateau,Jos South,,,6114,86,71.093
+2024/2025,Female,Disabled,Public,SSS,,Qualified,Qualified,lga,Jos South,North Central,Plateau,Jos South,,,391,5,78.2
+2024/2025,Female,ALL,Public,SSS,,Unqualified,Unqualified,lga,Jos South,North Central,Plateau,Jos South,,,2133,23,92.7391
+2024/2025,Female,Disabled,Public,SSS,,Unqualified,Unqualified,lga,Jos South,North Central,Plateau,Jos South,,,142,1,142.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Jos South,North Central,Plateau,Jos South,,,1422,19,74.8421
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Jos South,North Central,Plateau,Jos South,,,107,1,107.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Jos South,North Central,Plateau,Jos South,,,498,6,83.0
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Jos South,North Central,Plateau,Jos South,,,36,0,0.0
+2024/2025,Female,ALL,Public,Vocational,,Qualified,Qualified,lga,Jos South,North Central,Plateau,Jos South,,,1066,10,106.6
+2024/2025,Female,Disabled,Public,Vocational,,Qualified,Qualified,lga,Jos South,North Central,Plateau,Jos South,,,71,0,0.0
+2024/2025,Female,ALL,Public,Vocational,,Unqualified,Unqualified,lga,Jos South,North Central,Plateau,Jos South,,,391,4,97.75
+2024/2025,Female,Disabled,Public,Vocational,,Unqualified,Unqualified,lga,Jos South,North Central,Plateau,Jos South,,,36,0,0.0
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,15641,218,71.7477
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,1031,14,73.6429
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,5510,64,86.0938
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,355,4,88.75
+2024/2025,Female,ALL,Public,JSS,,Qualified,Qualified,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,4870,69,70.5797
+2024/2025,Female,Disabled,Public,JSS,,Qualified,Qualified,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,320,4,80.0
+2024/2025,Female,ALL,Public,JSS,,Unqualified,Unqualified,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,1706,20,85.3
+2024/2025,Female,Disabled,Public,JSS,,Unqualified,Unqualified,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,107,1,107.0
+2024/2025,Female,ALL,Public,SSS,,Qualified,Qualified,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,4586,54,84.9259
+2024/2025,Female,Disabled,Public,SSS,,Qualified,Qualified,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,284,3,94.6667
+2024/2025,Female,ALL,Public,SSS,,Unqualified,Unqualified,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,1600,15,106.6667
+2024/2025,Female,Disabled,Public,SSS,,Unqualified,Unqualified,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,107,1,107.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,1066,12,88.8333
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,71,1,71.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,391,5,78.2
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,36,0,0.0
+2024/2025,Female,ALL,Public,Vocational,,Qualified,Qualified,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,818,9,90.8889
+2024/2025,Female,Disabled,Public,Vocational,,Qualified,Qualified,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,36,0,0.0
+2024/2025,Female,ALL,Public,Vocational,,Unqualified,Unqualified,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,284,3,94.6667
+2024/2025,Female,Disabled,Public,Vocational,,Unqualified,Unqualified,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,36,0,0.0
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Mangu,North Central,Plateau,Mangu,,,22182,300,73.94
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Mangu,North Central,Plateau,Mangu,,,1457,20,72.85
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Mangu,North Central,Plateau,Mangu,,,7785,97,80.2577
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Mangu,North Central,Plateau,Mangu,,,498,6,83.0
+2024/2025,Female,ALL,Public,JSS,,Qualified,Qualified,lga,Mangu,North Central,Plateau,Mangu,,,6896,90,76.6222
+2024/2025,Female,Disabled,Public,JSS,,Qualified,Qualified,lga,Mangu,North Central,Plateau,Mangu,,,462,6,77.0
+2024/2025,Female,ALL,Public,JSS,,Unqualified,Unqualified,lga,Mangu,North Central,Plateau,Mangu,,,2417,28,86.3214
+2024/2025,Female,Disabled,Public,JSS,,Unqualified,Unqualified,lga,Mangu,North Central,Plateau,Mangu,,,142,1,142.0
+2024/2025,Female,ALL,Public,SSS,,Qualified,Qualified,lga,Mangu,North Central,Plateau,Mangu,,,6505,70,92.9286
+2024/2025,Female,Disabled,Public,SSS,,Qualified,Qualified,lga,Mangu,North Central,Plateau,Mangu,,,427,4,106.75
+2024/2025,Female,ALL,Public,SSS,,Unqualified,Unqualified,lga,Mangu,North Central,Plateau,Mangu,,,2275,35,65.0
+2024/2025,Female,Disabled,Public,SSS,,Unqualified,Unqualified,lga,Mangu,North Central,Plateau,Mangu,,,142,2,71.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Mangu,North Central,Plateau,Mangu,,,1529,23,66.4783
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Mangu,North Central,Plateau,Mangu,,,107,1,107.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Mangu,North Central,Plateau,Mangu,,,533,7,76.1429
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Mangu,North Central,Plateau,Mangu,,,36,0,0.0
+2024/2025,Female,ALL,Public,Vocational,,Qualified,Qualified,lga,Mangu,North Central,Plateau,Mangu,,,1138,16,71.125
+2024/2025,Female,Disabled,Public,Vocational,,Qualified,Qualified,lga,Mangu,North Central,Plateau,Mangu,,,71,1,71.0
+2024/2025,Female,ALL,Public,Vocational,,Unqualified,Unqualified,lga,Mangu,North Central,Plateau,Mangu,,,391,4,97.75
+2024/2025,Female,Disabled,Public,Vocational,,Unqualified,Unqualified,lga,Mangu,North Central,Plateau,Mangu,,,36,0,0.0
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Pankshin,North Central,Plateau,Pankshin,,,15286,164,93.2073
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Pankshin,North Central,Plateau,Pankshin,,,995,11,90.4545
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Pankshin,North Central,Plateau,Pankshin,,,5368,55,97.6
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Pankshin,North Central,Plateau,Pankshin,,,355,3,118.3333
+2024/2025,Female,ALL,Public,JSS,,Qualified,Qualified,lga,Pankshin,North Central,Plateau,Pankshin,,,4728,53,89.2075
+2024/2025,Female,Disabled,Public,JSS,,Qualified,Qualified,lga,Pankshin,North Central,Plateau,Pankshin,,,320,3,106.6667
+2024/2025,Female,ALL,Public,JSS,,Unqualified,Unqualified,lga,Pankshin,North Central,Plateau,Pankshin,,,1671,23,72.6522
+2024/2025,Female,Disabled,Public,JSS,,Unqualified,Unqualified,lga,Pankshin,North Central,Plateau,Pankshin,,,107,1,107.0
+2024/2025,Female,ALL,Public,SSS,,Qualified,Qualified,lga,Pankshin,North Central,Plateau,Pankshin,,,4479,64,69.9844
+2024/2025,Female,Disabled,Public,SSS,,Qualified,Qualified,lga,Pankshin,North Central,Plateau,Pankshin,,,284,4,71.0
+2024/2025,Female,ALL,Public,SSS,,Unqualified,Unqualified,lga,Pankshin,North Central,Plateau,Pankshin,,,1564,17,92.0
+2024/2025,Female,Disabled,Public,SSS,,Unqualified,Unqualified,lga,Pankshin,North Central,Plateau,Pankshin,,,107,1,107.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Pankshin,North Central,Plateau,Pankshin,,,1066,12,88.8333
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Pankshin,North Central,Plateau,Pankshin,,,71,1,71.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Pankshin,North Central,Plateau,Pankshin,,,355,4,88.75
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Pankshin,North Central,Plateau,Pankshin,,,36,0,0.0
+2024/2025,Female,ALL,Public,Vocational,,Qualified,Qualified,lga,Pankshin,North Central,Plateau,Pankshin,,,782,9,86.8889
+2024/2025,Female,Disabled,Public,Vocational,,Qualified,Qualified,lga,Pankshin,North Central,Plateau,Pankshin,,,36,0,0.0
+2024/2025,Female,ALL,Public,Vocational,,Unqualified,Unqualified,lga,Pankshin,North Central,Plateau,Pankshin,,,284,4,71.0
+2024/2025,Female,Disabled,Public,Vocational,,Unqualified,Unqualified,lga,Pankshin,North Central,Plateau,Pankshin,,,36,0,0.0
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Jos North,North Central,Plateau,Jos North,,,12549,164,76.5183
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Jos North,North Central,Plateau,Jos North,,,818,11,74.3636
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Jos North,North Central,Plateau,Jos North,,,4408,67,65.791
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Jos North,North Central,Plateau,Jos North,,,284,4,71.0
+2024/2025,Male,ALL,Public,JSS,,Qualified,Qualified,lga,Jos North,North Central,Plateau,Jos North,,,3910,41,95.3659
+2024/2025,Male,Disabled,Public,JSS,,Qualified,Qualified,lga,Jos North,North Central,Plateau,Jos North,,,249,2,124.5
+2024/2025,Male,ALL,Public,JSS,,Unqualified,Unqualified,lga,Jos North,North Central,Plateau,Jos North,,,1386,14,99.0
+2024/2025,Male,Disabled,Public,JSS,,Unqualified,Unqualified,lga,Jos North,North Central,Plateau,Jos North,,,107,1,107.0
+2024/2025,Male,ALL,Public,SSS,,Qualified,Qualified,lga,Jos North,North Central,Plateau,Jos North,,,3697,43,85.9767
+2024/2025,Male,Disabled,Public,SSS,,Qualified,Qualified,lga,Jos North,North Central,Plateau,Jos North,,,249,3,83.0
+2024/2025,Male,ALL,Public,SSS,,Unqualified,Unqualified,lga,Jos North,North Central,Plateau,Jos North,,,1280,17,75.2941
+2024/2025,Male,Disabled,Public,SSS,,Unqualified,Unqualified,lga,Jos North,North Central,Plateau,Jos North,,,71,1,71.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Jos North,North Central,Plateau,Jos North,,,853,10,85.3
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Jos North,North Central,Plateau,Jos North,,,71,1,71.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Jos North,North Central,Plateau,Jos North,,,320,3,106.6667
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Jos North,North Central,Plateau,Jos North,,,36,0,0.0
+2024/2025,Male,ALL,Public,Vocational,,Qualified,Qualified,lga,Jos North,North Central,Plateau,Jos North,,,640,8,80.0
+2024/2025,Male,Disabled,Public,Vocational,,Qualified,Qualified,lga,Jos North,North Central,Plateau,Jos North,,,36,0,0.0
+2024/2025,Male,ALL,Public,Vocational,,Unqualified,Unqualified,lga,Jos North,North Central,Plateau,Jos North,,,213,2,106.5
+2024/2025,Male,Disabled,Public,Vocational,,Unqualified,Unqualified,lga,Jos North,North Central,Plateau,Jos North,,,0,0,0.0
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Jos South,North Central,Plateau,Jos South,,,22431,317,70.7603
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Jos South,North Central,Plateau,Jos South,,,1457,20,72.85
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Jos South,North Central,Plateau,Jos South,,,7892,95,83.0737
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Jos South,North Central,Plateau,Jos South,,,498,6,83.0
+2024/2025,Male,ALL,Public,JSS,,Qualified,Qualified,lga,Jos South,North Central,Plateau,Jos South,,,6967,94,74.117
+2024/2025,Male,Disabled,Public,JSS,,Qualified,Qualified,lga,Jos South,North Central,Plateau,Jos South,,,462,6,77.0
+2024/2025,Male,ALL,Public,JSS,,Unqualified,Unqualified,lga,Jos South,North Central,Plateau,Jos South,,,2453,30,81.7667
+2024/2025,Male,Disabled,Public,JSS,,Unqualified,Unqualified,lga,Jos South,North Central,Plateau,Jos South,,,142,2,71.0
+2024/2025,Male,ALL,Public,SSS,,Qualified,Qualified,lga,Jos South,North Central,Plateau,Jos South,,,6576,83,79.2289
+2024/2025,Male,Disabled,Public,SSS,,Qualified,Qualified,lga,Jos South,North Central,Plateau,Jos South,,,427,5,85.4
+2024/2025,Male,ALL,Public,SSS,,Unqualified,Unqualified,lga,Jos South,North Central,Plateau,Jos South,,,2311,27,85.5926
+2024/2025,Male,Disabled,Public,SSS,,Unqualified,Unqualified,lga,Jos South,North Central,Plateau,Jos South,,,142,1,142.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Jos South,North Central,Plateau,Jos South,,,1564,17,92.0
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Jos South,North Central,Plateau,Jos South,,,107,1,107.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Jos South,North Central,Plateau,Jos South,,,533,6,88.8333
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Jos South,North Central,Plateau,Jos South,,,36,0,0.0
+2024/2025,Male,ALL,Public,Vocational,,Qualified,Qualified,lga,Jos South,North Central,Plateau,Jos South,,,1173,14,83.7857
+2024/2025,Male,Disabled,Public,Vocational,,Qualified,Qualified,lga,Jos South,North Central,Plateau,Jos South,,,71,1,71.0
+2024/2025,Male,ALL,Public,Vocational,,Unqualified,Unqualified,lga,Jos South,North Central,Plateau,Jos South,,,391,5,78.2
+2024/2025,Male,Disabled,Public,Vocational,,Unqualified,Unqualified,lga,Jos South,North Central,Plateau,Jos South,,,36,0,0.0
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,16850,206,81.7961
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,1102,13,84.7692
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,5937,85,69.8471
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,391,5,78.2
+2024/2025,Male,ALL,Public,JSS,,Qualified,Qualified,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,5226,72,72.5833
+2024/2025,Male,Disabled,Public,JSS,,Qualified,Qualified,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,355,5,71.0
+2024/2025,Male,ALL,Public,JSS,,Unqualified,Unqualified,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,1849,25,73.96
+2024/2025,Male,Disabled,Public,JSS,,Unqualified,Unqualified,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,107,1,107.0
+2024/2025,Male,ALL,Public,SSS,,Qualified,Qualified,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,4941,63,78.4286
+2024/2025,Male,Disabled,Public,SSS,,Qualified,Qualified,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,320,4,80.0
+2024/2025,Male,ALL,Public,SSS,,Unqualified,Unqualified,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,1742,19,91.6842
+2024/2025,Male,Disabled,Public,SSS,,Unqualified,Unqualified,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,107,1,107.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,1173,17,69.0
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,71,1,71.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,391,6,65.1667
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,36,0,0.0
+2024/2025,Male,ALL,Public,Vocational,,Qualified,Qualified,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,889,10,88.9
+2024/2025,Male,Disabled,Public,Vocational,,Qualified,Qualified,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,71,0,0.0
+2024/2025,Male,ALL,Public,Vocational,,Unqualified,Unqualified,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,320,3,106.6667
+2024/2025,Male,Disabled,Public,Vocational,,Unqualified,Unqualified,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,36,0,0.0
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Mangu,North Central,Plateau,Mangu,,,23924,245,97.649
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Mangu,North Central,Plateau,Mangu,,,1564,16,97.75
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Mangu,North Central,Plateau,Mangu,,,8389,97,86.4845
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Mangu,North Central,Plateau,Mangu,,,533,6,88.8333
+2024/2025,Male,ALL,Public,JSS,,Qualified,Qualified,lga,Mangu,North Central,Plateau,Mangu,,,7430,74,100.4054
+2024/2025,Male,Disabled,Public,JSS,,Qualified,Qualified,lga,Mangu,North Central,Plateau,Mangu,,,498,5,99.6
+2024/2025,Male,ALL,Public,JSS,,Unqualified,Unqualified,lga,Mangu,North Central,Plateau,Mangu,,,2595,37,70.1351
+2024/2025,Male,Disabled,Public,JSS,,Unqualified,Unqualified,lga,Mangu,North Central,Plateau,Mangu,,,178,2,89.0
+2024/2025,Male,ALL,Public,SSS,,Qualified,Qualified,lga,Mangu,North Central,Plateau,Mangu,,,7003,115,60.8957
+2024/2025,Male,Disabled,Public,SSS,,Qualified,Qualified,lga,Mangu,North Central,Plateau,Mangu,,,462,7,66.0
+2024/2025,Male,ALL,Public,SSS,,Unqualified,Unqualified,lga,Mangu,North Central,Plateau,Mangu,,,2453,30,81.7667
+2024/2025,Male,Disabled,Public,SSS,,Unqualified,Unqualified,lga,Mangu,North Central,Plateau,Mangu,,,142,1,142.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Mangu,North Central,Plateau,Mangu,,,1635,22,74.3182
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Mangu,North Central,Plateau,Mangu,,,107,1,107.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Mangu,North Central,Plateau,Mangu,,,569,6,94.8333
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Mangu,North Central,Plateau,Mangu,,,36,0,0.0
+2024/2025,Male,ALL,Public,Vocational,,Qualified,Qualified,lga,Mangu,North Central,Plateau,Mangu,,,1244,15,82.9333
+2024/2025,Male,Disabled,Public,Vocational,,Qualified,Qualified,lga,Mangu,North Central,Plateau,Mangu,,,71,1,71.0
+2024/2025,Male,ALL,Public,Vocational,,Unqualified,Unqualified,lga,Mangu,North Central,Plateau,Mangu,,,427,5,85.4
+2024/2025,Male,Disabled,Public,Vocational,,Unqualified,Unqualified,lga,Mangu,North Central,Plateau,Mangu,,,36,0,0.0
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Pankshin,North Central,Plateau,Pankshin,,,16494,242,68.157
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Pankshin,North Central,Plateau,Pankshin,,,1066,15,71.0667
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Pankshin,North Central,Plateau,Pankshin,,,5794,61,94.9836
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Pankshin,North Central,Plateau,Pankshin,,,391,4,97.75
+2024/2025,Male,ALL,Public,JSS,,Qualified,Qualified,lga,Pankshin,North Central,Plateau,Pankshin,,,5119,55,93.0727
+2024/2025,Male,Disabled,Public,JSS,,Qualified,Qualified,lga,Pankshin,North Central,Plateau,Pankshin,,,320,3,106.6667
+2024/2025,Male,ALL,Public,JSS,,Unqualified,Unqualified,lga,Pankshin,North Central,Plateau,Pankshin,,,1813,23,78.8261
+2024/2025,Male,Disabled,Public,JSS,,Unqualified,Unqualified,lga,Pankshin,North Central,Plateau,Pankshin,,,107,1,107.0
+2024/2025,Male,ALL,Public,SSS,,Qualified,Qualified,lga,Pankshin,North Central,Plateau,Pankshin,,,4835,58,83.3621
+2024/2025,Male,Disabled,Public,SSS,,Qualified,Qualified,lga,Pankshin,North Central,Plateau,Pankshin,,,320,4,80.0
+2024/2025,Male,ALL,Public,SSS,,Unqualified,Unqualified,lga,Pankshin,North Central,Plateau,Pankshin,,,1706,20,85.3
+2024/2025,Male,Disabled,Public,SSS,,Unqualified,Unqualified,lga,Pankshin,North Central,Plateau,Pankshin,,,107,1,107.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Pankshin,North Central,Plateau,Pankshin,,,1138,12,94.8333
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Pankshin,North Central,Plateau,Pankshin,,,71,0,0.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Pankshin,North Central,Plateau,Pankshin,,,391,5,78.2
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Pankshin,North Central,Plateau,Pankshin,,,36,0,0.0
+2024/2025,Male,ALL,Public,Vocational,,Qualified,Qualified,lga,Pankshin,North Central,Plateau,Pankshin,,,853,11,77.5455
+2024/2025,Male,Disabled,Public,Vocational,,Qualified,Qualified,lga,Pankshin,North Central,Plateau,Pankshin,,,71,1,71.0
+2024/2025,Male,ALL,Public,Vocational,,Unqualified,Unqualified,lga,Pankshin,North Central,Plateau,Pankshin,,,284,4,71.0
+2024/2025,Male,Disabled,Public,Vocational,,Unqualified,Unqualified,lga,Pankshin,North Central,Plateau,Pankshin,,,36,0,0.0
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Jos North,North Central,Plateau,Jos North,,,18556,330,56.2303
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Jos North,North Central,Plateau,Jos North,,,1209,21,57.5714
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Jos North,North Central,Plateau,Jos North,,,6505,84,77.4405
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Jos North,North Central,Plateau,Jos North,,,427,5,85.4
+2024/2025,Female,ALL,Private,JSS,,Qualified,Qualified,lga,Jos North,North Central,Plateau,Jos North,,,5759,68,84.6912
+2024/2025,Female,Disabled,Private,JSS,,Qualified,Qualified,lga,Jos North,North Central,Plateau,Jos North,,,391,4,97.75
+2024/2025,Female,ALL,Private,JSS,,Unqualified,Unqualified,lga,Jos North,North Central,Plateau,Jos North,,,2026,33,61.3939
+2024/2025,Female,Disabled,Private,JSS,,Unqualified,Unqualified,lga,Jos North,North Central,Plateau,Jos North,,,142,2,71.0
+2024/2025,Female,ALL,Private,SSS,,Qualified,Qualified,lga,Jos North,North Central,Plateau,Jos North,,,5439,73,74.5068
+2024/2025,Female,Disabled,Private,SSS,,Qualified,Qualified,lga,Jos North,North Central,Plateau,Jos North,,,355,5,71.0
+2024/2025,Female,ALL,Private,SSS,,Unqualified,Unqualified,lga,Jos North,North Central,Plateau,Jos North,,,1920,26,73.8462
+2024/2025,Female,Disabled,Private,SSS,,Unqualified,Unqualified,lga,Jos North,North Central,Plateau,Jos North,,,142,2,71.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Jos North,North Central,Plateau,Jos North,,,1280,16,80.0
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Jos North,North Central,Plateau,Jos North,,,71,1,71.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Jos North,North Central,Plateau,Jos North,,,462,6,77.0
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Jos North,North Central,Plateau,Jos North,,,36,0,0.0
+2024/2025,Female,ALL,Private,Vocational,,Qualified,Qualified,lga,Jos North,North Central,Plateau,Jos North,,,960,16,60.0
+2024/2025,Female,Disabled,Private,Vocational,,Qualified,Qualified,lga,Jos North,North Central,Plateau,Jos North,,,71,1,71.0
+2024/2025,Female,ALL,Private,Vocational,,Unqualified,Unqualified,lga,Jos North,North Central,Plateau,Jos North,,,320,5,64.0
+2024/2025,Female,Disabled,Private,Vocational,,Unqualified,Unqualified,lga,Jos North,North Central,Plateau,Jos North,,,36,0,0.0
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Jos South,North Central,Plateau,Jos South,,,33202,421,78.8646
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Jos South,North Central,Plateau,Jos South,,,2168,27,80.2963
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Jos South,North Central,Plateau,Jos South,,,11660,211,55.2607
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Jos South,North Central,Plateau,Jos South,,,747,13,57.4615
+2024/2025,Female,ALL,Private,JSS,,Qualified,Qualified,lga,Jos South,North Central,Plateau,Jos South,,,10309,178,57.9157
+2024/2025,Female,Disabled,Private,JSS,,Qualified,Qualified,lga,Jos South,North Central,Plateau,Jos South,,,675,11,61.3636
+2024/2025,Female,ALL,Private,JSS,,Unqualified,Unqualified,lga,Jos South,North Central,Plateau,Jos South,,,3626,49,74.0
+2024/2025,Female,Disabled,Private,JSS,,Unqualified,Unqualified,lga,Jos South,North Central,Plateau,Jos South,,,249,3,83.0
+2024/2025,Female,ALL,Private,SSS,,Qualified,Qualified,lga,Jos South,North Central,Plateau,Jos South,,,9740,136,71.6176
+2024/2025,Female,Disabled,Private,SSS,,Qualified,Qualified,lga,Jos South,North Central,Plateau,Jos South,,,640,9,71.1111
+2024/2025,Female,ALL,Private,SSS,,Unqualified,Unqualified,lga,Jos South,North Central,Plateau,Jos South,,,3413,43,79.3721
+2024/2025,Female,Disabled,Private,SSS,,Unqualified,Unqualified,lga,Jos South,North Central,Plateau,Jos South,,,213,2,106.5
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Jos South,North Central,Plateau,Jos South,,,2275,31,73.3871
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Jos South,North Central,Plateau,Jos South,,,142,2,71.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Jos South,North Central,Plateau,Jos South,,,818,12,68.1667
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Jos South,North Central,Plateau,Jos South,,,36,0,0.0
+2024/2025,Female,ALL,Private,Vocational,,Qualified,Qualified,lga,Jos South,North Central,Plateau,Jos South,,,1706,27,63.1852
+2024/2025,Female,Disabled,Private,Vocational,,Qualified,Qualified,lga,Jos South,North Central,Plateau,Jos South,,,107,1,107.0
+2024/2025,Female,ALL,Private,Vocational,,Unqualified,Unqualified,lga,Jos South,North Central,Plateau,Jos South,,,604,8,75.5
+2024/2025,Female,Disabled,Private,Vocational,,Unqualified,Unqualified,lga,Jos South,North Central,Plateau,Jos South,,,36,0,0.0
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,24955,421,59.2755
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,1635,28,58.3929
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,8780,111,79.0991
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,569,7,81.2857
+2024/2025,Female,ALL,Private,JSS,,Qualified,Qualified,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,7750,106,73.1132
+2024/2025,Female,Disabled,Private,JSS,,Qualified,Qualified,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,498,7,71.1429
+2024/2025,Female,ALL,Private,JSS,,Unqualified,Unqualified,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,2737,46,59.5
+2024/2025,Female,Disabled,Private,JSS,,Unqualified,Unqualified,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,178,3,59.3333
+2024/2025,Female,ALL,Private,SSS,,Qualified,Qualified,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,7323,135,54.2444
+2024/2025,Female,Disabled,Private,SSS,,Qualified,Qualified,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,462,8,57.75
+2024/2025,Female,ALL,Private,SSS,,Unqualified,Unqualified,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,2559,42,60.9286
+2024/2025,Female,Disabled,Private,SSS,,Unqualified,Unqualified,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,178,3,59.3333
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,1706,28,60.9286
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,107,1,107.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,604,10,60.4
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,36,0,0.0
+2024/2025,Female,ALL,Private,Vocational,,Qualified,Qualified,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,1280,24,53.3333
+2024/2025,Female,Disabled,Private,Vocational,,Qualified,Qualified,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,71,1,71.0
+2024/2025,Female,ALL,Private,Vocational,,Unqualified,Unqualified,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,462,8,57.75
+2024/2025,Female,Disabled,Private,Vocational,,Unqualified,Unqualified,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,36,0,0.0
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Mangu,North Central,Plateau,Mangu,,,35406,597,59.3065
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Mangu,North Central,Plateau,Mangu,,,2311,39,59.2564
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Mangu,North Central,Plateau,Mangu,,,12442,140,88.8714
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Mangu,North Central,Plateau,Mangu,,,818,9,90.8889
+2024/2025,Female,ALL,Private,JSS,,Qualified,Qualified,lga,Mangu,North Central,Plateau,Mangu,,,10984,167,65.7725
+2024/2025,Female,Disabled,Private,JSS,,Qualified,Qualified,lga,Mangu,North Central,Plateau,Mangu,,,711,11,64.6364
+2024/2025,Female,ALL,Private,JSS,,Unqualified,Unqualified,lga,Mangu,North Central,Plateau,Mangu,,,3875,77,50.3247
+2024/2025,Female,Disabled,Private,JSS,,Unqualified,Unqualified,lga,Mangu,North Central,Plateau,Mangu,,,249,5,49.8
+2024/2025,Female,ALL,Private,SSS,,Qualified,Qualified,lga,Mangu,North Central,Plateau,Mangu,,,10380,139,74.6763
+2024/2025,Female,Disabled,Private,SSS,,Qualified,Qualified,lga,Mangu,North Central,Plateau,Mangu,,,675,9,75.0
+2024/2025,Female,ALL,Private,SSS,,Unqualified,Unqualified,lga,Mangu,North Central,Plateau,Mangu,,,3661,63,58.1111
+2024/2025,Female,Disabled,Private,SSS,,Unqualified,Unqualified,lga,Mangu,North Central,Plateau,Mangu,,,249,4,62.25
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Mangu,North Central,Plateau,Mangu,,,2453,33,74.3333
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Mangu,North Central,Plateau,Mangu,,,142,2,71.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Mangu,North Central,Plateau,Mangu,,,853,14,60.9286
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Mangu,North Central,Plateau,Mangu,,,71,1,71.0
+2024/2025,Female,ALL,Private,Vocational,,Qualified,Qualified,lga,Mangu,North Central,Plateau,Mangu,,,1849,32,57.7812
+2024/2025,Female,Disabled,Private,Vocational,,Qualified,Qualified,lga,Mangu,North Central,Plateau,Mangu,,,107,1,107.0
+2024/2025,Female,ALL,Private,Vocational,,Unqualified,Unqualified,lga,Mangu,North Central,Plateau,Mangu,,,640,10,64.0
+2024/2025,Female,Disabled,Private,Vocational,,Unqualified,Unqualified,lga,Mangu,North Central,Plateau,Mangu,,,36,0,0.0
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Pankshin,North Central,Plateau,Pankshin,,,24386,390,62.5282
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Pankshin,North Central,Plateau,Pankshin,,,1600,26,61.5385
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Pankshin,North Central,Plateau,Pankshin,,,8567,159,53.8805
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Pankshin,North Central,Plateau,Pankshin,,,569,10,56.9
+2024/2025,Female,ALL,Private,JSS,,Qualified,Qualified,lga,Pankshin,North Central,Plateau,Pankshin,,,7572,127,59.622
+2024/2025,Female,Disabled,Private,JSS,,Qualified,Qualified,lga,Pankshin,North Central,Plateau,Pankshin,,,498,8,62.25
+2024/2025,Female,ALL,Private,JSS,,Unqualified,Unqualified,lga,Pankshin,North Central,Plateau,Pankshin,,,2666,38,70.1579
+2024/2025,Female,Disabled,Private,JSS,,Unqualified,Unqualified,lga,Pankshin,North Central,Plateau,Pankshin,,,178,2,89.0
+2024/2025,Female,ALL,Private,SSS,,Qualified,Qualified,lga,Pankshin,North Central,Plateau,Pankshin,,,7145,137,52.1533
+2024/2025,Female,Disabled,Private,SSS,,Qualified,Qualified,lga,Pankshin,North Central,Plateau,Pankshin,,,462,9,51.3333
+2024/2025,Female,ALL,Private,SSS,,Unqualified,Unqualified,lga,Pankshin,North Central,Plateau,Pankshin,,,2524,41,61.561
+2024/2025,Female,Disabled,Private,SSS,,Unqualified,Unqualified,lga,Pankshin,North Central,Plateau,Pankshin,,,178,3,59.3333
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Pankshin,North Central,Plateau,Pankshin,,,1671,24,69.625
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Pankshin,North Central,Plateau,Pankshin,,,107,1,107.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Pankshin,North Central,Plateau,Pankshin,,,604,9,67.1111
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Pankshin,North Central,Plateau,Pankshin,,,36,0,0.0
+2024/2025,Female,ALL,Private,Vocational,,Qualified,Qualified,lga,Pankshin,North Central,Plateau,Pankshin,,,1244,17,73.1765
+2024/2025,Female,Disabled,Private,Vocational,,Qualified,Qualified,lga,Pankshin,North Central,Plateau,Pankshin,,,71,1,71.0
+2024/2025,Female,ALL,Private,Vocational,,Unqualified,Unqualified,lga,Pankshin,North Central,Plateau,Pankshin,,,427,6,71.1667
+2024/2025,Female,Disabled,Private,Vocational,,Unqualified,Unqualified,lga,Pankshin,North Central,Plateau,Pankshin,,,36,0,0.0
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Jos North,North Central,Plateau,Jos North,,,12762,171,74.6316
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Jos North,North Central,Plateau,Jos North,,,818,11,74.3636
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Jos North,North Central,Plateau,Jos North,,,4479,64,69.9844
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Jos North,North Central,Plateau,Jos North,,,284,4,71.0
+2024/2025,Male,ALL,Private,JSS,,Qualified,Qualified,lga,Jos North,North Central,Plateau,Jos North,,,3946,72,54.8056
+2024/2025,Male,Disabled,Private,JSS,,Qualified,Qualified,lga,Jos North,North Central,Plateau,Jos North,,,249,4,62.25
+2024/2025,Male,ALL,Private,JSS,,Unqualified,Unqualified,lga,Jos North,North Central,Plateau,Jos North,,,1386,24,57.75
+2024/2025,Male,Disabled,Private,JSS,,Unqualified,Unqualified,lga,Jos North,North Central,Plateau,Jos North,,,107,2,53.5
+2024/2025,Male,ALL,Private,SSS,,Qualified,Qualified,lga,Jos North,North Central,Plateau,Jos North,,,3733,45,82.9556
+2024/2025,Male,Disabled,Private,SSS,,Qualified,Qualified,lga,Jos North,North Central,Plateau,Jos North,,,249,3,83.0
+2024/2025,Male,ALL,Private,SSS,,Unqualified,Unqualified,lga,Jos North,North Central,Plateau,Jos North,,,1315,18,73.0556
+2024/2025,Male,Disabled,Private,SSS,,Unqualified,Unqualified,lga,Jos North,North Central,Plateau,Jos North,,,71,1,71.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Jos North,North Central,Plateau,Jos North,,,889,17,52.2941
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Jos North,North Central,Plateau,Jos North,,,71,1,71.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Jos North,North Central,Plateau,Jos North,,,320,5,64.0
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Jos North,North Central,Plateau,Jos North,,,36,0,0.0
+2024/2025,Male,ALL,Private,Vocational,,Qualified,Qualified,lga,Jos North,North Central,Plateau,Jos North,,,675,9,75.0
+2024/2025,Male,Disabled,Private,Vocational,,Qualified,Qualified,lga,Jos North,North Central,Plateau,Jos North,,,36,0,0.0
+2024/2025,Male,ALL,Private,Vocational,,Unqualified,Unqualified,lga,Jos North,North Central,Plateau,Jos North,,,249,3,83.0
+2024/2025,Male,Disabled,Private,Vocational,,Unqualified,Unqualified,lga,Jos North,North Central,Plateau,Jos North,,,0,0,0.0
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Jos South,North Central,Plateau,Jos South,,,22857,284,80.4824
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Jos South,North Central,Plateau,Jos South,,,1493,18,82.9444
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Jos South,North Central,Plateau,Jos South,,,8034,126,63.7619
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Jos South,North Central,Plateau,Jos South,,,533,8,66.625
+2024/2025,Male,ALL,Private,JSS,,Qualified,Qualified,lga,Jos South,North Central,Plateau,Jos South,,,7074,93,76.0645
+2024/2025,Male,Disabled,Private,JSS,,Qualified,Qualified,lga,Jos South,North Central,Plateau,Jos South,,,462,6,77.0
+2024/2025,Male,ALL,Private,JSS,,Unqualified,Unqualified,lga,Jos South,North Central,Plateau,Jos South,,,2488,33,75.3939
+2024/2025,Male,Disabled,Private,JSS,,Unqualified,Unqualified,lga,Jos South,North Central,Plateau,Jos South,,,178,2,89.0
+2024/2025,Male,ALL,Private,SSS,,Qualified,Qualified,lga,Jos South,North Central,Plateau,Jos South,,,6683,98,68.1939
+2024/2025,Male,Disabled,Private,SSS,,Qualified,Qualified,lga,Jos South,North Central,Plateau,Jos South,,,427,6,71.1667
+2024/2025,Male,ALL,Private,SSS,,Unqualified,Unqualified,lga,Jos South,North Central,Plateau,Jos South,,,2346,33,71.0909
+2024/2025,Male,Disabled,Private,SSS,,Unqualified,Unqualified,lga,Jos South,North Central,Plateau,Jos South,,,142,2,71.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Jos South,North Central,Plateau,Jos South,,,1564,22,71.0909
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Jos South,North Central,Plateau,Jos South,,,107,1,107.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Jos South,North Central,Plateau,Jos South,,,569,9,63.2222
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Jos South,North Central,Plateau,Jos South,,,36,0,0.0
+2024/2025,Male,ALL,Private,Vocational,,Qualified,Qualified,lga,Jos South,North Central,Plateau,Jos South,,,1173,22,53.3182
+2024/2025,Male,Disabled,Private,Vocational,,Qualified,Qualified,lga,Jos South,North Central,Plateau,Jos South,,,71,1,71.0
+2024/2025,Male,ALL,Private,Vocational,,Unqualified,Unqualified,lga,Jos South,North Central,Plateau,Jos South,,,427,5,85.4
+2024/2025,Male,Disabled,Private,Vocational,,Unqualified,Unqualified,lga,Jos South,North Central,Plateau,Jos South,,,36,0,0.0
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,17134,220,77.8818
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,1102,14,78.7143
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,6008,91,66.022
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,391,6,65.1667
+2024/2025,Male,ALL,Private,JSS,,Qualified,Qualified,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,5332,83,64.241
+2024/2025,Male,Disabled,Private,JSS,,Qualified,Qualified,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,355,5,71.0
+2024/2025,Male,ALL,Private,JSS,,Unqualified,Unqualified,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,1884,30,62.8
+2024/2025,Male,Disabled,Private,JSS,,Unqualified,Unqualified,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,107,1,107.0
+2024/2025,Male,ALL,Private,SSS,,Qualified,Qualified,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,5012,75,66.8267
+2024/2025,Male,Disabled,Private,SSS,,Qualified,Qualified,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,320,5,64.0
+2024/2025,Male,ALL,Private,SSS,,Unqualified,Unqualified,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,1777,24,74.0417
+2024/2025,Male,Disabled,Private,SSS,,Unqualified,Unqualified,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,107,1,107.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,1173,15,78.2
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,71,1,71.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,427,5,85.4
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,36,0,0.0
+2024/2025,Male,ALL,Private,Vocational,,Qualified,Qualified,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,889,12,74.0833
+2024/2025,Male,Disabled,Private,Vocational,,Qualified,Qualified,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,71,1,71.0
+2024/2025,Male,ALL,Private,Vocational,,Unqualified,Unqualified,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,320,4,80.0
+2024/2025,Male,Disabled,Private,Vocational,,Unqualified,Unqualified,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,36,0,0.0
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Mangu,North Central,Plateau,Mangu,,,24351,347,70.1758
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Mangu,North Central,Plateau,Mangu,,,1600,23,69.5652
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Mangu,North Central,Plateau,Mangu,,,8567,124,69.0887
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Mangu,North Central,Plateau,Mangu,,,569,8,71.125
+2024/2025,Male,ALL,Private,JSS,,Qualified,Qualified,lga,Mangu,North Central,Plateau,Mangu,,,7572,117,64.7179
+2024/2025,Male,Disabled,Private,JSS,,Qualified,Qualified,lga,Mangu,North Central,Plateau,Mangu,,,498,7,71.1429
+2024/2025,Male,ALL,Private,JSS,,Unqualified,Unqualified,lga,Mangu,North Central,Plateau,Mangu,,,2666,32,83.3125
+2024/2025,Male,Disabled,Private,JSS,,Unqualified,Unqualified,lga,Mangu,North Central,Plateau,Mangu,,,178,2,89.0
+2024/2025,Male,ALL,Private,SSS,,Qualified,Qualified,lga,Mangu,North Central,Plateau,Mangu,,,7145,113,63.2301
+2024/2025,Male,Disabled,Private,SSS,,Qualified,Qualified,lga,Mangu,North Central,Plateau,Mangu,,,462,7,66.0
+2024/2025,Male,ALL,Private,SSS,,Unqualified,Unqualified,lga,Mangu,North Central,Plateau,Mangu,,,2524,40,63.1
+2024/2025,Male,Disabled,Private,SSS,,Unqualified,Unqualified,lga,Mangu,North Central,Plateau,Mangu,,,178,3,59.3333
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Mangu,North Central,Plateau,Mangu,,,1671,29,57.6207
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Mangu,North Central,Plateau,Mangu,,,107,2,53.5
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Mangu,North Central,Plateau,Mangu,,,604,9,67.1111
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Mangu,North Central,Plateau,Mangu,,,36,0,0.0
+2024/2025,Male,ALL,Private,Vocational,,Qualified,Qualified,lga,Mangu,North Central,Plateau,Mangu,,,1244,16,77.75
+2024/2025,Male,Disabled,Private,Vocational,,Qualified,Qualified,lga,Mangu,North Central,Plateau,Mangu,,,71,1,71.0
+2024/2025,Male,ALL,Private,Vocational,,Unqualified,Unqualified,lga,Mangu,North Central,Plateau,Mangu,,,427,7,61.0
+2024/2025,Male,Disabled,Private,Vocational,,Unqualified,Unqualified,lga,Mangu,North Central,Plateau,Mangu,,,36,0,0.0
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Pankshin,North Central,Plateau,Pankshin,,,16779,292,57.4623
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Pankshin,North Central,Plateau,Pankshin,,,1102,19,58.0
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Pankshin,North Central,Plateau,Pankshin,,,5901,68,86.7794
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Pankshin,North Central,Plateau,Pankshin,,,391,4,97.75
+2024/2025,Male,ALL,Private,JSS,,Qualified,Qualified,lga,Pankshin,North Central,Plateau,Pankshin,,,5226,91,57.4286
+2024/2025,Male,Disabled,Private,JSS,,Qualified,Qualified,lga,Pankshin,North Central,Plateau,Pankshin,,,355,6,59.1667
+2024/2025,Male,ALL,Private,JSS,,Unqualified,Unqualified,lga,Pankshin,North Central,Plateau,Pankshin,,,1813,28,64.75
+2024/2025,Male,Disabled,Private,JSS,,Unqualified,Unqualified,lga,Pankshin,North Central,Plateau,Pankshin,,,107,1,107.0
+2024/2025,Male,ALL,Private,SSS,,Qualified,Qualified,lga,Pankshin,North Central,Plateau,Pankshin,,,4906,58,84.5862
+2024/2025,Male,Disabled,Private,SSS,,Qualified,Qualified,lga,Pankshin,North Central,Plateau,Pankshin,,,320,4,80.0
+2024/2025,Male,ALL,Private,SSS,,Unqualified,Unqualified,lga,Pankshin,North Central,Plateau,Pankshin,,,1742,25,69.68
+2024/2025,Male,Disabled,Private,SSS,,Unqualified,Unqualified,lga,Pankshin,North Central,Plateau,Pankshin,,,107,1,107.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Pankshin,North Central,Plateau,Pankshin,,,1173,17,69.0
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Pankshin,North Central,Plateau,Pankshin,,,71,1,71.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Pankshin,North Central,Plateau,Pankshin,,,391,6,65.1667
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Pankshin,North Central,Plateau,Pankshin,,,36,0,0.0
+2024/2025,Male,ALL,Private,Vocational,,Qualified,Qualified,lga,Pankshin,North Central,Plateau,Pankshin,,,853,13,65.6154
+2024/2025,Male,Disabled,Private,Vocational,,Qualified,Qualified,lga,Pankshin,North Central,Plateau,Pankshin,,,71,1,71.0
+2024/2025,Male,ALL,Private,Vocational,,Unqualified,Unqualified,lga,Pankshin,North Central,Plateau,Pankshin,,,320,4,80.0
+2024/2025,Male,Disabled,Private,Vocational,,Unqualified,Unqualified,lga,Pankshin,North Central,Plateau,Pankshin,,,36,0,0.0

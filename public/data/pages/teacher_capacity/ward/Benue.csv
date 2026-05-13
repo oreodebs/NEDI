@@ -1,0 +1,1201 @@
+session,gender,disability,school_type,school_level,class_grade,qualification_group,qualification_status,loc_level,loc_label,zone,state,lga,ward,school,student_count,teacher_count,pupil_teacher_ratio
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,ward,Gbk/Central Market,North Central,Benue,Gboko,Gbk/Central Market,,3465,89,38.9326
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,ward,Gbk/Central Market,North Central,Benue,Gboko,Gbk/Central Market,,231,6,38.5
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Gbk/Central Market,North Central,Benue,Gboko,Gbk/Central Market,,1221,29,42.1034
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Gbk/Central Market,North Central,Benue,Gboko,Gbk/Central Market,,66,2,33.0
+2024/2025,Female,ALL,Public,JSS,,Qualified,Qualified,ward,Gbk/Central Market,North Central,Benue,Gboko,Gbk/Central Market,,1089,31,35.129
+2024/2025,Female,Disabled,Public,JSS,,Qualified,Qualified,ward,Gbk/Central Market,North Central,Benue,Gboko,Gbk/Central Market,,66,2,33.0
+2024/2025,Female,ALL,Public,JSS,,Unqualified,Unqualified,ward,Gbk/Central Market,North Central,Benue,Gboko,Gbk/Central Market,,363,7,51.8571
+2024/2025,Female,Disabled,Public,JSS,,Unqualified,Unqualified,ward,Gbk/Central Market,North Central,Benue,Gboko,Gbk/Central Market,,33,1,33.0
+2024/2025,Female,ALL,Public,SSS,,Qualified,Qualified,ward,Gbk/Central Market,North Central,Benue,Gboko,Gbk/Central Market,,1023,22,46.5
+2024/2025,Female,Disabled,Public,SSS,,Qualified,Qualified,ward,Gbk/Central Market,North Central,Benue,Gboko,Gbk/Central Market,,66,1,66.0
+2024/2025,Female,ALL,Public,SSS,,Unqualified,Unqualified,ward,Gbk/Central Market,North Central,Benue,Gboko,Gbk/Central Market,,363,9,40.3333
+2024/2025,Female,Disabled,Public,SSS,,Unqualified,Unqualified,ward,Gbk/Central Market,North Central,Benue,Gboko,Gbk/Central Market,,33,1,33.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,ward,Gbk/Central Market,North Central,Benue,Gboko,Gbk/Central Market,,231,5,46.2
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,ward,Gbk/Central Market,North Central,Benue,Gboko,Gbk/Central Market,,0,0,0.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Gbk/Central Market,North Central,Benue,Gboko,Gbk/Central Market,,99,3,33.0
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Gbk/Central Market,North Central,Benue,Gboko,Gbk/Central Market,,0,0,0.0
+2024/2025,Female,ALL,Public,Vocational,,Qualified,Qualified,ward,Gbk/Central Market,North Central,Benue,Gboko,Gbk/Central Market,,165,5,33.0
+2024/2025,Female,Disabled,Public,Vocational,,Qualified,Qualified,ward,Gbk/Central Market,North Central,Benue,Gboko,Gbk/Central Market,,0,0,0.0
+2024/2025,Female,ALL,Public,Vocational,,Unqualified,Unqualified,ward,Gbk/Central Market,North Central,Benue,Gboko,Gbk/Central Market,,66,2,33.0
+2024/2025,Female,Disabled,Public,Vocational,,Unqualified,Unqualified,ward,Gbk/Central Market,North Central,Benue,Gboko,Gbk/Central Market,,0,0,0.0
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,ward,Gboko East,North Central,Benue,Gboko,Gboko East,,1815,42,43.2143
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,ward,Gboko East,North Central,Benue,Gboko,Gboko East,,132,3,44.0
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Gboko East,North Central,Benue,Gboko,Gboko East,,627,20,31.35
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Gboko East,North Central,Benue,Gboko,Gboko East,,33,1,33.0
+2024/2025,Female,ALL,Public,JSS,,Qualified,Qualified,ward,Gboko East,North Central,Benue,Gboko,Gboko East,,561,18,31.1667
+2024/2025,Female,Disabled,Public,JSS,,Qualified,Qualified,ward,Gboko East,North Central,Benue,Gboko,Gboko East,,33,1,33.0
+2024/2025,Female,ALL,Public,JSS,,Unqualified,Unqualified,ward,Gboko East,North Central,Benue,Gboko,Gboko East,,198,5,39.6
+2024/2025,Female,Disabled,Public,JSS,,Unqualified,Unqualified,ward,Gboko East,North Central,Benue,Gboko,Gboko East,,0,0,0.0
+2024/2025,Female,ALL,Public,SSS,,Qualified,Qualified,ward,Gboko East,North Central,Benue,Gboko,Gboko East,,528,12,44.0
+2024/2025,Female,Disabled,Public,SSS,,Qualified,Qualified,ward,Gboko East,North Central,Benue,Gboko,Gboko East,,33,1,33.0
+2024/2025,Female,ALL,Public,SSS,,Unqualified,Unqualified,ward,Gboko East,North Central,Benue,Gboko,Gboko East,,198,5,39.6
+2024/2025,Female,Disabled,Public,SSS,,Unqualified,Unqualified,ward,Gboko East,North Central,Benue,Gboko,Gboko East,,0,0,0.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,ward,Gboko East,North Central,Benue,Gboko,Gboko East,,132,3,44.0
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,ward,Gboko East,North Central,Benue,Gboko,Gboko East,,0,0,0.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Gboko East,North Central,Benue,Gboko,Gboko East,,33,1,33.0
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Gboko East,North Central,Benue,Gboko,Gboko East,,0,0,0.0
+2024/2025,Female,ALL,Public,Vocational,,Qualified,Qualified,ward,Gboko East,North Central,Benue,Gboko,Gboko East,,99,2,49.5
+2024/2025,Female,Disabled,Public,Vocational,,Qualified,Qualified,ward,Gboko East,North Central,Benue,Gboko,Gboko East,,0,0,0.0
+2024/2025,Female,ALL,Public,Vocational,,Unqualified,Unqualified,ward,Gboko East,North Central,Benue,Gboko,Gboko East,,33,1,33.0
+2024/2025,Female,Disabled,Public,Vocational,,Unqualified,Unqualified,ward,Gboko East,North Central,Benue,Gboko,Gboko East,,0,0,0.0
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,ward,Gboko North West,North Central,Benue,Gboko,Gboko North West,,2574,62,41.5161
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,ward,Gboko North West,North Central,Benue,Gboko,Gboko North West,,165,4,41.25
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Gboko North West,North Central,Benue,Gboko,Gboko North West,,891,21,42.4286
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Gboko North West,North Central,Benue,Gboko,Gboko North West,,66,1,66.0
+2024/2025,Female,ALL,Public,JSS,,Qualified,Qualified,ward,Gboko North West,North Central,Benue,Gboko,Gboko North West,,792,24,33.0
+2024/2025,Female,Disabled,Public,JSS,,Qualified,Qualified,ward,Gboko North West,North Central,Benue,Gboko,Gboko North West,,66,2,33.0
+2024/2025,Female,ALL,Public,JSS,,Unqualified,Unqualified,ward,Gboko North West,North Central,Benue,Gboko,Gboko North West,,297,7,42.4286
+2024/2025,Female,Disabled,Public,JSS,,Unqualified,Unqualified,ward,Gboko North West,North Central,Benue,Gboko,Gboko North West,,33,1,33.0
+2024/2025,Female,ALL,Public,SSS,,Qualified,Qualified,ward,Gboko North West,North Central,Benue,Gboko,Gboko North West,,759,20,37.95
+2024/2025,Female,Disabled,Public,SSS,,Qualified,Qualified,ward,Gboko North West,North Central,Benue,Gboko,Gboko North West,,33,1,33.0
+2024/2025,Female,ALL,Public,SSS,,Unqualified,Unqualified,ward,Gboko North West,North Central,Benue,Gboko,Gboko North West,,264,7,37.7143
+2024/2025,Female,Disabled,Public,SSS,,Unqualified,Unqualified,ward,Gboko North West,North Central,Benue,Gboko,Gboko North West,,33,1,33.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,ward,Gboko North West,North Central,Benue,Gboko,Gboko North West,,165,4,41.25
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,ward,Gboko North West,North Central,Benue,Gboko,Gboko North West,,0,0,0.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Gboko North West,North Central,Benue,Gboko,Gboko North West,,66,2,33.0
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Gboko North West,North Central,Benue,Gboko,Gboko North West,,0,0,0.0
+2024/2025,Female,ALL,Public,Vocational,,Qualified,Qualified,ward,Gboko North West,North Central,Benue,Gboko,Gboko North West,,132,3,44.0
+2024/2025,Female,Disabled,Public,Vocational,,Qualified,Qualified,ward,Gboko North West,North Central,Benue,Gboko,Gboko North West,,0,0,0.0
+2024/2025,Female,ALL,Public,Vocational,,Unqualified,Unqualified,ward,Gboko North West,North Central,Benue,Gboko,Gboko North West,,33,1,33.0
+2024/2025,Female,Disabled,Public,Vocational,,Unqualified,Unqualified,ward,Gboko North West,North Central,Benue,Gboko,Gboko North West,,0,0,0.0
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,ward,Agan,North Central,Benue,Makurdi,Agan,,990,28,35.3571
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,ward,Agan,North Central,Benue,Makurdi,Agan,,66,2,33.0
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Agan,North Central,Benue,Makurdi,Agan,,363,11,33.0
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Agan,North Central,Benue,Makurdi,Agan,,33,1,33.0
+2024/2025,Female,ALL,Public,JSS,,Qualified,Qualified,ward,Agan,North Central,Benue,Makurdi,Agan,,297,10,29.7
+2024/2025,Female,Disabled,Public,JSS,,Qualified,Qualified,ward,Agan,North Central,Benue,Makurdi,Agan,,33,1,33.0
+2024/2025,Female,ALL,Public,JSS,,Unqualified,Unqualified,ward,Agan,North Central,Benue,Makurdi,Agan,,99,2,49.5
+2024/2025,Female,Disabled,Public,JSS,,Unqualified,Unqualified,ward,Agan,North Central,Benue,Makurdi,Agan,,0,0,0.0
+2024/2025,Female,ALL,Public,SSS,,Qualified,Qualified,ward,Agan,North Central,Benue,Makurdi,Agan,,297,7,42.4286
+2024/2025,Female,Disabled,Public,SSS,,Qualified,Qualified,ward,Agan,North Central,Benue,Makurdi,Agan,,33,1,33.0
+2024/2025,Female,ALL,Public,SSS,,Unqualified,Unqualified,ward,Agan,North Central,Benue,Makurdi,Agan,,99,2,49.5
+2024/2025,Female,Disabled,Public,SSS,,Unqualified,Unqualified,ward,Agan,North Central,Benue,Makurdi,Agan,,0,0,0.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,ward,Agan,North Central,Benue,Makurdi,Agan,,66,2,33.0
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,ward,Agan,North Central,Benue,Makurdi,Agan,,0,0,0.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Agan,North Central,Benue,Makurdi,Agan,,33,1,33.0
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Agan,North Central,Benue,Makurdi,Agan,,0,0,0.0
+2024/2025,Female,ALL,Public,Vocational,,Qualified,Qualified,ward,Agan,North Central,Benue,Makurdi,Agan,,66,2,33.0
+2024/2025,Female,Disabled,Public,Vocational,,Qualified,Qualified,ward,Agan,North Central,Benue,Makurdi,Agan,,0,0,0.0
+2024/2025,Female,ALL,Public,Vocational,,Unqualified,Unqualified,ward,Agan,North Central,Benue,Makurdi,Agan,,33,1,33.0
+2024/2025,Female,Disabled,Public,Vocational,,Unqualified,Unqualified,ward,Agan,North Central,Benue,Makurdi,Agan,,0,0,0.0
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,ward,Ankpa/Wadata,North Central,Benue,Makurdi,Ankpa/Wadata,,2508,61,41.1148
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,ward,Ankpa/Wadata,North Central,Benue,Makurdi,Ankpa/Wadata,,165,4,41.25
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Ankpa/Wadata,North Central,Benue,Makurdi,Ankpa/Wadata,,891,27,33.0
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Ankpa/Wadata,North Central,Benue,Makurdi,Ankpa/Wadata,,66,2,33.0
+2024/2025,Female,ALL,Public,JSS,,Qualified,Qualified,ward,Ankpa/Wadata,North Central,Benue,Makurdi,Ankpa/Wadata,,759,21,36.1429
+2024/2025,Female,Disabled,Public,JSS,,Qualified,Qualified,ward,Ankpa/Wadata,North Central,Benue,Makurdi,Ankpa/Wadata,,33,1,33.0
+2024/2025,Female,ALL,Public,JSS,,Unqualified,Unqualified,ward,Ankpa/Wadata,North Central,Benue,Makurdi,Ankpa/Wadata,,264,8,33.0
+2024/2025,Female,Disabled,Public,JSS,,Unqualified,Unqualified,ward,Ankpa/Wadata,North Central,Benue,Makurdi,Ankpa/Wadata,,33,1,33.0
+2024/2025,Female,ALL,Public,SSS,,Qualified,Qualified,ward,Ankpa/Wadata,North Central,Benue,Makurdi,Ankpa/Wadata,,726,18,40.3333
+2024/2025,Female,Disabled,Public,SSS,,Qualified,Qualified,ward,Ankpa/Wadata,North Central,Benue,Makurdi,Ankpa/Wadata,,33,1,33.0
+2024/2025,Female,ALL,Public,SSS,,Unqualified,Unqualified,ward,Ankpa/Wadata,North Central,Benue,Makurdi,Ankpa/Wadata,,264,6,44.0
+2024/2025,Female,Disabled,Public,SSS,,Unqualified,Unqualified,ward,Ankpa/Wadata,North Central,Benue,Makurdi,Ankpa/Wadata,,33,1,33.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,ward,Ankpa/Wadata,North Central,Benue,Makurdi,Ankpa/Wadata,,165,5,33.0
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,ward,Ankpa/Wadata,North Central,Benue,Makurdi,Ankpa/Wadata,,0,0,0.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Ankpa/Wadata,North Central,Benue,Makurdi,Ankpa/Wadata,,66,2,33.0
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Ankpa/Wadata,North Central,Benue,Makurdi,Ankpa/Wadata,,0,0,0.0
+2024/2025,Female,ALL,Public,Vocational,,Qualified,Qualified,ward,Ankpa/Wadata,North Central,Benue,Makurdi,Ankpa/Wadata,,132,3,44.0
+2024/2025,Female,Disabled,Public,Vocational,,Qualified,Qualified,ward,Ankpa/Wadata,North Central,Benue,Makurdi,Ankpa/Wadata,,0,0,0.0
+2024/2025,Female,ALL,Public,Vocational,,Unqualified,Unqualified,ward,Ankpa/Wadata,North Central,Benue,Makurdi,Ankpa/Wadata,,33,1,33.0
+2024/2025,Female,Disabled,Public,Vocational,,Unqualified,Unqualified,ward,Ankpa/Wadata,North Central,Benue,Makurdi,Ankpa/Wadata,,0,0,0.0
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,ward,Bar,North Central,Benue,Makurdi,Bar,,1881,47,40.0213
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,ward,Bar,North Central,Benue,Makurdi,Bar,,132,3,44.0
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Bar,North Central,Benue,Makurdi,Bar,,660,15,44.0
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Bar,North Central,Benue,Makurdi,Bar,,33,1,33.0
+2024/2025,Female,ALL,Public,JSS,,Qualified,Qualified,ward,Bar,North Central,Benue,Makurdi,Bar,,594,16,37.125
+2024/2025,Female,Disabled,Public,JSS,,Qualified,Qualified,ward,Bar,North Central,Benue,Makurdi,Bar,,33,1,33.0
+2024/2025,Female,ALL,Public,JSS,,Unqualified,Unqualified,ward,Bar,North Central,Benue,Makurdi,Bar,,198,6,33.0
+2024/2025,Female,Disabled,Public,JSS,,Unqualified,Unqualified,ward,Bar,North Central,Benue,Makurdi,Bar,,0,0,0.0
+2024/2025,Female,ALL,Public,SSS,,Qualified,Qualified,ward,Bar,North Central,Benue,Makurdi,Bar,,561,16,35.0625
+2024/2025,Female,Disabled,Public,SSS,,Qualified,Qualified,ward,Bar,North Central,Benue,Makurdi,Bar,,33,1,33.0
+2024/2025,Female,ALL,Public,SSS,,Unqualified,Unqualified,ward,Bar,North Central,Benue,Makurdi,Bar,,198,5,39.6
+2024/2025,Female,Disabled,Public,SSS,,Unqualified,Unqualified,ward,Bar,North Central,Benue,Makurdi,Bar,,0,0,0.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,ward,Bar,North Central,Benue,Makurdi,Bar,,132,3,44.0
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,ward,Bar,North Central,Benue,Makurdi,Bar,,0,0,0.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Bar,North Central,Benue,Makurdi,Bar,,33,1,33.0
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Bar,North Central,Benue,Makurdi,Bar,,0,0,0.0
+2024/2025,Female,ALL,Public,Vocational,,Qualified,Qualified,ward,Bar,North Central,Benue,Makurdi,Bar,,99,3,33.0
+2024/2025,Female,Disabled,Public,Vocational,,Qualified,Qualified,ward,Bar,North Central,Benue,Makurdi,Bar,,0,0,0.0
+2024/2025,Female,ALL,Public,Vocational,,Unqualified,Unqualified,ward,Bar,North Central,Benue,Makurdi,Bar,,33,1,33.0
+2024/2025,Female,Disabled,Public,Vocational,,Unqualified,Unqualified,ward,Bar,North Central,Benue,Makurdi,Bar,,0,0,0.0
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,ward,Adoka-Haje,North Central,Benue,Oturkpo,Adoka-Haje,,1485,46,32.2826
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,ward,Adoka-Haje,North Central,Benue,Oturkpo,Adoka-Haje,,99,3,33.0
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Adoka-Haje,North Central,Benue,Oturkpo,Adoka-Haje,,528,16,33.0
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Adoka-Haje,North Central,Benue,Oturkpo,Adoka-Haje,,33,1,33.0
+2024/2025,Female,ALL,Public,JSS,,Qualified,Qualified,ward,Adoka-Haje,North Central,Benue,Oturkpo,Adoka-Haje,,462,15,30.8
+2024/2025,Female,Disabled,Public,JSS,,Qualified,Qualified,ward,Adoka-Haje,North Central,Benue,Oturkpo,Adoka-Haje,,33,1,33.0
+2024/2025,Female,ALL,Public,JSS,,Unqualified,Unqualified,ward,Adoka-Haje,North Central,Benue,Oturkpo,Adoka-Haje,,165,4,41.25
+2024/2025,Female,Disabled,Public,JSS,,Unqualified,Unqualified,ward,Adoka-Haje,North Central,Benue,Oturkpo,Adoka-Haje,,0,0,0.0
+2024/2025,Female,ALL,Public,SSS,,Qualified,Qualified,ward,Adoka-Haje,North Central,Benue,Oturkpo,Adoka-Haje,,429,12,35.75
+2024/2025,Female,Disabled,Public,SSS,,Qualified,Qualified,ward,Adoka-Haje,North Central,Benue,Oturkpo,Adoka-Haje,,33,1,33.0
+2024/2025,Female,ALL,Public,SSS,,Unqualified,Unqualified,ward,Adoka-Haje,North Central,Benue,Oturkpo,Adoka-Haje,,165,5,33.0
+2024/2025,Female,Disabled,Public,SSS,,Unqualified,Unqualified,ward,Adoka-Haje,North Central,Benue,Oturkpo,Adoka-Haje,,0,0,0.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,ward,Adoka-Haje,North Central,Benue,Oturkpo,Adoka-Haje,,99,2,49.5
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,ward,Adoka-Haje,North Central,Benue,Oturkpo,Adoka-Haje,,0,0,0.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Adoka-Haje,North Central,Benue,Oturkpo,Adoka-Haje,,33,1,33.0
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Adoka-Haje,North Central,Benue,Oturkpo,Adoka-Haje,,0,0,0.0
+2024/2025,Female,ALL,Public,Vocational,,Qualified,Qualified,ward,Adoka-Haje,North Central,Benue,Oturkpo,Adoka-Haje,,66,2,33.0
+2024/2025,Female,Disabled,Public,Vocational,,Qualified,Qualified,ward,Adoka-Haje,North Central,Benue,Oturkpo,Adoka-Haje,,0,0,0.0
+2024/2025,Female,ALL,Public,Vocational,,Unqualified,Unqualified,ward,Adoka-Haje,North Central,Benue,Oturkpo,Adoka-Haje,,33,1,33.0
+2024/2025,Female,Disabled,Public,Vocational,,Unqualified,Unqualified,ward,Adoka-Haje,North Central,Benue,Oturkpo,Adoka-Haje,,0,0,0.0
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,ward,Adoka-Icho,North Central,Benue,Oturkpo,Adoka-Icho,,1386,41,33.8049
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,ward,Adoka-Icho,North Central,Benue,Oturkpo,Adoka-Icho,,99,3,33.0
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Adoka-Icho,North Central,Benue,Oturkpo,Adoka-Icho,,495,14,35.3571
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Adoka-Icho,North Central,Benue,Oturkpo,Adoka-Icho,,33,1,33.0
+2024/2025,Female,ALL,Public,JSS,,Qualified,Qualified,ward,Adoka-Icho,North Central,Benue,Oturkpo,Adoka-Icho,,429,14,30.6429
+2024/2025,Female,Disabled,Public,JSS,,Qualified,Qualified,ward,Adoka-Icho,North Central,Benue,Oturkpo,Adoka-Icho,,33,1,33.0
+2024/2025,Female,ALL,Public,JSS,,Unqualified,Unqualified,ward,Adoka-Icho,North Central,Benue,Oturkpo,Adoka-Icho,,165,4,41.25
+2024/2025,Female,Disabled,Public,JSS,,Unqualified,Unqualified,ward,Adoka-Icho,North Central,Benue,Oturkpo,Adoka-Icho,,0,0,0.0
+2024/2025,Female,ALL,Public,SSS,,Qualified,Qualified,ward,Adoka-Icho,North Central,Benue,Oturkpo,Adoka-Icho,,396,14,28.2857
+2024/2025,Female,Disabled,Public,SSS,,Qualified,Qualified,ward,Adoka-Icho,North Central,Benue,Oturkpo,Adoka-Icho,,33,1,33.0
+2024/2025,Female,ALL,Public,SSS,,Unqualified,Unqualified,ward,Adoka-Icho,North Central,Benue,Oturkpo,Adoka-Icho,,132,4,33.0
+2024/2025,Female,Disabled,Public,SSS,,Unqualified,Unqualified,ward,Adoka-Icho,North Central,Benue,Oturkpo,Adoka-Icho,,0,0,0.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,ward,Adoka-Icho,North Central,Benue,Oturkpo,Adoka-Icho,,99,3,33.0
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,ward,Adoka-Icho,North Central,Benue,Oturkpo,Adoka-Icho,,0,0,0.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Adoka-Icho,North Central,Benue,Oturkpo,Adoka-Icho,,33,1,33.0
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Adoka-Icho,North Central,Benue,Oturkpo,Adoka-Icho,,0,0,0.0
+2024/2025,Female,ALL,Public,Vocational,,Qualified,Qualified,ward,Adoka-Icho,North Central,Benue,Oturkpo,Adoka-Icho,,66,2,33.0
+2024/2025,Female,Disabled,Public,Vocational,,Qualified,Qualified,ward,Adoka-Icho,North Central,Benue,Oturkpo,Adoka-Icho,,0,0,0.0
+2024/2025,Female,ALL,Public,Vocational,,Unqualified,Unqualified,ward,Adoka-Icho,North Central,Benue,Oturkpo,Adoka-Icho,,33,1,33.0
+2024/2025,Female,Disabled,Public,Vocational,,Unqualified,Unqualified,ward,Adoka-Icho,North Central,Benue,Oturkpo,Adoka-Icho,,0,0,0.0
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,ward,Allan,North Central,Benue,Oturkpo,Allan,,2211,58,38.1207
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,ward,Allan,North Central,Benue,Oturkpo,Allan,,132,3,44.0
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Allan,North Central,Benue,Oturkpo,Allan,,792,18,44.0
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Allan,North Central,Benue,Oturkpo,Allan,,66,2,33.0
+2024/2025,Female,ALL,Public,JSS,,Qualified,Qualified,ward,Allan,North Central,Benue,Oturkpo,Allan,,693,20,34.65
+2024/2025,Female,Disabled,Public,JSS,,Qualified,Qualified,ward,Allan,North Central,Benue,Oturkpo,Allan,,33,1,33.0
+2024/2025,Female,ALL,Public,JSS,,Unqualified,Unqualified,ward,Allan,North Central,Benue,Oturkpo,Allan,,231,6,38.5
+2024/2025,Female,Disabled,Public,JSS,,Unqualified,Unqualified,ward,Allan,North Central,Benue,Oturkpo,Allan,,0,0,0.0
+2024/2025,Female,ALL,Public,SSS,,Qualified,Qualified,ward,Allan,North Central,Benue,Oturkpo,Allan,,660,17,38.8235
+2024/2025,Female,Disabled,Public,SSS,,Qualified,Qualified,ward,Allan,North Central,Benue,Oturkpo,Allan,,33,1,33.0
+2024/2025,Female,ALL,Public,SSS,,Unqualified,Unqualified,ward,Allan,North Central,Benue,Oturkpo,Allan,,231,8,28.875
+2024/2025,Female,Disabled,Public,SSS,,Unqualified,Unqualified,ward,Allan,North Central,Benue,Oturkpo,Allan,,0,0,0.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,ward,Allan,North Central,Benue,Oturkpo,Allan,,165,5,33.0
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,ward,Allan,North Central,Benue,Oturkpo,Allan,,0,0,0.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Allan,North Central,Benue,Oturkpo,Allan,,66,2,33.0
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Allan,North Central,Benue,Oturkpo,Allan,,0,0,0.0
+2024/2025,Female,ALL,Public,Vocational,,Qualified,Qualified,ward,Allan,North Central,Benue,Oturkpo,Allan,,99,3,33.0
+2024/2025,Female,Disabled,Public,Vocational,,Qualified,Qualified,ward,Allan,North Central,Benue,Oturkpo,Allan,,0,0,0.0
+2024/2025,Female,ALL,Public,Vocational,,Unqualified,Unqualified,ward,Allan,North Central,Benue,Oturkpo,Allan,,33,1,33.0
+2024/2025,Female,Disabled,Public,Vocational,,Unqualified,Unqualified,ward,Allan,North Central,Benue,Oturkpo,Allan,,0,0,0.0
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,ward,Ikurav Tiev I,North Central,Benue,Katsina-Ala,Ikurav Tiev I,,1947,49,39.7347
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,ward,Ikurav Tiev I,North Central,Benue,Katsina-Ala,Ikurav Tiev I,,132,3,44.0
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Ikurav Tiev I,North Central,Benue,Katsina-Ala,Ikurav Tiev I,,693,17,40.7647
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Ikurav Tiev I,North Central,Benue,Katsina-Ala,Ikurav Tiev I,,33,1,33.0
+2024/2025,Female,ALL,Public,JSS,,Qualified,Qualified,ward,Ikurav Tiev I,North Central,Benue,Katsina-Ala,Ikurav Tiev I,,594,14,42.4286
+2024/2025,Female,Disabled,Public,JSS,,Qualified,Qualified,ward,Ikurav Tiev I,North Central,Benue,Katsina-Ala,Ikurav Tiev I,,33,1,33.0
+2024/2025,Female,ALL,Public,JSS,,Unqualified,Unqualified,ward,Ikurav Tiev I,North Central,Benue,Katsina-Ala,Ikurav Tiev I,,198,6,33.0
+2024/2025,Female,Disabled,Public,JSS,,Unqualified,Unqualified,ward,Ikurav Tiev I,North Central,Benue,Katsina-Ala,Ikurav Tiev I,,0,0,0.0
+2024/2025,Female,ALL,Public,SSS,,Qualified,Qualified,ward,Ikurav Tiev I,North Central,Benue,Katsina-Ala,Ikurav Tiev I,,561,13,43.1538
+2024/2025,Female,Disabled,Public,SSS,,Qualified,Qualified,ward,Ikurav Tiev I,North Central,Benue,Katsina-Ala,Ikurav Tiev I,,33,1,33.0
+2024/2025,Female,ALL,Public,SSS,,Unqualified,Unqualified,ward,Ikurav Tiev I,North Central,Benue,Katsina-Ala,Ikurav Tiev I,,198,6,33.0
+2024/2025,Female,Disabled,Public,SSS,,Unqualified,Unqualified,ward,Ikurav Tiev I,North Central,Benue,Katsina-Ala,Ikurav Tiev I,,0,0,0.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,ward,Ikurav Tiev I,North Central,Benue,Katsina-Ala,Ikurav Tiev I,,132,3,44.0
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,ward,Ikurav Tiev I,North Central,Benue,Katsina-Ala,Ikurav Tiev I,,0,0,0.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Ikurav Tiev I,North Central,Benue,Katsina-Ala,Ikurav Tiev I,,33,1,33.0
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Ikurav Tiev I,North Central,Benue,Katsina-Ala,Ikurav Tiev I,,0,0,0.0
+2024/2025,Female,ALL,Public,Vocational,,Qualified,Qualified,ward,Ikurav Tiev I,North Central,Benue,Katsina-Ala,Ikurav Tiev I,,99,3,33.0
+2024/2025,Female,Disabled,Public,Vocational,,Qualified,Qualified,ward,Ikurav Tiev I,North Central,Benue,Katsina-Ala,Ikurav Tiev I,,0,0,0.0
+2024/2025,Female,ALL,Public,Vocational,,Unqualified,Unqualified,ward,Ikurav Tiev I,North Central,Benue,Katsina-Ala,Ikurav Tiev I,,33,1,33.0
+2024/2025,Female,Disabled,Public,Vocational,,Unqualified,Unqualified,ward,Ikurav Tiev I,North Central,Benue,Katsina-Ala,Ikurav Tiev I,,0,0,0.0
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,ward,Ikurav Tiev II,North Central,Benue,Katsina-Ala,Ikurav Tiev II,,1089,27,40.3333
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,ward,Ikurav Tiev II,North Central,Benue,Katsina-Ala,Ikurav Tiev II,,66,2,33.0
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Ikurav Tiev II,North Central,Benue,Katsina-Ala,Ikurav Tiev II,,396,11,36.0
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Ikurav Tiev II,North Central,Benue,Katsina-Ala,Ikurav Tiev II,,33,1,33.0
+2024/2025,Female,ALL,Public,JSS,,Qualified,Qualified,ward,Ikurav Tiev II,North Central,Benue,Katsina-Ala,Ikurav Tiev II,,330,8,41.25
+2024/2025,Female,Disabled,Public,JSS,,Qualified,Qualified,ward,Ikurav Tiev II,North Central,Benue,Katsina-Ala,Ikurav Tiev II,,33,1,33.0
+2024/2025,Female,ALL,Public,JSS,,Unqualified,Unqualified,ward,Ikurav Tiev II,North Central,Benue,Katsina-Ala,Ikurav Tiev II,,132,3,44.0
+2024/2025,Female,Disabled,Public,JSS,,Unqualified,Unqualified,ward,Ikurav Tiev II,North Central,Benue,Katsina-Ala,Ikurav Tiev II,,0,0,0.0
+2024/2025,Female,ALL,Public,SSS,,Qualified,Qualified,ward,Ikurav Tiev II,North Central,Benue,Katsina-Ala,Ikurav Tiev II,,330,8,41.25
+2024/2025,Female,Disabled,Public,SSS,,Qualified,Qualified,ward,Ikurav Tiev II,North Central,Benue,Katsina-Ala,Ikurav Tiev II,,33,1,33.0
+2024/2025,Female,ALL,Public,SSS,,Unqualified,Unqualified,ward,Ikurav Tiev II,North Central,Benue,Katsina-Ala,Ikurav Tiev II,,99,2,49.5
+2024/2025,Female,Disabled,Public,SSS,,Unqualified,Unqualified,ward,Ikurav Tiev II,North Central,Benue,Katsina-Ala,Ikurav Tiev II,,0,0,0.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,ward,Ikurav Tiev II,North Central,Benue,Katsina-Ala,Ikurav Tiev II,,66,2,33.0
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,ward,Ikurav Tiev II,North Central,Benue,Katsina-Ala,Ikurav Tiev II,,0,0,0.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Ikurav Tiev II,North Central,Benue,Katsina-Ala,Ikurav Tiev II,,33,1,33.0
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Ikurav Tiev II,North Central,Benue,Katsina-Ala,Ikurav Tiev II,,0,0,0.0
+2024/2025,Female,ALL,Public,Vocational,,Qualified,Qualified,ward,Ikurav Tiev II,North Central,Benue,Katsina-Ala,Ikurav Tiev II,,66,2,33.0
+2024/2025,Female,Disabled,Public,Vocational,,Qualified,Qualified,ward,Ikurav Tiev II,North Central,Benue,Katsina-Ala,Ikurav Tiev II,,0,0,0.0
+2024/2025,Female,ALL,Public,Vocational,,Unqualified,Unqualified,ward,Ikurav Tiev II,North Central,Benue,Katsina-Ala,Ikurav Tiev II,,33,1,33.0
+2024/2025,Female,Disabled,Public,Vocational,,Unqualified,Unqualified,ward,Ikurav Tiev II,North Central,Benue,Katsina-Ala,Ikurav Tiev II,,0,0,0.0
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,ward,Iwar(Tongov I),North Central,Benue,Katsina-Ala,Iwar(Tongov I),,2508,78,32.1538
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,ward,Iwar(Tongov I),North Central,Benue,Katsina-Ala,Iwar(Tongov I),,165,5,33.0
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Iwar(Tongov I),North Central,Benue,Katsina-Ala,Iwar(Tongov I),,891,20,44.55
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Iwar(Tongov I),North Central,Benue,Katsina-Ala,Iwar(Tongov I),,66,1,66.0
+2024/2025,Female,ALL,Public,JSS,,Qualified,Qualified,ward,Iwar(Tongov I),North Central,Benue,Katsina-Ala,Iwar(Tongov I),,792,22,36.0
+2024/2025,Female,Disabled,Public,JSS,,Qualified,Qualified,ward,Iwar(Tongov I),North Central,Benue,Katsina-Ala,Iwar(Tongov I),,66,2,33.0
+2024/2025,Female,ALL,Public,JSS,,Unqualified,Unqualified,ward,Iwar(Tongov I),North Central,Benue,Katsina-Ala,Iwar(Tongov I),,264,7,37.7143
+2024/2025,Female,Disabled,Public,JSS,,Unqualified,Unqualified,ward,Iwar(Tongov I),North Central,Benue,Katsina-Ala,Iwar(Tongov I),,33,1,33.0
+2024/2025,Female,ALL,Public,SSS,,Qualified,Qualified,ward,Iwar(Tongov I),North Central,Benue,Katsina-Ala,Iwar(Tongov I),,726,19,38.2105
+2024/2025,Female,Disabled,Public,SSS,,Qualified,Qualified,ward,Iwar(Tongov I),North Central,Benue,Katsina-Ala,Iwar(Tongov I),,33,1,33.0
+2024/2025,Female,ALL,Public,SSS,,Unqualified,Unqualified,ward,Iwar(Tongov I),North Central,Benue,Katsina-Ala,Iwar(Tongov I),,264,8,33.0
+2024/2025,Female,Disabled,Public,SSS,,Unqualified,Unqualified,ward,Iwar(Tongov I),North Central,Benue,Katsina-Ala,Iwar(Tongov I),,33,1,33.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,ward,Iwar(Tongov I),North Central,Benue,Katsina-Ala,Iwar(Tongov I),,165,4,41.25
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,ward,Iwar(Tongov I),North Central,Benue,Katsina-Ala,Iwar(Tongov I),,0,0,0.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Iwar(Tongov I),North Central,Benue,Katsina-Ala,Iwar(Tongov I),,66,2,33.0
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Iwar(Tongov I),North Central,Benue,Katsina-Ala,Iwar(Tongov I),,0,0,0.0
+2024/2025,Female,ALL,Public,Vocational,,Qualified,Qualified,ward,Iwar(Tongov I),North Central,Benue,Katsina-Ala,Iwar(Tongov I),,132,3,44.0
+2024/2025,Female,Disabled,Public,Vocational,,Qualified,Qualified,ward,Iwar(Tongov I),North Central,Benue,Katsina-Ala,Iwar(Tongov I),,0,0,0.0
+2024/2025,Female,ALL,Public,Vocational,,Unqualified,Unqualified,ward,Iwar(Tongov I),North Central,Benue,Katsina-Ala,Iwar(Tongov I),,33,1,33.0
+2024/2025,Female,Disabled,Public,Vocational,,Unqualified,Unqualified,ward,Iwar(Tongov I),North Central,Benue,Katsina-Ala,Iwar(Tongov I),,0,0,0.0
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,ward,Mbadede,North Central,Benue,Vandeikya,Mbadede,,1518,38,39.9474
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,ward,Mbadede,North Central,Benue,Vandeikya,Mbadede,,99,2,49.5
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Mbadede,North Central,Benue,Vandeikya,Mbadede,,528,12,44.0
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Mbadede,North Central,Benue,Vandeikya,Mbadede,,33,1,33.0
+2024/2025,Female,ALL,Public,JSS,,Qualified,Qualified,ward,Mbadede,North Central,Benue,Vandeikya,Mbadede,,462,11,42.0
+2024/2025,Female,Disabled,Public,JSS,,Qualified,Qualified,ward,Mbadede,North Central,Benue,Vandeikya,Mbadede,,33,1,33.0
+2024/2025,Female,ALL,Public,JSS,,Unqualified,Unqualified,ward,Mbadede,North Central,Benue,Vandeikya,Mbadede,,165,4,41.25
+2024/2025,Female,Disabled,Public,JSS,,Unqualified,Unqualified,ward,Mbadede,North Central,Benue,Vandeikya,Mbadede,,0,0,0.0
+2024/2025,Female,ALL,Public,SSS,,Qualified,Qualified,ward,Mbadede,North Central,Benue,Vandeikya,Mbadede,,429,15,28.6
+2024/2025,Female,Disabled,Public,SSS,,Qualified,Qualified,ward,Mbadede,North Central,Benue,Vandeikya,Mbadede,,33,1,33.0
+2024/2025,Female,ALL,Public,SSS,,Unqualified,Unqualified,ward,Mbadede,North Central,Benue,Vandeikya,Mbadede,,165,4,41.25
+2024/2025,Female,Disabled,Public,SSS,,Unqualified,Unqualified,ward,Mbadede,North Central,Benue,Vandeikya,Mbadede,,0,0,0.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,ward,Mbadede,North Central,Benue,Vandeikya,Mbadede,,99,3,33.0
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,ward,Mbadede,North Central,Benue,Vandeikya,Mbadede,,0,0,0.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Mbadede,North Central,Benue,Vandeikya,Mbadede,,33,1,33.0
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Mbadede,North Central,Benue,Vandeikya,Mbadede,,0,0,0.0
+2024/2025,Female,ALL,Public,Vocational,,Qualified,Qualified,ward,Mbadede,North Central,Benue,Vandeikya,Mbadede,,66,2,33.0
+2024/2025,Female,Disabled,Public,Vocational,,Qualified,Qualified,ward,Mbadede,North Central,Benue,Vandeikya,Mbadede,,0,0,0.0
+2024/2025,Female,ALL,Public,Vocational,,Unqualified,Unqualified,ward,Mbadede,North Central,Benue,Vandeikya,Mbadede,,33,1,33.0
+2024/2025,Female,Disabled,Public,Vocational,,Unqualified,Unqualified,ward,Mbadede,North Central,Benue,Vandeikya,Mbadede,,0,0,0.0
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,ward,Mbagbam,North Central,Benue,Vandeikya,Mbagbam,,792,19,41.6842
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,ward,Mbagbam,North Central,Benue,Vandeikya,Mbagbam,,66,2,33.0
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Mbagbam,North Central,Benue,Vandeikya,Mbagbam,,297,10,29.7
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Mbagbam,North Central,Benue,Vandeikya,Mbagbam,,33,1,33.0
+2024/2025,Female,ALL,Public,JSS,,Qualified,Qualified,ward,Mbagbam,North Central,Benue,Vandeikya,Mbagbam,,264,8,33.0
+2024/2025,Female,Disabled,Public,JSS,,Qualified,Qualified,ward,Mbagbam,North Central,Benue,Vandeikya,Mbagbam,,33,1,33.0
+2024/2025,Female,ALL,Public,JSS,,Unqualified,Unqualified,ward,Mbagbam,North Central,Benue,Vandeikya,Mbagbam,,99,2,49.5
+2024/2025,Female,Disabled,Public,JSS,,Unqualified,Unqualified,ward,Mbagbam,North Central,Benue,Vandeikya,Mbagbam,,0,0,0.0
+2024/2025,Female,ALL,Public,SSS,,Qualified,Qualified,ward,Mbagbam,North Central,Benue,Vandeikya,Mbagbam,,231,6,38.5
+2024/2025,Female,Disabled,Public,SSS,,Qualified,Qualified,ward,Mbagbam,North Central,Benue,Vandeikya,Mbagbam,,0,0,0.0
+2024/2025,Female,ALL,Public,SSS,,Unqualified,Unqualified,ward,Mbagbam,North Central,Benue,Vandeikya,Mbagbam,,99,3,33.0
+2024/2025,Female,Disabled,Public,SSS,,Unqualified,Unqualified,ward,Mbagbam,North Central,Benue,Vandeikya,Mbagbam,,0,0,0.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,ward,Mbagbam,North Central,Benue,Vandeikya,Mbagbam,,66,2,33.0
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,ward,Mbagbam,North Central,Benue,Vandeikya,Mbagbam,,0,0,0.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Mbagbam,North Central,Benue,Vandeikya,Mbagbam,,33,1,33.0
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Mbagbam,North Central,Benue,Vandeikya,Mbagbam,,0,0,0.0
+2024/2025,Female,ALL,Public,Vocational,,Qualified,Qualified,ward,Mbagbam,North Central,Benue,Vandeikya,Mbagbam,,33,1,33.0
+2024/2025,Female,Disabled,Public,Vocational,,Qualified,Qualified,ward,Mbagbam,North Central,Benue,Vandeikya,Mbagbam,,0,0,0.0
+2024/2025,Female,ALL,Public,Vocational,,Unqualified,Unqualified,ward,Mbagbam,North Central,Benue,Vandeikya,Mbagbam,,0,0,0.0
+2024/2025,Female,Disabled,Public,Vocational,,Unqualified,Unqualified,ward,Mbagbam,North Central,Benue,Vandeikya,Mbagbam,,0,0,0.0
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,ward,Mbagbera,North Central,Benue,Vandeikya,Mbagbera,,1221,30,40.7
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,ward,Mbagbera,North Central,Benue,Vandeikya,Mbagbera,,66,2,33.0
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Mbagbera,North Central,Benue,Vandeikya,Mbagbera,,429,13,33.0
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Mbagbera,North Central,Benue,Vandeikya,Mbagbera,,33,1,33.0
+2024/2025,Female,ALL,Public,JSS,,Qualified,Qualified,ward,Mbagbera,North Central,Benue,Vandeikya,Mbagbera,,363,10,36.3
+2024/2025,Female,Disabled,Public,JSS,,Qualified,Qualified,ward,Mbagbera,North Central,Benue,Vandeikya,Mbagbera,,33,1,33.0
+2024/2025,Female,ALL,Public,JSS,,Unqualified,Unqualified,ward,Mbagbera,North Central,Benue,Vandeikya,Mbagbera,,132,4,33.0
+2024/2025,Female,Disabled,Public,JSS,,Unqualified,Unqualified,ward,Mbagbera,North Central,Benue,Vandeikya,Mbagbera,,0,0,0.0
+2024/2025,Female,ALL,Public,SSS,,Qualified,Qualified,ward,Mbagbera,North Central,Benue,Vandeikya,Mbagbera,,363,11,33.0
+2024/2025,Female,Disabled,Public,SSS,,Qualified,Qualified,ward,Mbagbera,North Central,Benue,Vandeikya,Mbagbera,,33,1,33.0
+2024/2025,Female,ALL,Public,SSS,,Unqualified,Unqualified,ward,Mbagbera,North Central,Benue,Vandeikya,Mbagbera,,132,4,33.0
+2024/2025,Female,Disabled,Public,SSS,,Unqualified,Unqualified,ward,Mbagbera,North Central,Benue,Vandeikya,Mbagbera,,0,0,0.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,ward,Mbagbera,North Central,Benue,Vandeikya,Mbagbera,,99,2,49.5
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,ward,Mbagbera,North Central,Benue,Vandeikya,Mbagbera,,0,0,0.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Mbagbera,North Central,Benue,Vandeikya,Mbagbera,,33,1,33.0
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Mbagbera,North Central,Benue,Vandeikya,Mbagbera,,0,0,0.0
+2024/2025,Female,ALL,Public,Vocational,,Qualified,Qualified,ward,Mbagbera,North Central,Benue,Vandeikya,Mbagbera,,66,2,33.0
+2024/2025,Female,Disabled,Public,Vocational,,Qualified,Qualified,ward,Mbagbera,North Central,Benue,Vandeikya,Mbagbera,,0,0,0.0
+2024/2025,Female,ALL,Public,Vocational,,Unqualified,Unqualified,ward,Mbagbera,North Central,Benue,Vandeikya,Mbagbera,,33,1,33.0
+2024/2025,Female,Disabled,Public,Vocational,,Unqualified,Unqualified,ward,Mbagbera,North Central,Benue,Vandeikya,Mbagbera,,0,0,0.0
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,ward,Gbk/Central Market,North Central,Benue,Gboko,Gbk/Central Market,,3729,112,33.2946
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,ward,Gbk/Central Market,North Central,Benue,Gboko,Gbk/Central Market,,231,7,33.0
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Gbk/Central Market,North Central,Benue,Gboko,Gbk/Central Market,,1320,35,37.7143
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Gbk/Central Market,North Central,Benue,Gboko,Gbk/Central Market,,99,3,33.0
+2024/2025,Male,ALL,Public,JSS,,Qualified,Qualified,ward,Gbk/Central Market,North Central,Benue,Gboko,Gbk/Central Market,,1155,31,37.2581
+2024/2025,Male,Disabled,Public,JSS,,Qualified,Qualified,ward,Gbk/Central Market,North Central,Benue,Gboko,Gbk/Central Market,,66,2,33.0
+2024/2025,Male,ALL,Public,JSS,,Unqualified,Unqualified,ward,Gbk/Central Market,North Central,Benue,Gboko,Gbk/Central Market,,396,10,39.6
+2024/2025,Male,Disabled,Public,JSS,,Unqualified,Unqualified,ward,Gbk/Central Market,North Central,Benue,Gboko,Gbk/Central Market,,33,1,33.0
+2024/2025,Male,ALL,Public,SSS,,Qualified,Qualified,ward,Gbk/Central Market,North Central,Benue,Gboko,Gbk/Central Market,,1089,24,45.375
+2024/2025,Male,Disabled,Public,SSS,,Qualified,Qualified,ward,Gbk/Central Market,North Central,Benue,Gboko,Gbk/Central Market,,66,1,66.0
+2024/2025,Male,ALL,Public,SSS,,Unqualified,Unqualified,ward,Gbk/Central Market,North Central,Benue,Gboko,Gbk/Central Market,,396,14,28.2857
+2024/2025,Male,Disabled,Public,SSS,,Unqualified,Unqualified,ward,Gbk/Central Market,North Central,Benue,Gboko,Gbk/Central Market,,33,1,33.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,ward,Gbk/Central Market,North Central,Benue,Gboko,Gbk/Central Market,,264,8,33.0
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,ward,Gbk/Central Market,North Central,Benue,Gboko,Gbk/Central Market,,33,1,33.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Gbk/Central Market,North Central,Benue,Gboko,Gbk/Central Market,,99,3,33.0
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Gbk/Central Market,North Central,Benue,Gboko,Gbk/Central Market,,0,0,0.0
+2024/2025,Male,ALL,Public,Vocational,,Qualified,Qualified,ward,Gbk/Central Market,North Central,Benue,Gboko,Gbk/Central Market,,198,4,49.5
+2024/2025,Male,Disabled,Public,Vocational,,Qualified,Qualified,ward,Gbk/Central Market,North Central,Benue,Gboko,Gbk/Central Market,,0,0,0.0
+2024/2025,Male,ALL,Public,Vocational,,Unqualified,Unqualified,ward,Gbk/Central Market,North Central,Benue,Gboko,Gbk/Central Market,,66,2,33.0
+2024/2025,Male,Disabled,Public,Vocational,,Unqualified,Unqualified,ward,Gbk/Central Market,North Central,Benue,Gboko,Gbk/Central Market,,0,0,0.0
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,ward,Gboko East,North Central,Benue,Gboko,Gboko East,,1947,46,42.3261
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,ward,Gboko East,North Central,Benue,Gboko,Gboko East,,132,3,44.0
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Gboko East,North Central,Benue,Gboko,Gboko East,,693,21,33.0
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Gboko East,North Central,Benue,Gboko,Gboko East,,33,1,33.0
+2024/2025,Male,ALL,Public,JSS,,Qualified,Qualified,ward,Gboko East,North Central,Benue,Gboko,Gboko East,,594,17,34.9412
+2024/2025,Male,Disabled,Public,JSS,,Qualified,Qualified,ward,Gboko East,North Central,Benue,Gboko,Gboko East,,33,1,33.0
+2024/2025,Male,ALL,Public,JSS,,Unqualified,Unqualified,ward,Gboko East,North Central,Benue,Gboko,Gboko East,,198,5,39.6
+2024/2025,Male,Disabled,Public,JSS,,Unqualified,Unqualified,ward,Gboko East,North Central,Benue,Gboko,Gboko East,,0,0,0.0
+2024/2025,Male,ALL,Public,SSS,,Qualified,Qualified,ward,Gboko East,North Central,Benue,Gboko,Gboko East,,561,15,37.4
+2024/2025,Male,Disabled,Public,SSS,,Qualified,Qualified,ward,Gboko East,North Central,Benue,Gboko,Gboko East,,33,1,33.0
+2024/2025,Male,ALL,Public,SSS,,Unqualified,Unqualified,ward,Gboko East,North Central,Benue,Gboko,Gboko East,,198,6,33.0
+2024/2025,Male,Disabled,Public,SSS,,Unqualified,Unqualified,ward,Gboko East,North Central,Benue,Gboko,Gboko East,,0,0,0.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,ward,Gboko East,North Central,Benue,Gboko,Gboko East,,132,3,44.0
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,ward,Gboko East,North Central,Benue,Gboko,Gboko East,,0,0,0.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Gboko East,North Central,Benue,Gboko,Gboko East,,33,1,33.0
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Gboko East,North Central,Benue,Gboko,Gboko East,,0,0,0.0
+2024/2025,Male,ALL,Public,Vocational,,Qualified,Qualified,ward,Gboko East,North Central,Benue,Gboko,Gboko East,,99,3,33.0
+2024/2025,Male,Disabled,Public,Vocational,,Qualified,Qualified,ward,Gboko East,North Central,Benue,Gboko,Gboko East,,0,0,0.0
+2024/2025,Male,ALL,Public,Vocational,,Unqualified,Unqualified,ward,Gboko East,North Central,Benue,Gboko,Gboko East,,33,1,33.0
+2024/2025,Male,Disabled,Public,Vocational,,Unqualified,Unqualified,ward,Gboko East,North Central,Benue,Gboko,Gboko East,,0,0,0.0
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,ward,Gboko North West,North Central,Benue,Gboko,Gboko North West,,2772,63,44.0
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,ward,Gboko North West,North Central,Benue,Gboko,Gboko North West,,165,4,41.25
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Gboko North West,North Central,Benue,Gboko,Gboko North West,,990,23,43.0435
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Gboko North West,North Central,Benue,Gboko,Gboko North West,,66,2,33.0
+2024/2025,Male,ALL,Public,JSS,,Qualified,Qualified,ward,Gboko North West,North Central,Benue,Gboko,Gboko North West,,858,18,47.6667
+2024/2025,Male,Disabled,Public,JSS,,Qualified,Qualified,ward,Gboko North West,North Central,Benue,Gboko,Gboko North West,,66,1,66.0
+2024/2025,Male,ALL,Public,JSS,,Unqualified,Unqualified,ward,Gboko North West,North Central,Benue,Gboko,Gboko North West,,297,7,42.4286
+2024/2025,Male,Disabled,Public,JSS,,Unqualified,Unqualified,ward,Gboko North West,North Central,Benue,Gboko,Gboko North West,,33,1,33.0
+2024/2025,Male,ALL,Public,SSS,,Qualified,Qualified,ward,Gboko North West,North Central,Benue,Gboko,Gboko North West,,825,22,37.5
+2024/2025,Male,Disabled,Public,SSS,,Qualified,Qualified,ward,Gboko North West,North Central,Benue,Gboko,Gboko North West,,66,2,33.0
+2024/2025,Male,ALL,Public,SSS,,Unqualified,Unqualified,ward,Gboko North West,North Central,Benue,Gboko,Gboko North West,,297,7,42.4286
+2024/2025,Male,Disabled,Public,SSS,,Unqualified,Unqualified,ward,Gboko North West,North Central,Benue,Gboko,Gboko North West,,33,1,33.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,ward,Gboko North West,North Central,Benue,Gboko,Gboko North West,,198,6,33.0
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,ward,Gboko North West,North Central,Benue,Gboko,Gboko North West,,0,0,0.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Gboko North West,North Central,Benue,Gboko,Gboko North West,,66,2,33.0
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Gboko North West,North Central,Benue,Gboko,Gboko North West,,0,0,0.0
+2024/2025,Male,ALL,Public,Vocational,,Qualified,Qualified,ward,Gboko North West,North Central,Benue,Gboko,Gboko North West,,132,4,33.0
+2024/2025,Male,Disabled,Public,Vocational,,Qualified,Qualified,ward,Gboko North West,North Central,Benue,Gboko,Gboko North West,,0,0,0.0
+2024/2025,Male,ALL,Public,Vocational,,Unqualified,Unqualified,ward,Gboko North West,North Central,Benue,Gboko,Gboko North West,,66,1,66.0
+2024/2025,Male,Disabled,Public,Vocational,,Unqualified,Unqualified,ward,Gboko North West,North Central,Benue,Gboko,Gboko North West,,0,0,0.0
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,ward,Agan,North Central,Benue,Makurdi,Agan,,1056,25,42.24
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,ward,Agan,North Central,Benue,Makurdi,Agan,,66,2,33.0
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Agan,North Central,Benue,Makurdi,Agan,,363,9,40.3333
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Agan,North Central,Benue,Makurdi,Agan,,33,1,33.0
+2024/2025,Male,ALL,Public,JSS,,Qualified,Qualified,ward,Agan,North Central,Benue,Makurdi,Agan,,330,9,36.6667
+2024/2025,Male,Disabled,Public,JSS,,Qualified,Qualified,ward,Agan,North Central,Benue,Makurdi,Agan,,33,1,33.0
+2024/2025,Male,ALL,Public,JSS,,Unqualified,Unqualified,ward,Agan,North Central,Benue,Makurdi,Agan,,132,3,44.0
+2024/2025,Male,Disabled,Public,JSS,,Unqualified,Unqualified,ward,Agan,North Central,Benue,Makurdi,Agan,,0,0,0.0
+2024/2025,Male,ALL,Public,SSS,,Qualified,Qualified,ward,Agan,North Central,Benue,Makurdi,Agan,,297,8,37.125
+2024/2025,Male,Disabled,Public,SSS,,Qualified,Qualified,ward,Agan,North Central,Benue,Makurdi,Agan,,33,1,33.0
+2024/2025,Male,ALL,Public,SSS,,Unqualified,Unqualified,ward,Agan,North Central,Benue,Makurdi,Agan,,99,3,33.0
+2024/2025,Male,Disabled,Public,SSS,,Unqualified,Unqualified,ward,Agan,North Central,Benue,Makurdi,Agan,,0,0,0.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,ward,Agan,North Central,Benue,Makurdi,Agan,,66,2,33.0
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,ward,Agan,North Central,Benue,Makurdi,Agan,,0,0,0.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Agan,North Central,Benue,Makurdi,Agan,,33,1,33.0
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Agan,North Central,Benue,Makurdi,Agan,,0,0,0.0
+2024/2025,Male,ALL,Public,Vocational,,Qualified,Qualified,ward,Agan,North Central,Benue,Makurdi,Agan,,66,1,66.0
+2024/2025,Male,Disabled,Public,Vocational,,Qualified,Qualified,ward,Agan,North Central,Benue,Makurdi,Agan,,0,0,0.0
+2024/2025,Male,ALL,Public,Vocational,,Unqualified,Unqualified,ward,Agan,North Central,Benue,Makurdi,Agan,,33,1,33.0
+2024/2025,Male,Disabled,Public,Vocational,,Unqualified,Unqualified,ward,Agan,North Central,Benue,Makurdi,Agan,,0,0,0.0
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,ward,Ankpa/Wadata,North Central,Benue,Makurdi,Ankpa/Wadata,,2706,64,42.2812
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,ward,Ankpa/Wadata,North Central,Benue,Makurdi,Ankpa/Wadata,,165,4,41.25
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Ankpa/Wadata,North Central,Benue,Makurdi,Ankpa/Wadata,,957,29,33.0
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Ankpa/Wadata,North Central,Benue,Makurdi,Ankpa/Wadata,,66,2,33.0
+2024/2025,Male,ALL,Public,JSS,,Qualified,Qualified,ward,Ankpa/Wadata,North Central,Benue,Makurdi,Ankpa/Wadata,,825,27,30.5556
+2024/2025,Male,Disabled,Public,JSS,,Qualified,Qualified,ward,Ankpa/Wadata,North Central,Benue,Makurdi,Ankpa/Wadata,,66,2,33.0
+2024/2025,Male,ALL,Public,JSS,,Unqualified,Unqualified,ward,Ankpa/Wadata,North Central,Benue,Makurdi,Ankpa/Wadata,,297,7,42.4286
+2024/2025,Male,Disabled,Public,JSS,,Unqualified,Unqualified,ward,Ankpa/Wadata,North Central,Benue,Makurdi,Ankpa/Wadata,,33,1,33.0
+2024/2025,Male,ALL,Public,SSS,,Qualified,Qualified,ward,Ankpa/Wadata,North Central,Benue,Makurdi,Ankpa/Wadata,,792,24,33.0
+2024/2025,Male,Disabled,Public,SSS,,Qualified,Qualified,ward,Ankpa/Wadata,North Central,Benue,Makurdi,Ankpa/Wadata,,66,2,33.0
+2024/2025,Male,ALL,Public,SSS,,Unqualified,Unqualified,ward,Ankpa/Wadata,North Central,Benue,Makurdi,Ankpa/Wadata,,264,8,33.0
+2024/2025,Male,Disabled,Public,SSS,,Unqualified,Unqualified,ward,Ankpa/Wadata,North Central,Benue,Makurdi,Ankpa/Wadata,,33,1,33.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,ward,Ankpa/Wadata,North Central,Benue,Makurdi,Ankpa/Wadata,,198,5,39.6
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,ward,Ankpa/Wadata,North Central,Benue,Makurdi,Ankpa/Wadata,,0,0,0.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Ankpa/Wadata,North Central,Benue,Makurdi,Ankpa/Wadata,,66,2,33.0
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Ankpa/Wadata,North Central,Benue,Makurdi,Ankpa/Wadata,,0,0,0.0
+2024/2025,Male,ALL,Public,Vocational,,Qualified,Qualified,ward,Ankpa/Wadata,North Central,Benue,Makurdi,Ankpa/Wadata,,132,4,33.0
+2024/2025,Male,Disabled,Public,Vocational,,Qualified,Qualified,ward,Ankpa/Wadata,North Central,Benue,Makurdi,Ankpa/Wadata,,0,0,0.0
+2024/2025,Male,ALL,Public,Vocational,,Unqualified,Unqualified,ward,Ankpa/Wadata,North Central,Benue,Makurdi,Ankpa/Wadata,,33,1,33.0
+2024/2025,Male,Disabled,Public,Vocational,,Unqualified,Unqualified,ward,Ankpa/Wadata,North Central,Benue,Makurdi,Ankpa/Wadata,,0,0,0.0
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,ward,Bar,North Central,Benue,Makurdi,Bar,,2013,48,41.9375
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,ward,Bar,North Central,Benue,Makurdi,Bar,,132,3,44.0
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Bar,North Central,Benue,Makurdi,Bar,,726,22,33.0
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Bar,North Central,Benue,Makurdi,Bar,,33,1,33.0
+2024/2025,Male,ALL,Public,JSS,,Qualified,Qualified,ward,Bar,North Central,Benue,Makurdi,Bar,,627,17,36.8824
+2024/2025,Male,Disabled,Public,JSS,,Qualified,Qualified,ward,Bar,North Central,Benue,Makurdi,Bar,,33,1,33.0
+2024/2025,Male,ALL,Public,JSS,,Unqualified,Unqualified,ward,Bar,North Central,Benue,Makurdi,Bar,,231,6,38.5
+2024/2025,Male,Disabled,Public,JSS,,Unqualified,Unqualified,ward,Bar,North Central,Benue,Makurdi,Bar,,0,0,0.0
+2024/2025,Male,ALL,Public,SSS,,Qualified,Qualified,ward,Bar,North Central,Benue,Makurdi,Bar,,594,14,42.4286
+2024/2025,Male,Disabled,Public,SSS,,Qualified,Qualified,ward,Bar,North Central,Benue,Makurdi,Bar,,33,1,33.0
+2024/2025,Male,ALL,Public,SSS,,Unqualified,Unqualified,ward,Bar,North Central,Benue,Makurdi,Bar,,198,5,39.6
+2024/2025,Male,Disabled,Public,SSS,,Unqualified,Unqualified,ward,Bar,North Central,Benue,Makurdi,Bar,,0,0,0.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,ward,Bar,North Central,Benue,Makurdi,Bar,,132,4,33.0
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,ward,Bar,North Central,Benue,Makurdi,Bar,,0,0,0.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Bar,North Central,Benue,Makurdi,Bar,,33,1,33.0
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Bar,North Central,Benue,Makurdi,Bar,,0,0,0.0
+2024/2025,Male,ALL,Public,Vocational,,Qualified,Qualified,ward,Bar,North Central,Benue,Makurdi,Bar,,99,2,49.5
+2024/2025,Male,Disabled,Public,Vocational,,Qualified,Qualified,ward,Bar,North Central,Benue,Makurdi,Bar,,0,0,0.0
+2024/2025,Male,ALL,Public,Vocational,,Unqualified,Unqualified,ward,Bar,North Central,Benue,Makurdi,Bar,,33,1,33.0
+2024/2025,Male,Disabled,Public,Vocational,,Unqualified,Unqualified,ward,Bar,North Central,Benue,Makurdi,Bar,,0,0,0.0
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,ward,Adoka-Haje,North Central,Benue,Oturkpo,Adoka-Haje,,1617,50,32.34
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,ward,Adoka-Haje,North Central,Benue,Oturkpo,Adoka-Haje,,99,3,33.0
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Adoka-Haje,North Central,Benue,Oturkpo,Adoka-Haje,,561,16,35.0625
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Adoka-Haje,North Central,Benue,Oturkpo,Adoka-Haje,,33,1,33.0
+2024/2025,Male,ALL,Public,JSS,,Qualified,Qualified,ward,Adoka-Haje,North Central,Benue,Oturkpo,Adoka-Haje,,495,12,41.25
+2024/2025,Male,Disabled,Public,JSS,,Qualified,Qualified,ward,Adoka-Haje,North Central,Benue,Oturkpo,Adoka-Haje,,33,1,33.0
+2024/2025,Male,ALL,Public,JSS,,Unqualified,Unqualified,ward,Adoka-Haje,North Central,Benue,Oturkpo,Adoka-Haje,,165,5,33.0
+2024/2025,Male,Disabled,Public,JSS,,Unqualified,Unqualified,ward,Adoka-Haje,North Central,Benue,Oturkpo,Adoka-Haje,,0,0,0.0
+2024/2025,Male,ALL,Public,SSS,,Qualified,Qualified,ward,Adoka-Haje,North Central,Benue,Oturkpo,Adoka-Haje,,462,13,35.5385
+2024/2025,Male,Disabled,Public,SSS,,Qualified,Qualified,ward,Adoka-Haje,North Central,Benue,Oturkpo,Adoka-Haje,,33,1,33.0
+2024/2025,Male,ALL,Public,SSS,,Unqualified,Unqualified,ward,Adoka-Haje,North Central,Benue,Oturkpo,Adoka-Haje,,165,6,27.5
+2024/2025,Male,Disabled,Public,SSS,,Unqualified,Unqualified,ward,Adoka-Haje,North Central,Benue,Oturkpo,Adoka-Haje,,0,0,0.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,ward,Adoka-Haje,North Central,Benue,Oturkpo,Adoka-Haje,,99,2,49.5
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,ward,Adoka-Haje,North Central,Benue,Oturkpo,Adoka-Haje,,0,0,0.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Adoka-Haje,North Central,Benue,Oturkpo,Adoka-Haje,,33,1,33.0
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Adoka-Haje,North Central,Benue,Oturkpo,Adoka-Haje,,0,0,0.0
+2024/2025,Male,ALL,Public,Vocational,,Qualified,Qualified,ward,Adoka-Haje,North Central,Benue,Oturkpo,Adoka-Haje,,99,3,33.0
+2024/2025,Male,Disabled,Public,Vocational,,Qualified,Qualified,ward,Adoka-Haje,North Central,Benue,Oturkpo,Adoka-Haje,,0,0,0.0
+2024/2025,Male,ALL,Public,Vocational,,Unqualified,Unqualified,ward,Adoka-Haje,North Central,Benue,Oturkpo,Adoka-Haje,,33,1,33.0
+2024/2025,Male,Disabled,Public,Vocational,,Unqualified,Unqualified,ward,Adoka-Haje,North Central,Benue,Oturkpo,Adoka-Haje,,0,0,0.0
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,ward,Adoka-Icho,North Central,Benue,Oturkpo,Adoka-Icho,,1485,36,41.25
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,ward,Adoka-Icho,North Central,Benue,Oturkpo,Adoka-Icho,,99,2,49.5
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Adoka-Icho,North Central,Benue,Oturkpo,Adoka-Icho,,528,12,44.0
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Adoka-Icho,North Central,Benue,Oturkpo,Adoka-Icho,,33,1,33.0
+2024/2025,Male,ALL,Public,JSS,,Qualified,Qualified,ward,Adoka-Icho,North Central,Benue,Oturkpo,Adoka-Icho,,462,14,33.0
+2024/2025,Male,Disabled,Public,JSS,,Qualified,Qualified,ward,Adoka-Icho,North Central,Benue,Oturkpo,Adoka-Icho,,33,1,33.0
+2024/2025,Male,ALL,Public,JSS,,Unqualified,Unqualified,ward,Adoka-Icho,North Central,Benue,Oturkpo,Adoka-Icho,,165,5,33.0
+2024/2025,Male,Disabled,Public,JSS,,Unqualified,Unqualified,ward,Adoka-Icho,North Central,Benue,Oturkpo,Adoka-Icho,,0,0,0.0
+2024/2025,Male,ALL,Public,SSS,,Qualified,Qualified,ward,Adoka-Icho,North Central,Benue,Oturkpo,Adoka-Icho,,429,11,39.0
+2024/2025,Male,Disabled,Public,SSS,,Qualified,Qualified,ward,Adoka-Icho,North Central,Benue,Oturkpo,Adoka-Icho,,33,1,33.0
+2024/2025,Male,ALL,Public,SSS,,Unqualified,Unqualified,ward,Adoka-Icho,North Central,Benue,Oturkpo,Adoka-Icho,,165,5,33.0
+2024/2025,Male,Disabled,Public,SSS,,Unqualified,Unqualified,ward,Adoka-Icho,North Central,Benue,Oturkpo,Adoka-Icho,,0,0,0.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,ward,Adoka-Icho,North Central,Benue,Oturkpo,Adoka-Icho,,99,3,33.0
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,ward,Adoka-Icho,North Central,Benue,Oturkpo,Adoka-Icho,,0,0,0.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Adoka-Icho,North Central,Benue,Oturkpo,Adoka-Icho,,33,1,33.0
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Adoka-Icho,North Central,Benue,Oturkpo,Adoka-Icho,,0,0,0.0
+2024/2025,Male,ALL,Public,Vocational,,Qualified,Qualified,ward,Adoka-Icho,North Central,Benue,Oturkpo,Adoka-Icho,,66,1,66.0
+2024/2025,Male,Disabled,Public,Vocational,,Qualified,Qualified,ward,Adoka-Icho,North Central,Benue,Oturkpo,Adoka-Icho,,0,0,0.0
+2024/2025,Male,ALL,Public,Vocational,,Unqualified,Unqualified,ward,Adoka-Icho,North Central,Benue,Oturkpo,Adoka-Icho,,33,1,33.0
+2024/2025,Male,Disabled,Public,Vocational,,Unqualified,Unqualified,ward,Adoka-Icho,North Central,Benue,Oturkpo,Adoka-Icho,,0,0,0.0
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,ward,Allan,North Central,Benue,Oturkpo,Allan,,2376,53,44.8302
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,ward,Allan,North Central,Benue,Oturkpo,Allan,,165,4,41.25
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Allan,North Central,Benue,Oturkpo,Allan,,825,26,31.7308
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Allan,North Central,Benue,Oturkpo,Allan,,66,2,33.0
+2024/2025,Male,ALL,Public,JSS,,Qualified,Qualified,ward,Allan,North Central,Benue,Oturkpo,Allan,,726,23,31.5652
+2024/2025,Male,Disabled,Public,JSS,,Qualified,Qualified,ward,Allan,North Central,Benue,Oturkpo,Allan,,33,1,33.0
+2024/2025,Male,ALL,Public,JSS,,Unqualified,Unqualified,ward,Allan,North Central,Benue,Oturkpo,Allan,,264,6,44.0
+2024/2025,Male,Disabled,Public,JSS,,Unqualified,Unqualified,ward,Allan,North Central,Benue,Oturkpo,Allan,,33,1,33.0
+2024/2025,Male,ALL,Public,SSS,,Qualified,Qualified,ward,Allan,North Central,Benue,Oturkpo,Allan,,693,15,46.2
+2024/2025,Male,Disabled,Public,SSS,,Qualified,Qualified,ward,Allan,North Central,Benue,Oturkpo,Allan,,33,1,33.0
+2024/2025,Male,ALL,Public,SSS,,Unqualified,Unqualified,ward,Allan,North Central,Benue,Oturkpo,Allan,,231,5,46.2
+2024/2025,Male,Disabled,Public,SSS,,Unqualified,Unqualified,ward,Allan,North Central,Benue,Oturkpo,Allan,,0,0,0.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,ward,Allan,North Central,Benue,Oturkpo,Allan,,165,4,41.25
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,ward,Allan,North Central,Benue,Oturkpo,Allan,,0,0,0.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Allan,North Central,Benue,Oturkpo,Allan,,66,2,33.0
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Allan,North Central,Benue,Oturkpo,Allan,,0,0,0.0
+2024/2025,Male,ALL,Public,Vocational,,Qualified,Qualified,ward,Allan,North Central,Benue,Oturkpo,Allan,,132,4,33.0
+2024/2025,Male,Disabled,Public,Vocational,,Qualified,Qualified,ward,Allan,North Central,Benue,Oturkpo,Allan,,0,0,0.0
+2024/2025,Male,ALL,Public,Vocational,,Unqualified,Unqualified,ward,Allan,North Central,Benue,Oturkpo,Allan,,33,1,33.0
+2024/2025,Male,Disabled,Public,Vocational,,Unqualified,Unqualified,ward,Allan,North Central,Benue,Oturkpo,Allan,,0,0,0.0
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,ward,Ikurav Tiev I,North Central,Benue,Katsina-Ala,Ikurav Tiev I,,2112,66,32.0
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,ward,Ikurav Tiev I,North Central,Benue,Katsina-Ala,Ikurav Tiev I,,132,4,33.0
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Ikurav Tiev I,North Central,Benue,Katsina-Ala,Ikurav Tiev I,,726,17,42.7059
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Ikurav Tiev I,North Central,Benue,Katsina-Ala,Ikurav Tiev I,,33,1,33.0
+2024/2025,Male,ALL,Public,JSS,,Qualified,Qualified,ward,Ikurav Tiev I,North Central,Benue,Katsina-Ala,Ikurav Tiev I,,660,18,36.6667
+2024/2025,Male,Disabled,Public,JSS,,Qualified,Qualified,ward,Ikurav Tiev I,North Central,Benue,Katsina-Ala,Ikurav Tiev I,,33,1,33.0
+2024/2025,Male,ALL,Public,JSS,,Unqualified,Unqualified,ward,Ikurav Tiev I,North Central,Benue,Katsina-Ala,Ikurav Tiev I,,231,5,46.2
+2024/2025,Male,Disabled,Public,JSS,,Unqualified,Unqualified,ward,Ikurav Tiev I,North Central,Benue,Katsina-Ala,Ikurav Tiev I,,0,0,0.0
+2024/2025,Male,ALL,Public,SSS,,Qualified,Qualified,ward,Ikurav Tiev I,North Central,Benue,Katsina-Ala,Ikurav Tiev I,,627,19,33.0
+2024/2025,Male,Disabled,Public,SSS,,Qualified,Qualified,ward,Ikurav Tiev I,North Central,Benue,Katsina-Ala,Ikurav Tiev I,,33,1,33.0
+2024/2025,Male,ALL,Public,SSS,,Unqualified,Unqualified,ward,Ikurav Tiev I,North Central,Benue,Katsina-Ala,Ikurav Tiev I,,231,7,33.0
+2024/2025,Male,Disabled,Public,SSS,,Unqualified,Unqualified,ward,Ikurav Tiev I,North Central,Benue,Katsina-Ala,Ikurav Tiev I,,0,0,0.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,ward,Ikurav Tiev I,North Central,Benue,Katsina-Ala,Ikurav Tiev I,,132,4,33.0
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,ward,Ikurav Tiev I,North Central,Benue,Katsina-Ala,Ikurav Tiev I,,0,0,0.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Ikurav Tiev I,North Central,Benue,Katsina-Ala,Ikurav Tiev I,,66,1,66.0
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Ikurav Tiev I,North Central,Benue,Katsina-Ala,Ikurav Tiev I,,0,0,0.0
+2024/2025,Male,ALL,Public,Vocational,,Qualified,Qualified,ward,Ikurav Tiev I,North Central,Benue,Katsina-Ala,Ikurav Tiev I,,99,3,33.0
+2024/2025,Male,Disabled,Public,Vocational,,Qualified,Qualified,ward,Ikurav Tiev I,North Central,Benue,Katsina-Ala,Ikurav Tiev I,,0,0,0.0
+2024/2025,Male,ALL,Public,Vocational,,Unqualified,Unqualified,ward,Ikurav Tiev I,North Central,Benue,Katsina-Ala,Ikurav Tiev I,,33,1,33.0
+2024/2025,Male,Disabled,Public,Vocational,,Unqualified,Unqualified,ward,Ikurav Tiev I,North Central,Benue,Katsina-Ala,Ikurav Tiev I,,0,0,0.0
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,ward,Ikurav Tiev II,North Central,Benue,Katsina-Ala,Ikurav Tiev II,,1188,28,42.4286
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,ward,Ikurav Tiev II,North Central,Benue,Katsina-Ala,Ikurav Tiev II,,66,2,33.0
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Ikurav Tiev II,North Central,Benue,Katsina-Ala,Ikurav Tiev II,,429,11,39.0
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Ikurav Tiev II,North Central,Benue,Katsina-Ala,Ikurav Tiev II,,33,1,33.0
+2024/2025,Male,ALL,Public,JSS,,Qualified,Qualified,ward,Ikurav Tiev II,North Central,Benue,Katsina-Ala,Ikurav Tiev II,,363,8,45.375
+2024/2025,Male,Disabled,Public,JSS,,Qualified,Qualified,ward,Ikurav Tiev II,North Central,Benue,Katsina-Ala,Ikurav Tiev II,,33,1,33.0
+2024/2025,Male,ALL,Public,JSS,,Unqualified,Unqualified,ward,Ikurav Tiev II,North Central,Benue,Katsina-Ala,Ikurav Tiev II,,132,3,44.0
+2024/2025,Male,Disabled,Public,JSS,,Unqualified,Unqualified,ward,Ikurav Tiev II,North Central,Benue,Katsina-Ala,Ikurav Tiev II,,0,0,0.0
+2024/2025,Male,ALL,Public,SSS,,Qualified,Qualified,ward,Ikurav Tiev II,North Central,Benue,Katsina-Ala,Ikurav Tiev II,,330,9,36.6667
+2024/2025,Male,Disabled,Public,SSS,,Qualified,Qualified,ward,Ikurav Tiev II,North Central,Benue,Katsina-Ala,Ikurav Tiev II,,33,1,33.0
+2024/2025,Male,ALL,Public,SSS,,Unqualified,Unqualified,ward,Ikurav Tiev II,North Central,Benue,Katsina-Ala,Ikurav Tiev II,,132,3,44.0
+2024/2025,Male,Disabled,Public,SSS,,Unqualified,Unqualified,ward,Ikurav Tiev II,North Central,Benue,Katsina-Ala,Ikurav Tiev II,,0,0,0.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,ward,Ikurav Tiev II,North Central,Benue,Katsina-Ala,Ikurav Tiev II,,66,2,33.0
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,ward,Ikurav Tiev II,North Central,Benue,Katsina-Ala,Ikurav Tiev II,,0,0,0.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Ikurav Tiev II,North Central,Benue,Katsina-Ala,Ikurav Tiev II,,33,1,33.0
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Ikurav Tiev II,North Central,Benue,Katsina-Ala,Ikurav Tiev II,,0,0,0.0
+2024/2025,Male,ALL,Public,Vocational,,Qualified,Qualified,ward,Ikurav Tiev II,North Central,Benue,Katsina-Ala,Ikurav Tiev II,,66,2,33.0
+2024/2025,Male,Disabled,Public,Vocational,,Qualified,Qualified,ward,Ikurav Tiev II,North Central,Benue,Katsina-Ala,Ikurav Tiev II,,0,0,0.0
+2024/2025,Male,ALL,Public,Vocational,,Unqualified,Unqualified,ward,Ikurav Tiev II,North Central,Benue,Katsina-Ala,Ikurav Tiev II,,33,1,33.0
+2024/2025,Male,Disabled,Public,Vocational,,Unqualified,Unqualified,ward,Ikurav Tiev II,North Central,Benue,Katsina-Ala,Ikurav Tiev II,,0,0,0.0
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,ward,Iwar(Tongov I),North Central,Benue,Katsina-Ala,Iwar(Tongov I),,2706,65,41.6308
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,ward,Iwar(Tongov I),North Central,Benue,Katsina-Ala,Iwar(Tongov I),,165,4,41.25
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Iwar(Tongov I),North Central,Benue,Katsina-Ala,Iwar(Tongov I),,957,24,39.875
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Iwar(Tongov I),North Central,Benue,Katsina-Ala,Iwar(Tongov I),,66,2,33.0
+2024/2025,Male,ALL,Public,JSS,,Qualified,Qualified,ward,Iwar(Tongov I),North Central,Benue,Katsina-Ala,Iwar(Tongov I),,858,24,35.75
+2024/2025,Male,Disabled,Public,JSS,,Qualified,Qualified,ward,Iwar(Tongov I),North Central,Benue,Katsina-Ala,Iwar(Tongov I),,66,2,33.0
+2024/2025,Male,ALL,Public,JSS,,Unqualified,Unqualified,ward,Iwar(Tongov I),North Central,Benue,Katsina-Ala,Iwar(Tongov I),,297,7,42.4286
+2024/2025,Male,Disabled,Public,JSS,,Unqualified,Unqualified,ward,Iwar(Tongov I),North Central,Benue,Katsina-Ala,Iwar(Tongov I),,33,1,33.0
+2024/2025,Male,ALL,Public,SSS,,Qualified,Qualified,ward,Iwar(Tongov I),North Central,Benue,Katsina-Ala,Iwar(Tongov I),,792,21,37.7143
+2024/2025,Male,Disabled,Public,SSS,,Qualified,Qualified,ward,Iwar(Tongov I),North Central,Benue,Katsina-Ala,Iwar(Tongov I),,66,2,33.0
+2024/2025,Male,ALL,Public,SSS,,Unqualified,Unqualified,ward,Iwar(Tongov I),North Central,Benue,Katsina-Ala,Iwar(Tongov I),,264,7,37.7143
+2024/2025,Male,Disabled,Public,SSS,,Unqualified,Unqualified,ward,Iwar(Tongov I),North Central,Benue,Katsina-Ala,Iwar(Tongov I),,33,1,33.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,ward,Iwar(Tongov I),North Central,Benue,Katsina-Ala,Iwar(Tongov I),,198,6,33.0
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,ward,Iwar(Tongov I),North Central,Benue,Katsina-Ala,Iwar(Tongov I),,0,0,0.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Iwar(Tongov I),North Central,Benue,Katsina-Ala,Iwar(Tongov I),,66,2,33.0
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Iwar(Tongov I),North Central,Benue,Katsina-Ala,Iwar(Tongov I),,0,0,0.0
+2024/2025,Male,ALL,Public,Vocational,,Qualified,Qualified,ward,Iwar(Tongov I),North Central,Benue,Katsina-Ala,Iwar(Tongov I),,132,4,33.0
+2024/2025,Male,Disabled,Public,Vocational,,Qualified,Qualified,ward,Iwar(Tongov I),North Central,Benue,Katsina-Ala,Iwar(Tongov I),,0,0,0.0
+2024/2025,Male,ALL,Public,Vocational,,Unqualified,Unqualified,ward,Iwar(Tongov I),North Central,Benue,Katsina-Ala,Iwar(Tongov I),,33,1,33.0
+2024/2025,Male,Disabled,Public,Vocational,,Unqualified,Unqualified,ward,Iwar(Tongov I),North Central,Benue,Katsina-Ala,Iwar(Tongov I),,0,0,0.0
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,ward,Mbadede,North Central,Benue,Vandeikya,Mbadede,,1650,43,38.3721
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,ward,Mbadede,North Central,Benue,Vandeikya,Mbadede,,99,3,33.0
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Mbadede,North Central,Benue,Vandeikya,Mbadede,,561,15,37.4
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Mbadede,North Central,Benue,Vandeikya,Mbadede,,33,1,33.0
+2024/2025,Male,ALL,Public,JSS,,Qualified,Qualified,ward,Mbadede,North Central,Benue,Vandeikya,Mbadede,,495,13,38.0769
+2024/2025,Male,Disabled,Public,JSS,,Qualified,Qualified,ward,Mbadede,North Central,Benue,Vandeikya,Mbadede,,33,1,33.0
+2024/2025,Male,ALL,Public,JSS,,Unqualified,Unqualified,ward,Mbadede,North Central,Benue,Vandeikya,Mbadede,,165,4,41.25
+2024/2025,Male,Disabled,Public,JSS,,Unqualified,Unqualified,ward,Mbadede,North Central,Benue,Vandeikya,Mbadede,,0,0,0.0
+2024/2025,Male,ALL,Public,SSS,,Qualified,Qualified,ward,Mbadede,North Central,Benue,Vandeikya,Mbadede,,495,13,38.0769
+2024/2025,Male,Disabled,Public,SSS,,Qualified,Qualified,ward,Mbadede,North Central,Benue,Vandeikya,Mbadede,,33,1,33.0
+2024/2025,Male,ALL,Public,SSS,,Unqualified,Unqualified,ward,Mbadede,North Central,Benue,Vandeikya,Mbadede,,165,4,41.25
+2024/2025,Male,Disabled,Public,SSS,,Unqualified,Unqualified,ward,Mbadede,North Central,Benue,Vandeikya,Mbadede,,0,0,0.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,ward,Mbadede,North Central,Benue,Vandeikya,Mbadede,,99,3,33.0
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,ward,Mbadede,North Central,Benue,Vandeikya,Mbadede,,0,0,0.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Mbadede,North Central,Benue,Vandeikya,Mbadede,,33,1,33.0
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Mbadede,North Central,Benue,Vandeikya,Mbadede,,0,0,0.0
+2024/2025,Male,ALL,Public,Vocational,,Qualified,Qualified,ward,Mbadede,North Central,Benue,Vandeikya,Mbadede,,99,2,49.5
+2024/2025,Male,Disabled,Public,Vocational,,Qualified,Qualified,ward,Mbadede,North Central,Benue,Vandeikya,Mbadede,,0,0,0.0
+2024/2025,Male,ALL,Public,Vocational,,Unqualified,Unqualified,ward,Mbadede,North Central,Benue,Vandeikya,Mbadede,,33,1,33.0
+2024/2025,Male,Disabled,Public,Vocational,,Unqualified,Unqualified,ward,Mbadede,North Central,Benue,Vandeikya,Mbadede,,0,0,0.0
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,ward,Mbagbam,North Central,Benue,Vandeikya,Mbagbam,,858,21,40.8571
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,ward,Mbagbam,North Central,Benue,Vandeikya,Mbagbam,,66,2,33.0
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Mbagbam,North Central,Benue,Vandeikya,Mbagbam,,297,8,37.125
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Mbagbam,North Central,Benue,Vandeikya,Mbagbam,,33,1,33.0
+2024/2025,Male,ALL,Public,JSS,,Qualified,Qualified,ward,Mbagbam,North Central,Benue,Vandeikya,Mbagbam,,264,6,44.0
+2024/2025,Male,Disabled,Public,JSS,,Qualified,Qualified,ward,Mbagbam,North Central,Benue,Vandeikya,Mbagbam,,33,1,33.0
+2024/2025,Male,ALL,Public,JSS,,Unqualified,Unqualified,ward,Mbagbam,North Central,Benue,Vandeikya,Mbagbam,,99,2,49.5
+2024/2025,Male,Disabled,Public,JSS,,Unqualified,Unqualified,ward,Mbagbam,North Central,Benue,Vandeikya,Mbagbam,,0,0,0.0
+2024/2025,Male,ALL,Public,SSS,,Qualified,Qualified,ward,Mbagbam,North Central,Benue,Vandeikya,Mbagbam,,264,6,44.0
+2024/2025,Male,Disabled,Public,SSS,,Qualified,Qualified,ward,Mbagbam,North Central,Benue,Vandeikya,Mbagbam,,33,1,33.0
+2024/2025,Male,ALL,Public,SSS,,Unqualified,Unqualified,ward,Mbagbam,North Central,Benue,Vandeikya,Mbagbam,,99,3,33.0
+2024/2025,Male,Disabled,Public,SSS,,Unqualified,Unqualified,ward,Mbagbam,North Central,Benue,Vandeikya,Mbagbam,,0,0,0.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,ward,Mbagbam,North Central,Benue,Vandeikya,Mbagbam,,66,2,33.0
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,ward,Mbagbam,North Central,Benue,Vandeikya,Mbagbam,,0,0,0.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Mbagbam,North Central,Benue,Vandeikya,Mbagbam,,33,1,33.0
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Mbagbam,North Central,Benue,Vandeikya,Mbagbam,,0,0,0.0
+2024/2025,Male,ALL,Public,Vocational,,Qualified,Qualified,ward,Mbagbam,North Central,Benue,Vandeikya,Mbagbam,,33,1,33.0
+2024/2025,Male,Disabled,Public,Vocational,,Qualified,Qualified,ward,Mbagbam,North Central,Benue,Vandeikya,Mbagbam,,0,0,0.0
+2024/2025,Male,ALL,Public,Vocational,,Unqualified,Unqualified,ward,Mbagbam,North Central,Benue,Vandeikya,Mbagbam,,0,0,0.0
+2024/2025,Male,Disabled,Public,Vocational,,Unqualified,Unqualified,ward,Mbagbam,North Central,Benue,Vandeikya,Mbagbam,,0,0,0.0
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,ward,Mbagbera,North Central,Benue,Vandeikya,Mbagbera,,1287,27,47.6667
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,ward,Mbagbera,North Central,Benue,Vandeikya,Mbagbera,,99,2,49.5
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Mbagbera,North Central,Benue,Vandeikya,Mbagbera,,462,12,38.5
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Mbagbera,North Central,Benue,Vandeikya,Mbagbera,,33,1,33.0
+2024/2025,Male,ALL,Public,JSS,,Qualified,Qualified,ward,Mbagbera,North Central,Benue,Vandeikya,Mbagbera,,396,10,39.6
+2024/2025,Male,Disabled,Public,JSS,,Qualified,Qualified,ward,Mbagbera,North Central,Benue,Vandeikya,Mbagbera,,33,1,33.0
+2024/2025,Male,ALL,Public,JSS,,Unqualified,Unqualified,ward,Mbagbera,North Central,Benue,Vandeikya,Mbagbera,,132,4,33.0
+2024/2025,Male,Disabled,Public,JSS,,Unqualified,Unqualified,ward,Mbagbera,North Central,Benue,Vandeikya,Mbagbera,,0,0,0.0
+2024/2025,Male,ALL,Public,SSS,,Qualified,Qualified,ward,Mbagbera,North Central,Benue,Vandeikya,Mbagbera,,396,12,33.0
+2024/2025,Male,Disabled,Public,SSS,,Qualified,Qualified,ward,Mbagbera,North Central,Benue,Vandeikya,Mbagbera,,33,1,33.0
+2024/2025,Male,ALL,Public,SSS,,Unqualified,Unqualified,ward,Mbagbera,North Central,Benue,Vandeikya,Mbagbera,,132,3,44.0
+2024/2025,Male,Disabled,Public,SSS,,Unqualified,Unqualified,ward,Mbagbera,North Central,Benue,Vandeikya,Mbagbera,,0,0,0.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,ward,Mbagbera,North Central,Benue,Vandeikya,Mbagbera,,99,2,49.5
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,ward,Mbagbera,North Central,Benue,Vandeikya,Mbagbera,,0,0,0.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Mbagbera,North Central,Benue,Vandeikya,Mbagbera,,33,1,33.0
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Mbagbera,North Central,Benue,Vandeikya,Mbagbera,,0,0,0.0
+2024/2025,Male,ALL,Public,Vocational,,Qualified,Qualified,ward,Mbagbera,North Central,Benue,Vandeikya,Mbagbera,,66,1,66.0
+2024/2025,Male,Disabled,Public,Vocational,,Qualified,Qualified,ward,Mbagbera,North Central,Benue,Vandeikya,Mbagbera,,0,0,0.0
+2024/2025,Male,ALL,Public,Vocational,,Unqualified,Unqualified,ward,Mbagbera,North Central,Benue,Vandeikya,Mbagbera,,33,1,33.0
+2024/2025,Male,Disabled,Public,Vocational,,Unqualified,Unqualified,ward,Mbagbera,North Central,Benue,Vandeikya,Mbagbera,,0,0,0.0
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,ward,Gbk/Central Market,North Central,Benue,Gboko,Gbk/Central Market,,5544,204,27.1765
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,ward,Gbk/Central Market,North Central,Benue,Gboko,Gbk/Central Market,,363,13,27.9231
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Gbk/Central Market,North Central,Benue,Gboko,Gbk/Central Market,,1947,83,23.4578
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Gbk/Central Market,North Central,Benue,Gboko,Gbk/Central Market,,132,6,22.0
+2024/2025,Female,ALL,Private,JSS,,Qualified,Qualified,ward,Gbk/Central Market,North Central,Benue,Gboko,Gbk/Central Market,,1716,66,26.0
+2024/2025,Female,Disabled,Private,JSS,,Qualified,Qualified,ward,Gbk/Central Market,North Central,Benue,Gboko,Gbk/Central Market,,99,4,24.75
+2024/2025,Female,ALL,Private,JSS,,Unqualified,Unqualified,ward,Gbk/Central Market,North Central,Benue,Gboko,Gbk/Central Market,,594,20,29.7
+2024/2025,Female,Disabled,Private,JSS,,Unqualified,Unqualified,ward,Gbk/Central Market,North Central,Benue,Gboko,Gbk/Central Market,,33,1,33.0
+2024/2025,Female,ALL,Private,SSS,,Qualified,Qualified,ward,Gbk/Central Market,North Central,Benue,Gboko,Gbk/Central Market,,1617,63,25.6667
+2024/2025,Female,Disabled,Private,SSS,,Qualified,Qualified,ward,Gbk/Central Market,North Central,Benue,Gboko,Gbk/Central Market,,99,4,24.75
+2024/2025,Female,ALL,Private,SSS,,Unqualified,Unqualified,ward,Gbk/Central Market,North Central,Benue,Gboko,Gbk/Central Market,,561,18,31.1667
+2024/2025,Female,Disabled,Private,SSS,,Unqualified,Unqualified,ward,Gbk/Central Market,North Central,Benue,Gboko,Gbk/Central Market,,33,1,33.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,ward,Gbk/Central Market,North Central,Benue,Gboko,Gbk/Central Market,,396,10,39.6
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,ward,Gbk/Central Market,North Central,Benue,Gboko,Gbk/Central Market,,33,1,33.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Gbk/Central Market,North Central,Benue,Gboko,Gbk/Central Market,,132,5,26.4
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Gbk/Central Market,North Central,Benue,Gboko,Gbk/Central Market,,0,0,0.0
+2024/2025,Female,ALL,Private,Vocational,,Qualified,Qualified,ward,Gbk/Central Market,North Central,Benue,Gboko,Gbk/Central Market,,297,12,24.75
+2024/2025,Female,Disabled,Private,Vocational,,Qualified,Qualified,ward,Gbk/Central Market,North Central,Benue,Gboko,Gbk/Central Market,,33,1,33.0
+2024/2025,Female,ALL,Private,Vocational,,Unqualified,Unqualified,ward,Gbk/Central Market,North Central,Benue,Gboko,Gbk/Central Market,,99,4,24.75
+2024/2025,Female,Disabled,Private,Vocational,,Unqualified,Unqualified,ward,Gbk/Central Market,North Central,Benue,Gboko,Gbk/Central Market,,0,0,0.0
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,ward,Gboko East,North Central,Benue,Gboko,Gboko East,,2871,94,30.5426
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,ward,Gboko East,North Central,Benue,Gboko,Gboko East,,198,6,33.0
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Gboko East,North Central,Benue,Gboko,Gboko East,,990,30,33.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Gboko East,North Central,Benue,Gboko,Gboko East,,66,2,33.0
+2024/2025,Female,ALL,Private,JSS,,Qualified,Qualified,ward,Gboko East,North Central,Benue,Gboko,Gboko East,,891,26,34.2692
+2024/2025,Female,Disabled,Private,JSS,,Qualified,Qualified,ward,Gboko East,North Central,Benue,Gboko,Gboko East,,66,2,33.0
+2024/2025,Female,ALL,Private,JSS,,Unqualified,Unqualified,ward,Gboko East,North Central,Benue,Gboko,Gboko East,,297,10,29.7
+2024/2025,Female,Disabled,Private,JSS,,Unqualified,Unqualified,ward,Gboko East,North Central,Benue,Gboko,Gboko East,,33,1,33.0
+2024/2025,Female,ALL,Private,SSS,,Qualified,Qualified,ward,Gboko East,North Central,Benue,Gboko,Gboko East,,825,31,26.6129
+2024/2025,Female,Disabled,Private,SSS,,Qualified,Qualified,ward,Gboko East,North Central,Benue,Gboko,Gboko East,,66,2,33.0
+2024/2025,Female,ALL,Private,SSS,,Unqualified,Unqualified,ward,Gboko East,North Central,Benue,Gboko,Gboko East,,297,8,37.125
+2024/2025,Female,Disabled,Private,SSS,,Unqualified,Unqualified,ward,Gboko East,North Central,Benue,Gboko,Gboko East,,33,1,33.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,ward,Gboko East,North Central,Benue,Gboko,Gboko East,,198,8,24.75
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,ward,Gboko East,North Central,Benue,Gboko,Gboko East,,0,0,0.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Gboko East,North Central,Benue,Gboko,Gboko East,,66,3,22.0
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Gboko East,North Central,Benue,Gboko,Gboko East,,0,0,0.0
+2024/2025,Female,ALL,Private,Vocational,,Qualified,Qualified,ward,Gboko East,North Central,Benue,Gboko,Gboko East,,132,4,33.0
+2024/2025,Female,Disabled,Private,Vocational,,Qualified,Qualified,ward,Gboko East,North Central,Benue,Gboko,Gboko East,,0,0,0.0
+2024/2025,Female,ALL,Private,Vocational,,Unqualified,Unqualified,ward,Gboko East,North Central,Benue,Gboko,Gboko East,,66,2,33.0
+2024/2025,Female,Disabled,Private,Vocational,,Unqualified,Unqualified,ward,Gboko East,North Central,Benue,Gboko,Gboko East,,0,0,0.0
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,ward,Gboko North West,North Central,Benue,Gboko,Gboko North West,,4092,165,24.8
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,ward,Gboko North West,North Central,Benue,Gboko,Gboko North West,,264,11,24.0
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Gboko North West,North Central,Benue,Gboko,Gboko North West,,1452,53,27.3962
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Gboko North West,North Central,Benue,Gboko,Gboko North West,,99,4,24.75
+2024/2025,Female,ALL,Private,JSS,,Qualified,Qualified,ward,Gboko North West,North Central,Benue,Gboko,Gboko North West,,1287,37,34.7838
+2024/2025,Female,Disabled,Private,JSS,,Qualified,Qualified,ward,Gboko North West,North Central,Benue,Gboko,Gboko North West,,99,3,33.0
+2024/2025,Female,ALL,Private,JSS,,Unqualified,Unqualified,ward,Gboko North West,North Central,Benue,Gboko,Gboko North West,,462,14,33.0
+2024/2025,Female,Disabled,Private,JSS,,Unqualified,Unqualified,ward,Gboko North West,North Central,Benue,Gboko,Gboko North West,,33,1,33.0
+2024/2025,Female,ALL,Private,SSS,,Qualified,Qualified,ward,Gboko North West,North Central,Benue,Gboko,Gboko North West,,1188,36,33.0
+2024/2025,Female,Disabled,Private,SSS,,Qualified,Qualified,ward,Gboko North West,North Central,Benue,Gboko,Gboko North West,,66,2,33.0
+2024/2025,Female,ALL,Private,SSS,,Unqualified,Unqualified,ward,Gboko North West,North Central,Benue,Gboko,Gboko North West,,429,12,35.75
+2024/2025,Female,Disabled,Private,SSS,,Unqualified,Unqualified,ward,Gboko North West,North Central,Benue,Gboko,Gboko North West,,33,1,33.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,ward,Gboko North West,North Central,Benue,Gboko,Gboko North West,,297,8,37.125
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,ward,Gboko North West,North Central,Benue,Gboko,Gboko North West,,33,1,33.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Gboko North West,North Central,Benue,Gboko,Gboko North West,,99,3,33.0
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Gboko North West,North Central,Benue,Gboko,Gboko North West,,0,0,0.0
+2024/2025,Female,ALL,Private,Vocational,,Qualified,Qualified,ward,Gboko North West,North Central,Benue,Gboko,Gboko North West,,198,5,39.6
+2024/2025,Female,Disabled,Private,Vocational,,Qualified,Qualified,ward,Gboko North West,North Central,Benue,Gboko,Gboko North West,,0,0,0.0
+2024/2025,Female,ALL,Private,Vocational,,Unqualified,Unqualified,ward,Gboko North West,North Central,Benue,Gboko,Gboko North West,,66,2,33.0
+2024/2025,Female,Disabled,Private,Vocational,,Unqualified,Unqualified,ward,Gboko North West,North Central,Benue,Gboko,Gboko North West,,0,0,0.0
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,ward,Agan,North Central,Benue,Makurdi,Agan,,1584,49,32.3265
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,ward,Agan,North Central,Benue,Makurdi,Agan,,99,3,33.0
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Agan,North Central,Benue,Makurdi,Agan,,561,23,24.3913
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Agan,North Central,Benue,Makurdi,Agan,,33,1,33.0
+2024/2025,Female,ALL,Private,JSS,,Qualified,Qualified,ward,Agan,North Central,Benue,Makurdi,Agan,,495,15,33.0
+2024/2025,Female,Disabled,Private,JSS,,Qualified,Qualified,ward,Agan,North Central,Benue,Makurdi,Agan,,33,1,33.0
+2024/2025,Female,ALL,Private,JSS,,Unqualified,Unqualified,ward,Agan,North Central,Benue,Makurdi,Agan,,165,5,33.0
+2024/2025,Female,Disabled,Private,JSS,,Unqualified,Unqualified,ward,Agan,North Central,Benue,Makurdi,Agan,,0,0,0.0
+2024/2025,Female,ALL,Private,SSS,,Qualified,Qualified,ward,Agan,North Central,Benue,Makurdi,Agan,,462,14,33.0
+2024/2025,Female,Disabled,Private,SSS,,Qualified,Qualified,ward,Agan,North Central,Benue,Makurdi,Agan,,33,1,33.0
+2024/2025,Female,ALL,Private,SSS,,Unqualified,Unqualified,ward,Agan,North Central,Benue,Makurdi,Agan,,165,6,27.5
+2024/2025,Female,Disabled,Private,SSS,,Unqualified,Unqualified,ward,Agan,North Central,Benue,Makurdi,Agan,,0,0,0.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,ward,Agan,North Central,Benue,Makurdi,Agan,,99,3,33.0
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,ward,Agan,North Central,Benue,Makurdi,Agan,,0,0,0.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Agan,North Central,Benue,Makurdi,Agan,,33,1,33.0
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Agan,North Central,Benue,Makurdi,Agan,,0,0,0.0
+2024/2025,Female,ALL,Private,Vocational,,Qualified,Qualified,ward,Agan,North Central,Benue,Makurdi,Agan,,66,2,33.0
+2024/2025,Female,Disabled,Private,Vocational,,Qualified,Qualified,ward,Agan,North Central,Benue,Makurdi,Agan,,0,0,0.0
+2024/2025,Female,ALL,Private,Vocational,,Unqualified,Unqualified,ward,Agan,North Central,Benue,Makurdi,Agan,,33,1,33.0
+2024/2025,Female,Disabled,Private,Vocational,,Unqualified,Unqualified,ward,Agan,North Central,Benue,Makurdi,Agan,,0,0,0.0
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,ward,Ankpa/Wadata,North Central,Benue,Makurdi,Ankpa/Wadata,,3993,135,29.5778
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,ward,Ankpa/Wadata,North Central,Benue,Makurdi,Ankpa/Wadata,,264,9,29.3333
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Ankpa/Wadata,North Central,Benue,Makurdi,Ankpa/Wadata,,1386,38,36.4737
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Ankpa/Wadata,North Central,Benue,Makurdi,Ankpa/Wadata,,99,3,33.0
+2024/2025,Female,ALL,Private,JSS,,Qualified,Qualified,ward,Ankpa/Wadata,North Central,Benue,Makurdi,Ankpa/Wadata,,1221,40,30.525
+2024/2025,Female,Disabled,Private,JSS,,Qualified,Qualified,ward,Ankpa/Wadata,North Central,Benue,Makurdi,Ankpa/Wadata,,66,2,33.0
+2024/2025,Female,ALL,Private,JSS,,Unqualified,Unqualified,ward,Ankpa/Wadata,North Central,Benue,Makurdi,Ankpa/Wadata,,429,14,30.6429
+2024/2025,Female,Disabled,Private,JSS,,Unqualified,Unqualified,ward,Ankpa/Wadata,North Central,Benue,Makurdi,Ankpa/Wadata,,33,1,33.0
+2024/2025,Female,ALL,Private,SSS,,Qualified,Qualified,ward,Ankpa/Wadata,North Central,Benue,Makurdi,Ankpa/Wadata,,1155,39,29.6154
+2024/2025,Female,Disabled,Private,SSS,,Qualified,Qualified,ward,Ankpa/Wadata,North Central,Benue,Makurdi,Ankpa/Wadata,,66,2,33.0
+2024/2025,Female,ALL,Private,SSS,,Unqualified,Unqualified,ward,Ankpa/Wadata,North Central,Benue,Makurdi,Ankpa/Wadata,,396,13,30.4615
+2024/2025,Female,Disabled,Private,SSS,,Unqualified,Unqualified,ward,Ankpa/Wadata,North Central,Benue,Makurdi,Ankpa/Wadata,,33,1,33.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,ward,Ankpa/Wadata,North Central,Benue,Makurdi,Ankpa/Wadata,,264,8,33.0
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,ward,Ankpa/Wadata,North Central,Benue,Makurdi,Ankpa/Wadata,,33,1,33.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Ankpa/Wadata,North Central,Benue,Makurdi,Ankpa/Wadata,,99,3,33.0
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Ankpa/Wadata,North Central,Benue,Makurdi,Ankpa/Wadata,,0,0,0.0
+2024/2025,Female,ALL,Private,Vocational,,Qualified,Qualified,ward,Ankpa/Wadata,North Central,Benue,Makurdi,Ankpa/Wadata,,198,6,33.0
+2024/2025,Female,Disabled,Private,Vocational,,Qualified,Qualified,ward,Ankpa/Wadata,North Central,Benue,Makurdi,Ankpa/Wadata,,0,0,0.0
+2024/2025,Female,ALL,Private,Vocational,,Unqualified,Unqualified,ward,Ankpa/Wadata,North Central,Benue,Makurdi,Ankpa/Wadata,,66,2,33.0
+2024/2025,Female,Disabled,Private,Vocational,,Unqualified,Unqualified,ward,Ankpa/Wadata,North Central,Benue,Makurdi,Ankpa/Wadata,,0,0,0.0
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,ward,Bar,North Central,Benue,Makurdi,Bar,,3003,92,32.6413
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,ward,Bar,North Central,Benue,Makurdi,Bar,,198,6,33.0
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Bar,North Central,Benue,Makurdi,Bar,,1056,34,31.0588
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Bar,North Central,Benue,Makurdi,Bar,,66,2,33.0
+2024/2025,Female,ALL,Private,JSS,,Qualified,Qualified,ward,Bar,North Central,Benue,Makurdi,Bar,,924,31,29.8065
+2024/2025,Female,Disabled,Private,JSS,,Qualified,Qualified,ward,Bar,North Central,Benue,Makurdi,Bar,,66,2,33.0
+2024/2025,Female,ALL,Private,JSS,,Unqualified,Unqualified,ward,Bar,North Central,Benue,Makurdi,Bar,,330,11,30.0
+2024/2025,Female,Disabled,Private,JSS,,Unqualified,Unqualified,ward,Bar,North Central,Benue,Makurdi,Bar,,33,1,33.0
+2024/2025,Female,ALL,Private,SSS,,Qualified,Qualified,ward,Bar,North Central,Benue,Makurdi,Bar,,891,28,31.8214
+2024/2025,Female,Disabled,Private,SSS,,Qualified,Qualified,ward,Bar,North Central,Benue,Makurdi,Bar,,66,2,33.0
+2024/2025,Female,ALL,Private,SSS,,Unqualified,Unqualified,ward,Bar,North Central,Benue,Makurdi,Bar,,297,9,33.0
+2024/2025,Female,Disabled,Private,SSS,,Unqualified,Unqualified,ward,Bar,North Central,Benue,Makurdi,Bar,,33,1,33.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,ward,Bar,North Central,Benue,Makurdi,Bar,,198,6,33.0
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,ward,Bar,North Central,Benue,Makurdi,Bar,,0,0,0.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Bar,North Central,Benue,Makurdi,Bar,,66,2,33.0
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Bar,North Central,Benue,Makurdi,Bar,,0,0,0.0
+2024/2025,Female,ALL,Private,Vocational,,Qualified,Qualified,ward,Bar,North Central,Benue,Makurdi,Bar,,165,6,27.5
+2024/2025,Female,Disabled,Private,Vocational,,Qualified,Qualified,ward,Bar,North Central,Benue,Makurdi,Bar,,0,0,0.0
+2024/2025,Female,ALL,Private,Vocational,,Unqualified,Unqualified,ward,Bar,North Central,Benue,Makurdi,Bar,,66,2,33.0
+2024/2025,Female,Disabled,Private,Vocational,,Unqualified,Unqualified,ward,Bar,North Central,Benue,Makurdi,Bar,,0,0,0.0
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,ward,Adoka-Haje,North Central,Benue,Oturkpo,Adoka-Haje,,2409,89,27.0674
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,ward,Adoka-Haje,North Central,Benue,Oturkpo,Adoka-Haje,,165,6,27.5
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Adoka-Haje,North Central,Benue,Oturkpo,Adoka-Haje,,825,31,26.6129
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Adoka-Haje,North Central,Benue,Oturkpo,Adoka-Haje,,66,2,33.0
+2024/2025,Female,ALL,Private,JSS,,Qualified,Qualified,ward,Adoka-Haje,North Central,Benue,Oturkpo,Adoka-Haje,,759,28,27.1071
+2024/2025,Female,Disabled,Private,JSS,,Qualified,Qualified,ward,Adoka-Haje,North Central,Benue,Oturkpo,Adoka-Haje,,33,1,33.0
+2024/2025,Female,ALL,Private,JSS,,Unqualified,Unqualified,ward,Adoka-Haje,North Central,Benue,Oturkpo,Adoka-Haje,,264,7,37.7143
+2024/2025,Female,Disabled,Private,JSS,,Unqualified,Unqualified,ward,Adoka-Haje,North Central,Benue,Oturkpo,Adoka-Haje,,33,1,33.0
+2024/2025,Female,ALL,Private,SSS,,Qualified,Qualified,ward,Adoka-Haje,North Central,Benue,Oturkpo,Adoka-Haje,,693,21,33.0
+2024/2025,Female,Disabled,Private,SSS,,Qualified,Qualified,ward,Adoka-Haje,North Central,Benue,Oturkpo,Adoka-Haje,,33,1,33.0
+2024/2025,Female,ALL,Private,SSS,,Unqualified,Unqualified,ward,Adoka-Haje,North Central,Benue,Oturkpo,Adoka-Haje,,231,7,33.0
+2024/2025,Female,Disabled,Private,SSS,,Unqualified,Unqualified,ward,Adoka-Haje,North Central,Benue,Oturkpo,Adoka-Haje,,0,0,0.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,ward,Adoka-Haje,North Central,Benue,Oturkpo,Adoka-Haje,,165,5,33.0
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,ward,Adoka-Haje,North Central,Benue,Oturkpo,Adoka-Haje,,0,0,0.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Adoka-Haje,North Central,Benue,Oturkpo,Adoka-Haje,,66,2,33.0
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Adoka-Haje,North Central,Benue,Oturkpo,Adoka-Haje,,0,0,0.0
+2024/2025,Female,ALL,Private,Vocational,,Qualified,Qualified,ward,Adoka-Haje,North Central,Benue,Oturkpo,Adoka-Haje,,132,3,44.0
+2024/2025,Female,Disabled,Private,Vocational,,Qualified,Qualified,ward,Adoka-Haje,North Central,Benue,Oturkpo,Adoka-Haje,,0,0,0.0
+2024/2025,Female,ALL,Private,Vocational,,Unqualified,Unqualified,ward,Adoka-Haje,North Central,Benue,Oturkpo,Adoka-Haje,,33,1,33.0
+2024/2025,Female,Disabled,Private,Vocational,,Unqualified,Unqualified,ward,Adoka-Haje,North Central,Benue,Oturkpo,Adoka-Haje,,0,0,0.0
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,ward,Adoka-Icho,North Central,Benue,Oturkpo,Adoka-Icho,,2211,87,25.4138
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,ward,Adoka-Icho,North Central,Benue,Oturkpo,Adoka-Icho,,132,5,26.4
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Adoka-Icho,North Central,Benue,Oturkpo,Adoka-Icho,,792,29,27.3103
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Adoka-Icho,North Central,Benue,Oturkpo,Adoka-Icho,,66,2,33.0
+2024/2025,Female,ALL,Private,JSS,,Qualified,Qualified,ward,Adoka-Icho,North Central,Benue,Oturkpo,Adoka-Icho,,693,21,33.0
+2024/2025,Female,Disabled,Private,JSS,,Qualified,Qualified,ward,Adoka-Icho,North Central,Benue,Oturkpo,Adoka-Icho,,33,1,33.0
+2024/2025,Female,ALL,Private,JSS,,Unqualified,Unqualified,ward,Adoka-Icho,North Central,Benue,Oturkpo,Adoka-Icho,,231,8,28.875
+2024/2025,Female,Disabled,Private,JSS,,Unqualified,Unqualified,ward,Adoka-Icho,North Central,Benue,Oturkpo,Adoka-Icho,,0,0,0.0
+2024/2025,Female,ALL,Private,SSS,,Qualified,Qualified,ward,Adoka-Icho,North Central,Benue,Oturkpo,Adoka-Icho,,660,20,33.0
+2024/2025,Female,Disabled,Private,SSS,,Qualified,Qualified,ward,Adoka-Icho,North Central,Benue,Oturkpo,Adoka-Icho,,33,1,33.0
+2024/2025,Female,ALL,Private,SSS,,Unqualified,Unqualified,ward,Adoka-Icho,North Central,Benue,Oturkpo,Adoka-Icho,,231,8,28.875
+2024/2025,Female,Disabled,Private,SSS,,Unqualified,Unqualified,ward,Adoka-Icho,North Central,Benue,Oturkpo,Adoka-Icho,,0,0,0.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,ward,Adoka-Icho,North Central,Benue,Oturkpo,Adoka-Icho,,165,6,27.5
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,ward,Adoka-Icho,North Central,Benue,Oturkpo,Adoka-Icho,,0,0,0.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Adoka-Icho,North Central,Benue,Oturkpo,Adoka-Icho,,66,2,33.0
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Adoka-Icho,North Central,Benue,Oturkpo,Adoka-Icho,,0,0,0.0
+2024/2025,Female,ALL,Private,Vocational,,Qualified,Qualified,ward,Adoka-Icho,North Central,Benue,Oturkpo,Adoka-Icho,,99,2,49.5
+2024/2025,Female,Disabled,Private,Vocational,,Qualified,Qualified,ward,Adoka-Icho,North Central,Benue,Oturkpo,Adoka-Icho,,0,0,0.0
+2024/2025,Female,ALL,Private,Vocational,,Unqualified,Unqualified,ward,Adoka-Icho,North Central,Benue,Oturkpo,Adoka-Icho,,33,1,33.0
+2024/2025,Female,Disabled,Private,Vocational,,Unqualified,Unqualified,ward,Adoka-Icho,North Central,Benue,Oturkpo,Adoka-Icho,,0,0,0.0
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,ward,Allan,North Central,Benue,Oturkpo,Allan,,3531,109,32.3945
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,ward,Allan,North Central,Benue,Oturkpo,Allan,,231,7,33.0
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Allan,North Central,Benue,Oturkpo,Allan,,1254,54,23.2222
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Allan,North Central,Benue,Oturkpo,Allan,,66,3,22.0
+2024/2025,Female,ALL,Private,JSS,,Qualified,Qualified,ward,Allan,North Central,Benue,Oturkpo,Allan,,1089,38,28.6579
+2024/2025,Female,Disabled,Private,JSS,,Qualified,Qualified,ward,Allan,North Central,Benue,Oturkpo,Allan,,66,2,33.0
+2024/2025,Female,ALL,Private,JSS,,Unqualified,Unqualified,ward,Allan,North Central,Benue,Oturkpo,Allan,,396,14,28.2857
+2024/2025,Female,Disabled,Private,JSS,,Unqualified,Unqualified,ward,Allan,North Central,Benue,Oturkpo,Allan,,33,1,33.0
+2024/2025,Female,ALL,Private,SSS,,Qualified,Qualified,ward,Allan,North Central,Benue,Oturkpo,Allan,,1023,35,29.2286
+2024/2025,Female,Disabled,Private,SSS,,Qualified,Qualified,ward,Allan,North Central,Benue,Oturkpo,Allan,,66,2,33.0
+2024/2025,Female,ALL,Private,SSS,,Unqualified,Unqualified,ward,Allan,North Central,Benue,Oturkpo,Allan,,363,12,30.25
+2024/2025,Female,Disabled,Private,SSS,,Unqualified,Unqualified,ward,Allan,North Central,Benue,Oturkpo,Allan,,33,1,33.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,ward,Allan,North Central,Benue,Oturkpo,Allan,,231,8,28.875
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,ward,Allan,North Central,Benue,Oturkpo,Allan,,0,0,0.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Allan,North Central,Benue,Oturkpo,Allan,,99,3,33.0
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Allan,North Central,Benue,Oturkpo,Allan,,0,0,0.0
+2024/2025,Female,ALL,Private,Vocational,,Qualified,Qualified,ward,Allan,North Central,Benue,Oturkpo,Allan,,198,7,28.2857
+2024/2025,Female,Disabled,Private,Vocational,,Qualified,Qualified,ward,Allan,North Central,Benue,Oturkpo,Allan,,0,0,0.0
+2024/2025,Female,ALL,Private,Vocational,,Unqualified,Unqualified,ward,Allan,North Central,Benue,Oturkpo,Allan,,66,2,33.0
+2024/2025,Female,Disabled,Private,Vocational,,Unqualified,Unqualified,ward,Allan,North Central,Benue,Oturkpo,Allan,,0,0,0.0
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,ward,Ikurav Tiev I,North Central,Benue,Katsina-Ala,Ikurav Tiev I,,3102,87,35.6552
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,ward,Ikurav Tiev I,North Central,Benue,Katsina-Ala,Ikurav Tiev I,,198,6,33.0
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Ikurav Tiev I,North Central,Benue,Katsina-Ala,Ikurav Tiev I,,1089,32,34.0312
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Ikurav Tiev I,North Central,Benue,Katsina-Ala,Ikurav Tiev I,,66,2,33.0
+2024/2025,Female,ALL,Private,JSS,,Qualified,Qualified,ward,Ikurav Tiev I,North Central,Benue,Katsina-Ala,Ikurav Tiev I,,957,29,33.0
+2024/2025,Female,Disabled,Private,JSS,,Qualified,Qualified,ward,Ikurav Tiev I,North Central,Benue,Katsina-Ala,Ikurav Tiev I,,66,2,33.0
+2024/2025,Female,ALL,Private,JSS,,Unqualified,Unqualified,ward,Ikurav Tiev I,North Central,Benue,Katsina-Ala,Ikurav Tiev I,,330,8,41.25
+2024/2025,Female,Disabled,Private,JSS,,Unqualified,Unqualified,ward,Ikurav Tiev I,North Central,Benue,Katsina-Ala,Ikurav Tiev I,,33,1,33.0
+2024/2025,Female,ALL,Private,SSS,,Qualified,Qualified,ward,Ikurav Tiev I,North Central,Benue,Katsina-Ala,Ikurav Tiev I,,891,34,26.2059
+2024/2025,Female,Disabled,Private,SSS,,Qualified,Qualified,ward,Ikurav Tiev I,North Central,Benue,Katsina-Ala,Ikurav Tiev I,,66,2,33.0
+2024/2025,Female,ALL,Private,SSS,,Unqualified,Unqualified,ward,Ikurav Tiev I,North Central,Benue,Katsina-Ala,Ikurav Tiev I,,330,10,33.0
+2024/2025,Female,Disabled,Private,SSS,,Unqualified,Unqualified,ward,Ikurav Tiev I,North Central,Benue,Katsina-Ala,Ikurav Tiev I,,33,1,33.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,ward,Ikurav Tiev I,North Central,Benue,Katsina-Ala,Ikurav Tiev I,,198,5,39.6
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,ward,Ikurav Tiev I,North Central,Benue,Katsina-Ala,Ikurav Tiev I,,0,0,0.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Ikurav Tiev I,North Central,Benue,Katsina-Ala,Ikurav Tiev I,,66,2,33.0
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Ikurav Tiev I,North Central,Benue,Katsina-Ala,Ikurav Tiev I,,0,0,0.0
+2024/2025,Female,ALL,Private,Vocational,,Qualified,Qualified,ward,Ikurav Tiev I,North Central,Benue,Katsina-Ala,Ikurav Tiev I,,165,6,27.5
+2024/2025,Female,Disabled,Private,Vocational,,Qualified,Qualified,ward,Ikurav Tiev I,North Central,Benue,Katsina-Ala,Ikurav Tiev I,,0,0,0.0
+2024/2025,Female,ALL,Private,Vocational,,Unqualified,Unqualified,ward,Ikurav Tiev I,North Central,Benue,Katsina-Ala,Ikurav Tiev I,,66,2,33.0
+2024/2025,Female,Disabled,Private,Vocational,,Unqualified,Unqualified,ward,Ikurav Tiev I,North Central,Benue,Katsina-Ala,Ikurav Tiev I,,0,0,0.0
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,ward,Ikurav Tiev II,North Central,Benue,Katsina-Ala,Ikurav Tiev II,,1716,54,31.7778
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,ward,Ikurav Tiev II,North Central,Benue,Katsina-Ala,Ikurav Tiev II,,99,3,33.0
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Ikurav Tiev II,North Central,Benue,Katsina-Ala,Ikurav Tiev II,,594,18,33.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Ikurav Tiev II,North Central,Benue,Katsina-Ala,Ikurav Tiev II,,33,1,33.0
+2024/2025,Female,ALL,Private,JSS,,Qualified,Qualified,ward,Ikurav Tiev II,North Central,Benue,Katsina-Ala,Ikurav Tiev II,,528,17,31.0588
+2024/2025,Female,Disabled,Private,JSS,,Qualified,Qualified,ward,Ikurav Tiev II,North Central,Benue,Katsina-Ala,Ikurav Tiev II,,33,1,33.0
+2024/2025,Female,ALL,Private,JSS,,Unqualified,Unqualified,ward,Ikurav Tiev II,North Central,Benue,Katsina-Ala,Ikurav Tiev II,,198,7,28.2857
+2024/2025,Female,Disabled,Private,JSS,,Unqualified,Unqualified,ward,Ikurav Tiev II,North Central,Benue,Katsina-Ala,Ikurav Tiev II,,0,0,0.0
+2024/2025,Female,ALL,Private,SSS,,Qualified,Qualified,ward,Ikurav Tiev II,North Central,Benue,Katsina-Ala,Ikurav Tiev II,,495,15,33.0
+2024/2025,Female,Disabled,Private,SSS,,Qualified,Qualified,ward,Ikurav Tiev II,North Central,Benue,Katsina-Ala,Ikurav Tiev II,,33,1,33.0
+2024/2025,Female,ALL,Private,SSS,,Unqualified,Unqualified,ward,Ikurav Tiev II,North Central,Benue,Katsina-Ala,Ikurav Tiev II,,165,5,33.0
+2024/2025,Female,Disabled,Private,SSS,,Unqualified,Unqualified,ward,Ikurav Tiev II,North Central,Benue,Katsina-Ala,Ikurav Tiev II,,0,0,0.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,ward,Ikurav Tiev II,North Central,Benue,Katsina-Ala,Ikurav Tiev II,,132,4,33.0
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,ward,Ikurav Tiev II,North Central,Benue,Katsina-Ala,Ikurav Tiev II,,0,0,0.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Ikurav Tiev II,North Central,Benue,Katsina-Ala,Ikurav Tiev II,,33,1,33.0
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Ikurav Tiev II,North Central,Benue,Katsina-Ala,Ikurav Tiev II,,0,0,0.0
+2024/2025,Female,ALL,Private,Vocational,,Qualified,Qualified,ward,Ikurav Tiev II,North Central,Benue,Katsina-Ala,Ikurav Tiev II,,99,4,24.75
+2024/2025,Female,Disabled,Private,Vocational,,Qualified,Qualified,ward,Ikurav Tiev II,North Central,Benue,Katsina-Ala,Ikurav Tiev II,,0,0,0.0
+2024/2025,Female,ALL,Private,Vocational,,Unqualified,Unqualified,ward,Ikurav Tiev II,North Central,Benue,Katsina-Ala,Ikurav Tiev II,,33,1,33.0
+2024/2025,Female,Disabled,Private,Vocational,,Unqualified,Unqualified,ward,Ikurav Tiev II,North Central,Benue,Katsina-Ala,Ikurav Tiev II,,0,0,0.0
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,ward,Iwar(Tongov I),North Central,Benue,Katsina-Ala,Iwar(Tongov I),,4026,127,31.7008
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,ward,Iwar(Tongov I),North Central,Benue,Katsina-Ala,Iwar(Tongov I),,264,8,33.0
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Iwar(Tongov I),North Central,Benue,Katsina-Ala,Iwar(Tongov I),,1419,42,33.7857
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Iwar(Tongov I),North Central,Benue,Katsina-Ala,Iwar(Tongov I),,99,3,33.0
+2024/2025,Female,ALL,Private,JSS,,Qualified,Qualified,ward,Iwar(Tongov I),North Central,Benue,Katsina-Ala,Iwar(Tongov I),,1254,50,25.08
+2024/2025,Female,Disabled,Private,JSS,,Qualified,Qualified,ward,Iwar(Tongov I),North Central,Benue,Katsina-Ala,Iwar(Tongov I),,66,2,33.0
+2024/2025,Female,ALL,Private,JSS,,Unqualified,Unqualified,ward,Iwar(Tongov I),North Central,Benue,Katsina-Ala,Iwar(Tongov I),,429,15,28.6
+2024/2025,Female,Disabled,Private,JSS,,Unqualified,Unqualified,ward,Iwar(Tongov I),North Central,Benue,Katsina-Ala,Iwar(Tongov I),,33,1,33.0
+2024/2025,Female,ALL,Private,SSS,,Qualified,Qualified,ward,Iwar(Tongov I),North Central,Benue,Katsina-Ala,Iwar(Tongov I),,1188,43,27.6279
+2024/2025,Female,Disabled,Private,SSS,,Qualified,Qualified,ward,Iwar(Tongov I),North Central,Benue,Katsina-Ala,Iwar(Tongov I),,66,2,33.0
+2024/2025,Female,ALL,Private,SSS,,Unqualified,Unqualified,ward,Iwar(Tongov I),North Central,Benue,Katsina-Ala,Iwar(Tongov I),,429,16,26.8125
+2024/2025,Female,Disabled,Private,SSS,,Unqualified,Unqualified,ward,Iwar(Tongov I),North Central,Benue,Katsina-Ala,Iwar(Tongov I),,33,1,33.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,ward,Iwar(Tongov I),North Central,Benue,Katsina-Ala,Iwar(Tongov I),,264,10,26.4
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,ward,Iwar(Tongov I),North Central,Benue,Katsina-Ala,Iwar(Tongov I),,33,1,33.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Iwar(Tongov I),North Central,Benue,Katsina-Ala,Iwar(Tongov I),,99,4,24.75
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Iwar(Tongov I),North Central,Benue,Katsina-Ala,Iwar(Tongov I),,0,0,0.0
+2024/2025,Female,ALL,Private,Vocational,,Qualified,Qualified,ward,Iwar(Tongov I),North Central,Benue,Katsina-Ala,Iwar(Tongov I),,198,7,28.2857
+2024/2025,Female,Disabled,Private,Vocational,,Qualified,Qualified,ward,Iwar(Tongov I),North Central,Benue,Katsina-Ala,Iwar(Tongov I),,0,0,0.0
+2024/2025,Female,ALL,Private,Vocational,,Unqualified,Unqualified,ward,Iwar(Tongov I),North Central,Benue,Katsina-Ala,Iwar(Tongov I),,66,2,33.0
+2024/2025,Female,Disabled,Private,Vocational,,Unqualified,Unqualified,ward,Iwar(Tongov I),North Central,Benue,Katsina-Ala,Iwar(Tongov I),,0,0,0.0
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,ward,Mbadede,North Central,Benue,Vandeikya,Mbadede,,2409,83,29.0241
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,ward,Mbadede,North Central,Benue,Vandeikya,Mbadede,,165,6,27.5
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Mbadede,North Central,Benue,Vandeikya,Mbadede,,858,26,33.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Mbadede,North Central,Benue,Vandeikya,Mbadede,,66,2,33.0
+2024/2025,Female,ALL,Private,JSS,,Qualified,Qualified,ward,Mbadede,North Central,Benue,Vandeikya,Mbadede,,759,27,28.1111
+2024/2025,Female,Disabled,Private,JSS,,Qualified,Qualified,ward,Mbadede,North Central,Benue,Vandeikya,Mbadede,,33,1,33.0
+2024/2025,Female,ALL,Private,JSS,,Unqualified,Unqualified,ward,Mbadede,North Central,Benue,Vandeikya,Mbadede,,264,7,37.7143
+2024/2025,Female,Disabled,Private,JSS,,Unqualified,Unqualified,ward,Mbadede,North Central,Benue,Vandeikya,Mbadede,,33,1,33.0
+2024/2025,Female,ALL,Private,SSS,,Qualified,Qualified,ward,Mbadede,North Central,Benue,Vandeikya,Mbadede,,726,23,31.5652
+2024/2025,Female,Disabled,Private,SSS,,Qualified,Qualified,ward,Mbadede,North Central,Benue,Vandeikya,Mbadede,,33,1,33.0
+2024/2025,Female,ALL,Private,SSS,,Unqualified,Unqualified,ward,Mbadede,North Central,Benue,Vandeikya,Mbadede,,264,7,37.7143
+2024/2025,Female,Disabled,Private,SSS,,Unqualified,Unqualified,ward,Mbadede,North Central,Benue,Vandeikya,Mbadede,,33,1,33.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,ward,Mbadede,North Central,Benue,Vandeikya,Mbadede,,165,6,27.5
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,ward,Mbadede,North Central,Benue,Vandeikya,Mbadede,,0,0,0.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Mbadede,North Central,Benue,Vandeikya,Mbadede,,66,2,33.0
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Mbadede,North Central,Benue,Vandeikya,Mbadede,,0,0,0.0
+2024/2025,Female,ALL,Private,Vocational,,Qualified,Qualified,ward,Mbadede,North Central,Benue,Vandeikya,Mbadede,,132,5,26.4
+2024/2025,Female,Disabled,Private,Vocational,,Qualified,Qualified,ward,Mbadede,North Central,Benue,Vandeikya,Mbadede,,0,0,0.0
+2024/2025,Female,ALL,Private,Vocational,,Unqualified,Unqualified,ward,Mbadede,North Central,Benue,Vandeikya,Mbadede,,33,1,33.0
+2024/2025,Female,Disabled,Private,Vocational,,Unqualified,Unqualified,ward,Mbadede,North Central,Benue,Vandeikya,Mbadede,,0,0,0.0
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,ward,Mbagbam,North Central,Benue,Vandeikya,Mbagbam,,1287,40,32.175
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,ward,Mbagbam,North Central,Benue,Vandeikya,Mbagbam,,99,3,33.0
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Mbagbam,North Central,Benue,Vandeikya,Mbagbam,,462,15,30.8
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Mbagbam,North Central,Benue,Vandeikya,Mbagbam,,33,1,33.0
+2024/2025,Female,ALL,Private,JSS,,Qualified,Qualified,ward,Mbagbam,North Central,Benue,Vandeikya,Mbagbam,,396,14,28.2857
+2024/2025,Female,Disabled,Private,JSS,,Qualified,Qualified,ward,Mbagbam,North Central,Benue,Vandeikya,Mbagbam,,33,1,33.0
+2024/2025,Female,ALL,Private,JSS,,Unqualified,Unqualified,ward,Mbagbam,North Central,Benue,Vandeikya,Mbagbam,,132,4,33.0
+2024/2025,Female,Disabled,Private,JSS,,Unqualified,Unqualified,ward,Mbagbam,North Central,Benue,Vandeikya,Mbagbam,,0,0,0.0
+2024/2025,Female,ALL,Private,SSS,,Qualified,Qualified,ward,Mbagbam,North Central,Benue,Vandeikya,Mbagbam,,363,12,30.25
+2024/2025,Female,Disabled,Private,SSS,,Qualified,Qualified,ward,Mbagbam,North Central,Benue,Vandeikya,Mbagbam,,33,1,33.0
+2024/2025,Female,ALL,Private,SSS,,Unqualified,Unqualified,ward,Mbagbam,North Central,Benue,Vandeikya,Mbagbam,,132,4,33.0
+2024/2025,Female,Disabled,Private,SSS,,Unqualified,Unqualified,ward,Mbagbam,North Central,Benue,Vandeikya,Mbagbam,,0,0,0.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,ward,Mbagbam,North Central,Benue,Vandeikya,Mbagbam,,99,3,33.0
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,ward,Mbagbam,North Central,Benue,Vandeikya,Mbagbam,,0,0,0.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Mbagbam,North Central,Benue,Vandeikya,Mbagbam,,33,1,33.0
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Mbagbam,North Central,Benue,Vandeikya,Mbagbam,,0,0,0.0
+2024/2025,Female,ALL,Private,Vocational,,Qualified,Qualified,ward,Mbagbam,North Central,Benue,Vandeikya,Mbagbam,,66,2,33.0
+2024/2025,Female,Disabled,Private,Vocational,,Qualified,Qualified,ward,Mbagbam,North Central,Benue,Vandeikya,Mbagbam,,0,0,0.0
+2024/2025,Female,ALL,Private,Vocational,,Unqualified,Unqualified,ward,Mbagbam,North Central,Benue,Vandeikya,Mbagbam,,33,1,33.0
+2024/2025,Female,Disabled,Private,Vocational,,Unqualified,Unqualified,ward,Mbagbam,North Central,Benue,Vandeikya,Mbagbam,,0,0,0.0
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,ward,Mbagbera,North Central,Benue,Vandeikya,Mbagbera,,1947,63,30.9048
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,ward,Mbagbera,North Central,Benue,Vandeikya,Mbagbera,,132,4,33.0
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Mbagbera,North Central,Benue,Vandeikya,Mbagbera,,693,22,31.5
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Mbagbera,North Central,Benue,Vandeikya,Mbagbera,,33,1,33.0
+2024/2025,Female,ALL,Private,JSS,,Qualified,Qualified,ward,Mbagbera,North Central,Benue,Vandeikya,Mbagbera,,594,16,37.125
+2024/2025,Female,Disabled,Private,JSS,,Qualified,Qualified,ward,Mbagbera,North Central,Benue,Vandeikya,Mbagbera,,33,1,33.0
+2024/2025,Female,ALL,Private,JSS,,Unqualified,Unqualified,ward,Mbagbera,North Central,Benue,Vandeikya,Mbagbera,,198,5,39.6
+2024/2025,Female,Disabled,Private,JSS,,Unqualified,Unqualified,ward,Mbagbera,North Central,Benue,Vandeikya,Mbagbera,,0,0,0.0
+2024/2025,Female,ALL,Private,SSS,,Qualified,Qualified,ward,Mbagbera,North Central,Benue,Vandeikya,Mbagbera,,561,22,25.5
+2024/2025,Female,Disabled,Private,SSS,,Qualified,Qualified,ward,Mbagbera,North Central,Benue,Vandeikya,Mbagbera,,33,1,33.0
+2024/2025,Female,ALL,Private,SSS,,Unqualified,Unqualified,ward,Mbagbera,North Central,Benue,Vandeikya,Mbagbera,,198,6,33.0
+2024/2025,Female,Disabled,Private,SSS,,Unqualified,Unqualified,ward,Mbagbera,North Central,Benue,Vandeikya,Mbagbera,,0,0,0.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,ward,Mbagbera,North Central,Benue,Vandeikya,Mbagbera,,132,5,26.4
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,ward,Mbagbera,North Central,Benue,Vandeikya,Mbagbera,,0,0,0.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Mbagbera,North Central,Benue,Vandeikya,Mbagbera,,33,1,33.0
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Mbagbera,North Central,Benue,Vandeikya,Mbagbera,,0,0,0.0
+2024/2025,Female,ALL,Private,Vocational,,Qualified,Qualified,ward,Mbagbera,North Central,Benue,Vandeikya,Mbagbera,,99,3,33.0
+2024/2025,Female,Disabled,Private,Vocational,,Qualified,Qualified,ward,Mbagbera,North Central,Benue,Vandeikya,Mbagbera,,0,0,0.0
+2024/2025,Female,ALL,Private,Vocational,,Unqualified,Unqualified,ward,Mbagbera,North Central,Benue,Vandeikya,Mbagbera,,33,1,33.0
+2024/2025,Female,Disabled,Private,Vocational,,Unqualified,Unqualified,ward,Mbagbera,North Central,Benue,Vandeikya,Mbagbera,,0,0,0.0
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,ward,Gbk/Central Market,North Central,Benue,Gboko,Gbk/Central Market,,3795,154,24.6429
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,ward,Gbk/Central Market,North Central,Benue,Gboko,Gbk/Central Market,,231,9,25.6667
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Gbk/Central Market,North Central,Benue,Gboko,Gbk/Central Market,,1353,52,26.0192
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Gbk/Central Market,North Central,Benue,Gboko,Gbk/Central Market,,99,4,24.75
+2024/2025,Male,ALL,Private,JSS,,Qualified,Qualified,ward,Gbk/Central Market,North Central,Benue,Gboko,Gbk/Central Market,,1188,42,28.2857
+2024/2025,Male,Disabled,Private,JSS,,Qualified,Qualified,ward,Gbk/Central Market,North Central,Benue,Gboko,Gbk/Central Market,,66,2,33.0
+2024/2025,Male,ALL,Private,JSS,,Unqualified,Unqualified,ward,Gbk/Central Market,North Central,Benue,Gboko,Gbk/Central Market,,429,13,33.0
+2024/2025,Male,Disabled,Private,JSS,,Unqualified,Unqualified,ward,Gbk/Central Market,North Central,Benue,Gboko,Gbk/Central Market,,33,1,33.0
+2024/2025,Male,ALL,Private,SSS,,Qualified,Qualified,ward,Gbk/Central Market,North Central,Benue,Gboko,Gbk/Central Market,,1122,40,28.05
+2024/2025,Male,Disabled,Private,SSS,,Qualified,Qualified,ward,Gbk/Central Market,North Central,Benue,Gboko,Gbk/Central Market,,66,2,33.0
+2024/2025,Male,ALL,Private,SSS,,Unqualified,Unqualified,ward,Gbk/Central Market,North Central,Benue,Gboko,Gbk/Central Market,,396,15,26.4
+2024/2025,Male,Disabled,Private,SSS,,Unqualified,Unqualified,ward,Gbk/Central Market,North Central,Benue,Gboko,Gbk/Central Market,,33,1,33.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,ward,Gbk/Central Market,North Central,Benue,Gboko,Gbk/Central Market,,264,9,29.3333
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,ward,Gbk/Central Market,North Central,Benue,Gboko,Gbk/Central Market,,33,1,33.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Gbk/Central Market,North Central,Benue,Gboko,Gbk/Central Market,,99,3,33.0
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Gbk/Central Market,North Central,Benue,Gboko,Gbk/Central Market,,0,0,0.0
+2024/2025,Male,ALL,Private,Vocational,,Qualified,Qualified,ward,Gbk/Central Market,North Central,Benue,Gboko,Gbk/Central Market,,198,6,33.0
+2024/2025,Male,Disabled,Private,Vocational,,Qualified,Qualified,ward,Gbk/Central Market,North Central,Benue,Gboko,Gbk/Central Market,,0,0,0.0
+2024/2025,Male,ALL,Private,Vocational,,Unqualified,Unqualified,ward,Gbk/Central Market,North Central,Benue,Gboko,Gbk/Central Market,,66,2,33.0
+2024/2025,Male,Disabled,Private,Vocational,,Unqualified,Unqualified,ward,Gbk/Central Market,North Central,Benue,Gboko,Gbk/Central Market,,0,0,0.0
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,ward,Gboko East,North Central,Benue,Gboko,Gboko East,,1980,60,33.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,ward,Gboko East,North Central,Benue,Gboko,Gboko East,,132,4,33.0
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Gboko East,North Central,Benue,Gboko,Gboko East,,693,23,30.1304
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Gboko East,North Central,Benue,Gboko,Gboko East,,33,1,33.0
+2024/2025,Male,ALL,Private,JSS,,Qualified,Qualified,ward,Gboko East,North Central,Benue,Gboko,Gboko East,,627,16,39.1875
+2024/2025,Male,Disabled,Private,JSS,,Qualified,Qualified,ward,Gboko East,North Central,Benue,Gboko,Gboko East,,33,1,33.0
+2024/2025,Male,ALL,Private,JSS,,Unqualified,Unqualified,ward,Gboko East,North Central,Benue,Gboko,Gboko East,,231,7,33.0
+2024/2025,Male,Disabled,Private,JSS,,Unqualified,Unqualified,ward,Gboko East,North Central,Benue,Gboko,Gboko East,,0,0,0.0
+2024/2025,Male,ALL,Private,SSS,,Qualified,Qualified,ward,Gboko East,North Central,Benue,Gboko,Gboko East,,561,15,37.4
+2024/2025,Male,Disabled,Private,SSS,,Qualified,Qualified,ward,Gboko East,North Central,Benue,Gboko,Gboko East,,33,1,33.0
+2024/2025,Male,ALL,Private,SSS,,Unqualified,Unqualified,ward,Gboko East,North Central,Benue,Gboko,Gboko East,,198,7,28.2857
+2024/2025,Male,Disabled,Private,SSS,,Unqualified,Unqualified,ward,Gboko East,North Central,Benue,Gboko,Gboko East,,0,0,0.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,ward,Gboko East,North Central,Benue,Gboko,Gboko East,,132,5,26.4
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,ward,Gboko East,North Central,Benue,Gboko,Gboko East,,0,0,0.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Gboko East,North Central,Benue,Gboko,Gboko East,,33,1,33.0
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Gboko East,North Central,Benue,Gboko,Gboko East,,0,0,0.0
+2024/2025,Male,ALL,Private,Vocational,,Qualified,Qualified,ward,Gboko East,North Central,Benue,Gboko,Gboko East,,99,3,33.0
+2024/2025,Male,Disabled,Private,Vocational,,Qualified,Qualified,ward,Gboko East,North Central,Benue,Gboko,Gboko East,,0,0,0.0
+2024/2025,Male,ALL,Private,Vocational,,Unqualified,Unqualified,ward,Gboko East,North Central,Benue,Gboko,Gboko East,,33,1,33.0
+2024/2025,Male,Disabled,Private,Vocational,,Unqualified,Unqualified,ward,Gboko East,North Central,Benue,Gboko,Gboko East,,0,0,0.0
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,ward,Gboko North West,North Central,Benue,Gboko,Gboko North West,,2805,96,29.2188
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,ward,Gboko North West,North Central,Benue,Gboko,Gboko North West,,198,7,28.2857
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Gboko North West,North Central,Benue,Gboko,Gboko North West,,990,25,39.6
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Gboko North West,North Central,Benue,Gboko,Gboko North West,,66,2,33.0
+2024/2025,Male,ALL,Private,JSS,,Qualified,Qualified,ward,Gboko North West,North Central,Benue,Gboko,Gboko North West,,891,23,38.7391
+2024/2025,Male,Disabled,Private,JSS,,Qualified,Qualified,ward,Gboko North West,North Central,Benue,Gboko,Gboko North West,,66,2,33.0
+2024/2025,Male,ALL,Private,JSS,,Unqualified,Unqualified,ward,Gboko North West,North Central,Benue,Gboko,Gboko North West,,297,11,27.0
+2024/2025,Male,Disabled,Private,JSS,,Unqualified,Unqualified,ward,Gboko North West,North Central,Benue,Gboko,Gboko North West,,33,1,33.0
+2024/2025,Male,ALL,Private,SSS,,Qualified,Qualified,ward,Gboko North West,North Central,Benue,Gboko,Gboko North West,,825,30,27.5
+2024/2025,Male,Disabled,Private,SSS,,Qualified,Qualified,ward,Gboko North West,North Central,Benue,Gboko,Gboko North West,,66,2,33.0
+2024/2025,Male,ALL,Private,SSS,,Unqualified,Unqualified,ward,Gboko North West,North Central,Benue,Gboko,Gboko North West,,297,9,33.0
+2024/2025,Male,Disabled,Private,SSS,,Unqualified,Unqualified,ward,Gboko North West,North Central,Benue,Gboko,Gboko North West,,33,1,33.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,ward,Gboko North West,North Central,Benue,Gboko,Gboko North West,,198,6,33.0
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,ward,Gboko North West,North Central,Benue,Gboko,Gboko North West,,0,0,0.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Gboko North West,North Central,Benue,Gboko,Gboko North West,,66,2,33.0
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Gboko North West,North Central,Benue,Gboko,Gboko North West,,0,0,0.0
+2024/2025,Male,ALL,Private,Vocational,,Qualified,Qualified,ward,Gboko North West,North Central,Benue,Gboko,Gboko North West,,132,5,26.4
+2024/2025,Male,Disabled,Private,Vocational,,Qualified,Qualified,ward,Gboko North West,North Central,Benue,Gboko,Gboko North West,,0,0,0.0
+2024/2025,Male,ALL,Private,Vocational,,Unqualified,Unqualified,ward,Gboko North West,North Central,Benue,Gboko,Gboko North West,,66,2,33.0
+2024/2025,Male,Disabled,Private,Vocational,,Unqualified,Unqualified,ward,Gboko North West,North Central,Benue,Gboko,Gboko North West,,0,0,0.0
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,ward,Agan,North Central,Benue,Makurdi,Agan,,1089,33,33.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,ward,Agan,North Central,Benue,Makurdi,Agan,,66,2,33.0
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Agan,North Central,Benue,Makurdi,Agan,,363,10,36.3
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Agan,North Central,Benue,Makurdi,Agan,,33,1,33.0
+2024/2025,Male,ALL,Private,JSS,,Qualified,Qualified,ward,Agan,North Central,Benue,Makurdi,Agan,,330,12,27.5
+2024/2025,Male,Disabled,Private,JSS,,Qualified,Qualified,ward,Agan,North Central,Benue,Makurdi,Agan,,33,1,33.0
+2024/2025,Male,ALL,Private,JSS,,Unqualified,Unqualified,ward,Agan,North Central,Benue,Makurdi,Agan,,132,4,33.0
+2024/2025,Male,Disabled,Private,JSS,,Unqualified,Unqualified,ward,Agan,North Central,Benue,Makurdi,Agan,,0,0,0.0
+2024/2025,Male,ALL,Private,SSS,,Qualified,Qualified,ward,Agan,North Central,Benue,Makurdi,Agan,,330,9,36.6667
+2024/2025,Male,Disabled,Private,SSS,,Qualified,Qualified,ward,Agan,North Central,Benue,Makurdi,Agan,,33,1,33.0
+2024/2025,Male,ALL,Private,SSS,,Unqualified,Unqualified,ward,Agan,North Central,Benue,Makurdi,Agan,,99,4,24.75
+2024/2025,Male,Disabled,Private,SSS,,Unqualified,Unqualified,ward,Agan,North Central,Benue,Makurdi,Agan,,0,0,0.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,ward,Agan,North Central,Benue,Makurdi,Agan,,66,2,33.0
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,ward,Agan,North Central,Benue,Makurdi,Agan,,0,0,0.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Agan,North Central,Benue,Makurdi,Agan,,33,1,33.0
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Agan,North Central,Benue,Makurdi,Agan,,0,0,0.0
+2024/2025,Male,ALL,Private,Vocational,,Qualified,Qualified,ward,Agan,North Central,Benue,Makurdi,Agan,,66,2,33.0
+2024/2025,Male,Disabled,Private,Vocational,,Qualified,Qualified,ward,Agan,North Central,Benue,Makurdi,Agan,,0,0,0.0
+2024/2025,Male,ALL,Private,Vocational,,Unqualified,Unqualified,ward,Agan,North Central,Benue,Makurdi,Agan,,33,1,33.0
+2024/2025,Male,Disabled,Private,Vocational,,Unqualified,Unqualified,ward,Agan,North Central,Benue,Makurdi,Agan,,0,0,0.0
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,ward,Ankpa/Wadata,North Central,Benue,Makurdi,Ankpa/Wadata,,2739,88,31.125
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,ward,Ankpa/Wadata,North Central,Benue,Makurdi,Ankpa/Wadata,,165,5,33.0
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Ankpa/Wadata,North Central,Benue,Makurdi,Ankpa/Wadata,,957,26,36.8077
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Ankpa/Wadata,North Central,Benue,Makurdi,Ankpa/Wadata,,66,2,33.0
+2024/2025,Male,ALL,Private,JSS,,Qualified,Qualified,ward,Ankpa/Wadata,North Central,Benue,Makurdi,Ankpa/Wadata,,858,32,26.8125
+2024/2025,Male,Disabled,Private,JSS,,Qualified,Qualified,ward,Ankpa/Wadata,North Central,Benue,Makurdi,Ankpa/Wadata,,66,2,33.0
+2024/2025,Male,ALL,Private,JSS,,Unqualified,Unqualified,ward,Ankpa/Wadata,North Central,Benue,Makurdi,Ankpa/Wadata,,297,11,27.0
+2024/2025,Male,Disabled,Private,JSS,,Unqualified,Unqualified,ward,Ankpa/Wadata,North Central,Benue,Makurdi,Ankpa/Wadata,,33,1,33.0
+2024/2025,Male,ALL,Private,SSS,,Qualified,Qualified,ward,Ankpa/Wadata,North Central,Benue,Makurdi,Ankpa/Wadata,,792,26,30.4615
+2024/2025,Male,Disabled,Private,SSS,,Qualified,Qualified,ward,Ankpa/Wadata,North Central,Benue,Makurdi,Ankpa/Wadata,,66,2,33.0
+2024/2025,Male,ALL,Private,SSS,,Unqualified,Unqualified,ward,Ankpa/Wadata,North Central,Benue,Makurdi,Ankpa/Wadata,,297,9,33.0
+2024/2025,Male,Disabled,Private,SSS,,Unqualified,Unqualified,ward,Ankpa/Wadata,North Central,Benue,Makurdi,Ankpa/Wadata,,33,1,33.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,ward,Ankpa/Wadata,North Central,Benue,Makurdi,Ankpa/Wadata,,198,7,28.2857
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,ward,Ankpa/Wadata,North Central,Benue,Makurdi,Ankpa/Wadata,,0,0,0.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Ankpa/Wadata,North Central,Benue,Makurdi,Ankpa/Wadata,,66,2,33.0
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Ankpa/Wadata,North Central,Benue,Makurdi,Ankpa/Wadata,,0,0,0.0
+2024/2025,Male,ALL,Private,Vocational,,Qualified,Qualified,ward,Ankpa/Wadata,North Central,Benue,Makurdi,Ankpa/Wadata,,132,5,26.4
+2024/2025,Male,Disabled,Private,Vocational,,Qualified,Qualified,ward,Ankpa/Wadata,North Central,Benue,Makurdi,Ankpa/Wadata,,0,0,0.0
+2024/2025,Male,ALL,Private,Vocational,,Unqualified,Unqualified,ward,Ankpa/Wadata,North Central,Benue,Makurdi,Ankpa/Wadata,,66,2,33.0
+2024/2025,Male,Disabled,Private,Vocational,,Unqualified,Unqualified,ward,Ankpa/Wadata,North Central,Benue,Makurdi,Ankpa/Wadata,,0,0,0.0
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,ward,Bar,North Central,Benue,Makurdi,Bar,,2046,80,25.575
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,ward,Bar,North Central,Benue,Makurdi,Bar,,132,5,26.4
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Bar,North Central,Benue,Makurdi,Bar,,726,25,29.04
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Bar,North Central,Benue,Makurdi,Bar,,33,1,33.0
+2024/2025,Male,ALL,Private,JSS,,Qualified,Qualified,ward,Bar,North Central,Benue,Makurdi,Bar,,627,20,31.35
+2024/2025,Male,Disabled,Private,JSS,,Qualified,Qualified,ward,Bar,North Central,Benue,Makurdi,Bar,,33,1,33.0
+2024/2025,Male,ALL,Private,JSS,,Unqualified,Unqualified,ward,Bar,North Central,Benue,Makurdi,Bar,,231,9,25.6667
+2024/2025,Male,Disabled,Private,JSS,,Unqualified,Unqualified,ward,Bar,North Central,Benue,Makurdi,Bar,,0,0,0.0
+2024/2025,Male,ALL,Private,SSS,,Qualified,Qualified,ward,Bar,North Central,Benue,Makurdi,Bar,,594,21,28.2857
+2024/2025,Male,Disabled,Private,SSS,,Qualified,Qualified,ward,Bar,North Central,Benue,Makurdi,Bar,,33,1,33.0
+2024/2025,Male,ALL,Private,SSS,,Unqualified,Unqualified,ward,Bar,North Central,Benue,Makurdi,Bar,,198,7,28.2857
+2024/2025,Male,Disabled,Private,SSS,,Unqualified,Unqualified,ward,Bar,North Central,Benue,Makurdi,Bar,,0,0,0.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,ward,Bar,North Central,Benue,Makurdi,Bar,,132,4,33.0
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,ward,Bar,North Central,Benue,Makurdi,Bar,,0,0,0.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Bar,North Central,Benue,Makurdi,Bar,,66,2,33.0
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Bar,North Central,Benue,Makurdi,Bar,,0,0,0.0
+2024/2025,Male,ALL,Private,Vocational,,Qualified,Qualified,ward,Bar,North Central,Benue,Makurdi,Bar,,99,4,24.75
+2024/2025,Male,Disabled,Private,Vocational,,Qualified,Qualified,ward,Bar,North Central,Benue,Makurdi,Bar,,0,0,0.0
+2024/2025,Male,ALL,Private,Vocational,,Unqualified,Unqualified,ward,Bar,North Central,Benue,Makurdi,Bar,,33,1,33.0
+2024/2025,Male,Disabled,Private,Vocational,,Unqualified,Unqualified,ward,Bar,North Central,Benue,Makurdi,Bar,,0,0,0.0
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,ward,Adoka-Haje,North Central,Benue,Oturkpo,Adoka-Haje,,1650,58,28.4483
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,ward,Adoka-Haje,North Central,Benue,Oturkpo,Adoka-Haje,,99,3,33.0
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Adoka-Haje,North Central,Benue,Oturkpo,Adoka-Haje,,594,20,29.7
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Adoka-Haje,North Central,Benue,Oturkpo,Adoka-Haje,,33,1,33.0
+2024/2025,Male,ALL,Private,JSS,,Qualified,Qualified,ward,Adoka-Haje,North Central,Benue,Oturkpo,Adoka-Haje,,528,17,31.0588
+2024/2025,Male,Disabled,Private,JSS,,Qualified,Qualified,ward,Adoka-Haje,North Central,Benue,Oturkpo,Adoka-Haje,,33,1,33.0
+2024/2025,Male,ALL,Private,JSS,,Unqualified,Unqualified,ward,Adoka-Haje,North Central,Benue,Oturkpo,Adoka-Haje,,165,4,41.25
+2024/2025,Male,Disabled,Private,JSS,,Unqualified,Unqualified,ward,Adoka-Haje,North Central,Benue,Oturkpo,Adoka-Haje,,0,0,0.0
+2024/2025,Male,ALL,Private,SSS,,Qualified,Qualified,ward,Adoka-Haje,North Central,Benue,Oturkpo,Adoka-Haje,,495,13,38.0769
+2024/2025,Male,Disabled,Private,SSS,,Qualified,Qualified,ward,Adoka-Haje,North Central,Benue,Oturkpo,Adoka-Haje,,33,1,33.0
+2024/2025,Male,ALL,Private,SSS,,Unqualified,Unqualified,ward,Adoka-Haje,North Central,Benue,Oturkpo,Adoka-Haje,,165,6,27.5
+2024/2025,Male,Disabled,Private,SSS,,Unqualified,Unqualified,ward,Adoka-Haje,North Central,Benue,Oturkpo,Adoka-Haje,,0,0,0.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,ward,Adoka-Haje,North Central,Benue,Oturkpo,Adoka-Haje,,99,3,33.0
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,ward,Adoka-Haje,North Central,Benue,Oturkpo,Adoka-Haje,,0,0,0.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Adoka-Haje,North Central,Benue,Oturkpo,Adoka-Haje,,33,1,33.0
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Adoka-Haje,North Central,Benue,Oturkpo,Adoka-Haje,,0,0,0.0
+2024/2025,Male,ALL,Private,Vocational,,Qualified,Qualified,ward,Adoka-Haje,North Central,Benue,Oturkpo,Adoka-Haje,,99,2,49.5
+2024/2025,Male,Disabled,Private,Vocational,,Qualified,Qualified,ward,Adoka-Haje,North Central,Benue,Oturkpo,Adoka-Haje,,0,0,0.0
+2024/2025,Male,ALL,Private,Vocational,,Unqualified,Unqualified,ward,Adoka-Haje,North Central,Benue,Oturkpo,Adoka-Haje,,33,1,33.0
+2024/2025,Male,Disabled,Private,Vocational,,Unqualified,Unqualified,ward,Adoka-Haje,North Central,Benue,Oturkpo,Adoka-Haje,,0,0,0.0
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,ward,Adoka-Icho,North Central,Benue,Oturkpo,Adoka-Icho,,1518,58,26.1724
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,ward,Adoka-Icho,North Central,Benue,Oturkpo,Adoka-Icho,,99,4,24.75
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Adoka-Icho,North Central,Benue,Oturkpo,Adoka-Icho,,528,16,33.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Adoka-Icho,North Central,Benue,Oturkpo,Adoka-Icho,,33,1,33.0
+2024/2025,Male,ALL,Private,JSS,,Qualified,Qualified,ward,Adoka-Icho,North Central,Benue,Oturkpo,Adoka-Icho,,462,19,24.3158
+2024/2025,Male,Disabled,Private,JSS,,Qualified,Qualified,ward,Adoka-Icho,North Central,Benue,Oturkpo,Adoka-Icho,,33,1,33.0
+2024/2025,Male,ALL,Private,JSS,,Unqualified,Unqualified,ward,Adoka-Icho,North Central,Benue,Oturkpo,Adoka-Icho,,165,4,41.25
+2024/2025,Male,Disabled,Private,JSS,,Unqualified,Unqualified,ward,Adoka-Icho,North Central,Benue,Oturkpo,Adoka-Icho,,0,0,0.0
+2024/2025,Male,ALL,Private,SSS,,Qualified,Qualified,ward,Adoka-Icho,North Central,Benue,Oturkpo,Adoka-Icho,,429,14,30.6429
+2024/2025,Male,Disabled,Private,SSS,,Qualified,Qualified,ward,Adoka-Icho,North Central,Benue,Oturkpo,Adoka-Icho,,33,1,33.0
+2024/2025,Male,ALL,Private,SSS,,Unqualified,Unqualified,ward,Adoka-Icho,North Central,Benue,Oturkpo,Adoka-Icho,,165,5,33.0
+2024/2025,Male,Disabled,Private,SSS,,Unqualified,Unqualified,ward,Adoka-Icho,North Central,Benue,Oturkpo,Adoka-Icho,,0,0,0.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,ward,Adoka-Icho,North Central,Benue,Oturkpo,Adoka-Icho,,99,4,24.75
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,ward,Adoka-Icho,North Central,Benue,Oturkpo,Adoka-Icho,,0,0,0.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Adoka-Icho,North Central,Benue,Oturkpo,Adoka-Icho,,33,1,33.0
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Adoka-Icho,North Central,Benue,Oturkpo,Adoka-Icho,,0,0,0.0
+2024/2025,Male,ALL,Private,Vocational,,Qualified,Qualified,ward,Adoka-Icho,North Central,Benue,Oturkpo,Adoka-Icho,,66,2,33.0
+2024/2025,Male,Disabled,Private,Vocational,,Qualified,Qualified,ward,Adoka-Icho,North Central,Benue,Oturkpo,Adoka-Icho,,0,0,0.0
+2024/2025,Male,ALL,Private,Vocational,,Unqualified,Unqualified,ward,Adoka-Icho,North Central,Benue,Oturkpo,Adoka-Icho,,33,1,33.0
+2024/2025,Male,Disabled,Private,Vocational,,Unqualified,Unqualified,ward,Adoka-Icho,North Central,Benue,Oturkpo,Adoka-Icho,,0,0,0.0
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,ward,Allan,North Central,Benue,Oturkpo,Allan,,2442,91,26.8352
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,ward,Allan,North Central,Benue,Oturkpo,Allan,,165,6,27.5
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Allan,North Central,Benue,Oturkpo,Allan,,858,29,29.5862
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Allan,North Central,Benue,Oturkpo,Allan,,66,2,33.0
+2024/2025,Male,ALL,Private,JSS,,Qualified,Qualified,ward,Allan,North Central,Benue,Oturkpo,Allan,,759,25,30.36
+2024/2025,Male,Disabled,Private,JSS,,Qualified,Qualified,ward,Allan,North Central,Benue,Oturkpo,Allan,,33,1,33.0
+2024/2025,Male,ALL,Private,JSS,,Unqualified,Unqualified,ward,Allan,North Central,Benue,Oturkpo,Allan,,264,6,44.0
+2024/2025,Male,Disabled,Private,JSS,,Unqualified,Unqualified,ward,Allan,North Central,Benue,Oturkpo,Allan,,33,1,33.0
+2024/2025,Male,ALL,Private,SSS,,Qualified,Qualified,ward,Allan,North Central,Benue,Oturkpo,Allan,,726,23,31.5652
+2024/2025,Male,Disabled,Private,SSS,,Qualified,Qualified,ward,Allan,North Central,Benue,Oturkpo,Allan,,33,1,33.0
+2024/2025,Male,ALL,Private,SSS,,Unqualified,Unqualified,ward,Allan,North Central,Benue,Oturkpo,Allan,,264,7,37.7143
+2024/2025,Male,Disabled,Private,SSS,,Unqualified,Unqualified,ward,Allan,North Central,Benue,Oturkpo,Allan,,33,1,33.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,ward,Allan,North Central,Benue,Oturkpo,Allan,,165,6,27.5
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,ward,Allan,North Central,Benue,Oturkpo,Allan,,0,0,0.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Allan,North Central,Benue,Oturkpo,Allan,,66,2,33.0
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Allan,North Central,Benue,Oturkpo,Allan,,0,0,0.0
+2024/2025,Male,ALL,Private,Vocational,,Qualified,Qualified,ward,Allan,North Central,Benue,Oturkpo,Allan,,132,5,26.4
+2024/2025,Male,Disabled,Private,Vocational,,Qualified,Qualified,ward,Allan,North Central,Benue,Oturkpo,Allan,,0,0,0.0
+2024/2025,Male,ALL,Private,Vocational,,Unqualified,Unqualified,ward,Allan,North Central,Benue,Oturkpo,Allan,,33,1,33.0
+2024/2025,Male,Disabled,Private,Vocational,,Unqualified,Unqualified,ward,Allan,North Central,Benue,Oturkpo,Allan,,0,0,0.0
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,ward,Ikurav Tiev I,North Central,Benue,Katsina-Ala,Ikurav Tiev I,,2112,70,30.1714
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,ward,Ikurav Tiev I,North Central,Benue,Katsina-Ala,Ikurav Tiev I,,132,4,33.0
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Ikurav Tiev I,North Central,Benue,Katsina-Ala,Ikurav Tiev I,,759,20,37.95
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Ikurav Tiev I,North Central,Benue,Katsina-Ala,Ikurav Tiev I,,33,1,33.0
+2024/2025,Male,ALL,Private,JSS,,Qualified,Qualified,ward,Ikurav Tiev I,North Central,Benue,Katsina-Ala,Ikurav Tiev I,,660,24,27.5
+2024/2025,Male,Disabled,Private,JSS,,Qualified,Qualified,ward,Ikurav Tiev I,North Central,Benue,Katsina-Ala,Ikurav Tiev I,,33,1,33.0
+2024/2025,Male,ALL,Private,JSS,,Unqualified,Unqualified,ward,Ikurav Tiev I,North Central,Benue,Katsina-Ala,Ikurav Tiev I,,231,7,33.0
+2024/2025,Male,Disabled,Private,JSS,,Unqualified,Unqualified,ward,Ikurav Tiev I,North Central,Benue,Katsina-Ala,Ikurav Tiev I,,0,0,0.0
+2024/2025,Male,ALL,Private,SSS,,Qualified,Qualified,ward,Ikurav Tiev I,North Central,Benue,Katsina-Ala,Ikurav Tiev I,,627,23,27.2609
+2024/2025,Male,Disabled,Private,SSS,,Qualified,Qualified,ward,Ikurav Tiev I,North Central,Benue,Katsina-Ala,Ikurav Tiev I,,33,1,33.0
+2024/2025,Male,ALL,Private,SSS,,Unqualified,Unqualified,ward,Ikurav Tiev I,North Central,Benue,Katsina-Ala,Ikurav Tiev I,,231,8,28.875
+2024/2025,Male,Disabled,Private,SSS,,Unqualified,Unqualified,ward,Ikurav Tiev I,North Central,Benue,Katsina-Ala,Ikurav Tiev I,,0,0,0.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,ward,Ikurav Tiev I,North Central,Benue,Katsina-Ala,Ikurav Tiev I,,132,5,26.4
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,ward,Ikurav Tiev I,North Central,Benue,Katsina-Ala,Ikurav Tiev I,,0,0,0.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Ikurav Tiev I,North Central,Benue,Katsina-Ala,Ikurav Tiev I,,66,2,33.0
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Ikurav Tiev I,North Central,Benue,Katsina-Ala,Ikurav Tiev I,,0,0,0.0
+2024/2025,Male,ALL,Private,Vocational,,Qualified,Qualified,ward,Ikurav Tiev I,North Central,Benue,Katsina-Ala,Ikurav Tiev I,,99,4,24.75
+2024/2025,Male,Disabled,Private,Vocational,,Qualified,Qualified,ward,Ikurav Tiev I,North Central,Benue,Katsina-Ala,Ikurav Tiev I,,0,0,0.0
+2024/2025,Male,ALL,Private,Vocational,,Unqualified,Unqualified,ward,Ikurav Tiev I,North Central,Benue,Katsina-Ala,Ikurav Tiev I,,33,1,33.0
+2024/2025,Male,Disabled,Private,Vocational,,Unqualified,Unqualified,ward,Ikurav Tiev I,North Central,Benue,Katsina-Ala,Ikurav Tiev I,,0,0,0.0
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,ward,Ikurav Tiev II,North Central,Benue,Katsina-Ala,Ikurav Tiev II,,1188,44,27.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,ward,Ikurav Tiev II,North Central,Benue,Katsina-Ala,Ikurav Tiev II,,66,2,33.0
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Ikurav Tiev II,North Central,Benue,Katsina-Ala,Ikurav Tiev II,,429,12,35.75
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Ikurav Tiev II,North Central,Benue,Katsina-Ala,Ikurav Tiev II,,33,1,33.0
+2024/2025,Male,ALL,Private,JSS,,Qualified,Qualified,ward,Ikurav Tiev II,North Central,Benue,Katsina-Ala,Ikurav Tiev II,,363,12,30.25
+2024/2025,Male,Disabled,Private,JSS,,Qualified,Qualified,ward,Ikurav Tiev II,North Central,Benue,Katsina-Ala,Ikurav Tiev II,,33,1,33.0
+2024/2025,Male,ALL,Private,JSS,,Unqualified,Unqualified,ward,Ikurav Tiev II,North Central,Benue,Katsina-Ala,Ikurav Tiev II,,132,4,33.0
+2024/2025,Male,Disabled,Private,JSS,,Unqualified,Unqualified,ward,Ikurav Tiev II,North Central,Benue,Katsina-Ala,Ikurav Tiev II,,0,0,0.0
+2024/2025,Male,ALL,Private,SSS,,Qualified,Qualified,ward,Ikurav Tiev II,North Central,Benue,Katsina-Ala,Ikurav Tiev II,,363,10,36.3
+2024/2025,Male,Disabled,Private,SSS,,Qualified,Qualified,ward,Ikurav Tiev II,North Central,Benue,Katsina-Ala,Ikurav Tiev II,,33,1,33.0
+2024/2025,Male,ALL,Private,SSS,,Unqualified,Unqualified,ward,Ikurav Tiev II,North Central,Benue,Katsina-Ala,Ikurav Tiev II,,132,4,33.0
+2024/2025,Male,Disabled,Private,SSS,,Unqualified,Unqualified,ward,Ikurav Tiev II,North Central,Benue,Katsina-Ala,Ikurav Tiev II,,0,0,0.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,ward,Ikurav Tiev II,North Central,Benue,Katsina-Ala,Ikurav Tiev II,,66,3,22.0
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,ward,Ikurav Tiev II,North Central,Benue,Katsina-Ala,Ikurav Tiev II,,0,0,0.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Ikurav Tiev II,North Central,Benue,Katsina-Ala,Ikurav Tiev II,,33,1,33.0
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Ikurav Tiev II,North Central,Benue,Katsina-Ala,Ikurav Tiev II,,0,0,0.0
+2024/2025,Male,ALL,Private,Vocational,,Qualified,Qualified,ward,Ikurav Tiev II,North Central,Benue,Katsina-Ala,Ikurav Tiev II,,66,2,33.0
+2024/2025,Male,Disabled,Private,Vocational,,Qualified,Qualified,ward,Ikurav Tiev II,North Central,Benue,Katsina-Ala,Ikurav Tiev II,,0,0,0.0
+2024/2025,Male,ALL,Private,Vocational,,Unqualified,Unqualified,ward,Ikurav Tiev II,North Central,Benue,Katsina-Ala,Ikurav Tiev II,,33,1,33.0
+2024/2025,Male,Disabled,Private,Vocational,,Unqualified,Unqualified,ward,Ikurav Tiev II,North Central,Benue,Katsina-Ala,Ikurav Tiev II,,0,0,0.0
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,ward,Iwar(Tongov I),North Central,Benue,Katsina-Ala,Iwar(Tongov I),,2772,72,38.5
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,ward,Iwar(Tongov I),North Central,Benue,Katsina-Ala,Iwar(Tongov I),,165,4,41.25
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Iwar(Tongov I),North Central,Benue,Katsina-Ala,Iwar(Tongov I),,957,24,39.875
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Iwar(Tongov I),North Central,Benue,Katsina-Ala,Iwar(Tongov I),,66,2,33.0
+2024/2025,Male,ALL,Private,JSS,,Qualified,Qualified,ward,Iwar(Tongov I),North Central,Benue,Katsina-Ala,Iwar(Tongov I),,858,29,29.5862
+2024/2025,Male,Disabled,Private,JSS,,Qualified,Qualified,ward,Iwar(Tongov I),North Central,Benue,Katsina-Ala,Iwar(Tongov I),,66,2,33.0
+2024/2025,Male,ALL,Private,JSS,,Unqualified,Unqualified,ward,Iwar(Tongov I),North Central,Benue,Katsina-Ala,Iwar(Tongov I),,297,10,29.7
+2024/2025,Male,Disabled,Private,JSS,,Unqualified,Unqualified,ward,Iwar(Tongov I),North Central,Benue,Katsina-Ala,Iwar(Tongov I),,33,1,33.0
+2024/2025,Male,ALL,Private,SSS,,Qualified,Qualified,ward,Iwar(Tongov I),North Central,Benue,Katsina-Ala,Iwar(Tongov I),,825,24,34.375
+2024/2025,Male,Disabled,Private,SSS,,Qualified,Qualified,ward,Iwar(Tongov I),North Central,Benue,Katsina-Ala,Iwar(Tongov I),,66,2,33.0
+2024/2025,Male,ALL,Private,SSS,,Unqualified,Unqualified,ward,Iwar(Tongov I),North Central,Benue,Katsina-Ala,Iwar(Tongov I),,297,11,27.0
+2024/2025,Male,Disabled,Private,SSS,,Unqualified,Unqualified,ward,Iwar(Tongov I),North Central,Benue,Katsina-Ala,Iwar(Tongov I),,33,1,33.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,ward,Iwar(Tongov I),North Central,Benue,Katsina-Ala,Iwar(Tongov I),,198,6,33.0
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,ward,Iwar(Tongov I),North Central,Benue,Katsina-Ala,Iwar(Tongov I),,0,0,0.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Iwar(Tongov I),North Central,Benue,Katsina-Ala,Iwar(Tongov I),,66,2,33.0
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Iwar(Tongov I),North Central,Benue,Katsina-Ala,Iwar(Tongov I),,0,0,0.0
+2024/2025,Male,ALL,Private,Vocational,,Qualified,Qualified,ward,Iwar(Tongov I),North Central,Benue,Katsina-Ala,Iwar(Tongov I),,132,5,26.4
+2024/2025,Male,Disabled,Private,Vocational,,Qualified,Qualified,ward,Iwar(Tongov I),North Central,Benue,Katsina-Ala,Iwar(Tongov I),,0,0,0.0
+2024/2025,Male,ALL,Private,Vocational,,Unqualified,Unqualified,ward,Iwar(Tongov I),North Central,Benue,Katsina-Ala,Iwar(Tongov I),,66,2,33.0
+2024/2025,Male,Disabled,Private,Vocational,,Unqualified,Unqualified,ward,Iwar(Tongov I),North Central,Benue,Katsina-Ala,Iwar(Tongov I),,0,0,0.0
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,ward,Mbadede,North Central,Benue,Vandeikya,Mbadede,,1683,43,39.1395
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,ward,Mbadede,North Central,Benue,Vandeikya,Mbadede,,99,2,49.5
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Mbadede,North Central,Benue,Vandeikya,Mbadede,,594,21,28.2857
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Mbadede,North Central,Benue,Vandeikya,Mbadede,,33,1,33.0
+2024/2025,Male,ALL,Private,JSS,,Qualified,Qualified,ward,Mbadede,North Central,Benue,Vandeikya,Mbadede,,528,17,31.0588
+2024/2025,Male,Disabled,Private,JSS,,Qualified,Qualified,ward,Mbadede,North Central,Benue,Vandeikya,Mbadede,,33,1,33.0
+2024/2025,Male,ALL,Private,JSS,,Unqualified,Unqualified,ward,Mbadede,North Central,Benue,Vandeikya,Mbadede,,198,6,33.0
+2024/2025,Male,Disabled,Private,JSS,,Unqualified,Unqualified,ward,Mbadede,North Central,Benue,Vandeikya,Mbadede,,0,0,0.0
+2024/2025,Male,ALL,Private,SSS,,Qualified,Qualified,ward,Mbadede,North Central,Benue,Vandeikya,Mbadede,,495,13,38.0769
+2024/2025,Male,Disabled,Private,SSS,,Qualified,Qualified,ward,Mbadede,North Central,Benue,Vandeikya,Mbadede,,33,1,33.0
+2024/2025,Male,ALL,Private,SSS,,Unqualified,Unqualified,ward,Mbadede,North Central,Benue,Vandeikya,Mbadede,,165,5,33.0
+2024/2025,Male,Disabled,Private,SSS,,Unqualified,Unqualified,ward,Mbadede,North Central,Benue,Vandeikya,Mbadede,,0,0,0.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,ward,Mbadede,North Central,Benue,Vandeikya,Mbadede,,99,3,33.0
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,ward,Mbadede,North Central,Benue,Vandeikya,Mbadede,,0,0,0.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Mbadede,North Central,Benue,Vandeikya,Mbadede,,33,1,33.0
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Mbadede,North Central,Benue,Vandeikya,Mbadede,,0,0,0.0
+2024/2025,Male,ALL,Private,Vocational,,Qualified,Qualified,ward,Mbadede,North Central,Benue,Vandeikya,Mbadede,,99,3,33.0
+2024/2025,Male,Disabled,Private,Vocational,,Qualified,Qualified,ward,Mbadede,North Central,Benue,Vandeikya,Mbadede,,0,0,0.0
+2024/2025,Male,ALL,Private,Vocational,,Unqualified,Unqualified,ward,Mbadede,North Central,Benue,Vandeikya,Mbadede,,33,1,33.0
+2024/2025,Male,Disabled,Private,Vocational,,Unqualified,Unqualified,ward,Mbadede,North Central,Benue,Vandeikya,Mbadede,,0,0,0.0
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,ward,Mbagbam,North Central,Benue,Vandeikya,Mbagbam,,891,30,29.7
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,ward,Mbagbam,North Central,Benue,Vandeikya,Mbagbam,,66,2,33.0
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Mbagbam,North Central,Benue,Vandeikya,Mbagbam,,330,9,36.6667
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Mbagbam,North Central,Benue,Vandeikya,Mbagbam,,33,1,33.0
+2024/2025,Male,ALL,Private,JSS,,Qualified,Qualified,ward,Mbagbam,North Central,Benue,Vandeikya,Mbagbam,,264,8,33.0
+2024/2025,Male,Disabled,Private,JSS,,Qualified,Qualified,ward,Mbagbam,North Central,Benue,Vandeikya,Mbagbam,,33,1,33.0
+2024/2025,Male,ALL,Private,JSS,,Unqualified,Unqualified,ward,Mbagbam,North Central,Benue,Vandeikya,Mbagbam,,99,3,33.0
+2024/2025,Male,Disabled,Private,JSS,,Unqualified,Unqualified,ward,Mbagbam,North Central,Benue,Vandeikya,Mbagbam,,0,0,0.0
+2024/2025,Male,ALL,Private,SSS,,Qualified,Qualified,ward,Mbagbam,North Central,Benue,Vandeikya,Mbagbam,,264,8,33.0
+2024/2025,Male,Disabled,Private,SSS,,Qualified,Qualified,ward,Mbagbam,North Central,Benue,Vandeikya,Mbagbam,,33,1,33.0
+2024/2025,Male,ALL,Private,SSS,,Unqualified,Unqualified,ward,Mbagbam,North Central,Benue,Vandeikya,Mbagbam,,99,4,24.75
+2024/2025,Male,Disabled,Private,SSS,,Unqualified,Unqualified,ward,Mbagbam,North Central,Benue,Vandeikya,Mbagbam,,0,0,0.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,ward,Mbagbam,North Central,Benue,Vandeikya,Mbagbam,,66,2,33.0
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,ward,Mbagbam,North Central,Benue,Vandeikya,Mbagbam,,0,0,0.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Mbagbam,North Central,Benue,Vandeikya,Mbagbam,,33,1,33.0
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Mbagbam,North Central,Benue,Vandeikya,Mbagbam,,0,0,0.0
+2024/2025,Male,ALL,Private,Vocational,,Qualified,Qualified,ward,Mbagbam,North Central,Benue,Vandeikya,Mbagbam,,33,1,33.0
+2024/2025,Male,Disabled,Private,Vocational,,Qualified,Qualified,ward,Mbagbam,North Central,Benue,Vandeikya,Mbagbam,,0,0,0.0
+2024/2025,Male,ALL,Private,Vocational,,Unqualified,Unqualified,ward,Mbagbam,North Central,Benue,Vandeikya,Mbagbam,,0,0,0.0
+2024/2025,Male,Disabled,Private,Vocational,,Unqualified,Unqualified,ward,Mbagbam,North Central,Benue,Vandeikya,Mbagbam,,0,0,0.0
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,ward,Mbagbera,North Central,Benue,Vandeikya,Mbagbera,,1320,45,29.3333
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,ward,Mbagbera,North Central,Benue,Vandeikya,Mbagbera,,99,3,33.0
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Mbagbera,North Central,Benue,Vandeikya,Mbagbera,,462,17,27.1765
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,ward,Mbagbera,North Central,Benue,Vandeikya,Mbagbera,,33,1,33.0
+2024/2025,Male,ALL,Private,JSS,,Qualified,Qualified,ward,Mbagbera,North Central,Benue,Vandeikya,Mbagbera,,429,12,35.75
+2024/2025,Male,Disabled,Private,JSS,,Qualified,Qualified,ward,Mbagbera,North Central,Benue,Vandeikya,Mbagbera,,33,1,33.0
+2024/2025,Male,ALL,Private,JSS,,Unqualified,Unqualified,ward,Mbagbera,North Central,Benue,Vandeikya,Mbagbera,,132,4,33.0
+2024/2025,Male,Disabled,Private,JSS,,Unqualified,Unqualified,ward,Mbagbera,North Central,Benue,Vandeikya,Mbagbera,,0,0,0.0
+2024/2025,Male,ALL,Private,SSS,,Qualified,Qualified,ward,Mbagbera,North Central,Benue,Vandeikya,Mbagbera,,396,18,22.0
+2024/2025,Male,Disabled,Private,SSS,,Qualified,Qualified,ward,Mbagbera,North Central,Benue,Vandeikya,Mbagbera,,33,2,16.5
+2024/2025,Male,ALL,Private,SSS,,Unqualified,Unqualified,ward,Mbagbera,North Central,Benue,Vandeikya,Mbagbera,,132,4,33.0
+2024/2025,Male,Disabled,Private,SSS,,Unqualified,Unqualified,ward,Mbagbera,North Central,Benue,Vandeikya,Mbagbera,,0,0,0.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,ward,Mbagbera,North Central,Benue,Vandeikya,Mbagbera,,99,4,24.75
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,ward,Mbagbera,North Central,Benue,Vandeikya,Mbagbera,,0,0,0.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Mbagbera,North Central,Benue,Vandeikya,Mbagbera,,33,1,33.0
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,ward,Mbagbera,North Central,Benue,Vandeikya,Mbagbera,,0,0,0.0
+2024/2025,Male,ALL,Private,Vocational,,Qualified,Qualified,ward,Mbagbera,North Central,Benue,Vandeikya,Mbagbera,,66,2,33.0
+2024/2025,Male,Disabled,Private,Vocational,,Qualified,Qualified,ward,Mbagbera,North Central,Benue,Vandeikya,Mbagbera,,0,0,0.0
+2024/2025,Male,ALL,Private,Vocational,,Unqualified,Unqualified,ward,Mbagbera,North Central,Benue,Vandeikya,Mbagbera,,33,1,33.0
+2024/2025,Male,Disabled,Private,Vocational,,Unqualified,Unqualified,ward,Mbagbera,North Central,Benue,Vandeikya,Mbagbera,,0,0,0.0

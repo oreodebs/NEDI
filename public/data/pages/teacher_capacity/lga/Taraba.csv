@@ -1,0 +1,401 @@
+session,gender,disability,school_type,school_level,class_grade,qualification_group,qualification_status,loc_level,loc_label,zone,state,lga,ward,school,student_count,teacher_count,pupil_teacher_ratio
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Jalingo,North East,Taraba,Jalingo,,,16455,198,83.1061
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Jalingo,North East,Taraba,Jalingo,,,1060,13,81.5385
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Jalingo,North East,Taraba,Jalingo,,,5768,67,86.0896
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Jalingo,North East,Taraba,Jalingo,,,382,4,95.5
+2024/2025,Female,ALL,Public,JSS,,Qualified,Qualified,lga,Jalingo,North East,Taraba,Jalingo,,,5089,44,115.6591
+2024/2025,Female,Disabled,Public,JSS,,Qualified,Qualified,lga,Jalingo,North East,Taraba,Jalingo,,,339,3,113.0
+2024/2025,Female,ALL,Public,JSS,,Unqualified,Unqualified,lga,Jalingo,North East,Taraba,Jalingo,,,1781,18,98.9444
+2024/2025,Female,Disabled,Public,JSS,,Unqualified,Unqualified,lga,Jalingo,North East,Taraba,Jalingo,,,127,1,127.0
+2024/2025,Female,ALL,Public,SSS,,Qualified,Qualified,lga,Jalingo,North East,Taraba,Jalingo,,,4835,54,89.537
+2024/2025,Female,Disabled,Public,SSS,,Qualified,Qualified,lga,Jalingo,North East,Taraba,Jalingo,,,297,3,99.0
+2024/2025,Female,ALL,Public,SSS,,Unqualified,Unqualified,lga,Jalingo,North East,Taraba,Jalingo,,,1696,19,89.2632
+2024/2025,Female,Disabled,Public,SSS,,Unqualified,Unqualified,lga,Jalingo,North East,Taraba,Jalingo,,,127,1,127.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Jalingo,North East,Taraba,Jalingo,,,1145,14,81.7857
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Jalingo,North East,Taraba,Jalingo,,,85,1,85.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Jalingo,North East,Taraba,Jalingo,,,382,5,76.4
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Jalingo,North East,Taraba,Jalingo,,,42,0,0.0
+2024/2025,Female,ALL,Public,Vocational,,Qualified,Qualified,lga,Jalingo,North East,Taraba,Jalingo,,,848,9,94.2222
+2024/2025,Female,Disabled,Public,Vocational,,Qualified,Qualified,lga,Jalingo,North East,Taraba,Jalingo,,,42,0,0.0
+2024/2025,Female,ALL,Public,Vocational,,Unqualified,Unqualified,lga,Jalingo,North East,Taraba,Jalingo,,,297,3,99.0
+2024/2025,Female,Disabled,Public,Vocational,,Unqualified,Unqualified,lga,Jalingo,North East,Taraba,Jalingo,,,0,0,0.0
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Wukari,North East,Taraba,Wukari,,,29220,317,92.1767
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Wukari,North East,Taraba,Wukari,,,1908,21,90.8571
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Wukari,North East,Taraba,Wukari,,,10263,99,103.6667
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Wukari,North East,Taraba,Wukari,,,679,6,113.1667
+2024/2025,Female,ALL,Public,JSS,,Qualified,Qualified,lga,Wukari,North East,Taraba,Wukari,,,9076,118,76.9153
+2024/2025,Female,Disabled,Public,JSS,,Qualified,Qualified,lga,Wukari,North East,Taraba,Wukari,,,594,8,74.25
+2024/2025,Female,ALL,Public,JSS,,Unqualified,Unqualified,lga,Wukari,North East,Taraba,Wukari,,,3181,26,122.3462
+2024/2025,Female,Disabled,Public,JSS,,Unqualified,Unqualified,lga,Wukari,North East,Taraba,Wukari,,,212,2,106.0
+2024/2025,Female,ALL,Public,SSS,,Qualified,Qualified,lga,Wukari,North East,Taraba,Wukari,,,8567,101,84.8218
+2024/2025,Female,Disabled,Public,SSS,,Qualified,Qualified,lga,Wukari,North East,Taraba,Wukari,,,551,6,91.8333
+2024/2025,Female,ALL,Public,SSS,,Unqualified,Unqualified,lga,Wukari,North East,Taraba,Wukari,,,3011,36,83.6389
+2024/2025,Female,Disabled,Public,SSS,,Unqualified,Unqualified,lga,Wukari,North East,Taraba,Wukari,,,212,2,106.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Wukari,North East,Taraba,Wukari,,,2036,23,88.5217
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Wukari,North East,Taraba,Wukari,,,127,1,127.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Wukari,North East,Taraba,Wukari,,,721,7,103.0
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Wukari,North East,Taraba,Wukari,,,42,0,0.0
+2024/2025,Female,ALL,Public,Vocational,,Qualified,Qualified,lga,Wukari,North East,Taraba,Wukari,,,1527,13,117.4615
+2024/2025,Female,Disabled,Public,Vocational,,Qualified,Qualified,lga,Wukari,North East,Taraba,Wukari,,,85,0,0.0
+2024/2025,Female,ALL,Public,Vocational,,Unqualified,Unqualified,lga,Wukari,North East,Taraba,Wukari,,,551,6,91.8333
+2024/2025,Female,Disabled,Public,Vocational,,Unqualified,Unqualified,lga,Wukari,North East,Taraba,Wukari,,,42,0,0.0
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Sardauna,North East,Taraba,Sardauna,,,22096,221,99.9819
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Sardauna,North East,Taraba,Sardauna,,,1442,14,103.0
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Sardauna,North East,Taraba,Sardauna,,,7761,70,110.8714
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Sardauna,North East,Taraba,Sardauna,,,509,4,127.25
+2024/2025,Female,ALL,Public,JSS,,Qualified,Qualified,lga,Sardauna,North East,Taraba,Sardauna,,,6870,75,91.6
+2024/2025,Female,Disabled,Public,JSS,,Qualified,Qualified,lga,Sardauna,North East,Taraba,Sardauna,,,467,5,93.4
+2024/2025,Female,ALL,Public,JSS,,Unqualified,Unqualified,lga,Sardauna,North East,Taraba,Sardauna,,,2417,27,89.5185
+2024/2025,Female,Disabled,Public,JSS,,Unqualified,Unqualified,lga,Sardauna,North East,Taraba,Sardauna,,,170,2,85.0
+2024/2025,Female,ALL,Public,SSS,,Qualified,Qualified,lga,Sardauna,North East,Taraba,Sardauna,,,6489,77,84.2727
+2024/2025,Female,Disabled,Public,SSS,,Qualified,Qualified,lga,Sardauna,North East,Taraba,Sardauna,,,424,5,84.8
+2024/2025,Female,ALL,Public,SSS,,Unqualified,Unqualified,lga,Sardauna,North East,Taraba,Sardauna,,,2290,25,91.6
+2024/2025,Female,Disabled,Public,SSS,,Unqualified,Unqualified,lga,Sardauna,North East,Taraba,Sardauna,,,170,2,85.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Sardauna,North East,Taraba,Sardauna,,,1527,16,95.4375
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Sardauna,North East,Taraba,Sardauna,,,85,1,85.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Sardauna,North East,Taraba,Sardauna,,,551,5,110.2
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Sardauna,North East,Taraba,Sardauna,,,42,0,0.0
+2024/2025,Female,ALL,Public,Vocational,,Qualified,Qualified,lga,Sardauna,North East,Taraba,Sardauna,,,1145,11,104.0909
+2024/2025,Female,Disabled,Public,Vocational,,Qualified,Qualified,lga,Sardauna,North East,Taraba,Sardauna,,,85,1,85.0
+2024/2025,Female,ALL,Public,Vocational,,Unqualified,Unqualified,lga,Sardauna,North East,Taraba,Sardauna,,,382,4,95.5
+2024/2025,Female,Disabled,Public,Vocational,,Unqualified,Unqualified,lga,Sardauna,North East,Taraba,Sardauna,,,42,0,0.0
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Ardo-Kola,North East,Taraba,Ardo-Kola,,,16455,141,116.7021
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Ardo-Kola,North East,Taraba,Ardo-Kola,,,1060,9,117.7778
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Ardo-Kola,North East,Taraba,Ardo-Kola,,,5768,72,80.1111
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Ardo-Kola,North East,Taraba,Ardo-Kola,,,382,5,76.4
+2024/2025,Female,ALL,Public,JSS,,Qualified,Qualified,lga,Ardo-Kola,North East,Taraba,Ardo-Kola,,,5089,47,108.2766
+2024/2025,Female,Disabled,Public,JSS,,Qualified,Qualified,lga,Ardo-Kola,North East,Taraba,Ardo-Kola,,,339,3,113.0
+2024/2025,Female,ALL,Public,JSS,,Unqualified,Unqualified,lga,Ardo-Kola,North East,Taraba,Ardo-Kola,,,1781,20,89.05
+2024/2025,Female,Disabled,Public,JSS,,Unqualified,Unqualified,lga,Ardo-Kola,North East,Taraba,Ardo-Kola,,,127,1,127.0
+2024/2025,Female,ALL,Public,SSS,,Qualified,Qualified,lga,Ardo-Kola,North East,Taraba,Ardo-Kola,,,4835,46,105.1087
+2024/2025,Female,Disabled,Public,SSS,,Qualified,Qualified,lga,Ardo-Kola,North East,Taraba,Ardo-Kola,,,297,3,99.0
+2024/2025,Female,ALL,Public,SSS,,Unqualified,Unqualified,lga,Ardo-Kola,North East,Taraba,Ardo-Kola,,,1696,14,121.1429
+2024/2025,Female,Disabled,Public,SSS,,Unqualified,Unqualified,lga,Ardo-Kola,North East,Taraba,Ardo-Kola,,,127,1,127.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Ardo-Kola,North East,Taraba,Ardo-Kola,,,1145,10,114.5
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Ardo-Kola,North East,Taraba,Ardo-Kola,,,85,0,0.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Ardo-Kola,North East,Taraba,Ardo-Kola,,,382,4,95.5
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Ardo-Kola,North East,Taraba,Ardo-Kola,,,42,0,0.0
+2024/2025,Female,ALL,Public,Vocational,,Qualified,Qualified,lga,Ardo-Kola,North East,Taraba,Ardo-Kola,,,848,10,84.8
+2024/2025,Female,Disabled,Public,Vocational,,Qualified,Qualified,lga,Ardo-Kola,North East,Taraba,Ardo-Kola,,,42,0,0.0
+2024/2025,Female,ALL,Public,Vocational,,Unqualified,Unqualified,lga,Ardo-Kola,North East,Taraba,Ardo-Kola,,,297,3,99.0
+2024/2025,Female,Disabled,Public,Vocational,,Unqualified,Unqualified,lga,Ardo-Kola,North East,Taraba,Ardo-Kola,,,0,0,0.0
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Donga,North East,Taraba,Donga,,,14928,148,100.8649
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Donga,North East,Taraba,Donga,,,975,9,108.3333
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Donga,North East,Taraba,Donga,,,5259,42,125.2143
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Donga,North East,Taraba,Donga,,,339,3,113.0
+2024/2025,Female,ALL,Public,JSS,,Qualified,Qualified,lga,Donga,North East,Taraba,Donga,,,4623,46,100.5
+2024/2025,Female,Disabled,Public,JSS,,Qualified,Qualified,lga,Donga,North East,Taraba,Donga,,,297,3,99.0
+2024/2025,Female,ALL,Public,JSS,,Unqualified,Unqualified,lga,Donga,North East,Taraba,Donga,,,1612,19,84.8421
+2024/2025,Female,Disabled,Public,JSS,,Unqualified,Unqualified,lga,Donga,North East,Taraba,Donga,,,85,1,85.0
+2024/2025,Female,ALL,Public,SSS,,Qualified,Qualified,lga,Donga,North East,Taraba,Donga,,,4368,48,91.0
+2024/2025,Female,Disabled,Public,SSS,,Qualified,Qualified,lga,Donga,North East,Taraba,Donga,,,297,3,99.0
+2024/2025,Female,ALL,Public,SSS,,Unqualified,Unqualified,lga,Donga,North East,Taraba,Donga,,,1527,19,80.3684
+2024/2025,Female,Disabled,Public,SSS,,Unqualified,Unqualified,lga,Donga,North East,Taraba,Donga,,,85,1,85.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Donga,North East,Taraba,Donga,,,1018,11,92.5455
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Donga,North East,Taraba,Donga,,,85,1,85.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Donga,North East,Taraba,Donga,,,382,4,95.5
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Donga,North East,Taraba,Donga,,,42,0,0.0
+2024/2025,Female,ALL,Public,Vocational,,Qualified,Qualified,lga,Donga,North East,Taraba,Donga,,,763,7,109.0
+2024/2025,Female,Disabled,Public,Vocational,,Qualified,Qualified,lga,Donga,North East,Taraba,Donga,,,42,0,0.0
+2024/2025,Female,ALL,Public,Vocational,,Unqualified,Unqualified,lga,Donga,North East,Taraba,Donga,,,254,2,127.0
+2024/2025,Female,Disabled,Public,Vocational,,Unqualified,Unqualified,lga,Donga,North East,Taraba,Donga,,,0,0,0.0
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Jalingo,North East,Taraba,Jalingo,,,17727,218,81.3165
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Jalingo,North East,Taraba,Jalingo,,,1145,14,81.7857
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Jalingo,North East,Taraba,Jalingo,,,6234,54,115.4444
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Jalingo,North East,Taraba,Jalingo,,,424,3,141.3333
+2024/2025,Male,ALL,Public,JSS,,Qualified,Qualified,lga,Jalingo,North East,Taraba,Jalingo,,,5513,61,90.377
+2024/2025,Male,Disabled,Public,JSS,,Qualified,Qualified,lga,Jalingo,North East,Taraba,Jalingo,,,339,4,84.75
+2024/2025,Male,ALL,Public,JSS,,Unqualified,Unqualified,lga,Jalingo,North East,Taraba,Jalingo,,,1951,24,81.2917
+2024/2025,Male,Disabled,Public,JSS,,Unqualified,Unqualified,lga,Jalingo,North East,Taraba,Jalingo,,,127,1,127.0
+2024/2025,Male,ALL,Public,SSS,,Qualified,Qualified,lga,Jalingo,North East,Taraba,Jalingo,,,5216,47,110.9787
+2024/2025,Male,Disabled,Public,SSS,,Qualified,Qualified,lga,Jalingo,North East,Taraba,Jalingo,,,339,3,113.0
+2024/2025,Male,ALL,Public,SSS,,Unqualified,Unqualified,lga,Jalingo,North East,Taraba,Jalingo,,,1824,19,96.0
+2024/2025,Male,Disabled,Public,SSS,,Unqualified,Unqualified,lga,Jalingo,North East,Taraba,Jalingo,,,127,1,127.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Jalingo,North East,Taraba,Jalingo,,,1230,13,94.6154
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Jalingo,North East,Taraba,Jalingo,,,85,1,85.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Jalingo,North East,Taraba,Jalingo,,,424,5,84.8
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Jalingo,North East,Taraba,Jalingo,,,42,0,0.0
+2024/2025,Male,ALL,Public,Vocational,,Qualified,Qualified,lga,Jalingo,North East,Taraba,Jalingo,,,933,9,103.6667
+2024/2025,Male,Disabled,Public,Vocational,,Qualified,Qualified,lga,Jalingo,North East,Taraba,Jalingo,,,42,0,0.0
+2024/2025,Male,ALL,Public,Vocational,,Unqualified,Unqualified,lga,Jalingo,North East,Taraba,Jalingo,,,339,3,113.0
+2024/2025,Male,Disabled,Public,Vocational,,Unqualified,Unqualified,lga,Jalingo,North East,Taraba,Jalingo,,,42,0,0.0
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Wukari,North East,Taraba,Wukari,,,31511,295,106.8169
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Wukari,North East,Taraba,Wukari,,,2036,19,107.1579
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Wukari,North East,Taraba,Wukari,,,11069,115,96.2522
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Wukari,North East,Taraba,Wukari,,,721,7,103.0
+2024/2025,Male,ALL,Public,JSS,,Qualified,Qualified,lga,Wukari,North East,Taraba,Wukari,,,9797,100,97.97
+2024/2025,Male,Disabled,Public,JSS,,Qualified,Qualified,lga,Wukari,North East,Taraba,Wukari,,,636,6,106.0
+2024/2025,Male,ALL,Public,JSS,,Unqualified,Unqualified,lga,Wukari,North East,Taraba,Wukari,,,3435,34,101.0294
+2024/2025,Male,Disabled,Public,JSS,,Unqualified,Unqualified,lga,Wukari,North East,Taraba,Wukari,,,212,2,106.0
+2024/2025,Male,ALL,Public,SSS,,Qualified,Qualified,lga,Wukari,North East,Taraba,Wukari,,,9245,89,103.8764
+2024/2025,Male,Disabled,Public,SSS,,Qualified,Qualified,lga,Wukari,North East,Taraba,Wukari,,,594,5,118.8
+2024/2025,Male,ALL,Public,SSS,,Unqualified,Unqualified,lga,Wukari,North East,Taraba,Wukari,,,3266,39,83.7436
+2024/2025,Male,Disabled,Public,SSS,,Unqualified,Unqualified,lga,Wukari,North East,Taraba,Wukari,,,212,2,106.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Wukari,North East,Taraba,Wukari,,,2163,23,94.0435
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Wukari,North East,Taraba,Wukari,,,127,1,127.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Wukari,North East,Taraba,Wukari,,,763,8,95.375
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Wukari,North East,Taraba,Wukari,,,42,0,0.0
+2024/2025,Male,ALL,Public,Vocational,,Qualified,Qualified,lga,Wukari,North East,Taraba,Wukari,,,1612,20,80.6
+2024/2025,Male,Disabled,Public,Vocational,,Qualified,Qualified,lga,Wukari,North East,Taraba,Wukari,,,85,1,85.0
+2024/2025,Male,ALL,Public,Vocational,,Unqualified,Unqualified,lga,Wukari,North East,Taraba,Wukari,,,594,7,84.8571
+2024/2025,Male,Disabled,Public,Vocational,,Unqualified,Unqualified,lga,Wukari,North East,Taraba,Wukari,,,42,0,0.0
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Sardauna,North East,Taraba,Sardauna,,,23792,298,79.8389
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Sardauna,North East,Taraba,Sardauna,,,1527,19,80.3684
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Sardauna,North East,Taraba,Sardauna,,,8355,79,105.7595
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Sardauna,North East,Taraba,Sardauna,,,551,5,110.2
+2024/2025,Male,ALL,Public,JSS,,Qualified,Qualified,lga,Sardauna,North East,Taraba,Sardauna,,,7379,81,91.0988
+2024/2025,Male,Disabled,Public,JSS,,Qualified,Qualified,lga,Sardauna,North East,Taraba,Sardauna,,,467,5,93.4
+2024/2025,Male,ALL,Public,JSS,,Unqualified,Unqualified,lga,Sardauna,North East,Taraba,Sardauna,,,2587,25,103.48
+2024/2025,Male,Disabled,Public,JSS,,Unqualified,Unqualified,lga,Sardauna,North East,Taraba,Sardauna,,,170,1,170.0
+2024/2025,Male,ALL,Public,SSS,,Qualified,Qualified,lga,Sardauna,North East,Taraba,Sardauna,,,6998,78,89.7179
+2024/2025,Male,Disabled,Public,SSS,,Qualified,Qualified,lga,Sardauna,North East,Taraba,Sardauna,,,467,5,93.4
+2024/2025,Male,ALL,Public,SSS,,Unqualified,Unqualified,lga,Sardauna,North East,Taraba,Sardauna,,,2460,27,91.1111
+2024/2025,Male,Disabled,Public,SSS,,Unqualified,Unqualified,lga,Sardauna,North East,Taraba,Sardauna,,,170,2,85.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Sardauna,North East,Taraba,Sardauna,,,1654,16,103.375
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Sardauna,North East,Taraba,Sardauna,,,127,1,127.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Sardauna,North East,Taraba,Sardauna,,,594,7,84.8571
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Sardauna,North East,Taraba,Sardauna,,,42,0,0.0
+2024/2025,Male,ALL,Public,Vocational,,Qualified,Qualified,lga,Sardauna,North East,Taraba,Sardauna,,,1230,12,102.5
+2024/2025,Male,Disabled,Public,Vocational,,Qualified,Qualified,lga,Sardauna,North East,Taraba,Sardauna,,,85,1,85.0
+2024/2025,Male,ALL,Public,Vocational,,Unqualified,Unqualified,lga,Sardauna,North East,Taraba,Sardauna,,,424,3,141.3333
+2024/2025,Male,Disabled,Public,Vocational,,Unqualified,Unqualified,lga,Sardauna,North East,Taraba,Sardauna,,,42,0,0.0
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Ardo-Kola,North East,Taraba,Ardo-Kola,,,17727,193,91.8497
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Ardo-Kola,North East,Taraba,Ardo-Kola,,,1145,12,95.4167
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Ardo-Kola,North East,Taraba,Ardo-Kola,,,6234,54,115.4444
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Ardo-Kola,North East,Taraba,Ardo-Kola,,,424,3,141.3333
+2024/2025,Male,ALL,Public,JSS,,Qualified,Qualified,lga,Ardo-Kola,North East,Taraba,Ardo-Kola,,,5513,57,96.7193
+2024/2025,Male,Disabled,Public,JSS,,Qualified,Qualified,lga,Ardo-Kola,North East,Taraba,Ardo-Kola,,,339,3,113.0
+2024/2025,Male,ALL,Public,JSS,,Unqualified,Unqualified,lga,Ardo-Kola,North East,Taraba,Ardo-Kola,,,1951,18,108.3889
+2024/2025,Male,Disabled,Public,JSS,,Unqualified,Unqualified,lga,Ardo-Kola,North East,Taraba,Ardo-Kola,,,127,1,127.0
+2024/2025,Male,ALL,Public,SSS,,Qualified,Qualified,lga,Ardo-Kola,North East,Taraba,Ardo-Kola,,,5216,46,113.3913
+2024/2025,Male,Disabled,Public,SSS,,Qualified,Qualified,lga,Ardo-Kola,North East,Taraba,Ardo-Kola,,,339,3,113.0
+2024/2025,Male,ALL,Public,SSS,,Unqualified,Unqualified,lga,Ardo-Kola,North East,Taraba,Ardo-Kola,,,1824,18,101.3333
+2024/2025,Male,Disabled,Public,SSS,,Unqualified,Unqualified,lga,Ardo-Kola,North East,Taraba,Ardo-Kola,,,127,1,127.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Ardo-Kola,North East,Taraba,Ardo-Kola,,,1230,13,94.6154
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Ardo-Kola,North East,Taraba,Ardo-Kola,,,85,1,85.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Ardo-Kola,North East,Taraba,Ardo-Kola,,,424,4,106.0
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Ardo-Kola,North East,Taraba,Ardo-Kola,,,42,0,0.0
+2024/2025,Male,ALL,Public,Vocational,,Qualified,Qualified,lga,Ardo-Kola,North East,Taraba,Ardo-Kola,,,933,10,93.3
+2024/2025,Male,Disabled,Public,Vocational,,Qualified,Qualified,lga,Ardo-Kola,North East,Taraba,Ardo-Kola,,,42,0,0.0
+2024/2025,Male,ALL,Public,Vocational,,Unqualified,Unqualified,lga,Ardo-Kola,North East,Taraba,Ardo-Kola,,,339,3,113.0
+2024/2025,Male,Disabled,Public,Vocational,,Unqualified,Unqualified,lga,Ardo-Kola,North East,Taraba,Ardo-Kola,,,42,0,0.0
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Donga,North East,Taraba,Donga,,,16073,144,111.6181
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Donga,North East,Taraba,Donga,,,1060,9,117.7778
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Donga,North East,Taraba,Donga,,,5641,60,94.0167
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Donga,North East,Taraba,Donga,,,382,4,95.5
+2024/2025,Male,ALL,Public,JSS,,Qualified,Qualified,lga,Donga,North East,Taraba,Donga,,,5004,48,104.25
+2024/2025,Male,Disabled,Public,JSS,,Qualified,Qualified,lga,Donga,North East,Taraba,Donga,,,339,3,113.0
+2024/2025,Male,ALL,Public,JSS,,Unqualified,Unqualified,lga,Donga,North East,Taraba,Donga,,,1739,22,79.0455
+2024/2025,Male,Disabled,Public,JSS,,Unqualified,Unqualified,lga,Donga,North East,Taraba,Donga,,,127,1,127.0
+2024/2025,Male,ALL,Public,SSS,,Qualified,Qualified,lga,Donga,North East,Taraba,Donga,,,4707,43,109.4651
+2024/2025,Male,Disabled,Public,SSS,,Qualified,Qualified,lga,Donga,North East,Taraba,Donga,,,297,2,148.5
+2024/2025,Male,ALL,Public,SSS,,Unqualified,Unqualified,lga,Donga,North East,Taraba,Donga,,,1654,19,87.0526
+2024/2025,Male,Disabled,Public,SSS,,Unqualified,Unqualified,lga,Donga,North East,Taraba,Donga,,,127,1,127.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Donga,North East,Taraba,Donga,,,1103,10,110.3
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Donga,North East,Taraba,Donga,,,85,1,85.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Donga,North East,Taraba,Donga,,,382,4,95.5
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Donga,North East,Taraba,Donga,,,42,0,0.0
+2024/2025,Male,ALL,Public,Vocational,,Qualified,Qualified,lga,Donga,North East,Taraba,Donga,,,848,10,84.8
+2024/2025,Male,Disabled,Public,Vocational,,Qualified,Qualified,lga,Donga,North East,Taraba,Donga,,,42,0,0.0
+2024/2025,Male,ALL,Public,Vocational,,Unqualified,Unqualified,lga,Donga,North East,Taraba,Donga,,,297,3,99.0
+2024/2025,Male,Disabled,Public,Vocational,,Unqualified,Unqualified,lga,Donga,North East,Taraba,Donga,,,0,0,0.0
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Jalingo,North East,Taraba,Jalingo,,,26209,285,91.9614
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Jalingo,North East,Taraba,Jalingo,,,1696,18,94.2222
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Jalingo,North East,Taraba,Jalingo,,,9203,106,86.8208
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Jalingo,North East,Taraba,Jalingo,,,594,7,84.8571
+2024/2025,Female,ALL,Private,JSS,,Qualified,Qualified,lga,Jalingo,North East,Taraba,Jalingo,,,8143,92,88.5109
+2024/2025,Female,Disabled,Private,JSS,,Qualified,Qualified,lga,Jalingo,North East,Taraba,Jalingo,,,509,6,84.8333
+2024/2025,Female,ALL,Private,JSS,,Unqualified,Unqualified,lga,Jalingo,North East,Taraba,Jalingo,,,2841,34,83.5588
+2024/2025,Female,Disabled,Private,JSS,,Unqualified,Unqualified,lga,Jalingo,North East,Taraba,Jalingo,,,170,2,85.0
+2024/2025,Female,ALL,Private,SSS,,Qualified,Qualified,lga,Jalingo,North East,Taraba,Jalingo,,,7676,85,90.3059
+2024/2025,Female,Disabled,Private,SSS,,Qualified,Qualified,lga,Jalingo,North East,Taraba,Jalingo,,,509,5,101.8
+2024/2025,Female,ALL,Private,SSS,,Unqualified,Unqualified,lga,Jalingo,North East,Taraba,Jalingo,,,2714,39,69.5897
+2024/2025,Female,Disabled,Private,SSS,,Unqualified,Unqualified,lga,Jalingo,North East,Taraba,Jalingo,,,170,2,85.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Jalingo,North East,Taraba,Jalingo,,,1824,26,70.1538
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Jalingo,North East,Taraba,Jalingo,,,127,2,63.5
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Jalingo,North East,Taraba,Jalingo,,,636,7,90.8571
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Jalingo,North East,Taraba,Jalingo,,,42,0,0.0
+2024/2025,Female,ALL,Private,Vocational,,Qualified,Qualified,lga,Jalingo,North East,Taraba,Jalingo,,,1357,16,84.8125
+2024/2025,Female,Disabled,Private,Vocational,,Qualified,Qualified,lga,Jalingo,North East,Taraba,Jalingo,,,85,1,85.0
+2024/2025,Female,ALL,Private,Vocational,,Unqualified,Unqualified,lga,Jalingo,North East,Taraba,Jalingo,,,467,4,116.75
+2024/2025,Female,Disabled,Private,Vocational,,Unqualified,Unqualified,lga,Jalingo,North East,Taraba,Jalingo,,,42,0,0.0
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Wukari,North East,Taraba,Wukari,,,46608,533,87.4447
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Wukari,North East,Taraba,Wukari,,,3011,34,88.5588
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Wukari,North East,Taraba,Wukari,,,16370,190,86.1579
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Wukari,North East,Taraba,Wukari,,,1060,12,88.3333
+2024/2025,Female,ALL,Private,JSS,,Qualified,Qualified,lga,Wukari,North East,Taraba,Wukari,,,14462,220,65.7364
+2024/2025,Female,Disabled,Private,JSS,,Qualified,Qualified,lga,Wukari,North East,Taraba,Wukari,,,933,14,66.6429
+2024/2025,Female,ALL,Private,JSS,,Unqualified,Unqualified,lga,Wukari,North East,Taraba,Wukari,,,5089,55,92.5273
+2024/2025,Female,Disabled,Private,JSS,,Unqualified,Unqualified,lga,Wukari,North East,Taraba,Wukari,,,339,3,113.0
+2024/2025,Female,ALL,Private,SSS,,Qualified,Qualified,lga,Wukari,North East,Taraba,Wukari,,,13656,148,92.2703
+2024/2025,Female,Disabled,Private,SSS,,Qualified,Qualified,lga,Wukari,North East,Taraba,Wukari,,,891,9,99.0
+2024/2025,Female,ALL,Private,SSS,,Unqualified,Unqualified,lga,Wukari,North East,Taraba,Wukari,,,4792,60,79.8667
+2024/2025,Female,Disabled,Private,SSS,,Unqualified,Unqualified,lga,Wukari,North East,Taraba,Wukari,,,297,3,99.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Wukari,North East,Taraba,Wukari,,,3223,48,67.1458
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Wukari,North East,Taraba,Wukari,,,212,3,70.6667
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Wukari,North East,Taraba,Wukari,,,1145,12,95.4167
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Wukari,North East,Taraba,Wukari,,,85,1,85.0
+2024/2025,Female,ALL,Private,Vocational,,Qualified,Qualified,lga,Wukari,North East,Taraba,Wukari,,,2417,28,86.3214
+2024/2025,Female,Disabled,Private,Vocational,,Qualified,Qualified,lga,Wukari,North East,Taraba,Wukari,,,170,2,85.0
+2024/2025,Female,ALL,Private,Vocational,,Unqualified,Unqualified,lga,Wukari,North East,Taraba,Wukari,,,848,10,84.8
+2024/2025,Female,Disabled,Private,Vocational,,Unqualified,Unqualified,lga,Wukari,North East,Taraba,Wukari,,,42,0,0.0
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Sardauna,North East,Taraba,Sardauna,,,35200,445,79.1011
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Sardauna,North East,Taraba,Sardauna,,,2290,29,78.9655
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Sardauna,North East,Taraba,Sardauna,,,12384,188,65.8723
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Sardauna,North East,Taraba,Sardauna,,,806,12,67.1667
+2024/2025,Female,ALL,Private,JSS,,Qualified,Qualified,lga,Sardauna,North East,Taraba,Sardauna,,,10942,131,83.5267
+2024/2025,Female,Disabled,Private,JSS,,Qualified,Qualified,lga,Sardauna,North East,Taraba,Sardauna,,,721,8,90.125
+2024/2025,Female,ALL,Private,JSS,,Unqualified,Unqualified,lga,Sardauna,North East,Taraba,Sardauna,,,3859,46,83.8913
+2024/2025,Female,Disabled,Private,JSS,,Unqualified,Unqualified,lga,Sardauna,North East,Taraba,Sardauna,,,254,3,84.6667
+2024/2025,Female,ALL,Private,SSS,,Qualified,Qualified,lga,Sardauna,North East,Taraba,Sardauna,,,10306,111,92.8468
+2024/2025,Female,Disabled,Private,SSS,,Qualified,Qualified,lga,Sardauna,North East,Taraba,Sardauna,,,679,7,97.0
+2024/2025,Female,ALL,Private,SSS,,Unqualified,Unqualified,lga,Sardauna,North East,Taraba,Sardauna,,,3605,44,81.9318
+2024/2025,Female,Disabled,Private,SSS,,Unqualified,Unqualified,lga,Sardauna,North East,Taraba,Sardauna,,,254,3,84.6667
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Sardauna,North East,Taraba,Sardauna,,,2417,28,86.3214
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Sardauna,North East,Taraba,Sardauna,,,170,2,85.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Sardauna,North East,Taraba,Sardauna,,,848,10,84.8
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Sardauna,North East,Taraba,Sardauna,,,42,0,0.0
+2024/2025,Female,ALL,Private,Vocational,,Qualified,Qualified,lga,Sardauna,North East,Taraba,Sardauna,,,1824,18,101.3333
+2024/2025,Female,Disabled,Private,Vocational,,Qualified,Qualified,lga,Sardauna,North East,Taraba,Sardauna,,,127,1,127.0
+2024/2025,Female,ALL,Private,Vocational,,Unqualified,Unqualified,lga,Sardauna,North East,Taraba,Sardauna,,,636,10,63.6
+2024/2025,Female,Disabled,Private,Vocational,,Unqualified,Unqualified,lga,Sardauna,North East,Taraba,Sardauna,,,42,0,0.0
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Ardo-Kola,North East,Taraba,Ardo-Kola,,,26209,364,72.0027
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Ardo-Kola,North East,Taraba,Ardo-Kola,,,1696,23,73.7391
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Ardo-Kola,North East,Taraba,Ardo-Kola,,,9203,101,91.1188
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Ardo-Kola,North East,Taraba,Ardo-Kola,,,594,6,99.0
+2024/2025,Female,ALL,Private,JSS,,Qualified,Qualified,lga,Ardo-Kola,North East,Taraba,Ardo-Kola,,,8143,100,81.43
+2024/2025,Female,Disabled,Private,JSS,,Qualified,Qualified,lga,Ardo-Kola,North East,Taraba,Ardo-Kola,,,509,6,84.8333
+2024/2025,Female,ALL,Private,JSS,,Unqualified,Unqualified,lga,Ardo-Kola,North East,Taraba,Ardo-Kola,,,2841,40,71.025
+2024/2025,Female,Disabled,Private,JSS,,Unqualified,Unqualified,lga,Ardo-Kola,North East,Taraba,Ardo-Kola,,,170,2,85.0
+2024/2025,Female,ALL,Private,SSS,,Qualified,Qualified,lga,Ardo-Kola,North East,Taraba,Ardo-Kola,,,7676,122,62.918
+2024/2025,Female,Disabled,Private,SSS,,Qualified,Qualified,lga,Ardo-Kola,North East,Taraba,Ardo-Kola,,,509,8,63.625
+2024/2025,Female,ALL,Private,SSS,,Unqualified,Unqualified,lga,Ardo-Kola,North East,Taraba,Ardo-Kola,,,2714,33,82.2424
+2024/2025,Female,Disabled,Private,SSS,,Unqualified,Unqualified,lga,Ardo-Kola,North East,Taraba,Ardo-Kola,,,170,2,85.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Ardo-Kola,North East,Taraba,Ardo-Kola,,,1824,19,96.0
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Ardo-Kola,North East,Taraba,Ardo-Kola,,,127,1,127.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Ardo-Kola,North East,Taraba,Ardo-Kola,,,636,6,106.0
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Ardo-Kola,North East,Taraba,Ardo-Kola,,,42,0,0.0
+2024/2025,Female,ALL,Private,Vocational,,Qualified,Qualified,lga,Ardo-Kola,North East,Taraba,Ardo-Kola,,,1357,16,84.8125
+2024/2025,Female,Disabled,Private,Vocational,,Qualified,Qualified,lga,Ardo-Kola,North East,Taraba,Ardo-Kola,,,85,1,85.0
+2024/2025,Female,ALL,Private,Vocational,,Unqualified,Unqualified,lga,Ardo-Kola,North East,Taraba,Ardo-Kola,,,467,7,66.7143
+2024/2025,Female,Disabled,Private,Vocational,,Unqualified,Unqualified,lga,Ardo-Kola,North East,Taraba,Ardo-Kola,,,42,0,0.0
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Donga,North East,Taraba,Donga,,,23792,339,70.1829
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Donga,North East,Taraba,Donga,,,1527,22,69.4091
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Donga,North East,Taraba,Donga,,,8355,135,61.8889
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Donga,North East,Taraba,Donga,,,551,9,61.2222
+2024/2025,Female,ALL,Private,JSS,,Qualified,Qualified,lga,Donga,North East,Taraba,Donga,,,7379,94,78.5
+2024/2025,Female,Disabled,Private,JSS,,Qualified,Qualified,lga,Donga,North East,Taraba,Donga,,,467,6,77.8333
+2024/2025,Female,ALL,Private,JSS,,Unqualified,Unqualified,lga,Donga,North East,Taraba,Donga,,,2587,30,86.2333
+2024/2025,Female,Disabled,Private,JSS,,Unqualified,Unqualified,lga,Donga,North East,Taraba,Donga,,,170,2,85.0
+2024/2025,Female,ALL,Private,SSS,,Qualified,Qualified,lga,Donga,North East,Taraba,Donga,,,6955,94,73.9894
+2024/2025,Female,Disabled,Private,SSS,,Qualified,Qualified,lga,Donga,North East,Taraba,Donga,,,467,6,77.8333
+2024/2025,Female,ALL,Private,SSS,,Unqualified,Unqualified,lga,Donga,North East,Taraba,Donga,,,2460,37,66.4865
+2024/2025,Female,Disabled,Private,SSS,,Unqualified,Unqualified,lga,Donga,North East,Taraba,Donga,,,170,2,85.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Donga,North East,Taraba,Donga,,,1654,18,91.8889
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Donga,North East,Taraba,Donga,,,127,1,127.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Donga,North East,Taraba,Donga,,,594,9,66.0
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Donga,North East,Taraba,Donga,,,42,0,0.0
+2024/2025,Female,ALL,Private,Vocational,,Qualified,Qualified,lga,Donga,North East,Taraba,Donga,,,1230,20,61.5
+2024/2025,Female,Disabled,Private,Vocational,,Qualified,Qualified,lga,Donga,North East,Taraba,Donga,,,85,1,85.0
+2024/2025,Female,ALL,Private,Vocational,,Unqualified,Unqualified,lga,Donga,North East,Taraba,Donga,,,424,4,106.0
+2024/2025,Female,Disabled,Private,Vocational,,Unqualified,Unqualified,lga,Donga,North East,Taraba,Donga,,,42,0,0.0
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Jalingo,North East,Taraba,Jalingo,,,18024,283,63.689
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Jalingo,North East,Taraba,Jalingo,,,1187,19,62.4737
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Jalingo,North East,Taraba,Jalingo,,,6319,67,94.3134
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Jalingo,North East,Taraba,Jalingo,,,424,4,106.0
+2024/2025,Male,ALL,Private,JSS,,Qualified,Qualified,lga,Jalingo,North East,Taraba,Jalingo,,,5598,65,86.1231
+2024/2025,Male,Disabled,Private,JSS,,Qualified,Qualified,lga,Jalingo,North East,Taraba,Jalingo,,,382,4,95.5
+2024/2025,Male,ALL,Private,JSS,,Unqualified,Unqualified,lga,Jalingo,North East,Taraba,Jalingo,,,1951,23,84.8261
+2024/2025,Male,Disabled,Private,JSS,,Unqualified,Unqualified,lga,Jalingo,North East,Taraba,Jalingo,,,127,1,127.0
+2024/2025,Male,ALL,Private,SSS,,Qualified,Qualified,lga,Jalingo,North East,Taraba,Jalingo,,,5301,58,91.3966
+2024/2025,Male,Disabled,Private,SSS,,Qualified,Qualified,lga,Jalingo,North East,Taraba,Jalingo,,,339,3,113.0
+2024/2025,Male,ALL,Private,SSS,,Unqualified,Unqualified,lga,Jalingo,North East,Taraba,Jalingo,,,1866,19,98.2105
+2024/2025,Male,Disabled,Private,SSS,,Unqualified,Unqualified,lga,Jalingo,North East,Taraba,Jalingo,,,127,1,127.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Jalingo,North East,Taraba,Jalingo,,,1230,18,68.3333
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Jalingo,North East,Taraba,Jalingo,,,85,1,85.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Jalingo,North East,Taraba,Jalingo,,,424,6,70.6667
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Jalingo,North East,Taraba,Jalingo,,,42,0,0.0
+2024/2025,Male,ALL,Private,Vocational,,Qualified,Qualified,lga,Jalingo,North East,Taraba,Jalingo,,,933,10,93.3
+2024/2025,Male,Disabled,Private,Vocational,,Qualified,Qualified,lga,Jalingo,North East,Taraba,Jalingo,,,42,0,0.0
+2024/2025,Male,ALL,Private,Vocational,,Unqualified,Unqualified,lga,Jalingo,North East,Taraba,Jalingo,,,339,3,113.0
+2024/2025,Male,Disabled,Private,Vocational,,Unqualified,Unqualified,lga,Jalingo,North East,Taraba,Jalingo,,,42,0,0.0
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Wukari,North East,Taraba,Wukari,,,32062,393,81.5827
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Wukari,North East,Taraba,Wukari,,,2078,25,83.12
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Wukari,North East,Taraba,Wukari,,,11281,147,76.7415
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Wukari,North East,Taraba,Wukari,,,721,9,80.1111
+2024/2025,Male,ALL,Private,JSS,,Qualified,Qualified,lga,Wukari,North East,Taraba,Wukari,,,9966,141,70.6809
+2024/2025,Male,Disabled,Private,JSS,,Qualified,Qualified,lga,Wukari,North East,Taraba,Wukari,,,636,9,70.6667
+2024/2025,Male,ALL,Private,JSS,,Unqualified,Unqualified,lga,Wukari,North East,Taraba,Wukari,,,3478,53,65.6226
+2024/2025,Male,Disabled,Private,JSS,,Unqualified,Unqualified,lga,Wukari,North East,Taraba,Wukari,,,212,3,70.6667
+2024/2025,Male,ALL,Private,SSS,,Qualified,Qualified,lga,Wukari,North East,Taraba,Wukari,,,9415,133,70.7895
+2024/2025,Male,Disabled,Private,SSS,,Qualified,Qualified,lga,Wukari,North East,Taraba,Wukari,,,594,8,74.25
+2024/2025,Male,ALL,Private,SSS,,Unqualified,Unqualified,lga,Wukari,North East,Taraba,Wukari,,,3308,47,70.383
+2024/2025,Male,Disabled,Private,SSS,,Unqualified,Unqualified,lga,Wukari,North East,Taraba,Wukari,,,212,3,70.6667
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Wukari,North East,Taraba,Wukari,,,2205,26,84.8077
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Wukari,North East,Taraba,Wukari,,,127,1,127.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Wukari,North East,Taraba,Wukari,,,763,8,95.375
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Wukari,North East,Taraba,Wukari,,,42,0,0.0
+2024/2025,Male,ALL,Private,Vocational,,Qualified,Qualified,lga,Wukari,North East,Taraba,Wukari,,,1654,22,75.1818
+2024/2025,Male,Disabled,Private,Vocational,,Qualified,Qualified,lga,Wukari,North East,Taraba,Wukari,,,127,1,127.0
+2024/2025,Male,ALL,Private,Vocational,,Unqualified,Unqualified,lga,Wukari,North East,Taraba,Wukari,,,594,6,99.0
+2024/2025,Male,Disabled,Private,Vocational,,Unqualified,Unqualified,lga,Wukari,North East,Taraba,Wukari,,,42,0,0.0
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Sardauna,North East,Taraba,Sardauna,,,24216,390,62.0923
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Sardauna,North East,Taraba,Sardauna,,,1569,25,62.76
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Sardauna,North East,Taraba,Sardauna,,,8524,113,75.4336
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Sardauna,North East,Taraba,Sardauna,,,551,7,78.7143
+2024/2025,Male,ALL,Private,JSS,,Qualified,Qualified,lga,Sardauna,North East,Taraba,Sardauna,,,7507,84,89.369
+2024/2025,Male,Disabled,Private,JSS,,Qualified,Qualified,lga,Sardauna,North East,Taraba,Sardauna,,,509,6,84.8333
+2024/2025,Male,ALL,Private,JSS,,Unqualified,Unqualified,lga,Sardauna,North East,Taraba,Sardauna,,,2629,37,71.0541
+2024/2025,Male,Disabled,Private,JSS,,Unqualified,Unqualified,lga,Sardauna,North East,Taraba,Sardauna,,,170,2,85.0
+2024/2025,Male,ALL,Private,SSS,,Qualified,Qualified,lga,Sardauna,North East,Taraba,Sardauna,,,7082,97,73.0103
+2024/2025,Male,Disabled,Private,SSS,,Qualified,Qualified,lga,Sardauna,North East,Taraba,Sardauna,,,467,6,77.8333
+2024/2025,Male,ALL,Private,SSS,,Unqualified,Unqualified,lga,Sardauna,North East,Taraba,Sardauna,,,2502,32,78.1875
+2024/2025,Male,Disabled,Private,SSS,,Unqualified,Unqualified,lga,Sardauna,North East,Taraba,Sardauna,,,170,2,85.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Sardauna,North East,Taraba,Sardauna,,,1654,19,87.0526
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Sardauna,North East,Taraba,Sardauna,,,127,1,127.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Sardauna,North East,Taraba,Sardauna,,,594,8,74.25
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Sardauna,North East,Taraba,Sardauna,,,42,0,0.0
+2024/2025,Male,ALL,Private,Vocational,,Qualified,Qualified,lga,Sardauna,North East,Taraba,Sardauna,,,1272,19,66.9474
+2024/2025,Male,Disabled,Private,Vocational,,Qualified,Qualified,lga,Sardauna,North East,Taraba,Sardauna,,,85,1,85.0
+2024/2025,Male,ALL,Private,Vocational,,Unqualified,Unqualified,lga,Sardauna,North East,Taraba,Sardauna,,,424,5,84.8
+2024/2025,Male,Disabled,Private,Vocational,,Unqualified,Unqualified,lga,Sardauna,North East,Taraba,Sardauna,,,42,0,0.0
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Ardo-Kola,North East,Taraba,Ardo-Kola,,,18024,222,81.1892
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Ardo-Kola,North East,Taraba,Ardo-Kola,,,1187,14,84.7857
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Ardo-Kola,North East,Taraba,Ardo-Kola,,,6319,67,94.3134
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Ardo-Kola,North East,Taraba,Ardo-Kola,,,424,4,106.0
+2024/2025,Male,ALL,Private,JSS,,Qualified,Qualified,lga,Ardo-Kola,North East,Taraba,Ardo-Kola,,,5598,67,83.5522
+2024/2025,Male,Disabled,Private,JSS,,Qualified,Qualified,lga,Ardo-Kola,North East,Taraba,Ardo-Kola,,,382,4,95.5
+2024/2025,Male,ALL,Private,JSS,,Unqualified,Unqualified,lga,Ardo-Kola,North East,Taraba,Ardo-Kola,,,1951,19,102.6842
+2024/2025,Male,Disabled,Private,JSS,,Unqualified,Unqualified,lga,Ardo-Kola,North East,Taraba,Ardo-Kola,,,127,1,127.0
+2024/2025,Male,ALL,Private,SSS,,Qualified,Qualified,lga,Ardo-Kola,North East,Taraba,Ardo-Kola,,,5301,68,77.9559
+2024/2025,Male,Disabled,Private,SSS,,Qualified,Qualified,lga,Ardo-Kola,North East,Taraba,Ardo-Kola,,,339,4,84.75
+2024/2025,Male,ALL,Private,SSS,,Unqualified,Unqualified,lga,Ardo-Kola,North East,Taraba,Ardo-Kola,,,1866,20,93.3
+2024/2025,Male,Disabled,Private,SSS,,Unqualified,Unqualified,lga,Ardo-Kola,North East,Taraba,Ardo-Kola,,,127,1,127.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Ardo-Kola,North East,Taraba,Ardo-Kola,,,1230,16,76.875
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Ardo-Kola,North East,Taraba,Ardo-Kola,,,85,1,85.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Ardo-Kola,North East,Taraba,Ardo-Kola,,,424,5,84.8
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Ardo-Kola,North East,Taraba,Ardo-Kola,,,42,0,0.0
+2024/2025,Male,ALL,Private,Vocational,,Qualified,Qualified,lga,Ardo-Kola,North East,Taraba,Ardo-Kola,,,933,12,77.75
+2024/2025,Male,Disabled,Private,Vocational,,Qualified,Qualified,lga,Ardo-Kola,North East,Taraba,Ardo-Kola,,,42,0,0.0
+2024/2025,Male,ALL,Private,Vocational,,Unqualified,Unqualified,lga,Ardo-Kola,North East,Taraba,Ardo-Kola,,,339,5,67.8
+2024/2025,Male,Disabled,Private,Vocational,,Unqualified,Unqualified,lga,Ardo-Kola,North East,Taraba,Ardo-Kola,,,42,0,0.0
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Donga,North East,Taraba,Donga,,,16370,172,95.1744
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Donga,North East,Taraba,Donga,,,1060,11,96.3636
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Donga,North East,Taraba,Donga,,,5768,59,97.7627
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Donga,North East,Taraba,Donga,,,382,4,95.5
+2024/2025,Male,ALL,Private,JSS,,Qualified,Qualified,lga,Donga,North East,Taraba,Donga,,,5089,59,86.2542
+2024/2025,Male,Disabled,Private,JSS,,Qualified,Qualified,lga,Donga,North East,Taraba,Donga,,,339,4,84.75
+2024/2025,Male,ALL,Private,JSS,,Unqualified,Unqualified,lga,Donga,North East,Taraba,Donga,,,1781,23,77.4348
+2024/2025,Male,Disabled,Private,JSS,,Unqualified,Unqualified,lga,Donga,North East,Taraba,Donga,,,127,1,127.0
+2024/2025,Male,ALL,Private,SSS,,Qualified,Qualified,lga,Donga,North East,Taraba,Donga,,,4792,64,74.875
+2024/2025,Male,Disabled,Private,SSS,,Qualified,Qualified,lga,Donga,North East,Taraba,Donga,,,297,4,74.25
+2024/2025,Male,ALL,Private,SSS,,Unqualified,Unqualified,lga,Donga,North East,Taraba,Donga,,,1696,23,73.7391
+2024/2025,Male,Disabled,Private,SSS,,Unqualified,Unqualified,lga,Donga,North East,Taraba,Donga,,,127,2,63.5
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Donga,North East,Taraba,Donga,,,1145,15,76.3333
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Donga,North East,Taraba,Donga,,,85,1,85.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Donga,North East,Taraba,Donga,,,382,5,76.4
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Donga,North East,Taraba,Donga,,,42,0,0.0
+2024/2025,Male,ALL,Private,Vocational,,Qualified,Qualified,lga,Donga,North East,Taraba,Donga,,,848,10,84.8
+2024/2025,Male,Disabled,Private,Vocational,,Qualified,Qualified,lga,Donga,North East,Taraba,Donga,,,42,0,0.0
+2024/2025,Male,ALL,Private,Vocational,,Unqualified,Unqualified,lga,Donga,North East,Taraba,Donga,,,297,5,59.4
+2024/2025,Male,Disabled,Private,Vocational,,Unqualified,Unqualified,lga,Donga,North East,Taraba,Donga,,,0,0,0.0

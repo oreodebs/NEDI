@@ -1,0 +1,541 @@
+session,gender,disability,exam_body,institution_type,loc_level,loc_label,zone,state,lga,ward,school,ss3_total,o_level_candidates,utme_participants,admitted_students,matriculated_students,delayed_transition_students,loss_ss3_to_olevel,loss_olevel_to_utme,loss_utme_to_admitted,loss_admitted_to_matriculated,median_time_to_matriculation_years
+2022/2023,Female,ALL,WAEC,University,lga,Chanchaga,North Central,Niger,Chanchaga,,,166,496,359,151,138,8,0,137,208,13,1.8
+2022/2023,Female,ALL,WAEC,Polytechnic,lga,Chanchaga,North Central,Niger,Chanchaga,,,75,226,163,69,63,3,0,63,94,6,1.8
+2022/2023,Female,ALL,WAEC,College of Education,lga,Chanchaga,North Central,Niger,Chanchaga,,,60,180,131,55,50,3,0,49,76,5,1.8
+2022/2023,Female,ALL,NECO,University,lga,Chanchaga,North Central,Niger,Chanchaga,,,78,232,168,70,65,4,0,64,98,5,1.8
+2022/2023,Female,ALL,NECO,Polytechnic,lga,Chanchaga,North Central,Niger,Chanchaga,,,35,105,76,32,29,2,0,29,44,3,1.8
+2022/2023,Female,ALL,NECO,College of Education,lga,Chanchaga,North Central,Niger,Chanchaga,,,28,84,61,26,24,1,0,23,35,2,1.8
+2022/2023,Female,ALL,NABTEB,University,lga,Chanchaga,North Central,Niger,Chanchaga,,,24,72,52,22,20,1,0,20,30,2,1.8
+2022/2023,Female,ALL,NABTEB,Polytechnic,lga,Chanchaga,North Central,Niger,Chanchaga,,,11,33,24,10,9,0,0,9,14,1,1.8
+2022/2023,Female,ALL,NABTEB,College of Education,lga,Chanchaga,North Central,Niger,Chanchaga,,,9,26,19,8,7,0,0,7,11,1,1.8
+2022/2023,Female,Disabled,WAEC,University,lga,Chanchaga,North Central,Niger,Chanchaga,,,11,32,23,10,9,0,0,9,13,1,1.8
+2022/2023,Female,Disabled,WAEC,Polytechnic,lga,Chanchaga,North Central,Niger,Chanchaga,,,5,15,11,4,4,0,0,4,7,0,1.8
+2022/2023,Female,Disabled,WAEC,College of Education,lga,Chanchaga,North Central,Niger,Chanchaga,,,4,12,8,4,3,0,0,4,4,1,1.8
+2022/2023,Female,Disabled,NECO,University,lga,Chanchaga,North Central,Niger,Chanchaga,,,5,15,11,5,4,0,0,4,6,1,1.8
+2022/2023,Female,Disabled,NECO,Polytechnic,lga,Chanchaga,North Central,Niger,Chanchaga,,,2,7,5,2,2,0,0,2,3,0,1.8
+2022/2023,Female,Disabled,NECO,College of Education,lga,Chanchaga,North Central,Niger,Chanchaga,,,2,5,4,2,2,0,0,1,2,0,1.8
+2022/2023,Female,Disabled,NABTEB,University,lga,Chanchaga,North Central,Niger,Chanchaga,,,2,5,3,1,1,0,0,2,2,0,1.8
+2022/2023,Female,Disabled,NABTEB,Polytechnic,lga,Chanchaga,North Central,Niger,Chanchaga,,,1,2,2,1,1,0,0,0,1,0,1.8
+2022/2023,Female,Disabled,NABTEB,College of Education,lga,Chanchaga,North Central,Niger,Chanchaga,,,1,2,1,1,0,0,0,1,0,1,1.8
+2022/2023,Female,ALL,WAEC,University,lga,Kontagora,North Central,Niger,Kontagora,,,827,2482,1796,752,691,38,0,686,1044,61,1.8
+2022/2023,Female,ALL,WAEC,Polytechnic,lga,Kontagora,North Central,Niger,Kontagora,,,376,1128,817,342,314,17,0,311,475,28,1.8
+2022/2023,Female,ALL,WAEC,College of Education,lga,Kontagora,North Central,Niger,Kontagora,,,301,903,653,274,251,14,0,250,379,23,1.8
+2022/2023,Female,ALL,NECO,University,lga,Kontagora,North Central,Niger,Kontagora,,,387,1161,840,352,323,18,0,321,488,29,1.8
+2022/2023,Female,ALL,NECO,Polytechnic,lga,Kontagora,North Central,Niger,Kontagora,,,176,528,382,160,147,8,0,146,222,13,1.8
+2022/2023,Female,ALL,NECO,College of Education,lga,Kontagora,North Central,Niger,Kontagora,,,141,422,306,128,118,6,0,116,178,10,1.8
+2022/2023,Female,ALL,NABTEB,University,lga,Kontagora,North Central,Niger,Kontagora,,,120,360,261,109,100,6,0,99,152,9,1.8
+2022/2023,Female,ALL,NABTEB,Polytechnic,lga,Kontagora,North Central,Niger,Kontagora,,,55,164,119,50,46,3,0,45,69,4,1.8
+2022/2023,Female,ALL,NABTEB,College of Education,lga,Kontagora,North Central,Niger,Kontagora,,,44,131,95,40,36,2,0,36,55,4,1.8
+2022/2023,Female,Disabled,WAEC,University,lga,Kontagora,North Central,Niger,Kontagora,,,54,161,117,49,45,2,0,44,68,4,1.8
+2022/2023,Female,Disabled,WAEC,Polytechnic,lga,Kontagora,North Central,Niger,Kontagora,,,24,73,53,22,20,1,0,20,31,2,1.8
+2022/2023,Female,Disabled,WAEC,College of Education,lga,Kontagora,North Central,Niger,Kontagora,,,20,59,42,18,16,1,0,17,24,2,1.8
+2022/2023,Female,Disabled,NECO,University,lga,Kontagora,North Central,Niger,Kontagora,,,25,75,55,23,21,1,0,20,32,2,1.8
+2022/2023,Female,Disabled,NECO,Polytechnic,lga,Kontagora,North Central,Niger,Kontagora,,,11,34,25,10,10,1,0,9,15,0,1.8
+2022/2023,Female,Disabled,NECO,College of Education,lga,Kontagora,North Central,Niger,Kontagora,,,9,27,20,8,8,0,0,7,12,0,1.8
+2022/2023,Female,Disabled,NABTEB,University,lga,Kontagora,North Central,Niger,Kontagora,,,8,23,17,7,7,0,0,6,10,0,1.8
+2022/2023,Female,Disabled,NABTEB,Polytechnic,lga,Kontagora,North Central,Niger,Kontagora,,,4,11,8,3,3,0,0,3,5,0,1.8
+2022/2023,Female,Disabled,NABTEB,College of Education,lga,Kontagora,North Central,Niger,Kontagora,,,3,9,6,3,2,0,0,3,3,1,1.8
+2022/2023,Female,ALL,WAEC,University,lga,Suleja,North Central,Niger,Suleja,,,294,881,638,267,246,14,0,243,371,21,1.8
+2022/2023,Female,ALL,WAEC,Polytechnic,lga,Suleja,North Central,Niger,Suleja,,,134,401,290,122,112,6,0,111,168,10,1.8
+2022/2023,Female,ALL,WAEC,College of Education,lga,Suleja,North Central,Niger,Suleja,,,107,321,232,97,89,5,0,89,135,8,1.8
+2022/2023,Female,ALL,NECO,University,lga,Suleja,North Central,Niger,Suleja,,,137,412,298,125,115,6,0,114,173,10,1.8
+2022/2023,Female,ALL,NECO,Polytechnic,lga,Suleja,North Central,Niger,Suleja,,,62,187,136,57,52,3,0,51,79,5,1.8
+2022/2023,Female,ALL,NECO,College of Education,lga,Suleja,North Central,Niger,Suleja,,,50,150,108,45,42,2,0,42,63,3,1.8
+2022/2023,Female,ALL,NABTEB,University,lga,Suleja,North Central,Niger,Suleja,,,43,128,93,39,36,2,0,35,54,3,1.8
+2022/2023,Female,ALL,NABTEB,Polytechnic,lga,Suleja,North Central,Niger,Suleja,,,19,58,42,18,16,1,0,16,24,2,1.8
+2022/2023,Female,ALL,NABTEB,College of Education,lga,Suleja,North Central,Niger,Suleja,,,16,47,34,14,13,1,0,13,20,1,1.8
+2022/2023,Female,Disabled,WAEC,University,lga,Suleja,North Central,Niger,Suleja,,,19,57,41,17,16,1,0,16,24,1,1.8
+2022/2023,Female,Disabled,WAEC,Polytechnic,lga,Suleja,North Central,Niger,Suleja,,,9,26,19,8,7,0,0,7,11,1,1.8
+2022/2023,Female,Disabled,WAEC,College of Education,lga,Suleja,North Central,Niger,Suleja,,,7,21,15,6,6,0,0,6,9,0,1.8
+2022/2023,Female,Disabled,NECO,University,lga,Suleja,North Central,Niger,Suleja,,,9,27,19,8,7,0,0,8,11,1,1.8
+2022/2023,Female,Disabled,NECO,Polytechnic,lga,Suleja,North Central,Niger,Suleja,,,4,12,9,4,3,0,0,3,5,1,1.8
+2022/2023,Female,Disabled,NECO,College of Education,lga,Suleja,North Central,Niger,Suleja,,,3,10,7,3,3,0,0,3,4,0,1.8
+2022/2023,Female,Disabled,NABTEB,University,lga,Suleja,North Central,Niger,Suleja,,,3,8,6,3,2,0,0,2,3,1,1.8
+2022/2023,Female,Disabled,NABTEB,Polytechnic,lga,Suleja,North Central,Niger,Suleja,,,1,4,3,1,1,0,0,1,2,0,1.8
+2022/2023,Female,Disabled,NABTEB,College of Education,lga,Suleja,North Central,Niger,Suleja,,,1,3,2,1,1,0,0,1,1,0,1.8
+2022/2023,Female,ALL,WAEC,University,lga,Bida,North Central,Niger,Bida,,,455,1364,987,413,380,21,0,377,574,33,1.8
+2022/2023,Female,ALL,WAEC,Polytechnic,lga,Bida,North Central,Niger,Bida,,,207,620,449,188,173,10,0,171,261,15,1.8
+2022/2023,Female,ALL,WAEC,College of Education,lga,Bida,North Central,Niger,Bida,,,165,496,359,150,138,8,0,137,209,12,1.8
+2022/2023,Female,ALL,NECO,University,lga,Bida,North Central,Niger,Bida,,,213,638,462,193,178,10,0,176,269,15,1.8
+2022/2023,Female,ALL,NECO,Polytechnic,lga,Bida,North Central,Niger,Bida,,,97,290,210,88,81,4,0,80,122,7,1.8
+2022/2023,Female,ALL,NECO,College of Education,lga,Bida,North Central,Niger,Bida,,,77,232,168,70,65,4,0,64,98,5,1.8
+2022/2023,Female,ALL,NABTEB,University,lga,Bida,North Central,Niger,Bida,,,66,198,143,60,55,3,0,55,83,5,1.8
+2022/2023,Female,ALL,NABTEB,Polytechnic,lga,Bida,North Central,Niger,Bida,,,30,90,65,27,25,1,0,25,38,2,1.8
+2022/2023,Female,ALL,NABTEB,College of Education,lga,Bida,North Central,Niger,Bida,,,24,72,52,22,20,1,0,20,30,2,1.8
+2022/2023,Female,Disabled,WAEC,University,lga,Bida,North Central,Niger,Bida,,,30,89,64,27,25,1,0,25,37,2,1.8
+2022/2023,Female,Disabled,WAEC,Polytechnic,lga,Bida,North Central,Niger,Bida,,,13,40,29,12,11,1,0,11,17,1,1.8
+2022/2023,Female,Disabled,WAEC,College of Education,lga,Bida,North Central,Niger,Bida,,,11,32,23,10,9,0,0,9,13,1,1.8
+2022/2023,Female,Disabled,NECO,University,lga,Bida,North Central,Niger,Bida,,,14,41,30,13,12,1,0,11,17,1,1.8
+2022/2023,Female,Disabled,NECO,Polytechnic,lga,Bida,North Central,Niger,Bida,,,6,19,14,6,5,0,0,5,8,1,1.8
+2022/2023,Female,Disabled,NECO,College of Education,lga,Bida,North Central,Niger,Bida,,,5,15,11,5,4,0,0,4,6,1,1.8
+2022/2023,Female,Disabled,NABTEB,University,lga,Bida,North Central,Niger,Bida,,,4,13,9,4,4,0,0,4,5,0,1.8
+2022/2023,Female,Disabled,NABTEB,Polytechnic,lga,Bida,North Central,Niger,Bida,,,2,6,4,2,2,0,0,2,2,0,1.8
+2022/2023,Female,Disabled,NABTEB,College of Education,lga,Bida,North Central,Niger,Bida,,,2,5,3,1,1,0,0,2,2,0,1.8
+2022/2023,Female,ALL,WAEC,University,lga,Agaie,North Central,Niger,Agaie,,,728,2184,1581,662,608,33,0,603,919,54,1.8
+2022/2023,Female,ALL,WAEC,Polytechnic,lga,Agaie,North Central,Niger,Agaie,,,331,993,719,301,277,15,0,274,418,24,1.8
+2022/2023,Female,ALL,WAEC,College of Education,lga,Agaie,North Central,Niger,Agaie,,,265,794,575,241,221,12,0,219,334,20,1.8
+2022/2023,Female,ALL,NECO,University,lga,Agaie,North Central,Niger,Agaie,,,341,1022,739,310,285,16,0,283,429,25,1.8
+2022/2023,Female,ALL,NECO,Polytechnic,lga,Agaie,North Central,Niger,Agaie,,,155,464,336,141,129,7,0,128,195,12,1.8
+2022/2023,Female,ALL,NECO,College of Education,lga,Agaie,North Central,Niger,Agaie,,,124,372,269,113,103,6,0,103,156,10,1.8
+2022/2023,Female,ALL,NABTEB,University,lga,Agaie,North Central,Niger,Agaie,,,106,317,229,96,88,5,0,88,133,8,1.8
+2022/2023,Female,ALL,NABTEB,Polytechnic,lga,Agaie,North Central,Niger,Agaie,,,48,144,104,44,40,2,0,40,60,4,1.8
+2022/2023,Female,ALL,NABTEB,College of Education,lga,Agaie,North Central,Niger,Agaie,,,38,115,83,35,32,2,0,32,48,3,1.8
+2022/2023,Female,Disabled,WAEC,University,lga,Agaie,North Central,Niger,Agaie,,,47,142,103,43,40,2,0,39,60,3,1.8
+2022/2023,Female,Disabled,WAEC,Polytechnic,lga,Agaie,North Central,Niger,Agaie,,,22,65,47,20,18,1,0,18,27,2,1.8
+2022/2023,Female,Disabled,WAEC,College of Education,lga,Agaie,North Central,Niger,Agaie,,,17,52,37,16,14,1,0,15,21,2,1.8
+2022/2023,Female,Disabled,NECO,University,lga,Agaie,North Central,Niger,Agaie,,,22,66,48,20,18,1,0,18,28,2,1.8
+2022/2023,Female,Disabled,NECO,Polytechnic,lga,Agaie,North Central,Niger,Agaie,,,10,30,22,9,8,0,0,8,13,1,1.8
+2022/2023,Female,Disabled,NECO,College of Education,lga,Agaie,North Central,Niger,Agaie,,,8,24,17,7,7,0,0,7,10,0,1.8
+2022/2023,Female,Disabled,NABTEB,University,lga,Agaie,North Central,Niger,Agaie,,,7,21,15,6,6,0,0,6,9,0,1.8
+2022/2023,Female,Disabled,NABTEB,Polytechnic,lga,Agaie,North Central,Niger,Agaie,,,3,9,7,3,3,0,0,2,4,0,1.8
+2022/2023,Female,Disabled,NABTEB,College of Education,lga,Agaie,North Central,Niger,Agaie,,,2,7,5,2,2,0,0,2,3,0,1.8
+2022/2023,Male,ALL,WAEC,University,lga,Chanchaga,North Central,Niger,Chanchaga,,,201,602,436,183,168,9,0,166,253,15,1.8
+2022/2023,Male,ALL,WAEC,Polytechnic,lga,Chanchaga,North Central,Niger,Chanchaga,,,91,274,198,83,76,4,0,76,115,7,1.8
+2022/2023,Male,ALL,WAEC,College of Education,lga,Chanchaga,North Central,Niger,Chanchaga,,,73,219,158,66,61,3,0,61,92,5,1.8
+2022/2023,Male,ALL,NECO,University,lga,Chanchaga,North Central,Niger,Chanchaga,,,94,282,204,85,78,4,0,78,119,7,1.8
+2022/2023,Male,ALL,NECO,Polytechnic,lga,Chanchaga,North Central,Niger,Chanchaga,,,43,128,93,39,36,2,0,35,54,3,1.8
+2022/2023,Male,ALL,NECO,College of Education,lga,Chanchaga,North Central,Niger,Chanchaga,,,34,102,74,31,29,2,0,28,43,2,1.8
+2022/2023,Male,ALL,NABTEB,University,lga,Chanchaga,North Central,Niger,Chanchaga,,,29,87,63,27,24,1,0,24,36,3,1.8
+2022/2023,Male,ALL,NABTEB,Polytechnic,lga,Chanchaga,North Central,Niger,Chanchaga,,,13,40,29,12,11,1,0,11,17,1,1.8
+2022/2023,Male,ALL,NABTEB,College of Education,lga,Chanchaga,North Central,Niger,Chanchaga,,,11,32,23,10,9,0,0,9,13,1,1.8
+2022/2023,Male,Disabled,WAEC,University,lga,Chanchaga,North Central,Niger,Chanchaga,,,13,39,28,12,11,1,0,11,16,1,1.8
+2022/2023,Male,Disabled,WAEC,Polytechnic,lga,Chanchaga,North Central,Niger,Chanchaga,,,6,18,13,5,5,0,0,5,8,0,1.8
+2022/2023,Male,Disabled,WAEC,College of Education,lga,Chanchaga,North Central,Niger,Chanchaga,,,5,14,10,4,4,0,0,4,6,0,1.8
+2022/2023,Male,Disabled,NECO,University,lga,Chanchaga,North Central,Niger,Chanchaga,,,6,18,13,6,5,0,0,5,7,1,1.8
+2022/2023,Male,Disabled,NECO,Polytechnic,lga,Chanchaga,North Central,Niger,Chanchaga,,,3,8,6,3,2,0,0,2,3,1,1.8
+2022/2023,Male,Disabled,NECO,College of Education,lga,Chanchaga,North Central,Niger,Chanchaga,,,2,7,5,2,2,0,0,2,3,0,1.8
+2022/2023,Male,Disabled,NABTEB,University,lga,Chanchaga,North Central,Niger,Chanchaga,,,2,6,4,2,2,0,0,2,2,0,1.8
+2022/2023,Male,Disabled,NABTEB,Polytechnic,lga,Chanchaga,North Central,Niger,Chanchaga,,,1,3,2,1,1,0,0,1,1,0,1.8
+2022/2023,Male,Disabled,NABTEB,College of Education,lga,Chanchaga,North Central,Niger,Chanchaga,,,1,2,1,1,1,0,0,1,0,0,1.8
+2022/2023,Male,ALL,WAEC,University,lga,Kontagora,North Central,Niger,Kontagora,,,1004,3013,2180,913,839,46,0,833,1267,74,1.8
+2022/2023,Male,ALL,WAEC,Polytechnic,lga,Kontagora,North Central,Niger,Kontagora,,,456,1369,991,415,381,21,0,378,576,34,1.8
+2022/2023,Male,ALL,WAEC,College of Education,lga,Kontagora,North Central,Niger,Kontagora,,,365,1096,793,332,305,17,0,303,461,27,1.8
+2022/2023,Male,ALL,NECO,University,lga,Kontagora,North Central,Niger,Kontagora,,,470,1409,1020,427,392,22,0,389,593,35,1.8
+2022/2023,Male,ALL,NECO,Polytechnic,lga,Kontagora,North Central,Niger,Kontagora,,,214,641,463,194,178,10,0,178,269,16,1.8
+2022/2023,Male,ALL,NECO,College of Education,lga,Kontagora,North Central,Niger,Kontagora,,,171,512,371,155,143,8,0,141,216,12,1.8
+2022/2023,Male,ALL,NABTEB,University,lga,Kontagora,North Central,Niger,Kontagora,,,146,437,316,133,122,7,0,121,183,11,1.8
+2022/2023,Male,ALL,NABTEB,Polytechnic,lga,Kontagora,North Central,Niger,Kontagora,,,66,199,144,60,55,3,0,55,84,5,1.8
+2022/2023,Male,ALL,NABTEB,College of Education,lga,Kontagora,North Central,Niger,Kontagora,,,53,159,115,48,44,2,0,44,67,4,1.8
+2022/2023,Male,Disabled,WAEC,University,lga,Kontagora,North Central,Niger,Kontagora,,,65,196,142,59,55,3,0,54,83,4,1.8
+2022/2023,Male,Disabled,WAEC,Polytechnic,lga,Kontagora,North Central,Niger,Kontagora,,,30,89,64,27,25,1,0,25,37,2,1.8
+2022/2023,Male,Disabled,WAEC,College of Education,lga,Kontagora,North Central,Niger,Kontagora,,,24,71,52,22,20,1,0,19,30,2,1.8
+2022/2023,Male,Disabled,NECO,University,lga,Kontagora,North Central,Niger,Kontagora,,,31,92,66,28,26,1,0,26,38,2,1.8
+2022/2023,Male,Disabled,NECO,Polytechnic,lga,Kontagora,North Central,Niger,Kontagora,,,14,42,30,13,12,1,0,12,17,1,1.8
+2022/2023,Male,Disabled,NECO,College of Education,lga,Kontagora,North Central,Niger,Kontagora,,,11,33,24,10,9,0,0,9,14,1,1.8
+2022/2023,Male,Disabled,NABTEB,University,lga,Kontagora,North Central,Niger,Kontagora,,,9,28,21,9,8,0,0,7,12,1,1.8
+2022/2023,Male,Disabled,NABTEB,Polytechnic,lga,Kontagora,North Central,Niger,Kontagora,,,4,13,9,4,4,0,0,4,5,0,1.8
+2022/2023,Male,Disabled,NABTEB,College of Education,lga,Kontagora,North Central,Niger,Kontagora,,,3,10,7,3,3,0,0,3,4,0,1.8
+2022/2023,Male,ALL,WAEC,University,lga,Suleja,North Central,Niger,Suleja,,,357,1070,774,324,298,16,0,296,450,26,1.8
+2022/2023,Male,ALL,WAEC,Polytechnic,lga,Suleja,North Central,Niger,Suleja,,,162,486,352,147,135,7,0,134,205,12,1.8
+2022/2023,Male,ALL,WAEC,College of Education,lga,Suleja,North Central,Niger,Suleja,,,130,389,281,118,108,6,0,108,163,10,1.8
+2022/2023,Male,ALL,NECO,University,lga,Suleja,North Central,Niger,Suleja,,,167,500,362,152,139,8,0,138,210,13,1.8
+2022/2023,Male,ALL,NECO,Polytechnic,lga,Suleja,North Central,Niger,Suleja,,,76,227,165,69,63,3,0,62,96,6,1.8
+2022/2023,Male,ALL,NECO,College of Education,lga,Suleja,North Central,Niger,Suleja,,,61,182,132,55,51,3,0,50,77,4,1.8
+2022/2023,Male,ALL,NABTEB,University,lga,Suleja,North Central,Niger,Suleja,,,52,155,112,47,43,2,0,43,65,4,1.8
+2022/2023,Male,ALL,NABTEB,Polytechnic,lga,Suleja,North Central,Niger,Suleja,,,24,71,51,21,20,1,0,20,30,1,1.8
+2022/2023,Male,ALL,NABTEB,College of Education,lga,Suleja,North Central,Niger,Suleja,,,19,56,41,17,16,1,0,15,24,1,1.8
+2022/2023,Male,Disabled,WAEC,University,lga,Suleja,North Central,Niger,Suleja,,,23,70,50,21,19,1,0,20,29,2,1.8
+2022/2023,Male,Disabled,WAEC,Polytechnic,lga,Suleja,North Central,Niger,Suleja,,,11,32,23,10,9,0,0,9,13,1,1.8
+2022/2023,Male,Disabled,WAEC,College of Education,lga,Suleja,North Central,Niger,Suleja,,,8,25,18,8,7,0,0,7,10,1,1.8
+2022/2023,Male,Disabled,NECO,University,lga,Suleja,North Central,Niger,Suleja,,,11,33,24,10,9,0,0,9,14,1,1.8
+2022/2023,Male,Disabled,NECO,Polytechnic,lga,Suleja,North Central,Niger,Suleja,,,5,15,11,4,4,0,0,4,7,0,1.8
+2022/2023,Male,Disabled,NECO,College of Education,lga,Suleja,North Central,Niger,Suleja,,,4,12,9,4,3,0,0,3,5,1,1.8
+2022/2023,Male,Disabled,NABTEB,University,lga,Suleja,North Central,Niger,Suleja,,,3,10,7,3,3,0,0,3,4,0,1.8
+2022/2023,Male,Disabled,NABTEB,Polytechnic,lga,Suleja,North Central,Niger,Suleja,,,2,5,3,1,1,0,0,2,2,0,1.8
+2022/2023,Male,Disabled,NABTEB,College of Education,lga,Suleja,North Central,Niger,Suleja,,,1,4,3,1,1,0,0,1,2,0,1.8
+2022/2023,Male,ALL,WAEC,University,lga,Bida,North Central,Niger,Bida,,,552,1655,1198,502,461,25,0,457,696,41,1.8
+2022/2023,Male,ALL,WAEC,Polytechnic,lga,Bida,North Central,Niger,Bida,,,251,752,544,228,210,12,0,208,316,18,1.8
+2022/2023,Male,ALL,WAEC,College of Education,lga,Bida,North Central,Niger,Bida,,,201,602,435,182,168,9,0,167,253,14,1.8
+2022/2023,Male,ALL,NECO,University,lga,Bida,North Central,Niger,Bida,,,258,774,560,235,216,12,0,214,325,19,1.8
+2022/2023,Male,ALL,NECO,Polytechnic,lga,Bida,North Central,Niger,Bida,,,117,352,255,107,98,5,0,97,148,9,1.8
+2022/2023,Male,ALL,NECO,College of Education,lga,Bida,North Central,Niger,Bida,,,94,281,204,85,78,4,0,77,119,7,1.8
+2022/2023,Male,ALL,NABTEB,University,lga,Bida,North Central,Niger,Bida,,,80,240,174,73,67,4,0,66,101,6,1.8
+2022/2023,Male,ALL,NABTEB,Polytechnic,lga,Bida,North Central,Niger,Bida,,,36,109,79,33,30,2,0,30,46,3,1.8
+2022/2023,Male,ALL,NABTEB,College of Education,lga,Bida,North Central,Niger,Bida,,,29,87,63,26,24,1,0,24,37,2,1.8
+2022/2023,Male,Disabled,WAEC,University,lga,Bida,North Central,Niger,Bida,,,36,108,78,33,30,2,0,30,45,3,1.8
+2022/2023,Male,Disabled,WAEC,Polytechnic,lga,Bida,North Central,Niger,Bida,,,16,49,35,15,14,1,0,14,20,1,1.8
+2022/2023,Male,Disabled,WAEC,College of Education,lga,Bida,North Central,Niger,Bida,,,13,39,28,12,11,1,0,11,16,1,1.8
+2022/2023,Male,Disabled,NECO,University,lga,Bida,North Central,Niger,Bida,,,17,50,36,15,14,1,0,14,21,1,1.8
+2022/2023,Male,Disabled,NECO,Polytechnic,lga,Bida,North Central,Niger,Bida,,,8,23,17,7,6,0,0,6,10,1,1.8
+2022/2023,Male,Disabled,NECO,College of Education,lga,Bida,North Central,Niger,Bida,,,6,18,13,6,5,0,0,5,7,1,1.8
+2022/2023,Male,Disabled,NABTEB,University,lga,Bida,North Central,Niger,Bida,,,5,16,11,5,4,0,0,5,6,1,1.8
+2022/2023,Male,Disabled,NABTEB,Polytechnic,lga,Bida,North Central,Niger,Bida,,,2,7,5,2,2,0,0,2,3,0,1.8
+2022/2023,Male,Disabled,NABTEB,College of Education,lga,Bida,North Central,Niger,Bida,,,2,6,4,2,2,0,0,2,2,0,1.8
+2022/2023,Male,ALL,WAEC,University,lga,Agaie,North Central,Niger,Agaie,,,884,2651,1918,803,738,41,0,733,1115,65,1.8
+2022/2023,Male,ALL,WAEC,Polytechnic,lga,Agaie,North Central,Niger,Agaie,,,402,1205,872,365,336,18,0,333,507,29,1.8
+2022/2023,Male,ALL,WAEC,College of Education,lga,Agaie,North Central,Niger,Agaie,,,321,964,698,292,268,15,0,266,406,24,1.8
+2022/2023,Male,ALL,NECO,University,lga,Agaie,North Central,Niger,Agaie,,,413,1240,897,376,345,19,0,343,521,31,1.8
+2022/2023,Male,ALL,NECO,Polytechnic,lga,Agaie,North Central,Niger,Agaie,,,188,564,408,171,157,9,0,156,237,14,1.8
+2022/2023,Male,ALL,NECO,College of Education,lga,Agaie,North Central,Niger,Agaie,,,150,451,326,137,126,7,0,125,189,11,1.8
+2022/2023,Male,ALL,NABTEB,University,lga,Agaie,North Central,Niger,Agaie,,,128,385,278,117,107,6,0,107,161,10,1.8
+2022/2023,Male,ALL,NABTEB,Polytechnic,lga,Agaie,North Central,Niger,Agaie,,,58,175,127,53,49,3,0,48,74,4,1.8
+2022/2023,Male,ALL,NABTEB,College of Education,lga,Agaie,North Central,Niger,Agaie,,,47,140,101,42,39,2,0,39,59,3,1.8
+2022/2023,Male,Disabled,WAEC,University,lga,Agaie,North Central,Niger,Agaie,,,57,172,125,52,48,3,0,47,73,4,1.8
+2022/2023,Male,Disabled,WAEC,Polytechnic,lga,Agaie,North Central,Niger,Agaie,,,26,78,57,24,22,1,0,21,33,2,1.8
+2022/2023,Male,Disabled,WAEC,College of Education,lga,Agaie,North Central,Niger,Agaie,,,21,63,45,19,17,1,0,18,26,2,1.8
+2022/2023,Male,Disabled,NECO,University,lga,Agaie,North Central,Niger,Agaie,,,27,81,58,24,22,1,0,23,34,2,1.8
+2022/2023,Male,Disabled,NECO,Polytechnic,lga,Agaie,North Central,Niger,Agaie,,,12,37,27,11,10,1,0,10,16,1,1.8
+2022/2023,Male,Disabled,NECO,College of Education,lga,Agaie,North Central,Niger,Agaie,,,10,29,21,9,8,0,0,8,12,1,1.8
+2022/2023,Male,Disabled,NABTEB,University,lga,Agaie,North Central,Niger,Agaie,,,8,25,18,8,7,0,0,7,10,1,1.8
+2022/2023,Male,Disabled,NABTEB,Polytechnic,lga,Agaie,North Central,Niger,Agaie,,,4,11,8,3,3,0,0,3,5,0,1.8
+2022/2023,Male,Disabled,NABTEB,College of Education,lga,Agaie,North Central,Niger,Agaie,,,3,9,7,3,3,0,0,2,4,0,1.8
+2023/2024,Female,ALL,WAEC,University,lga,Chanchaga,North Central,Niger,Chanchaga,,,175,515,375,161,148,8,0,140,214,13,1.8
+2023/2024,Female,ALL,WAEC,Polytechnic,lga,Chanchaga,North Central,Niger,Chanchaga,,,79,234,170,73,67,4,0,64,97,6,1.8
+2023/2024,Female,ALL,WAEC,College of Education,lga,Chanchaga,North Central,Niger,Chanchaga,,,63,187,136,58,54,3,0,51,78,4,1.8
+2023/2024,Female,ALL,NECO,University,lga,Chanchaga,North Central,Niger,Chanchaga,,,82,241,175,75,69,4,0,66,100,6,1.8
+2023/2024,Female,ALL,NECO,Polytechnic,lga,Chanchaga,North Central,Niger,Chanchaga,,,37,110,80,34,31,2,0,30,46,3,1.8
+2023/2024,Female,ALL,NECO,College of Education,lga,Chanchaga,North Central,Niger,Chanchaga,,,30,88,64,27,25,1,0,24,37,2,1.8
+2023/2024,Female,ALL,NABTEB,University,lga,Chanchaga,North Central,Niger,Chanchaga,,,25,75,54,23,21,1,0,21,31,2,1.8
+2023/2024,Female,ALL,NABTEB,Polytechnic,lga,Chanchaga,North Central,Niger,Chanchaga,,,12,34,25,11,10,1,0,9,14,1,1.8
+2023/2024,Female,ALL,NABTEB,College of Education,lga,Chanchaga,North Central,Niger,Chanchaga,,,9,27,20,8,8,0,0,7,12,0,1.8
+2023/2024,Female,Disabled,WAEC,University,lga,Chanchaga,North Central,Niger,Chanchaga,,,11,33,24,10,10,1,0,9,14,0,1.8
+2023/2024,Female,Disabled,WAEC,Polytechnic,lga,Chanchaga,North Central,Niger,Chanchaga,,,5,15,11,5,4,0,0,4,6,1,1.8
+2023/2024,Female,Disabled,WAEC,College of Education,lga,Chanchaga,North Central,Niger,Chanchaga,,,4,12,9,4,3,0,0,3,5,1,1.8
+2023/2024,Female,Disabled,NECO,University,lga,Chanchaga,North Central,Niger,Chanchaga,,,5,16,11,5,4,0,0,5,6,1,1.8
+2023/2024,Female,Disabled,NECO,Polytechnic,lga,Chanchaga,North Central,Niger,Chanchaga,,,2,7,5,2,2,0,0,2,3,0,1.8
+2023/2024,Female,Disabled,NECO,College of Education,lga,Chanchaga,North Central,Niger,Chanchaga,,,2,6,4,2,2,0,0,2,2,0,1.8
+2023/2024,Female,Disabled,NABTEB,University,lga,Chanchaga,North Central,Niger,Chanchaga,,,2,5,4,2,1,0,0,1,2,1,1.8
+2023/2024,Female,Disabled,NABTEB,Polytechnic,lga,Chanchaga,North Central,Niger,Chanchaga,,,1,2,2,1,1,0,0,0,1,0,1.8
+2023/2024,Female,Disabled,NABTEB,College of Education,lga,Chanchaga,North Central,Niger,Chanchaga,,,1,2,1,1,1,0,0,1,0,0,1.8
+2023/2024,Female,ALL,WAEC,University,lga,Kontagora,North Central,Niger,Kontagora,,,873,2577,1876,803,740,41,0,701,1073,63,1.8
+2023/2024,Female,ALL,WAEC,Polytechnic,lga,Kontagora,North Central,Niger,Kontagora,,,397,1171,853,365,336,18,0,318,488,29,1.8
+2023/2024,Female,ALL,WAEC,College of Education,lga,Kontagora,North Central,Niger,Kontagora,,,317,937,682,292,269,15,0,255,390,23,1.8
+2023/2024,Female,ALL,NECO,University,lga,Kontagora,North Central,Niger,Kontagora,,,408,1205,878,376,346,19,0,327,502,30,1.8
+2023/2024,Female,ALL,NECO,Polytechnic,lga,Kontagora,North Central,Niger,Kontagora,,,186,548,399,171,157,9,0,149,228,14,1.8
+2023/2024,Female,ALL,NECO,College of Education,lga,Kontagora,North Central,Niger,Kontagora,,,148,438,319,137,126,7,0,119,182,11,1.8
+2023/2024,Female,ALL,NABTEB,University,lga,Kontagora,North Central,Niger,Kontagora,,,127,374,272,117,107,6,0,102,155,10,1.8
+2023/2024,Female,ALL,NABTEB,Polytechnic,lga,Kontagora,North Central,Niger,Kontagora,,,58,170,124,53,49,3,0,46,71,4,1.8
+2023/2024,Female,ALL,NABTEB,College of Education,lga,Kontagora,North Central,Niger,Kontagora,,,46,136,99,42,39,2,0,37,57,3,1.8
+2023/2024,Female,Disabled,WAEC,University,lga,Kontagora,North Central,Niger,Kontagora,,,57,168,122,52,48,3,0,46,70,4,1.8
+2023/2024,Female,Disabled,WAEC,Polytechnic,lga,Kontagora,North Central,Niger,Kontagora,,,26,76,55,24,22,1,0,21,31,2,1.8
+2023/2024,Female,Disabled,WAEC,College of Education,lga,Kontagora,North Central,Niger,Kontagora,,,21,61,44,19,17,1,0,17,25,2,1.8
+2023/2024,Female,Disabled,NECO,University,lga,Kontagora,North Central,Niger,Kontagora,,,27,78,57,24,22,1,0,21,33,2,1.8
+2023/2024,Female,Disabled,NECO,Polytechnic,lga,Kontagora,North Central,Niger,Kontagora,,,12,36,26,11,10,1,0,10,15,1,1.8
+2023/2024,Female,Disabled,NECO,College of Education,lga,Kontagora,North Central,Niger,Kontagora,,,10,28,21,9,8,0,0,7,12,1,1.8
+2023/2024,Female,Disabled,NABTEB,University,lga,Kontagora,North Central,Niger,Kontagora,,,8,24,18,8,7,0,0,6,10,1,1.8
+2023/2024,Female,Disabled,NABTEB,Polytechnic,lga,Kontagora,North Central,Niger,Kontagora,,,4,11,8,3,3,0,0,3,5,0,1.8
+2023/2024,Female,Disabled,NABTEB,College of Education,lga,Kontagora,North Central,Niger,Kontagora,,,3,9,6,3,3,0,0,3,3,0,1.8
+2023/2024,Female,ALL,WAEC,University,lga,Suleja,North Central,Niger,Suleja,,,310,915,666,285,263,14,0,249,381,22,1.8
+2023/2024,Female,ALL,WAEC,Polytechnic,lga,Suleja,North Central,Niger,Suleja,,,141,416,303,130,120,7,0,113,173,10,1.8
+2023/2024,Female,ALL,WAEC,College of Education,lga,Suleja,North Central,Niger,Suleja,,,113,333,242,104,96,5,0,91,138,8,1.8
+2023/2024,Female,ALL,NECO,University,lga,Suleja,North Central,Niger,Suleja,,,145,428,312,134,123,7,0,116,178,11,1.8
+2023/2024,Female,ALL,NECO,Polytechnic,lga,Suleja,North Central,Niger,Suleja,,,66,195,142,61,56,3,0,53,81,5,1.8
+2023/2024,Female,ALL,NECO,College of Education,lga,Suleja,North Central,Niger,Suleja,,,53,156,113,49,45,2,0,43,64,4,1.8
+2023/2024,Female,ALL,NABTEB,University,lga,Suleja,North Central,Niger,Suleja,,,45,133,97,41,38,2,0,36,56,3,1.8
+2023/2024,Female,ALL,NABTEB,Polytechnic,lga,Suleja,North Central,Niger,Suleja,,,20,60,44,19,17,1,0,16,25,2,1.8
+2023/2024,Female,ALL,NABTEB,College of Education,lga,Suleja,North Central,Niger,Suleja,,,16,48,35,15,14,1,0,13,20,1,1.8
+2023/2024,Female,Disabled,WAEC,University,lga,Suleja,North Central,Niger,Suleja,,,20,59,43,19,17,1,0,16,24,2,1.8
+2023/2024,Female,Disabled,WAEC,Polytechnic,lga,Suleja,North Central,Niger,Suleja,,,9,27,20,8,8,0,0,7,12,0,1.8
+2023/2024,Female,Disabled,WAEC,College of Education,lga,Suleja,North Central,Niger,Suleja,,,7,22,16,7,6,0,0,6,9,1,1.8
+2023/2024,Female,Disabled,NECO,University,lga,Suleja,North Central,Niger,Suleja,,,9,28,20,9,8,0,0,8,11,1,1.8
+2023/2024,Female,Disabled,NECO,Polytechnic,lga,Suleja,North Central,Niger,Suleja,,,4,13,9,4,4,0,0,4,5,0,1.8
+2023/2024,Female,Disabled,NECO,College of Education,lga,Suleja,North Central,Niger,Suleja,,,3,10,7,3,3,0,0,3,4,0,1.8
+2023/2024,Female,Disabled,NABTEB,University,lga,Suleja,North Central,Niger,Suleja,,,3,9,6,3,2,0,0,3,3,1,1.8
+2023/2024,Female,Disabled,NABTEB,Polytechnic,lga,Suleja,North Central,Niger,Suleja,,,1,4,3,1,1,0,0,1,2,0,1.8
+2023/2024,Female,Disabled,NABTEB,College of Education,lga,Suleja,North Central,Niger,Suleja,,,1,3,2,1,1,0,0,1,1,0,1.8
+2023/2024,Female,ALL,WAEC,University,lga,Bida,North Central,Niger,Bida,,,479,1415,1031,441,406,22,0,384,590,35,1.8
+2023/2024,Female,ALL,WAEC,Polytechnic,lga,Bida,North Central,Niger,Bida,,,218,643,468,201,185,10,0,175,267,16,1.8
+2023/2024,Female,ALL,WAEC,College of Education,lga,Bida,North Central,Niger,Bida,,,174,515,375,160,148,8,0,140,215,12,1.8
+2023/2024,Female,ALL,NECO,University,lga,Bida,North Central,Niger,Bida,,,224,662,482,206,190,10,0,180,276,16,1.8
+2023/2024,Female,ALL,NECO,Polytechnic,lga,Bida,North Central,Niger,Bida,,,102,301,219,94,86,5,0,82,125,8,1.8
+2023/2024,Female,ALL,NECO,College of Education,lga,Bida,North Central,Niger,Bida,,,82,241,175,75,69,4,0,66,100,6,1.8
+2023/2024,Female,ALL,NABTEB,University,lga,Bida,North Central,Niger,Bida,,,70,205,150,64,59,3,0,55,86,5,1.8
+2023/2024,Female,ALL,NABTEB,Polytechnic,lga,Bida,North Central,Niger,Bida,,,32,93,68,29,27,1,0,25,39,2,1.8
+2023/2024,Female,ALL,NABTEB,College of Education,lga,Bida,North Central,Niger,Bida,,,25,75,54,23,21,1,0,21,31,2,1.8
+2023/2024,Female,Disabled,WAEC,University,lga,Bida,North Central,Niger,Bida,,,31,92,67,29,26,1,0,25,38,3,1.8
+2023/2024,Female,Disabled,WAEC,Polytechnic,lga,Bida,North Central,Niger,Bida,,,14,42,30,13,12,1,0,12,17,1,1.8
+2023/2024,Female,Disabled,WAEC,College of Education,lga,Bida,North Central,Niger,Bida,,,11,33,24,10,10,1,0,9,14,0,1.8
+2023/2024,Female,Disabled,NECO,University,lga,Bida,North Central,Niger,Bida,,,15,43,31,13,12,1,0,12,18,1,1.8
+2023/2024,Female,Disabled,NECO,Polytechnic,lga,Bida,North Central,Niger,Bida,,,7,20,14,6,6,0,0,6,8,0,1.8
+2023/2024,Female,Disabled,NECO,College of Education,lga,Bida,North Central,Niger,Bida,,,5,16,11,5,4,0,0,5,6,1,1.8
+2023/2024,Female,Disabled,NABTEB,University,lga,Bida,North Central,Niger,Bida,,,5,13,10,4,4,0,0,3,6,0,1.8
+2023/2024,Female,Disabled,NABTEB,Polytechnic,lga,Bida,North Central,Niger,Bida,,,2,6,4,2,2,0,0,2,2,0,1.8
+2023/2024,Female,Disabled,NABTEB,College of Education,lga,Bida,North Central,Niger,Bida,,,2,5,4,2,1,0,0,1,2,1,1.8
+2023/2024,Female,ALL,WAEC,University,lga,Agaie,North Central,Niger,Agaie,,,768,2267,1651,707,651,36,0,616,944,56,1.8
+2023/2024,Female,ALL,WAEC,Polytechnic,lga,Agaie,North Central,Niger,Agaie,,,349,1031,750,321,296,16,0,281,429,25,1.8
+2023/2024,Female,ALL,WAEC,College of Education,lga,Agaie,North Central,Niger,Agaie,,,279,824,600,257,237,13,0,224,343,20,1.8
+2023/2024,Female,ALL,NECO,University,lga,Agaie,North Central,Niger,Agaie,,,359,1061,772,330,304,17,0,289,442,26,1.8
+2023/2024,Female,ALL,NECO,Polytechnic,lga,Agaie,North Central,Niger,Agaie,,,163,482,351,150,138,8,0,131,201,12,1.8
+2023/2024,Female,ALL,NECO,College of Education,lga,Agaie,North Central,Niger,Agaie,,,131,386,281,120,111,6,0,105,161,9,1.8
+2023/2024,Female,ALL,NABTEB,University,lga,Agaie,North Central,Niger,Agaie,,,112,329,240,103,94,5,0,89,137,9,1.8
+2023/2024,Female,ALL,NABTEB,Polytechnic,lga,Agaie,North Central,Niger,Agaie,,,51,150,109,47,43,2,0,41,62,4,1.8
+2023/2024,Female,ALL,NABTEB,College of Education,lga,Agaie,North Central,Niger,Agaie,,,41,120,87,37,34,2,0,33,50,3,1.8
+2023/2024,Female,Disabled,WAEC,University,lga,Agaie,North Central,Niger,Agaie,,,50,147,107,46,42,2,0,40,61,4,1.8
+2023/2024,Female,Disabled,WAEC,Polytechnic,lga,Agaie,North Central,Niger,Agaie,,,23,67,49,21,19,1,0,18,28,2,1.8
+2023/2024,Female,Disabled,WAEC,College of Education,lga,Agaie,North Central,Niger,Agaie,,,18,54,39,17,15,1,0,15,22,2,1.8
+2023/2024,Female,Disabled,NECO,University,lga,Agaie,North Central,Niger,Agaie,,,23,69,50,21,20,1,0,19,29,1,1.8
+2023/2024,Female,Disabled,NECO,Polytechnic,lga,Agaie,North Central,Niger,Agaie,,,11,31,23,10,9,0,0,8,13,1,1.8
+2023/2024,Female,Disabled,NECO,College of Education,lga,Agaie,North Central,Niger,Agaie,,,8,25,18,8,7,0,0,7,10,1,1.8
+2023/2024,Female,Disabled,NABTEB,University,lga,Agaie,North Central,Niger,Agaie,,,7,21,16,7,6,0,0,5,9,1,1.8
+2023/2024,Female,Disabled,NABTEB,Polytechnic,lga,Agaie,North Central,Niger,Agaie,,,3,10,7,3,3,0,0,3,4,0,1.8
+2023/2024,Female,Disabled,NABTEB,College of Education,lga,Agaie,North Central,Niger,Agaie,,,3,8,6,2,2,0,0,2,4,0,1.8
+2023/2024,Male,ALL,WAEC,University,lga,Chanchaga,North Central,Niger,Chanchaga,,,212,625,455,195,180,10,0,170,260,15,1.8
+2023/2024,Male,ALL,WAEC,Polytechnic,lga,Chanchaga,North Central,Niger,Chanchaga,,,96,284,207,89,82,5,0,77,118,7,1.8
+2023/2024,Male,ALL,WAEC,College of Education,lga,Chanchaga,North Central,Niger,Chanchaga,,,77,227,166,71,65,4,0,61,95,6,1.8
+2023/2024,Male,ALL,NECO,University,lga,Chanchaga,North Central,Niger,Chanchaga,,,99,292,213,91,84,5,0,79,122,7,1.8
+2023/2024,Male,ALL,NECO,Polytechnic,lga,Chanchaga,North Central,Niger,Chanchaga,,,45,133,97,41,38,2,0,36,56,3,1.8
+2023/2024,Male,ALL,NECO,College of Education,lga,Chanchaga,North Central,Niger,Chanchaga,,,36,106,77,33,31,2,0,29,44,2,1.8
+2023/2024,Male,ALL,NABTEB,University,lga,Chanchaga,North Central,Niger,Chanchaga,,,31,91,66,28,26,1,0,25,38,2,1.8
+2023/2024,Male,ALL,NABTEB,Polytechnic,lga,Chanchaga,North Central,Niger,Chanchaga,,,14,41,30,13,12,1,0,11,17,1,1.8
+2023/2024,Male,ALL,NABTEB,College of Education,lga,Chanchaga,North Central,Niger,Chanchaga,,,11,33,24,10,9,0,0,9,14,1,1.8
+2023/2024,Male,Disabled,WAEC,University,lga,Chanchaga,North Central,Niger,Chanchaga,,,14,41,30,13,12,1,0,11,17,1,1.8
+2023/2024,Male,Disabled,WAEC,Polytechnic,lga,Chanchaga,North Central,Niger,Chanchaga,,,6,18,13,6,5,0,0,5,7,1,1.8
+2023/2024,Male,Disabled,WAEC,College of Education,lga,Chanchaga,North Central,Niger,Chanchaga,,,5,15,11,5,4,0,0,4,6,1,1.8
+2023/2024,Male,Disabled,NECO,University,lga,Chanchaga,North Central,Niger,Chanchaga,,,6,19,14,6,5,0,0,5,8,1,1.8
+2023/2024,Male,Disabled,NECO,Polytechnic,lga,Chanchaga,North Central,Niger,Chanchaga,,,3,9,6,3,2,0,0,3,3,1,1.8
+2023/2024,Male,Disabled,NECO,College of Education,lga,Chanchaga,North Central,Niger,Chanchaga,,,2,7,5,2,2,0,0,2,3,0,1.8
+2023/2024,Male,Disabled,NABTEB,University,lga,Chanchaga,North Central,Niger,Chanchaga,,,2,6,4,2,2,0,0,2,2,0,1.8
+2023/2024,Male,Disabled,NABTEB,Polytechnic,lga,Chanchaga,North Central,Niger,Chanchaga,,,1,3,2,1,1,0,0,1,1,0,1.8
+2023/2024,Male,Disabled,NABTEB,College of Education,lga,Chanchaga,North Central,Niger,Chanchaga,,,1,2,2,1,1,0,0,0,1,0,1.8
+2023/2024,Male,ALL,WAEC,University,lga,Kontagora,North Central,Niger,Kontagora,,,1059,3128,2277,975,898,49,0,851,1302,77,1.8
+2023/2024,Male,ALL,WAEC,Polytechnic,lga,Kontagora,North Central,Niger,Kontagora,,,482,1422,1035,443,408,22,0,387,592,35,1.8
+2023/2024,Male,ALL,WAEC,College of Education,lga,Kontagora,North Central,Niger,Kontagora,,,385,1137,828,354,326,18,0,309,474,28,1.8
+2023/2024,Male,ALL,NECO,University,lga,Kontagora,North Central,Niger,Kontagora,,,496,1463,1065,456,420,23,0,398,609,36,1.8
+2023/2024,Male,ALL,NECO,Polytechnic,lga,Kontagora,North Central,Niger,Kontagora,,,225,665,484,207,191,11,0,181,277,16,1.8
+2023/2024,Male,ALL,NECO,College of Education,lga,Kontagora,North Central,Niger,Kontagora,,,180,532,387,166,153,8,0,145,221,13,1.8
+2023/2024,Male,ALL,NABTEB,University,lga,Kontagora,North Central,Niger,Kontagora,,,154,454,331,141,130,7,0,123,190,11,1.8
+2023/2024,Male,ALL,NABTEB,Polytechnic,lga,Kontagora,North Central,Niger,Kontagora,,,70,206,150,64,59,3,0,56,86,5,1.8
+2023/2024,Male,ALL,NABTEB,College of Education,lga,Kontagora,North Central,Niger,Kontagora,,,56,165,120,51,47,3,0,45,69,4,1.8
+2023/2024,Male,Disabled,WAEC,University,lga,Kontagora,North Central,Niger,Kontagora,,,69,203,148,63,58,3,0,55,85,5,1.8
+2023/2024,Male,Disabled,WAEC,Polytechnic,lga,Kontagora,North Central,Niger,Kontagora,,,31,92,67,29,27,1,0,25,38,2,1.8
+2023/2024,Male,Disabled,WAEC,College of Education,lga,Kontagora,North Central,Niger,Kontagora,,,25,74,54,23,21,1,0,20,31,2,1.8
+2023/2024,Male,Disabled,NECO,University,lga,Kontagora,North Central,Niger,Kontagora,,,32,95,69,30,27,1,0,26,39,3,1.8
+2023/2024,Male,Disabled,NECO,Polytechnic,lga,Kontagora,North Central,Niger,Kontagora,,,15,43,31,13,12,1,0,12,18,1,1.8
+2023/2024,Male,Disabled,NECO,College of Education,lga,Kontagora,North Central,Niger,Kontagora,,,12,35,25,11,10,1,0,10,14,1,1.8
+2023/2024,Male,Disabled,NABTEB,University,lga,Kontagora,North Central,Niger,Kontagora,,,10,30,21,9,8,0,0,9,12,1,1.8
+2023/2024,Male,Disabled,NABTEB,Polytechnic,lga,Kontagora,North Central,Niger,Kontagora,,,5,13,10,4,4,0,0,3,6,0,1.8
+2023/2024,Male,Disabled,NABTEB,College of Education,lga,Kontagora,North Central,Niger,Kontagora,,,4,11,8,3,3,0,0,3,5,0,1.8
+2023/2024,Male,ALL,WAEC,University,lga,Suleja,North Central,Niger,Suleja,,,376,1110,809,346,319,18,0,301,463,27,1.8
+2023/2024,Male,ALL,WAEC,Polytechnic,lga,Suleja,North Central,Niger,Suleja,,,171,505,368,157,145,8,0,137,211,12,1.8
+2023/2024,Male,ALL,WAEC,College of Education,lga,Suleja,North Central,Niger,Suleja,,,137,404,294,126,116,6,0,110,168,10,1.8
+2023/2024,Male,ALL,NECO,University,lga,Suleja,North Central,Niger,Suleja,,,176,519,378,162,149,8,0,141,216,13,1.8
+2023/2024,Male,ALL,NECO,Polytechnic,lga,Suleja,North Central,Niger,Suleja,,,80,236,172,74,68,4,0,64,98,6,1.8
+2023/2024,Male,ALL,NECO,College of Education,lga,Suleja,North Central,Niger,Suleja,,,64,189,138,59,54,3,0,51,79,5,1.8
+2023/2024,Male,ALL,NABTEB,University,lga,Suleja,North Central,Niger,Suleja,,,55,161,117,50,46,3,0,44,67,4,1.8
+2023/2024,Male,ALL,NABTEB,Polytechnic,lga,Suleja,North Central,Niger,Suleja,,,25,73,53,23,21,1,0,20,30,2,1.8
+2023/2024,Male,ALL,NABTEB,College of Education,lga,Suleja,North Central,Niger,Suleja,,,20,59,43,18,17,1,0,16,25,1,1.8
+2023/2024,Male,Disabled,WAEC,University,lga,Suleja,North Central,Niger,Suleja,,,24,72,53,22,21,1,0,19,31,1,1.8
+2023/2024,Male,Disabled,WAEC,Polytechnic,lga,Suleja,North Central,Niger,Suleja,,,11,33,24,10,9,0,0,9,14,1,1.8
+2023/2024,Male,Disabled,WAEC,College of Education,lga,Suleja,North Central,Niger,Suleja,,,9,26,19,8,8,0,0,7,11,0,1.8
+2023/2024,Male,Disabled,NECO,University,lga,Suleja,North Central,Niger,Suleja,,,11,34,25,11,10,1,0,9,14,1,1.8
+2023/2024,Male,Disabled,NECO,Polytechnic,lga,Suleja,North Central,Niger,Suleja,,,5,15,11,5,4,0,0,4,6,1,1.8
+2023/2024,Male,Disabled,NECO,College of Education,lga,Suleja,North Central,Niger,Suleja,,,4,12,9,4,4,0,0,3,5,0,1.8
+2023/2024,Male,Disabled,NABTEB,University,lga,Suleja,North Central,Niger,Suleja,,,4,10,8,3,3,0,0,2,5,0,1.8
+2023/2024,Male,Disabled,NABTEB,Polytechnic,lga,Suleja,North Central,Niger,Suleja,,,2,5,3,1,1,0,0,2,2,0,1.8
+2023/2024,Male,Disabled,NABTEB,College of Education,lga,Suleja,North Central,Niger,Suleja,,,1,4,3,1,1,0,0,1,2,0,1.8
+2023/2024,Male,ALL,WAEC,University,lga,Bida,North Central,Niger,Bida,,,582,1718,1250,535,493,27,0,468,715,42,1.8
+2023/2024,Male,ALL,WAEC,Polytechnic,lga,Bida,North Central,Niger,Bida,,,265,781,568,243,224,12,0,213,325,19,1.8
+2023/2024,Male,ALL,WAEC,College of Education,lga,Bida,North Central,Niger,Bida,,,212,625,455,195,179,10,0,170,260,16,1.8
+2023/2024,Male,ALL,NECO,University,lga,Bida,North Central,Niger,Bida,,,272,803,585,250,231,13,0,218,335,19,1.8
+2023/2024,Male,ALL,NECO,Polytechnic,lga,Bida,North Central,Niger,Bida,,,124,365,266,114,105,6,0,99,152,9,1.8
+2023/2024,Male,ALL,NECO,College of Education,lga,Bida,North Central,Niger,Bida,,,99,292,213,91,84,5,0,79,122,7,1.8
+2023/2024,Male,ALL,NABTEB,University,lga,Bida,North Central,Niger,Bida,,,84,249,182,78,72,4,0,67,104,6,1.8
+2023/2024,Male,ALL,NABTEB,Polytechnic,lga,Bida,North Central,Niger,Bida,,,38,113,83,35,33,2,0,30,48,2,1.8
+2023/2024,Male,ALL,NABTEB,College of Education,lga,Bida,North Central,Niger,Bida,,,31,91,66,28,26,1,0,25,38,2,1.8
+2023/2024,Male,Disabled,WAEC,University,lga,Bida,North Central,Niger,Bida,,,38,112,81,35,32,2,0,31,46,3,1.8
+2023/2024,Male,Disabled,WAEC,Polytechnic,lga,Bida,North Central,Niger,Bida,,,17,51,37,16,15,1,0,14,21,1,1.8
+2023/2024,Male,Disabled,WAEC,College of Education,lga,Bida,North Central,Niger,Bida,,,14,41,30,13,12,1,0,11,17,1,1.8
+2023/2024,Male,Disabled,NECO,University,lga,Bida,North Central,Niger,Bida,,,18,52,38,16,15,1,0,14,22,1,1.8
+2023/2024,Male,Disabled,NECO,Polytechnic,lga,Bida,North Central,Niger,Bida,,,8,24,17,7,7,0,0,7,10,0,1.8
+2023/2024,Male,Disabled,NECO,College of Education,lga,Bida,North Central,Niger,Bida,,,6,19,14,6,5,0,0,5,8,1,1.8
+2023/2024,Male,Disabled,NABTEB,University,lga,Bida,North Central,Niger,Bida,,,5,16,12,5,5,0,0,4,7,0,1.8
+2023/2024,Male,Disabled,NABTEB,Polytechnic,lga,Bida,North Central,Niger,Bida,,,2,7,5,2,2,0,0,2,3,0,1.8
+2023/2024,Male,Disabled,NABTEB,College of Education,lga,Bida,North Central,Niger,Bida,,,2,6,4,2,2,0,0,2,2,0,1.8
+2023/2024,Male,ALL,WAEC,University,lga,Agaie,North Central,Niger,Agaie,,,932,2752,2003,858,790,43,0,749,1145,68,1.8
+2023/2024,Male,ALL,WAEC,Polytechnic,lga,Agaie,North Central,Niger,Agaie,,,424,1251,911,390,359,20,0,340,521,31,1.8
+2023/2024,Male,ALL,WAEC,College of Education,lga,Agaie,North Central,Niger,Agaie,,,339,1001,728,312,287,16,0,273,416,25,1.8
+2023/2024,Male,ALL,NECO,University,lga,Agaie,North Central,Niger,Agaie,,,436,1287,937,401,370,20,0,350,536,31,1.8
+2023/2024,Male,ALL,NECO,Polytechnic,lga,Agaie,North Central,Niger,Agaie,,,198,585,426,182,168,9,0,159,244,14,1.8
+2023/2024,Male,ALL,NECO,College of Education,lga,Agaie,North Central,Niger,Agaie,,,159,468,341,146,134,7,0,127,195,12,1.8
+2023/2024,Male,ALL,NABTEB,University,lga,Agaie,North Central,Niger,Agaie,,,135,399,291,124,115,6,0,108,167,9,1.8
+2023/2024,Male,ALL,NABTEB,Polytechnic,lga,Agaie,North Central,Niger,Agaie,,,62,182,132,57,52,3,0,50,75,5,1.8
+2023/2024,Male,ALL,NABTEB,College of Education,lga,Agaie,North Central,Niger,Agaie,,,49,145,106,45,42,2,0,39,61,3,1.8
+2023/2024,Male,Disabled,WAEC,University,lga,Agaie,North Central,Niger,Agaie,,,61,179,130,56,51,3,0,49,74,5,1.8
+2023/2024,Male,Disabled,WAEC,Polytechnic,lga,Agaie,North Central,Niger,Agaie,,,28,81,59,25,23,1,0,22,34,2,1.8
+2023/2024,Male,Disabled,WAEC,College of Education,lga,Agaie,North Central,Niger,Agaie,,,22,65,47,20,19,1,0,18,27,1,1.8
+2023/2024,Male,Disabled,NECO,University,lga,Agaie,North Central,Niger,Agaie,,,28,84,61,26,24,1,0,23,35,2,1.8
+2023/2024,Male,Disabled,NECO,Polytechnic,lga,Agaie,North Central,Niger,Agaie,,,13,38,28,12,11,1,0,10,16,1,1.8
+2023/2024,Male,Disabled,NECO,College of Education,lga,Agaie,North Central,Niger,Agaie,,,10,30,22,9,9,0,0,8,13,0,1.8
+2023/2024,Male,Disabled,NABTEB,University,lga,Agaie,North Central,Niger,Agaie,,,9,26,19,8,7,0,0,7,11,1,1.8
+2023/2024,Male,Disabled,NABTEB,Polytechnic,lga,Agaie,North Central,Niger,Agaie,,,4,12,9,4,3,0,0,3,5,1,1.8
+2023/2024,Male,Disabled,NABTEB,College of Education,lga,Agaie,North Central,Niger,Agaie,,,3,9,7,3,3,0,0,2,4,0,1.8
+2024/2025,Female,ALL,WAEC,University,lga,Chanchaga,North Central,Niger,Chanchaga,,,182,540,392,163,149,63,0,148,220,14,1.8
+2024/2025,Female,ALL,WAEC,Polytechnic,lga,Chanchaga,North Central,Niger,Chanchaga,,,83,246,178,74,68,29,0,68,100,6,1.8
+2024/2025,Female,ALL,WAEC,College of Education,lga,Chanchaga,North Central,Niger,Chanchaga,,,66,196,142,60,55,23,0,54,79,5,1.8
+2024/2025,Female,ALL,NECO,University,lga,Chanchaga,North Central,Niger,Chanchaga,,,85,253,183,76,70,30,0,70,102,6,1.8
+2024/2025,Female,ALL,NECO,Polytechnic,lga,Chanchaga,North Central,Niger,Chanchaga,,,39,115,83,34,32,14,0,32,47,2,1.8
+2024/2025,Female,ALL,NECO,College of Education,lga,Chanchaga,North Central,Niger,Chanchaga,,,31,92,67,27,25,11,0,25,38,2,1.8
+2024/2025,Female,ALL,NABTEB,University,lga,Chanchaga,North Central,Niger,Chanchaga,,,26,78,57,23,21,9,0,21,32,2,1.8
+2024/2025,Female,ALL,NABTEB,Polytechnic,lga,Chanchaga,North Central,Niger,Chanchaga,,,12,36,26,11,10,4,0,10,15,1,1.8
+2024/2025,Female,ALL,NABTEB,College of Education,lga,Chanchaga,North Central,Niger,Chanchaga,,,10,29,21,9,8,3,0,8,12,1,1.8
+2024/2025,Female,Disabled,WAEC,University,lga,Chanchaga,North Central,Niger,Chanchaga,,,12,35,25,11,10,4,0,10,14,1,1.8
+2024/2025,Female,Disabled,WAEC,Polytechnic,lga,Chanchaga,North Central,Niger,Chanchaga,,,5,16,12,5,5,2,0,4,7,0,1.8
+2024/2025,Female,Disabled,WAEC,College of Education,lga,Chanchaga,North Central,Niger,Chanchaga,,,4,13,9,4,4,2,0,4,5,0,1.8
+2024/2025,Female,Disabled,NECO,University,lga,Chanchaga,North Central,Niger,Chanchaga,,,6,16,12,5,5,2,0,4,7,0,1.8
+2024/2025,Female,Disabled,NECO,Polytechnic,lga,Chanchaga,North Central,Niger,Chanchaga,,,3,7,5,2,2,1,0,2,3,0,1.8
+2024/2025,Female,Disabled,NECO,College of Education,lga,Chanchaga,North Central,Niger,Chanchaga,,,2,6,4,2,2,1,0,2,2,0,1.8
+2024/2025,Female,Disabled,NABTEB,University,lga,Chanchaga,North Central,Niger,Chanchaga,,,2,5,4,2,1,0,0,1,2,1,1.8
+2024/2025,Female,Disabled,NABTEB,Polytechnic,lga,Chanchaga,North Central,Niger,Chanchaga,,,1,2,2,1,1,0,0,0,1,0,1.8
+2024/2025,Female,Disabled,NABTEB,College of Education,lga,Chanchaga,North Central,Niger,Chanchaga,,,1,2,1,1,1,0,0,1,0,0,1.8
+2024/2025,Female,ALL,WAEC,University,lga,Kontagora,North Central,Niger,Kontagora,,,909,2702,1960,813,747,314,0,742,1100,65,1.8
+2024/2025,Female,ALL,WAEC,Polytechnic,lga,Kontagora,North Central,Niger,Kontagora,,,413,1228,891,370,340,143,0,337,500,30,1.8
+2024/2025,Female,ALL,WAEC,College of Education,lga,Kontagora,North Central,Niger,Kontagora,,,331,982,713,296,272,114,0,269,400,23,1.8
+2024/2025,Female,ALL,NECO,University,lga,Kontagora,North Central,Niger,Kontagora,,,425,1264,917,380,349,147,0,347,515,30,1.8
+2024/2025,Female,ALL,NECO,Polytechnic,lga,Kontagora,North Central,Niger,Kontagora,,,193,574,417,173,159,67,0,157,234,14,1.8
+2024/2025,Female,ALL,NECO,College of Education,lga,Kontagora,North Central,Niger,Kontagora,,,155,460,333,139,127,53,0,127,186,12,1.8
+2024/2025,Female,ALL,NABTEB,University,lga,Kontagora,North Central,Niger,Kontagora,,,132,392,284,118,108,45,0,108,159,10,1.8
+2024/2025,Female,ALL,NABTEB,Polytechnic,lga,Kontagora,North Central,Niger,Kontagora,,,60,178,129,54,50,21,0,49,72,4,1.8
+2024/2025,Female,ALL,NABTEB,College of Education,lga,Kontagora,North Central,Niger,Kontagora,,,48,143,103,43,39,16,0,40,58,4,1.8
+2024/2025,Female,Disabled,WAEC,University,lga,Kontagora,North Central,Niger,Kontagora,,,59,176,127,53,49,20,0,49,71,4,1.8
+2024/2025,Female,Disabled,WAEC,Polytechnic,lga,Kontagora,North Central,Niger,Kontagora,,,27,80,58,24,22,9,0,22,32,2,1.8
+2024/2025,Female,Disabled,WAEC,College of Education,lga,Kontagora,North Central,Niger,Kontagora,,,21,64,46,20,18,7,0,18,25,2,1.8
+2024/2025,Female,Disabled,NECO,University,lga,Kontagora,North Central,Niger,Kontagora,,,28,82,60,24,22,9,0,22,34,2,1.8
+2024/2025,Female,Disabled,NECO,Polytechnic,lga,Kontagora,North Central,Niger,Kontagora,,,13,37,27,12,11,5,0,10,15,1,1.8
+2024/2025,Female,Disabled,NECO,College of Education,lga,Kontagora,North Central,Niger,Kontagora,,,10,30,22,9,8,3,0,8,13,1,1.8
+2024/2025,Female,Disabled,NABTEB,University,lga,Kontagora,North Central,Niger,Kontagora,,,9,25,18,8,7,3,0,7,10,1,1.8
+2024/2025,Female,Disabled,NABTEB,Polytechnic,lga,Kontagora,North Central,Niger,Kontagora,,,4,12,8,4,3,1,0,4,4,1,1.8
+2024/2025,Female,Disabled,NABTEB,College of Education,lga,Kontagora,North Central,Niger,Kontagora,,,3,9,7,3,3,1,0,2,4,0,1.8
+2024/2025,Female,ALL,WAEC,University,lga,Suleja,North Central,Niger,Suleja,,,323,959,696,289,265,111,0,263,390,23,1.8
+2024/2025,Female,ALL,WAEC,Polytechnic,lga,Suleja,North Central,Niger,Suleja,,,147,436,316,131,121,51,0,120,178,10,1.8
+2024/2025,Female,ALL,WAEC,College of Education,lga,Suleja,North Central,Niger,Suleja,,,117,349,253,105,97,41,0,96,141,9,1.8
+2024/2025,Female,ALL,NECO,University,lga,Suleja,North Central,Niger,Suleja,,,151,449,325,135,124,52,0,124,182,11,1.8
+2024/2025,Female,ALL,NECO,Polytechnic,lga,Suleja,North Central,Niger,Suleja,,,69,204,148,61,57,24,0,56,83,5,1.8
+2024/2025,Female,ALL,NECO,College of Education,lga,Suleja,North Central,Niger,Suleja,,,55,163,118,49,45,19,0,45,66,4,1.8
+2024/2025,Female,ALL,NABTEB,University,lga,Suleja,North Central,Niger,Suleja,,,47,139,101,42,39,16,0,38,57,3,1.8
+2024/2025,Female,ALL,NABTEB,Polytechnic,lga,Suleja,North Central,Niger,Suleja,,,21,63,46,20,18,7,0,17,25,2,1.8
+2024/2025,Female,ALL,NABTEB,College of Education,lga,Suleja,North Central,Niger,Suleja,,,17,51,37,16,14,6,0,14,20,2,1.8
+2024/2025,Female,Disabled,WAEC,University,lga,Suleja,North Central,Niger,Suleja,,,21,62,45,19,18,7,0,17,25,1,1.8
+2024/2025,Female,Disabled,WAEC,Polytechnic,lga,Suleja,North Central,Niger,Suleja,,,10,28,21,9,8,3,0,7,12,1,1.8
+2024/2025,Female,Disabled,WAEC,College of Education,lga,Suleja,North Central,Niger,Suleja,,,8,23,16,7,6,2,0,7,9,1,1.8
+2024/2025,Female,Disabled,NECO,University,lga,Suleja,North Central,Niger,Suleja,,,10,29,21,9,8,3,0,8,12,1,1.8
+2024/2025,Female,Disabled,NECO,Polytechnic,lga,Suleja,North Central,Niger,Suleja,,,4,13,10,4,4,2,0,3,6,0,1.8
+2024/2025,Female,Disabled,NECO,College of Education,lga,Suleja,North Central,Niger,Suleja,,,4,11,8,3,3,1,0,3,5,0,1.8
+2024/2025,Female,Disabled,NABTEB,University,lga,Suleja,North Central,Niger,Suleja,,,3,9,7,3,3,1,0,2,4,0,1.8
+2024/2025,Female,Disabled,NABTEB,Polytechnic,lga,Suleja,North Central,Niger,Suleja,,,1,4,3,1,1,0,0,1,2,0,1.8
+2024/2025,Female,Disabled,NABTEB,College of Education,lga,Suleja,North Central,Niger,Suleja,,,1,3,2,1,1,0,0,1,1,0,1.8
+2024/2025,Female,ALL,WAEC,University,lga,Bida,North Central,Niger,Bida,,,500,1484,1076,447,411,173,0,408,603,36,1.8
+2024/2025,Female,ALL,WAEC,Polytechnic,lga,Bida,North Central,Niger,Bida,,,227,674,489,203,186,78,0,185,274,17,1.8
+2024/2025,Female,ALL,WAEC,College of Education,lga,Bida,North Central,Niger,Bida,,,182,540,391,162,149,63,0,149,220,13,1.8
+2024/2025,Female,ALL,NECO,University,lga,Bida,North Central,Niger,Bida,,,234,694,503,209,192,81,0,191,282,17,1.8
+2024/2025,Female,ALL,NECO,Polytechnic,lga,Bida,North Central,Niger,Bida,,,106,315,229,95,87,36,0,86,129,8,1.8
+2024/2025,Female,ALL,NECO,College of Education,lga,Bida,North Central,Niger,Bida,,,85,252,183,76,70,30,0,69,102,6,1.8
+2024/2025,Female,ALL,NABTEB,University,lga,Bida,North Central,Niger,Bida,,,73,215,156,64,60,25,0,59,88,5,1.8
+2024/2025,Female,ALL,NABTEB,Polytechnic,lga,Bida,North Central,Niger,Bida,,,33,98,71,29,27,11,0,27,40,2,1.8
+2024/2025,Female,ALL,NABTEB,College of Education,lga,Bida,North Central,Niger,Bida,,,26,78,57,23,21,9,0,21,32,2,1.8
+2024/2025,Female,Disabled,WAEC,University,lga,Bida,North Central,Niger,Bida,,,32,96,70,29,26,11,0,26,39,3,1.8
+2024/2025,Female,Disabled,WAEC,Polytechnic,lga,Bida,North Central,Niger,Bida,,,15,44,32,14,12,5,0,12,18,2,1.8
+2024/2025,Female,Disabled,WAEC,College of Education,lga,Bida,North Central,Niger,Bida,,,12,35,25,11,10,4,0,10,14,1,1.8
+2024/2025,Female,Disabled,NECO,University,lga,Bida,North Central,Niger,Bida,,,15,45,33,14,13,5,0,12,19,1,1.8
+2024/2025,Female,Disabled,NECO,Polytechnic,lga,Bida,North Central,Niger,Bida,,,7,21,15,6,6,2,0,6,9,0,1.8
+2024/2025,Female,Disabled,NECO,College of Education,lga,Bida,North Central,Niger,Bida,,,6,16,12,5,5,2,0,4,7,0,1.8
+2024/2025,Female,Disabled,NABTEB,University,lga,Bida,North Central,Niger,Bida,,,5,14,10,4,4,2,0,4,6,0,1.8
+2024/2025,Female,Disabled,NABTEB,Polytechnic,lga,Bida,North Central,Niger,Bida,,,2,6,5,2,2,1,0,1,3,0,1.8
+2024/2025,Female,Disabled,NABTEB,College of Education,lga,Bida,North Central,Niger,Bida,,,2,5,4,2,1,0,0,1,2,1,1.8
+2024/2025,Female,ALL,WAEC,University,lga,Agaie,North Central,Niger,Agaie,,,800,2377,1724,715,658,276,0,653,967,58,1.8
+2024/2025,Female,ALL,WAEC,Polytechnic,lga,Agaie,North Central,Niger,Agaie,,,364,1081,784,325,299,125,0,297,440,26,1.8
+2024/2025,Female,ALL,WAEC,College of Education,lga,Agaie,North Central,Niger,Agaie,,,291,864,627,260,239,100,0,237,352,20,1.8
+2024/2025,Female,ALL,NECO,University,lga,Agaie,North Central,Niger,Agaie,,,374,1112,807,335,307,129,0,305,453,27,1.8
+2024/2025,Female,ALL,NECO,Polytechnic,lga,Agaie,North Central,Niger,Agaie,,,170,505,367,152,140,59,0,138,206,13,1.8
+2024/2025,Female,ALL,NECO,College of Education,lga,Agaie,North Central,Niger,Agaie,,,136,404,293,122,112,47,0,111,164,10,1.8
+2024/2025,Female,ALL,NABTEB,University,lga,Agaie,North Central,Niger,Agaie,,,116,345,250,103,96,40,0,95,141,8,1.8
+2024/2025,Female,ALL,NABTEB,Polytechnic,lga,Agaie,North Central,Niger,Agaie,,,53,157,114,47,43,18,0,43,64,4,1.8
+2024/2025,Female,ALL,NABTEB,College of Education,lga,Agaie,North Central,Niger,Agaie,,,42,125,91,38,35,15,0,34,51,3,1.8
+2024/2025,Female,Disabled,WAEC,University,lga,Agaie,North Central,Niger,Agaie,,,52,155,112,47,43,18,0,43,62,4,1.8
+2024/2025,Female,Disabled,WAEC,Polytechnic,lga,Agaie,North Central,Niger,Agaie,,,24,70,51,21,20,8,0,19,28,2,1.8
+2024/2025,Female,Disabled,WAEC,College of Education,lga,Agaie,North Central,Niger,Agaie,,,19,56,41,17,16,7,0,15,23,1,1.8
+2024/2025,Female,Disabled,NECO,University,lga,Agaie,North Central,Niger,Agaie,,,24,72,52,21,20,8,0,20,29,2,1.8
+2024/2025,Female,Disabled,NECO,Polytechnic,lga,Agaie,North Central,Niger,Agaie,,,11,33,24,10,9,4,0,9,14,1,1.8
+2024/2025,Female,Disabled,NECO,College of Education,lga,Agaie,North Central,Niger,Agaie,,,9,26,19,8,7,3,0,7,11,1,1.8
+2024/2025,Female,Disabled,NABTEB,University,lga,Agaie,North Central,Niger,Agaie,,,8,22,16,7,6,2,0,6,9,1,1.8
+2024/2025,Female,Disabled,NABTEB,Polytechnic,lga,Agaie,North Central,Niger,Agaie,,,3,10,7,3,3,1,0,3,4,0,1.8
+2024/2025,Female,Disabled,NABTEB,College of Education,lga,Agaie,North Central,Niger,Agaie,,,3,8,6,3,2,1,0,2,3,1,1.8
+2024/2025,Male,ALL,WAEC,University,lga,Chanchaga,North Central,Niger,Chanchaga,,,221,655,475,197,181,76,0,180,266,16,1.8
+2024/2025,Male,ALL,WAEC,Polytechnic,lga,Chanchaga,North Central,Niger,Chanchaga,,,100,298,216,90,83,35,0,82,121,7,1.8
+2024/2025,Male,ALL,WAEC,College of Education,lga,Chanchaga,North Central,Niger,Chanchaga,,,80,238,173,72,66,28,0,65,97,6,1.8
+2024/2025,Male,ALL,NECO,University,lga,Chanchaga,North Central,Niger,Chanchaga,,,103,307,222,93,85,36,0,85,124,8,1.8
+2024/2025,Male,ALL,NECO,Polytechnic,lga,Chanchaga,North Central,Niger,Chanchaga,,,47,139,101,42,39,16,0,38,57,3,1.8
+2024/2025,Male,ALL,NECO,College of Education,lga,Chanchaga,North Central,Niger,Chanchaga,,,38,111,81,33,31,13,0,30,46,2,1.8
+2024/2025,Male,ALL,NABTEB,University,lga,Chanchaga,North Central,Niger,Chanchaga,,,32,95,69,28,26,11,0,26,39,2,1.8
+2024/2025,Male,ALL,NABTEB,Polytechnic,lga,Chanchaga,North Central,Niger,Chanchaga,,,15,43,31,13,12,5,0,12,18,1,1.8
+2024/2025,Male,ALL,NABTEB,College of Education,lga,Chanchaga,North Central,Niger,Chanchaga,,,12,35,25,11,10,4,0,10,14,1,1.8
+2024/2025,Male,Disabled,WAEC,University,lga,Chanchaga,North Central,Niger,Chanchaga,,,14,43,31,13,12,5,0,12,18,1,1.8
+2024/2025,Male,Disabled,WAEC,Polytechnic,lga,Chanchaga,North Central,Niger,Chanchaga,,,7,19,14,6,6,2,0,5,8,0,1.8
+2024/2025,Male,Disabled,WAEC,College of Education,lga,Chanchaga,North Central,Niger,Chanchaga,,,5,15,11,5,4,2,0,4,6,1,1.8
+2024/2025,Male,Disabled,NECO,University,lga,Chanchaga,North Central,Niger,Chanchaga,,,7,20,14,6,6,2,0,6,8,0,1.8
+2024/2025,Male,Disabled,NECO,Polytechnic,lga,Chanchaga,North Central,Niger,Chanchaga,,,3,9,7,3,3,1,0,2,4,0,1.8
+2024/2025,Male,Disabled,NECO,College of Education,lga,Chanchaga,North Central,Niger,Chanchaga,,,2,7,5,2,2,1,0,2,3,0,1.8
+2024/2025,Male,Disabled,NABTEB,University,lga,Chanchaga,North Central,Niger,Chanchaga,,,2,6,4,2,2,1,0,2,2,0,1.8
+2024/2025,Male,Disabled,NABTEB,Polytechnic,lga,Chanchaga,North Central,Niger,Chanchaga,,,1,3,2,1,1,0,0,1,1,0,1.8
+2024/2025,Male,Disabled,NABTEB,College of Education,lga,Chanchaga,North Central,Niger,Chanchaga,,,1,2,2,1,1,0,0,0,1,0,1.8
+2024/2025,Male,ALL,WAEC,University,lga,Kontagora,North Central,Niger,Kontagora,,,1103,3279,2378,987,907,381,0,901,1334,79,1.8
+2024/2025,Male,ALL,WAEC,Polytechnic,lga,Kontagora,North Central,Niger,Kontagora,,,502,1490,1081,448,413,173,0,409,607,35,1.8
+2024/2025,Male,ALL,WAEC,College of Education,lga,Kontagora,North Central,Niger,Kontagora,,,401,1192,865,359,330,139,0,327,485,29,1.8
+2024/2025,Male,ALL,NECO,University,lga,Kontagora,North Central,Niger,Kontagora,,,516,1534,1113,462,424,178,0,421,625,37,1.8
+2024/2025,Male,ALL,NECO,Polytechnic,lga,Kontagora,North Central,Niger,Kontagora,,,235,697,506,210,193,81,0,191,284,17,1.8
+2024/2025,Male,ALL,NECO,College of Education,lga,Kontagora,North Central,Niger,Kontagora,,,188,558,405,168,154,65,0,153,227,14,1.8
+2024/2025,Male,ALL,NABTEB,University,lga,Kontagora,North Central,Niger,Kontagora,,,160,476,345,143,132,55,0,131,193,12,1.8
+2024/2025,Male,ALL,NABTEB,Polytechnic,lga,Kontagora,North Central,Niger,Kontagora,,,73,216,157,65,60,25,0,59,88,6,1.8
+2024/2025,Male,ALL,NABTEB,College of Education,lga,Kontagora,North Central,Niger,Kontagora,,,58,173,126,52,48,20,0,47,71,4,1.8
+2024/2025,Male,Disabled,WAEC,University,lga,Kontagora,North Central,Niger,Kontagora,,,72,213,155,64,59,25,0,58,87,6,1.8
+2024/2025,Male,Disabled,WAEC,Polytechnic,lga,Kontagora,North Central,Niger,Kontagora,,,33,97,70,29,26,11,0,27,39,3,1.8
+2024/2025,Male,Disabled,WAEC,College of Education,lga,Kontagora,North Central,Niger,Kontagora,,,26,78,56,23,21,9,0,22,31,2,1.8
+2024/2025,Male,Disabled,NECO,University,lga,Kontagora,North Central,Niger,Kontagora,,,34,100,72,30,27,11,0,28,40,3,1.8
+2024/2025,Male,Disabled,NECO,Polytechnic,lga,Kontagora,North Central,Niger,Kontagora,,,15,45,33,14,13,5,0,12,19,1,1.8
+2024/2025,Male,Disabled,NECO,College of Education,lga,Kontagora,North Central,Niger,Kontagora,,,12,36,26,11,10,4,0,10,15,1,1.8
+2024/2025,Male,Disabled,NABTEB,University,lga,Kontagora,North Central,Niger,Kontagora,,,10,31,22,10,9,4,0,9,12,1,1.8
+2024/2025,Male,Disabled,NABTEB,Polytechnic,lga,Kontagora,North Central,Niger,Kontagora,,,5,14,10,4,4,2,0,4,6,0,1.8
+2024/2025,Male,Disabled,NABTEB,College of Education,lga,Kontagora,North Central,Niger,Kontagora,,,4,11,8,3,3,1,0,3,5,0,1.8
+2024/2025,Male,ALL,WAEC,University,lga,Suleja,North Central,Niger,Suleja,,,392,1164,844,350,322,135,0,320,473,28,1.8
+2024/2025,Male,ALL,WAEC,Polytechnic,lga,Suleja,North Central,Niger,Suleja,,,178,529,384,159,146,61,0,145,216,13,1.8
+2024/2025,Male,ALL,WAEC,College of Education,lga,Suleja,North Central,Niger,Suleja,,,142,423,307,128,117,49,0,116,172,11,1.8
+2024/2025,Male,ALL,NECO,University,lga,Suleja,North Central,Niger,Suleja,,,183,544,395,164,150,63,0,149,222,14,1.8
+2024/2025,Male,ALL,NECO,Polytechnic,lga,Suleja,North Central,Niger,Suleja,,,83,247,180,74,68,29,0,67,101,6,1.8
+2024/2025,Male,ALL,NECO,College of Education,lga,Suleja,North Central,Niger,Suleja,,,67,198,144,60,55,23,0,54,81,5,1.8
+2024/2025,Male,ALL,NABTEB,University,lga,Suleja,North Central,Niger,Suleja,,,57,169,123,51,47,20,0,46,69,4,1.8
+2024/2025,Male,ALL,NABTEB,Polytechnic,lga,Suleja,North Central,Niger,Suleja,,,26,77,56,23,21,9,0,21,31,2,1.8
+2024/2025,Male,ALL,NABTEB,College of Education,lga,Suleja,North Central,Niger,Suleja,,,21,61,45,19,17,7,0,16,25,2,1.8
+2024/2025,Male,Disabled,WAEC,University,lga,Suleja,North Central,Niger,Suleja,,,25,76,55,22,20,9,0,21,31,2,1.8
+2024/2025,Male,Disabled,WAEC,Polytechnic,lga,Suleja,North Central,Niger,Suleja,,,12,34,25,11,10,4,0,9,14,1,1.8
+2024/2025,Male,Disabled,WAEC,College of Education,lga,Suleja,North Central,Niger,Suleja,,,9,28,20,8,8,3,0,8,12,0,1.8
+2024/2025,Male,Disabled,NECO,University,lga,Suleja,North Central,Niger,Suleja,,,12,35,26,11,10,4,0,9,15,1,1.8
+2024/2025,Male,Disabled,NECO,Polytechnic,lga,Suleja,North Central,Niger,Suleja,,,5,16,12,5,5,2,0,4,7,0,1.8
+2024/2025,Male,Disabled,NECO,College of Education,lga,Suleja,North Central,Niger,Suleja,,,4,13,9,4,4,2,0,4,5,0,1.8
+2024/2025,Male,Disabled,NABTEB,University,lga,Suleja,North Central,Niger,Suleja,,,4,11,8,3,3,1,0,3,5,0,1.8
+2024/2025,Male,Disabled,NABTEB,Polytechnic,lga,Suleja,North Central,Niger,Suleja,,,2,5,4,2,1,0,0,1,2,1,1.8
+2024/2025,Male,Disabled,NABTEB,College of Education,lga,Suleja,North Central,Niger,Suleja,,,1,4,3,1,1,0,0,1,2,0,1.8
+2024/2025,Male,ALL,WAEC,University,lga,Bida,North Central,Niger,Bida,,,606,1801,1306,542,499,209,0,495,733,43,1.8
+2024/2025,Male,ALL,WAEC,Polytechnic,lga,Bida,North Central,Niger,Bida,,,276,819,594,246,226,95,0,225,334,20,1.8
+2024/2025,Male,ALL,WAEC,College of Education,lga,Bida,North Central,Niger,Bida,,,220,655,475,197,181,76,0,180,266,16,1.8
+2024/2025,Male,ALL,NECO,University,lga,Bida,North Central,Niger,Bida,,,284,842,611,254,233,98,0,231,343,20,1.8
+2024/2025,Male,ALL,NECO,Polytechnic,lga,Bida,North Central,Niger,Bida,,,129,383,278,115,106,45,0,105,156,9,1.8
+2024/2025,Male,ALL,NECO,College of Education,lga,Bida,North Central,Niger,Bida,,,103,306,222,92,85,36,0,84,125,7,1.8
+2024/2025,Male,ALL,NABTEB,University,lga,Bida,North Central,Niger,Bida,,,88,261,190,79,72,30,0,71,106,7,1.8
+2024/2025,Male,ALL,NABTEB,Polytechnic,lga,Bida,North Central,Niger,Bida,,,40,119,86,36,33,14,0,33,48,3,1.8
+2024/2025,Male,ALL,NABTEB,College of Education,lga,Bida,North Central,Niger,Bida,,,32,95,69,28,26,11,0,26,39,2,1.8
+2024/2025,Male,Disabled,WAEC,University,lga,Bida,North Central,Niger,Bida,,,39,117,85,35,32,14,0,32,48,3,1.8
+2024/2025,Male,Disabled,WAEC,Polytechnic,lga,Bida,North Central,Niger,Bida,,,18,53,39,16,15,6,0,14,22,1,1.8
+2024/2025,Male,Disabled,WAEC,College of Education,lga,Bida,North Central,Niger,Bida,,,14,43,31,13,12,5,0,12,18,1,1.8
+2024/2025,Male,Disabled,NECO,University,lga,Bida,North Central,Niger,Bida,,,18,55,40,17,16,7,0,15,22,1,1.8
+2024/2025,Male,Disabled,NECO,Polytechnic,lga,Bida,North Central,Niger,Bida,,,8,25,18,8,7,3,0,7,10,1,1.8
+2024/2025,Male,Disabled,NECO,College of Education,lga,Bida,North Central,Niger,Bida,,,7,20,14,6,6,2,0,6,8,0,1.8
+2024/2025,Male,Disabled,NABTEB,University,lga,Bida,North Central,Niger,Bida,,,6,17,12,5,5,2,0,5,7,0,1.8
+2024/2025,Male,Disabled,NABTEB,Polytechnic,lga,Bida,North Central,Niger,Bida,,,3,8,6,2,2,1,0,2,4,0,1.8
+2024/2025,Male,Disabled,NABTEB,College of Education,lga,Bida,North Central,Niger,Bida,,,2,6,4,2,2,1,0,2,2,0,1.8
+2024/2025,Male,ALL,WAEC,University,lga,Agaie,North Central,Niger,Agaie,,,971,2885,2093,867,798,335,0,792,1175,69,1.8
+2024/2025,Male,ALL,WAEC,Polytechnic,lga,Agaie,North Central,Niger,Agaie,,,441,1311,951,394,363,152,0,360,534,31,1.8
+2024/2025,Male,ALL,WAEC,College of Education,lga,Agaie,North Central,Niger,Agaie,,,353,1049,761,315,290,122,0,288,427,25,1.8
+2024/2025,Male,ALL,NECO,University,lga,Agaie,North Central,Niger,Agaie,,,454,1350,979,406,374,157,0,371,549,32,1.8
+2024/2025,Male,ALL,NECO,Polytechnic,lga,Agaie,North Central,Niger,Agaie,,,206,613,445,184,170,71,0,168,250,15,1.8
+2024/2025,Male,ALL,NECO,College of Education,lga,Agaie,North Central,Niger,Agaie,,,165,491,356,147,136,57,0,135,200,12,1.8
+2024/2025,Male,ALL,NABTEB,University,lga,Agaie,North Central,Niger,Agaie,,,141,419,304,126,116,49,0,115,171,10,1.8
+2024/2025,Male,ALL,NABTEB,Polytechnic,lga,Agaie,North Central,Niger,Agaie,,,64,190,138,58,53,22,0,52,77,5,1.8
+2024/2025,Male,ALL,NABTEB,College of Education,lga,Agaie,North Central,Niger,Agaie,,,51,152,110,46,42,18,0,42,61,4,1.8
+2024/2025,Male,Disabled,WAEC,University,lga,Agaie,North Central,Niger,Agaie,,,63,188,136,57,52,22,0,52,76,5,1.8
+2024/2025,Male,Disabled,WAEC,Polytechnic,lga,Agaie,North Central,Niger,Agaie,,,29,85,62,25,23,10,0,23,35,2,1.8
+2024/2025,Male,Disabled,WAEC,College of Education,lga,Agaie,North Central,Niger,Agaie,,,23,68,49,20,19,8,0,19,27,2,1.8
+2024/2025,Male,Disabled,NECO,University,lga,Agaie,North Central,Niger,Agaie,,,30,88,64,26,24,10,0,24,36,2,1.8
+2024/2025,Male,Disabled,NECO,Polytechnic,lga,Agaie,North Central,Niger,Agaie,,,13,40,29,12,11,5,0,11,17,1,1.8
+2024/2025,Male,Disabled,NECO,College of Education,lga,Agaie,North Central,Niger,Agaie,,,11,32,23,10,9,4,0,9,13,1,1.8
+2024/2025,Male,Disabled,NABTEB,University,lga,Agaie,North Central,Niger,Agaie,,,9,27,20,8,8,3,0,7,12,0,1.8
+2024/2025,Male,Disabled,NABTEB,Polytechnic,lga,Agaie,North Central,Niger,Agaie,,,4,12,9,4,4,2,0,3,5,0,1.8
+2024/2025,Male,Disabled,NABTEB,College of Education,lga,Agaie,North Central,Niger,Agaie,,,3,10,7,3,3,1,0,3,4,0,1.8

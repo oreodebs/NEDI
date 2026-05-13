@@ -1,0 +1,401 @@
+session,gender,disability,school_type,school_level,class_grade,qualification_group,qualification_status,loc_level,loc_label,zone,state,lga,ward,school,student_count,teacher_count,pupil_teacher_ratio
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,17083,237,72.0802
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,1101,16,68.8125
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,6002,94,63.8511
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,391,6,65.1667
+2024/2025,Female,ALL,Public,JSS,,Qualified,Qualified,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,5292,67,78.9851
+2024/2025,Female,Disabled,Public,JSS,,Qualified,Qualified,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,355,4,88.75
+2024/2025,Female,ALL,Public,JSS,,Unqualified,Unqualified,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,1847,23,80.3043
+2024/2025,Female,Disabled,Public,JSS,,Unqualified,Unqualified,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,107,1,107.0
+2024/2025,Female,ALL,Public,SSS,,Qualified,Qualified,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,5008,91,55.033
+2024/2025,Female,Disabled,Public,SSS,,Qualified,Qualified,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,320,6,53.3333
+2024/2025,Female,ALL,Public,SSS,,Unqualified,Unqualified,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,1776,25,71.04
+2024/2025,Female,Disabled,Public,SSS,,Unqualified,Unqualified,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,107,1,107.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,1172,22,53.2727
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,71,1,71.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,426,7,60.8571
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,36,1,36.0
+2024/2025,Female,ALL,Public,Vocational,,Qualified,Qualified,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,888,12,74.0
+2024/2025,Female,Disabled,Public,Vocational,,Qualified,Qualified,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,71,1,71.0
+2024/2025,Female,ALL,Public,Vocational,,Unqualified,Unqualified,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,320,4,80.0
+2024/2025,Female,Disabled,Public,Vocational,,Unqualified,Unqualified,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,36,1,36.0
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Argungu,North West,Kebbi,Argungu,,,11223,152,73.8355
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Argungu,North West,Kebbi,Argungu,,,746,10,74.6
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Argungu,North West,Kebbi,Argungu,,,3942,65,60.6462
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Argungu,North West,Kebbi,Argungu,,,249,4,62.25
+2024/2025,Female,ALL,Public,JSS,,Qualified,Qualified,lga,Argungu,North West,Kebbi,Argungu,,,3480,44,79.0909
+2024/2025,Female,Disabled,Public,JSS,,Qualified,Qualified,lga,Argungu,North West,Kebbi,Argungu,,,213,2,106.5
+2024/2025,Female,ALL,Public,JSS,,Unqualified,Unqualified,lga,Argungu,North West,Kebbi,Argungu,,,1208,21,57.5238
+2024/2025,Female,Disabled,Public,JSS,,Unqualified,Unqualified,lga,Argungu,North West,Kebbi,Argungu,,,71,1,71.0
+2024/2025,Female,ALL,Public,SSS,,Qualified,Qualified,lga,Argungu,North West,Kebbi,Argungu,,,3303,44,75.0682
+2024/2025,Female,Disabled,Public,SSS,,Qualified,Qualified,lga,Argungu,North West,Kebbi,Argungu,,,213,2,106.5
+2024/2025,Female,ALL,Public,SSS,,Unqualified,Unqualified,lga,Argungu,North West,Kebbi,Argungu,,,1172,22,53.2727
+2024/2025,Female,Disabled,Public,SSS,,Unqualified,Unqualified,lga,Argungu,North West,Kebbi,Argungu,,,71,1,71.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Argungu,North West,Kebbi,Argungu,,,781,10,78.1
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Argungu,North West,Kebbi,Argungu,,,36,1,36.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Argungu,North West,Kebbi,Argungu,,,284,5,56.8
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Argungu,North West,Kebbi,Argungu,,,36,1,36.0
+2024/2025,Female,ALL,Public,Vocational,,Qualified,Qualified,lga,Argungu,North West,Kebbi,Argungu,,,568,9,63.1111
+2024/2025,Female,Disabled,Public,Vocational,,Qualified,Qualified,lga,Argungu,North West,Kebbi,Argungu,,,36,1,36.0
+2024/2025,Female,ALL,Public,Vocational,,Unqualified,Unqualified,lga,Argungu,North West,Kebbi,Argungu,,,213,3,71.0
+2024/2025,Female,Disabled,Public,Vocational,,Unqualified,Unqualified,lga,Argungu,North West,Kebbi,Argungu,,,0,0,0.0
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Yauri,North West,Kebbi,Yauri,,,28767,395,72.8278
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Yauri,North West,Kebbi,Yauri,,,1882,25,75.28
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Yauri,North West,Kebbi,Yauri,,,10122,175,57.84
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Yauri,North West,Kebbi,Yauri,,,675,12,56.25
+2024/2025,Female,ALL,Public,JSS,,Qualified,Qualified,lga,Yauri,North West,Kebbi,Yauri,,,8914,151,59.0331
+2024/2025,Female,Disabled,Public,JSS,,Qualified,Qualified,lga,Yauri,North West,Kebbi,Yauri,,,568,9,63.1111
+2024/2025,Female,ALL,Public,JSS,,Unqualified,Unqualified,lga,Yauri,North West,Kebbi,Yauri,,,3125,48,65.1042
+2024/2025,Female,Disabled,Public,JSS,,Unqualified,Unqualified,lga,Yauri,North West,Kebbi,Yauri,,,213,3,71.0
+2024/2025,Female,ALL,Public,SSS,,Qualified,Qualified,lga,Yauri,North West,Kebbi,Yauri,,,8417,119,70.7311
+2024/2025,Female,Disabled,Public,SSS,,Qualified,Qualified,lga,Yauri,North West,Kebbi,Yauri,,,533,7,76.1429
+2024/2025,Female,ALL,Public,SSS,,Unqualified,Unqualified,lga,Yauri,North West,Kebbi,Yauri,,,2948,40,73.7
+2024/2025,Female,Disabled,Public,SSS,,Unqualified,Unqualified,lga,Yauri,North West,Kebbi,Yauri,,,178,2,89.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Yauri,North West,Kebbi,Yauri,,,1989,33,60.2727
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Yauri,North West,Kebbi,Yauri,,,142,2,71.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Yauri,North West,Kebbi,Yauri,,,710,9,78.8889
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Yauri,North West,Kebbi,Yauri,,,36,1,36.0
+2024/2025,Female,ALL,Public,Vocational,,Qualified,Qualified,lga,Yauri,North West,Kebbi,Yauri,,,1492,26,57.3846
+2024/2025,Female,Disabled,Public,Vocational,,Qualified,Qualified,lga,Yauri,North West,Kebbi,Yauri,,,107,2,53.5
+2024/2025,Female,ALL,Public,Vocational,,Unqualified,Unqualified,lga,Yauri,North West,Kebbi,Yauri,,,533,9,59.2222
+2024/2025,Female,Disabled,Public,Vocational,,Unqualified,Unqualified,lga,Yauri,North West,Kebbi,Yauri,,,36,1,36.0
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Zuru,North West,Kebbi,Zuru,,,23795,452,52.6438
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Zuru,North West,Kebbi,Zuru,,,1563,30,52.1
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Zuru,North West,Kebbi,Zuru,,,8346,117,71.3333
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Zuru,North West,Kebbi,Zuru,,,533,7,76.1429
+2024/2025,Female,ALL,Public,JSS,,Qualified,Qualified,lga,Zuru,North West,Kebbi,Zuru,,,7387,99,74.6162
+2024/2025,Female,Disabled,Public,JSS,,Qualified,Qualified,lga,Zuru,North West,Kebbi,Zuru,,,497,7,71.0
+2024/2025,Female,ALL,Public,JSS,,Unqualified,Unqualified,lga,Zuru,North West,Kebbi,Zuru,,,2593,44,58.9318
+2024/2025,Female,Disabled,Public,JSS,,Unqualified,Unqualified,lga,Zuru,North West,Kebbi,Zuru,,,178,3,59.3333
+2024/2025,Female,ALL,Public,SSS,,Qualified,Qualified,lga,Zuru,North West,Kebbi,Zuru,,,6961,119,58.4958
+2024/2025,Female,Disabled,Public,SSS,,Qualified,Qualified,lga,Zuru,North West,Kebbi,Zuru,,,462,8,57.75
+2024/2025,Female,ALL,Public,SSS,,Unqualified,Unqualified,lga,Zuru,North West,Kebbi,Zuru,,,2451,39,62.8462
+2024/2025,Female,Disabled,Public,SSS,,Unqualified,Unqualified,lga,Zuru,North West,Kebbi,Zuru,,,142,2,71.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Zuru,North West,Kebbi,Zuru,,,1634,22,74.2727
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Zuru,North West,Kebbi,Zuru,,,107,1,107.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Zuru,North West,Kebbi,Zuru,,,568,10,56.8
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Zuru,North West,Kebbi,Zuru,,,36,1,36.0
+2024/2025,Female,ALL,Public,Vocational,,Qualified,Qualified,lga,Zuru,North West,Kebbi,Zuru,,,1243,22,56.5
+2024/2025,Female,Disabled,Public,Vocational,,Qualified,Qualified,lga,Zuru,North West,Kebbi,Zuru,,,71,1,71.0
+2024/2025,Female,ALL,Public,Vocational,,Unqualified,Unqualified,lga,Zuru,North West,Kebbi,Zuru,,,426,5,85.2
+2024/2025,Female,Disabled,Public,Vocational,,Unqualified,Unqualified,lga,Zuru,North West,Kebbi,Zuru,,,36,1,36.0
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Kalgo,North West,Kebbi,Kalgo,,,7387,113,65.3717
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Kalgo,North West,Kebbi,Kalgo,,,497,7,71.0
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Kalgo,North West,Kebbi,Kalgo,,,2593,45,57.6222
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Kalgo,North West,Kebbi,Kalgo,,,178,3,59.3333
+2024/2025,Female,ALL,Public,JSS,,Qualified,Qualified,lga,Kalgo,North West,Kebbi,Kalgo,,,2273,38,59.8158
+2024/2025,Female,Disabled,Public,JSS,,Qualified,Qualified,lga,Kalgo,North West,Kebbi,Kalgo,,,142,2,71.0
+2024/2025,Female,ALL,Public,JSS,,Unqualified,Unqualified,lga,Kalgo,North West,Kebbi,Kalgo,,,817,10,81.7
+2024/2025,Female,Disabled,Public,JSS,,Unqualified,Unqualified,lga,Kalgo,North West,Kebbi,Kalgo,,,36,1,36.0
+2024/2025,Female,ALL,Public,SSS,,Qualified,Qualified,lga,Kalgo,North West,Kebbi,Kalgo,,,2166,33,65.6364
+2024/2025,Female,Disabled,Public,SSS,,Qualified,Qualified,lga,Kalgo,North West,Kebbi,Kalgo,,,142,2,71.0
+2024/2025,Female,ALL,Public,SSS,,Unqualified,Unqualified,lga,Kalgo,North West,Kebbi,Kalgo,,,746,14,53.2857
+2024/2025,Female,Disabled,Public,SSS,,Unqualified,Unqualified,lga,Kalgo,North West,Kebbi,Kalgo,,,36,1,36.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Kalgo,North West,Kebbi,Kalgo,,,497,7,71.0
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Kalgo,North West,Kebbi,Kalgo,,,36,1,36.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Kalgo,North West,Kebbi,Kalgo,,,178,3,59.3333
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Kalgo,North West,Kebbi,Kalgo,,,0,0,0.0
+2024/2025,Female,ALL,Public,Vocational,,Qualified,Qualified,lga,Kalgo,North West,Kebbi,Kalgo,,,391,6,65.1667
+2024/2025,Female,Disabled,Public,Vocational,,Qualified,Qualified,lga,Kalgo,North West,Kebbi,Kalgo,,,36,1,36.0
+2024/2025,Female,ALL,Public,Vocational,,Unqualified,Unqualified,lga,Kalgo,North West,Kebbi,Kalgo,,,142,2,71.0
+2024/2025,Female,Disabled,Public,Vocational,,Unqualified,Unqualified,lga,Kalgo,North West,Kebbi,Kalgo,,,0,0,0.0
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,18397,240,76.6542
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,1208,16,75.5
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,6464,115,56.2087
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,426,7,60.8571
+2024/2025,Male,ALL,Public,JSS,,Qualified,Qualified,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,5718,71,80.5352
+2024/2025,Male,Disabled,Public,JSS,,Qualified,Qualified,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,355,4,88.75
+2024/2025,Male,ALL,Public,JSS,,Unqualified,Unqualified,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,1989,30,66.3
+2024/2025,Male,Disabled,Public,JSS,,Unqualified,Unqualified,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,142,2,71.0
+2024/2025,Male,ALL,Public,SSS,,Qualified,Qualified,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,5398,85,63.5059
+2024/2025,Male,Disabled,Public,SSS,,Qualified,Qualified,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,355,6,59.1667
+2024/2025,Male,ALL,Public,SSS,,Unqualified,Unqualified,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,1882,28,67.2143
+2024/2025,Male,Disabled,Public,SSS,,Unqualified,Unqualified,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,107,2,53.5
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,1279,19,67.3158
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,71,1,71.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,462,6,77.0
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,36,1,36.0
+2024/2025,Male,ALL,Public,Vocational,,Qualified,Qualified,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,959,14,68.5
+2024/2025,Male,Disabled,Public,Vocational,,Qualified,Qualified,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,71,1,71.0
+2024/2025,Male,ALL,Public,Vocational,,Unqualified,Unqualified,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,320,4,80.0
+2024/2025,Male,Disabled,Public,Vocational,,Unqualified,Unqualified,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,36,1,36.0
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Argungu,North West,Kebbi,Argungu,,,12111,166,72.9578
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Argungu,North West,Kebbi,Argungu,,,781,11,71.0
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Argungu,North West,Kebbi,Argungu,,,4262,70,60.8857
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Argungu,North West,Kebbi,Argungu,,,284,5,56.8
+2024/2025,Male,ALL,Public,JSS,,Qualified,Qualified,lga,Argungu,North West,Kebbi,Argungu,,,3765,47,80.1064
+2024/2025,Male,Disabled,Public,JSS,,Qualified,Qualified,lga,Argungu,North West,Kebbi,Argungu,,,249,3,83.0
+2024/2025,Male,ALL,Public,JSS,,Unqualified,Unqualified,lga,Argungu,North West,Kebbi,Argungu,,,1314,21,62.5714
+2024/2025,Male,Disabled,Public,JSS,,Unqualified,Unqualified,lga,Argungu,North West,Kebbi,Argungu,,,71,1,71.0
+2024/2025,Male,ALL,Public,SSS,,Qualified,Qualified,lga,Argungu,North West,Kebbi,Argungu,,,3552,50,71.04
+2024/2025,Male,Disabled,Public,SSS,,Qualified,Qualified,lga,Argungu,North West,Kebbi,Argungu,,,213,3,71.0
+2024/2025,Male,ALL,Public,SSS,,Unqualified,Unqualified,lga,Argungu,North West,Kebbi,Argungu,,,1243,20,62.15
+2024/2025,Male,Disabled,Public,SSS,,Unqualified,Unqualified,lga,Argungu,North West,Kebbi,Argungu,,,71,1,71.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Argungu,North West,Kebbi,Argungu,,,852,14,60.8571
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Argungu,North West,Kebbi,Argungu,,,71,1,71.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Argungu,North West,Kebbi,Argungu,,,284,4,71.0
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Argungu,North West,Kebbi,Argungu,,,36,1,36.0
+2024/2025,Male,ALL,Public,Vocational,,Qualified,Qualified,lga,Argungu,North West,Kebbi,Argungu,,,639,8,79.875
+2024/2025,Male,Disabled,Public,Vocational,,Qualified,Qualified,lga,Argungu,North West,Kebbi,Argungu,,,36,1,36.0
+2024/2025,Male,ALL,Public,Vocational,,Unqualified,Unqualified,lga,Argungu,North West,Kebbi,Argungu,,,213,4,53.25
+2024/2025,Male,Disabled,Public,Vocational,,Unqualified,Unqualified,lga,Argungu,North West,Kebbi,Argungu,,,0,0,0.0
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Yauri,North West,Kebbi,Yauri,,,31005,452,68.5951
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Yauri,North West,Kebbi,Yauri,,,2024,30,67.4667
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Yauri,North West,Kebbi,Yauri,,,10903,142,76.7817
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Yauri,North West,Kebbi,Yauri,,,710,9,78.8889
+2024/2025,Male,ALL,Public,JSS,,Qualified,Qualified,lga,Yauri,North West,Kebbi,Yauri,,,9625,168,57.2917
+2024/2025,Male,Disabled,Public,JSS,,Qualified,Qualified,lga,Yauri,North West,Kebbi,Yauri,,,639,11,58.0909
+2024/2025,Male,ALL,Public,JSS,,Unqualified,Unqualified,lga,Yauri,North West,Kebbi,Yauri,,,3374,61,55.3115
+2024/2025,Male,Disabled,Public,JSS,,Unqualified,Unqualified,lga,Yauri,North West,Kebbi,Yauri,,,213,4,53.25
+2024/2025,Male,ALL,Public,SSS,,Qualified,Qualified,lga,Yauri,North West,Kebbi,Yauri,,,9092,113,80.4602
+2024/2025,Male,Disabled,Public,SSS,,Qualified,Qualified,lga,Yauri,North West,Kebbi,Yauri,,,604,7,86.2857
+2024/2025,Male,ALL,Public,SSS,,Unqualified,Unqualified,lga,Yauri,North West,Kebbi,Yauri,,,3196,49,65.2245
+2024/2025,Male,Disabled,Public,SSS,,Unqualified,Unqualified,lga,Yauri,North West,Kebbi,Yauri,,,213,3,71.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Yauri,North West,Kebbi,Yauri,,,2131,32,66.5938
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Yauri,North West,Kebbi,Yauri,,,142,2,71.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Yauri,North West,Kebbi,Yauri,,,746,11,67.8182
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Yauri,North West,Kebbi,Yauri,,,36,1,36.0
+2024/2025,Male,ALL,Public,Vocational,,Qualified,Qualified,lga,Yauri,North West,Kebbi,Yauri,,,1598,22,72.6364
+2024/2025,Male,Disabled,Public,Vocational,,Qualified,Qualified,lga,Yauri,North West,Kebbi,Yauri,,,107,1,107.0
+2024/2025,Male,ALL,Public,Vocational,,Unqualified,Unqualified,lga,Yauri,North West,Kebbi,Yauri,,,568,8,71.0
+2024/2025,Male,Disabled,Public,Vocational,,Unqualified,Unqualified,lga,Yauri,North West,Kebbi,Yauri,,,36,1,36.0
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Zuru,North West,Kebbi,Zuru,,,25677,439,58.4897
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Zuru,North West,Kebbi,Zuru,,,1669,29,57.5517
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Zuru,North West,Kebbi,Zuru,,,9021,160,56.3813
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Zuru,North West,Kebbi,Zuru,,,604,11,54.9091
+2024/2025,Male,ALL,Public,JSS,,Qualified,Qualified,lga,Zuru,North West,Kebbi,Zuru,,,7955,134,59.3657
+2024/2025,Male,Disabled,Public,JSS,,Qualified,Qualified,lga,Zuru,North West,Kebbi,Zuru,,,533,9,59.2222
+2024/2025,Male,ALL,Public,JSS,,Unqualified,Unqualified,lga,Zuru,North West,Kebbi,Zuru,,,2806,41,68.439
+2024/2025,Male,Disabled,Public,JSS,,Unqualified,Unqualified,lga,Zuru,North West,Kebbi,Zuru,,,178,2,89.0
+2024/2025,Male,ALL,Public,SSS,,Qualified,Qualified,lga,Zuru,North West,Kebbi,Zuru,,,7529,132,57.0379
+2024/2025,Male,Disabled,Public,SSS,,Qualified,Qualified,lga,Zuru,North West,Kebbi,Zuru,,,497,9,55.2222
+2024/2025,Male,ALL,Public,SSS,,Unqualified,Unqualified,lga,Zuru,North West,Kebbi,Zuru,,,2628,34,77.2941
+2024/2025,Male,Disabled,Public,SSS,,Unqualified,Unqualified,lga,Zuru,North West,Kebbi,Zuru,,,178,2,89.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Zuru,North West,Kebbi,Zuru,,,1776,26,68.3077
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Zuru,North West,Kebbi,Zuru,,,107,1,107.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Zuru,North West,Kebbi,Zuru,,,639,11,58.0909
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Zuru,North West,Kebbi,Zuru,,,36,1,36.0
+2024/2025,Male,ALL,Public,Vocational,,Qualified,Qualified,lga,Zuru,North West,Kebbi,Zuru,,,1314,21,62.5714
+2024/2025,Male,Disabled,Public,Vocational,,Qualified,Qualified,lga,Zuru,North West,Kebbi,Zuru,,,71,1,71.0
+2024/2025,Male,ALL,Public,Vocational,,Unqualified,Unqualified,lga,Zuru,North West,Kebbi,Zuru,,,462,7,66.0
+2024/2025,Male,Disabled,Public,Vocational,,Unqualified,Unqualified,lga,Zuru,North West,Kebbi,Zuru,,,36,1,36.0
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Kalgo,North West,Kebbi,Kalgo,,,7955,141,56.4184
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Kalgo,North West,Kebbi,Kalgo,,,533,9,59.2222
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Kalgo,North West,Kebbi,Kalgo,,,2806,41,68.439
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Kalgo,North West,Kebbi,Kalgo,,,178,2,89.0
+2024/2025,Male,ALL,Public,JSS,,Qualified,Qualified,lga,Kalgo,North West,Kebbi,Kalgo,,,2451,34,72.0882
+2024/2025,Male,Disabled,Public,JSS,,Qualified,Qualified,lga,Kalgo,North West,Kebbi,Kalgo,,,142,2,71.0
+2024/2025,Male,ALL,Public,JSS,,Unqualified,Unqualified,lga,Kalgo,North West,Kebbi,Kalgo,,,852,12,71.0
+2024/2025,Male,Disabled,Public,JSS,,Unqualified,Unqualified,lga,Kalgo,North West,Kebbi,Kalgo,,,71,1,71.0
+2024/2025,Male,ALL,Public,SSS,,Qualified,Qualified,lga,Kalgo,North West,Kebbi,Kalgo,,,2344,35,66.9714
+2024/2025,Male,Disabled,Public,SSS,,Qualified,Qualified,lga,Kalgo,North West,Kebbi,Kalgo,,,142,2,71.0
+2024/2025,Male,ALL,Public,SSS,,Unqualified,Unqualified,lga,Kalgo,North West,Kebbi,Kalgo,,,817,11,74.2727
+2024/2025,Male,Disabled,Public,SSS,,Unqualified,Unqualified,lga,Kalgo,North West,Kebbi,Kalgo,,,36,1,36.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Kalgo,North West,Kebbi,Kalgo,,,533,9,59.2222
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Kalgo,North West,Kebbi,Kalgo,,,36,1,36.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Kalgo,North West,Kebbi,Kalgo,,,178,3,59.3333
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Kalgo,North West,Kebbi,Kalgo,,,0,0,0.0
+2024/2025,Male,ALL,Public,Vocational,,Qualified,Qualified,lga,Kalgo,North West,Kebbi,Kalgo,,,426,7,60.8571
+2024/2025,Male,Disabled,Public,Vocational,,Qualified,Qualified,lga,Kalgo,North West,Kebbi,Kalgo,,,36,1,36.0
+2024/2025,Male,ALL,Public,Vocational,,Unqualified,Unqualified,lga,Kalgo,North West,Kebbi,Kalgo,,,142,2,71.0
+2024/2025,Male,Disabled,Public,Vocational,,Unqualified,Unqualified,lga,Kalgo,North West,Kebbi,Kalgo,,,0,0,0.0
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,27205,471,57.7601
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,1776,30,59.2
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,9554,157,60.8535
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,604,10,60.4
+2024/2025,Female,ALL,Private,JSS,,Qualified,Qualified,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,8453,175,48.3029
+2024/2025,Female,Disabled,Private,JSS,,Qualified,Qualified,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,533,11,48.4545
+2024/2025,Female,ALL,Private,JSS,,Unqualified,Unqualified,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,2983,65,45.8923
+2024/2025,Female,Disabled,Private,JSS,,Unqualified,Unqualified,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,178,4,44.5
+2024/2025,Female,ALL,Private,SSS,,Qualified,Qualified,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,7991,140,57.0786
+2024/2025,Female,Disabled,Private,SSS,,Qualified,Qualified,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,533,9,59.2222
+2024/2025,Female,ALL,Private,SSS,,Unqualified,Unqualified,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,2806,53,52.9434
+2024/2025,Female,Disabled,Private,SSS,,Unqualified,Unqualified,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,178,3,59.3333
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,1882,33,57.0303
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,107,2,53.5
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,675,11,61.3636
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,36,1,36.0
+2024/2025,Female,ALL,Private,Vocational,,Qualified,Qualified,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,1421,22,64.5909
+2024/2025,Female,Disabled,Private,Vocational,,Qualified,Qualified,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,107,2,53.5
+2024/2025,Female,ALL,Private,Vocational,,Unqualified,Unqualified,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,497,8,62.125
+2024/2025,Female,Disabled,Private,Vocational,,Unqualified,Unqualified,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,36,1,36.0
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Argungu,North West,Kebbi,Argungu,,,17900,307,58.3062
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Argungu,North West,Kebbi,Argungu,,,1172,20,58.6
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Argungu,North West,Kebbi,Argungu,,,6286,111,56.6306
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Argungu,North West,Kebbi,Argungu,,,426,7,60.8571
+2024/2025,Female,ALL,Private,JSS,,Qualified,Qualified,lga,Argungu,North West,Kebbi,Argungu,,,5540,89,62.2472
+2024/2025,Female,Disabled,Private,JSS,,Qualified,Qualified,lga,Argungu,North West,Kebbi,Argungu,,,355,6,59.1667
+2024/2025,Female,ALL,Private,JSS,,Unqualified,Unqualified,lga,Argungu,North West,Kebbi,Argungu,,,1953,39,50.0769
+2024/2025,Female,Disabled,Private,JSS,,Unqualified,Unqualified,lga,Argungu,North West,Kebbi,Argungu,,,142,3,47.3333
+2024/2025,Female,ALL,Private,SSS,,Qualified,Qualified,lga,Argungu,North West,Kebbi,Argungu,,,5256,107,49.1215
+2024/2025,Female,Disabled,Private,SSS,,Qualified,Qualified,lga,Argungu,North West,Kebbi,Argungu,,,355,7,50.7143
+2024/2025,Female,ALL,Private,SSS,,Unqualified,Unqualified,lga,Argungu,North West,Kebbi,Argungu,,,1847,41,45.0488
+2024/2025,Female,Disabled,Private,SSS,,Unqualified,Unqualified,lga,Argungu,North West,Kebbi,Argungu,,,107,2,53.5
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Argungu,North West,Kebbi,Argungu,,,1243,24,51.7917
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Argungu,North West,Kebbi,Argungu,,,71,1,71.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Argungu,North West,Kebbi,Argungu,,,426,7,60.8571
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Argungu,North West,Kebbi,Argungu,,,36,1,36.0
+2024/2025,Female,ALL,Private,Vocational,,Qualified,Qualified,lga,Argungu,North West,Kebbi,Argungu,,,923,20,46.15
+2024/2025,Female,Disabled,Private,Vocational,,Qualified,Qualified,lga,Argungu,North West,Kebbi,Argungu,,,71,1,71.0
+2024/2025,Female,ALL,Private,Vocational,,Unqualified,Unqualified,lga,Argungu,North West,Kebbi,Argungu,,,320,7,45.7143
+2024/2025,Female,Disabled,Private,Vocational,,Unqualified,Unqualified,lga,Argungu,North West,Kebbi,Argungu,,,36,1,36.0
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Yauri,North West,Kebbi,Yauri,,,45850,819,55.9829
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Yauri,North West,Kebbi,Yauri,,,2983,53,56.283
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Yauri,North West,Kebbi,Yauri,,,16124,327,49.3089
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Yauri,North West,Kebbi,Yauri,,,1065,22,48.4091
+2024/2025,Female,ALL,Private,JSS,,Qualified,Qualified,lga,Yauri,North West,Kebbi,Yauri,,,14242,254,56.0709
+2024/2025,Female,Disabled,Private,JSS,,Qualified,Qualified,lga,Yauri,North West,Kebbi,Yauri,,,923,16,57.6875
+2024/2025,Female,ALL,Private,JSS,,Unqualified,Unqualified,lga,Yauri,North West,Kebbi,Yauri,,,5008,78,64.2051
+2024/2025,Female,Disabled,Private,JSS,,Unqualified,Unqualified,lga,Yauri,North West,Kebbi,Yauri,,,320,5,64.0
+2024/2025,Female,ALL,Private,SSS,,Qualified,Qualified,lga,Yauri,North West,Kebbi,Yauri,,,13460,302,44.5695
+2024/2025,Female,Disabled,Private,SSS,,Qualified,Qualified,lga,Yauri,North West,Kebbi,Yauri,,,888,20,44.4
+2024/2025,Female,ALL,Private,SSS,,Unqualified,Unqualified,lga,Yauri,North West,Kebbi,Yauri,,,4724,64,73.8125
+2024/2025,Female,Disabled,Private,SSS,,Unqualified,Unqualified,lga,Yauri,North West,Kebbi,Yauri,,,320,4,80.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Yauri,North West,Kebbi,Yauri,,,3161,74,42.7162
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Yauri,North West,Kebbi,Yauri,,,213,5,42.6
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Yauri,North West,Kebbi,Yauri,,,1101,18,61.1667
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Yauri,North West,Kebbi,Yauri,,,71,1,71.0
+2024/2025,Female,ALL,Private,Vocational,,Qualified,Qualified,lga,Yauri,North West,Kebbi,Yauri,,,2380,45,52.8889
+2024/2025,Female,Disabled,Private,Vocational,,Qualified,Qualified,lga,Yauri,North West,Kebbi,Yauri,,,142,2,71.0
+2024/2025,Female,ALL,Private,Vocational,,Unqualified,Unqualified,lga,Yauri,North West,Kebbi,Yauri,,,817,19,43.0
+2024/2025,Female,Disabled,Private,Vocational,,Unqualified,Unqualified,lga,Yauri,North West,Kebbi,Yauri,,,36,1,36.0
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Zuru,North West,Kebbi,Zuru,,,37966,845,44.9302
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Zuru,North West,Kebbi,Zuru,,,2451,55,44.5636
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Zuru,North West,Kebbi,Zuru,,,13318,220,60.5364
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Zuru,North West,Kebbi,Zuru,,,852,14,60.8571
+2024/2025,Female,ALL,Private,JSS,,Qualified,Qualified,lga,Zuru,North West,Kebbi,Zuru,,,11791,282,41.8121
+2024/2025,Female,Disabled,Private,JSS,,Qualified,Qualified,lga,Zuru,North West,Kebbi,Zuru,,,781,19,41.1053
+2024/2025,Female,ALL,Private,JSS,,Unqualified,Unqualified,lga,Zuru,North West,Kebbi,Zuru,,,4155,67,62.0149
+2024/2025,Female,Disabled,Private,JSS,,Unqualified,Unqualified,lga,Zuru,North West,Kebbi,Zuru,,,284,4,71.0
+2024/2025,Female,ALL,Private,SSS,,Qualified,Qualified,lga,Zuru,North West,Kebbi,Zuru,,,11116,214,51.9439
+2024/2025,Female,Disabled,Private,SSS,,Qualified,Qualified,lga,Zuru,North West,Kebbi,Zuru,,,710,14,50.7143
+2024/2025,Female,ALL,Private,SSS,,Unqualified,Unqualified,lga,Zuru,North West,Kebbi,Zuru,,,3907,71,55.0282
+2024/2025,Female,Disabled,Private,SSS,,Unqualified,Unqualified,lga,Zuru,North West,Kebbi,Zuru,,,249,4,62.25
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Zuru,North West,Kebbi,Zuru,,,2628,51,51.5294
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Zuru,North West,Kebbi,Zuru,,,178,3,59.3333
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Zuru,North West,Kebbi,Zuru,,,923,17,54.2941
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Zuru,North West,Kebbi,Zuru,,,71,1,71.0
+2024/2025,Female,ALL,Private,Vocational,,Qualified,Qualified,lga,Zuru,North West,Kebbi,Zuru,,,1953,29,67.3448
+2024/2025,Female,Disabled,Private,Vocational,,Qualified,Qualified,lga,Zuru,North West,Kebbi,Zuru,,,142,2,71.0
+2024/2025,Female,ALL,Private,Vocational,,Unqualified,Unqualified,lga,Zuru,North West,Kebbi,Zuru,,,675,15,45.0
+2024/2025,Female,Disabled,Private,Vocational,,Unqualified,Unqualified,lga,Zuru,North West,Kebbi,Zuru,,,36,1,36.0
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Kalgo,North West,Kebbi,Kalgo,,,11756,216,54.4259
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Kalgo,North West,Kebbi,Kalgo,,,781,14,55.7857
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Kalgo,North West,Kebbi,Kalgo,,,4120,80,51.5
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Kalgo,North West,Kebbi,Kalgo,,,284,6,47.3333
+2024/2025,Female,ALL,Private,JSS,,Qualified,Qualified,lga,Kalgo,North West,Kebbi,Kalgo,,,3658,59,62.0
+2024/2025,Female,Disabled,Private,JSS,,Qualified,Qualified,lga,Kalgo,North West,Kebbi,Kalgo,,,249,4,62.25
+2024/2025,Female,ALL,Private,JSS,,Unqualified,Unqualified,lga,Kalgo,North West,Kebbi,Kalgo,,,1279,24,53.2917
+2024/2025,Female,Disabled,Private,JSS,,Unqualified,Unqualified,lga,Kalgo,North West,Kebbi,Kalgo,,,71,1,71.0
+2024/2025,Female,ALL,Private,SSS,,Qualified,Qualified,lga,Kalgo,North West,Kebbi,Kalgo,,,3445,52,66.25
+2024/2025,Female,Disabled,Private,SSS,,Qualified,Qualified,lga,Kalgo,North West,Kebbi,Kalgo,,,213,3,71.0
+2024/2025,Female,ALL,Private,SSS,,Unqualified,Unqualified,lga,Kalgo,North West,Kebbi,Kalgo,,,1208,25,48.32
+2024/2025,Female,Disabled,Private,SSS,,Unqualified,Unqualified,lga,Kalgo,North West,Kebbi,Kalgo,,,71,1,71.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Kalgo,North West,Kebbi,Kalgo,,,817,16,51.0625
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Kalgo,North West,Kebbi,Kalgo,,,36,1,36.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Kalgo,North West,Kebbi,Kalgo,,,284,6,47.3333
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Kalgo,North West,Kebbi,Kalgo,,,36,1,36.0
+2024/2025,Female,ALL,Private,Vocational,,Qualified,Qualified,lga,Kalgo,North West,Kebbi,Kalgo,,,604,13,46.4615
+2024/2025,Female,Disabled,Private,Vocational,,Qualified,Qualified,lga,Kalgo,North West,Kebbi,Kalgo,,,36,1,36.0
+2024/2025,Female,ALL,Private,Vocational,,Unqualified,Unqualified,lga,Kalgo,North West,Kebbi,Kalgo,,,213,4,53.25
+2024/2025,Female,Disabled,Private,Vocational,,Unqualified,Unqualified,lga,Kalgo,North West,Kebbi,Kalgo,,,0,0,0.0
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,18716,403,46.4417
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,1208,26,46.4615
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,6570,164,40.061
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,426,11,38.7273
+2024/2025,Male,ALL,Private,JSS,,Qualified,Qualified,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,5824,117,49.7778
+2024/2025,Male,Disabled,Private,JSS,,Qualified,Qualified,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,391,8,48.875
+2024/2025,Male,ALL,Private,JSS,,Unqualified,Unqualified,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,2024,43,47.0698
+2024/2025,Male,Disabled,Private,JSS,,Unqualified,Unqualified,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,142,3,47.3333
+2024/2025,Male,ALL,Private,SSS,,Qualified,Qualified,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,5469,95,57.5684
+2024/2025,Male,Disabled,Private,SSS,,Qualified,Qualified,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,355,6,59.1667
+2024/2025,Male,ALL,Private,SSS,,Unqualified,Unqualified,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,1918,41,46.7805
+2024/2025,Male,Disabled,Private,SSS,,Unqualified,Unqualified,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,142,3,47.3333
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,1279,22,58.1364
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,71,1,71.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,462,7,66.0
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,36,1,36.0
+2024/2025,Male,ALL,Private,Vocational,,Qualified,Qualified,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,959,18,53.2778
+2024/2025,Male,Disabled,Private,Vocational,,Qualified,Qualified,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,71,1,71.0
+2024/2025,Male,ALL,Private,Vocational,,Unqualified,Unqualified,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,355,6,59.1667
+2024/2025,Male,Disabled,Private,Vocational,,Unqualified,Unqualified,lga,Birnin Kebbi,North West,Kebbi,Birnin Kebbi,,,36,1,36.0
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Argungu,North West,Kebbi,Argungu,,,12324,293,42.0614
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Argungu,North West,Kebbi,Argungu,,,817,19,43.0
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Argungu,North West,Kebbi,Argungu,,,4333,86,50.3837
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Argungu,North West,Kebbi,Argungu,,,284,6,47.3333
+2024/2025,Male,ALL,Private,JSS,,Qualified,Qualified,lga,Argungu,North West,Kebbi,Argungu,,,3836,75,51.1467
+2024/2025,Male,Disabled,Private,JSS,,Qualified,Qualified,lga,Argungu,North West,Kebbi,Argungu,,,249,5,49.8
+2024/2025,Male,ALL,Private,JSS,,Unqualified,Unqualified,lga,Argungu,North West,Kebbi,Argungu,,,1350,22,61.3636
+2024/2025,Male,Disabled,Private,JSS,,Unqualified,Unqualified,lga,Argungu,North West,Kebbi,Argungu,,,71,1,71.0
+2024/2025,Male,ALL,Private,SSS,,Qualified,Qualified,lga,Argungu,North West,Kebbi,Argungu,,,3623,70,51.7571
+2024/2025,Male,Disabled,Private,SSS,,Qualified,Qualified,lga,Argungu,North West,Kebbi,Argungu,,,249,5,49.8
+2024/2025,Male,ALL,Private,SSS,,Unqualified,Unqualified,lga,Argungu,North West,Kebbi,Argungu,,,1279,24,53.2917
+2024/2025,Male,Disabled,Private,SSS,,Unqualified,Unqualified,lga,Argungu,North West,Kebbi,Argungu,,,71,1,71.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Argungu,North West,Kebbi,Argungu,,,852,12,71.0
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Argungu,North West,Kebbi,Argungu,,,71,1,71.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Argungu,North West,Kebbi,Argungu,,,284,4,71.0
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Argungu,North West,Kebbi,Argungu,,,36,1,36.0
+2024/2025,Male,ALL,Private,Vocational,,Qualified,Qualified,lga,Argungu,North West,Kebbi,Argungu,,,639,12,53.25
+2024/2025,Male,Disabled,Private,Vocational,,Qualified,Qualified,lga,Argungu,North West,Kebbi,Argungu,,,36,1,36.0
+2024/2025,Male,ALL,Private,Vocational,,Unqualified,Unqualified,lga,Argungu,North West,Kebbi,Argungu,,,213,4,53.25
+2024/2025,Male,Disabled,Private,Vocational,,Unqualified,Unqualified,lga,Argungu,North West,Kebbi,Argungu,,,0,0,0.0
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Yauri,North West,Kebbi,Yauri,,,31537,560,56.3161
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Yauri,North West,Kebbi,Yauri,,,2060,37,55.6757
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Yauri,North West,Kebbi,Yauri,,,11081,245,45.2286
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Yauri,North West,Kebbi,Yauri,,,710,16,44.375
+2024/2025,Male,ALL,Private,JSS,,Qualified,Qualified,lga,Yauri,North West,Kebbi,Yauri,,,9802,213,46.0188
+2024/2025,Male,Disabled,Private,JSS,,Qualified,Qualified,lga,Yauri,North West,Kebbi,Yauri,,,639,14,45.6429
+2024/2025,Male,ALL,Private,JSS,,Unqualified,Unqualified,lga,Yauri,North West,Kebbi,Yauri,,,3445,58,59.3966
+2024/2025,Male,Disabled,Private,JSS,,Unqualified,Unqualified,lga,Yauri,North West,Kebbi,Yauri,,,213,4,53.25
+2024/2025,Male,ALL,Private,SSS,,Qualified,Qualified,lga,Yauri,North West,Kebbi,Yauri,,,9234,178,51.8764
+2024/2025,Male,Disabled,Private,SSS,,Qualified,Qualified,lga,Yauri,North West,Kebbi,Yauri,,,604,12,50.3333
+2024/2025,Male,ALL,Private,SSS,,Unqualified,Unqualified,lga,Yauri,North West,Kebbi,Yauri,,,3232,65,49.7231
+2024/2025,Male,Disabled,Private,SSS,,Unqualified,Unqualified,lga,Yauri,North West,Kebbi,Yauri,,,213,4,53.25
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Yauri,North West,Kebbi,Yauri,,,2166,45,48.1333
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Yauri,North West,Kebbi,Yauri,,,142,3,47.3333
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Yauri,North West,Kebbi,Yauri,,,781,17,45.9412
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Yauri,North West,Kebbi,Yauri,,,36,1,36.0
+2024/2025,Male,ALL,Private,Vocational,,Qualified,Qualified,lga,Yauri,North West,Kebbi,Yauri,,,1634,39,41.8974
+2024/2025,Male,Disabled,Private,Vocational,,Qualified,Qualified,lga,Yauri,North West,Kebbi,Yauri,,,107,2,53.5
+2024/2025,Male,ALL,Private,Vocational,,Unqualified,Unqualified,lga,Yauri,North West,Kebbi,Yauri,,,568,11,51.6364
+2024/2025,Male,Disabled,Private,Vocational,,Unqualified,Unqualified,lga,Yauri,North West,Kebbi,Yauri,,,36,1,36.0
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Zuru,North West,Kebbi,Zuru,,,26104,514,50.786
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Zuru,North West,Kebbi,Zuru,,,1705,34,50.1471
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Zuru,North West,Kebbi,Zuru,,,9163,139,65.9209
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Zuru,North West,Kebbi,Zuru,,,604,9,67.1111
+2024/2025,Male,ALL,Private,JSS,,Qualified,Qualified,lga,Zuru,North West,Kebbi,Zuru,,,8097,168,48.1964
+2024/2025,Male,Disabled,Private,JSS,,Qualified,Qualified,lga,Zuru,North West,Kebbi,Zuru,,,533,11,48.4545
+2024/2025,Male,ALL,Private,JSS,,Unqualified,Unqualified,lga,Zuru,North West,Kebbi,Zuru,,,2841,46,61.7609
+2024/2025,Male,Disabled,Private,JSS,,Unqualified,Unqualified,lga,Zuru,North West,Kebbi,Zuru,,,178,3,59.3333
+2024/2025,Male,ALL,Private,SSS,,Qualified,Qualified,lga,Zuru,North West,Kebbi,Zuru,,,7636,162,47.1358
+2024/2025,Male,Disabled,Private,SSS,,Qualified,Qualified,lga,Zuru,North West,Kebbi,Zuru,,,497,11,45.1818
+2024/2025,Male,ALL,Private,SSS,,Unqualified,Unqualified,lga,Zuru,North West,Kebbi,Zuru,,,2699,55,49.0727
+2024/2025,Male,Disabled,Private,SSS,,Unqualified,Unqualified,lga,Zuru,North West,Kebbi,Zuru,,,178,4,44.5
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Zuru,North West,Kebbi,Zuru,,,1811,33,54.8788
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Zuru,North West,Kebbi,Zuru,,,107,2,53.5
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Zuru,North West,Kebbi,Zuru,,,639,12,53.25
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Zuru,North West,Kebbi,Zuru,,,36,1,36.0
+2024/2025,Male,ALL,Private,Vocational,,Qualified,Qualified,lga,Zuru,North West,Kebbi,Zuru,,,1350,30,45.0
+2024/2025,Male,Disabled,Private,Vocational,,Qualified,Qualified,lga,Zuru,North West,Kebbi,Zuru,,,71,2,35.5
+2024/2025,Male,ALL,Private,Vocational,,Unqualified,Unqualified,lga,Zuru,North West,Kebbi,Zuru,,,462,7,66.0
+2024/2025,Male,Disabled,Private,Vocational,,Unqualified,Unqualified,lga,Zuru,North West,Kebbi,Zuru,,,36,1,36.0
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Kalgo,North West,Kebbi,Kalgo,,,8097,134,60.4254
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Kalgo,North West,Kebbi,Kalgo,,,533,9,59.2222
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Kalgo,North West,Kebbi,Kalgo,,,2841,50,56.82
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Kalgo,North West,Kebbi,Kalgo,,,178,3,59.3333
+2024/2025,Male,ALL,Private,JSS,,Qualified,Qualified,lga,Kalgo,North West,Kebbi,Kalgo,,,2522,37,68.1622
+2024/2025,Male,Disabled,Private,JSS,,Qualified,Qualified,lga,Kalgo,North West,Kebbi,Kalgo,,,178,2,89.0
+2024/2025,Male,ALL,Private,JSS,,Unqualified,Unqualified,lga,Kalgo,North West,Kebbi,Kalgo,,,888,14,63.4286
+2024/2025,Male,Disabled,Private,JSS,,Unqualified,Unqualified,lga,Kalgo,North West,Kebbi,Kalgo,,,71,1,71.0
+2024/2025,Male,ALL,Private,SSS,,Qualified,Qualified,lga,Kalgo,North West,Kebbi,Kalgo,,,2380,41,58.0488
+2024/2025,Male,Disabled,Private,SSS,,Qualified,Qualified,lga,Kalgo,North West,Kebbi,Kalgo,,,142,2,71.0
+2024/2025,Male,ALL,Private,SSS,,Unqualified,Unqualified,lga,Kalgo,North West,Kebbi,Kalgo,,,817,14,58.3571
+2024/2025,Male,Disabled,Private,SSS,,Unqualified,Unqualified,lga,Kalgo,North West,Kebbi,Kalgo,,,36,1,36.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Kalgo,North West,Kebbi,Kalgo,,,568,11,51.6364
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Kalgo,North West,Kebbi,Kalgo,,,36,1,36.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Kalgo,North West,Kebbi,Kalgo,,,213,3,71.0
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Kalgo,North West,Kebbi,Kalgo,,,0,0,0.0
+2024/2025,Male,ALL,Private,Vocational,,Qualified,Qualified,lga,Kalgo,North West,Kebbi,Kalgo,,,426,9,47.3333
+2024/2025,Male,Disabled,Private,Vocational,,Qualified,Qualified,lga,Kalgo,North West,Kebbi,Kalgo,,,36,1,36.0
+2024/2025,Male,ALL,Private,Vocational,,Unqualified,Unqualified,lga,Kalgo,North West,Kebbi,Kalgo,,,142,2,71.0
+2024/2025,Male,Disabled,Private,Vocational,,Unqualified,Unqualified,lga,Kalgo,North West,Kebbi,Kalgo,,,0,0,0.0

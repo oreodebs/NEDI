@@ -1,0 +1,401 @@
+session,gender,disability,school_type,school_level,class_grade,qualification_group,qualification_status,loc_level,loc_label,zone,state,lga,ward,school,student_count,teacher_count,pupil_teacher_ratio
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Calabar Municipal,South South,Cross River,Calabar Municipal,,,728,9,80.8889
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Calabar Municipal,South South,Cross River,Calabar Municipal,,,38,1,38.0
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Calabar Municipal,South South,Cross River,Calabar Municipal,,,268,4,67.0
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Calabar Municipal,South South,Cross River,Calabar Municipal,,,0,0,0.0
+2024/2025,Female,ALL,Public,JSS,,Qualified,Qualified,lga,Calabar Municipal,South South,Cross River,Calabar Municipal,,,230,4,57.5
+2024/2025,Female,Disabled,Public,JSS,,Qualified,Qualified,lga,Calabar Municipal,South South,Cross River,Calabar Municipal,,,0,0,0.0
+2024/2025,Female,ALL,Public,JSS,,Unqualified,Unqualified,lga,Calabar Municipal,South South,Cross River,Calabar Municipal,,,77,1,77.0
+2024/2025,Female,Disabled,Public,JSS,,Unqualified,Unqualified,lga,Calabar Municipal,South South,Cross River,Calabar Municipal,,,0,0,0.0
+2024/2025,Female,ALL,Public,SSS,,Qualified,Qualified,lga,Calabar Municipal,South South,Cross River,Calabar Municipal,,,230,4,57.5
+2024/2025,Female,Disabled,Public,SSS,,Qualified,Qualified,lga,Calabar Municipal,South South,Cross River,Calabar Municipal,,,0,0,0.0
+2024/2025,Female,ALL,Public,SSS,,Unqualified,Unqualified,lga,Calabar Municipal,South South,Cross River,Calabar Municipal,,,77,1,77.0
+2024/2025,Female,Disabled,Public,SSS,,Unqualified,Unqualified,lga,Calabar Municipal,South South,Cross River,Calabar Municipal,,,0,0,0.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Calabar Municipal,South South,Cross River,Calabar Municipal,,,38,1,38.0
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Calabar Municipal,South South,Cross River,Calabar Municipal,,,0,0,0.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Calabar Municipal,South South,Cross River,Calabar Municipal,,,0,0,0.0
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Calabar Municipal,South South,Cross River,Calabar Municipal,,,0,0,0.0
+2024/2025,Female,ALL,Public,Vocational,,Qualified,Qualified,lga,Calabar Municipal,South South,Cross River,Calabar Municipal,,,38,1,38.0
+2024/2025,Female,Disabled,Public,Vocational,,Qualified,Qualified,lga,Calabar Municipal,South South,Cross River,Calabar Municipal,,,0,0,0.0
+2024/2025,Female,ALL,Public,Vocational,,Unqualified,Unqualified,lga,Calabar Municipal,South South,Cross River,Calabar Municipal,,,0,0,0.0
+2024/2025,Female,Disabled,Public,Vocational,,Unqualified,Unqualified,lga,Calabar Municipal,South South,Cross River,Calabar Municipal,,,0,0,0.0
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Calabar South,South South,Cross River,Calabar South,,,767,11,69.7273
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Calabar South,South South,Cross River,Calabar South,,,38,1,38.0
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Calabar South,South South,Cross River,Calabar South,,,268,5,53.6
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Calabar South,South South,Cross River,Calabar South,,,0,0,0.0
+2024/2025,Female,ALL,Public,JSS,,Qualified,Qualified,lga,Calabar South,South South,Cross River,Calabar South,,,230,4,57.5
+2024/2025,Female,Disabled,Public,JSS,,Qualified,Qualified,lga,Calabar South,South South,Cross River,Calabar South,,,0,0,0.0
+2024/2025,Female,ALL,Public,JSS,,Unqualified,Unqualified,lga,Calabar South,South South,Cross River,Calabar South,,,77,1,77.0
+2024/2025,Female,Disabled,Public,JSS,,Unqualified,Unqualified,lga,Calabar South,South South,Cross River,Calabar South,,,0,0,0.0
+2024/2025,Female,ALL,Public,SSS,,Qualified,Qualified,lga,Calabar South,South South,Cross River,Calabar South,,,230,3,76.6667
+2024/2025,Female,Disabled,Public,SSS,,Qualified,Qualified,lga,Calabar South,South South,Cross River,Calabar South,,,0,0,0.0
+2024/2025,Female,ALL,Public,SSS,,Unqualified,Unqualified,lga,Calabar South,South South,Cross River,Calabar South,,,77,1,77.0
+2024/2025,Female,Disabled,Public,SSS,,Unqualified,Unqualified,lga,Calabar South,South South,Cross River,Calabar South,,,0,0,0.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Calabar South,South South,Cross River,Calabar South,,,38,1,38.0
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Calabar South,South South,Cross River,Calabar South,,,0,0,0.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Calabar South,South South,Cross River,Calabar South,,,0,0,0.0
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Calabar South,South South,Cross River,Calabar South,,,0,0,0.0
+2024/2025,Female,ALL,Public,Vocational,,Qualified,Qualified,lga,Calabar South,South South,Cross River,Calabar South,,,38,1,38.0
+2024/2025,Female,Disabled,Public,Vocational,,Qualified,Qualified,lga,Calabar South,South South,Cross River,Calabar South,,,0,0,0.0
+2024/2025,Female,ALL,Public,Vocational,,Unqualified,Unqualified,lga,Calabar South,South South,Cross River,Calabar South,,,0,0,0.0
+2024/2025,Female,Disabled,Public,Vocational,,Unqualified,Unqualified,lga,Calabar South,South South,Cross River,Calabar South,,,0,0,0.0
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Abi,South South,Cross River,Abi,,,728,11,66.1818
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Abi,South South,Cross River,Abi,,,38,1,38.0
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Abi,South South,Cross River,Abi,,,268,4,67.0
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Abi,South South,Cross River,Abi,,,0,0,0.0
+2024/2025,Female,ALL,Public,JSS,,Qualified,Qualified,lga,Abi,South South,Cross River,Abi,,,230,2,115.0
+2024/2025,Female,Disabled,Public,JSS,,Qualified,Qualified,lga,Abi,South South,Cross River,Abi,,,0,0,0.0
+2024/2025,Female,ALL,Public,JSS,,Unqualified,Unqualified,lga,Abi,South South,Cross River,Abi,,,77,1,77.0
+2024/2025,Female,Disabled,Public,JSS,,Unqualified,Unqualified,lga,Abi,South South,Cross River,Abi,,,0,0,0.0
+2024/2025,Female,ALL,Public,SSS,,Qualified,Qualified,lga,Abi,South South,Cross River,Abi,,,230,2,115.0
+2024/2025,Female,Disabled,Public,SSS,,Qualified,Qualified,lga,Abi,South South,Cross River,Abi,,,0,0,0.0
+2024/2025,Female,ALL,Public,SSS,,Unqualified,Unqualified,lga,Abi,South South,Cross River,Abi,,,77,1,77.0
+2024/2025,Female,Disabled,Public,SSS,,Unqualified,Unqualified,lga,Abi,South South,Cross River,Abi,,,0,0,0.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Abi,South South,Cross River,Abi,,,38,1,38.0
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Abi,South South,Cross River,Abi,,,0,0,0.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Abi,South South,Cross River,Abi,,,0,0,0.0
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Abi,South South,Cross River,Abi,,,0,0,0.0
+2024/2025,Female,ALL,Public,Vocational,,Qualified,Qualified,lga,Abi,South South,Cross River,Abi,,,38,1,38.0
+2024/2025,Female,Disabled,Public,Vocational,,Qualified,Qualified,lga,Abi,South South,Cross River,Abi,,,0,0,0.0
+2024/2025,Female,ALL,Public,Vocational,,Unqualified,Unqualified,lga,Abi,South South,Cross River,Abi,,,0,0,0.0
+2024/2025,Female,Disabled,Public,Vocational,,Unqualified,Unqualified,lga,Abi,South South,Cross River,Abi,,,0,0,0.0
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Bekwarra,South South,Cross River,Bekwarra,,,422,6,70.3333
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Bekwarra,South South,Cross River,Bekwarra,,,38,1,38.0
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Bekwarra,South South,Cross River,Bekwarra,,,153,2,76.5
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Bekwarra,South South,Cross River,Bekwarra,,,0,0,0.0
+2024/2025,Female,ALL,Public,JSS,,Qualified,Qualified,lga,Bekwarra,South South,Cross River,Bekwarra,,,115,1,115.0
+2024/2025,Female,Disabled,Public,JSS,,Qualified,Qualified,lga,Bekwarra,South South,Cross River,Bekwarra,,,0,0,0.0
+2024/2025,Female,ALL,Public,JSS,,Unqualified,Unqualified,lga,Bekwarra,South South,Cross River,Bekwarra,,,38,1,38.0
+2024/2025,Female,Disabled,Public,JSS,,Unqualified,Unqualified,lga,Bekwarra,South South,Cross River,Bekwarra,,,0,0,0.0
+2024/2025,Female,ALL,Public,SSS,,Qualified,Qualified,lga,Bekwarra,South South,Cross River,Bekwarra,,,115,2,57.5
+2024/2025,Female,Disabled,Public,SSS,,Qualified,Qualified,lga,Bekwarra,South South,Cross River,Bekwarra,,,0,0,0.0
+2024/2025,Female,ALL,Public,SSS,,Unqualified,Unqualified,lga,Bekwarra,South South,Cross River,Bekwarra,,,38,1,38.0
+2024/2025,Female,Disabled,Public,SSS,,Unqualified,Unqualified,lga,Bekwarra,South South,Cross River,Bekwarra,,,0,0,0.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Bekwarra,South South,Cross River,Bekwarra,,,38,1,38.0
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Bekwarra,South South,Cross River,Bekwarra,,,0,0,0.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Bekwarra,South South,Cross River,Bekwarra,,,0,0,0.0
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Bekwarra,South South,Cross River,Bekwarra,,,0,0,0.0
+2024/2025,Female,ALL,Public,Vocational,,Qualified,Qualified,lga,Bekwarra,South South,Cross River,Bekwarra,,,38,1,38.0
+2024/2025,Female,Disabled,Public,Vocational,,Qualified,Qualified,lga,Bekwarra,South South,Cross River,Bekwarra,,,0,0,0.0
+2024/2025,Female,ALL,Public,Vocational,,Unqualified,Unqualified,lga,Bekwarra,South South,Cross River,Bekwarra,,,0,0,0.0
+2024/2025,Female,Disabled,Public,Vocational,,Unqualified,Unqualified,lga,Bekwarra,South South,Cross River,Bekwarra,,,0,0,0.0
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Ogoja,South South,Cross River,Ogoja,,,728,11,66.1818
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Ogoja,South South,Cross River,Ogoja,,,38,1,38.0
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Ogoja,South South,Cross River,Ogoja,,,268,4,67.0
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Ogoja,South South,Cross River,Ogoja,,,0,0,0.0
+2024/2025,Female,ALL,Public,JSS,,Qualified,Qualified,lga,Ogoja,South South,Cross River,Ogoja,,,230,3,76.6667
+2024/2025,Female,Disabled,Public,JSS,,Qualified,Qualified,lga,Ogoja,South South,Cross River,Ogoja,,,0,0,0.0
+2024/2025,Female,ALL,Public,JSS,,Unqualified,Unqualified,lga,Ogoja,South South,Cross River,Ogoja,,,77,1,77.0
+2024/2025,Female,Disabled,Public,JSS,,Unqualified,Unqualified,lga,Ogoja,South South,Cross River,Ogoja,,,0,0,0.0
+2024/2025,Female,ALL,Public,SSS,,Qualified,Qualified,lga,Ogoja,South South,Cross River,Ogoja,,,230,3,76.6667
+2024/2025,Female,Disabled,Public,SSS,,Qualified,Qualified,lga,Ogoja,South South,Cross River,Ogoja,,,0,0,0.0
+2024/2025,Female,ALL,Public,SSS,,Unqualified,Unqualified,lga,Ogoja,South South,Cross River,Ogoja,,,77,1,77.0
+2024/2025,Female,Disabled,Public,SSS,,Unqualified,Unqualified,lga,Ogoja,South South,Cross River,Ogoja,,,0,0,0.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Ogoja,South South,Cross River,Ogoja,,,38,1,38.0
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Ogoja,South South,Cross River,Ogoja,,,0,0,0.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Ogoja,South South,Cross River,Ogoja,,,0,0,0.0
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Ogoja,South South,Cross River,Ogoja,,,0,0,0.0
+2024/2025,Female,ALL,Public,Vocational,,Qualified,Qualified,lga,Ogoja,South South,Cross River,Ogoja,,,38,1,38.0
+2024/2025,Female,Disabled,Public,Vocational,,Qualified,Qualified,lga,Ogoja,South South,Cross River,Ogoja,,,0,0,0.0
+2024/2025,Female,ALL,Public,Vocational,,Unqualified,Unqualified,lga,Ogoja,South South,Cross River,Ogoja,,,0,0,0.0
+2024/2025,Female,Disabled,Public,Vocational,,Unqualified,Unqualified,lga,Ogoja,South South,Cross River,Ogoja,,,0,0,0.0
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Calabar Municipal,South South,Cross River,Calabar Municipal,,,805,11,73.1818
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Calabar Municipal,South South,Cross River,Calabar Municipal,,,38,1,38.0
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Calabar Municipal,South South,Cross River,Calabar Municipal,,,268,4,67.0
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Calabar Municipal,South South,Cross River,Calabar Municipal,,,0,0,0.0
+2024/2025,Male,ALL,Public,JSS,,Qualified,Qualified,lga,Calabar Municipal,South South,Cross River,Calabar Municipal,,,230,3,76.6667
+2024/2025,Male,Disabled,Public,JSS,,Qualified,Qualified,lga,Calabar Municipal,South South,Cross River,Calabar Municipal,,,0,0,0.0
+2024/2025,Male,ALL,Public,JSS,,Unqualified,Unqualified,lga,Calabar Municipal,South South,Cross River,Calabar Municipal,,,77,1,77.0
+2024/2025,Male,Disabled,Public,JSS,,Unqualified,Unqualified,lga,Calabar Municipal,South South,Cross River,Calabar Municipal,,,0,0,0.0
+2024/2025,Male,ALL,Public,SSS,,Qualified,Qualified,lga,Calabar Municipal,South South,Cross River,Calabar Municipal,,,230,3,76.6667
+2024/2025,Male,Disabled,Public,SSS,,Qualified,Qualified,lga,Calabar Municipal,South South,Cross River,Calabar Municipal,,,0,0,0.0
+2024/2025,Male,ALL,Public,SSS,,Unqualified,Unqualified,lga,Calabar Municipal,South South,Cross River,Calabar Municipal,,,77,1,77.0
+2024/2025,Male,Disabled,Public,SSS,,Unqualified,Unqualified,lga,Calabar Municipal,South South,Cross River,Calabar Municipal,,,0,0,0.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Calabar Municipal,South South,Cross River,Calabar Municipal,,,38,1,38.0
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Calabar Municipal,South South,Cross River,Calabar Municipal,,,0,0,0.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Calabar Municipal,South South,Cross River,Calabar Municipal,,,0,0,0.0
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Calabar Municipal,South South,Cross River,Calabar Municipal,,,0,0,0.0
+2024/2025,Male,ALL,Public,Vocational,,Qualified,Qualified,lga,Calabar Municipal,South South,Cross River,Calabar Municipal,,,38,1,38.0
+2024/2025,Male,Disabled,Public,Vocational,,Qualified,Qualified,lga,Calabar Municipal,South South,Cross River,Calabar Municipal,,,0,0,0.0
+2024/2025,Male,ALL,Public,Vocational,,Unqualified,Unqualified,lga,Calabar Municipal,South South,Cross River,Calabar Municipal,,,0,0,0.0
+2024/2025,Male,Disabled,Public,Vocational,,Unqualified,Unqualified,lga,Calabar Municipal,South South,Cross River,Calabar Municipal,,,0,0,0.0
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Calabar South,South South,Cross River,Calabar South,,,805,10,80.5
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Calabar South,South South,Cross River,Calabar South,,,38,1,38.0
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Calabar South,South South,Cross River,Calabar South,,,268,4,67.0
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Calabar South,South South,Cross River,Calabar South,,,0,0,0.0
+2024/2025,Male,ALL,Public,JSS,,Qualified,Qualified,lga,Calabar South,South South,Cross River,Calabar South,,,268,3,89.3333
+2024/2025,Male,Disabled,Public,JSS,,Qualified,Qualified,lga,Calabar South,South South,Cross River,Calabar South,,,0,0,0.0
+2024/2025,Male,ALL,Public,JSS,,Unqualified,Unqualified,lga,Calabar South,South South,Cross River,Calabar South,,,77,1,77.0
+2024/2025,Male,Disabled,Public,JSS,,Unqualified,Unqualified,lga,Calabar South,South South,Cross River,Calabar South,,,0,0,0.0
+2024/2025,Male,ALL,Public,SSS,,Qualified,Qualified,lga,Calabar South,South South,Cross River,Calabar South,,,230,3,76.6667
+2024/2025,Male,Disabled,Public,SSS,,Qualified,Qualified,lga,Calabar South,South South,Cross River,Calabar South,,,0,0,0.0
+2024/2025,Male,ALL,Public,SSS,,Unqualified,Unqualified,lga,Calabar South,South South,Cross River,Calabar South,,,77,1,77.0
+2024/2025,Male,Disabled,Public,SSS,,Unqualified,Unqualified,lga,Calabar South,South South,Cross River,Calabar South,,,0,0,0.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Calabar South,South South,Cross River,Calabar South,,,38,1,38.0
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Calabar South,South South,Cross River,Calabar South,,,0,0,0.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Calabar South,South South,Cross River,Calabar South,,,38,1,38.0
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Calabar South,South South,Cross River,Calabar South,,,0,0,0.0
+2024/2025,Male,ALL,Public,Vocational,,Qualified,Qualified,lga,Calabar South,South South,Cross River,Calabar South,,,38,1,38.0
+2024/2025,Male,Disabled,Public,Vocational,,Qualified,Qualified,lga,Calabar South,South South,Cross River,Calabar South,,,0,0,0.0
+2024/2025,Male,ALL,Public,Vocational,,Unqualified,Unqualified,lga,Calabar South,South South,Cross River,Calabar South,,,0,0,0.0
+2024/2025,Male,Disabled,Public,Vocational,,Unqualified,Unqualified,lga,Calabar South,South South,Cross River,Calabar South,,,0,0,0.0
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Abi,South South,Cross River,Abi,,,805,11,73.1818
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Abi,South South,Cross River,Abi,,,38,1,38.0
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Abi,South South,Cross River,Abi,,,268,4,67.0
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Abi,South South,Cross River,Abi,,,0,0,0.0
+2024/2025,Male,ALL,Public,JSS,,Qualified,Qualified,lga,Abi,South South,Cross River,Abi,,,230,2,115.0
+2024/2025,Male,Disabled,Public,JSS,,Qualified,Qualified,lga,Abi,South South,Cross River,Abi,,,0,0,0.0
+2024/2025,Male,ALL,Public,JSS,,Unqualified,Unqualified,lga,Abi,South South,Cross River,Abi,,,77,1,77.0
+2024/2025,Male,Disabled,Public,JSS,,Unqualified,Unqualified,lga,Abi,South South,Cross River,Abi,,,0,0,0.0
+2024/2025,Male,ALL,Public,SSS,,Qualified,Qualified,lga,Abi,South South,Cross River,Abi,,,230,3,76.6667
+2024/2025,Male,Disabled,Public,SSS,,Qualified,Qualified,lga,Abi,South South,Cross River,Abi,,,0,0,0.0
+2024/2025,Male,ALL,Public,SSS,,Unqualified,Unqualified,lga,Abi,South South,Cross River,Abi,,,77,1,77.0
+2024/2025,Male,Disabled,Public,SSS,,Unqualified,Unqualified,lga,Abi,South South,Cross River,Abi,,,0,0,0.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Abi,South South,Cross River,Abi,,,38,1,38.0
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Abi,South South,Cross River,Abi,,,0,0,0.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Abi,South South,Cross River,Abi,,,0,0,0.0
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Abi,South South,Cross River,Abi,,,0,0,0.0
+2024/2025,Male,ALL,Public,Vocational,,Qualified,Qualified,lga,Abi,South South,Cross River,Abi,,,38,1,38.0
+2024/2025,Male,Disabled,Public,Vocational,,Qualified,Qualified,lga,Abi,South South,Cross River,Abi,,,0,0,0.0
+2024/2025,Male,ALL,Public,Vocational,,Unqualified,Unqualified,lga,Abi,South South,Cross River,Abi,,,0,0,0.0
+2024/2025,Male,Disabled,Public,Vocational,,Unqualified,Unqualified,lga,Abi,South South,Cross River,Abi,,,0,0,0.0
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Bekwarra,South South,Cross River,Bekwarra,,,460,8,57.5
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Bekwarra,South South,Cross River,Bekwarra,,,38,1,38.0
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Bekwarra,South South,Cross River,Bekwarra,,,153,2,76.5
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Bekwarra,South South,Cross River,Bekwarra,,,0,0,0.0
+2024/2025,Male,ALL,Public,JSS,,Qualified,Qualified,lga,Bekwarra,South South,Cross River,Bekwarra,,,153,2,76.5
+2024/2025,Male,Disabled,Public,JSS,,Qualified,Qualified,lga,Bekwarra,South South,Cross River,Bekwarra,,,0,0,0.0
+2024/2025,Male,ALL,Public,JSS,,Unqualified,Unqualified,lga,Bekwarra,South South,Cross River,Bekwarra,,,38,1,38.0
+2024/2025,Male,Disabled,Public,JSS,,Unqualified,Unqualified,lga,Bekwarra,South South,Cross River,Bekwarra,,,0,0,0.0
+2024/2025,Male,ALL,Public,SSS,,Qualified,Qualified,lga,Bekwarra,South South,Cross River,Bekwarra,,,153,2,76.5
+2024/2025,Male,Disabled,Public,SSS,,Qualified,Qualified,lga,Bekwarra,South South,Cross River,Bekwarra,,,0,0,0.0
+2024/2025,Male,ALL,Public,SSS,,Unqualified,Unqualified,lga,Bekwarra,South South,Cross River,Bekwarra,,,38,1,38.0
+2024/2025,Male,Disabled,Public,SSS,,Unqualified,Unqualified,lga,Bekwarra,South South,Cross River,Bekwarra,,,0,0,0.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Bekwarra,South South,Cross River,Bekwarra,,,38,1,38.0
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Bekwarra,South South,Cross River,Bekwarra,,,0,0,0.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Bekwarra,South South,Cross River,Bekwarra,,,0,0,0.0
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Bekwarra,South South,Cross River,Bekwarra,,,0,0,0.0
+2024/2025,Male,ALL,Public,Vocational,,Qualified,Qualified,lga,Bekwarra,South South,Cross River,Bekwarra,,,38,1,38.0
+2024/2025,Male,Disabled,Public,Vocational,,Qualified,Qualified,lga,Bekwarra,South South,Cross River,Bekwarra,,,0,0,0.0
+2024/2025,Male,ALL,Public,Vocational,,Unqualified,Unqualified,lga,Bekwarra,South South,Cross River,Bekwarra,,,0,0,0.0
+2024/2025,Male,Disabled,Public,Vocational,,Unqualified,Unqualified,lga,Bekwarra,South South,Cross River,Bekwarra,,,0,0,0.0
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Ogoja,South South,Cross River,Ogoja,,,767,10,76.7
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Ogoja,South South,Cross River,Ogoja,,,38,1,38.0
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Ogoja,South South,Cross River,Ogoja,,,268,3,89.3333
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Ogoja,South South,Cross River,Ogoja,,,0,0,0.0
+2024/2025,Male,ALL,Public,JSS,,Qualified,Qualified,lga,Ogoja,South South,Cross River,Ogoja,,,230,4,57.5
+2024/2025,Male,Disabled,Public,JSS,,Qualified,Qualified,lga,Ogoja,South South,Cross River,Ogoja,,,0,0,0.0
+2024/2025,Male,ALL,Public,JSS,,Unqualified,Unqualified,lga,Ogoja,South South,Cross River,Ogoja,,,77,1,77.0
+2024/2025,Male,Disabled,Public,JSS,,Unqualified,Unqualified,lga,Ogoja,South South,Cross River,Ogoja,,,0,0,0.0
+2024/2025,Male,ALL,Public,SSS,,Qualified,Qualified,lga,Ogoja,South South,Cross River,Ogoja,,,230,4,57.5
+2024/2025,Male,Disabled,Public,SSS,,Qualified,Qualified,lga,Ogoja,South South,Cross River,Ogoja,,,0,0,0.0
+2024/2025,Male,ALL,Public,SSS,,Unqualified,Unqualified,lga,Ogoja,South South,Cross River,Ogoja,,,77,1,77.0
+2024/2025,Male,Disabled,Public,SSS,,Unqualified,Unqualified,lga,Ogoja,South South,Cross River,Ogoja,,,0,0,0.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Ogoja,South South,Cross River,Ogoja,,,38,1,38.0
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Ogoja,South South,Cross River,Ogoja,,,0,0,0.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Ogoja,South South,Cross River,Ogoja,,,0,0,0.0
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Ogoja,South South,Cross River,Ogoja,,,0,0,0.0
+2024/2025,Male,ALL,Public,Vocational,,Qualified,Qualified,lga,Ogoja,South South,Cross River,Ogoja,,,38,1,38.0
+2024/2025,Male,Disabled,Public,Vocational,,Qualified,Qualified,lga,Ogoja,South South,Cross River,Ogoja,,,0,0,0.0
+2024/2025,Male,ALL,Public,Vocational,,Unqualified,Unqualified,lga,Ogoja,South South,Cross River,Ogoja,,,0,0,0.0
+2024/2025,Male,Disabled,Public,Vocational,,Unqualified,Unqualified,lga,Ogoja,South South,Cross River,Ogoja,,,0,0,0.0
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Calabar Municipal,South South,Cross River,Calabar Municipal,,,1150,18,63.8889
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Calabar Municipal,South South,Cross River,Calabar Municipal,,,77,1,77.0
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Calabar Municipal,South South,Cross River,Calabar Municipal,,,422,8,52.75
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Calabar Municipal,South South,Cross River,Calabar Municipal,,,38,1,38.0
+2024/2025,Female,ALL,Private,JSS,,Qualified,Qualified,lga,Calabar Municipal,South South,Cross River,Calabar Municipal,,,345,5,69.0
+2024/2025,Female,Disabled,Private,JSS,,Qualified,Qualified,lga,Calabar Municipal,South South,Cross River,Calabar Municipal,,,38,1,38.0
+2024/2025,Female,ALL,Private,JSS,,Unqualified,Unqualified,lga,Calabar Municipal,South South,Cross River,Calabar Municipal,,,115,2,57.5
+2024/2025,Female,Disabled,Private,JSS,,Unqualified,Unqualified,lga,Calabar Municipal,South South,Cross River,Calabar Municipal,,,0,0,0.0
+2024/2025,Female,ALL,Private,SSS,,Qualified,Qualified,lga,Calabar Municipal,South South,Cross River,Calabar Municipal,,,345,5,69.0
+2024/2025,Female,Disabled,Private,SSS,,Qualified,Qualified,lga,Calabar Municipal,South South,Cross River,Calabar Municipal,,,38,1,38.0
+2024/2025,Female,ALL,Private,SSS,,Unqualified,Unqualified,lga,Calabar Municipal,South South,Cross River,Calabar Municipal,,,115,2,57.5
+2024/2025,Female,Disabled,Private,SSS,,Unqualified,Unqualified,lga,Calabar Municipal,South South,Cross River,Calabar Municipal,,,0,0,0.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Calabar Municipal,South South,Cross River,Calabar Municipal,,,77,1,77.0
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Calabar Municipal,South South,Cross River,Calabar Municipal,,,0,0,0.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Calabar Municipal,South South,Cross River,Calabar Municipal,,,38,1,38.0
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Calabar Municipal,South South,Cross River,Calabar Municipal,,,0,0,0.0
+2024/2025,Female,ALL,Private,Vocational,,Qualified,Qualified,lga,Calabar Municipal,South South,Cross River,Calabar Municipal,,,77,1,77.0
+2024/2025,Female,Disabled,Private,Vocational,,Qualified,Qualified,lga,Calabar Municipal,South South,Cross River,Calabar Municipal,,,0,0,0.0
+2024/2025,Female,ALL,Private,Vocational,,Unqualified,Unqualified,lga,Calabar Municipal,South South,Cross River,Calabar Municipal,,,38,1,38.0
+2024/2025,Female,Disabled,Private,Vocational,,Unqualified,Unqualified,lga,Calabar Municipal,South South,Cross River,Calabar Municipal,,,0,0,0.0
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Calabar South,South South,Cross River,Calabar South,,,1188,20,59.4
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Calabar South,South South,Cross River,Calabar South,,,77,1,77.0
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Calabar South,South South,Cross River,Calabar South,,,422,8,52.75
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Calabar South,South South,Cross River,Calabar South,,,38,1,38.0
+2024/2025,Female,ALL,Private,JSS,,Qualified,Qualified,lga,Calabar South,South South,Cross River,Calabar South,,,383,6,63.8333
+2024/2025,Female,Disabled,Private,JSS,,Qualified,Qualified,lga,Calabar South,South South,Cross River,Calabar South,,,38,1,38.0
+2024/2025,Female,ALL,Private,JSS,,Unqualified,Unqualified,lga,Calabar South,South South,Cross River,Calabar South,,,115,2,57.5
+2024/2025,Female,Disabled,Private,JSS,,Unqualified,Unqualified,lga,Calabar South,South South,Cross River,Calabar South,,,0,0,0.0
+2024/2025,Female,ALL,Private,SSS,,Qualified,Qualified,lga,Calabar South,South South,Cross River,Calabar South,,,345,7,49.2857
+2024/2025,Female,Disabled,Private,SSS,,Qualified,Qualified,lga,Calabar South,South South,Cross River,Calabar South,,,38,1,38.0
+2024/2025,Female,ALL,Private,SSS,,Unqualified,Unqualified,lga,Calabar South,South South,Cross River,Calabar South,,,115,2,57.5
+2024/2025,Female,Disabled,Private,SSS,,Unqualified,Unqualified,lga,Calabar South,South South,Cross River,Calabar South,,,0,0,0.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Calabar South,South South,Cross River,Calabar South,,,77,1,77.0
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Calabar South,South South,Cross River,Calabar South,,,0,0,0.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Calabar South,South South,Cross River,Calabar South,,,38,1,38.0
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Calabar South,South South,Cross River,Calabar South,,,0,0,0.0
+2024/2025,Female,ALL,Private,Vocational,,Qualified,Qualified,lga,Calabar South,South South,Cross River,Calabar South,,,77,1,77.0
+2024/2025,Female,Disabled,Private,Vocational,,Qualified,Qualified,lga,Calabar South,South South,Cross River,Calabar South,,,0,0,0.0
+2024/2025,Female,ALL,Private,Vocational,,Unqualified,Unqualified,lga,Calabar South,South South,Cross River,Calabar South,,,38,1,38.0
+2024/2025,Female,Disabled,Private,Vocational,,Unqualified,Unqualified,lga,Calabar South,South South,Cross River,Calabar South,,,0,0,0.0
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Abi,South South,Cross River,Abi,,,1188,18,66.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Abi,South South,Cross River,Abi,,,77,1,77.0
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Abi,South South,Cross River,Abi,,,422,9,46.8889
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Abi,South South,Cross River,Abi,,,38,1,38.0
+2024/2025,Female,ALL,Private,JSS,,Qualified,Qualified,lga,Abi,South South,Cross River,Abi,,,383,7,54.7143
+2024/2025,Female,Disabled,Private,JSS,,Qualified,Qualified,lga,Abi,South South,Cross River,Abi,,,38,1,38.0
+2024/2025,Female,ALL,Private,JSS,,Unqualified,Unqualified,lga,Abi,South South,Cross River,Abi,,,115,2,57.5
+2024/2025,Female,Disabled,Private,JSS,,Unqualified,Unqualified,lga,Abi,South South,Cross River,Abi,,,0,0,0.0
+2024/2025,Female,ALL,Private,SSS,,Qualified,Qualified,lga,Abi,South South,Cross River,Abi,,,345,6,57.5
+2024/2025,Female,Disabled,Private,SSS,,Qualified,Qualified,lga,Abi,South South,Cross River,Abi,,,38,1,38.0
+2024/2025,Female,ALL,Private,SSS,,Unqualified,Unqualified,lga,Abi,South South,Cross River,Abi,,,115,2,57.5
+2024/2025,Female,Disabled,Private,SSS,,Unqualified,Unqualified,lga,Abi,South South,Cross River,Abi,,,0,0,0.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Abi,South South,Cross River,Abi,,,77,1,77.0
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Abi,South South,Cross River,Abi,,,0,0,0.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Abi,South South,Cross River,Abi,,,38,1,38.0
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Abi,South South,Cross River,Abi,,,0,0,0.0
+2024/2025,Female,ALL,Private,Vocational,,Qualified,Qualified,lga,Abi,South South,Cross River,Abi,,,77,1,77.0
+2024/2025,Female,Disabled,Private,Vocational,,Qualified,Qualified,lga,Abi,South South,Cross River,Abi,,,0,0,0.0
+2024/2025,Female,ALL,Private,Vocational,,Unqualified,Unqualified,lga,Abi,South South,Cross River,Abi,,,38,1,38.0
+2024/2025,Female,Disabled,Private,Vocational,,Unqualified,Unqualified,lga,Abi,South South,Cross River,Abi,,,0,0,0.0
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Bekwarra,South South,Cross River,Bekwarra,,,690,12,57.5
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Bekwarra,South South,Cross River,Bekwarra,,,38,1,38.0
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Bekwarra,South South,Cross River,Bekwarra,,,230,4,57.5
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Bekwarra,South South,Cross River,Bekwarra,,,0,0,0.0
+2024/2025,Female,ALL,Private,JSS,,Qualified,Qualified,lga,Bekwarra,South South,Cross River,Bekwarra,,,192,3,64.0
+2024/2025,Female,Disabled,Private,JSS,,Qualified,Qualified,lga,Bekwarra,South South,Cross River,Bekwarra,,,0,0,0.0
+2024/2025,Female,ALL,Private,JSS,,Unqualified,Unqualified,lga,Bekwarra,South South,Cross River,Bekwarra,,,77,2,38.5
+2024/2025,Female,Disabled,Private,JSS,,Unqualified,Unqualified,lga,Bekwarra,South South,Cross River,Bekwarra,,,0,0,0.0
+2024/2025,Female,ALL,Private,SSS,,Qualified,Qualified,lga,Bekwarra,South South,Cross River,Bekwarra,,,192,4,48.0
+2024/2025,Female,Disabled,Private,SSS,,Qualified,Qualified,lga,Bekwarra,South South,Cross River,Bekwarra,,,0,0,0.0
+2024/2025,Female,ALL,Private,SSS,,Unqualified,Unqualified,lga,Bekwarra,South South,Cross River,Bekwarra,,,77,1,77.0
+2024/2025,Female,Disabled,Private,SSS,,Unqualified,Unqualified,lga,Bekwarra,South South,Cross River,Bekwarra,,,0,0,0.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Bekwarra,South South,Cross River,Bekwarra,,,38,1,38.0
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Bekwarra,South South,Cross River,Bekwarra,,,0,0,0.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Bekwarra,South South,Cross River,Bekwarra,,,0,0,0.0
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Bekwarra,South South,Cross River,Bekwarra,,,0,0,0.0
+2024/2025,Female,ALL,Private,Vocational,,Qualified,Qualified,lga,Bekwarra,South South,Cross River,Bekwarra,,,38,1,38.0
+2024/2025,Female,Disabled,Private,Vocational,,Qualified,Qualified,lga,Bekwarra,South South,Cross River,Bekwarra,,,0,0,0.0
+2024/2025,Female,ALL,Private,Vocational,,Unqualified,Unqualified,lga,Bekwarra,South South,Cross River,Bekwarra,,,0,0,0.0
+2024/2025,Female,Disabled,Private,Vocational,,Unqualified,Unqualified,lga,Bekwarra,South South,Cross River,Bekwarra,,,0,0,0.0
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Ogoja,South South,Cross River,Ogoja,,,1150,24,47.9167
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Ogoja,South South,Cross River,Ogoja,,,77,1,77.0
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Ogoja,South South,Cross River,Ogoja,,,383,6,63.8333
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Ogoja,South South,Cross River,Ogoja,,,38,1,38.0
+2024/2025,Female,ALL,Private,JSS,,Qualified,Qualified,lga,Ogoja,South South,Cross River,Ogoja,,,345,6,57.5
+2024/2025,Female,Disabled,Private,JSS,,Qualified,Qualified,lga,Ogoja,South South,Cross River,Ogoja,,,38,1,38.0
+2024/2025,Female,ALL,Private,JSS,,Unqualified,Unqualified,lga,Ogoja,South South,Cross River,Ogoja,,,115,2,57.5
+2024/2025,Female,Disabled,Private,JSS,,Unqualified,Unqualified,lga,Ogoja,South South,Cross River,Ogoja,,,0,0,0.0
+2024/2025,Female,ALL,Private,SSS,,Qualified,Qualified,lga,Ogoja,South South,Cross River,Ogoja,,,345,8,43.125
+2024/2025,Female,Disabled,Private,SSS,,Qualified,Qualified,lga,Ogoja,South South,Cross River,Ogoja,,,38,1,38.0
+2024/2025,Female,ALL,Private,SSS,,Unqualified,Unqualified,lga,Ogoja,South South,Cross River,Ogoja,,,115,2,57.5
+2024/2025,Female,Disabled,Private,SSS,,Unqualified,Unqualified,lga,Ogoja,South South,Cross River,Ogoja,,,0,0,0.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Ogoja,South South,Cross River,Ogoja,,,77,1,77.0
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Ogoja,South South,Cross River,Ogoja,,,0,0,0.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Ogoja,South South,Cross River,Ogoja,,,38,1,38.0
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Ogoja,South South,Cross River,Ogoja,,,0,0,0.0
+2024/2025,Female,ALL,Private,Vocational,,Qualified,Qualified,lga,Ogoja,South South,Cross River,Ogoja,,,77,1,77.0
+2024/2025,Female,Disabled,Private,Vocational,,Qualified,Qualified,lga,Ogoja,South South,Cross River,Ogoja,,,0,0,0.0
+2024/2025,Female,ALL,Private,Vocational,,Unqualified,Unqualified,lga,Ogoja,South South,Cross River,Ogoja,,,38,1,38.0
+2024/2025,Female,Disabled,Private,Vocational,,Unqualified,Unqualified,lga,Ogoja,South South,Cross River,Ogoja,,,0,0,0.0
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Calabar Municipal,South South,Cross River,Calabar Municipal,,,805,16,50.3125
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Calabar Municipal,South South,Cross River,Calabar Municipal,,,38,1,38.0
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Calabar Municipal,South South,Cross River,Calabar Municipal,,,268,4,67.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Calabar Municipal,South South,Cross River,Calabar Municipal,,,0,0,0.0
+2024/2025,Male,ALL,Private,JSS,,Qualified,Qualified,lga,Calabar Municipal,South South,Cross River,Calabar Municipal,,,268,6,44.6667
+2024/2025,Male,Disabled,Private,JSS,,Qualified,Qualified,lga,Calabar Municipal,South South,Cross River,Calabar Municipal,,,0,0,0.0
+2024/2025,Male,ALL,Private,JSS,,Unqualified,Unqualified,lga,Calabar Municipal,South South,Cross River,Calabar Municipal,,,77,1,77.0
+2024/2025,Male,Disabled,Private,JSS,,Unqualified,Unqualified,lga,Calabar Municipal,South South,Cross River,Calabar Municipal,,,0,0,0.0
+2024/2025,Male,ALL,Private,SSS,,Qualified,Qualified,lga,Calabar Municipal,South South,Cross River,Calabar Municipal,,,230,5,46.0
+2024/2025,Male,Disabled,Private,SSS,,Qualified,Qualified,lga,Calabar Municipal,South South,Cross River,Calabar Municipal,,,0,0,0.0
+2024/2025,Male,ALL,Private,SSS,,Unqualified,Unqualified,lga,Calabar Municipal,South South,Cross River,Calabar Municipal,,,77,1,77.0
+2024/2025,Male,Disabled,Private,SSS,,Unqualified,Unqualified,lga,Calabar Municipal,South South,Cross River,Calabar Municipal,,,0,0,0.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Calabar Municipal,South South,Cross River,Calabar Municipal,,,38,1,38.0
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Calabar Municipal,South South,Cross River,Calabar Municipal,,,0,0,0.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Calabar Municipal,South South,Cross River,Calabar Municipal,,,38,1,38.0
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Calabar Municipal,South South,Cross River,Calabar Municipal,,,0,0,0.0
+2024/2025,Male,ALL,Private,Vocational,,Qualified,Qualified,lga,Calabar Municipal,South South,Cross River,Calabar Municipal,,,38,1,38.0
+2024/2025,Male,Disabled,Private,Vocational,,Qualified,Qualified,lga,Calabar Municipal,South South,Cross River,Calabar Municipal,,,0,0,0.0
+2024/2025,Male,ALL,Private,Vocational,,Unqualified,Unqualified,lga,Calabar Municipal,South South,Cross River,Calabar Municipal,,,0,0,0.0
+2024/2025,Male,Disabled,Private,Vocational,,Unqualified,Unqualified,lga,Calabar Municipal,South South,Cross River,Calabar Municipal,,,0,0,0.0
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Calabar South,South South,Cross River,Calabar South,,,805,14,57.5
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Calabar South,South South,Cross River,Calabar South,,,38,1,38.0
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Calabar South,South South,Cross River,Calabar South,,,307,5,61.4
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Calabar South,South South,Cross River,Calabar South,,,38,1,38.0
+2024/2025,Male,ALL,Private,JSS,,Qualified,Qualified,lga,Calabar South,South South,Cross River,Calabar South,,,268,5,53.6
+2024/2025,Male,Disabled,Private,JSS,,Qualified,Qualified,lga,Calabar South,South South,Cross River,Calabar South,,,0,0,0.0
+2024/2025,Male,ALL,Private,JSS,,Unqualified,Unqualified,lga,Calabar South,South South,Cross River,Calabar South,,,77,1,77.0
+2024/2025,Male,Disabled,Private,JSS,,Unqualified,Unqualified,lga,Calabar South,South South,Cross River,Calabar South,,,0,0,0.0
+2024/2025,Male,ALL,Private,SSS,,Qualified,Qualified,lga,Calabar South,South South,Cross River,Calabar South,,,230,4,57.5
+2024/2025,Male,Disabled,Private,SSS,,Qualified,Qualified,lga,Calabar South,South South,Cross River,Calabar South,,,0,0,0.0
+2024/2025,Male,ALL,Private,SSS,,Unqualified,Unqualified,lga,Calabar South,South South,Cross River,Calabar South,,,77,1,77.0
+2024/2025,Male,Disabled,Private,SSS,,Unqualified,Unqualified,lga,Calabar South,South South,Cross River,Calabar South,,,0,0,0.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Calabar South,South South,Cross River,Calabar South,,,38,1,38.0
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Calabar South,South South,Cross River,Calabar South,,,0,0,0.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Calabar South,South South,Cross River,Calabar South,,,38,1,38.0
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Calabar South,South South,Cross River,Calabar South,,,0,0,0.0
+2024/2025,Male,ALL,Private,Vocational,,Qualified,Qualified,lga,Calabar South,South South,Cross River,Calabar South,,,38,1,38.0
+2024/2025,Male,Disabled,Private,Vocational,,Qualified,Qualified,lga,Calabar South,South South,Cross River,Calabar South,,,0,0,0.0
+2024/2025,Male,ALL,Private,Vocational,,Unqualified,Unqualified,lga,Calabar South,South South,Cross River,Calabar South,,,0,0,0.0
+2024/2025,Male,Disabled,Private,Vocational,,Unqualified,Unqualified,lga,Calabar South,South South,Cross River,Calabar South,,,0,0,0.0
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Abi,South South,Cross River,Abi,,,805,16,50.3125
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Abi,South South,Cross River,Abi,,,38,1,38.0
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Abi,South South,Cross River,Abi,,,268,6,44.6667
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Abi,South South,Cross River,Abi,,,0,0,0.0
+2024/2025,Male,ALL,Private,JSS,,Qualified,Qualified,lga,Abi,South South,Cross River,Abi,,,268,6,44.6667
+2024/2025,Male,Disabled,Private,JSS,,Qualified,Qualified,lga,Abi,South South,Cross River,Abi,,,0,0,0.0
+2024/2025,Male,ALL,Private,JSS,,Unqualified,Unqualified,lga,Abi,South South,Cross River,Abi,,,77,1,77.0
+2024/2025,Male,Disabled,Private,JSS,,Unqualified,Unqualified,lga,Abi,South South,Cross River,Abi,,,0,0,0.0
+2024/2025,Male,ALL,Private,SSS,,Qualified,Qualified,lga,Abi,South South,Cross River,Abi,,,230,4,57.5
+2024/2025,Male,Disabled,Private,SSS,,Qualified,Qualified,lga,Abi,South South,Cross River,Abi,,,0,0,0.0
+2024/2025,Male,ALL,Private,SSS,,Unqualified,Unqualified,lga,Abi,South South,Cross River,Abi,,,77,1,77.0
+2024/2025,Male,Disabled,Private,SSS,,Unqualified,Unqualified,lga,Abi,South South,Cross River,Abi,,,0,0,0.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Abi,South South,Cross River,Abi,,,38,1,38.0
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Abi,South South,Cross River,Abi,,,0,0,0.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Abi,South South,Cross River,Abi,,,38,1,38.0
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Abi,South South,Cross River,Abi,,,0,0,0.0
+2024/2025,Male,ALL,Private,Vocational,,Qualified,Qualified,lga,Abi,South South,Cross River,Abi,,,38,1,38.0
+2024/2025,Male,Disabled,Private,Vocational,,Qualified,Qualified,lga,Abi,South South,Cross River,Abi,,,0,0,0.0
+2024/2025,Male,ALL,Private,Vocational,,Unqualified,Unqualified,lga,Abi,South South,Cross River,Abi,,,0,0,0.0
+2024/2025,Male,Disabled,Private,Vocational,,Unqualified,Unqualified,lga,Abi,South South,Cross River,Abi,,,0,0,0.0
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Bekwarra,South South,Cross River,Bekwarra,,,460,8,57.5
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Bekwarra,South South,Cross River,Bekwarra,,,38,1,38.0
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Bekwarra,South South,Cross River,Bekwarra,,,153,2,76.5
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Bekwarra,South South,Cross River,Bekwarra,,,0,0,0.0
+2024/2025,Male,ALL,Private,JSS,,Qualified,Qualified,lga,Bekwarra,South South,Cross River,Bekwarra,,,153,3,51.0
+2024/2025,Male,Disabled,Private,JSS,,Qualified,Qualified,lga,Bekwarra,South South,Cross River,Bekwarra,,,0,0,0.0
+2024/2025,Male,ALL,Private,JSS,,Unqualified,Unqualified,lga,Bekwarra,South South,Cross River,Bekwarra,,,38,1,38.0
+2024/2025,Male,Disabled,Private,JSS,,Unqualified,Unqualified,lga,Bekwarra,South South,Cross River,Bekwarra,,,0,0,0.0
+2024/2025,Male,ALL,Private,SSS,,Qualified,Qualified,lga,Bekwarra,South South,Cross River,Bekwarra,,,153,2,76.5
+2024/2025,Male,Disabled,Private,SSS,,Qualified,Qualified,lga,Bekwarra,South South,Cross River,Bekwarra,,,0,0,0.0
+2024/2025,Male,ALL,Private,SSS,,Unqualified,Unqualified,lga,Bekwarra,South South,Cross River,Bekwarra,,,38,1,38.0
+2024/2025,Male,Disabled,Private,SSS,,Unqualified,Unqualified,lga,Bekwarra,South South,Cross River,Bekwarra,,,0,0,0.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Bekwarra,South South,Cross River,Bekwarra,,,38,1,38.0
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Bekwarra,South South,Cross River,Bekwarra,,,0,0,0.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Bekwarra,South South,Cross River,Bekwarra,,,0,0,0.0
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Bekwarra,South South,Cross River,Bekwarra,,,0,0,0.0
+2024/2025,Male,ALL,Private,Vocational,,Qualified,Qualified,lga,Bekwarra,South South,Cross River,Bekwarra,,,38,1,38.0
+2024/2025,Male,Disabled,Private,Vocational,,Qualified,Qualified,lga,Bekwarra,South South,Cross River,Bekwarra,,,0,0,0.0
+2024/2025,Male,ALL,Private,Vocational,,Unqualified,Unqualified,lga,Bekwarra,South South,Cross River,Bekwarra,,,0,0,0.0
+2024/2025,Male,Disabled,Private,Vocational,,Unqualified,Unqualified,lga,Bekwarra,South South,Cross River,Bekwarra,,,0,0,0.0
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Ogoja,South South,Cross River,Ogoja,,,805,13,61.9231
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Ogoja,South South,Cross River,Ogoja,,,38,1,38.0
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Ogoja,South South,Cross River,Ogoja,,,268,4,67.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Ogoja,South South,Cross River,Ogoja,,,0,0,0.0
+2024/2025,Male,ALL,Private,JSS,,Qualified,Qualified,lga,Ogoja,South South,Cross River,Ogoja,,,230,4,57.5
+2024/2025,Male,Disabled,Private,JSS,,Qualified,Qualified,lga,Ogoja,South South,Cross River,Ogoja,,,0,0,0.0
+2024/2025,Male,ALL,Private,JSS,,Unqualified,Unqualified,lga,Ogoja,South South,Cross River,Ogoja,,,77,1,77.0
+2024/2025,Male,Disabled,Private,JSS,,Unqualified,Unqualified,lga,Ogoja,South South,Cross River,Ogoja,,,0,0,0.0
+2024/2025,Male,ALL,Private,SSS,,Qualified,Qualified,lga,Ogoja,South South,Cross River,Ogoja,,,230,4,57.5
+2024/2025,Male,Disabled,Private,SSS,,Qualified,Qualified,lga,Ogoja,South South,Cross River,Ogoja,,,0,0,0.0
+2024/2025,Male,ALL,Private,SSS,,Unqualified,Unqualified,lga,Ogoja,South South,Cross River,Ogoja,,,77,1,77.0
+2024/2025,Male,Disabled,Private,SSS,,Unqualified,Unqualified,lga,Ogoja,South South,Cross River,Ogoja,,,0,0,0.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Ogoja,South South,Cross River,Ogoja,,,38,1,38.0
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Ogoja,South South,Cross River,Ogoja,,,0,0,0.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Ogoja,South South,Cross River,Ogoja,,,0,0,0.0
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Ogoja,South South,Cross River,Ogoja,,,0,0,0.0
+2024/2025,Male,ALL,Private,Vocational,,Qualified,Qualified,lga,Ogoja,South South,Cross River,Ogoja,,,38,1,38.0
+2024/2025,Male,Disabled,Private,Vocational,,Qualified,Qualified,lga,Ogoja,South South,Cross River,Ogoja,,,0,0,0.0
+2024/2025,Male,ALL,Private,Vocational,,Unqualified,Unqualified,lga,Ogoja,South South,Cross River,Ogoja,,,0,0,0.0
+2024/2025,Male,Disabled,Private,Vocational,,Unqualified,Unqualified,lga,Ogoja,South South,Cross River,Ogoja,,,0,0,0.0

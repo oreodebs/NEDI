@@ -1,0 +1,541 @@
+session,gender,disability,exam_body,institution_type,loc_level,loc_label,zone,state,lga,ward,school,ss3_total,o_level_candidates,utme_participants,admitted_students,matriculated_students,delayed_transition_students,loss_ss3_to_olevel,loss_olevel_to_utme,loss_utme_to_admitted,loss_admitted_to_matriculated,median_time_to_matriculation_years
+2022/2023,Female,ALL,WAEC,University,lga,Ibadan North,South West,Oyo,Ibadan North,,,1415,4246,3073,1287,1183,65,0,1173,1786,104,1.8
+2022/2023,Female,ALL,WAEC,Polytechnic,lga,Ibadan North,South West,Oyo,Ibadan North,,,643,1930,1397,585,538,30,0,533,812,47,1.8
+2022/2023,Female,ALL,WAEC,College of Education,lga,Ibadan North,South West,Oyo,Ibadan North,,,515,1544,1117,468,430,24,0,427,649,38,1.8
+2022/2023,Female,ALL,NECO,University,lga,Ibadan North,South West,Oyo,Ibadan North,,,662,1986,1437,602,553,30,0,549,835,49,1.8
+2022/2023,Female,ALL,NECO,Polytechnic,lga,Ibadan North,South West,Oyo,Ibadan North,,,301,903,653,274,251,14,0,250,379,23,1.8
+2022/2023,Female,ALL,NECO,College of Education,lga,Ibadan North,South West,Oyo,Ibadan North,,,241,722,523,219,201,11,0,199,304,18,1.8
+2022/2023,Female,ALL,NABTEB,University,lga,Ibadan North,South West,Oyo,Ibadan North,,,205,616,446,187,172,9,0,170,259,15,1.8
+2022/2023,Female,ALL,NABTEB,Polytechnic,lga,Ibadan North,South West,Oyo,Ibadan North,,,93,280,203,85,78,4,0,77,118,7,1.8
+2022/2023,Female,ALL,NABTEB,College of Education,lga,Ibadan North,South West,Oyo,Ibadan North,,,75,224,162,68,62,3,0,62,94,6,1.8
+2022/2023,Female,Disabled,WAEC,University,lga,Ibadan North,South West,Oyo,Ibadan North,,,92,276,200,84,77,4,0,76,116,7,1.8
+2022/2023,Female,Disabled,WAEC,Polytechnic,lga,Ibadan North,South West,Oyo,Ibadan North,,,42,125,91,38,35,2,0,34,53,3,1.8
+2022/2023,Female,Disabled,WAEC,College of Education,lga,Ibadan North,South West,Oyo,Ibadan North,,,33,100,73,30,28,2,0,27,43,2,1.8
+2022/2023,Female,Disabled,NECO,University,lga,Ibadan North,South West,Oyo,Ibadan North,,,43,129,93,39,36,2,0,36,54,3,1.8
+2022/2023,Female,Disabled,NECO,Polytechnic,lga,Ibadan North,South West,Oyo,Ibadan North,,,20,59,42,18,16,1,0,17,24,2,1.8
+2022/2023,Female,Disabled,NECO,College of Education,lga,Ibadan North,South West,Oyo,Ibadan North,,,16,47,34,14,13,1,0,13,20,1,1.8
+2022/2023,Female,Disabled,NABTEB,University,lga,Ibadan North,South West,Oyo,Ibadan North,,,13,40,29,12,11,1,0,11,17,1,1.8
+2022/2023,Female,Disabled,NABTEB,Polytechnic,lga,Ibadan North,South West,Oyo,Ibadan North,,,6,18,13,6,5,0,0,5,7,1,1.8
+2022/2023,Female,Disabled,NABTEB,College of Education,lga,Ibadan North,South West,Oyo,Ibadan North,,,5,15,11,4,4,0,0,4,7,0,1.8
+2022/2023,Female,ALL,WAEC,University,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,3094,9282,6716,2813,2585,142,0,2566,3903,228,1.8
+2022/2023,Female,ALL,WAEC,Polytechnic,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,1406,4219,3053,1279,1175,65,0,1166,1774,104,1.8
+2022/2023,Female,ALL,WAEC,College of Education,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,1125,3375,2442,1023,940,52,0,933,1419,83,1.8
+2022/2023,Female,ALL,NECO,University,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,1447,4341,3142,1316,1209,66,0,1199,1826,107,1.8
+2022/2023,Female,ALL,NECO,Polytechnic,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,658,1973,1428,598,550,30,0,545,830,48,1.8
+2022/2023,Female,ALL,NECO,College of Education,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,526,1579,1142,478,440,24,0,437,664,38,1.8
+2022/2023,Female,ALL,NABTEB,University,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,449,1347,975,408,375,21,0,372,567,33,1.8
+2022/2023,Female,ALL,NABTEB,Polytechnic,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,204,612,443,186,171,9,0,169,257,15,1.8
+2022/2023,Female,ALL,NABTEB,College of Education,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,163,490,355,148,136,7,0,135,207,12,1.8
+2022/2023,Female,Disabled,WAEC,University,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,201,603,437,183,168,9,0,166,254,15,1.8
+2022/2023,Female,Disabled,WAEC,Polytechnic,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,91,274,198,83,76,4,0,76,115,7,1.8
+2022/2023,Female,Disabled,WAEC,College of Education,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,73,219,159,66,61,3,0,60,93,5,1.8
+2022/2023,Female,Disabled,NECO,University,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,94,282,204,86,79,4,0,78,118,7,1.8
+2022/2023,Female,Disabled,NECO,Polytechnic,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,43,128,93,39,36,2,0,35,54,3,1.8
+2022/2023,Female,Disabled,NECO,College of Education,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,34,103,74,31,29,2,0,29,43,2,1.8
+2022/2023,Female,Disabled,NABTEB,University,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,29,88,63,27,24,1,0,25,36,3,1.8
+2022/2023,Female,Disabled,NABTEB,Polytechnic,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,13,40,29,12,11,1,0,11,17,1,1.8
+2022/2023,Female,Disabled,NABTEB,College of Education,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,11,32,23,10,9,0,0,9,13,1,1.8
+2022/2023,Female,ALL,WAEC,University,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,2236,6709,4855,2033,1868,103,0,1854,2822,165,1.8
+2022/2023,Female,ALL,WAEC,Polytechnic,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,1016,3049,2207,924,849,47,0,842,1283,75,1.8
+2022/2023,Female,ALL,WAEC,College of Education,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,813,2440,1765,739,679,37,0,675,1026,60,1.8
+2022/2023,Female,ALL,NECO,University,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,1046,3138,2271,951,874,48,0,867,1320,77,1.8
+2022/2023,Female,ALL,NECO,Polytechnic,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,475,1426,1032,432,397,22,0,394,600,35,1.8
+2022/2023,Female,ALL,NECO,College of Education,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,380,1141,826,346,318,17,0,315,480,28,1.8
+2022/2023,Female,ALL,NABTEB,University,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,325,974,705,295,271,15,0,269,410,24,1.8
+2022/2023,Female,ALL,NABTEB,Polytechnic,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,148,443,320,134,123,7,0,123,186,11,1.8
+2022/2023,Female,ALL,NABTEB,College of Education,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,118,354,256,107,99,5,0,98,149,8,1.8
+2022/2023,Female,Disabled,WAEC,University,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,145,436,316,132,121,7,0,120,184,11,1.8
+2022/2023,Female,Disabled,WAEC,Polytechnic,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,66,198,143,60,55,3,0,55,83,5,1.8
+2022/2023,Female,Disabled,WAEC,College of Education,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,53,159,115,48,44,2,0,44,67,4,1.8
+2022/2023,Female,Disabled,NECO,University,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,68,204,148,62,57,3,0,56,86,5,1.8
+2022/2023,Female,Disabled,NECO,Polytechnic,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,31,93,67,28,26,1,0,26,39,2,1.8
+2022/2023,Female,Disabled,NECO,College of Education,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,25,74,54,22,21,1,0,20,32,1,1.8
+2022/2023,Female,Disabled,NABTEB,University,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,21,63,46,19,18,1,0,17,27,1,1.8
+2022/2023,Female,Disabled,NABTEB,Polytechnic,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,10,29,21,9,8,0,0,8,12,1,1.8
+2022/2023,Female,Disabled,NABTEB,College of Education,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,8,23,17,7,6,0,0,6,10,1,1.8
+2022/2023,Female,ALL,WAEC,University,lga,Oyo East,South West,Oyo,Oyo East,,,3672,11017,7972,3339,3068,169,0,3045,4633,271,1.8
+2022/2023,Female,ALL,WAEC,Polytechnic,lga,Oyo East,South West,Oyo,Oyo East,,,1669,5008,3624,1518,1395,77,0,1384,2106,123,1.8
+2022/2023,Female,ALL,WAEC,College of Education,lga,Oyo East,South West,Oyo,Oyo East,,,1335,4006,2899,1214,1116,61,0,1107,1685,98,1.8
+2022/2023,Female,ALL,NECO,University,lga,Oyo East,South West,Oyo,Oyo East,,,1718,5153,3729,1562,1435,79,0,1424,2167,127,1.8
+2022/2023,Female,ALL,NECO,Polytechnic,lga,Oyo East,South West,Oyo,Oyo East,,,781,2342,1695,710,652,36,0,647,985,58,1.8
+2022/2023,Female,ALL,NECO,College of Education,lga,Oyo East,South West,Oyo,Oyo East,,,625,1874,1356,568,522,29,0,518,788,46,1.8
+2022/2023,Female,ALL,NABTEB,University,lga,Oyo East,South West,Oyo,Oyo East,,,533,1599,1157,485,445,24,0,442,672,40,1.8
+2022/2023,Female,ALL,NABTEB,Polytechnic,lga,Oyo East,South West,Oyo,Oyo East,,,242,727,526,220,202,11,0,201,306,18,1.8
+2022/2023,Female,ALL,NABTEB,College of Education,lga,Oyo East,South West,Oyo,Oyo East,,,194,582,421,176,162,9,0,161,245,14,1.8
+2022/2023,Female,Disabled,WAEC,University,lga,Oyo East,South West,Oyo,Oyo East,,,239,716,518,217,199,11,0,198,301,18,1.8
+2022/2023,Female,Disabled,WAEC,Polytechnic,lga,Oyo East,South West,Oyo,Oyo East,,,108,326,236,99,91,5,0,90,137,8,1.8
+2022/2023,Female,Disabled,WAEC,College of Education,lga,Oyo East,South West,Oyo,Oyo East,,,87,260,188,79,73,4,0,72,109,6,1.8
+2022/2023,Female,Disabled,NECO,University,lga,Oyo East,South West,Oyo,Oyo East,,,112,335,242,102,93,5,0,93,140,9,1.8
+2022/2023,Female,Disabled,NECO,Polytechnic,lga,Oyo East,South West,Oyo,Oyo East,,,51,152,110,46,42,2,0,42,64,4,1.8
+2022/2023,Female,Disabled,NECO,College of Education,lga,Oyo East,South West,Oyo,Oyo East,,,41,122,88,37,34,2,0,34,51,3,1.8
+2022/2023,Female,Disabled,NABTEB,University,lga,Oyo East,South West,Oyo,Oyo East,,,35,104,75,32,29,2,0,29,43,3,1.8
+2022/2023,Female,Disabled,NABTEB,Polytechnic,lga,Oyo East,South West,Oyo,Oyo East,,,16,47,34,14,13,1,0,13,20,1,1.8
+2022/2023,Female,Disabled,NABTEB,College of Education,lga,Oyo East,South West,Oyo,Oyo East,,,13,38,27,11,11,1,0,11,16,0,1.8
+2022/2023,Female,ALL,WAEC,University,lga,Saki East,South West,Oyo,Saki East,,,2149,6447,4665,1954,1796,99,0,1782,2711,158,1.8
+2022/2023,Female,ALL,WAEC,Polytechnic,lga,Saki East,South West,Oyo,Saki East,,,977,2930,2121,888,816,45,0,809,1233,72,1.8
+2022/2023,Female,ALL,WAEC,College of Education,lga,Saki East,South West,Oyo,Saki East,,,782,2344,1696,711,653,36,0,648,985,58,1.8
+2022/2023,Female,ALL,NECO,University,lga,Saki East,South West,Oyo,Saki East,,,1005,3016,2182,914,840,46,0,834,1268,74,1.8
+2022/2023,Female,ALL,NECO,Polytechnic,lga,Saki East,South West,Oyo,Saki East,,,457,1371,992,415,382,21,0,379,577,33,1.8
+2022/2023,Female,ALL,NECO,College of Education,lga,Saki East,South West,Oyo,Saki East,,,366,1097,793,332,305,17,0,304,461,27,1.8
+2022/2023,Female,ALL,NABTEB,University,lga,Saki East,South West,Oyo,Saki East,,,312,936,677,284,261,14,0,259,393,23,1.8
+2022/2023,Female,ALL,NABTEB,Polytechnic,lga,Saki East,South West,Oyo,Saki East,,,142,425,308,129,118,6,0,117,179,11,1.8
+2022/2023,Female,ALL,NABTEB,College of Education,lga,Saki East,South West,Oyo,Saki East,,,113,340,246,103,95,5,0,94,143,8,1.8
+2022/2023,Female,Disabled,WAEC,University,lga,Saki East,South West,Oyo,Saki East,,,140,419,303,127,117,6,0,116,176,10,1.8
+2022/2023,Female,Disabled,WAEC,Polytechnic,lga,Saki East,South West,Oyo,Saki East,,,64,190,138,58,53,3,0,52,80,5,1.8
+2022/2023,Female,Disabled,WAEC,College of Education,lga,Saki East,South West,Oyo,Saki East,,,51,152,110,46,42,2,0,42,64,4,1.8
+2022/2023,Female,Disabled,NECO,University,lga,Saki East,South West,Oyo,Saki East,,,65,196,142,59,55,3,0,54,83,4,1.8
+2022/2023,Female,Disabled,NECO,Polytechnic,lga,Saki East,South West,Oyo,Saki East,,,30,89,64,27,25,1,0,25,37,2,1.8
+2022/2023,Female,Disabled,NECO,College of Education,lga,Saki East,South West,Oyo,Saki East,,,24,71,52,22,20,1,0,19,30,2,1.8
+2022/2023,Female,Disabled,NABTEB,University,lga,Saki East,South West,Oyo,Saki East,,,20,61,44,18,17,1,0,17,26,1,1.8
+2022/2023,Female,Disabled,NABTEB,Polytechnic,lga,Saki East,South West,Oyo,Saki East,,,9,28,20,8,8,0,0,8,12,0,1.8
+2022/2023,Female,Disabled,NABTEB,College of Education,lga,Saki East,South West,Oyo,Saki East,,,7,22,16,7,6,0,0,6,9,1,1.8
+2022/2023,Male,ALL,WAEC,University,lga,Ibadan North,South West,Oyo,Ibadan North,,,1383,4150,3003,1258,1156,64,0,1147,1745,102,1.8
+2022/2023,Male,ALL,WAEC,Polytechnic,lga,Ibadan North,South West,Oyo,Ibadan North,,,629,1886,1365,572,525,29,0,521,793,47,1.8
+2022/2023,Male,ALL,WAEC,College of Education,lga,Ibadan North,South West,Oyo,Ibadan North,,,503,1509,1092,457,420,23,0,417,635,37,1.8
+2022/2023,Male,ALL,NECO,University,lga,Ibadan North,South West,Oyo,Ibadan North,,,647,1941,1405,588,541,30,0,536,817,47,1.8
+2022/2023,Male,ALL,NECO,Polytechnic,lga,Ibadan North,South West,Oyo,Ibadan North,,,294,882,639,267,246,14,0,243,372,21,1.8
+2022/2023,Male,ALL,NECO,College of Education,lga,Ibadan North,South West,Oyo,Ibadan North,,,235,706,511,214,197,11,0,195,297,17,1.8
+2022/2023,Male,ALL,NABTEB,University,lga,Ibadan North,South West,Oyo,Ibadan North,,,201,602,436,183,168,9,0,166,253,15,1.8
+2022/2023,Male,ALL,NABTEB,Polytechnic,lga,Ibadan North,South West,Oyo,Ibadan North,,,91,274,198,83,76,4,0,76,115,7,1.8
+2022/2023,Male,ALL,NABTEB,College of Education,lga,Ibadan North,South West,Oyo,Ibadan North,,,73,219,159,66,61,3,0,60,93,5,1.8
+2022/2023,Male,Disabled,WAEC,University,lga,Ibadan North,South West,Oyo,Ibadan North,,,90,270,195,82,75,4,0,75,113,7,1.8
+2022/2023,Male,Disabled,WAEC,Polytechnic,lga,Ibadan North,South West,Oyo,Ibadan North,,,41,123,89,37,34,2,0,34,52,3,1.8
+2022/2023,Male,Disabled,WAEC,College of Education,lga,Ibadan North,South West,Oyo,Ibadan North,,,33,98,71,30,27,1,0,27,41,3,1.8
+2022/2023,Male,Disabled,NECO,University,lga,Ibadan North,South West,Oyo,Ibadan North,,,42,126,91,38,35,2,0,35,53,3,1.8
+2022/2023,Male,Disabled,NECO,Polytechnic,lga,Ibadan North,South West,Oyo,Ibadan North,,,19,57,42,17,16,1,0,15,25,1,1.8
+2022/2023,Male,Disabled,NECO,College of Education,lga,Ibadan North,South West,Oyo,Ibadan North,,,15,46,33,14,13,1,0,13,19,1,1.8
+2022/2023,Male,Disabled,NABTEB,University,lga,Ibadan North,South West,Oyo,Ibadan North,,,13,39,28,12,11,1,0,11,16,1,1.8
+2022/2023,Male,Disabled,NABTEB,Polytechnic,lga,Ibadan North,South West,Oyo,Ibadan North,,,6,18,13,5,5,0,0,5,8,0,1.8
+2022/2023,Male,Disabled,NABTEB,College of Education,lga,Ibadan North,South West,Oyo,Ibadan North,,,5,14,10,4,4,0,0,4,6,0,1.8
+2022/2023,Male,ALL,WAEC,University,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,3024,9071,6564,2749,2526,139,0,2507,3815,223,1.8
+2022/2023,Male,ALL,WAEC,Polytechnic,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,1374,4123,2984,1250,1148,63,0,1139,1734,102,1.8
+2022/2023,Male,ALL,WAEC,College of Education,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,1100,3298,2387,1000,919,51,0,911,1387,81,1.8
+2022/2023,Male,ALL,NECO,University,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,1414,4243,3070,1286,1182,65,0,1173,1784,104,1.8
+2022/2023,Male,ALL,NECO,Polytechnic,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,643,1928,1396,585,537,30,0,532,811,48,1.8
+2022/2023,Male,ALL,NECO,College of Education,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,514,1543,1116,468,430,24,0,427,648,38,1.8
+2022/2023,Male,ALL,NABTEB,University,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,439,1317,953,399,367,20,0,364,554,32,1.8
+2022/2023,Male,ALL,NABTEB,Polytechnic,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,200,598,433,181,167,9,0,165,252,14,1.8
+2022/2023,Male,ALL,NABTEB,College of Education,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,160,479,346,145,133,7,0,133,201,12,1.8
+2022/2023,Male,Disabled,WAEC,University,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,197,590,427,179,164,9,0,163,248,15,1.8
+2022/2023,Male,Disabled,WAEC,Polytechnic,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,89,268,194,81,75,4,0,74,113,6,1.8
+2022/2023,Male,Disabled,WAEC,College of Education,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,71,214,155,65,60,3,0,59,90,5,1.8
+2022/2023,Male,Disabled,NECO,University,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,92,276,200,84,77,4,0,76,116,7,1.8
+2022/2023,Male,Disabled,NECO,Polytechnic,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,42,125,91,38,35,2,0,34,53,3,1.8
+2022/2023,Male,Disabled,NECO,College of Education,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,33,100,73,30,28,2,0,27,43,2,1.8
+2022/2023,Male,Disabled,NABTEB,University,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,29,86,62,26,24,1,0,24,36,2,1.8
+2022/2023,Male,Disabled,NABTEB,Polytechnic,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,13,39,28,12,11,1,0,11,16,1,1.8
+2022/2023,Male,Disabled,NABTEB,College of Education,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,10,31,23,9,9,0,0,8,14,0,1.8
+2022/2023,Male,ALL,WAEC,University,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,2185,6556,4744,1987,1826,100,0,1812,2757,161,1.8
+2022/2023,Male,ALL,WAEC,Polytechnic,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,993,2980,2157,903,830,46,0,823,1254,73,1.8
+2022/2023,Male,ALL,WAEC,College of Education,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,795,2384,1725,723,664,37,0,659,1002,59,1.8
+2022/2023,Male,ALL,NECO,University,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,1022,3067,2219,930,854,47,0,848,1289,76,1.8
+2022/2023,Male,ALL,NECO,Polytechnic,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,465,1394,1009,423,388,21,0,385,586,35,1.8
+2022/2023,Male,ALL,NECO,College of Education,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,372,1115,807,338,311,17,0,308,469,27,1.8
+2022/2023,Male,ALL,NABTEB,University,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,317,952,689,288,265,15,0,263,401,23,1.8
+2022/2023,Male,ALL,NABTEB,Polytechnic,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,144,433,313,131,120,7,0,120,182,11,1.8
+2022/2023,Male,ALL,NABTEB,College of Education,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,115,346,250,105,96,5,0,96,145,9,1.8
+2022/2023,Male,Disabled,WAEC,University,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,142,426,308,129,119,7,0,118,179,10,1.8
+2022/2023,Male,Disabled,WAEC,Polytechnic,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,65,194,140,59,54,3,0,54,81,5,1.8
+2022/2023,Male,Disabled,WAEC,College of Education,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,52,155,112,47,43,2,0,43,65,4,1.8
+2022/2023,Male,Disabled,NECO,University,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,66,199,144,60,56,3,0,55,84,4,1.8
+2022/2023,Male,Disabled,NECO,Polytechnic,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,30,91,66,27,25,1,0,25,39,2,1.8
+2022/2023,Male,Disabled,NECO,College of Education,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,24,72,52,22,20,1,0,20,30,2,1.8
+2022/2023,Male,Disabled,NABTEB,University,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,21,62,45,19,17,1,0,17,26,2,1.8
+2022/2023,Male,Disabled,NABTEB,Polytechnic,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,9,28,20,9,8,0,0,8,11,1,1.8
+2022/2023,Male,Disabled,NABTEB,College of Education,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,7,22,16,7,6,0,0,6,9,1,1.8
+2022/2023,Male,ALL,WAEC,University,lga,Oyo East,South West,Oyo,Oyo East,,,3589,10767,7791,3263,2998,165,0,2976,4528,265,1.8
+2022/2023,Male,ALL,WAEC,Polytechnic,lga,Oyo East,South West,Oyo,Oyo East,,,1631,4894,3541,1483,1363,75,0,1353,2058,120,1.8
+2022/2023,Male,ALL,WAEC,College of Education,lga,Oyo East,South West,Oyo,Oyo East,,,1305,3915,2833,1187,1090,60,0,1082,1646,97,1.8
+2022/2023,Male,ALL,NECO,University,lga,Oyo East,South West,Oyo,Oyo East,,,1679,5036,3644,1526,1402,77,0,1392,2118,124,1.8
+2022/2023,Male,ALL,NECO,Polytechnic,lga,Oyo East,South West,Oyo,Oyo East,,,763,2289,1656,694,637,35,0,633,962,57,1.8
+2022/2023,Male,ALL,NECO,College of Education,lga,Oyo East,South West,Oyo,Oyo East,,,610,1831,1325,555,510,28,0,506,770,45,1.8
+2022/2023,Male,ALL,NABTEB,University,lga,Oyo East,South West,Oyo,Oyo East,,,521,1563,1131,474,435,24,0,432,657,39,1.8
+2022/2023,Male,ALL,NABTEB,Polytechnic,lga,Oyo East,South West,Oyo,Oyo East,,,237,710,514,215,198,11,0,196,299,17,1.8
+2022/2023,Male,ALL,NABTEB,College of Education,lga,Oyo East,South West,Oyo,Oyo East,,,189,568,411,172,158,9,0,157,239,14,1.8
+2022/2023,Male,Disabled,WAEC,University,lga,Oyo East,South West,Oyo,Oyo East,,,233,700,506,212,195,11,0,194,294,17,1.8
+2022/2023,Male,Disabled,WAEC,Polytechnic,lga,Oyo East,South West,Oyo,Oyo East,,,106,318,230,96,89,5,0,88,134,7,1.8
+2022/2023,Male,Disabled,WAEC,College of Education,lga,Oyo East,South West,Oyo,Oyo East,,,85,254,184,77,71,4,0,70,107,6,1.8
+2022/2023,Male,Disabled,NECO,University,lga,Oyo East,South West,Oyo,Oyo East,,,109,327,237,99,91,5,0,90,138,8,1.8
+2022/2023,Male,Disabled,NECO,Polytechnic,lga,Oyo East,South West,Oyo,Oyo East,,,50,149,108,45,41,2,0,41,63,4,1.8
+2022/2023,Male,Disabled,NECO,College of Education,lga,Oyo East,South West,Oyo,Oyo East,,,40,119,86,36,33,2,0,33,50,3,1.8
+2022/2023,Male,Disabled,NABTEB,University,lga,Oyo East,South West,Oyo,Oyo East,,,34,102,74,31,28,2,0,28,43,3,1.8
+2022/2023,Male,Disabled,NABTEB,Polytechnic,lga,Oyo East,South West,Oyo,Oyo East,,,15,46,33,14,13,1,0,13,19,1,1.8
+2022/2023,Male,Disabled,NABTEB,College of Education,lga,Oyo East,South West,Oyo,Oyo East,,,12,37,27,11,10,1,0,10,16,1,1.8
+2022/2023,Male,ALL,WAEC,University,lga,Saki East,South West,Oyo,Saki East,,,2100,6301,4559,1910,1755,97,0,1742,2649,155,1.8
+2022/2023,Male,ALL,WAEC,Polytechnic,lga,Saki East,South West,Oyo,Saki East,,,955,2864,2072,868,798,44,0,792,1204,70,1.8
+2022/2023,Male,ALL,WAEC,College of Education,lga,Saki East,South West,Oyo,Saki East,,,764,2291,1658,695,638,35,0,633,963,57,1.8
+2022/2023,Male,ALL,NECO,University,lga,Saki East,South West,Oyo,Saki East,,,982,2947,2133,893,821,45,0,814,1240,72,1.8
+2022/2023,Male,ALL,NECO,Polytechnic,lga,Saki East,South West,Oyo,Saki East,,,447,1340,969,406,373,21,0,371,563,33,1.8
+2022/2023,Male,ALL,NECO,College of Education,lga,Saki East,South West,Oyo,Saki East,,,357,1072,775,325,298,16,0,297,450,27,1.8
+2022/2023,Male,ALL,NABTEB,University,lga,Saki East,South West,Oyo,Saki East,,,305,915,662,277,255,14,0,253,385,22,1.8
+2022/2023,Male,ALL,NABTEB,Polytechnic,lga,Saki East,South West,Oyo,Saki East,,,139,416,301,126,116,6,0,115,175,10,1.8
+2022/2023,Male,ALL,NABTEB,College of Education,lga,Saki East,South West,Oyo,Saki East,,,111,333,241,101,93,5,0,92,140,8,1.8
+2022/2023,Male,Disabled,WAEC,University,lga,Saki East,South West,Oyo,Saki East,,,137,410,296,124,114,6,0,114,172,10,1.8
+2022/2023,Male,Disabled,WAEC,Polytechnic,lga,Saki East,South West,Oyo,Saki East,,,62,186,135,56,52,3,0,51,79,4,1.8
+2022/2023,Male,Disabled,WAEC,College of Education,lga,Saki East,South West,Oyo,Saki East,,,50,149,108,45,41,2,0,41,63,4,1.8
+2022/2023,Male,Disabled,NECO,University,lga,Saki East,South West,Oyo,Saki East,,,64,192,139,58,53,3,0,53,81,5,1.8
+2022/2023,Male,Disabled,NECO,Polytechnic,lga,Saki East,South West,Oyo,Saki East,,,29,87,63,26,24,1,0,24,37,2,1.8
+2022/2023,Male,Disabled,NECO,College of Education,lga,Saki East,South West,Oyo,Saki East,,,23,70,50,21,19,1,0,20,29,2,1.8
+2022/2023,Male,Disabled,NABTEB,University,lga,Saki East,South West,Oyo,Saki East,,,20,59,43,18,17,1,0,16,25,1,1.8
+2022/2023,Male,Disabled,NABTEB,Polytechnic,lga,Saki East,South West,Oyo,Saki East,,,9,27,20,8,8,0,0,7,12,0,1.8
+2022/2023,Male,Disabled,NABTEB,College of Education,lga,Saki East,South West,Oyo,Saki East,,,7,22,16,7,6,0,0,6,9,1,1.8
+2023/2024,Female,ALL,WAEC,University,lga,Ibadan North,South West,Oyo,Ibadan North,,,1493,4408,3209,1374,1266,70,0,1199,1835,108,1.8
+2023/2024,Female,ALL,WAEC,Polytechnic,lga,Ibadan North,South West,Oyo,Ibadan North,,,679,2004,1459,624,575,32,0,545,835,49,1.8
+2023/2024,Female,ALL,WAEC,College of Education,lga,Ibadan North,South West,Oyo,Ibadan North,,,543,1603,1167,500,460,25,0,436,667,40,1.8
+2023/2024,Female,ALL,NECO,University,lga,Ibadan North,South West,Oyo,Ibadan North,,,698,2062,1501,643,592,33,0,561,858,51,1.8
+2023/2024,Female,ALL,NECO,Polytechnic,lga,Ibadan North,South West,Oyo,Ibadan North,,,317,937,682,292,269,15,0,255,390,23,1.8
+2023/2024,Female,ALL,NECO,College of Education,lga,Ibadan North,South West,Oyo,Ibadan North,,,254,750,546,234,215,12,0,204,312,19,1.8
+2023/2024,Female,ALL,NABTEB,University,lga,Ibadan North,South West,Oyo,Ibadan North,,,217,640,466,199,184,10,0,174,267,15,1.8
+2023/2024,Female,ALL,NABTEB,Polytechnic,lga,Ibadan North,South West,Oyo,Ibadan North,,,99,291,212,91,84,5,0,79,121,7,1.8
+2023/2024,Female,ALL,NABTEB,College of Education,lga,Ibadan North,South West,Oyo,Ibadan North,,,79,233,169,73,67,4,0,64,96,6,1.8
+2023/2024,Female,Disabled,WAEC,University,lga,Ibadan North,South West,Oyo,Ibadan North,,,97,287,209,89,82,5,0,78,120,7,1.8
+2023/2024,Female,Disabled,WAEC,Polytechnic,lga,Ibadan North,South West,Oyo,Ibadan North,,,44,130,95,41,37,2,0,35,54,4,1.8
+2023/2024,Female,Disabled,WAEC,College of Education,lga,Ibadan North,South West,Oyo,Ibadan North,,,35,104,76,32,30,2,0,28,44,2,1.8
+2023/2024,Female,Disabled,NECO,University,lga,Ibadan North,South West,Oyo,Ibadan North,,,45,134,98,42,38,2,0,36,56,4,1.8
+2023/2024,Female,Disabled,NECO,Polytechnic,lga,Ibadan North,South West,Oyo,Ibadan North,,,21,61,44,19,17,1,0,17,25,2,1.8
+2023/2024,Female,Disabled,NECO,College of Education,lga,Ibadan North,South West,Oyo,Ibadan North,,,17,49,35,15,14,1,0,14,20,1,1.8
+2023/2024,Female,Disabled,NABTEB,University,lga,Ibadan North,South West,Oyo,Ibadan North,,,14,42,30,13,12,1,0,12,17,1,1.8
+2023/2024,Female,Disabled,NABTEB,Polytechnic,lga,Ibadan North,South West,Oyo,Ibadan North,,,6,19,14,6,5,0,0,5,8,1,1.8
+2023/2024,Female,Disabled,NABTEB,College of Education,lga,Ibadan North,South West,Oyo,Ibadan North,,,5,15,11,5,4,0,0,4,6,1,1.8
+2023/2024,Female,ALL,WAEC,University,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,3264,9635,7014,3003,2767,152,0,2621,4011,236,1.8
+2023/2024,Female,ALL,WAEC,Polytechnic,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,1484,4379,3188,1365,1258,69,0,1191,1823,107,1.8
+2023/2024,Female,ALL,WAEC,College of Education,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,1187,3503,2551,1092,1006,55,0,952,1459,86,1.8
+2023/2024,Female,ALL,NECO,University,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,1527,4507,3281,1405,1294,71,0,1226,1876,111,1.8
+2023/2024,Female,ALL,NECO,Polytechnic,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,694,2048,1491,638,588,32,0,557,853,50,1.8
+2023/2024,Female,ALL,NECO,College of Education,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,555,1639,1193,511,471,26,0,446,682,40,1.8
+2023/2024,Female,ALL,NABTEB,University,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,474,1399,1018,436,402,22,0,381,582,34,1.8
+2023/2024,Female,ALL,NABTEB,Polytechnic,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,215,636,463,198,183,10,0,173,265,15,1.8
+2023/2024,Female,ALL,NABTEB,College of Education,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,172,509,370,159,146,8,0,139,211,13,1.8
+2023/2024,Female,Disabled,WAEC,University,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,212,626,456,195,180,10,0,170,261,15,1.8
+2023/2024,Female,Disabled,WAEC,Polytechnic,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,96,285,207,89,82,5,0,78,118,7,1.8
+2023/2024,Female,Disabled,WAEC,College of Education,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,77,228,166,71,65,4,0,62,95,6,1.8
+2023/2024,Female,Disabled,NECO,University,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,99,293,213,91,84,5,0,80,122,7,1.8
+2023/2024,Female,Disabled,NECO,Polytechnic,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,45,133,97,41,38,2,0,36,56,3,1.8
+2023/2024,Female,Disabled,NECO,College of Education,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,36,107,78,33,31,2,0,29,45,2,1.8
+2023/2024,Female,Disabled,NABTEB,University,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,31,91,66,28,26,1,0,25,38,2,1.8
+2023/2024,Female,Disabled,NABTEB,Polytechnic,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,14,41,30,13,12,1,0,11,17,1,1.8
+2023/2024,Female,Disabled,NABTEB,College of Education,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,11,33,24,10,9,0,0,9,14,1,1.8
+2023/2024,Female,ALL,WAEC,University,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,2359,6964,5070,2170,2000,110,0,1894,2900,170,1.8
+2023/2024,Female,ALL,WAEC,Polytechnic,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,1072,3166,2305,987,909,50,0,861,1318,78,1.8
+2023/2024,Female,ALL,WAEC,College of Education,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,858,2532,1844,789,727,40,0,688,1055,62,1.8
+2023/2024,Female,ALL,NECO,University,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,1104,3257,2371,1015,935,51,0,886,1356,80,1.8
+2023/2024,Female,ALL,NECO,Polytechnic,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,502,1481,1078,461,425,23,0,403,617,36,1.8
+2023/2024,Female,ALL,NECO,College of Education,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,401,1185,862,369,340,19,0,323,493,29,1.8
+2023/2024,Female,ALL,NABTEB,University,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,342,1011,736,315,290,16,0,275,421,25,1.8
+2023/2024,Female,ALL,NABTEB,Polytechnic,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,156,460,335,143,132,7,0,125,192,11,1.8
+2023/2024,Female,ALL,NABTEB,College of Education,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,125,368,268,115,106,6,0,100,153,9,1.8
+2023/2024,Female,Disabled,WAEC,University,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,153,453,330,141,130,7,0,123,189,11,1.8
+2023/2024,Female,Disabled,WAEC,Polytechnic,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,70,206,150,64,59,3,0,56,86,5,1.8
+2023/2024,Female,Disabled,WAEC,College of Education,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,56,165,120,51,47,3,0,45,69,4,1.8
+2023/2024,Female,Disabled,NECO,University,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,72,212,154,66,61,3,0,58,88,5,1.8
+2023/2024,Female,Disabled,NECO,Polytechnic,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,33,96,70,30,28,2,0,26,40,2,1.8
+2023/2024,Female,Disabled,NECO,College of Education,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,26,77,56,24,22,1,0,21,32,2,1.8
+2023/2024,Female,Disabled,NABTEB,University,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,22,66,48,20,19,1,0,18,28,1,1.8
+2023/2024,Female,Disabled,NABTEB,Polytechnic,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,10,30,22,9,9,0,0,8,13,0,1.8
+2023/2024,Female,Disabled,NABTEB,College of Education,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,8,24,17,7,7,0,0,7,10,0,1.8
+2023/2024,Female,ALL,WAEC,University,lga,Oyo East,South West,Oyo,Oyo East,,,3874,11436,8326,3564,3284,181,0,3110,4762,280,1.8
+2023/2024,Female,ALL,WAEC,Polytechnic,lga,Oyo East,South West,Oyo,Oyo East,,,1761,5198,3784,1620,1493,82,0,1414,2164,127,1.8
+2023/2024,Female,ALL,WAEC,College of Education,lga,Oyo East,South West,Oyo,Oyo East,,,1409,4159,3027,1296,1194,66,0,1132,1731,102,1.8
+2023/2024,Female,ALL,NECO,University,lga,Oyo East,South West,Oyo,Oyo East,,,1812,5349,3894,1667,1536,84,0,1455,2227,131,1.8
+2023/2024,Female,ALL,NECO,Polytechnic,lga,Oyo East,South West,Oyo,Oyo East,,,824,2431,1770,758,698,38,0,661,1012,60,1.8
+2023/2024,Female,ALL,NECO,College of Education,lga,Oyo East,South West,Oyo,Oyo East,,,659,1945,1416,606,559,31,0,529,810,47,1.8
+2023/2024,Female,ALL,NABTEB,University,lga,Oyo East,South West,Oyo,Oyo East,,,562,1660,1209,517,477,26,0,451,692,40,1.8
+2023/2024,Female,ALL,NABTEB,Polytechnic,lga,Oyo East,South West,Oyo,Oyo East,,,256,755,549,235,217,12,0,206,314,18,1.8
+2023/2024,Female,ALL,NABTEB,College of Education,lga,Oyo East,South West,Oyo,Oyo East,,,204,604,439,188,173,10,0,165,251,15,1.8
+2023/2024,Female,Disabled,WAEC,University,lga,Oyo East,South West,Oyo,Oyo East,,,252,743,541,232,213,12,0,202,309,19,1.8
+2023/2024,Female,Disabled,WAEC,Polytechnic,lga,Oyo East,South West,Oyo,Oyo East,,,114,338,246,105,97,5,0,92,141,8,1.8
+2023/2024,Female,Disabled,WAEC,College of Education,lga,Oyo East,South West,Oyo,Oyo East,,,92,270,197,84,78,4,0,73,113,6,1.8
+2023/2024,Female,Disabled,NECO,University,lga,Oyo East,South West,Oyo,Oyo East,,,118,348,253,108,100,6,0,95,145,8,1.8
+2023/2024,Female,Disabled,NECO,Polytechnic,lga,Oyo East,South West,Oyo,Oyo East,,,54,158,115,49,45,2,0,43,66,4,1.8
+2023/2024,Female,Disabled,NECO,College of Education,lga,Oyo East,South West,Oyo,Oyo East,,,43,126,92,39,36,2,0,34,53,3,1.8
+2023/2024,Female,Disabled,NABTEB,University,lga,Oyo East,South West,Oyo,Oyo East,,,37,108,79,34,31,2,0,29,45,3,1.8
+2023/2024,Female,Disabled,NABTEB,Polytechnic,lga,Oyo East,South West,Oyo,Oyo East,,,17,49,36,15,14,1,0,13,21,1,1.8
+2023/2024,Female,Disabled,NABTEB,College of Education,lga,Oyo East,South West,Oyo,Oyo East,,,13,39,29,12,11,1,0,10,17,1,1.8
+2023/2024,Female,ALL,WAEC,University,lga,Saki East,South West,Oyo,Saki East,,,2267,6692,4872,2086,1922,106,0,1820,2786,164,1.8
+2023/2024,Female,ALL,WAEC,Polytechnic,lga,Saki East,South West,Oyo,Saki East,,,1031,3042,2215,948,873,48,0,827,1267,75,1.8
+2023/2024,Female,ALL,WAEC,College of Education,lga,Saki East,South West,Oyo,Saki East,,,824,2434,1772,759,699,38,0,662,1013,60,1.8
+2023/2024,Female,ALL,NECO,University,lga,Saki East,South West,Oyo,Saki East,,,1061,3130,2279,976,899,49,0,851,1303,77,1.8
+2023/2024,Female,ALL,NECO,Polytechnic,lga,Saki East,South West,Oyo,Saki East,,,482,1423,1036,443,409,22,0,387,593,34,1.8
+2023/2024,Female,ALL,NECO,College of Education,lga,Saki East,South West,Oyo,Saki East,,,386,1138,829,355,327,18,0,309,474,28,1.8
+2023/2024,Female,ALL,NABTEB,University,lga,Saki East,South West,Oyo,Saki East,,,329,971,707,303,279,15,0,264,404,24,1.8
+2023/2024,Female,ALL,NABTEB,Polytechnic,lga,Saki East,South West,Oyo,Saki East,,,150,442,321,138,127,7,0,121,183,11,1.8
+2023/2024,Female,ALL,NABTEB,College of Education,lga,Saki East,South West,Oyo,Saki East,,,120,353,257,110,101,6,0,96,147,9,1.8
+2023/2024,Female,Disabled,WAEC,University,lga,Saki East,South West,Oyo,Saki East,,,147,435,317,136,125,7,0,118,181,11,1.8
+2023/2024,Female,Disabled,WAEC,Polytechnic,lga,Saki East,South West,Oyo,Saki East,,,67,198,144,62,57,3,0,54,82,5,1.8
+2023/2024,Female,Disabled,WAEC,College of Education,lga,Saki East,South West,Oyo,Saki East,,,54,158,115,49,45,2,0,43,66,4,1.8
+2023/2024,Female,Disabled,NECO,University,lga,Saki East,South West,Oyo,Saki East,,,69,203,148,63,58,3,0,55,85,5,1.8
+2023/2024,Female,Disabled,NECO,Polytechnic,lga,Saki East,South West,Oyo,Saki East,,,31,92,67,29,27,1,0,25,38,2,1.8
+2023/2024,Female,Disabled,NECO,College of Education,lga,Saki East,South West,Oyo,Saki East,,,25,74,54,23,21,1,0,20,31,2,1.8
+2023/2024,Female,Disabled,NABTEB,University,lga,Saki East,South West,Oyo,Saki East,,,21,63,46,20,18,1,0,17,26,2,1.8
+2023/2024,Female,Disabled,NABTEB,Polytechnic,lga,Saki East,South West,Oyo,Saki East,,,10,29,21,9,8,0,0,8,12,1,1.8
+2023/2024,Female,Disabled,NABTEB,College of Education,lga,Saki East,South West,Oyo,Saki East,,,8,23,17,7,7,0,0,6,10,0,1.8
+2023/2024,Male,ALL,WAEC,University,lga,Ibadan North,South West,Oyo,Ibadan North,,,1459,4308,3136,1343,1237,68,0,1172,1793,106,1.8
+2023/2024,Male,ALL,WAEC,Polytechnic,lga,Ibadan North,South West,Oyo,Ibadan North,,,663,1958,1426,610,562,31,0,532,816,48,1.8
+2023/2024,Male,ALL,WAEC,College of Education,lga,Ibadan North,South West,Oyo,Ibadan North,,,531,1566,1140,488,450,25,0,426,652,38,1.8
+2023/2024,Male,ALL,NECO,University,lga,Ibadan North,South West,Oyo,Ibadan North,,,683,2015,1467,628,579,32,0,548,839,49,1.8
+2023/2024,Male,ALL,NECO,Polytechnic,lga,Ibadan North,South West,Oyo,Ibadan North,,,310,916,667,285,263,14,0,249,382,22,1.8
+2023/2024,Male,ALL,NECO,College of Education,lga,Ibadan North,South West,Oyo,Ibadan North,,,248,733,533,228,210,12,0,200,305,18,1.8
+2023/2024,Male,ALL,NABTEB,University,lga,Ibadan North,South West,Oyo,Ibadan North,,,212,625,455,195,180,10,0,170,260,15,1.8
+2023/2024,Male,ALL,NABTEB,Polytechnic,lga,Ibadan North,South West,Oyo,Ibadan North,,,96,284,207,89,82,5,0,77,118,7,1.8
+2023/2024,Male,ALL,NABTEB,College of Education,lga,Ibadan North,South West,Oyo,Ibadan North,,,77,227,166,71,65,4,0,61,95,6,1.8
+2023/2024,Male,Disabled,WAEC,University,lga,Ibadan North,South West,Oyo,Ibadan North,,,95,280,204,87,80,4,0,76,117,7,1.8
+2023/2024,Male,Disabled,WAEC,Polytechnic,lga,Ibadan North,South West,Oyo,Ibadan North,,,43,127,93,40,37,2,0,34,53,3,1.8
+2023/2024,Male,Disabled,WAEC,College of Education,lga,Ibadan North,South West,Oyo,Ibadan North,,,34,102,74,32,29,2,0,28,42,3,1.8
+2023/2024,Male,Disabled,NECO,University,lga,Ibadan North,South West,Oyo,Ibadan North,,,44,131,95,41,38,2,0,36,54,3,1.8
+2023/2024,Male,Disabled,NECO,Polytechnic,lga,Ibadan North,South West,Oyo,Ibadan North,,,20,60,43,19,17,1,0,17,24,2,1.8
+2023/2024,Male,Disabled,NECO,College of Education,lga,Ibadan North,South West,Oyo,Ibadan North,,,16,48,35,15,14,1,0,13,20,1,1.8
+2023/2024,Male,Disabled,NABTEB,University,lga,Ibadan North,South West,Oyo,Ibadan North,,,14,41,30,13,12,1,0,11,17,1,1.8
+2023/2024,Male,Disabled,NABTEB,Polytechnic,lga,Ibadan North,South West,Oyo,Ibadan North,,,6,18,13,6,5,0,0,5,7,1,1.8
+2023/2024,Male,Disabled,NABTEB,College of Education,lga,Ibadan North,South West,Oyo,Ibadan North,,,5,15,11,5,4,0,0,4,6,1,1.8
+2023/2024,Male,ALL,WAEC,University,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,3190,9416,6855,2935,2704,149,0,2561,3920,231,1.8
+2023/2024,Male,ALL,WAEC,Polytechnic,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,1450,4280,3116,1334,1229,68,0,1164,1782,105,1.8
+2023/2024,Male,ALL,WAEC,College of Education,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,1160,3424,2493,1067,983,54,0,931,1426,84,1.8
+2023/2024,Male,ALL,NECO,University,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,1492,4404,3206,1373,1265,70,0,1198,1833,108,1.8
+2023/2024,Male,ALL,NECO,Polytechnic,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,678,2002,1457,624,575,32,0,545,833,49,1.8
+2023/2024,Male,ALL,NECO,College of Education,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,543,1601,1166,499,460,25,0,435,667,39,1.8
+2023/2024,Male,ALL,NABTEB,University,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,463,1367,995,426,392,22,0,372,569,34,1.8
+2023/2024,Male,ALL,NABTEB,Polytechnic,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,210,621,452,194,178,10,0,169,258,16,1.8
+2023/2024,Male,ALL,NABTEB,College of Education,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,168,497,362,155,143,8,0,135,207,12,1.8
+2023/2024,Male,Disabled,WAEC,University,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,207,612,446,191,176,10,0,166,255,15,1.8
+2023/2024,Male,Disabled,WAEC,Polytechnic,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,94,278,203,87,80,4,0,75,116,7,1.8
+2023/2024,Male,Disabled,WAEC,College of Education,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,75,223,162,69,64,4,0,61,93,5,1.8
+2023/2024,Male,Disabled,NECO,University,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,97,286,208,89,82,5,0,78,119,7,1.8
+2023/2024,Male,Disabled,NECO,Polytechnic,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,44,130,95,41,37,2,0,35,54,4,1.8
+2023/2024,Male,Disabled,NECO,College of Education,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,35,104,76,32,30,2,0,28,44,2,1.8
+2023/2024,Male,Disabled,NABTEB,University,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,30,89,65,28,26,1,0,24,37,2,1.8
+2023/2024,Male,Disabled,NABTEB,Polytechnic,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,14,40,29,13,12,1,0,11,16,1,1.8
+2023/2024,Male,Disabled,NABTEB,College of Education,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,11,32,24,10,9,0,0,8,14,1,1.8
+2023/2024,Male,ALL,WAEC,University,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,2306,6806,4955,2121,1954,107,0,1851,2834,167,1.8
+2023/2024,Male,ALL,WAEC,Polytechnic,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,1048,3094,2252,964,888,49,0,842,1288,76,1.8
+2023/2024,Male,ALL,WAEC,College of Education,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,838,2475,1802,771,711,39,0,673,1031,60,1.8
+2023/2024,Male,ALL,NECO,University,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,1078,3183,2318,992,914,50,0,865,1326,78,1.8
+2023/2024,Male,ALL,NECO,Polytechnic,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,490,1447,1053,451,415,23,0,394,602,36,1.8
+2023/2024,Male,ALL,NECO,College of Education,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,392,1158,843,361,332,18,0,315,482,29,1.8
+2023/2024,Male,ALL,NABTEB,University,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,335,988,719,308,284,16,0,269,411,24,1.8
+2023/2024,Male,ALL,NABTEB,Polytechnic,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,152,449,327,140,129,7,0,122,187,11,1.8
+2023/2024,Male,ALL,NABTEB,College of Education,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,122,359,262,112,103,6,0,97,150,9,1.8
+2023/2024,Male,Disabled,WAEC,University,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,150,442,322,138,127,7,0,120,184,11,1.8
+2023/2024,Male,Disabled,WAEC,Polytechnic,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,68,201,146,63,58,3,0,55,83,5,1.8
+2023/2024,Male,Disabled,WAEC,College of Education,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,54,161,117,50,46,3,0,44,67,4,1.8
+2023/2024,Male,Disabled,NECO,University,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,70,207,151,64,59,3,0,56,87,5,1.8
+2023/2024,Male,Disabled,NECO,Polytechnic,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,32,94,68,29,27,1,0,26,39,2,1.8
+2023/2024,Male,Disabled,NECO,College of Education,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,25,75,55,23,22,1,0,20,32,1,1.8
+2023/2024,Male,Disabled,NABTEB,University,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,22,64,47,20,18,1,0,17,27,2,1.8
+2023/2024,Male,Disabled,NABTEB,Polytechnic,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,10,29,21,9,8,0,0,8,12,1,1.8
+2023/2024,Male,Disabled,NABTEB,College of Education,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,8,23,17,7,7,0,0,6,10,0,1.8
+2023/2024,Male,ALL,WAEC,University,lga,Oyo East,South West,Oyo,Oyo East,,,3786,11176,8137,3483,3209,176,0,3039,4654,274,1.8
+2023/2024,Male,ALL,WAEC,Polytechnic,lga,Oyo East,South West,Oyo,Oyo East,,,1721,5080,3698,1583,1459,80,0,1382,2115,124,1.8
+2023/2024,Male,ALL,WAEC,College of Education,lga,Oyo East,South West,Oyo,Oyo East,,,1377,4064,2959,1267,1167,64,0,1105,1692,100,1.8
+2023/2024,Male,ALL,NECO,University,lga,Oyo East,South West,Oyo,Oyo East,,,1771,5228,3806,1629,1501,83,0,1422,2177,128,1.8
+2023/2024,Male,ALL,NECO,Polytechnic,lga,Oyo East,South West,Oyo,Oyo East,,,805,2376,1730,741,682,38,0,646,989,59,1.8
+2023/2024,Male,ALL,NECO,College of Education,lga,Oyo East,South West,Oyo,Oyo East,,,644,1901,1384,592,546,30,0,517,792,46,1.8
+2023/2024,Male,ALL,NABTEB,University,lga,Oyo East,South West,Oyo,Oyo East,,,550,1622,1181,506,466,26,0,441,675,40,1.8
+2023/2024,Male,ALL,NABTEB,Polytechnic,lga,Oyo East,South West,Oyo,Oyo East,,,250,737,537,230,212,12,0,200,307,18,1.8
+2023/2024,Male,ALL,NABTEB,College of Education,lga,Oyo East,South West,Oyo,Oyo East,,,200,590,429,184,169,9,0,161,245,15,1.8
+2023/2024,Male,Disabled,WAEC,University,lga,Oyo East,South West,Oyo,Oyo East,,,246,726,529,226,209,11,0,197,303,17,1.8
+2023/2024,Male,Disabled,WAEC,Polytechnic,lga,Oyo East,South West,Oyo,Oyo East,,,112,330,240,103,95,5,0,90,137,8,1.8
+2023/2024,Male,Disabled,WAEC,College of Education,lga,Oyo East,South West,Oyo,Oyo East,,,89,264,192,82,76,4,0,72,110,6,1.8
+2023/2024,Male,Disabled,NECO,University,lga,Oyo East,South West,Oyo,Oyo East,,,115,340,247,106,98,5,0,93,141,8,1.8
+2023/2024,Male,Disabled,NECO,Polytechnic,lga,Oyo East,South West,Oyo,Oyo East,,,52,154,112,48,44,2,0,42,64,4,1.8
+2023/2024,Male,Disabled,NECO,College of Education,lga,Oyo East,South West,Oyo,Oyo East,,,42,124,90,39,35,2,0,34,51,4,1.8
+2023/2024,Male,Disabled,NABTEB,University,lga,Oyo East,South West,Oyo,Oyo East,,,36,105,77,33,30,2,0,28,44,3,1.8
+2023/2024,Male,Disabled,NABTEB,Polytechnic,lga,Oyo East,South West,Oyo,Oyo East,,,16,48,35,15,14,1,0,13,20,1,1.8
+2023/2024,Male,Disabled,NABTEB,College of Education,lga,Oyo East,South West,Oyo,Oyo East,,,13,38,28,12,11,1,0,10,16,1,1.8
+2023/2024,Male,ALL,WAEC,University,lga,Saki East,South West,Oyo,Saki East,,,2216,6540,4761,2038,1878,103,0,1779,2723,160,1.8
+2023/2024,Male,ALL,WAEC,Polytechnic,lga,Saki East,South West,Oyo,Saki East,,,1007,2973,2164,927,854,47,0,809,1237,73,1.8
+2023/2024,Male,ALL,WAEC,College of Education,lga,Saki East,South West,Oyo,Saki East,,,806,2378,1731,741,683,38,0,647,990,58,1.8
+2023/2024,Male,ALL,NECO,University,lga,Saki East,South West,Oyo,Saki East,,,1036,3059,2227,953,878,48,0,832,1274,75,1.8
+2023/2024,Male,ALL,NECO,Polytechnic,lga,Saki East,South West,Oyo,Saki East,,,471,1391,1012,433,399,22,0,379,579,34,1.8
+2023/2024,Male,ALL,NECO,College of Education,lga,Saki East,South West,Oyo,Saki East,,,377,1112,810,347,319,18,0,302,463,28,1.8
+2023/2024,Male,ALL,NABTEB,University,lga,Saki East,South West,Oyo,Saki East,,,322,949,691,296,273,15,0,258,395,23,1.8
+2023/2024,Male,ALL,NABTEB,Polytechnic,lga,Saki East,South West,Oyo,Saki East,,,146,432,314,135,124,7,0,118,179,11,1.8
+2023/2024,Male,ALL,NABTEB,College of Education,lga,Saki East,South West,Oyo,Saki East,,,117,345,251,108,99,5,0,94,143,9,1.8
+2023/2024,Male,Disabled,WAEC,University,lga,Saki East,South West,Oyo,Saki East,,,144,425,309,133,122,7,0,116,176,11,1.8
+2023/2024,Male,Disabled,WAEC,Polytechnic,lga,Saki East,South West,Oyo,Saki East,,,65,193,141,60,55,3,0,52,81,5,1.8
+2023/2024,Male,Disabled,WAEC,College of Education,lga,Saki East,South West,Oyo,Saki East,,,52,155,113,48,44,2,0,42,65,4,1.8
+2023/2024,Male,Disabled,NECO,University,lga,Saki East,South West,Oyo,Saki East,,,67,199,145,62,57,3,0,54,83,5,1.8
+2023/2024,Male,Disabled,NECO,Polytechnic,lga,Saki East,South West,Oyo,Saki East,,,31,90,66,28,26,1,0,24,38,2,1.8
+2023/2024,Male,Disabled,NECO,College of Education,lga,Saki East,South West,Oyo,Saki East,,,24,72,53,23,21,1,0,19,30,2,1.8
+2023/2024,Male,Disabled,NABTEB,University,lga,Saki East,South West,Oyo,Saki East,,,21,62,45,19,18,1,0,17,26,1,1.8
+2023/2024,Male,Disabled,NABTEB,Polytechnic,lga,Saki East,South West,Oyo,Saki East,,,10,28,20,9,8,0,0,8,11,1,1.8
+2023/2024,Male,Disabled,NABTEB,College of Education,lga,Saki East,South West,Oyo,Saki East,,,8,22,16,7,6,0,0,6,9,1,1.8
+2024/2025,Female,ALL,WAEC,University,lga,Ibadan North,South West,Oyo,Ibadan North,,,1556,4621,3352,1391,1279,537,0,1269,1880,111,1.8
+2024/2025,Female,ALL,WAEC,Polytechnic,lga,Ibadan North,South West,Oyo,Ibadan North,,,707,2101,1524,632,582,244,0,577,855,51,1.8
+2024/2025,Female,ALL,WAEC,College of Education,lga,Ibadan North,South West,Oyo,Ibadan North,,,566,1680,1219,505,465,196,0,461,684,40,1.8
+2024/2025,Female,ALL,NECO,University,lga,Ibadan North,South West,Oyo,Ibadan North,,,728,2162,1568,650,598,251,0,594,880,52,1.8
+2024/2025,Female,ALL,NECO,Polytechnic,lga,Ibadan North,South West,Oyo,Ibadan North,,,331,983,713,296,272,114,0,270,400,23,1.8
+2024/2025,Female,ALL,NECO,College of Education,lga,Ibadan North,South West,Oyo,Ibadan North,,,265,786,570,236,218,91,0,216,320,19,1.8
+2024/2025,Female,ALL,NABTEB,University,lga,Ibadan North,South West,Oyo,Ibadan North,,,226,671,487,202,185,78,0,184,273,17,1.8
+2024/2025,Female,ALL,NABTEB,Polytechnic,lga,Ibadan North,South West,Oyo,Ibadan North,,,103,305,221,92,84,35,0,84,124,8,1.8
+2024/2025,Female,ALL,NABTEB,College of Education,lga,Ibadan North,South West,Oyo,Ibadan North,,,82,244,177,73,67,28,0,67,100,6,1.8
+2024/2025,Female,Disabled,WAEC,University,lga,Ibadan North,South West,Oyo,Ibadan North,,,101,300,218,91,83,35,0,82,122,8,1.8
+2024/2025,Female,Disabled,WAEC,Polytechnic,lga,Ibadan North,South West,Oyo,Ibadan North,,,46,137,99,41,38,16,0,38,56,3,1.8
+2024/2025,Female,Disabled,WAEC,College of Education,lga,Ibadan North,South West,Oyo,Ibadan North,,,37,109,79,33,30,13,0,30,44,3,1.8
+2024/2025,Female,Disabled,NECO,University,lga,Ibadan North,South West,Oyo,Ibadan North,,,47,141,102,42,39,16,0,39,58,3,1.8
+2024/2025,Female,Disabled,NECO,Polytechnic,lga,Ibadan North,South West,Oyo,Ibadan North,,,21,64,46,20,18,7,0,18,25,2,1.8
+2024/2025,Female,Disabled,NECO,College of Education,lga,Ibadan North,South West,Oyo,Ibadan North,,,17,51,37,16,14,6,0,14,20,2,1.8
+2024/2025,Female,Disabled,NABTEB,University,lga,Ibadan North,South West,Oyo,Ibadan North,,,15,44,32,13,12,5,0,12,19,1,1.8
+2024/2025,Female,Disabled,NABTEB,Polytechnic,lga,Ibadan North,South West,Oyo,Ibadan North,,,7,20,14,6,6,2,0,6,8,0,1.8
+2024/2025,Female,Disabled,NABTEB,College of Education,lga,Ibadan North,South West,Oyo,Ibadan North,,,5,16,12,5,4,2,0,4,7,1,1.8
+2024/2025,Female,ALL,WAEC,University,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,3400,10101,7327,3039,2796,1174,0,2774,4111,243,1.8
+2024/2025,Female,ALL,WAEC,Polytechnic,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,1545,4591,3330,1381,1270,534,0,1261,1869,110,1.8
+2024/2025,Female,ALL,WAEC,College of Education,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,1236,3673,2664,1105,1017,427,0,1009,1495,88,1.8
+2024/2025,Female,ALL,NECO,University,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,1590,4725,3427,1422,1308,549,0,1298,1922,114,1.8
+2024/2025,Female,ALL,NECO,Polytechnic,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,723,2148,1558,646,594,250,0,590,874,52,1.8
+2024/2025,Female,ALL,NECO,College of Education,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,578,1718,1246,517,475,200,0,472,699,42,1.8
+2024/2025,Female,ALL,NABTEB,University,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,494,1466,1064,441,406,170,0,402,597,35,1.8
+2024/2025,Female,ALL,NABTEB,Polytechnic,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,224,666,483,200,184,77,0,183,271,16,1.8
+2024/2025,Female,ALL,NABTEB,College of Education,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,179,533,387,160,147,62,0,146,218,13,1.8
+2024/2025,Female,Disabled,WAEC,University,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,221,657,476,197,181,76,0,181,267,16,1.8
+2024/2025,Female,Disabled,WAEC,Polytechnic,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,100,298,216,90,83,35,0,82,121,7,1.8
+2024/2025,Female,Disabled,WAEC,College of Education,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,80,239,173,72,66,28,0,66,97,6,1.8
+2024/2025,Female,Disabled,NECO,University,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,103,307,223,93,85,36,0,84,125,8,1.8
+2024/2025,Female,Disabled,NECO,Polytechnic,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,47,140,101,42,39,16,0,39,57,3,1.8
+2024/2025,Female,Disabled,NECO,College of Education,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,38,112,81,33,31,13,0,31,46,2,1.8
+2024/2025,Female,Disabled,NABTEB,University,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,32,95,69,28,26,11,0,26,39,2,1.8
+2024/2025,Female,Disabled,NABTEB,Polytechnic,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,15,43,31,13,12,5,0,12,18,1,1.8
+2024/2025,Female,Disabled,NABTEB,College of Education,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,12,35,25,11,10,4,0,10,14,1,1.8
+2024/2025,Female,ALL,WAEC,University,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,2458,7301,5296,2197,2021,849,0,2005,2971,176,1.8
+2024/2025,Female,ALL,WAEC,Polytechnic,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,1117,3319,2407,998,918,386,0,912,1351,80,1.8
+2024/2025,Female,ALL,WAEC,College of Education,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,894,2655,1926,799,735,309,0,729,1080,64,1.8
+2024/2025,Female,ALL,NECO,University,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,1150,3415,2477,1028,945,397,0,938,1390,83,1.8
+2024/2025,Female,ALL,NECO,Polytechnic,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,523,1552,1126,467,429,180,0,426,631,38,1.8
+2024/2025,Female,ALL,NECO,College of Education,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,418,1242,901,374,343,144,0,341,505,30,1.8
+2024/2025,Female,ALL,NABTEB,University,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,357,1060,769,319,294,123,0,291,431,25,1.8
+2024/2025,Female,ALL,NABTEB,Polytechnic,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,162,482,349,145,134,56,0,133,195,12,1.8
+2024/2025,Female,ALL,NABTEB,College of Education,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,130,385,280,116,106,45,0,105,157,10,1.8
+2024/2025,Female,Disabled,WAEC,University,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,160,475,344,142,132,55,0,131,193,11,1.8
+2024/2025,Female,Disabled,WAEC,Polytechnic,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,73,216,156,65,60,25,0,60,87,6,1.8
+2024/2025,Female,Disabled,WAEC,College of Education,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,58,173,125,52,48,20,0,48,70,4,1.8
+2024/2025,Female,Disabled,NECO,University,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,75,222,161,66,61,26,0,61,91,5,1.8
+2024/2025,Female,Disabled,NECO,Polytechnic,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,34,101,73,30,28,12,0,28,41,2,1.8
+2024/2025,Female,Disabled,NECO,College of Education,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,27,81,59,24,22,9,0,22,33,2,1.8
+2024/2025,Female,Disabled,NABTEB,University,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,23,69,50,20,20,8,0,19,28,1,1.8
+2024/2025,Female,Disabled,NABTEB,Polytechnic,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,11,31,23,10,9,4,0,8,13,1,1.8
+2024/2025,Female,Disabled,NABTEB,College of Education,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,8,25,18,8,7,3,0,7,10,1,1.8
+2024/2025,Female,ALL,WAEC,University,lga,Oyo East,South West,Oyo,Oyo East,,,4035,11990,8697,3607,3318,1394,0,3293,4880,289,1.8
+2024/2025,Female,ALL,WAEC,Polytechnic,lga,Oyo East,South West,Oyo,Oyo East,,,1834,5450,3953,1639,1509,634,0,1497,2218,131,1.8
+2024/2025,Female,ALL,WAEC,College of Education,lga,Oyo East,South West,Oyo,Oyo East,,,1467,4360,3162,1311,1207,507,0,1198,1774,104,1.8
+2024/2025,Female,ALL,NECO,University,lga,Oyo East,South West,Oyo,Oyo East,,,1888,5608,4068,1687,1552,652,0,1540,2282,135,1.8
+2024/2025,Female,ALL,NECO,Polytechnic,lga,Oyo East,South West,Oyo,Oyo East,,,858,2549,1849,767,706,296,0,700,1037,61,1.8
+2024/2025,Female,ALL,NECO,College of Education,lga,Oyo East,South West,Oyo,Oyo East,,,686,2039,1479,614,564,237,0,560,829,50,1.8
+2024/2025,Female,ALL,NABTEB,University,lga,Oyo East,South West,Oyo,Oyo East,,,586,1740,1262,524,482,202,0,478,707,42,1.8
+2024/2025,Female,ALL,NABTEB,Polytechnic,lga,Oyo East,South West,Oyo,Oyo East,,,266,791,574,238,219,92,0,217,322,20,1.8
+2024/2025,Female,ALL,NABTEB,College of Education,lga,Oyo East,South West,Oyo,Oyo East,,,213,633,459,190,175,73,0,174,258,16,1.8
+2024/2025,Female,Disabled,WAEC,University,lga,Oyo East,South West,Oyo,Oyo East,,,262,779,565,234,216,91,0,214,317,19,1.8
+2024/2025,Female,Disabled,WAEC,Polytechnic,lga,Oyo East,South West,Oyo,Oyo East,,,119,354,257,106,98,41,0,97,144,9,1.8
+2024/2025,Female,Disabled,WAEC,College of Education,lga,Oyo East,South West,Oyo,Oyo East,,,95,283,206,85,78,33,0,77,116,7,1.8
+2024/2025,Female,Disabled,NECO,University,lga,Oyo East,South West,Oyo,Oyo East,,,123,365,264,109,101,42,0,101,148,9,1.8
+2024/2025,Female,Disabled,NECO,Polytechnic,lga,Oyo East,South West,Oyo,Oyo East,,,56,166,120,50,46,19,0,46,67,4,1.8
+2024/2025,Female,Disabled,NECO,College of Education,lga,Oyo East,South West,Oyo,Oyo East,,,45,133,96,40,37,16,0,37,54,3,1.8
+2024/2025,Female,Disabled,NABTEB,University,lga,Oyo East,South West,Oyo,Oyo East,,,38,113,82,34,31,13,0,31,46,3,1.8
+2024/2025,Female,Disabled,NABTEB,Polytechnic,lga,Oyo East,South West,Oyo,Oyo East,,,17,51,37,16,15,6,0,14,20,1,1.8
+2024/2025,Female,Disabled,NABTEB,College of Education,lga,Oyo East,South West,Oyo,Oyo East,,,14,41,30,13,12,5,0,11,17,1,1.8
+2024/2025,Female,ALL,WAEC,University,lga,Saki East,South West,Oyo,Saki East,,,2362,7016,5089,2111,1942,816,0,1927,2855,169,1.8
+2024/2025,Female,ALL,WAEC,Polytechnic,lga,Saki East,South West,Oyo,Saki East,,,1074,3189,2313,959,883,371,0,876,1298,76,1.8
+2024/2025,Female,ALL,WAEC,College of Education,lga,Saki East,South West,Oyo,Saki East,,,859,2551,1851,768,706,297,0,700,1038,61,1.8
+2024/2025,Female,ALL,NECO,University,lga,Saki East,South West,Oyo,Saki East,,,1105,3282,2380,988,908,382,0,902,1335,79,1.8
+2024/2025,Female,ALL,NECO,Polytechnic,lga,Saki East,South West,Oyo,Saki East,,,502,1492,1082,449,413,173,0,410,607,36,1.8
+2024/2025,Female,ALL,NECO,College of Education,lga,Saki East,South West,Oyo,Saki East,,,402,1193,866,359,330,139,0,327,486,29,1.8
+2024/2025,Female,ALL,NABTEB,University,lga,Saki East,South West,Oyo,Saki East,,,343,1018,739,306,282,118,0,279,415,24,1.8
+2024/2025,Female,ALL,NABTEB,Polytechnic,lga,Saki East,South West,Oyo,Saki East,,,156,463,336,140,128,54,0,127,188,12,1.8
+2024/2025,Female,ALL,NABTEB,College of Education,lga,Saki East,South West,Oyo,Saki East,,,125,370,269,111,102,43,0,101,151,9,1.8
+2024/2025,Female,Disabled,WAEC,University,lga,Saki East,South West,Oyo,Saki East,,,154,456,331,138,126,53,0,125,185,12,1.8
+2024/2025,Female,Disabled,WAEC,Polytechnic,lga,Saki East,South West,Oyo,Saki East,,,70,207,150,62,58,24,0,57,84,5,1.8
+2024/2025,Female,Disabled,WAEC,College of Education,lga,Saki East,South West,Oyo,Saki East,,,56,166,120,50,46,19,0,46,67,4,1.8
+2024/2025,Female,Disabled,NECO,University,lga,Saki East,South West,Oyo,Saki East,,,72,213,155,64,60,25,0,58,87,5,1.8
+2024/2025,Female,Disabled,NECO,Polytechnic,lga,Saki East,South West,Oyo,Saki East,,,33,97,70,29,27,11,0,27,39,2,1.8
+2024/2025,Female,Disabled,NECO,College of Education,lga,Saki East,South West,Oyo,Saki East,,,26,78,56,23,21,9,0,22,31,2,1.8
+2024/2025,Female,Disabled,NABTEB,University,lga,Saki East,South West,Oyo,Saki East,,,22,66,48,20,19,8,0,18,27,1,1.8
+2024/2025,Female,Disabled,NABTEB,Polytechnic,lga,Saki East,South West,Oyo,Saki East,,,10,30,22,9,9,4,0,8,13,0,1.8
+2024/2025,Female,Disabled,NABTEB,College of Education,lga,Saki East,South West,Oyo,Saki East,,,8,24,17,7,7,3,0,7,10,0,1.8
+2024/2025,Male,ALL,WAEC,University,lga,Ibadan North,South West,Oyo,Ibadan North,,,1520,4516,3276,1358,1250,525,0,1240,1838,108,1.8
+2024/2025,Male,ALL,WAEC,Polytechnic,lga,Ibadan North,South West,Oyo,Ibadan North,,,691,2053,1489,618,568,239,0,564,835,50,1.8
+2024/2025,Male,ALL,WAEC,College of Education,lga,Ibadan North,South West,Oyo,Ibadan North,,,553,1642,1191,494,455,191,0,451,668,39,1.8
+2024/2025,Male,ALL,NECO,University,lga,Ibadan North,South West,Oyo,Ibadan North,,,711,2112,1532,635,585,246,0,580,860,51,1.8
+2024/2025,Male,ALL,NECO,Polytechnic,lga,Ibadan North,South West,Oyo,Ibadan North,,,323,960,697,289,265,111,0,263,391,23,1.8
+2024/2025,Male,ALL,NECO,College of Education,lga,Ibadan North,South West,Oyo,Ibadan North,,,259,768,557,231,213,89,0,211,312,19,1.8
+2024/2025,Male,ALL,NABTEB,University,lga,Ibadan North,South West,Oyo,Ibadan North,,,221,656,476,197,181,76,0,180,267,16,1.8
+2024/2025,Male,ALL,NABTEB,Polytechnic,lga,Ibadan North,South West,Oyo,Ibadan North,,,100,298,216,90,83,35,0,82,121,7,1.8
+2024/2025,Male,ALL,NABTEB,College of Education,lga,Ibadan North,South West,Oyo,Ibadan North,,,80,238,173,71,66,28,0,65,98,5,1.8
+2024/2025,Male,Disabled,WAEC,University,lga,Ibadan North,South West,Oyo,Ibadan North,,,99,294,213,88,81,34,0,81,120,7,1.8
+2024/2025,Male,Disabled,WAEC,Polytechnic,lga,Ibadan North,South West,Oyo,Ibadan North,,,45,133,97,40,37,16,0,36,55,3,1.8
+2024/2025,Male,Disabled,WAEC,College of Education,lga,Ibadan North,South West,Oyo,Ibadan North,,,36,107,77,32,29,12,0,30,43,3,1.8
+2024/2025,Male,Disabled,NECO,University,lga,Ibadan North,South West,Oyo,Ibadan North,,,46,137,100,41,38,16,0,37,57,3,1.8
+2024/2025,Male,Disabled,NECO,Polytechnic,lga,Ibadan North,South West,Oyo,Ibadan North,,,21,62,45,19,18,7,0,17,25,1,1.8
+2024/2025,Male,Disabled,NECO,College of Education,lga,Ibadan North,South West,Oyo,Ibadan North,,,17,50,36,15,14,6,0,14,20,1,1.8
+2024/2025,Male,Disabled,NABTEB,University,lga,Ibadan North,South West,Oyo,Ibadan North,,,14,43,31,13,12,5,0,12,18,1,1.8
+2024/2025,Male,Disabled,NABTEB,Polytechnic,lga,Ibadan North,South West,Oyo,Ibadan North,,,7,19,14,6,5,2,0,5,8,1,1.8
+2024/2025,Male,Disabled,NABTEB,College of Education,lga,Ibadan North,South West,Oyo,Ibadan North,,,5,15,11,5,4,2,0,4,6,1,1.8
+2024/2025,Male,ALL,WAEC,University,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,3323,9872,7160,2969,2732,1148,0,2712,4017,237,1.8
+2024/2025,Male,ALL,WAEC,Polytechnic,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,1510,4487,3255,1350,1242,522,0,1232,1827,107,1.8
+2024/2025,Male,ALL,WAEC,College of Education,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,1208,3590,2604,1080,993,417,0,986,1461,87,1.8
+2024/2025,Male,ALL,NECO,University,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,1554,4617,3349,1389,1277,536,0,1268,1879,111,1.8
+2024/2025,Male,ALL,NECO,Polytechnic,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,706,2099,1522,631,581,244,0,577,854,51,1.8
+2024/2025,Male,ALL,NECO,College of Education,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,565,1679,1218,505,464,195,0,461,683,41,1.8
+2024/2025,Male,ALL,NABTEB,University,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,482,1433,1039,431,396,166,0,394,583,35,1.8
+2024/2025,Male,ALL,NABTEB,Polytechnic,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,219,651,472,196,181,76,0,179,264,16,1.8
+2024/2025,Male,ALL,NABTEB,College of Education,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,175,521,378,157,144,61,0,143,212,13,1.8
+2024/2025,Male,Disabled,WAEC,University,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,216,642,465,193,178,75,0,177,261,16,1.8
+2024/2025,Male,Disabled,WAEC,Polytechnic,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,98,292,212,88,81,34,0,80,119,7,1.8
+2024/2025,Male,Disabled,WAEC,College of Education,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,79,233,169,70,64,27,0,64,95,6,1.8
+2024/2025,Male,Disabled,NECO,University,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,101,300,218,91,83,35,0,82,122,8,1.8
+2024/2025,Male,Disabled,NECO,Polytechnic,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,46,136,99,41,38,16,0,37,56,3,1.8
+2024/2025,Male,Disabled,NECO,College of Education,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,37,109,79,33,30,13,0,30,44,3,1.8
+2024/2025,Male,Disabled,NABTEB,University,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,31,93,68,28,25,11,0,25,38,3,1.8
+2024/2025,Male,Disabled,NABTEB,Polytechnic,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,14,42,31,13,12,5,0,11,18,1,1.8
+2024/2025,Male,Disabled,NABTEB,College of Education,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,11,34,25,10,10,4,0,9,15,0,1.8
+2024/2025,Male,ALL,WAEC,University,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,2402,7135,5176,2147,1975,830,0,1959,2904,172,1.8
+2024/2025,Male,ALL,WAEC,Polytechnic,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,1092,3243,2353,976,898,377,0,890,1320,78,1.8
+2024/2025,Male,ALL,WAEC,College of Education,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,873,2595,1882,781,718,302,0,713,1056,62,1.8
+2024/2025,Male,ALL,NECO,University,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,1123,3337,2421,1004,924,388,0,916,1358,80,1.8
+2024/2025,Male,ALL,NECO,Polytechnic,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,511,1517,1100,457,420,176,0,417,617,37,1.8
+2024/2025,Male,ALL,NECO,College of Education,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,408,1214,880,365,336,141,0,334,494,29,1.8
+2024/2025,Male,ALL,NABTEB,University,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,349,1036,751,311,287,120,0,285,422,24,1.8
+2024/2025,Male,ALL,NABTEB,Polytechnic,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,158,471,342,141,131,55,0,129,192,11,1.8
+2024/2025,Male,ALL,NABTEB,College of Education,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,127,377,273,113,104,44,0,104,153,9,1.8
+2024/2025,Male,Disabled,WAEC,University,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,156,464,336,140,129,54,0,128,188,11,1.8
+2024/2025,Male,Disabled,WAEC,Polytechnic,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,71,211,153,63,59,25,0,58,86,5,1.8
+2024/2025,Male,Disabled,WAEC,College of Education,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,57,169,122,51,47,20,0,47,68,4,1.8
+2024/2025,Male,Disabled,NECO,University,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,73,217,157,65,60,25,0,60,88,5,1.8
+2024/2025,Male,Disabled,NECO,Polytechnic,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,33,99,72,29,27,11,0,27,41,2,1.8
+2024/2025,Male,Disabled,NECO,College of Education,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,27,79,57,23,21,9,0,22,32,2,1.8
+2024/2025,Male,Disabled,NABTEB,University,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,23,67,49,20,19,8,0,18,27,2,1.8
+2024/2025,Male,Disabled,NABTEB,Polytechnic,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,10,31,22,9,9,4,0,9,13,0,1.8
+2024/2025,Male,Disabled,NABTEB,College of Education,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,8,24,18,8,7,3,0,6,10,1,1.8
+2024/2025,Male,ALL,WAEC,University,lga,Oyo East,South West,Oyo,Oyo East,,,3944,11717,8499,3525,3243,1362,0,3218,4769,282,1.8
+2024/2025,Male,ALL,WAEC,Polytechnic,lga,Oyo East,South West,Oyo,Oyo East,,,1793,5326,3863,1602,1473,619,0,1463,2167,129,1.8
+2024/2025,Male,ALL,WAEC,College of Education,lga,Oyo East,South West,Oyo,Oyo East,,,1434,4261,3091,1282,1179,495,0,1170,1734,103,1.8
+2024/2025,Male,ALL,NECO,University,lga,Oyo East,South West,Oyo,Oyo East,,,1845,5481,3975,1649,1516,637,0,1506,2230,133,1.8
+2024/2025,Male,ALL,NECO,Polytechnic,lga,Oyo East,South West,Oyo,Oyo East,,,839,2491,1807,749,690,290,0,684,1014,60,1.8
+2024/2025,Male,ALL,NECO,College of Education,lga,Oyo East,South West,Oyo,Oyo East,,,671,1993,1446,599,551,232,0,547,812,48,1.8
+2024/2025,Male,ALL,NABTEB,University,lga,Oyo East,South West,Oyo,Oyo East,,,573,1701,1234,511,470,198,0,467,693,41,1.8
+2024/2025,Male,ALL,NABTEB,Polytechnic,lga,Oyo East,South West,Oyo,Oyo East,,,260,773,561,232,214,90,0,212,315,19,1.8
+2024/2025,Male,ALL,NABTEB,College of Education,lga,Oyo East,South West,Oyo,Oyo East,,,208,619,449,186,171,72,0,170,252,16,1.8
+2024/2025,Male,Disabled,WAEC,University,lga,Oyo East,South West,Oyo,Oyo East,,,256,762,552,229,211,89,0,210,309,19,1.8
+2024/2025,Male,Disabled,WAEC,Polytechnic,lga,Oyo East,South West,Oyo,Oyo East,,,117,346,251,104,96,40,0,95,141,9,1.8
+2024/2025,Male,Disabled,WAEC,College of Education,lga,Oyo East,South West,Oyo,Oyo East,,,93,277,201,83,77,32,0,76,113,6,1.8
+2024/2025,Male,Disabled,NECO,University,lga,Oyo East,South West,Oyo,Oyo East,,,120,356,258,107,99,41,0,98,144,9,1.8
+2024/2025,Male,Disabled,NECO,Polytechnic,lga,Oyo East,South West,Oyo,Oyo East,,,55,162,117,49,45,19,0,45,65,4,1.8
+2024/2025,Male,Disabled,NECO,College of Education,lga,Oyo East,South West,Oyo,Oyo East,,,44,130,94,39,36,15,0,36,53,3,1.8
+2024/2025,Male,Disabled,NABTEB,University,lga,Oyo East,South West,Oyo,Oyo East,,,37,111,80,33,30,13,0,31,45,3,1.8
+2024/2025,Male,Disabled,NABTEB,Polytechnic,lga,Oyo East,South West,Oyo,Oyo East,,,17,50,36,15,14,6,0,14,20,1,1.8
+2024/2025,Male,Disabled,NABTEB,College of Education,lga,Oyo East,South West,Oyo,Oyo East,,,14,40,29,12,11,5,0,11,17,1,1.8
+2024/2025,Male,ALL,WAEC,University,lga,Saki East,South West,Oyo,Saki East,,,2308,6857,4974,2063,1898,797,0,1883,2791,165,1.8
+2024/2025,Male,ALL,WAEC,Polytechnic,lga,Saki East,South West,Oyo,Saki East,,,1049,3117,2261,938,863,362,0,856,1269,75,1.8
+2024/2025,Male,ALL,WAEC,College of Education,lga,Saki East,South West,Oyo,Saki East,,,839,2493,1809,750,690,290,0,684,1015,60,1.8
+2024/2025,Male,ALL,NECO,University,lga,Saki East,South West,Oyo,Saki East,,,1079,3207,2326,965,888,373,0,881,1305,77,1.8
+2024/2025,Male,ALL,NECO,Polytechnic,lga,Saki East,South West,Oyo,Saki East,,,491,1458,1057,438,403,169,0,401,593,35,1.8
+2024/2025,Male,ALL,NECO,College of Education,lga,Saki East,South West,Oyo,Saki East,,,393,1166,846,351,323,136,0,320,474,28,1.8
+2024/2025,Male,ALL,NABTEB,University,lga,Saki East,South West,Oyo,Saki East,,,335,995,722,300,275,116,0,273,405,24,1.8
+2024/2025,Male,ALL,NABTEB,Polytechnic,lga,Saki East,South West,Oyo,Saki East,,,152,452,328,136,125,52,0,124,184,11,1.8
+2024/2025,Male,ALL,NABTEB,College of Education,lga,Saki East,South West,Oyo,Saki East,,,122,362,263,109,101,42,0,99,147,9,1.8
+2024/2025,Male,Disabled,WAEC,University,lga,Saki East,South West,Oyo,Saki East,,,150,446,323,134,123,52,0,123,181,11,1.8
+2024/2025,Male,Disabled,WAEC,Polytechnic,lga,Saki East,South West,Oyo,Saki East,,,68,203,147,60,56,23,0,56,83,5,1.8
+2024/2025,Male,Disabled,WAEC,College of Education,lga,Saki East,South West,Oyo,Saki East,,,55,162,118,49,45,19,0,44,66,4,1.8
+2024/2025,Male,Disabled,NECO,University,lga,Saki East,South West,Oyo,Saki East,,,70,208,151,62,58,24,0,57,85,5,1.8
+2024/2025,Male,Disabled,NECO,Polytechnic,lga,Saki East,South West,Oyo,Saki East,,,32,95,69,28,26,11,0,26,39,2,1.8
+2024/2025,Male,Disabled,NECO,College of Education,lga,Saki East,South West,Oyo,Saki East,,,26,76,55,22,21,9,0,21,31,1,1.8
+2024/2025,Male,Disabled,NABTEB,University,lga,Saki East,South West,Oyo,Saki East,,,22,65,47,20,18,7,0,18,26,2,1.8
+2024/2025,Male,Disabled,NABTEB,Polytechnic,lga,Saki East,South West,Oyo,Saki East,,,10,29,21,9,8,3,0,8,12,1,1.8
+2024/2025,Male,Disabled,NABTEB,College of Education,lga,Saki East,South West,Oyo,Saki East,,,8,24,17,7,7,3,0,7,10,0,1.8

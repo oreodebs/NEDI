@@ -1,0 +1,561 @@
+session,gender,disability,school_type,school_level,class_grade,key_entry_level,loc_level,loc_label,zone,state,lga,ward,school,student_count,is_o_level_student,school_count,classroom_count,computer_count,avg_students_per_school,learners_per_classroom,students_per_computer,usable_classroom_count,laboratory_count,computer_access_count,water_source_count,handwashing_facility_count,toilet_count,infrastructure_score
+2024/2025,Female,ALL,Private,Adult & Non-Formal,IQS/IQTE,,lga,Abeokuta North,South West,Ogun,Abeokuta North,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,ALL,Private,JSS,JSS1,JSS1,lga,Abeokuta North,South West,Ogun,Abeokuta North,,,777,0,20,135,24,38.85,5.7556,32.375,24,12,12,24,0,107,32.71
+2024/2025,Female,ALL,Private,JSS,JSS2,,lga,Abeokuta North,South West,Ogun,Abeokuta North,,,732,0,19,103,24,38.5263,7.1068,30.5,28,8,16,16,0,71,35.44
+2024/2025,Female,ALL,Private,JSS,JSS3,,lga,Abeokuta North,South West,Ogun,Abeokuta North,,,710,0,18,131,20,39.4444,5.4198,35.5,32,8,12,16,0,83,31.78
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Abeokuta North,South West,Ogun,Abeokuta North,,,2203,0,56,377,79,39.3393,5.8435,27.8861,71,24,40,52,4,293,31.92
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 2,,lga,Abeokuta North,South West,Ogun,Abeokuta North,,,2117,0,54,337,75,39.2037,6.2819,28.2267,79,28,52,44,4,214,33.39
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 3,,lga,Abeokuta North,South West,Ogun,Abeokuta North,,,2055,0,52,361,71,39.5192,5.6925,28.9437,75,28,55,44,4,337,39.92
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 4,,lga,Abeokuta North,South West,Ogun,Abeokuta North,,,1993,0,51,381,71,39.0784,5.231,28.0704,87,32,40,59,4,246,31.81
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 5,,lga,Abeokuta North,South West,Ogun,Abeokuta North,,,2005,0,51,317,71,39.3137,6.3249,28.2394,59,28,48,44,4,301,38.27
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 6,,lga,Abeokuta North,South West,Ogun,Abeokuta North,,,2005,0,51,448,71,39.3137,4.4754,28.2394,87,40,52,75,4,349,36.41
+2024/2025,Female,ALL,Private,SSS,SSS1,SSS1,lga,Abeokuta North,South West,Ogun,Abeokuta North,,,643,643,16,103,59,40.1875,6.2427,10.8983,24,8,32,16,0,99,37.61
+2024/2025,Female,ALL,Private,SSS,SSS2,,lga,Abeokuta North,South West,Ogun,Abeokuta North,,,590,590,15,127,55,39.3333,4.6457,10.7273,24,8,32,16,0,95,32.14
+2024/2025,Female,ALL,Private,SSS,SSS3,,lga,Abeokuta North,South West,Ogun,Abeokuta North,,,554,554,14,79,52,39.5714,7.0127,10.6538,16,4,40,12,0,71,38.91
+2024/2025,Female,ALL,Private,Vocational,Tech/Voc,,lga,Abeokuta North,South West,Ogun,Abeokuta North,,,76,0,2,20,4,38.0,3.8,19.0,4,0,4,4,0,12,36.8
+2024/2025,Female,ALL,Public,Adult & Non-Formal,IQS/IQTE,,lga,Abeokuta North,South West,Ogun,Abeokuta North,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,ALL,Public,JSS,JSS1,JSS1,lga,Abeokuta North,South West,Ogun,Abeokuta North,,,841,0,16,127,44,52.5625,6.622,19.1136,32,8,24,16,0,83,31.6
+2024/2025,Female,ALL,Public,JSS,JSS2,,lga,Abeokuta North,South West,Ogun,Abeokuta North,,,793,0,15,123,44,52.8667,6.4472,18.0227,20,8,24,20,0,83,30.15
+2024/2025,Female,ALL,Public,JSS,JSS3,,lga,Abeokuta North,South West,Ogun,Abeokuta North,,,769,0,15,91,44,51.2667,8.4505,17.4773,24,8,32,12,0,63,35.98
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Abeokuta North,South West,Ogun,Abeokuta North,,,2387,0,46,345,266,51.8913,6.9188,8.9737,79,20,190,40,4,329,39.6
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 2,,lga,Abeokuta North,South West,Ogun,Abeokuta North,,,2293,0,44,436,254,52.1136,5.2592,9.0276,83,28,143,59,4,297,31.0
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 3,,lga,Abeokuta North,South West,Ogun,Abeokuta North,,,2226,0,43,361,246,51.7674,6.1662,9.0488,67,28,170,59,4,301,36.68
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 4,,lga,Abeokuta North,South West,Ogun,Abeokuta North,,,2159,0,41,285,242,52.6585,7.5754,8.9215,55,20,139,48,4,246,35.46
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 5,,lga,Abeokuta North,South West,Ogun,Abeokuta North,,,2172,0,42,349,242,51.7143,6.2235,8.9752,71,28,147,48,4,301,35.93
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 6,,lga,Abeokuta North,South West,Ogun,Abeokuta North,,,2172,0,42,365,242,51.7143,5.9507,8.9752,79,24,163,59,4,313,37.49
+2024/2025,Female,ALL,Public,SSS,SSS1,SSS1,lga,Abeokuta North,South West,Ogun,Abeokuta North,,,697,697,13,99,52,53.6154,7.0404,13.4038,16,4,40,16,0,79,35.83
+2024/2025,Female,ALL,Public,SSS,SSS2,,lga,Abeokuta North,South West,Ogun,Abeokuta North,,,639,639,12,71,48,53.25,9.0,13.3125,20,4,32,8,0,48,34.22
+2024/2025,Female,ALL,Public,SSS,SSS3,,lga,Abeokuta North,South West,Ogun,Abeokuta North,,,600,600,11,87,44,54.5455,6.8966,13.6364,20,4,24,12,0,75,35.09
+2024/2025,Female,ALL,Public,Vocational,Tech/Voc,,lga,Abeokuta North,South West,Ogun,Abeokuta North,,,82,0,2,16,8,41.0,5.125,10.25,4,0,4,4,0,16,39.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal,IQS/IQTE,,lga,Abeokuta North,South West,Ogun,Abeokuta North,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,ALL,Private,JSS,JSS1,JSS1,lga,Abeokuta North,South West,Ogun,Abeokuta North,,,719,0,18,127,24,39.9444,5.6614,29.9583,24,8,12,20,0,99,32.12
+2024/2025,Male,ALL,Private,JSS,JSS2,,lga,Abeokuta North,South West,Ogun,Abeokuta North,,,678,0,17,95,20,39.8824,7.1368,33.9,24,4,12,16,0,67,33.93
+2024/2025,Male,ALL,Private,JSS,JSS3,,lga,Abeokuta North,South West,Ogun,Abeokuta North,,,658,0,17,123,20,38.7059,5.3496,32.9,32,8,12,16,0,79,32.57
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Abeokuta North,South West,Ogun,Abeokuta North,,,2143,0,54,365,75,39.6852,5.8712,28.5733,67,24,40,48,4,281,31.99
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 2,,lga,Abeokuta North,South West,Ogun,Abeokuta North,,,2059,0,52,329,71,39.5962,6.2584,29.0,75,28,48,44,4,210,33.08
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 3,,lga,Abeokuta North,South West,Ogun,Abeokuta North,,,1999,0,51,349,71,39.1961,5.7278,28.1549,75,28,55,44,4,325,40.17
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 4,,lga,Abeokuta North,South West,Ogun,Abeokuta North,,,1938,0,49,369,67,39.551,5.252,28.9254,83,32,40,55,4,238,32.16
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 5,,lga,Abeokuta North,South West,Ogun,Abeokuta North,,,1950,0,50,309,67,39.0,6.3107,29.1045,55,28,44,44,4,293,37.79
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 6,,lga,Abeokuta North,South West,Ogun,Abeokuta North,,,1950,0,50,436,67,39.0,4.4725,29.1045,83,40,48,71,4,341,36.06
+2024/2025,Male,ALL,Private,SSS,SSS1,SSS1,lga,Abeokuta North,South West,Ogun,Abeokuta North,,,654,654,17,107,63,38.4706,6.1121,10.381,24,8,32,16,0,103,36.74
+2024/2025,Male,ALL,Private,SSS,SSS2,,lga,Abeokuta North,South West,Ogun,Abeokuta North,,,600,600,15,131,55,40.0,4.5802,10.9091,24,8,32,16,0,95,31.45
+2024/2025,Male,ALL,Private,SSS,SSS3,,lga,Abeokuta North,South West,Ogun,Abeokuta North,,,563,563,14,79,52,40.2143,7.1266,10.8269,16,4,40,12,0,71,38.91
+2024/2025,Male,ALL,Private,Vocational,Tech/Voc,,lga,Abeokuta North,South West,Ogun,Abeokuta North,,,129,0,3,36,4,43.0,3.5833,32.25,8,4,4,4,0,24,38.67
+2024/2025,Male,ALL,Public,Adult & Non-Formal,IQS/IQTE,,lga,Abeokuta North,South West,Ogun,Abeokuta North,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,ALL,Public,JSS,JSS1,JSS1,lga,Abeokuta North,South West,Ogun,Abeokuta North,,,779,0,15,119,44,51.9333,6.5462,17.7045,28,8,24,16,0,75,30.86
+2024/2025,Male,ALL,Public,JSS,JSS2,,lga,Abeokuta North,South West,Ogun,Abeokuta North,,,735,0,14,115,40,52.5,6.3913,18.375,20,8,24,20,0,79,31.81
+2024/2025,Male,ALL,Public,JSS,JSS3,,lga,Abeokuta North,South West,Ogun,Abeokuta North,,,712,0,14,87,40,50.8571,8.1839,17.8,20,8,28,12,0,59,34.47
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Abeokuta North,South West,Ogun,Abeokuta North,,,2322,0,44,337,258,52.7727,6.8902,9.0,79,20,182,40,4,321,39.65
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 2,,lga,Abeokuta North,South West,Ogun,Abeokuta North,,,2230,0,43,424,250,51.8605,5.2594,8.92,79,24,139,55,4,289,30.61
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 3,,lga,Abeokuta North,South West,Ogun,Abeokuta North,,,2165,0,41,349,242,52.8049,6.2034,8.9463,67,28,166,55,4,293,36.83
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 4,,lga,Abeokuta North,South West,Ogun,Abeokuta North,,,2099,0,40,277,234,52.475,7.5776,8.9701,55,20,135,44,4,238,35.45
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 5,,lga,Abeokuta North,South West,Ogun,Abeokuta North,,,2112,0,40,337,234,52.8,6.2671,9.0256,71,28,143,48,4,293,36.45
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 6,,lga,Abeokuta North,South West,Ogun,Abeokuta North,,,2112,0,40,353,234,52.8,5.983,9.0256,79,24,159,59,4,301,37.81
+2024/2025,Male,ALL,Public,SSS,SSS1,SSS1,lga,Abeokuta North,South West,Ogun,Abeokuta North,,,709,709,14,99,52,50.6429,7.1616,13.6346,16,4,40,16,0,79,35.83
+2024/2025,Male,ALL,Public,SSS,SSS2,,lga,Abeokuta North,South West,Ogun,Abeokuta North,,,649,649,12,71,48,54.0833,9.1408,13.5208,20,4,32,8,0,48,34.22
+2024/2025,Male,ALL,Public,SSS,SSS3,,lga,Abeokuta North,South West,Ogun,Abeokuta North,,,610,610,12,91,44,50.8333,6.7033,13.8636,24,4,24,12,0,79,36.03
+2024/2025,Male,ALL,Public,Vocational,Tech/Voc,,lga,Abeokuta North,South West,Ogun,Abeokuta North,,,139,0,3,28,16,46.3333,4.9643,8.6875,4,4,8,4,0,28,36.0
+2024/2025,Female,Disabled,Private,Adult & Non-Formal,IQS/IQTE,,lga,Abeokuta North,South West,Ogun,Abeokuta North,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,Disabled,Private,JSS,JSS1,JSS1,lga,Abeokuta North,South West,Ogun,Abeokuta North,,,51,0,1,8,4,51.0,6.375,12.75,0,0,4,0,0,8,36.0
+2024/2025,Female,Disabled,Private,JSS,JSS2,,lga,Abeokuta North,South West,Ogun,Abeokuta North,,,48,0,1,8,4,48.0,6.0,12.0,4,0,4,0,0,4,40.0
+2024/2025,Female,Disabled,Private,JSS,JSS3,,lga,Abeokuta North,South West,Ogun,Abeokuta North,,,46,0,1,8,4,46.0,5.75,11.5,0,0,4,0,0,4,26.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Abeokuta North,South West,Ogun,Abeokuta North,,,143,0,4,24,4,35.75,5.9583,35.75,4,0,4,4,0,20,40.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 2,,lga,Abeokuta North,South West,Ogun,Abeokuta North,,,137,0,3,24,4,45.6667,5.7083,34.25,4,4,4,4,0,16,38.67
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 3,,lga,Abeokuta North,South West,Ogun,Abeokuta North,,,134,0,3,24,4,44.6667,5.5833,33.5,4,0,4,4,0,24,43.33
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 4,,lga,Abeokuta North,South West,Ogun,Abeokuta North,,,129,0,3,24,4,43.0,5.375,32.25,4,0,4,4,0,16,36.67
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 5,,lga,Abeokuta North,South West,Ogun,Abeokuta North,,,131,0,3,20,4,43.6667,6.55,32.75,4,0,4,4,0,20,44.8
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 6,,lga,Abeokuta North,South West,Ogun,Abeokuta North,,,130,0,3,28,4,43.3333,4.6429,32.5,4,4,4,4,0,20,38.29
+2024/2025,Female,Disabled,Private,SSS,SSS1,SSS1,lga,Abeokuta North,South West,Ogun,Abeokuta North,,,42,42,1,8,4,42.0,5.25,10.5,0,0,4,0,0,8,36.0
+2024/2025,Female,Disabled,Private,SSS,SSS2,,lga,Abeokuta North,South West,Ogun,Abeokuta North,,,38,38,1,8,4,38.0,4.75,9.5,0,0,4,0,0,4,26.0
+2024/2025,Female,Disabled,Private,SSS,SSS3,,lga,Abeokuta North,South West,Ogun,Abeokuta North,,,36,36,1,4,4,36.0,9.0,9.0,0,0,4,0,0,4,36.0
+2024/2025,Female,Disabled,Private,Vocational,Tech/Voc,,lga,Abeokuta North,South West,Ogun,Abeokuta North,,,5,0,0,4,4,0.0,1.25,1.25,0,0,4,0,0,4,36.0
+2024/2025,Female,Disabled,Public,Adult & Non-Formal,IQS/IQTE,,lga,Abeokuta North,South West,Ogun,Abeokuta North,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,Disabled,Public,JSS,JSS1,JSS1,lga,Abeokuta North,South West,Ogun,Abeokuta North,,,54,0,1,8,4,54.0,6.75,13.5,0,0,4,0,0,4,26.0
+2024/2025,Female,Disabled,Public,JSS,JSS2,,lga,Abeokuta North,South West,Ogun,Abeokuta North,,,51,0,1,8,4,51.0,6.375,12.75,0,0,4,0,0,4,26.0
+2024/2025,Female,Disabled,Public,JSS,JSS3,,lga,Abeokuta North,South West,Ogun,Abeokuta North,,,50,0,1,8,4,50.0,6.25,12.5,0,0,4,0,0,4,26.0
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Abeokuta North,South West,Ogun,Abeokuta North,,,155,0,3,24,16,51.6667,6.4583,9.6875,4,0,12,4,0,24,39.33
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 2,,lga,Abeokuta North,South West,Ogun,Abeokuta North,,,149,0,3,28,16,49.6667,5.3214,9.3125,4,0,8,4,0,20,28.57
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 3,,lga,Abeokuta North,South West,Ogun,Abeokuta North,,,145,0,3,24,16,48.3333,6.0417,9.0625,4,0,12,4,0,20,36.0
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 4,,lga,Abeokuta North,South West,Ogun,Abeokuta North,,,141,0,3,20,16,47.0,7.05,8.8125,4,0,8,4,0,16,32.8
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 5,,lga,Abeokuta North,South West,Ogun,Abeokuta North,,,141,0,3,24,16,47.0,5.875,8.8125,4,0,8,4,0,20,32.0
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 6,,lga,Abeokuta North,South West,Ogun,Abeokuta North,,,141,0,3,24,16,47.0,5.875,8.8125,4,0,12,4,0,20,36.0
+2024/2025,Female,Disabled,Public,SSS,SSS1,SSS1,lga,Abeokuta North,South West,Ogun,Abeokuta North,,,45,45,1,8,4,45.0,5.625,11.25,0,0,4,0,0,8,36.0
+2024/2025,Female,Disabled,Public,SSS,SSS2,,lga,Abeokuta North,South West,Ogun,Abeokuta North,,,41,41,1,4,4,41.0,10.25,10.25,0,0,4,0,0,4,36.0
+2024/2025,Female,Disabled,Public,SSS,SSS3,,lga,Abeokuta North,South West,Ogun,Abeokuta North,,,39,39,1,4,4,39.0,9.75,9.75,0,0,4,0,0,4,36.0
+2024/2025,Female,Disabled,Public,Vocational,Tech/Voc,,lga,Abeokuta North,South West,Ogun,Abeokuta North,,,6,0,0,4,4,0.0,1.5,1.5,0,0,4,0,0,4,36.0
+2024/2025,Male,Disabled,Private,Adult & Non-Formal,IQS/IQTE,,lga,Abeokuta North,South West,Ogun,Abeokuta North,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,Disabled,Private,JSS,JSS1,JSS1,lga,Abeokuta North,South West,Ogun,Abeokuta North,,,47,0,1,8,4,47.0,5.875,11.75,0,0,4,0,0,8,36.0
+2024/2025,Male,Disabled,Private,JSS,JSS2,,lga,Abeokuta North,South West,Ogun,Abeokuta North,,,44,0,1,8,4,44.0,5.5,11.0,4,0,4,0,0,4,40.0
+2024/2025,Male,Disabled,Private,JSS,JSS3,,lga,Abeokuta North,South West,Ogun,Abeokuta North,,,43,0,1,8,4,43.0,5.375,10.75,0,0,4,0,0,4,26.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Abeokuta North,South West,Ogun,Abeokuta North,,,139,0,4,24,4,34.75,5.7917,34.75,4,0,4,4,0,20,40.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 2,,lga,Abeokuta North,South West,Ogun,Abeokuta North,,,134,0,3,20,4,44.6667,6.7,33.5,4,0,4,4,0,12,36.8
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 3,,lga,Abeokuta North,South West,Ogun,Abeokuta North,,,130,0,3,24,4,43.3333,5.4167,32.5,4,0,4,4,0,24,43.33
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 4,,lga,Abeokuta North,South West,Ogun,Abeokuta North,,,126,0,3,24,4,42.0,5.25,31.5,4,0,4,4,0,16,36.67
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 5,,lga,Abeokuta North,South West,Ogun,Abeokuta North,,,127,0,3,20,4,42.3333,6.35,31.75,4,0,4,4,0,20,44.8
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 6,,lga,Abeokuta North,South West,Ogun,Abeokuta North,,,126,0,3,28,4,42.0,4.5,31.5,4,4,4,4,0,20,38.29
+2024/2025,Male,Disabled,Private,SSS,SSS1,SSS1,lga,Abeokuta North,South West,Ogun,Abeokuta North,,,43,43,1,8,4,43.0,5.375,10.75,0,0,4,0,0,8,36.0
+2024/2025,Male,Disabled,Private,SSS,SSS2,,lga,Abeokuta North,South West,Ogun,Abeokuta North,,,39,39,1,8,4,39.0,4.875,9.75,0,0,4,0,0,4,26.0
+2024/2025,Male,Disabled,Private,SSS,SSS3,,lga,Abeokuta North,South West,Ogun,Abeokuta North,,,37,37,1,4,4,37.0,9.25,9.25,0,0,4,0,0,4,36.0
+2024/2025,Male,Disabled,Private,Vocational,Tech/Voc,,lga,Abeokuta North,South West,Ogun,Abeokuta North,,,9,0,0,4,4,0.0,2.25,2.25,0,0,4,0,0,4,36.0
+2024/2025,Male,Disabled,Public,Adult & Non-Formal,IQS/IQTE,,lga,Abeokuta North,South West,Ogun,Abeokuta North,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,Disabled,Public,JSS,JSS1,JSS1,lga,Abeokuta North,South West,Ogun,Abeokuta North,,,51,0,1,8,4,51.0,6.375,12.75,0,0,4,0,0,4,26.0
+2024/2025,Male,Disabled,Public,JSS,JSS2,,lga,Abeokuta North,South West,Ogun,Abeokuta North,,,48,0,1,8,4,48.0,6.0,12.0,0,0,4,0,0,4,26.0
+2024/2025,Male,Disabled,Public,JSS,JSS3,,lga,Abeokuta North,South West,Ogun,Abeokuta North,,,46,0,1,4,4,46.0,11.5,11.5,0,0,4,0,0,4,36.0
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Abeokuta North,South West,Ogun,Abeokuta North,,,151,0,3,20,16,50.3333,7.55,9.4375,4,0,12,4,0,20,40.8
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 2,,lga,Abeokuta North,South West,Ogun,Abeokuta North,,,145,0,3,28,16,48.3333,5.1786,9.0625,4,0,8,4,0,20,28.57
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 3,,lga,Abeokuta North,South West,Ogun,Abeokuta North,,,141,0,3,24,16,47.0,5.875,8.8125,4,0,12,4,0,20,36.0
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 4,,lga,Abeokuta North,South West,Ogun,Abeokuta North,,,137,0,3,20,16,45.6667,6.85,8.5625,4,0,8,4,0,16,32.8
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 5,,lga,Abeokuta North,South West,Ogun,Abeokuta North,,,137,0,3,24,16,45.6667,5.7083,8.5625,4,0,8,4,0,20,32.0
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 6,,lga,Abeokuta North,South West,Ogun,Abeokuta North,,,137,0,3,24,16,45.6667,5.7083,8.5625,4,0,12,4,0,20,36.0
+2024/2025,Male,Disabled,Public,SSS,SSS1,SSS1,lga,Abeokuta North,South West,Ogun,Abeokuta North,,,46,46,1,8,4,46.0,5.75,11.5,0,0,4,0,0,8,36.0
+2024/2025,Male,Disabled,Public,SSS,SSS2,,lga,Abeokuta North,South West,Ogun,Abeokuta North,,,42,42,1,4,4,42.0,10.5,10.5,0,0,4,0,0,4,36.0
+2024/2025,Male,Disabled,Public,SSS,SSS3,,lga,Abeokuta North,South West,Ogun,Abeokuta North,,,40,40,1,4,4,40.0,10.0,10.0,0,0,4,0,0,4,36.0
+2024/2025,Male,Disabled,Public,Vocational,Tech/Voc,,lga,Abeokuta North,South West,Ogun,Abeokuta North,,,9,0,0,4,4,0.0,2.25,2.25,0,0,4,0,0,4,36.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal,IQS/IQTE,,lga,Abeokuta South,South West,Ogun,Abeokuta South,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,ALL,Private,JSS,JSS1,JSS1,lga,Abeokuta South,South West,Ogun,Abeokuta South,,,1045,0,27,155,36,38.7037,6.7419,29.0278,40,12,20,20,0,131,35.97
+2024/2025,Female,ALL,Private,JSS,JSS2,,lga,Abeokuta South,South West,Ogun,Abeokuta South,,,985,0,25,178,32,39.4,5.5337,30.7812,32,12,20,32,0,143,34.62
+2024/2025,Female,ALL,Private,JSS,JSS3,,lga,Abeokuta South,South West,Ogun,Abeokuta South,,,956,0,24,155,32,39.8333,6.1677,29.875,28,12,24,24,0,111,34.77
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Abeokuta South,South West,Ogun,Abeokuta South,,,2966,0,75,618,127,39.5467,4.7994,23.3543,139,44,75,71,4,436,32.63
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 2,,lga,Abeokuta South,South West,Ogun,Abeokuta South,,,2850,0,72,515,123,39.5833,5.534,23.1707,103,48,71,71,4,373,32.74
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 3,,lga,Abeokuta South,South West,Ogun,Abeokuta South,,,2766,0,70,456,119,39.5143,6.0658,23.2437,103,36,91,63,4,293,34.7
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 4,,lga,Abeokuta South,South West,Ogun,Abeokuta South,,,2683,0,68,531,115,39.4559,5.0527,23.3304,99,44,83,59,4,404,34.87
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 5,,lga,Abeokuta South,South West,Ogun,Abeokuta South,,,2700,0,69,511,115,39.1304,5.2838,23.4783,95,40,59,71,4,444,34.07
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 6,,lga,Abeokuta South,South West,Ogun,Abeokuta South,,,2700,0,69,496,115,39.1304,5.4435,23.4783,111,32,63,75,4,444,36.28
+2024/2025,Female,ALL,Private,SSS,SSS1,SSS1,lga,Abeokuta South,South West,Ogun,Abeokuta South,,,866,866,22,115,52,39.3636,7.5304,16.6538,24,8,28,16,0,75,30.55
+2024/2025,Female,ALL,Private,SSS,SSS2,,lga,Abeokuta South,South West,Ogun,Abeokuta South,,,793,793,20,151,44,39.65,5.2517,18.0227,28,12,24,24,0,119,33.15
+2024/2025,Female,ALL,Private,SSS,SSS3,,lga,Abeokuta South,South West,Ogun,Abeokuta South,,,746,746,19,139,44,39.2632,5.3669,16.9545,36,8,24,20,0,111,34.9
+2024/2025,Female,ALL,Private,Vocational,Tech/Voc,,lga,Abeokuta South,South West,Ogun,Abeokuta South,,,102,0,3,24,4,34.0,4.25,25.5,4,0,4,4,0,20,40.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal,IQS/IQTE,,lga,Abeokuta South,South West,Ogun,Abeokuta South,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,ALL,Public,JSS,JSS1,JSS1,lga,Abeokuta South,South West,Ogun,Abeokuta South,,,1132,0,22,178,40,51.4545,6.3596,28.3,44,12,28,24,0,119,34.31
+2024/2025,Female,ALL,Public,JSS,JSS2,,lga,Abeokuta South,South West,Ogun,Abeokuta South,,,1068,0,20,111,36,53.4,9.6216,29.6667,24,8,24,16,0,91,36.24
+2024/2025,Female,ALL,Public,JSS,JSS3,,lga,Abeokuta South,South West,Ogun,Abeokuta South,,,1035,0,20,123,36,51.75,8.4146,28.75,24,8,24,20,0,103,36.22
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Abeokuta South,South West,Ogun,Abeokuta South,,,3214,0,61,630,254,52.6885,5.1016,12.6535,159,40,178,99,4,428,35.2
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 2,,lga,Abeokuta South,South West,Ogun,Abeokuta South,,,3087,0,59,444,242,52.322,6.9527,12.7562,107,36,174,59,4,281,34.15
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 3,,lga,Abeokuta South,South West,Ogun,Abeokuta South,,,2997,0,57,539,234,52.5789,5.5603,12.8077,115,32,127,75,4,511,36.62
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 4,,lga,Abeokuta South,South West,Ogun,Abeokuta South,,,2907,0,56,551,230,51.9107,5.2759,12.6391,99,40,135,71,4,373,30.93
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 5,,lga,Abeokuta South,South West,Ogun,Abeokuta South,,,2925,0,56,464,230,52.2321,6.3039,12.7174,99,32,170,52,4,388,37.26
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 6,,lga,Abeokuta South,South West,Ogun,Abeokuta South,,,2925,0,56,448,230,52.2321,6.529,12.7174,95,36,119,63,4,293,30.61
+2024/2025,Female,ALL,Public,SSS,SSS1,SSS1,lga,Abeokuta South,South West,Ogun,Abeokuta South,,,938,938,18,147,71,52.1111,6.381,13.2113,36,12,44,20,0,107,34.32
+2024/2025,Female,ALL,Public,SSS,SSS2,,lga,Abeokuta South,South West,Ogun,Abeokuta South,,,860,860,16,99,63,53.75,8.6869,13.6508,24,8,44,16,0,87,38.84
+2024/2025,Female,ALL,Public,SSS,SSS3,,lga,Abeokuta South,South West,Ogun,Abeokuta South,,,808,808,15,111,59,53.8667,7.2793,13.6949,24,8,36,12,0,75,31.74
+2024/2025,Female,ALL,Public,Vocational,Tech/Voc,,lga,Abeokuta South,South West,Ogun,Abeokuta South,,,111,0,2,28,8,55.5,3.9643,13.875,4,4,4,4,0,24,33.14
+2024/2025,Male,ALL,Private,Adult & Non-Formal,IQS/IQTE,,lga,Abeokuta South,South West,Ogun,Abeokuta South,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,ALL,Private,JSS,JSS1,JSS1,lga,Abeokuta South,South West,Ogun,Abeokuta South,,,968,0,25,143,32,38.72,6.7692,30.25,36,12,16,16,0,119,34.44
+2024/2025,Male,ALL,Private,JSS,JSS2,,lga,Abeokuta South,South West,Ogun,Abeokuta South,,,913,0,23,166,32,39.6957,5.5,28.5312,32,12,20,28,0,135,35.05
+2024/2025,Male,ALL,Private,JSS,JSS3,,lga,Abeokuta South,South West,Ogun,Abeokuta South,,,885,0,22,143,32,40.2273,6.1888,27.6562,24,12,24,20,0,103,34.33
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Abeokuta South,South West,Ogun,Abeokuta South,,,2884,0,73,603,123,39.5068,4.7828,23.4472,135,40,75,71,4,428,33.02
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 2,,lga,Abeokuta South,South West,Ogun,Abeokuta South,,,2771,0,70,503,119,39.5857,5.5089,23.2857,99,44,67,71,4,365,32.44
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 3,,lga,Abeokuta South,South West,Ogun,Abeokuta South,,,2690,0,68,444,115,39.5588,6.0586,23.3913,99,36,87,63,4,285,34.57
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 4,,lga,Abeokuta South,South West,Ogun,Abeokuta South,,,2609,0,66,515,111,39.5303,5.066,23.5045,95,44,83,55,4,392,35.2
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 5,,lga,Abeokuta South,South West,Ogun,Abeokuta South,,,2626,0,67,496,111,39.194,5.2944,23.6577,91,40,55,67,4,428,33.63
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 6,,lga,Abeokuta South,South West,Ogun,Abeokuta South,,,2626,0,67,480,111,39.194,5.4708,23.6577,107,32,63,71,4,428,36.48
+2024/2025,Male,ALL,Private,SSS,SSS1,SSS1,lga,Abeokuta South,South West,Ogun,Abeokuta South,,,880,880,22,119,52,40.0,7.395,16.9231,24,8,28,16,0,79,30.48
+2024/2025,Male,ALL,Private,SSS,SSS2,,lga,Abeokuta South,South West,Ogun,Abeokuta South,,,806,806,20,155,48,40.3,5.2,16.7917,28,12,28,24,0,119,33.13
+2024/2025,Male,ALL,Private,SSS,SSS3,,lga,Abeokuta South,South West,Ogun,Abeokuta South,,,758,758,19,139,44,39.8947,5.4532,17.2273,36,8,24,20,0,111,34.9
+2024/2025,Male,ALL,Private,Vocational,Tech/Voc,,lga,Abeokuta South,South West,Ogun,Abeokuta South,,,173,0,4,40,8,43.25,4.325,21.625,8,4,4,4,0,36,34.4
+2024/2025,Male,ALL,Public,Adult & Non-Formal,IQS/IQTE,,lga,Abeokuta South,South West,Ogun,Abeokuta South,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,ALL,Public,JSS,JSS1,JSS1,lga,Abeokuta South,South West,Ogun,Abeokuta South,,,1049,0,20,166,36,52.45,6.3193,29.1389,44,12,24,24,0,111,34.48
+2024/2025,Male,ALL,Public,JSS,JSS2,,lga,Abeokuta South,South West,Ogun,Abeokuta South,,,989,0,19,103,32,52.0526,9.6019,30.9062,24,8,20,16,0,87,36.77
+2024/2025,Male,ALL,Public,JSS,JSS3,,lga,Abeokuta South,South West,Ogun,Abeokuta South,,,959,0,18,115,32,53.2778,8.3391,29.9688,20,8,20,16,0,95,34.41
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Abeokuta South,South West,Ogun,Abeokuta South,,,3125,0,60,614,246,52.0833,5.0896,12.7033,155,40,170,95,4,416,34.99
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 2,,lga,Abeokuta South,South West,Ogun,Abeokuta South,,,3002,0,57,432,234,52.6667,6.9491,12.8291,103,36,166,59,4,274,34.0
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 3,,lga,Abeokuta South,South West,Ogun,Abeokuta South,,,2914,0,56,523,230,52.0357,5.5717,12.6696,111,32,127,75,4,496,36.8
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 4,,lga,Abeokuta South,South West,Ogun,Abeokuta South,,,2827,0,54,535,222,52.3519,5.2841,12.7342,99,40,131,71,4,361,31.18
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 5,,lga,Abeokuta South,South West,Ogun,Abeokuta South,,,2844,0,54,452,222,52.6667,6.292,12.8108,95,32,166,52,4,381,37.47
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 6,,lga,Abeokuta South,South West,Ogun,Abeokuta South,,,2844,0,54,436,222,52.6667,6.5229,12.8108,95,36,115,63,4,285,30.87
+2024/2025,Male,ALL,Public,SSS,SSS1,SSS1,lga,Abeokuta South,South West,Ogun,Abeokuta South,,,953,953,18,147,71,52.9444,6.483,13.4225,36,12,44,20,0,107,34.32
+2024/2025,Male,ALL,Public,SSS,SSS2,,lga,Abeokuta South,South West,Ogun,Abeokuta South,,,874,874,17,99,67,51.4118,8.8283,13.0448,24,8,48,16,0,87,39.13
+2024/2025,Male,ALL,Public,SSS,SSS3,,lga,Abeokuta South,South West,Ogun,Abeokuta South,,,821,821,16,111,63,51.3125,7.3964,13.0317,24,8,40,12,0,75,32.14
+2024/2025,Male,ALL,Public,Vocational,Tech/Voc,,lga,Abeokuta South,South West,Ogun,Abeokuta South,,,188,0,4,44,16,47.0,4.2727,11.75,8,4,8,8,0,36,33.45
+2024/2025,Female,Disabled,Private,Adult & Non-Formal,IQS/IQTE,,lga,Abeokuta South,South West,Ogun,Abeokuta South,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,Disabled,Private,JSS,JSS1,JSS1,lga,Abeokuta South,South West,Ogun,Abeokuta South,,,68,0,2,12,4,34.0,5.6667,17.0,4,0,4,0,0,12,45.33
+2024/2025,Female,Disabled,Private,JSS,JSS2,,lga,Abeokuta South,South West,Ogun,Abeokuta South,,,64,0,2,12,4,32.0,5.3333,16.0,4,0,4,4,0,8,44.0
+2024/2025,Female,Disabled,Private,JSS,JSS3,,lga,Abeokuta South,South West,Ogun,Abeokuta South,,,62,0,2,12,4,31.0,5.1667,15.5,4,0,4,0,0,8,38.67
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Abeokuta South,South West,Ogun,Abeokuta South,,,193,0,5,40,8,38.6,4.825,24.125,8,4,4,4,0,28,30.4
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 2,,lga,Abeokuta South,South West,Ogun,Abeokuta South,,,185,0,5,32,8,37.0,5.7812,23.125,8,4,4,4,0,24,33.5
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 3,,lga,Abeokuta South,South West,Ogun,Abeokuta South,,,180,0,5,28,8,36.0,6.4286,22.5,8,4,8,4,0,16,39.43
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 4,,lga,Abeokuta South,South West,Ogun,Abeokuta South,,,175,0,4,36,8,43.75,4.8611,21.875,8,4,4,4,0,28,32.89
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 5,,lga,Abeokuta South,South West,Ogun,Abeokuta South,,,176,0,4,32,8,44.0,5.5,22.0,4,4,4,4,0,28,32.5
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 6,,lga,Abeokuta South,South West,Ogun,Abeokuta South,,,175,0,4,32,8,43.75,5.4688,21.875,8,4,4,4,0,28,36.0
+2024/2025,Female,Disabled,Private,SSS,SSS1,SSS1,lga,Abeokuta South,South West,Ogun,Abeokuta South,,,56,56,1,8,4,56.0,7.0,14.0,0,0,4,0,0,4,26.0
+2024/2025,Female,Disabled,Private,SSS,SSS2,,lga,Abeokuta South,South West,Ogun,Abeokuta South,,,51,51,1,8,4,51.0,6.375,12.75,0,0,4,0,0,8,36.0
+2024/2025,Female,Disabled,Private,SSS,SSS3,,lga,Abeokuta South,South West,Ogun,Abeokuta South,,,48,48,1,8,4,48.0,6.0,12.0,0,0,4,0,0,8,36.0
+2024/2025,Female,Disabled,Private,Vocational,Tech/Voc,,lga,Abeokuta South,South West,Ogun,Abeokuta South,,,7,0,0,4,4,0.0,1.75,1.75,0,0,4,0,0,4,36.0
+2024/2025,Female,Disabled,Public,Adult & Non-Formal,IQS/IQTE,,lga,Abeokuta South,South West,Ogun,Abeokuta South,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,Disabled,Public,JSS,JSS1,JSS1,lga,Abeokuta South,South West,Ogun,Abeokuta South,,,74,0,1,12,4,74.0,6.1667,18.5,4,0,4,0,0,8,38.67
+2024/2025,Female,Disabled,Public,JSS,JSS2,,lga,Abeokuta South,South West,Ogun,Abeokuta South,,,69,0,1,8,4,69.0,8.625,17.25,0,0,4,0,0,8,36.0
+2024/2025,Female,Disabled,Public,JSS,JSS3,,lga,Abeokuta South,South West,Ogun,Abeokuta South,,,67,0,1,8,4,67.0,8.375,16.75,0,0,4,0,0,8,36.0
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Abeokuta South,South West,Ogun,Abeokuta South,,,209,0,4,40,16,52.25,5.225,13.0625,12,4,12,8,0,28,38.8
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 2,,lga,Abeokuta South,South West,Ogun,Abeokuta South,,,201,0,4,28,16,50.25,7.1786,12.5625,8,4,12,4,0,16,35.43
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 3,,lga,Abeokuta South,South West,Ogun,Abeokuta South,,,195,0,4,36,16,48.75,5.4167,12.1875,8,4,8,4,0,36,37.33
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 4,,lga,Abeokuta South,South West,Ogun,Abeokuta South,,,189,0,4,36,16,47.25,5.25,11.8125,8,4,8,4,0,24,30.67
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 5,,lga,Abeokuta South,South West,Ogun,Abeokuta South,,,190,0,4,32,16,47.5,5.9375,11.875,8,4,12,4,0,28,40.0
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 6,,lga,Abeokuta South,South West,Ogun,Abeokuta South,,,190,0,4,28,16,47.5,6.7857,11.875,4,4,8,4,0,20,30.29
+2024/2025,Female,Disabled,Public,SSS,SSS1,SSS1,lga,Abeokuta South,South West,Ogun,Abeokuta South,,,61,61,1,8,4,61.0,7.625,15.25,0,0,4,0,0,4,26.0
+2024/2025,Female,Disabled,Public,SSS,SSS2,,lga,Abeokuta South,South West,Ogun,Abeokuta South,,,56,56,1,8,4,56.0,7.0,14.0,0,0,4,0,0,8,36.0
+2024/2025,Female,Disabled,Public,SSS,SSS3,,lga,Abeokuta South,South West,Ogun,Abeokuta South,,,53,53,1,8,4,53.0,6.625,13.25,0,0,4,0,0,4,26.0
+2024/2025,Female,Disabled,Public,Vocational,Tech/Voc,,lga,Abeokuta South,South West,Ogun,Abeokuta South,,,7,0,0,4,4,0.0,1.75,1.75,0,0,4,0,0,4,36.0
+2024/2025,Male,Disabled,Private,Adult & Non-Formal,IQS/IQTE,,lga,Abeokuta South,South West,Ogun,Abeokuta South,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,Disabled,Private,JSS,JSS1,JSS1,lga,Abeokuta South,South West,Ogun,Abeokuta South,,,63,0,2,8,4,31.5,7.875,15.75,4,0,4,0,0,8,50.0
+2024/2025,Male,Disabled,Private,JSS,JSS2,,lga,Abeokuta South,South West,Ogun,Abeokuta South,,,59,0,2,12,4,29.5,4.9167,14.75,4,0,4,4,0,8,44.0
+2024/2025,Male,Disabled,Private,JSS,JSS3,,lga,Abeokuta South,South West,Ogun,Abeokuta South,,,58,0,1,8,4,58.0,7.25,14.5,0,0,4,0,0,4,26.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Abeokuta South,South West,Ogun,Abeokuta South,,,188,0,5,40,8,37.6,4.7,23.5,8,4,4,4,0,28,30.4
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 2,,lga,Abeokuta South,South West,Ogun,Abeokuta South,,,180,0,5,32,8,36.0,5.625,22.5,8,4,4,4,0,24,33.5
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 3,,lga,Abeokuta South,South West,Ogun,Abeokuta South,,,175,0,4,28,8,43.75,6.25,21.875,8,4,8,4,0,16,39.43
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 4,,lga,Abeokuta South,South West,Ogun,Abeokuta South,,,170,0,4,32,8,42.5,5.3125,21.25,4,4,4,4,0,24,30.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 5,,lga,Abeokuta South,South West,Ogun,Abeokuta South,,,171,0,4,32,8,42.75,5.3438,21.375,4,4,4,4,0,28,32.5
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 6,,lga,Abeokuta South,South West,Ogun,Abeokuta South,,,171,0,4,32,8,42.75,5.3438,21.375,8,4,4,4,0,28,36.0
+2024/2025,Male,Disabled,Private,SSS,SSS1,SSS1,lga,Abeokuta South,South West,Ogun,Abeokuta South,,,57,57,1,8,4,57.0,7.125,14.25,0,0,4,0,0,4,26.0
+2024/2025,Male,Disabled,Private,SSS,SSS2,,lga,Abeokuta South,South West,Ogun,Abeokuta South,,,53,53,1,12,4,53.0,4.4167,13.25,4,0,4,0,0,8,38.67
+2024/2025,Male,Disabled,Private,SSS,SSS3,,lga,Abeokuta South,South West,Ogun,Abeokuta South,,,50,50,1,8,4,50.0,6.25,12.5,0,0,4,0,0,8,36.0
+2024/2025,Male,Disabled,Private,Vocational,Tech/Voc,,lga,Abeokuta South,South West,Ogun,Abeokuta South,,,11,0,0,4,4,0.0,2.75,2.75,0,0,4,0,0,4,36.0
+2024/2025,Male,Disabled,Public,Adult & Non-Formal,IQS/IQTE,,lga,Abeokuta South,South West,Ogun,Abeokuta South,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,Disabled,Public,JSS,JSS1,JSS1,lga,Abeokuta South,South West,Ogun,Abeokuta South,,,68,0,1,12,4,68.0,5.6667,17.0,4,0,4,0,0,8,38.67
+2024/2025,Male,Disabled,Public,JSS,JSS2,,lga,Abeokuta South,South West,Ogun,Abeokuta South,,,64,0,1,8,4,64.0,8.0,16.0,0,0,4,0,0,8,36.0
+2024/2025,Male,Disabled,Public,JSS,JSS3,,lga,Abeokuta South,South West,Ogun,Abeokuta South,,,63,0,1,8,4,63.0,7.875,15.75,0,0,4,0,0,8,36.0
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Abeokuta South,South West,Ogun,Abeokuta South,,,203,0,4,40,16,50.75,5.075,12.6875,12,4,12,8,0,28,38.8
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 2,,lga,Abeokuta South,South West,Ogun,Abeokuta South,,,195,0,4,28,16,48.75,6.9643,12.1875,8,4,12,4,0,16,35.43
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 3,,lga,Abeokuta South,South West,Ogun,Abeokuta South,,,189,0,4,36,16,47.25,5.25,11.8125,8,4,8,4,0,36,37.33
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 4,,lga,Abeokuta South,South West,Ogun,Abeokuta South,,,184,0,4,36,16,46.0,5.1111,11.5,8,4,8,4,0,24,30.67
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 5,,lga,Abeokuta South,South West,Ogun,Abeokuta South,,,184,0,4,28,16,46.0,6.5714,11.5,8,4,12,4,0,24,41.14
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 6,,lga,Abeokuta South,South West,Ogun,Abeokuta South,,,184,0,4,28,16,46.0,6.5714,11.5,4,4,8,4,0,20,30.29
+2024/2025,Male,Disabled,Public,SSS,SSS1,SSS1,lga,Abeokuta South,South West,Ogun,Abeokuta South,,,62,62,1,8,4,62.0,7.75,15.5,0,0,4,0,0,4,26.0
+2024/2025,Male,Disabled,Public,SSS,SSS2,,lga,Abeokuta South,South West,Ogun,Abeokuta South,,,57,57,1,8,4,57.0,7.125,14.25,0,0,4,0,0,8,36.0
+2024/2025,Male,Disabled,Public,SSS,SSS3,,lga,Abeokuta South,South West,Ogun,Abeokuta South,,,53,53,1,8,4,53.0,6.625,13.25,0,0,4,0,0,4,26.0
+2024/2025,Male,Disabled,Public,Vocational,Tech/Voc,,lga,Abeokuta South,South West,Ogun,Abeokuta South,,,12,0,0,4,4,0.0,3.0,3.0,0,0,4,0,0,4,36.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal,IQS/IQTE,,lga,Ijebu Ode,South West,Ogun,Ijebu Ode,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,ALL,Private,JSS,JSS1,JSS1,lga,Ijebu Ode,South West,Ogun,Ijebu Ode,,,1406,0,36,222,75,39.0556,6.3333,18.7467,48,16,44,28,4,178,34.33
+2024/2025,Female,ALL,Private,JSS,JSS2,,lga,Ijebu Ode,South West,Ogun,Ijebu Ode,,,1325,0,34,238,71,38.9706,5.5672,18.662,40,16,40,28,0,194,32.56
+2024/2025,Female,ALL,Private,JSS,JSS3,,lga,Ijebu Ode,South West,Ogun,Ijebu Ode,,,1285,0,33,186,67,38.9394,6.9086,19.1791,36,12,40,28,0,119,30.69
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Ijebu Ode,South West,Ogun,Ijebu Ode,,,3988,0,101,753,488,39.4851,5.2961,8.1721,147,48,285,103,4,492,30.86
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 2,,lga,Ijebu Ode,South West,Ogun,Ijebu Ode,,,3832,0,97,567,468,39.5052,6.7584,8.188,115,36,301,79,4,436,34.42
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 3,,lga,Ijebu Ode,South West,Ogun,Ijebu Ode,,,3720,0,95,571,456,39.1579,6.5149,8.1579,99,36,341,75,4,361,32.38
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 4,,lga,Ijebu Ode,South West,Ogun,Ijebu Ode,,,3607,0,92,773,440,39.2065,4.6662,8.1977,151,52,262,99,4,662,34.99
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 5,,lga,Ijebu Ode,South West,Ogun,Ijebu Ode,,,3630,0,92,496,444,39.4565,7.3185,8.1757,115,40,329,79,4,472,40.98
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 6,,lga,Ijebu Ode,South West,Ogun,Ijebu Ode,,,3630,0,92,666,444,39.4565,5.4505,8.1757,170,44,254,99,8,634,38.62
+2024/2025,Female,ALL,Private,SSS,SSS1,SSS1,lga,Ijebu Ode,South West,Ogun,Ijebu Ode,,,1164,1164,30,234,40,38.8,4.9744,29.1,40,16,28,32,4,178,34.32
+2024/2025,Female,ALL,Private,SSS,SSS2,,lga,Ijebu Ode,South West,Ogun,Ijebu Ode,,,1067,1067,27,230,36,39.5185,4.6391,29.6389,52,16,24,36,0,214,38.87
+2024/2025,Female,ALL,Private,SSS,SSS3,,lga,Ijebu Ode,South West,Ogun,Ijebu Ode,,,1002,1002,25,194,32,40.08,5.1649,31.3125,44,12,24,28,0,147,36.41
+2024/2025,Female,ALL,Private,Vocational,Tech/Voc,,lga,Ijebu Ode,South West,Ogun,Ijebu Ode,,,137,0,3,28,12,45.6667,4.8929,11.4167,4,0,8,4,0,28,36.95
+2024/2025,Female,ALL,Public,Adult & Non-Formal,IQS/IQTE,,lga,Ijebu Ode,South West,Ogun,Ijebu Ode,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,ALL,Public,JSS,JSS1,JSS1,lga,Ijebu Ode,South West,Ogun,Ijebu Ode,,,1523,0,29,218,63,52.5172,6.9862,24.1746,55,20,32,28,0,206,37.16
+2024/2025,Female,ALL,Public,JSS,JSS2,,lga,Ijebu Ode,South West,Ogun,Ijebu Ode,,,1435,0,27,222,59,53.1481,6.464,24.322,48,16,40,24,0,194,36.74
+2024/2025,Female,ALL,Public,JSS,JSS3,,lga,Ijebu Ode,South West,Ogun,Ijebu Ode,,,1392,0,27,170,55,51.5556,8.1882,25.3091,44,12,40,24,0,147,38.87
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Ijebu Ode,South West,Ogun,Ijebu Ode,,,4321,0,83,674,170,52.0602,6.411,25.4176,159,48,107,75,8,583,36.66
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 2,,lga,Ijebu Ode,South West,Ogun,Ijebu Ode,,,4151,0,79,519,163,52.5443,7.9981,25.4663,87,44,103,63,4,392,32.99
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 3,,lga,Ijebu Ode,South West,Ogun,Ijebu Ode,,,4029,0,77,622,159,52.3247,6.4775,25.3396,107,36,99,95,4,511,34.43
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 4,,lga,Ijebu Ode,South West,Ogun,Ijebu Ode,,,3908,0,75,519,155,52.1067,7.5299,25.2129,111,36,95,59,4,385,33.36
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 5,,lga,Ijebu Ode,South West,Ogun,Ijebu Ode,,,3933,0,75,733,155,52.44,5.3656,25.3742,139,48,115,87,8,607,36.5
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 6,,lga,Ijebu Ode,South West,Ogun,Ijebu Ode,,,3933,0,75,678,155,52.44,5.8009,25.3742,131,52,111,87,8,583,37.15
+2024/2025,Female,ALL,Public,SSS,SSS1,SSS1,lga,Ijebu Ode,South West,Ogun,Ijebu Ode,,,1261,1261,24,166,44,52.5417,7.5964,28.6591,32,12,32,24,0,123,34.87
+2024/2025,Female,ALL,Public,SSS,SSS2,,lga,Ijebu Ode,South West,Ogun,Ijebu Ode,,,1156,1156,22,127,40,52.5455,9.1024,28.9,28,8,28,20,0,119,39.33
+2024/2025,Female,ALL,Public,SSS,SSS3,,lga,Ijebu Ode,South West,Ogun,Ijebu Ode,,,1086,1086,21,123,36,51.7143,8.8293,30.1667,24,8,24,20,0,103,36.22
+2024/2025,Female,ALL,Public,Vocational,Tech/Voc,,lga,Ijebu Ode,South West,Ogun,Ijebu Ode,,,149,0,3,32,4,49.6667,4.6562,37.25,8,4,4,4,0,20,39.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal,IQS/IQTE,,lga,Ijebu Ode,South West,Ogun,Ijebu Ode,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,ALL,Private,JSS,JSS1,JSS1,lga,Ijebu Ode,South West,Ogun,Ijebu Ode,,,1302,0,33,206,67,39.4545,6.3204,19.4328,44,16,40,24,0,163,33.87
+2024/2025,Male,ALL,Private,JSS,JSS2,,lga,Ijebu Ode,South West,Ogun,Ijebu Ode,,,1228,0,31,222,63,39.6129,5.5315,19.4921,40,16,36,28,0,178,32.93
+2024/2025,Male,ALL,Private,JSS,JSS3,,lga,Ijebu Ode,South West,Ogun,Ijebu Ode,,,1190,0,30,174,63,39.6667,6.8391,18.8889,32,12,36,28,0,111,30.18
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Ijebu Ode,South West,Ogun,Ijebu Ode,,,3879,0,99,729,476,39.1818,5.321,8.1492,143,48,281,99,4,476,30.99
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 2,,lga,Ijebu Ode,South West,Ogun,Ijebu Ode,,,3727,0,95,551,456,39.2316,6.7641,8.1732,111,36,293,75,4,424,34.35
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 3,,lga,Ijebu Ode,South West,Ogun,Ijebu Ode,,,3617,0,92,555,440,39.3152,6.5171,8.2205,95,36,329,71,4,353,32.36
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 4,,lga,Ijebu Ode,South West,Ogun,Ijebu Ode,,,3508,0,89,753,428,39.4157,4.6587,8.1963,151,52,254,95,4,646,35.12
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 5,,lga,Ijebu Ode,South West,Ogun,Ijebu Ode,,,3530,0,90,480,432,39.2222,7.3542,8.1713,111,40,321,79,4,456,41.08
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 6,,lga,Ijebu Ode,South West,Ogun,Ijebu Ode,,,3530,0,90,646,432,39.2222,5.4644,8.1713,166,44,246,95,8,614,38.6
+2024/2025,Male,ALL,Private,SSS,SSS1,SSS1,lga,Ijebu Ode,South West,Ogun,Ijebu Ode,,,1183,1183,30,238,40,39.4333,4.9706,29.575,40,16,28,32,4,182,34.27
+2024/2025,Male,ALL,Private,SSS,SSS2,,lga,Ijebu Ode,South West,Ogun,Ijebu Ode,,,1085,1085,28,234,36,38.75,4.6368,30.1389,55,16,24,40,0,218,39.48
+2024/2025,Male,ALL,Private,SSS,SSS3,,lga,Ijebu Ode,South West,Ogun,Ijebu Ode,,,1019,1019,26,198,36,39.1923,5.1465,28.3056,48,12,24,28,0,151,35.55
+2024/2025,Male,ALL,Private,Vocational,Tech/Voc,,lga,Ijebu Ode,South West,Ogun,Ijebu Ode,,,233,0,6,52,24,38.8333,4.4808,9.7083,12,4,12,4,0,48,35.08
+2024/2025,Male,ALL,Public,Adult & Non-Formal,IQS/IQTE,,lga,Ijebu Ode,South West,Ogun,Ijebu Ode,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,ALL,Public,JSS,JSS1,JSS1,lga,Ijebu Ode,South West,Ogun,Ijebu Ode,,,1411,0,27,202,59,52.2593,6.9851,23.9153,52,16,32,28,0,190,37.63
+2024/2025,Male,ALL,Public,JSS,JSS2,,lga,Ijebu Ode,South West,Ogun,Ijebu Ode,,,1330,0,25,206,55,53.2,6.4563,24.1818,44,16,36,24,0,178,36.29
+2024/2025,Male,ALL,Public,JSS,JSS3,,lga,Ijebu Ode,South West,Ogun,Ijebu Ode,,,1290,0,25,159,52,51.6,8.1132,24.8077,40,12,40,24,0,135,39.61
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Ijebu Ode,South West,Ogun,Ijebu Ode,,,4202,0,80,654,166,52.525,6.4251,25.3133,155,48,107,75,8,567,37.05
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 2,,lga,Ijebu Ode,South West,Ogun,Ijebu Ode,,,4037,0,77,507,159,52.4286,7.9625,25.3899,87,44,99,63,4,385,33.06
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 3,,lga,Ijebu Ode,South West,Ogun,Ijebu Ode,,,3919,0,75,607,155,52.2533,6.4563,25.2839,107,36,95,95,4,499,34.53
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 4,,lga,Ijebu Ode,South West,Ogun,Ijebu Ode,,,3800,0,73,507,151,52.0548,7.4951,25.1656,107,36,91,59,4,377,33.22
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 5,,lga,Ijebu Ode,South West,Ogun,Ijebu Ode,,,3824,0,73,714,151,52.3836,5.3557,25.3245,139,48,111,83,8,591,36.55
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 6,,lga,Ijebu Ode,South West,Ogun,Ijebu Ode,,,3824,0,73,658,151,52.3836,5.8116,25.3245,127,52,107,83,4,567,37.01
+2024/2025,Male,ALL,Public,SSS,SSS1,SSS1,lga,Ijebu Ode,South West,Ogun,Ijebu Ode,,,1282,1282,25,166,44,51.28,7.7229,29.1364,32,12,32,24,0,123,34.87
+2024/2025,Male,ALL,Public,SSS,SSS2,,lga,Ijebu Ode,South West,Ogun,Ijebu Ode,,,1175,1175,22,131,40,53.4091,8.9695,29.375,28,12,28,20,0,123,39.44
+2024/2025,Male,ALL,Public,SSS,SSS3,,lga,Ijebu Ode,South West,Ogun,Ijebu Ode,,,1104,1104,21,123,36,52.5714,8.9756,30.6667,24,8,24,20,0,103,36.22
+2024/2025,Male,ALL,Public,Vocational,Tech/Voc,,lga,Ijebu Ode,South West,Ogun,Ijebu Ode,,,253,0,5,55,8,50.6,4.6,31.625,12,4,4,8,0,36,30.0
+2024/2025,Female,Disabled,Private,Adult & Non-Formal,IQS/IQTE,,lga,Ijebu Ode,South West,Ogun,Ijebu Ode,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,Disabled,Private,JSS,JSS1,JSS1,lga,Ijebu Ode,South West,Ogun,Ijebu Ode,,,92,0,2,16,4,46.0,5.75,23.0,4,0,4,0,0,12,38.0
+2024/2025,Female,Disabled,Private,JSS,JSS2,,lga,Ijebu Ode,South West,Ogun,Ijebu Ode,,,86,0,2,16,4,43.0,5.375,21.5,4,0,4,0,0,12,38.0
+2024/2025,Female,Disabled,Private,JSS,JSS3,,lga,Ijebu Ode,South West,Ogun,Ijebu Ode,,,84,0,2,12,4,42.0,7.0,21.0,4,0,4,0,0,8,38.67
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Ijebu Ode,South West,Ogun,Ijebu Ode,,,259,0,7,48,32,37.0,5.3958,8.0938,8,4,20,8,0,32,31.67
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 2,,lga,Ijebu Ode,South West,Ogun,Ijebu Ode,,,249,0,6,36,32,41.5,6.9167,7.7812,8,4,20,4,0,28,34.89
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 3,,lga,Ijebu Ode,South West,Ogun,Ijebu Ode,,,241,0,6,36,28,40.1667,6.6944,8.6071,8,4,20,4,0,24,34.1
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 4,,lga,Ijebu Ode,South West,Ogun,Ijebu Ode,,,235,0,6,52,28,39.1667,4.5192,8.3929,12,4,16,8,0,44,35.91
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 5,,lga,Ijebu Ode,South West,Ogun,Ijebu Ode,,,236,0,6,32,28,39.3333,7.375,8.4286,8,4,20,4,0,32,41.93
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 6,,lga,Ijebu Ode,South West,Ogun,Ijebu Ode,,,236,0,6,44,28,39.3333,5.3636,8.4286,12,4,16,8,0,40,38.96
+2024/2025,Female,Disabled,Private,SSS,SSS1,SSS1,lga,Ijebu Ode,South West,Ogun,Ijebu Ode,,,76,76,2,16,4,38.0,4.75,19.0,4,0,4,4,0,12,42.0
+2024/2025,Female,Disabled,Private,SSS,SSS2,,lga,Ijebu Ode,South West,Ogun,Ijebu Ode,,,69,69,2,16,4,34.5,4.3125,17.25,4,0,4,4,0,16,47.0
+2024/2025,Female,Disabled,Private,SSS,SSS3,,lga,Ijebu Ode,South West,Ogun,Ijebu Ode,,,65,65,2,12,4,32.5,5.4167,16.25,4,0,4,0,0,8,38.67
+2024/2025,Female,Disabled,Private,Vocational,Tech/Voc,,lga,Ijebu Ode,South West,Ogun,Ijebu Ode,,,9,0,0,4,4,0.0,2.25,2.25,0,0,4,0,0,4,36.0
+2024/2025,Female,Disabled,Public,Adult & Non-Formal,IQS/IQTE,,lga,Ijebu Ode,South West,Ogun,Ijebu Ode,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,Disabled,Public,JSS,JSS1,JSS1,lga,Ijebu Ode,South West,Ogun,Ijebu Ode,,,99,0,2,16,4,49.5,6.1875,24.75,4,0,4,4,0,16,47.0
+2024/2025,Female,Disabled,Public,JSS,JSS2,,lga,Ijebu Ode,South West,Ogun,Ijebu Ode,,,93,0,2,16,4,46.5,5.8125,23.25,4,0,4,0,0,12,38.0
+2024/2025,Female,Disabled,Public,JSS,JSS3,,lga,Ijebu Ode,South West,Ogun,Ijebu Ode,,,90,0,2,12,4,45.0,7.5,22.5,4,0,4,0,0,12,45.33
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Ijebu Ode,South West,Ogun,Ijebu Ode,,,281,0,5,44,12,56.2,6.3864,23.4167,12,4,8,4,0,40,39.03
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 2,,lga,Ijebu Ode,South West,Ogun,Ijebu Ode,,,270,0,5,36,12,54.0,7.5,22.5,8,4,8,4,0,28,35.56
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 3,,lga,Ijebu Ode,South West,Ogun,Ijebu Ode,,,262,0,5,40,12,52.4,6.55,21.8333,8,4,8,8,0,32,36.67
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 4,,lga,Ijebu Ode,South West,Ogun,Ijebu Ode,,,254,0,5,36,12,50.8,7.0556,21.1667,8,4,8,4,0,28,35.56
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 5,,lga,Ijebu Ode,South West,Ogun,Ijebu Ode,,,256,0,5,48,12,51.2,5.3333,21.3333,8,4,8,4,0,40,34.33
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 6,,lga,Ijebu Ode,South West,Ogun,Ijebu Ode,,,256,0,5,44,12,51.2,5.8182,21.3333,8,4,8,4,0,36,34.67
+2024/2025,Female,Disabled,Public,SSS,SSS1,SSS1,lga,Ijebu Ode,South West,Ogun,Ijebu Ode,,,82,82,2,12,4,41.0,6.8333,20.5,4,0,4,0,0,8,38.67
+2024/2025,Female,Disabled,Public,SSS,SSS2,,lga,Ijebu Ode,South West,Ogun,Ijebu Ode,,,75,75,1,8,4,75.0,9.375,18.75,0,0,4,0,0,8,36.0
+2024/2025,Female,Disabled,Public,SSS,SSS3,,lga,Ijebu Ode,South West,Ogun,Ijebu Ode,,,71,71,1,8,4,71.0,8.875,17.75,0,0,4,0,0,8,36.0
+2024/2025,Female,Disabled,Public,Vocational,Tech/Voc,,lga,Ijebu Ode,South West,Ogun,Ijebu Ode,,,10,0,0,4,4,0.0,2.5,2.5,0,0,4,0,0,4,36.0
+2024/2025,Male,Disabled,Private,Adult & Non-Formal,IQS/IQTE,,lga,Ijebu Ode,South West,Ogun,Ijebu Ode,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,Disabled,Private,JSS,JSS1,JSS1,lga,Ijebu Ode,South West,Ogun,Ijebu Ode,,,85,0,2,12,4,42.5,7.0833,21.25,4,0,4,0,0,8,38.67
+2024/2025,Male,Disabled,Private,JSS,JSS2,,lga,Ijebu Ode,South West,Ogun,Ijebu Ode,,,80,0,2,16,4,40.0,5.0,20.0,4,0,4,0,0,12,38.0
+2024/2025,Male,Disabled,Private,JSS,JSS3,,lga,Ijebu Ode,South West,Ogun,Ijebu Ode,,,77,0,2,12,4,38.5,6.4167,19.25,4,0,4,0,0,8,38.67
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Ijebu Ode,South West,Ogun,Ijebu Ode,,,252,0,6,48,32,42.0,5.25,7.875,8,4,20,8,0,32,31.67
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 2,,lga,Ijebu Ode,South West,Ogun,Ijebu Ode,,,242,0,6,36,28,40.3333,6.7222,8.6429,8,4,16,4,0,28,34.03
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 3,,lga,Ijebu Ode,South West,Ogun,Ijebu Ode,,,235,0,6,36,28,39.1667,6.5278,8.3929,8,4,20,4,0,24,34.1
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 4,,lga,Ijebu Ode,South West,Ogun,Ijebu Ode,,,228,0,6,48,28,38.0,4.75,8.1429,8,4,16,8,0,40,34.14
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 5,,lga,Ijebu Ode,South West,Ogun,Ijebu Ode,,,230,0,6,32,28,38.3333,7.1875,8.2143,8,4,20,4,0,32,41.93
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 6,,lga,Ijebu Ode,South West,Ogun,Ijebu Ode,,,230,0,6,44,28,38.3333,5.2273,8.2143,12,4,16,8,0,40,38.96
+2024/2025,Male,Disabled,Private,SSS,SSS1,SSS1,lga,Ijebu Ode,South West,Ogun,Ijebu Ode,,,77,77,2,16,4,38.5,4.8125,19.25,4,0,4,4,0,12,42.0
+2024/2025,Male,Disabled,Private,SSS,SSS2,,lga,Ijebu Ode,South West,Ogun,Ijebu Ode,,,71,71,2,16,4,35.5,4.4375,17.75,4,0,4,4,0,16,47.0
+2024/2025,Male,Disabled,Private,SSS,SSS3,,lga,Ijebu Ode,South West,Ogun,Ijebu Ode,,,66,66,2,12,4,33.0,5.5,16.5,4,0,4,0,0,8,38.67
+2024/2025,Male,Disabled,Private,Vocational,Tech/Voc,,lga,Ijebu Ode,South West,Ogun,Ijebu Ode,,,15,0,0,4,4,0.0,3.75,3.75,0,0,4,0,0,4,36.0
+2024/2025,Male,Disabled,Public,Adult & Non-Formal,IQS/IQTE,,lga,Ijebu Ode,South West,Ogun,Ijebu Ode,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,Disabled,Public,JSS,JSS1,JSS1,lga,Ijebu Ode,South West,Ogun,Ijebu Ode,,,92,0,2,12,4,46.0,7.6667,23.0,4,0,4,0,0,12,45.33
+2024/2025,Male,Disabled,Public,JSS,JSS2,,lga,Ijebu Ode,South West,Ogun,Ijebu Ode,,,87,0,2,12,4,43.5,7.25,21.75,4,0,4,0,0,12,45.33
+2024/2025,Male,Disabled,Public,JSS,JSS3,,lga,Ijebu Ode,South West,Ogun,Ijebu Ode,,,84,0,2,12,4,42.0,7.0,21.0,4,0,4,0,0,12,45.33
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Ijebu Ode,South West,Ogun,Ijebu Ode,,,273,0,5,44,12,54.6,6.2045,22.75,12,4,8,4,0,40,39.03
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 2,,lga,Ijebu Ode,South West,Ogun,Ijebu Ode,,,262,0,5,32,12,52.4,8.1875,21.8333,4,4,8,4,0,24,32.67
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 3,,lga,Ijebu Ode,South West,Ogun,Ijebu Ode,,,254,0,5,40,12,50.8,6.35,21.1667,8,4,8,8,0,32,36.67
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 4,,lga,Ijebu Ode,South West,Ogun,Ijebu Ode,,,247,0,5,32,8,49.4,7.7188,30.875,8,4,4,4,0,24,33.5
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 5,,lga,Ijebu Ode,South West,Ogun,Ijebu Ode,,,249,0,5,48,8,49.8,5.1875,31.125,8,4,4,4,0,40,31.67
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 6,,lga,Ijebu Ode,South West,Ogun,Ijebu Ode,,,249,0,5,44,8,49.8,5.6591,31.125,8,4,4,4,0,36,32.0
+2024/2025,Male,Disabled,Public,SSS,SSS1,SSS1,lga,Ijebu Ode,South West,Ogun,Ijebu Ode,,,84,84,2,12,4,42.0,7.0,21.0,4,0,4,0,0,8,38.67
+2024/2025,Male,Disabled,Public,SSS,SSS2,,lga,Ijebu Ode,South West,Ogun,Ijebu Ode,,,76,76,1,8,4,76.0,9.5,19.0,0,0,4,0,0,8,36.0
+2024/2025,Male,Disabled,Public,SSS,SSS3,,lga,Ijebu Ode,South West,Ogun,Ijebu Ode,,,72,72,1,8,4,72.0,9.0,18.0,0,0,4,0,0,8,36.0
+2024/2025,Male,Disabled,Public,Vocational,Tech/Voc,,lga,Ijebu Ode,South West,Ogun,Ijebu Ode,,,17,0,0,4,4,0.0,4.25,4.25,0,0,4,0,0,4,36.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal,IQS/IQTE,,lga,Remo North,South West,Ogun,Remo North,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,ALL,Private,JSS,JSS1,JSS1,lga,Remo North,South West,Ogun,Remo North,,,1132,0,29,218,63,39.0345,5.1927,17.9683,48,20,36,32,0,190,35.98
+2024/2025,Female,ALL,Private,JSS,JSS2,,lga,Remo North,South West,Ogun,Remo North,,,1068,0,27,155,59,39.5556,6.8903,18.1017,28,12,40,20,0,127,35.08
+2024/2025,Female,ALL,Private,JSS,JSS3,,lga,Remo North,South West,Ogun,Remo North,,,1035,0,26,163,59,39.8077,6.3497,17.5424,32,12,32,24,0,135,33.8
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Remo North,South West,Ogun,Remo North,,,3214,0,82,622,202,39.1951,5.1672,15.9109,151,40,147,99,4,444,36.02
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 2,,lga,Remo North,South West,Ogun,Remo North,,,3087,0,78,650,194,39.5769,4.7492,15.9124,127,52,119,99,4,472,33.21
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 3,,lga,Remo North,South West,Ogun,Remo North,,,2997,0,76,484,186,39.4342,6.1921,16.1129,119,44,111,71,4,388,35.99
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 4,,lga,Remo North,South West,Ogun,Remo North,,,2907,0,74,630,182,39.2838,4.6143,15.9725,111,40,91,87,4,579,34.31
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 5,,lga,Remo North,South West,Ogun,Remo North,,,2925,0,74,591,182,39.527,4.9492,16.0714,123,48,127,99,4,499,37.57
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 6,,lga,Remo North,South West,Ogun,Remo North,,,2925,0,74,543,182,39.527,5.3867,16.0714,127,40,91,71,4,480,35.24
+2024/2025,Female,ALL,Private,SSS,SSS1,SSS1,lga,Remo North,South West,Ogun,Remo North,,,938,938,24,178,79,39.0833,5.2697,11.8734,44,12,59,24,0,166,40.44
+2024/2025,Female,ALL,Private,SSS,SSS2,,lga,Remo North,South West,Ogun,Remo North,,,860,860,22,186,75,39.0909,4.6237,11.4667,32,16,44,28,0,151,33.6
+2024/2025,Female,ALL,Private,SSS,SSS3,,lga,Remo North,South West,Ogun,Remo North,,,808,808,21,174,67,38.4762,4.6437,12.0597,36,12,48,28,0,111,33.11
+2024/2025,Female,ALL,Private,Vocational,Tech/Voc,,lga,Remo North,South West,Ogun,Remo North,,,111,0,3,24,12,37.0,4.625,9.25,4,0,8,4,0,24,38.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal,IQS/IQTE,,lga,Remo North,South West,Ogun,Remo North,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,ALL,Public,JSS,JSS1,JSS1,lga,Remo North,South West,Ogun,Remo North,,,1227,0,23,147,59,53.3478,8.3469,20.7966,36,8,36,16,0,127,36.09
+2024/2025,Female,ALL,Public,JSS,JSS2,,lga,Remo North,South West,Ogun,Remo North,,,1157,0,22,147,55,52.5909,7.8707,21.0364,24,12,44,16,0,131,37.65
+2024/2025,Female,ALL,Public,JSS,JSS3,,lga,Remo North,South West,Ogun,Remo North,,,1122,0,21,143,52,53.4286,7.8462,21.5769,28,12,32,20,0,119,35.18
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Remo North,South West,Ogun,Remo North,,,3482,0,67,432,238,51.9701,8.0602,14.6303,79,28,147,59,4,412,37.13
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 2,,lga,Remo North,South West,Ogun,Remo North,,,3345,0,64,424,226,52.2656,7.8892,14.8009,75,32,147,67,4,353,35.51
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 3,,lga,Remo North,South West,Ogun,Remo North,,,3247,0,62,543,222,52.371,5.9797,14.6261,115,32,135,79,4,424,34.36
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 4,,lga,Remo North,South West,Ogun,Remo North,,,3149,0,60,400,214,52.4833,7.8725,14.715,95,36,123,44,4,373,37.34
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 5,,lga,Remo North,South West,Ogun,Remo North,,,3168,0,61,626,214,51.9344,5.0607,14.8037,143,44,139,79,8,496,35.53
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 6,,lga,Remo North,South West,Ogun,Remo North,,,3168,0,61,436,214,51.9344,7.2661,14.8037,87,32,127,63,4,412,37.26
+2024/2025,Female,ALL,Public,SSS,SSS1,SSS1,lga,Remo North,South West,Ogun,Remo North,,,1016,1016,19,151,79,53.4737,6.7285,12.8608,36,8,52,24,0,127,37.03
+2024/2025,Female,ALL,Public,SSS,SSS2,,lga,Remo North,South West,Ogun,Remo North,,,932,932,18,123,75,51.7778,7.5772,12.4267,32,8,48,16,0,111,38.23
+2024/2025,Female,ALL,Public,SSS,SSS3,,lga,Remo North,South West,Ogun,Remo North,,,875,875,17,95,67,51.4706,9.2105,13.0597,16,4,40,16,0,79,33.91
+2024/2025,Female,ALL,Public,Vocational,Tech/Voc,,lga,Remo North,South West,Ogun,Remo North,,,120,0,2,24,8,60.0,5.0,15.0,4,0,4,4,0,16,28.67
+2024/2025,Male,ALL,Private,Adult & Non-Formal,IQS/IQTE,,lga,Remo North,South West,Ogun,Remo North,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,ALL,Private,JSS,JSS1,JSS1,lga,Remo North,South West,Ogun,Remo North,,,1049,0,27,202,59,38.8519,5.1931,17.7797,44,16,36,32,0,178,36.74
+2024/2025,Male,ALL,Private,JSS,JSS2,,lga,Remo North,South West,Ogun,Remo North,,,989,0,25,143,55,39.56,6.9161,17.9818,28,12,36,20,0,115,35.06
+2024/2025,Male,ALL,Private,JSS,JSS3,,lga,Remo North,South West,Ogun,Remo North,,,959,0,24,151,55,39.9583,6.351,17.4364,32,8,32,20,0,127,34.62
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Remo North,South West,Ogun,Remo North,,,3124,0,79,607,194,39.5443,5.1466,16.1031,147,40,139,99,4,436,36.03
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 2,,lga,Remo North,South West,Ogun,Remo North,,,3002,0,76,630,186,39.5,4.7651,16.1398,123,48,115,95,4,456,33.17
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 3,,lga,Remo North,South West,Ogun,Remo North,,,2914,0,74,472,182,39.3784,6.1737,16.011,119,44,111,67,4,377,36.23
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 4,,lga,Remo North,South West,Ogun,Remo North,,,2826,0,72,614,178,39.25,4.6026,15.8764,107,40,87,87,4,563,34.12
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 5,,lga,Remo North,South West,Ogun,Remo North,,,2844,0,72,575,178,39.5,4.9461,15.9775,123,44,123,95,4,484,37.45
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 6,,lga,Remo North,South West,Ogun,Remo North,,,2844,0,72,527,178,39.5,5.3966,15.9775,123,36,87,67,4,468,35.01
+2024/2025,Male,ALL,Private,SSS,SSS1,SSS1,lga,Remo North,South West,Ogun,Remo North,,,953,953,24,182,83,39.7083,5.2363,11.4819,44,12,63,24,0,170,40.45
+2024/2025,Male,ALL,Private,SSS,SSS2,,lga,Remo North,South West,Ogun,Remo North,,,874,874,22,186,75,39.7273,4.6989,11.6533,32,16,44,28,0,151,33.6
+2024/2025,Male,ALL,Private,SSS,SSS3,,lga,Remo North,South West,Ogun,Remo North,,,821,821,21,178,71,39.0952,4.6124,11.5634,36,12,52,28,0,115,33.33
+2024/2025,Male,ALL,Private,Vocational,Tech/Voc,,lga,Remo North,South West,Ogun,Remo North,,,188,0,5,40,16,37.6,4.7,11.75,8,4,8,8,0,40,38.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal,IQS/IQTE,,lga,Remo North,South West,Ogun,Remo North,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,ALL,Public,JSS,JSS1,JSS1,lga,Remo North,South West,Ogun,Remo North,,,1136,0,22,135,55,51.6364,8.4148,20.6545,36,8,32,16,0,115,36.2
+2024/2025,Male,ALL,Public,JSS,JSS2,,lga,Remo North,South West,Ogun,Remo North,,,1071,0,20,139,52,53.55,7.705,20.5962,24,12,40,16,0,123,37.68
+2024/2025,Male,ALL,Public,JSS,JSS3,,lga,Remo North,South West,Ogun,Remo North,,,1039,0,20,131,52,51.95,7.9313,19.9808,28,12,32,20,0,111,36.27
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Remo North,South West,Ogun,Remo North,,,3385,0,65,420,230,52.0769,8.0595,14.7174,75,28,143,59,4,400,37.14
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 2,,lga,Remo North,South West,Ogun,Remo North,,,3252,0,62,412,222,52.4516,7.8932,14.6486,71,28,147,67,4,341,35.46
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 3,,lga,Remo North,South West,Ogun,Remo North,,,3157,0,60,527,214,52.6167,5.9905,14.7523,111,32,127,75,4,412,34.08
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 4,,lga,Remo North,South West,Ogun,Remo North,,,3062,0,59,388,206,51.8983,7.8918,14.8641,91,32,119,44,4,361,37.23
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 5,,lga,Remo North,South West,Ogun,Remo North,,,3081,0,59,610,210,52.2203,5.0508,14.6714,139,44,135,79,4,484,35.46
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 6,,lga,Remo North,South West,Ogun,Remo North,,,3081,0,59,424,210,52.2203,7.2665,14.6714,87,32,123,63,4,404,37.55
+2024/2025,Male,ALL,Public,SSS,SSS1,SSS1,lga,Remo North,South West,Ogun,Remo North,,,1033,1033,20,155,83,51.65,6.6645,12.4458,36,8,55,24,0,131,37.13
+2024/2025,Male,ALL,Public,SSS,SSS2,,lga,Remo North,South West,Ogun,Remo North,,,947,947,18,123,75,52.6111,7.6992,12.6267,32,8,48,16,0,111,38.23
+2024/2025,Male,ALL,Public,SSS,SSS3,,lga,Remo North,South West,Ogun,Remo North,,,889,889,17,95,71,52.2941,9.3579,12.5211,16,4,44,16,0,79,34.28
+2024/2025,Male,ALL,Public,Vocational,Tech/Voc,,lga,Remo North,South West,Ogun,Remo North,,,204,0,4,40,12,51.0,5.1,17.0,8,4,8,4,0,28,33.07
+2024/2025,Female,Disabled,Private,Adult & Non-Formal,IQS/IQTE,,lga,Remo North,South West,Ogun,Remo North,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,Disabled,Private,JSS,JSS1,JSS1,lga,Remo North,South West,Ogun,Remo North,,,74,0,2,16,4,37.0,4.625,18.5,4,0,4,4,0,16,47.0
+2024/2025,Female,Disabled,Private,JSS,JSS2,,lga,Remo North,South West,Ogun,Remo North,,,69,0,2,12,4,34.5,5.75,17.25,4,0,4,0,0,8,38.67
+2024/2025,Female,Disabled,Private,JSS,JSS3,,lga,Remo North,South West,Ogun,Remo North,,,67,0,2,12,4,33.5,5.5833,16.75,4,0,4,0,0,8,38.67
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Remo North,South West,Ogun,Remo North,,,209,0,5,40,12,41.8,5.225,17.4167,8,4,8,8,0,28,34.67
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 2,,lga,Remo North,South West,Ogun,Remo North,,,201,0,5,44,12,40.2,4.5682,16.75,8,4,8,8,0,32,34.3
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 3,,lga,Remo North,South West,Ogun,Remo North,,,195,0,5,32,12,39.0,6.0938,16.25,8,4,8,4,0,24,36.17
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 4,,lga,Remo North,South West,Ogun,Remo North,,,189,0,5,40,12,37.8,4.725,15.75,8,4,4,4,0,36,31.73
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 5,,lga,Remo North,South West,Ogun,Remo North,,,190,0,5,40,12,38.0,4.75,15.8333,8,4,8,8,0,32,36.67
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 6,,lga,Remo North,South West,Ogun,Remo North,,,190,0,5,36,12,38.0,5.2778,15.8333,8,4,4,4,0,32,32.44
+2024/2025,Female,Disabled,Private,SSS,SSS1,SSS1,lga,Remo North,South West,Ogun,Remo North,,,61,61,2,12,4,30.5,5.0833,15.25,4,0,4,0,0,12,45.33
+2024/2025,Female,Disabled,Private,SSS,SSS2,,lga,Remo North,South West,Ogun,Remo North,,,56,56,1,12,4,56.0,4.6667,14.0,4,0,4,0,0,8,38.67
+2024/2025,Female,Disabled,Private,SSS,SSS3,,lga,Remo North,South West,Ogun,Remo North,,,53,53,1,12,4,53.0,4.4167,13.25,4,0,4,0,0,8,38.67
+2024/2025,Female,Disabled,Private,Vocational,Tech/Voc,,lga,Remo North,South West,Ogun,Remo North,,,7,0,0,4,4,0.0,1.75,1.75,0,0,4,0,0,4,36.0
+2024/2025,Female,Disabled,Public,Adult & Non-Formal,IQS/IQTE,,lga,Remo North,South West,Ogun,Remo North,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,Disabled,Public,JSS,JSS1,JSS1,lga,Remo North,South West,Ogun,Remo North,,,80,0,2,8,4,40.0,10.0,20.0,4,0,4,0,0,8,50.0
+2024/2025,Female,Disabled,Public,JSS,JSS2,,lga,Remo North,South West,Ogun,Remo North,,,75,0,1,8,4,75.0,9.375,18.75,0,0,4,0,0,8,36.0
+2024/2025,Female,Disabled,Public,JSS,JSS3,,lga,Remo North,South West,Ogun,Remo North,,,73,0,1,8,4,73.0,9.125,18.25,0,0,4,0,0,8,36.0
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Remo North,South West,Ogun,Remo North,,,226,0,4,28,16,56.5,8.0714,14.125,4,0,8,4,0,28,34.29
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 2,,lga,Remo North,South West,Ogun,Remo North,,,217,0,4,28,16,54.25,7.75,13.5625,4,0,12,4,0,24,35.43
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 3,,lga,Remo North,South West,Ogun,Remo North,,,211,0,4,36,16,52.75,5.8611,13.1875,8,4,8,4,0,28,32.89
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 4,,lga,Remo North,South West,Ogun,Remo North,,,205,0,4,28,16,51.25,7.3214,12.8125,8,4,8,4,0,28,40.0
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 5,,lga,Remo North,South West,Ogun,Remo North,,,206,0,4,40,16,51.5,5.15,12.875,8,4,12,4,0,32,36.4
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 6,,lga,Remo North,South West,Ogun,Remo North,,,206,0,4,28,16,51.5,7.3571,12.875,4,4,8,4,0,28,36.0
+2024/2025,Female,Disabled,Public,SSS,SSS1,SSS1,lga,Remo North,South West,Ogun,Remo North,,,66,66,1,8,4,66.0,8.25,16.5,0,0,4,0,0,8,36.0
+2024/2025,Female,Disabled,Public,SSS,SSS2,,lga,Remo North,South West,Ogun,Remo North,,,61,61,1,8,4,61.0,7.625,15.25,4,0,4,0,0,8,50.0
+2024/2025,Female,Disabled,Public,SSS,SSS3,,lga,Remo North,South West,Ogun,Remo North,,,57,57,1,8,4,57.0,7.125,14.25,0,0,4,0,0,8,36.0
+2024/2025,Female,Disabled,Public,Vocational,Tech/Voc,,lga,Remo North,South West,Ogun,Remo North,,,8,0,0,4,4,0.0,2.0,2.0,0,0,4,0,0,4,36.0
+2024/2025,Male,Disabled,Private,Adult & Non-Formal,IQS/IQTE,,lga,Remo North,South West,Ogun,Remo North,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,Disabled,Private,JSS,JSS1,JSS1,lga,Remo North,South West,Ogun,Remo North,,,68,0,2,12,4,34.0,5.6667,17.0,4,0,4,0,0,12,45.33
+2024/2025,Male,Disabled,Private,JSS,JSS2,,lga,Remo North,South West,Ogun,Remo North,,,64,0,2,8,4,32.0,8.0,16.0,0,0,4,0,0,8,36.0
+2024/2025,Male,Disabled,Private,JSS,JSS3,,lga,Remo North,South West,Ogun,Remo North,,,63,0,2,8,4,31.5,7.875,15.75,0,0,4,0,0,8,36.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Remo North,South West,Ogun,Remo North,,,203,0,5,40,12,40.6,5.075,16.9167,8,4,8,8,0,28,34.67
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 2,,lga,Remo North,South West,Ogun,Remo North,,,195,0,5,40,12,39.0,4.875,16.25,8,4,8,4,0,28,33.07
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 3,,lga,Remo North,South West,Ogun,Remo North,,,189,0,5,32,12,37.8,5.9062,15.75,8,4,8,4,0,24,36.17
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 4,,lga,Remo North,South West,Ogun,Remo North,,,184,0,5,40,12,36.8,4.6,15.3333,8,4,4,4,0,36,31.73
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 5,,lga,Remo North,South West,Ogun,Remo North,,,184,0,5,36,12,36.8,5.1111,15.3333,8,4,8,8,0,32,39.56
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 6,,lga,Remo North,South West,Ogun,Remo North,,,184,0,5,36,12,36.8,5.1111,15.3333,8,4,4,4,0,32,32.44
+2024/2025,Male,Disabled,Private,SSS,SSS1,SSS1,lga,Remo North,South West,Ogun,Remo North,,,62,62,2,12,4,31.0,5.1667,15.5,4,0,4,0,0,12,45.33
+2024/2025,Male,Disabled,Private,SSS,SSS2,,lga,Remo North,South West,Ogun,Remo North,,,57,57,1,12,4,57.0,4.75,14.25,4,0,4,0,0,8,38.67
+2024/2025,Male,Disabled,Private,SSS,SSS3,,lga,Remo North,South West,Ogun,Remo North,,,53,53,1,12,4,53.0,4.4167,13.25,4,0,4,0,0,8,38.67
+2024/2025,Male,Disabled,Private,Vocational,Tech/Voc,,lga,Remo North,South West,Ogun,Remo North,,,12,0,0,4,4,0.0,3.0,3.0,0,0,4,0,0,4,36.0
+2024/2025,Male,Disabled,Public,Adult & Non-Formal,IQS/IQTE,,lga,Remo North,South West,Ogun,Remo North,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,Disabled,Public,JSS,JSS1,JSS1,lga,Remo North,South West,Ogun,Remo North,,,74,0,1,8,4,74.0,9.25,18.5,4,0,4,0,0,8,50.0
+2024/2025,Male,Disabled,Public,JSS,JSS2,,lga,Remo North,South West,Ogun,Remo North,,,70,0,1,8,4,70.0,8.75,17.5,0,0,4,0,0,8,36.0
+2024/2025,Male,Disabled,Public,JSS,JSS3,,lga,Remo North,South West,Ogun,Remo North,,,67,0,1,8,4,67.0,8.375,16.75,0,0,4,0,0,8,36.0
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Remo North,South West,Ogun,Remo North,,,220,0,4,28,16,55.0,7.8571,13.75,4,0,8,4,0,28,34.29
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 2,,lga,Remo North,South West,Ogun,Remo North,,,212,0,4,28,16,53.0,7.5714,13.25,4,0,12,4,0,24,35.43
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 3,,lga,Remo North,South West,Ogun,Remo North,,,205,0,4,36,16,51.25,5.6944,12.8125,8,4,8,4,0,28,32.89
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 4,,lga,Remo North,South West,Ogun,Remo North,,,199,0,4,24,12,49.75,8.2917,16.5833,4,4,8,4,0,24,40.0
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 5,,lga,Remo North,South West,Ogun,Remo North,,,201,0,4,40,12,50.25,5.025,16.75,8,4,8,4,0,32,35.07
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 6,,lga,Remo North,South West,Ogun,Remo North,,,201,0,4,28,12,50.25,7.1786,16.75,4,4,8,4,0,28,38.67
+2024/2025,Male,Disabled,Public,SSS,SSS1,SSS1,lga,Remo North,South West,Ogun,Remo North,,,67,67,1,12,4,67.0,5.5833,16.75,4,0,4,0,0,12,45.33
+2024/2025,Male,Disabled,Public,SSS,SSS2,,lga,Remo North,South West,Ogun,Remo North,,,61,61,1,8,4,61.0,7.625,15.25,4,0,4,0,0,8,50.0
+2024/2025,Male,Disabled,Public,SSS,SSS3,,lga,Remo North,South West,Ogun,Remo North,,,58,58,1,8,4,58.0,7.25,14.5,0,0,4,0,0,8,36.0
+2024/2025,Male,Disabled,Public,Vocational,Tech/Voc,,lga,Remo North,South West,Ogun,Remo North,,,13,0,0,4,4,0.0,3.25,3.25,0,0,4,0,0,4,36.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal,IQS/IQTE,,lga,Shagamu,South West,Ogun,Shagamu,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,ALL,Private,JSS,JSS1,JSS1,lga,Shagamu,South West,Ogun,Shagamu,,,902,0,23,151,32,39.2174,5.9735,28.1875,36,12,20,20,0,119,35.47
+2024/2025,Female,ALL,Private,JSS,JSS2,,lga,Shagamu,South West,Ogun,Shagamu,,,851,0,22,143,32,38.6818,5.951,26.5938,28,8,20,20,0,135,37.22
+2024/2025,Female,ALL,Private,JSS,JSS3,,lga,Shagamu,South West,Ogun,Shagamu,,,825,0,21,139,28,39.2857,5.9353,29.4643,32,12,20,24,0,127,39.89
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Shagamu,South West,Ogun,Shagamu,,,2561,0,65,484,151,39.4,5.2913,16.9603,123,36,111,59,4,432,39.69
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 2,,lga,Shagamu,South West,Ogun,Shagamu,,,2460,0,63,388,143,39.0476,6.3402,17.2028,83,28,75,55,4,309,33.59
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 3,,lga,Shagamu,South West,Ogun,Shagamu,,,2389,0,61,468,139,39.1639,5.1047,17.1871,103,36,99,63,4,337,35.16
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 4,,lga,Shagamu,South West,Ogun,Shagamu,,,2316,0,59,539,135,39.2542,4.2968,17.1556,127,48,79,67,4,357,32.35
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 5,,lga,Shagamu,South West,Ogun,Shagamu,,,2331,0,59,333,135,39.5085,7.0,17.2667,83,28,71,40,4,230,32.28
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 6,,lga,Shagamu,South West,Ogun,Shagamu,,,2331,0,59,507,135,39.5085,4.5976,17.2667,95,44,79,79,4,361,32.47
+2024/2025,Female,ALL,Private,SSS,SSS1,SSS1,lga,Shagamu,South West,Ogun,Shagamu,,,748,748,19,115,48,39.3684,6.5043,15.5833,24,8,24,20,0,91,33.24
+2024/2025,Female,ALL,Private,SSS,SSS2,,lga,Shagamu,South West,Ogun,Shagamu,,,685,685,17,119,44,40.2941,5.7563,15.5682,24,8,32,20,0,99,37.37
+2024/2025,Female,ALL,Private,SSS,SSS3,,lga,Shagamu,South West,Ogun,Shagamu,,,644,644,16,107,40,40.25,6.0187,16.1,20,8,24,16,0,91,35.08
+2024/2025,Female,ALL,Private,Vocational,Tech/Voc,,lga,Shagamu,South West,Ogun,Shagamu,,,88,0,2,24,4,44.0,3.6667,22.0,8,4,4,4,0,16,43.33
+2024/2025,Female,ALL,Public,Adult & Non-Formal,IQS/IQTE,,lga,Shagamu,South West,Ogun,Shagamu,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,ALL,Public,JSS,JSS1,JSS1,lga,Shagamu,South West,Ogun,Shagamu,,,978,0,19,123,36,51.4737,7.9512,27.1667,32,8,20,20,0,91,34.31
+2024/2025,Female,ALL,Public,JSS,JSS2,,lga,Shagamu,South West,Ogun,Shagamu,,,922,0,18,111,32,51.2222,8.3063,28.8125,28,8,20,16,0,71,33.0
+2024/2025,Female,ALL,Public,JSS,JSS3,,lga,Shagamu,South West,Ogun,Shagamu,,,894,0,17,151,32,52.5882,5.9205,27.9375,36,12,20,24,0,135,38.0
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Shagamu,South West,Ogun,Shagamu,,,2774,0,53,369,87,52.3396,7.5176,31.8851,63,24,67,52,4,258,34.26
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 2,,lga,Shagamu,South West,Ogun,Shagamu,,,2665,0,51,321,87,52.2549,8.3022,30.6322,71,28,52,44,4,242,34.05
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 3,,lga,Shagamu,South West,Ogun,Shagamu,,,2587,0,49,341,83,52.7959,7.5865,31.1687,71,28,48,44,4,325,37.19
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 4,,lga,Shagamu,South West,Ogun,Shagamu,,,2509,0,48,313,79,52.2708,8.016,31.7595,59,20,48,52,4,293,37.14
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 5,,lga,Shagamu,South West,Ogun,Shagamu,,,2525,0,48,507,79,52.6042,4.9803,31.962,87,32,44,55,4,373,30.86
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 6,,lga,Shagamu,South West,Ogun,Shagamu,,,2525,0,48,365,79,52.6042,6.9178,31.962,95,28,59,44,4,266,36.78
+2024/2025,Female,ALL,Public,SSS,SSS1,SSS1,lga,Shagamu,South West,Ogun,Shagamu,,,810,810,15,83,32,54.0,9.759,25.3125,20,8,20,12,0,75,38.19
+2024/2025,Female,ALL,Public,SSS,SSS2,,lga,Shagamu,South West,Ogun,Shagamu,,,742,742,14,99,28,53.0,7.4949,26.5,20,8,16,16,0,95,37.46
+2024/2025,Female,ALL,Public,SSS,SSS3,,lga,Shagamu,South West,Ogun,Shagamu,,,698,698,13,107,28,53.6923,6.5234,24.9286,28,8,16,12,0,99,37.59
+2024/2025,Female,ALL,Public,Vocational,Tech/Voc,,lga,Shagamu,South West,Ogun,Shagamu,,,95,0,2,28,4,47.5,3.3929,23.75,4,0,4,4,0,24,39.43
+2024/2025,Male,ALL,Private,Adult & Non-Formal,IQS/IQTE,,lga,Shagamu,South West,Ogun,Shagamu,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,ALL,Private,JSS,JSS1,JSS1,lga,Shagamu,South West,Ogun,Shagamu,,,836,0,21,139,32,39.8095,6.0144,26.125,32,8,20,16,0,107,34.34
+2024/2025,Male,ALL,Private,JSS,JSS2,,lga,Shagamu,South West,Ogun,Shagamu,,,789,0,20,131,28,39.45,6.0229,28.1786,24,8,20,16,0,123,37.97
+2024/2025,Male,ALL,Private,JSS,JSS3,,lga,Shagamu,South West,Ogun,Shagamu,,,764,0,19,131,28,40.2105,5.8321,27.2857,28,12,20,20,0,123,39.67
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Shagamu,South West,Ogun,Shagamu,,,2491,0,63,468,147,39.5397,5.3226,16.9456,119,32,107,59,4,416,39.51
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 2,,lga,Shagamu,South West,Ogun,Shagamu,,,2393,0,61,377,139,39.2295,6.3475,17.2158,79,28,75,55,4,301,33.91
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 3,,lga,Shagamu,South West,Ogun,Shagamu,,,2323,0,59,456,135,39.3729,5.0943,17.2074,103,36,95,59,4,329,35.15
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 4,,lga,Shagamu,South West,Ogun,Shagamu,,,2252,0,57,523,131,39.5088,4.3059,17.1908,123,44,79,63,4,349,32.61
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 5,,lga,Shagamu,South West,Ogun,Shagamu,,,2267,0,58,321,131,39.0862,7.0623,17.3053,83,28,67,36,4,222,32.24
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 6,,lga,Shagamu,South West,Ogun,Shagamu,,,2267,0,58,496,131,39.0862,4.5706,17.3053,95,40,75,75,4,353,32.28
+2024/2025,Male,ALL,Private,SSS,SSS1,SSS1,lga,Shagamu,South West,Ogun,Shagamu,,,760,760,19,115,48,40.0,6.6087,15.8333,24,8,24,20,0,91,33.24
+2024/2025,Male,ALL,Private,SSS,SSS2,,lga,Shagamu,South West,Ogun,Shagamu,,,696,696,18,123,44,38.6667,5.6585,15.8182,24,12,32,20,0,103,37.57
+2024/2025,Male,ALL,Private,SSS,SSS3,,lga,Shagamu,South West,Ogun,Shagamu,,,654,654,17,111,40,38.4706,5.8919,16.35,20,8,24,20,0,95,35.46
+2024/2025,Male,ALL,Private,Vocational,Tech/Voc,,lga,Shagamu,South West,Ogun,Shagamu,,,150,0,4,40,4,37.5,3.75,37.5,12,4,4,4,0,28,41.2
+2024/2025,Male,ALL,Public,Adult & Non-Formal,IQS/IQTE,,lga,Shagamu,South West,Ogun,Shagamu,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,ALL,Public,JSS,JSS1,JSS1,lga,Shagamu,South West,Ogun,Shagamu,,,906,0,17,115,32,53.2941,7.8783,28.3125,28,8,20,16,0,83,34.28
+2024/2025,Male,ALL,Public,JSS,JSS2,,lga,Shagamu,South West,Ogun,Shagamu,,,854,0,16,103,32,53.375,8.2913,26.6875,28,8,20,16,0,67,34.0
+2024/2025,Male,ALL,Public,JSS,JSS3,,lga,Shagamu,South West,Ogun,Shagamu,,,828,0,16,143,28,51.75,5.7902,29.5714,32,12,16,24,0,127,36.81
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Shagamu,South West,Ogun,Shagamu,,,2698,0,52,361,87,51.8846,7.4737,31.0115,59,24,67,52,4,254,34.21
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 2,,lga,Shagamu,South West,Ogun,Shagamu,,,2592,0,50,313,83,51.84,8.2812,31.2289,67,28,48,44,4,234,33.5
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 3,,lga,Shagamu,South West,Ogun,Shagamu,,,2516,0,48,329,79,52.4167,7.6474,31.8481,71,28,44,40,4,313,36.94
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 4,,lga,Shagamu,South West,Ogun,Shagamu,,,2440,0,47,301,79,51.9149,8.1063,30.8861,59,20,48,48,4,281,37.23
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 5,,lga,Shagamu,South West,Ogun,Shagamu,,,2455,0,47,492,79,52.234,4.9898,31.0759,83,32,44,55,4,361,30.86
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 6,,lga,Shagamu,South West,Ogun,Shagamu,,,2455,0,47,357,79,52.234,6.8768,31.0759,91,28,59,44,4,262,36.8
+2024/2025,Male,ALL,Public,SSS,SSS1,SSS1,lga,Shagamu,South West,Ogun,Shagamu,,,823,823,16,87,32,51.4375,9.4598,25.7188,20,8,20,12,0,79,37.82
+2024/2025,Male,ALL,Public,SSS,SSS2,,lga,Shagamu,South West,Ogun,Shagamu,,,754,754,14,99,28,53.8571,7.6162,26.9286,20,8,16,16,0,95,37.46
+2024/2025,Male,ALL,Public,SSS,SSS3,,lga,Shagamu,South West,Ogun,Shagamu,,,709,709,14,107,28,50.6429,6.6262,25.3214,28,8,16,12,0,99,37.59
+2024/2025,Male,ALL,Public,Vocational,Tech/Voc,,lga,Shagamu,South West,Ogun,Shagamu,,,162,0,3,44,8,54.0,3.6818,20.25,8,4,4,8,0,40,35.27
+2024/2025,Female,Disabled,Private,Adult & Non-Formal,IQS/IQTE,,lga,Shagamu,South West,Ogun,Shagamu,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,Disabled,Private,JSS,JSS1,JSS1,lga,Shagamu,South West,Ogun,Shagamu,,,59,0,1,12,4,59.0,4.9167,14.75,4,0,4,0,0,8,38.67
+2024/2025,Female,Disabled,Private,JSS,JSS2,,lga,Shagamu,South West,Ogun,Shagamu,,,55,0,1,8,4,55.0,6.875,13.75,0,0,4,0,0,8,36.0
+2024/2025,Female,Disabled,Private,JSS,JSS3,,lga,Shagamu,South West,Ogun,Shagamu,,,54,0,1,8,4,54.0,6.75,13.5,0,0,4,0,0,8,36.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Shagamu,South West,Ogun,Shagamu,,,166,0,4,32,8,41.5,5.1875,20.75,8,4,4,4,0,28,36.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 2,,lga,Shagamu,South West,Ogun,Shagamu,,,160,0,4,24,8,40.0,6.6667,20.0,4,0,4,4,0,20,32.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 3,,lga,Shagamu,South West,Ogun,Shagamu,,,155,0,4,32,8,38.75,4.8438,19.375,8,4,4,4,0,24,33.5
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 4,,lga,Shagamu,South West,Ogun,Shagamu,,,150,0,4,36,8,37.5,4.1667,18.75,8,4,4,4,0,24,30.67
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 5,,lga,Shagamu,South West,Ogun,Shagamu,,,152,0,4,20,8,38.0,7.6,19.0,4,0,4,4,0,12,28.8
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 6,,lga,Shagamu,South West,Ogun,Shagamu,,,152,0,4,32,8,38.0,4.75,19.0,8,4,4,4,0,24,33.5
+2024/2025,Female,Disabled,Private,SSS,SSS1,SSS1,lga,Shagamu,South West,Ogun,Shagamu,,,49,49,1,8,4,49.0,6.125,12.25,0,0,4,0,0,8,36.0
+2024/2025,Female,Disabled,Private,SSS,SSS2,,lga,Shagamu,South West,Ogun,Shagamu,,,45,45,1,8,4,45.0,5.625,11.25,0,0,4,0,0,8,36.0
+2024/2025,Female,Disabled,Private,SSS,SSS3,,lga,Shagamu,South West,Ogun,Shagamu,,,42,42,1,8,4,42.0,5.25,10.5,0,0,4,0,0,8,36.0
+2024/2025,Female,Disabled,Private,Vocational,Tech/Voc,,lga,Shagamu,South West,Ogun,Shagamu,,,6,0,0,4,4,0.0,1.5,1.5,0,0,4,0,0,4,36.0
+2024/2025,Female,Disabled,Public,Adult & Non-Formal,IQS/IQTE,,lga,Shagamu,South West,Ogun,Shagamu,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,Disabled,Public,JSS,JSS1,JSS1,lga,Shagamu,South West,Ogun,Shagamu,,,64,0,1,8,4,64.0,8.0,16.0,0,0,4,0,0,4,26.0
+2024/2025,Female,Disabled,Public,JSS,JSS2,,lga,Shagamu,South West,Ogun,Shagamu,,,60,0,1,8,4,60.0,7.5,15.0,4,0,4,0,0,4,40.0
+2024/2025,Female,Disabled,Public,JSS,JSS3,,lga,Shagamu,South West,Ogun,Shagamu,,,58,0,1,12,4,58.0,4.8333,14.5,4,0,4,4,0,12,50.67
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Shagamu,South West,Ogun,Shagamu,,,181,0,3,24,4,60.3333,7.5417,45.25,4,0,4,4,0,16,36.67
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 2,,lga,Shagamu,South West,Ogun,Shagamu,,,173,0,3,20,4,57.6667,8.65,43.25,4,0,4,4,0,16,40.8
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 3,,lga,Shagamu,South West,Ogun,Shagamu,,,168,0,3,24,4,56.0,7.0,42.0,4,4,4,4,0,24,45.33
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 4,,lga,Shagamu,South West,Ogun,Shagamu,,,163,0,3,20,4,54.3333,8.15,40.75,4,0,4,4,0,20,44.8
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 5,,lga,Shagamu,South West,Ogun,Shagamu,,,164,0,3,32,4,54.6667,5.125,41.0,4,0,4,4,0,24,36.5
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 6,,lga,Shagamu,South West,Ogun,Shagamu,,,164,0,3,24,4,54.6667,6.8333,41.0,8,0,4,4,0,16,41.33
+2024/2025,Female,Disabled,Public,SSS,SSS1,SSS1,lga,Shagamu,South West,Ogun,Shagamu,,,53,53,1,4,4,53.0,13.25,13.25,0,0,4,0,0,4,36.0
+2024/2025,Female,Disabled,Public,SSS,SSS2,,lga,Shagamu,South West,Ogun,Shagamu,,,48,48,1,8,4,48.0,6.0,12.0,0,0,4,0,0,8,36.0
+2024/2025,Female,Disabled,Public,SSS,SSS3,,lga,Shagamu,South West,Ogun,Shagamu,,,45,45,1,8,4,45.0,5.625,11.25,0,0,4,0,0,8,36.0
+2024/2025,Female,Disabled,Public,Vocational,Tech/Voc,,lga,Shagamu,South West,Ogun,Shagamu,,,6,0,0,4,4,0.0,1.5,1.5,0,0,4,0,0,4,36.0
+2024/2025,Male,Disabled,Private,Adult & Non-Formal,IQS/IQTE,,lga,Shagamu,South West,Ogun,Shagamu,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,Disabled,Private,JSS,JSS1,JSS1,lga,Shagamu,South West,Ogun,Shagamu,,,54,0,1,8,4,54.0,6.75,13.5,0,0,4,0,0,8,36.0
+2024/2025,Male,Disabled,Private,JSS,JSS2,,lga,Shagamu,South West,Ogun,Shagamu,,,51,0,1,8,4,51.0,6.375,12.75,0,0,4,0,0,8,36.0
+2024/2025,Male,Disabled,Private,JSS,JSS3,,lga,Shagamu,South West,Ogun,Shagamu,,,50,0,1,8,4,50.0,6.25,12.5,0,0,4,0,0,8,36.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Shagamu,South West,Ogun,Shagamu,,,162,0,4,32,8,40.5,5.0625,20.25,8,4,4,4,0,28,36.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 2,,lga,Shagamu,South West,Ogun,Shagamu,,,155,0,4,24,8,38.75,6.4583,19.375,4,0,4,4,0,20,32.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 3,,lga,Shagamu,South West,Ogun,Shagamu,,,151,0,4,28,8,37.75,5.3929,18.875,8,4,4,4,0,20,34.29
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 4,,lga,Shagamu,South West,Ogun,Shagamu,,,147,0,4,36,8,36.75,4.0833,18.375,8,4,4,4,0,24,30.67
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 5,,lga,Shagamu,South West,Ogun,Shagamu,,,147,0,4,20,8,36.75,7.35,18.375,4,0,4,4,0,12,28.8
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 6,,lga,Shagamu,South West,Ogun,Shagamu,,,147,0,4,32,8,36.75,4.5938,18.375,8,4,4,4,0,24,33.5
+2024/2025,Male,Disabled,Private,SSS,SSS1,SSS1,lga,Shagamu,South West,Ogun,Shagamu,,,50,50,1,8,4,50.0,6.25,12.5,0,0,4,0,0,8,36.0
+2024/2025,Male,Disabled,Private,SSS,SSS2,,lga,Shagamu,South West,Ogun,Shagamu,,,45,45,1,8,4,45.0,5.625,11.25,0,0,4,0,0,8,36.0
+2024/2025,Male,Disabled,Private,SSS,SSS3,,lga,Shagamu,South West,Ogun,Shagamu,,,43,43,1,8,4,43.0,5.375,10.75,0,0,4,0,0,8,36.0
+2024/2025,Male,Disabled,Private,Vocational,Tech/Voc,,lga,Shagamu,South West,Ogun,Shagamu,,,10,0,0,4,4,0.0,2.5,2.5,0,0,4,0,0,4,36.0
+2024/2025,Male,Disabled,Public,Adult & Non-Formal,IQS/IQTE,,lga,Shagamu,South West,Ogun,Shagamu,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,Disabled,Public,JSS,JSS1,JSS1,lga,Shagamu,South West,Ogun,Shagamu,,,59,0,1,8,4,59.0,7.375,14.75,0,0,4,0,0,4,26.0
+2024/2025,Male,Disabled,Public,JSS,JSS2,,lga,Shagamu,South West,Ogun,Shagamu,,,56,0,1,8,4,56.0,7.0,14.0,4,0,4,0,0,4,40.0
+2024/2025,Male,Disabled,Public,JSS,JSS3,,lga,Shagamu,South West,Ogun,Shagamu,,,54,0,1,8,4,54.0,6.75,13.5,0,0,4,0,0,8,36.0
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Shagamu,South West,Ogun,Shagamu,,,176,0,3,24,4,58.6667,7.3333,44.0,4,0,4,4,0,16,36.67
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 2,,lga,Shagamu,South West,Ogun,Shagamu,,,168,0,3,20,4,56.0,8.4,42.0,4,0,4,4,0,16,40.8
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 3,,lga,Shagamu,South West,Ogun,Shagamu,,,163,0,3,20,4,54.3333,8.15,40.75,4,0,4,4,0,20,44.8
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 4,,lga,Shagamu,South West,Ogun,Shagamu,,,158,0,3,20,4,52.6667,7.9,39.5,4,0,4,4,0,20,44.8
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 5,,lga,Shagamu,South West,Ogun,Shagamu,,,160,0,3,32,4,53.3333,5.0,40.0,4,0,4,4,0,24,36.5
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 6,,lga,Shagamu,South West,Ogun,Shagamu,,,160,0,3,24,4,53.3333,6.6667,40.0,8,0,4,4,0,16,41.33
+2024/2025,Male,Disabled,Public,SSS,SSS1,SSS1,lga,Shagamu,South West,Ogun,Shagamu,,,53,53,1,4,4,53.0,13.25,13.25,0,0,4,0,0,4,36.0
+2024/2025,Male,Disabled,Public,SSS,SSS2,,lga,Shagamu,South West,Ogun,Shagamu,,,49,49,1,8,4,49.0,6.125,12.25,0,0,4,0,0,8,36.0
+2024/2025,Male,Disabled,Public,SSS,SSS3,,lga,Shagamu,South West,Ogun,Shagamu,,,46,46,1,8,4,46.0,5.75,11.5,0,0,4,0,0,8,36.0
+2024/2025,Male,Disabled,Public,Vocational,Tech/Voc,,lga,Shagamu,South West,Ogun,Shagamu,,,11,0,0,4,4,0.0,2.75,2.75,0,0,4,0,0,4,36.0

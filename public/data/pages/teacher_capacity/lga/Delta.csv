@@ -1,0 +1,401 @@
+session,gender,disability,school_type,school_level,class_grade,qualification_group,qualification_status,loc_level,loc_label,zone,state,lga,ward,school,student_count,teacher_count,pupil_teacher_ratio
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Oshimili South,South South,Delta,Oshimili South,,,8487,137,61.9489
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Oshimili South,South South,Delta,Oshimili South,,,554,9,61.5556
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Oshimili South,South South,Delta,Oshimili South,,,2975,56,53.125
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Oshimili South,South South,Delta,Oshimili South,,,204,4,51.0
+2024/2025,Female,ALL,Public,JSS,,Qualified,Qualified,lga,Oshimili South,South South,Delta,Oshimili South,,,2625,55,47.7273
+2024/2025,Female,Disabled,Public,JSS,,Qualified,Qualified,lga,Oshimili South,South South,Delta,Oshimili South,,,175,4,43.75
+2024/2025,Female,ALL,Public,JSS,,Unqualified,Unqualified,lga,Oshimili South,South South,Delta,Oshimili South,,,933,18,51.8333
+2024/2025,Female,Disabled,Public,JSS,,Unqualified,Unqualified,lga,Oshimili South,South South,Delta,Oshimili South,,,58,1,58.0
+2024/2025,Female,ALL,Public,SSS,,Qualified,Qualified,lga,Oshimili South,South South,Delta,Oshimili South,,,2479,41,60.4634
+2024/2025,Female,Disabled,Public,SSS,,Qualified,Qualified,lga,Oshimili South,South South,Delta,Oshimili South,,,175,3,58.3333
+2024/2025,Female,ALL,Public,SSS,,Unqualified,Unqualified,lga,Oshimili South,South South,Delta,Oshimili South,,,875,18,48.6111
+2024/2025,Female,Disabled,Public,SSS,,Unqualified,Unqualified,lga,Oshimili South,South South,Delta,Oshimili South,,,58,1,58.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Oshimili South,South South,Delta,Oshimili South,,,583,9,64.7778
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Oshimili South,South South,Delta,Oshimili South,,,29,1,29.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Oshimili South,South South,Delta,Oshimili South,,,204,4,51.0
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Oshimili South,South South,Delta,Oshimili South,,,0,0,0.0
+2024/2025,Female,ALL,Public,Vocational,,Qualified,Qualified,lga,Oshimili South,South South,Delta,Oshimili South,,,437,8,54.625
+2024/2025,Female,Disabled,Public,Vocational,,Qualified,Qualified,lga,Oshimili South,South South,Delta,Oshimili South,,,29,1,29.0
+2024/2025,Female,ALL,Public,Vocational,,Unqualified,Unqualified,lga,Oshimili South,South South,Delta,Oshimili South,,,146,2,73.0
+2024/2025,Female,Disabled,Public,Vocational,,Unqualified,Unqualified,lga,Oshimili South,South South,Delta,Oshimili South,,,0,0,0.0
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Warri North,South South,Delta,Warri North,,,9537,164,58.1524
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Warri North,South South,Delta,Warri North,,,612,10,61.2
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Warri North,South South,Delta,Warri North,,,3354,69,48.6087
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Warri North,South South,Delta,Warri North,,,204,4,51.0
+2024/2025,Female,ALL,Public,JSS,,Qualified,Qualified,lga,Warri North,South South,Delta,Warri North,,,2946,55,53.5636
+2024/2025,Female,Disabled,Public,JSS,,Qualified,Qualified,lga,Warri North,South South,Delta,Warri North,,,204,4,51.0
+2024/2025,Female,ALL,Public,JSS,,Unqualified,Unqualified,lga,Warri North,South South,Delta,Warri North,,,1050,18,58.3333
+2024/2025,Female,Disabled,Public,JSS,,Unqualified,Unqualified,lga,Warri North,South South,Delta,Warri North,,,58,1,58.0
+2024/2025,Female,ALL,Public,SSS,,Qualified,Qualified,lga,Warri North,South South,Delta,Warri North,,,2800,46,60.8696
+2024/2025,Female,Disabled,Public,SSS,,Qualified,Qualified,lga,Warri North,South South,Delta,Warri North,,,175,3,58.3333
+2024/2025,Female,ALL,Public,SSS,,Unqualified,Unqualified,lga,Warri North,South South,Delta,Warri North,,,992,19,52.2105
+2024/2025,Female,Disabled,Public,SSS,,Unqualified,Unqualified,lga,Warri North,South South,Delta,Warri North,,,58,1,58.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Warri North,South South,Delta,Warri North,,,671,12,55.9167
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Warri North,South South,Delta,Warri North,,,29,1,29.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Warri North,South South,Delta,Warri North,,,233,4,58.25
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Warri North,South South,Delta,Warri North,,,29,1,29.0
+2024/2025,Female,ALL,Public,Vocational,,Qualified,Qualified,lga,Warri North,South South,Delta,Warri North,,,496,7,70.8571
+2024/2025,Female,Disabled,Public,Vocational,,Qualified,Qualified,lga,Warri North,South South,Delta,Warri North,,,29,1,29.0
+2024/2025,Female,ALL,Public,Vocational,,Unqualified,Unqualified,lga,Warri North,South South,Delta,Warri North,,,175,4,43.75
+2024/2025,Female,Disabled,Public,Vocational,,Unqualified,Unqualified,lga,Warri North,South South,Delta,Warri North,,,0,0,0.0
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Warri South,South South,Delta,Warri South,,,9975,191,52.2251
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Warri South,South South,Delta,Warri South,,,642,12,53.5
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Warri South,South South,Delta,Warri South,,,3500,81,43.2099
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Warri South,South South,Delta,Warri South,,,233,5,46.6
+2024/2025,Female,ALL,Public,JSS,,Qualified,Qualified,lga,Warri South,South South,Delta,Warri South,,,3092,56,55.2143
+2024/2025,Female,Disabled,Public,JSS,,Qualified,Qualified,lga,Warri South,South South,Delta,Warri South,,,204,4,51.0
+2024/2025,Female,ALL,Public,JSS,,Unqualified,Unqualified,lga,Warri South,South South,Delta,Warri South,,,1079,19,56.7895
+2024/2025,Female,Disabled,Public,JSS,,Unqualified,Unqualified,lga,Warri South,South South,Delta,Warri South,,,58,1,58.0
+2024/2025,Female,ALL,Public,SSS,,Qualified,Qualified,lga,Warri South,South South,Delta,Warri South,,,2917,62,47.0484
+2024/2025,Female,Disabled,Public,SSS,,Qualified,Qualified,lga,Warri South,South South,Delta,Warri South,,,175,4,43.75
+2024/2025,Female,ALL,Public,SSS,,Unqualified,Unqualified,lga,Warri South,South South,Delta,Warri South,,,1021,18,56.7222
+2024/2025,Female,Disabled,Public,SSS,,Unqualified,Unqualified,lga,Warri South,South South,Delta,Warri South,,,58,1,58.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Warri South,South South,Delta,Warri South,,,700,10,70.0
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Warri South,South South,Delta,Warri South,,,58,1,58.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Warri South,South South,Delta,Warri South,,,233,4,58.25
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Warri South,South South,Delta,Warri South,,,29,1,29.0
+2024/2025,Female,ALL,Public,Vocational,,Qualified,Qualified,lga,Warri South,South South,Delta,Warri South,,,525,8,65.625
+2024/2025,Female,Disabled,Public,Vocational,,Qualified,Qualified,lga,Warri South,South South,Delta,Warri South,,,29,1,29.0
+2024/2025,Female,ALL,Public,Vocational,,Unqualified,Unqualified,lga,Warri South,South South,Delta,Warri South,,,175,3,58.3333
+2024/2025,Female,Disabled,Public,Vocational,,Unqualified,Unqualified,lga,Warri South,South South,Delta,Warri South,,,0,0,0.0
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Uvwie,South South,Delta,Uvwie,,,20621,441,46.7596
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Uvwie,South South,Delta,Uvwie,,,1342,29,46.2759
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Uvwie,South South,Delta,Uvwie,,,7262,148,49.0676
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Uvwie,South South,Delta,Uvwie,,,467,10,46.7
+2024/2025,Female,ALL,Public,JSS,,Qualified,Qualified,lga,Uvwie,South South,Delta,Uvwie,,,6417,122,52.5984
+2024/2025,Female,Disabled,Public,JSS,,Qualified,Qualified,lga,Uvwie,South South,Delta,Uvwie,,,408,8,51.0
+2024/2025,Female,ALL,Public,JSS,,Unqualified,Unqualified,lga,Uvwie,South South,Delta,Uvwie,,,2246,41,54.7805
+2024/2025,Female,Disabled,Public,JSS,,Unqualified,Unqualified,lga,Uvwie,South South,Delta,Uvwie,,,146,2,73.0
+2024/2025,Female,ALL,Public,SSS,,Qualified,Qualified,lga,Uvwie,South South,Delta,Uvwie,,,6037,89,67.8315
+2024/2025,Female,Disabled,Public,SSS,,Qualified,Qualified,lga,Uvwie,South South,Delta,Uvwie,,,379,5,75.8
+2024/2025,Female,ALL,Public,SSS,,Unqualified,Unqualified,lga,Uvwie,South South,Delta,Uvwie,,,2129,35,60.8286
+2024/2025,Female,Disabled,Public,SSS,,Unqualified,Unqualified,lga,Uvwie,South South,Delta,Uvwie,,,146,2,73.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Uvwie,South South,Delta,Uvwie,,,1429,25,57.16
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Uvwie,South South,Delta,Uvwie,,,87,1,87.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Uvwie,South South,Delta,Uvwie,,,496,10,49.6
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Uvwie,South South,Delta,Uvwie,,,29,1,29.0
+2024/2025,Female,ALL,Public,Vocational,,Qualified,Qualified,lga,Uvwie,South South,Delta,Uvwie,,,1079,21,51.381
+2024/2025,Female,Disabled,Public,Vocational,,Qualified,Qualified,lga,Uvwie,South South,Delta,Uvwie,,,58,1,58.0
+2024/2025,Female,ALL,Public,Vocational,,Unqualified,Unqualified,lga,Uvwie,South South,Delta,Uvwie,,,379,7,54.1429
+2024/2025,Female,Disabled,Public,Vocational,,Unqualified,Unqualified,lga,Uvwie,South South,Delta,Uvwie,,,29,1,29.0
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Oshimili North,South South,Delta,Oshimili North,,,12658,196,64.5816
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Oshimili North,South South,Delta,Oshimili North,,,817,13,62.8462
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Oshimili North,South South,Delta,Oshimili North,,,4462,78,57.2051
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Oshimili North,South South,Delta,Oshimili North,,,292,5,58.4
+2024/2025,Female,ALL,Public,JSS,,Qualified,Qualified,lga,Oshimili North,South South,Delta,Oshimili North,,,3937,74,53.2027
+2024/2025,Female,Disabled,Public,JSS,,Qualified,Qualified,lga,Oshimili North,South South,Delta,Oshimili North,,,262,5,52.4
+2024/2025,Female,ALL,Public,JSS,,Unqualified,Unqualified,lga,Oshimili North,South South,Delta,Oshimili North,,,1371,22,62.3182
+2024/2025,Female,Disabled,Public,JSS,,Unqualified,Unqualified,lga,Oshimili North,South South,Delta,Oshimili North,,,87,1,87.0
+2024/2025,Female,ALL,Public,SSS,,Qualified,Qualified,lga,Oshimili North,South South,Delta,Oshimili North,,,3704,77,48.1039
+2024/2025,Female,Disabled,Public,SSS,,Qualified,Qualified,lga,Oshimili North,South South,Delta,Oshimili North,,,233,5,46.6
+2024/2025,Female,ALL,Public,SSS,,Unqualified,Unqualified,lga,Oshimili North,South South,Delta,Oshimili North,,,1312,29,45.2414
+2024/2025,Female,Disabled,Public,SSS,,Unqualified,Unqualified,lga,Oshimili North,South South,Delta,Oshimili North,,,87,2,43.5
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Oshimili North,South South,Delta,Oshimili North,,,875,18,48.6111
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Oshimili North,South South,Delta,Oshimili North,,,58,1,58.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Oshimili North,South South,Delta,Oshimili North,,,321,5,64.2
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Oshimili North,South South,Delta,Oshimili North,,,29,1,29.0
+2024/2025,Female,ALL,Public,Vocational,,Qualified,Qualified,lga,Oshimili North,South South,Delta,Oshimili North,,,642,10,64.2
+2024/2025,Female,Disabled,Public,Vocational,,Qualified,Qualified,lga,Oshimili North,South South,Delta,Oshimili North,,,29,1,29.0
+2024/2025,Female,ALL,Public,Vocational,,Unqualified,Unqualified,lga,Oshimili North,South South,Delta,Oshimili North,,,233,4,58.25
+2024/2025,Female,Disabled,Public,Vocational,,Unqualified,Unqualified,lga,Oshimili North,South South,Delta,Oshimili North,,,29,1,29.0
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Oshimili South,South South,Delta,Oshimili South,,,9158,185,49.5027
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Oshimili South,South South,Delta,Oshimili South,,,583,12,48.5833
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Oshimili South,South South,Delta,Oshimili South,,,3208,62,51.7419
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Oshimili South,South South,Delta,Oshimili South,,,204,4,51.0
+2024/2025,Male,ALL,Public,JSS,,Qualified,Qualified,lga,Oshimili South,South South,Delta,Oshimili South,,,2829,48,58.9375
+2024/2025,Male,Disabled,Public,JSS,,Qualified,Qualified,lga,Oshimili South,South South,Delta,Oshimili South,,,175,3,58.3333
+2024/2025,Male,ALL,Public,JSS,,Unqualified,Unqualified,lga,Oshimili South,South South,Delta,Oshimili South,,,992,21,47.2381
+2024/2025,Male,Disabled,Public,JSS,,Unqualified,Unqualified,lga,Oshimili South,South South,Delta,Oshimili South,,,58,1,58.0
+2024/2025,Male,ALL,Public,SSS,,Qualified,Qualified,lga,Oshimili South,South South,Delta,Oshimili South,,,2683,44,60.9773
+2024/2025,Male,Disabled,Public,SSS,,Qualified,Qualified,lga,Oshimili South,South South,Delta,Oshimili South,,,175,3,58.3333
+2024/2025,Male,ALL,Public,SSS,,Unqualified,Unqualified,lga,Oshimili South,South South,Delta,Oshimili South,,,933,19,49.1053
+2024/2025,Male,Disabled,Public,SSS,,Unqualified,Unqualified,lga,Oshimili South,South South,Delta,Oshimili South,,,58,1,58.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Oshimili South,South South,Delta,Oshimili South,,,642,10,64.2
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Oshimili South,South South,Delta,Oshimili South,,,29,1,29.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Oshimili South,South South,Delta,Oshimili South,,,233,4,58.25
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Oshimili South,South South,Delta,Oshimili South,,,29,1,29.0
+2024/2025,Male,ALL,Public,Vocational,,Qualified,Qualified,lga,Oshimili South,South South,Delta,Oshimili South,,,467,8,58.375
+2024/2025,Male,Disabled,Public,Vocational,,Qualified,Qualified,lga,Oshimili South,South South,Delta,Oshimili South,,,29,1,29.0
+2024/2025,Male,ALL,Public,Vocational,,Unqualified,Unqualified,lga,Oshimili South,South South,Delta,Oshimili South,,,175,3,58.3333
+2024/2025,Male,Disabled,Public,Vocational,,Unqualified,Unqualified,lga,Oshimili South,South South,Delta,Oshimili South,,,0,0,0.0
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Warri North,South South,Delta,Warri North,,,10267,195,52.6513
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Warri North,South South,Delta,Warri North,,,671,13,51.6154
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Warri North,South South,Delta,Warri North,,,3617,64,56.5156
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Warri North,South South,Delta,Warri North,,,233,4,58.25
+2024/2025,Male,ALL,Public,JSS,,Qualified,Qualified,lga,Warri North,South South,Delta,Warri North,,,3179,59,53.8814
+2024/2025,Male,Disabled,Public,JSS,,Qualified,Qualified,lga,Warri North,South South,Delta,Warri North,,,204,4,51.0
+2024/2025,Male,ALL,Public,JSS,,Unqualified,Unqualified,lga,Warri North,South South,Delta,Warri North,,,1108,20,55.4
+2024/2025,Male,Disabled,Public,JSS,,Unqualified,Unqualified,lga,Warri North,South South,Delta,Warri North,,,58,1,58.0
+2024/2025,Male,ALL,Public,SSS,,Qualified,Qualified,lga,Warri North,South South,Delta,Warri North,,,3004,58,51.7931
+2024/2025,Male,Disabled,Public,SSS,,Qualified,Qualified,lga,Warri North,South South,Delta,Warri North,,,204,4,51.0
+2024/2025,Male,ALL,Public,SSS,,Unqualified,Unqualified,lga,Warri North,South South,Delta,Warri North,,,1050,24,43.75
+2024/2025,Male,Disabled,Public,SSS,,Unqualified,Unqualified,lga,Warri North,South South,Delta,Warri North,,,58,1,58.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Warri North,South South,Delta,Warri North,,,700,15,46.6667
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Warri North,South South,Delta,Warri North,,,58,1,58.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Warri North,South South,Delta,Warri North,,,262,4,65.5
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Warri North,South South,Delta,Warri North,,,29,1,29.0
+2024/2025,Male,ALL,Public,Vocational,,Qualified,Qualified,lga,Warri North,South South,Delta,Warri North,,,525,10,52.5
+2024/2025,Male,Disabled,Public,Vocational,,Qualified,Qualified,lga,Warri North,South South,Delta,Warri North,,,29,1,29.0
+2024/2025,Male,ALL,Public,Vocational,,Unqualified,Unqualified,lga,Warri North,South South,Delta,Warri North,,,175,4,43.75
+2024/2025,Male,Disabled,Public,Vocational,,Unqualified,Unqualified,lga,Warri North,South South,Delta,Warri North,,,0,0,0.0
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Warri South,South South,Delta,Warri South,,,10762,258,41.7132
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Warri South,South South,Delta,Warri South,,,700,17,41.1765
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Warri South,South South,Delta,Warri South,,,3792,93,40.7742
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Warri South,South South,Delta,Warri South,,,233,5,46.6
+2024/2025,Male,ALL,Public,JSS,,Qualified,Qualified,lga,Warri South,South South,Delta,Warri South,,,3325,70,47.5
+2024/2025,Male,Disabled,Public,JSS,,Qualified,Qualified,lga,Warri South,South South,Delta,Warri South,,,204,4,51.0
+2024/2025,Male,ALL,Public,JSS,,Unqualified,Unqualified,lga,Warri South,South South,Delta,Warri South,,,1167,24,48.625
+2024/2025,Male,Disabled,Public,JSS,,Unqualified,Unqualified,lga,Warri South,South South,Delta,Warri South,,,87,2,43.5
+2024/2025,Male,ALL,Public,SSS,,Qualified,Qualified,lga,Warri South,South South,Delta,Warri South,,,3150,55,57.2727
+2024/2025,Male,Disabled,Public,SSS,,Qualified,Qualified,lga,Warri South,South South,Delta,Warri South,,,204,4,51.0
+2024/2025,Male,ALL,Public,SSS,,Unqualified,Unqualified,lga,Warri South,South South,Delta,Warri South,,,1108,22,50.3636
+2024/2025,Male,Disabled,Public,SSS,,Unqualified,Unqualified,lga,Warri South,South South,Delta,Warri South,,,58,1,58.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Warri South,South South,Delta,Warri South,,,729,12,60.75
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Warri South,South South,Delta,Warri South,,,58,1,58.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Warri South,South South,Delta,Warri South,,,262,4,65.5
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Warri South,South South,Delta,Warri South,,,29,1,29.0
+2024/2025,Male,ALL,Public,Vocational,,Qualified,Qualified,lga,Warri South,South South,Delta,Warri South,,,554,12,46.1667
+2024/2025,Male,Disabled,Public,Vocational,,Qualified,Qualified,lga,Warri South,South South,Delta,Warri South,,,29,1,29.0
+2024/2025,Male,ALL,Public,Vocational,,Unqualified,Unqualified,lga,Warri South,South South,Delta,Warri South,,,204,5,40.8
+2024/2025,Male,Disabled,Public,Vocational,,Unqualified,Unqualified,lga,Warri South,South South,Delta,Warri South,,,0,0,0.0
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Uvwie,South South,Delta,Uvwie,,,22225,488,45.543
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Uvwie,South South,Delta,Uvwie,,,1458,32,45.5625
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Uvwie,South South,Delta,Uvwie,,,7817,161,48.5528
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Uvwie,South South,Delta,Uvwie,,,496,10,49.6
+2024/2025,Male,ALL,Public,JSS,,Qualified,Qualified,lga,Uvwie,South South,Delta,Uvwie,,,6912,134,51.5821
+2024/2025,Male,Disabled,Public,JSS,,Qualified,Qualified,lga,Uvwie,South South,Delta,Uvwie,,,437,8,54.625
+2024/2025,Male,ALL,Public,JSS,,Unqualified,Unqualified,lga,Uvwie,South South,Delta,Uvwie,,,2421,39,62.0769
+2024/2025,Male,Disabled,Public,JSS,,Unqualified,Unqualified,lga,Uvwie,South South,Delta,Uvwie,,,146,2,73.0
+2024/2025,Male,ALL,Public,SSS,,Qualified,Qualified,lga,Uvwie,South South,Delta,Uvwie,,,6504,98,66.3673
+2024/2025,Male,Disabled,Public,SSS,,Qualified,Qualified,lga,Uvwie,South South,Delta,Uvwie,,,408,6,68.0
+2024/2025,Male,ALL,Public,SSS,,Unqualified,Unqualified,lga,Uvwie,South South,Delta,Uvwie,,,2275,39,58.3333
+2024/2025,Male,Disabled,Public,SSS,,Unqualified,Unqualified,lga,Uvwie,South South,Delta,Uvwie,,,146,2,73.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Uvwie,South South,Delta,Uvwie,,,1546,30,51.5333
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Uvwie,South South,Delta,Uvwie,,,87,2,43.5
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Uvwie,South South,Delta,Uvwie,,,525,8,65.625
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Uvwie,South South,Delta,Uvwie,,,29,1,29.0
+2024/2025,Male,ALL,Public,Vocational,,Qualified,Qualified,lga,Uvwie,South South,Delta,Uvwie,,,1137,21,54.1429
+2024/2025,Male,Disabled,Public,Vocational,,Qualified,Qualified,lga,Uvwie,South South,Delta,Uvwie,,,87,2,43.5
+2024/2025,Male,ALL,Public,Vocational,,Unqualified,Unqualified,lga,Uvwie,South South,Delta,Uvwie,,,408,9,45.3333
+2024/2025,Male,Disabled,Public,Vocational,,Unqualified,Unqualified,lga,Uvwie,South South,Delta,Uvwie,,,29,1,29.0
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Oshimili North,South South,Delta,Oshimili North,,,13650,250,54.6
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Oshimili North,South South,Delta,Oshimili North,,,875,16,54.6875
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Oshimili North,South South,Delta,Oshimili North,,,4812,95,50.6526
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Oshimili North,South South,Delta,Oshimili North,,,321,6,53.5
+2024/2025,Male,ALL,Public,JSS,,Qualified,Qualified,lga,Oshimili North,South South,Delta,Oshimili North,,,4229,90,46.9889
+2024/2025,Male,Disabled,Public,JSS,,Qualified,Qualified,lga,Oshimili North,South South,Delta,Oshimili North,,,262,5,52.4
+2024/2025,Male,ALL,Public,JSS,,Unqualified,Unqualified,lga,Oshimili North,South South,Delta,Oshimili North,,,1487,24,61.9583
+2024/2025,Male,Disabled,Public,JSS,,Unqualified,Unqualified,lga,Oshimili North,South South,Delta,Oshimili North,,,87,1,87.0
+2024/2025,Male,ALL,Public,SSS,,Qualified,Qualified,lga,Oshimili North,South South,Delta,Oshimili North,,,3996,82,48.7317
+2024/2025,Male,Disabled,Public,SSS,,Qualified,Qualified,lga,Oshimili North,South South,Delta,Oshimili North,,,262,5,52.4
+2024/2025,Male,ALL,Public,SSS,,Unqualified,Unqualified,lga,Oshimili North,South South,Delta,Oshimili North,,,1400,32,43.75
+2024/2025,Male,Disabled,Public,SSS,,Unqualified,Unqualified,lga,Oshimili North,South South,Delta,Oshimili North,,,87,2,43.5
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Oshimili North,South South,Delta,Oshimili North,,,933,18,51.8333
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Oshimili North,South South,Delta,Oshimili North,,,58,1,58.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Oshimili North,South South,Delta,Oshimili North,,,321,6,53.5
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Oshimili North,South South,Delta,Oshimili North,,,29,1,29.0
+2024/2025,Male,ALL,Public,Vocational,,Qualified,Qualified,lga,Oshimili North,South South,Delta,Oshimili North,,,700,16,43.75
+2024/2025,Male,Disabled,Public,Vocational,,Qualified,Qualified,lga,Oshimili North,South South,Delta,Oshimili North,,,58,1,58.0
+2024/2025,Male,ALL,Public,Vocational,,Unqualified,Unqualified,lga,Oshimili North,South South,Delta,Oshimili North,,,262,5,52.4
+2024/2025,Male,Disabled,Public,Vocational,,Unqualified,Unqualified,lga,Oshimili North,South South,Delta,Oshimili North,,,29,1,29.0
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Oshimili South,South South,Delta,Oshimili South,,,13533,291,46.5052
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Oshimili South,South South,Delta,Oshimili South,,,875,19,46.0526
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Oshimili South,South South,Delta,Oshimili South,,,4754,114,41.7018
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Oshimili South,South South,Delta,Oshimili South,,,321,8,40.125
+2024/2025,Female,ALL,Private,JSS,,Qualified,Qualified,lga,Oshimili South,South South,Delta,Oshimili South,,,4200,74,56.7568
+2024/2025,Female,Disabled,Private,JSS,,Qualified,Qualified,lga,Oshimili South,South South,Delta,Oshimili South,,,262,5,52.4
+2024/2025,Female,ALL,Private,JSS,,Unqualified,Unqualified,lga,Oshimili South,South South,Delta,Oshimili South,,,1487,41,36.2683
+2024/2025,Female,Disabled,Private,JSS,,Unqualified,Unqualified,lga,Oshimili South,South South,Delta,Oshimili South,,,87,2,43.5
+2024/2025,Female,ALL,Private,SSS,,Qualified,Qualified,lga,Oshimili South,South South,Delta,Oshimili South,,,3967,76,52.1974
+2024/2025,Female,Disabled,Private,SSS,,Qualified,Qualified,lga,Oshimili South,South South,Delta,Oshimili South,,,262,5,52.4
+2024/2025,Female,ALL,Private,SSS,,Unqualified,Unqualified,lga,Oshimili South,South South,Delta,Oshimili South,,,1400,25,56.0
+2024/2025,Female,Disabled,Private,SSS,,Unqualified,Unqualified,lga,Oshimili South,South South,Delta,Oshimili South,,,87,2,43.5
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Oshimili South,South South,Delta,Oshimili South,,,933,18,51.8333
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Oshimili South,South South,Delta,Oshimili South,,,58,1,58.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Oshimili South,South South,Delta,Oshimili South,,,321,7,45.8571
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Oshimili South,South South,Delta,Oshimili South,,,29,1,29.0
+2024/2025,Female,ALL,Private,Vocational,,Qualified,Qualified,lga,Oshimili South,South South,Delta,Oshimili South,,,700,17,41.1765
+2024/2025,Female,Disabled,Private,Vocational,,Qualified,Qualified,lga,Oshimili South,South South,Delta,Oshimili South,,,58,1,58.0
+2024/2025,Female,ALL,Private,Vocational,,Unqualified,Unqualified,lga,Oshimili South,South South,Delta,Oshimili South,,,233,5,46.6
+2024/2025,Female,Disabled,Private,Vocational,,Unqualified,Unqualified,lga,Oshimili South,South South,Delta,Oshimili South,,,29,1,29.0
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Warri North,South South,Delta,Warri North,,,15196,414,36.7053
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Warri North,South South,Delta,Warri North,,,992,27,36.7407
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Warri North,South South,Delta,Warri North,,,5337,103,51.8155
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Warri North,South South,Delta,Warri North,,,350,7,50.0
+2024/2025,Female,ALL,Private,JSS,,Qualified,Qualified,lga,Warri North,South South,Delta,Warri North,,,4725,127,37.2047
+2024/2025,Female,Disabled,Private,JSS,,Qualified,Qualified,lga,Warri North,South South,Delta,Warri North,,,321,8,40.125
+2024/2025,Female,ALL,Private,JSS,,Unqualified,Unqualified,lga,Warri North,South South,Delta,Warri North,,,1662,49,33.9184
+2024/2025,Female,Disabled,Private,JSS,,Unqualified,Unqualified,lga,Warri North,South South,Delta,Warri North,,,117,4,29.25
+2024/2025,Female,ALL,Private,SSS,,Qualified,Qualified,lga,Warri North,South South,Delta,Warri North,,,4462,121,36.876
+2024/2025,Female,Disabled,Private,SSS,,Qualified,Qualified,lga,Warri North,South South,Delta,Warri North,,,292,8,36.5
+2024/2025,Female,ALL,Private,SSS,,Unqualified,Unqualified,lga,Warri North,South South,Delta,Warri North,,,1575,41,38.4146
+2024/2025,Female,Disabled,Private,SSS,,Unqualified,Unqualified,lga,Warri North,South South,Delta,Warri North,,,117,3,39.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Warri North,South South,Delta,Warri North,,,1050,23,45.6522
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Warri North,South South,Delta,Warri North,,,58,1,58.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Warri North,South South,Delta,Warri North,,,379,8,47.375
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Warri North,South South,Delta,Warri North,,,29,1,29.0
+2024/2025,Female,ALL,Private,Vocational,,Qualified,Qualified,lga,Warri North,South South,Delta,Warri North,,,787,15,52.4667
+2024/2025,Female,Disabled,Private,Vocational,,Qualified,Qualified,lga,Warri North,South South,Delta,Warri North,,,58,1,58.0
+2024/2025,Female,ALL,Private,Vocational,,Unqualified,Unqualified,lga,Warri North,South South,Delta,Warri North,,,262,7,37.4286
+2024/2025,Female,Disabled,Private,Vocational,,Unqualified,Unqualified,lga,Warri North,South South,Delta,Warri North,,,29,1,29.0
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Warri South,South South,Delta,Warri South,,,15896,294,54.068
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Warri South,South South,Delta,Warri South,,,1021,19,53.7368
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Warri South,South South,Delta,Warri South,,,5600,115,48.6957
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Warri South,South South,Delta,Warri South,,,350,7,50.0
+2024/2025,Female,ALL,Private,JSS,,Qualified,Qualified,lga,Warri South,South South,Delta,Warri South,,,4929,110,44.8091
+2024/2025,Female,Disabled,Private,JSS,,Qualified,Qualified,lga,Warri South,South South,Delta,Warri South,,,321,7,45.8571
+2024/2025,Female,ALL,Private,JSS,,Unqualified,Unqualified,lga,Warri South,South South,Delta,Warri South,,,1721,34,50.6176
+2024/2025,Female,Disabled,Private,JSS,,Unqualified,Unqualified,lga,Warri South,South South,Delta,Warri South,,,117,2,58.5
+2024/2025,Female,ALL,Private,SSS,,Qualified,Qualified,lga,Warri South,South South,Delta,Warri South,,,4667,130,35.9
+2024/2025,Female,Disabled,Private,SSS,,Qualified,Qualified,lga,Warri South,South South,Delta,Warri South,,,292,8,36.5
+2024/2025,Female,ALL,Private,SSS,,Unqualified,Unqualified,lga,Warri South,South South,Delta,Warri South,,,1633,35,46.6571
+2024/2025,Female,Disabled,Private,SSS,,Unqualified,Unqualified,lga,Warri South,South South,Delta,Warri South,,,117,2,58.5
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Warri South,South South,Delta,Warri South,,,1108,26,42.6154
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Warri South,South South,Delta,Warri South,,,58,1,58.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Warri South,South South,Delta,Warri South,,,379,8,47.375
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Warri South,South South,Delta,Warri South,,,29,1,29.0
+2024/2025,Female,ALL,Private,Vocational,,Qualified,Qualified,lga,Warri South,South South,Delta,Warri South,,,817,19,43.0
+2024/2025,Female,Disabled,Private,Vocational,,Qualified,Qualified,lga,Warri South,South South,Delta,Warri South,,,58,1,58.0
+2024/2025,Female,ALL,Private,Vocational,,Unqualified,Unqualified,lga,Warri South,South South,Delta,Warri South,,,292,7,41.7143
+2024/2025,Female,Disabled,Private,Vocational,,Unqualified,Unqualified,lga,Warri South,South South,Delta,Warri South,,,29,1,29.0
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Uvwie,South South,Delta,Uvwie,,,32900,569,57.8207
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Uvwie,South South,Delta,Uvwie,,,2129,37,57.5405
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Uvwie,South South,Delta,Uvwie,,,11550,229,50.4367
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Uvwie,South South,Delta,Uvwie,,,758,15,50.5333
+2024/2025,Female,ALL,Private,JSS,,Qualified,Qualified,lga,Uvwie,South South,Delta,Uvwie,,,10208,218,46.8257
+2024/2025,Female,Disabled,Private,JSS,,Qualified,Qualified,lga,Uvwie,South South,Delta,Uvwie,,,671,14,47.9286
+2024/2025,Female,ALL,Private,JSS,,Unqualified,Unqualified,lga,Uvwie,South South,Delta,Uvwie,,,3587,78,45.9872
+2024/2025,Female,Disabled,Private,JSS,,Unqualified,Unqualified,lga,Uvwie,South South,Delta,Uvwie,,,233,5,46.6
+2024/2025,Female,ALL,Private,SSS,,Qualified,Qualified,lga,Uvwie,South South,Delta,Uvwie,,,9654,255,37.8588
+2024/2025,Female,Disabled,Private,SSS,,Qualified,Qualified,lga,Uvwie,South South,Delta,Uvwie,,,642,17,37.7647
+2024/2025,Female,ALL,Private,SSS,,Unqualified,Unqualified,lga,Uvwie,South South,Delta,Uvwie,,,3383,58,58.3276
+2024/2025,Female,Disabled,Private,SSS,,Unqualified,Unqualified,lga,Uvwie,South South,Delta,Uvwie,,,233,4,58.25
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Uvwie,South South,Delta,Uvwie,,,2275,61,37.2951
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Uvwie,South South,Delta,Uvwie,,,146,4,36.5
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Uvwie,South South,Delta,Uvwie,,,787,18,43.7222
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Uvwie,South South,Delta,Uvwie,,,58,1,58.0
+2024/2025,Female,ALL,Private,Vocational,,Qualified,Qualified,lga,Uvwie,South South,Delta,Uvwie,,,1692,36,47.0
+2024/2025,Female,Disabled,Private,Vocational,,Qualified,Qualified,lga,Uvwie,South South,Delta,Uvwie,,,117,2,58.5
+2024/2025,Female,ALL,Private,Vocational,,Unqualified,Unqualified,lga,Uvwie,South South,Delta,Uvwie,,,583,13,44.8462
+2024/2025,Female,Disabled,Private,Vocational,,Unqualified,Unqualified,lga,Uvwie,South South,Delta,Uvwie,,,29,1,29.0
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Oshimili North,South South,Delta,Oshimili North,,,20183,425,47.4894
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Oshimili North,South South,Delta,Oshimili North,,,1312,27,48.5926
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Oshimili North,South South,Delta,Oshimili North,,,7087,219,32.3607
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Oshimili North,South South,Delta,Oshimili North,,,467,15,31.1333
+2024/2025,Female,ALL,Private,JSS,,Qualified,Qualified,lga,Oshimili North,South South,Delta,Oshimili North,,,6271,155,40.4581
+2024/2025,Female,Disabled,Private,JSS,,Qualified,Qualified,lga,Oshimili North,South South,Delta,Oshimili North,,,408,10,40.8
+2024/2025,Female,ALL,Private,JSS,,Unqualified,Unqualified,lga,Oshimili North,South South,Delta,Oshimili North,,,2187,43,50.8605
+2024/2025,Female,Disabled,Private,JSS,,Unqualified,Unqualified,lga,Oshimili North,South South,Delta,Oshimili North,,,146,3,48.6667
+2024/2025,Female,ALL,Private,SSS,,Qualified,Qualified,lga,Oshimili North,South South,Delta,Oshimili North,,,5921,126,46.9921
+2024/2025,Female,Disabled,Private,SSS,,Qualified,Qualified,lga,Oshimili North,South South,Delta,Oshimili North,,,379,8,47.375
+2024/2025,Female,ALL,Private,SSS,,Unqualified,Unqualified,lga,Oshimili North,South South,Delta,Oshimili North,,,2071,42,49.3095
+2024/2025,Female,Disabled,Private,SSS,,Unqualified,Unqualified,lga,Oshimili North,South South,Delta,Oshimili North,,,146,3,48.6667
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Oshimili North,South South,Delta,Oshimili North,,,1400,30,46.6667
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Oshimili North,South South,Delta,Oshimili North,,,87,2,43.5
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Oshimili North,South South,Delta,Oshimili North,,,496,10,49.6
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Oshimili North,South South,Delta,Oshimili North,,,29,1,29.0
+2024/2025,Female,ALL,Private,Vocational,,Qualified,Qualified,lga,Oshimili North,South South,Delta,Oshimili North,,,1050,24,43.75
+2024/2025,Female,Disabled,Private,Vocational,,Qualified,Qualified,lga,Oshimili North,South South,Delta,Oshimili North,,,58,1,58.0
+2024/2025,Female,ALL,Private,Vocational,,Unqualified,Unqualified,lga,Oshimili North,South South,Delta,Oshimili North,,,379,7,54.1429
+2024/2025,Female,Disabled,Private,Vocational,,Unqualified,Unqualified,lga,Oshimili North,South South,Delta,Oshimili North,,,29,1,29.0
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Oshimili South,South South,Delta,Oshimili South,,,9304,205,45.3854
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Oshimili South,South South,Delta,Oshimili South,,,612,13,47.0769
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Oshimili South,South South,Delta,Oshimili South,,,3267,62,52.6935
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Oshimili South,South South,Delta,Oshimili South,,,204,4,51.0
+2024/2025,Male,ALL,Private,JSS,,Qualified,Qualified,lga,Oshimili South,South South,Delta,Oshimili South,,,2887,49,58.9184
+2024/2025,Male,Disabled,Private,JSS,,Qualified,Qualified,lga,Oshimili South,South South,Delta,Oshimili South,,,175,3,58.3333
+2024/2025,Male,ALL,Private,JSS,,Unqualified,Unqualified,lga,Oshimili South,South South,Delta,Oshimili South,,,1021,22,46.4091
+2024/2025,Male,Disabled,Private,JSS,,Unqualified,Unqualified,lga,Oshimili South,South South,Delta,Oshimili South,,,58,1,58.0
+2024/2025,Male,ALL,Private,SSS,,Qualified,Qualified,lga,Oshimili South,South South,Delta,Oshimili South,,,2742,59,46.4746
+2024/2025,Male,Disabled,Private,SSS,,Qualified,Qualified,lga,Oshimili South,South South,Delta,Oshimili South,,,175,4,43.75
+2024/2025,Male,ALL,Private,SSS,,Unqualified,Unqualified,lga,Oshimili South,South South,Delta,Oshimili South,,,962,22,43.7273
+2024/2025,Male,Disabled,Private,SSS,,Unqualified,Unqualified,lga,Oshimili South,South South,Delta,Oshimili South,,,58,1,58.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Oshimili South,South South,Delta,Oshimili South,,,642,16,40.125
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Oshimili South,South South,Delta,Oshimili South,,,29,1,29.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Oshimili South,South South,Delta,Oshimili South,,,233,5,46.6
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Oshimili South,South South,Delta,Oshimili South,,,29,1,29.0
+2024/2025,Male,ALL,Private,Vocational,,Qualified,Qualified,lga,Oshimili South,South South,Delta,Oshimili South,,,496,13,38.1538
+2024/2025,Male,Disabled,Private,Vocational,,Qualified,Qualified,lga,Oshimili South,South South,Delta,Oshimili South,,,29,1,29.0
+2024/2025,Male,ALL,Private,Vocational,,Unqualified,Unqualified,lga,Oshimili South,South South,Delta,Oshimili South,,,175,4,43.75
+2024/2025,Male,Disabled,Private,Vocational,,Unqualified,Unqualified,lga,Oshimili South,South South,Delta,Oshimili South,,,0,0,0.0
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Warri North,South South,Delta,Warri North,,,10442,273,38.2491
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Warri North,South South,Delta,Warri North,,,671,18,37.2778
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Warri North,South South,Delta,Warri North,,,3675,95,38.6842
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Warri North,South South,Delta,Warri North,,,233,6,38.8333
+2024/2025,Male,ALL,Private,JSS,,Qualified,Qualified,lga,Warri North,South South,Delta,Warri North,,,3237,65,49.8
+2024/2025,Male,Disabled,Private,JSS,,Qualified,Qualified,lga,Warri North,South South,Delta,Warri North,,,204,4,51.0
+2024/2025,Male,ALL,Private,JSS,,Unqualified,Unqualified,lga,Warri North,South South,Delta,Warri North,,,1137,22,51.6818
+2024/2025,Male,Disabled,Private,JSS,,Unqualified,Unqualified,lga,Warri North,South South,Delta,Warri North,,,87,2,43.5
+2024/2025,Male,ALL,Private,SSS,,Qualified,Qualified,lga,Warri North,South South,Delta,Warri North,,,3062,63,48.6032
+2024/2025,Male,Disabled,Private,SSS,,Qualified,Qualified,lga,Warri North,South South,Delta,Warri North,,,204,4,51.0
+2024/2025,Male,ALL,Private,SSS,,Unqualified,Unqualified,lga,Warri North,South South,Delta,Warri North,,,1079,19,56.7895
+2024/2025,Male,Disabled,Private,SSS,,Unqualified,Unqualified,lga,Warri North,South South,Delta,Warri North,,,58,1,58.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Warri North,South South,Delta,Warri North,,,729,14,52.0714
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Warri North,South South,Delta,Warri North,,,58,1,58.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Warri North,South South,Delta,Warri North,,,262,6,43.6667
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Warri North,South South,Delta,Warri North,,,29,1,29.0
+2024/2025,Male,ALL,Private,Vocational,,Qualified,Qualified,lga,Warri North,South South,Delta,Warri North,,,554,16,34.625
+2024/2025,Male,Disabled,Private,Vocational,,Qualified,Qualified,lga,Warri North,South South,Delta,Warri North,,,29,1,29.0
+2024/2025,Male,ALL,Private,Vocational,,Unqualified,Unqualified,lga,Warri North,South South,Delta,Warri North,,,204,4,51.0
+2024/2025,Male,Disabled,Private,Vocational,,Unqualified,Unqualified,lga,Warri North,South South,Delta,Warri North,,,0,0,0.0
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Warri South,South South,Delta,Warri South,,,10937,198,55.2374
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Warri South,South South,Delta,Warri South,,,700,13,53.8462
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Warri South,South South,Delta,Warri South,,,3850,97,39.6907
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Warri South,South South,Delta,Warri South,,,262,7,37.4286
+2024/2025,Male,ALL,Private,JSS,,Qualified,Qualified,lga,Warri South,South South,Delta,Warri South,,,3383,84,40.2738
+2024/2025,Male,Disabled,Private,JSS,,Qualified,Qualified,lga,Warri South,South South,Delta,Warri South,,,233,5,46.6
+2024/2025,Male,ALL,Private,JSS,,Unqualified,Unqualified,lga,Warri South,South South,Delta,Warri South,,,1196,32,37.375
+2024/2025,Male,Disabled,Private,JSS,,Unqualified,Unqualified,lga,Warri South,South South,Delta,Warri South,,,87,2,43.5
+2024/2025,Male,ALL,Private,SSS,,Qualified,Qualified,lga,Warri South,South South,Delta,Warri South,,,3208,79,40.6076
+2024/2025,Male,Disabled,Private,SSS,,Qualified,Qualified,lga,Warri South,South South,Delta,Warri South,,,204,5,40.8
+2024/2025,Male,ALL,Private,SSS,,Unqualified,Unqualified,lga,Warri South,South South,Delta,Warri South,,,1137,23,49.4348
+2024/2025,Male,Disabled,Private,SSS,,Unqualified,Unqualified,lga,Warri South,South South,Delta,Warri South,,,87,2,43.5
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Warri South,South South,Delta,Warri South,,,758,23,32.9565
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Warri South,South South,Delta,Warri South,,,58,2,29.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Warri South,South South,Delta,Warri South,,,262,7,37.4286
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Warri South,South South,Delta,Warri South,,,29,1,29.0
+2024/2025,Male,ALL,Private,Vocational,,Qualified,Qualified,lga,Warri South,South South,Delta,Warri South,,,554,10,55.4
+2024/2025,Male,Disabled,Private,Vocational,,Qualified,Qualified,lga,Warri South,South South,Delta,Warri South,,,29,1,29.0
+2024/2025,Male,ALL,Private,Vocational,,Unqualified,Unqualified,lga,Warri South,South South,Delta,Warri South,,,204,6,34.0
+2024/2025,Male,Disabled,Private,Vocational,,Unqualified,Unqualified,lga,Warri South,South South,Delta,Warri South,,,0,0,0.0
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Uvwie,South South,Delta,Uvwie,,,22633,565,40.0584
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Uvwie,South South,Delta,Uvwie,,,1458,36,40.5
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Uvwie,South South,Delta,Uvwie,,,7962,147,54.1633
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Uvwie,South South,Delta,Uvwie,,,525,10,52.5
+2024/2025,Male,ALL,Private,JSS,,Qualified,Qualified,lga,Uvwie,South South,Delta,Uvwie,,,7029,142,49.5
+2024/2025,Male,Disabled,Private,JSS,,Qualified,Qualified,lga,Uvwie,South South,Delta,Uvwie,,,467,9,51.8889
+2024/2025,Male,ALL,Private,JSS,,Unqualified,Unqualified,lga,Uvwie,South South,Delta,Uvwie,,,2479,64,38.7344
+2024/2025,Male,Disabled,Private,JSS,,Unqualified,Unqualified,lga,Uvwie,South South,Delta,Uvwie,,,175,4,43.75
+2024/2025,Male,ALL,Private,SSS,,Qualified,Qualified,lga,Uvwie,South South,Delta,Uvwie,,,6621,164,40.372
+2024/2025,Male,Disabled,Private,SSS,,Qualified,Qualified,lga,Uvwie,South South,Delta,Uvwie,,,437,11,39.7273
+2024/2025,Male,ALL,Private,SSS,,Unqualified,Unqualified,lga,Uvwie,South South,Delta,Uvwie,,,2333,50,46.66
+2024/2025,Male,Disabled,Private,SSS,,Unqualified,Unqualified,lga,Uvwie,South South,Delta,Uvwie,,,146,3,48.6667
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Uvwie,South South,Delta,Uvwie,,,1575,37,42.5676
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Uvwie,South South,Delta,Uvwie,,,117,2,58.5
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Uvwie,South South,Delta,Uvwie,,,554,10,55.4
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Uvwie,South South,Delta,Uvwie,,,29,1,29.0
+2024/2025,Male,ALL,Private,Vocational,,Qualified,Qualified,lga,Uvwie,South South,Delta,Uvwie,,,1167,22,53.0455
+2024/2025,Male,Disabled,Private,Vocational,,Qualified,Qualified,lga,Uvwie,South South,Delta,Uvwie,,,87,2,43.5
+2024/2025,Male,ALL,Private,Vocational,,Unqualified,Unqualified,lga,Uvwie,South South,Delta,Uvwie,,,408,10,40.8
+2024/2025,Male,Disabled,Private,Vocational,,Unqualified,Unqualified,lga,Uvwie,South South,Delta,Uvwie,,,29,1,29.0
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Oshimili North,South South,Delta,Oshimili North,,,13883,259,53.6023
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Oshimili North,South South,Delta,Oshimili North,,,904,17,53.1765
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Oshimili North,South South,Delta,Oshimili North,,,4871,132,36.9015
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Oshimili North,South South,Delta,Oshimili North,,,321,8,40.125
+2024/2025,Male,ALL,Private,JSS,,Qualified,Qualified,lga,Oshimili North,South South,Delta,Oshimili North,,,4317,90,47.9667
+2024/2025,Male,Disabled,Private,JSS,,Qualified,Qualified,lga,Oshimili North,South South,Delta,Oshimili North,,,292,6,48.6667
+2024/2025,Male,ALL,Private,JSS,,Unqualified,Unqualified,lga,Oshimili North,South South,Delta,Oshimili North,,,1517,42,36.119
+2024/2025,Male,Disabled,Private,JSS,,Unqualified,Unqualified,lga,Oshimili North,South South,Delta,Oshimili North,,,87,2,43.5
+2024/2025,Male,ALL,Private,SSS,,Qualified,Qualified,lga,Oshimili North,South South,Delta,Oshimili North,,,4083,73,55.9315
+2024/2025,Male,Disabled,Private,SSS,,Qualified,Qualified,lga,Oshimili North,South South,Delta,Oshimili North,,,262,5,52.4
+2024/2025,Male,ALL,Private,SSS,,Unqualified,Unqualified,lga,Oshimili North,South South,Delta,Oshimili North,,,1429,39,36.641
+2024/2025,Male,Disabled,Private,SSS,,Unqualified,Unqualified,lga,Oshimili North,South South,Delta,Oshimili North,,,87,2,43.5
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Oshimili North,South South,Delta,Oshimili North,,,962,23,41.8261
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Oshimili North,South South,Delta,Oshimili North,,,58,1,58.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Oshimili North,South South,Delta,Oshimili North,,,350,9,38.8889
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Oshimili North,South South,Delta,Oshimili North,,,29,1,29.0
+2024/2025,Male,ALL,Private,Vocational,,Qualified,Qualified,lga,Oshimili North,South South,Delta,Oshimili North,,,729,19,38.3684
+2024/2025,Male,Disabled,Private,Vocational,,Qualified,Qualified,lga,Oshimili North,South South,Delta,Oshimili North,,,58,1,58.0
+2024/2025,Male,ALL,Private,Vocational,,Unqualified,Unqualified,lga,Oshimili North,South South,Delta,Oshimili North,,,262,4,65.5
+2024/2025,Male,Disabled,Private,Vocational,,Unqualified,Unqualified,lga,Oshimili North,South South,Delta,Oshimili North,,,29,1,29.0

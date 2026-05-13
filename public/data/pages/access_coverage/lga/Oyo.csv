@@ -1,0 +1,561 @@
+session,gender,disability,school_type,school_level,class_grade,key_entry_level,loc_level,loc_label,zone,state,lga,ward,school,student_count,is_o_level_student,school_count,classroom_count,computer_count,avg_students_per_school,learners_per_classroom,students_per_computer,usable_classroom_count,laboratory_count,computer_access_count,water_source_count,handwashing_facility_count,toilet_count,infrastructure_score
+2024/2025,Female,ALL,Private,Adult & Non-Formal,IQS/IQTE,,lga,Ibadan North,South West,Oyo,Ibadan North,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,ALL,Private,JSS,JSS1,JSS1,lga,Ibadan North,South West,Oyo,Ibadan North,,,4939,0,19,126,24,259.9474,39.1984,205.7917,35,24,19,35,1,83,40.7
+2024/2025,Female,ALL,Private,JSS,JSS2,,lga,Ibadan North,South West,Oyo,Ibadan North,,,4657,0,18,137,23,258.7222,33.9927,202.4783,49,35,16,39,1,74,39.57
+2024/2025,Female,ALL,Private,JSS,JSS3,,lga,Ibadan North,South West,Oyo,Ibadan North,,,4516,0,17,111,22,265.6471,40.6847,205.2727,33,25,20,36,1,82,45.71
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Ibadan North,South West,Oyo,Ibadan North,,,14016,0,54,337,261,259.5556,41.5905,53.7011,134,86,239,93,4,186,44.37
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 2,,lga,Ibadan North,South West,Oyo,Ibadan North,,,13464,0,52,372,251,258.9231,36.1935,53.6414,106,83,167,104,3,206,36.96
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 3,,lga,Ibadan North,South West,Oyo,Ibadan North,,,13072,0,50,417,243,261.44,31.3477,53.7942,144,102,196,118,4,261,42.64
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 4,,lga,Ibadan North,South West,Oyo,Ibadan North,,,12678,0,49,304,236,258.7347,41.7039,53.7203,114,77,198,90,3,232,46.98
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 5,,lga,Ibadan North,South West,Oyo,Ibadan North,,,12757,0,49,320,238,260.3469,39.8656,53.6008,131,88,162,103,3,173,41.69
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 6,,lga,Ibadan North,South West,Oyo,Ibadan North,,,12757,0,49,274,238,260.3469,46.5584,53.6008,80,75,174,74,3,142,37.98
+2024/2025,Female,ALL,Private,SSS,SSS1,SSS1,lga,Ibadan North,South West,Oyo,Ibadan North,,,4091,4091,16,116,20,255.6875,35.2672,204.55,33,28,13,35,1,87,41.52
+2024/2025,Female,ALL,Private,SSS,SSS2,,lga,Ibadan North,South West,Oyo,Ibadan North,,,3750,3750,14,106,19,267.8571,35.3774,197.3684,41,21,15,27,1,62,41.51
+2024/2025,Female,ALL,Private,SSS,SSS3,,lga,Ibadan North,South West,Oyo,Ibadan North,,,3523,3523,13,123,17,271.0,28.6423,207.2353,46,34,14,39,1,70,43.46
+2024/2025,Female,ALL,Private,Vocational,Tech/Voc,,lga,Ibadan North,South West,Oyo,Ibadan North,,,348,0,1,11,5,348.0,31.6364,69.6,3,3,4,3,0,6,38.98
+2024/2025,Female,ALL,Public,Adult & Non-Formal,IQS/IQTE,,lga,Ibadan North,South West,Oyo,Ibadan North,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,ALL,Public,JSS,JSS1,JSS1,lga,Ibadan North,South West,Oyo,Ibadan North,,,7725,0,22,161,63,351.1364,47.9814,122.619,52,33,49,50,2,127,44.61
+2024/2025,Female,ALL,Public,JSS,JSS2,,lga,Ibadan North,South West,Oyo,Ibadan North,,,7284,0,21,145,59,346.8571,50.2345,123.4576,48,30,43,37,1,89,39.81
+2024/2025,Female,ALL,Public,JSS,JSS3,,lga,Ibadan North,South West,Oyo,Ibadan North,,,7064,0,20,121,57,353.2,58.3802,123.9298,47,23,36,29,1,75,39.83
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Ibadan North,South West,Oyo,Ibadan North,,,21922,0,63,548,107,347.9683,40.0036,204.8785,194,115,99,145,6,402,46.18
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 2,,lga,Ibadan North,South West,Oyo,Ibadan North,,,21060,0,61,501,103,345.2459,42.0359,204.466,139,101,74,142,5,353,40.35
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 3,,lga,Ibadan North,South West,Oyo,Ibadan North,,,20445,0,59,443,100,346.5254,46.1512,204.45,138,99,64,135,5,328,41.38
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 4,,lga,Ibadan North,South West,Oyo,Ibadan North,,,19829,0,57,462,97,347.8772,42.9199,204.4227,129,98,90,116,5,303,42.39
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 5,,lga,Ibadan North,South West,Oyo,Ibadan North,,,19953,0,57,502,98,350.0526,39.747,203.602,174,117,60,161,5,367,42.1
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 6,,lga,Ibadan North,South West,Oyo,Ibadan North,,,19953,0,57,449,98,350.0526,44.4388,203.602,123,120,61,119,4,274,37.23
+2024/2025,Female,ALL,Public,SSS,SSS1,SSS1,lga,Ibadan North,South West,Oyo,Ibadan North,,,6399,6399,18,156,45,355.5,41.0192,142.2,58,36,27,50,1,119,43.32
+2024/2025,Female,ALL,Public,SSS,SSS2,,lga,Ibadan North,South West,Oyo,Ibadan North,,,5865,5865,17,132,42,345.0,44.4318,139.6429,48,35,25,43,1,81,40.65
+2024/2025,Female,ALL,Public,SSS,SSS3,,lga,Ibadan North,South West,Oyo,Ibadan North,,,5509,5509,16,111,39,344.3125,49.6306,141.2564,44,24,30,29,1,87,46.12
+2024/2025,Female,ALL,Public,Vocational,Tech/Voc,,lga,Ibadan North,South West,Oyo,Ibadan North,,,543,0,2,16,5,271.5,33.9375,108.6,6,4,4,4,0,11,44.05
+2024/2025,Male,ALL,Private,Adult & Non-Formal,IQS/IQTE,,lga,Ibadan North,South West,Oyo,Ibadan North,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,ALL,Private,JSS,JSS1,JSS1,lga,Ibadan North,South West,Oyo,Ibadan North,,,4400,0,17,111,22,258.8235,39.6396,200.0,31,22,17,31,1,74,40.51
+2024/2025,Male,ALL,Private,JSS,JSS2,,lga,Ibadan North,South West,Oyo,Ibadan North,,,4148,0,16,122,20,259.25,34.0,207.4,43,31,14,34,1,66,39.53
+2024/2025,Male,ALL,Private,JSS,JSS3,,lga,Ibadan North,South West,Oyo,Ibadan North,,,4022,0,15,99,20,268.1333,40.6263,201.1,29,23,18,32,1,73,45.5
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Ibadan North,South West,Oyo,Ibadan North,,,13103,0,50,316,244,262.06,41.4652,53.7008,125,81,223,88,3,174,44.29
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 2,,lga,Ibadan North,South West,Oyo,Ibadan North,,,12588,0,48,348,235,262.25,36.1724,53.566,99,77,156,97,3,193,36.91
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 3,,lga,Ibadan North,South West,Oyo,Ibadan North,,,12220,0,47,389,228,260.0,31.4139,53.5965,135,95,183,109,4,244,42.64
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 4,,lga,Ibadan North,South West,Oyo,Ibadan North,,,11852,0,45,284,221,263.3778,41.7324,53.629,106,72,184,84,3,217,47.01
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 5,,lga,Ibadan North,South West,Oyo,Ibadan North,,,11926,0,46,299,222,259.2609,39.8863,53.7207,122,82,151,96,3,161,41.58
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 6,,lga,Ibadan North,South West,Oyo,Ibadan North,,,11926,0,46,256,222,259.2609,46.5859,53.7207,75,70,162,69,3,134,37.98
+2024/2025,Male,ALL,Private,SSS,SSS1,SSS1,lga,Ibadan North,South West,Oyo,Ibadan North,,,3997,3997,15,112,20,266.4667,35.6875,199.85,33,28,13,34,1,85,41.86
+2024/2025,Male,ALL,Private,SSS,SSS2,,lga,Ibadan North,South West,Oyo,Ibadan North,,,3665,3665,14,104,18,261.7857,35.2404,203.6111,40,20,15,26,1,61,42.03
+2024/2025,Male,ALL,Private,SSS,SSS3,,lga,Ibadan North,South West,Oyo,Ibadan North,,,3443,3443,13,120,17,264.8462,28.6917,202.5294,45,33,14,37,1,69,43.58
+2024/2025,Male,ALL,Private,Vocational,Tech/Voc,,lga,Ibadan North,South West,Oyo,Ibadan North,,,567,0,2,19,7,283.5,29.8421,81.0,6,6,5,6,0,11,40.69
+2024/2025,Male,ALL,Public,Adult & Non-Formal,IQS/IQTE,,lga,Ibadan North,South West,Oyo,Ibadan North,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,ALL,Public,JSS,JSS1,JSS1,lga,Ibadan North,South West,Oyo,Ibadan North,,,6881,0,20,143,56,344.05,48.1189,122.875,46,29,44,45,2,112,44.76
+2024/2025,Male,ALL,Public,JSS,JSS2,,lga,Ibadan North,South West,Oyo,Ibadan North,,,6487,0,19,129,53,341.4211,50.2868,122.3962,43,26,39,33,1,80,40.07
+2024/2025,Male,ALL,Public,JSS,JSS3,,lga,Ibadan North,South West,Oyo,Ibadan North,,,6291,0,18,107,51,349.5,58.7944,123.3529,42,21,32,26,1,67,39.9
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Ibadan North,South West,Oyo,Ibadan North,,,20495,0,59,513,100,347.3729,39.9513,204.95,181,106,92,135,5,377,46.09
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 2,,lga,Ibadan North,South West,Oyo,Ibadan North,,,19689,0,57,468,96,345.4211,42.0705,205.0938,131,94,69,133,5,330,40.42
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 3,,lga,Ibadan North,South West,Oyo,Ibadan North,,,19114,0,55,415,94,347.5273,46.0578,203.3404,129,92,60,126,5,307,41.28
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 4,,lga,Ibadan North,South West,Oyo,Ibadan North,,,18538,0,53,432,91,349.7736,42.912,203.7143,121,92,84,108,5,283,42.35
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 5,,lga,Ibadan North,South West,Oyo,Ibadan North,,,18653,0,54,469,91,345.4259,39.7719,204.978,163,109,56,151,5,344,42.19
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 6,,lga,Ibadan North,South West,Oyo,Ibadan North,,,18654,0,54,420,91,345.4444,44.4143,204.989,115,111,57,110,4,255,37.25
+2024/2025,Male,ALL,Public,SSS,SSS1,SSS1,lga,Ibadan North,South West,Oyo,Ibadan North,,,6253,6253,18,153,44,347.3889,40.8693,142.1136,57,35,26,49,1,117,43.21
+2024/2025,Male,ALL,Public,SSS,SSS2,,lga,Ibadan North,South West,Oyo,Ibadan North,,,5732,5732,17,129,41,337.1765,44.4341,139.8049,47,34,25,42,1,80,41.02
+2024/2025,Male,ALL,Public,SSS,SSS3,,lga,Ibadan North,South West,Oyo,Ibadan North,,,5385,5385,16,108,37,336.5625,49.8611,145.5405,43,23,30,28,1,85,46.51
+2024/2025,Male,ALL,Public,Vocational,Tech/Voc,,lga,Ibadan North,South West,Oyo,Ibadan North,,,887,0,3,27,8,295.6667,32.8519,110.875,10,8,7,7,0,18,45.41
+2024/2025,Female,Disabled,Private,Adult & Non-Formal,IQS/IQTE,,lga,Ibadan North,South West,Oyo,Ibadan North,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,Disabled,Private,JSS,JSS1,JSS1,lga,Ibadan North,South West,Oyo,Ibadan North,,,321,0,1,8,2,321.0,40.125,160.5,2,2,2,2,0,5,42.5
+2024/2025,Female,Disabled,Private,JSS,JSS2,,lga,Ibadan North,South West,Oyo,Ibadan North,,,302,0,1,9,1,302.0,33.5556,302.0,3,2,1,3,0,5,44.44
+2024/2025,Female,Disabled,Private,JSS,JSS3,,lga,Ibadan North,South West,Oyo,Ibadan North,,,294,0,1,7,1,294.0,42.0,294.0,2,2,1,2,0,5,46.29
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Ibadan North,South West,Oyo,Ibadan North,,,910,0,3,22,17,303.3333,41.3636,53.5294,9,6,16,6,0,12,45.06
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 2,,lga,Ibadan North,South West,Oyo,Ibadan North,,,875,0,3,24,16,291.6667,36.4583,54.6875,7,5,11,7,0,13,37.17
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 3,,lga,Ibadan North,South West,Oyo,Ibadan North,,,849,0,3,27,16,283.0,31.4444,53.0625,9,7,13,8,0,17,42.78
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 4,,lga,Ibadan North,South West,Oyo,Ibadan North,,,824,0,3,19,15,274.6667,43.3684,54.9333,7,5,13,6,0,14,47.13
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 5,,lga,Ibadan North,South West,Oyo,Ibadan North,,,828,0,3,20,15,276.0,41.4,55.2,8,5,10,6,0,11,40.67
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 6,,lga,Ibadan North,South West,Oyo,Ibadan North,,,830,0,3,17,15,276.6667,48.8235,55.3333,5,5,11,5,0,9,38.79
+2024/2025,Female,Disabled,Private,SSS,SSS1,SSS1,lga,Ibadan North,South West,Oyo,Ibadan North,,,266,266,1,7,1,266.0,38.0,266.0,2,2,1,2,0,5,46.29
+2024/2025,Female,Disabled,Private,SSS,SSS2,,lga,Ibadan North,South West,Oyo,Ibadan North,,,244,244,1,7,1,244.0,34.8571,244.0,3,1,1,2,0,4,45.71
+2024/2025,Female,Disabled,Private,SSS,SSS3,,lga,Ibadan North,South West,Oyo,Ibadan North,,,229,229,1,8,1,229.0,28.625,229.0,3,2,1,3,0,5,48.0
+2024/2025,Female,Disabled,Private,Vocational,Tech/Voc,,lga,Ibadan North,South West,Oyo,Ibadan North,,,23,0,0,1,1,0.0,23.0,23.0,0,0,1,0,0,1,36.0
+2024/2025,Female,Disabled,Public,Adult & Non-Formal,IQS/IQTE,,lga,Ibadan North,South West,Oyo,Ibadan North,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,Disabled,Public,JSS,JSS1,JSS1,lga,Ibadan North,South West,Oyo,Ibadan North,,,502,0,1,10,4,502.0,50.2,125.5,3,2,3,3,0,8,43.6
+2024/2025,Female,Disabled,Public,JSS,JSS2,,lga,Ibadan North,South West,Oyo,Ibadan North,,,474,0,1,9,4,474.0,52.6667,118.5,3,2,3,2,0,6,40.89
+2024/2025,Female,Disabled,Public,JSS,JSS3,,lga,Ibadan North,South West,Oyo,Ibadan North,,,459,0,1,8,4,459.0,57.375,114.75,3,2,3,2,0,5,42.0
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Ibadan North,South West,Oyo,Ibadan North,,,1425,0,4,35,7,356.25,40.7143,203.5714,12,7,6,9,0,26,44.69
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 2,,lga,Ibadan North,South West,Oyo,Ibadan North,,,1369,0,4,32,7,342.25,42.7812,195.5714,9,6,5,9,0,23,40.43
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 3,,lga,Ibadan North,South West,Oyo,Ibadan North,,,1328,0,4,28,6,332.0,47.4286,221.3333,9,6,4,8,0,21,41.81
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 4,,lga,Ibadan North,South West,Oyo,Ibadan North,,,1288,0,4,30,6,322.0,42.9333,214.6667,8,6,6,8,0,20,43.47
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 5,,lga,Ibadan North,South West,Oyo,Ibadan North,,,1297,0,4,32,6,324.25,40.5312,216.1667,11,7,4,10,0,23,42.29
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 6,,lga,Ibadan North,South West,Oyo,Ibadan North,,,1297,0,4,29,6,324.25,44.7241,216.1667,8,8,4,8,0,18,38.53
+2024/2025,Female,Disabled,Public,SSS,SSS1,SSS1,lga,Ibadan North,South West,Oyo,Ibadan North,,,416,416,1,10,3,416.0,41.6,138.6667,4,2,2,3,0,8,45.07
+2024/2025,Female,Disabled,Public,SSS,SSS2,,lga,Ibadan North,South West,Oyo,Ibadan North,,,381,381,1,8,3,381.0,47.625,127.0,3,2,2,3,0,5,42.67
+2024/2025,Female,Disabled,Public,SSS,SSS3,,lga,Ibadan North,South West,Oyo,Ibadan North,,,358,358,1,7,2,358.0,51.1429,179.0,3,1,2,2,0,5,48.57
+2024/2025,Female,Disabled,Public,Vocational,Tech/Voc,,lga,Ibadan North,South West,Oyo,Ibadan North,,,36,0,0,1,1,0.0,36.0,36.0,0,0,1,0,0,1,36.0
+2024/2025,Male,Disabled,Private,Adult & Non-Formal,IQS/IQTE,,lga,Ibadan North,South West,Oyo,Ibadan North,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,Disabled,Private,JSS,JSS1,JSS1,lga,Ibadan North,South West,Oyo,Ibadan North,,,286,0,1,7,1,286.0,40.8571,286.0,2,1,1,2,0,5,44.57
+2024/2025,Male,Disabled,Private,JSS,JSS2,,lga,Ibadan North,South West,Oyo,Ibadan North,,,270,0,1,8,1,270.0,33.75,270.0,3,2,1,2,0,4,43.5
+2024/2025,Male,Disabled,Private,JSS,JSS3,,lga,Ibadan North,South West,Oyo,Ibadan North,,,261,0,1,6,1,261.0,43.5,261.0,2,1,1,2,0,4,46.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Ibadan North,South West,Oyo,Ibadan North,,,852,0,3,20,16,284.0,42.6,53.25,8,5,15,6,0,11,45.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 2,,lga,Ibadan North,South West,Oyo,Ibadan North,,,819,0,3,22,15,273.0,37.2273,54.6,6,5,10,6,0,12,36.3
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 3,,lga,Ibadan North,South West,Oyo,Ibadan North,,,795,0,3,25,15,265.0,31.8,53.0,9,6,12,7,0,16,43.04
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 4,,lga,Ibadan North,South West,Oyo,Ibadan North,,,771,0,3,18,14,257.0,42.8333,55.0714,7,5,12,5,0,14,47.94
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 5,,lga,Ibadan North,South West,Oyo,Ibadan North,,,775,0,3,19,14,258.3333,40.7895,55.3571,8,5,10,6,0,10,41.95
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 6,,lga,Ibadan North,South West,Oyo,Ibadan North,,,775,0,3,16,14,258.3333,48.4375,55.3571,5,4,10,4,0,8,37.18
+2024/2025,Male,Disabled,Private,SSS,SSS1,SSS1,lga,Ibadan North,South West,Oyo,Ibadan North,,,259,259,1,7,1,259.0,37.0,259.0,2,2,1,2,0,5,46.29
+2024/2025,Male,Disabled,Private,SSS,SSS2,,lga,Ibadan North,South West,Oyo,Ibadan North,,,238,238,1,7,1,238.0,34.0,238.0,3,1,1,2,0,4,45.71
+2024/2025,Male,Disabled,Private,SSS,SSS3,,lga,Ibadan North,South West,Oyo,Ibadan North,,,224,224,1,8,1,224.0,28.0,224.0,3,2,1,3,0,5,48.0
+2024/2025,Male,Disabled,Private,Vocational,Tech/Voc,,lga,Ibadan North,South West,Oyo,Ibadan North,,,37,0,0,1,1,0.0,37.0,37.0,0,0,1,0,0,1,36.0
+2024/2025,Male,Disabled,Public,Adult & Non-Formal,IQS/IQTE,,lga,Ibadan North,South West,Oyo,Ibadan North,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,Disabled,Public,JSS,JSS1,JSS1,lga,Ibadan North,South West,Oyo,Ibadan North,,,447,0,1,9,4,447.0,49.6667,111.75,3,2,3,3,0,7,44.89
+2024/2025,Male,Disabled,Public,JSS,JSS2,,lga,Ibadan North,South West,Oyo,Ibadan North,,,422,0,1,8,3,422.0,52.75,140.6667,3,2,2,2,0,5,40.67
+2024/2025,Male,Disabled,Public,JSS,JSS3,,lga,Ibadan North,South West,Oyo,Ibadan North,,,408,0,1,7,3,408.0,58.2857,136.0,3,1,2,2,0,4,40.38
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Ibadan North,South West,Oyo,Ibadan North,,,1332,0,4,33,6,333.0,40.3636,222.0,12,7,6,9,0,24,47.64
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 2,,lga,Ibadan North,South West,Oyo,Ibadan North,,,1280,0,4,30,6,320.0,42.6667,213.3333,8,6,4,9,0,21,39.33
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 3,,lga,Ibadan North,South West,Oyo,Ibadan North,,,1242,0,4,26,6,310.5,47.7692,207.0,8,6,4,8,0,19,41.59
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 4,,lga,Ibadan North,South West,Oyo,Ibadan North,,,1205,0,3,28,6,401.6667,43.0357,200.8333,8,6,6,7,0,18,43.43
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 5,,lga,Ibadan North,South West,Oyo,Ibadan North,,,1213,0,3,30,6,404.3333,40.4333,202.1667,10,7,4,10,0,22,42.8
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 6,,lga,Ibadan North,South West,Oyo,Ibadan North,,,1213,0,3,27,6,404.3333,44.9259,202.1667,7,7,4,7,0,16,37.04
+2024/2025,Male,Disabled,Public,SSS,SSS1,SSS1,lga,Ibadan North,South West,Oyo,Ibadan North,,,406,406,1,10,3,406.0,40.6,135.3333,4,2,2,3,0,8,45.07
+2024/2025,Male,Disabled,Public,SSS,SSS2,,lga,Ibadan North,South West,Oyo,Ibadan North,,,373,373,1,8,3,373.0,46.625,124.3333,3,2,2,3,0,5,42.67
+2024/2025,Male,Disabled,Public,SSS,SSS3,,lga,Ibadan North,South West,Oyo,Ibadan North,,,350,350,1,7,2,350.0,50.0,175.0,3,1,2,2,0,5,48.57
+2024/2025,Male,Disabled,Public,Vocational,Tech/Voc,,lga,Ibadan North,South West,Oyo,Ibadan North,,,58,0,0,2,1,0.0,29.0,58.0,1,1,1,0,0,1,46.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal,IQS/IQTE,,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,ALL,Private,JSS,JSS1,JSS1,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,3415,0,13,107,59,262.6923,31.9159,57.8814,33,27,41,31,1,69,40.39
+2024/2025,Female,ALL,Private,JSS,JSS2,,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,3219,0,12,73,56,268.25,44.0959,57.4821,28,15,37,22,1,44,41.1
+2024/2025,Female,ALL,Private,JSS,JSS3,,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,3122,0,12,75,54,260.1667,41.6267,57.8148,30,16,46,23,1,56,47.48
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,9689,0,37,208,47,261.8649,46.5817,206.1489,60,53,37,50,2,116,39.0
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 2,,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,9307,0,36,330,45,258.5278,28.203,206.8222,124,73,39,100,4,263,47.85
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 3,,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,9035,0,35,233,44,258.1429,38.7768,205.3409,72,68,40,76,2,129,42.98
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 4,,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,8764,0,34,252,43,257.7647,34.7778,203.814,86,63,27,84,2,199,43.97
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 5,,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,8818,0,34,277,43,259.3529,31.8339,205.0698,75,52,27,80,3,177,37.66
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 6,,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,8818,0,34,221,43,259.3529,39.9005,205.0698,91,63,36,73,2,149,47.53
+2024/2025,Female,ALL,Private,SSS,SSS1,SSS1,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,2828,2828,11,86,17,257.0909,32.8837,166.3529,35,16,14,23,1,55,44.09
+2024/2025,Female,ALL,Private,SSS,SSS2,,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,2593,2593,10,71,16,259.3,36.5211,162.0625,25,15,11,17,1,49,41.29
+2024/2025,Female,ALL,Private,SSS,SSS3,,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,2435,2435,9,61,15,270.5556,39.918,162.3333,19,14,13,18,1,40,43.47
+2024/2025,Female,ALL,Private,Vocational,Tech/Voc,,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,240,0,1,9,4,240.0,26.6667,60.0,4,2,3,2,0,7,46.22
+2024/2025,Female,ALL,Public,Adult & Non-Formal,IQS/IQTE,,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,ALL,Public,JSS,JSS1,JSS1,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,5340,0,15,91,49,356.0,58.6813,108.9796,33,23,41,28,1,55,43.73
+2024/2025,Female,ALL,Public,JSS,JSS2,,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,5035,0,15,97,46,335.6667,51.9072,109.4565,35,28,34,23,1,60,42.01
+2024/2025,Female,ALL,Public,JSS,JSS3,,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,4883,0,14,89,45,348.7857,54.8652,108.5111,27,21,41,20,1,50,40.86
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,15154,0,44,419,276,344.4091,36.1671,54.9058,132,102,247,96,5,222,40.48
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 2,,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,14558,0,42,277,266,346.619,52.556,54.7293,77,62,164,75,2,200,39.2
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 3,,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,14132,0,41,356,257,344.6829,39.6966,54.9883,142,68,154,101,3,233,40.77
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 4,,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,13706,0,39,378,249,351.4359,36.2593,55.0442,150,105,157,81,4,301,43.98
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 5,,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,13791,0,40,341,251,344.775,40.4428,54.9442,101,79,191,88,4,267,43.14
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 6,,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,13791,0,40,346,251,344.775,39.8584,54.9442,139,86,192,104,3,277,47.35
+2024/2025,Female,ALL,Public,SSS,SSS1,SSS1,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,4423,4423,13,79,23,340.2308,55.9873,192.3043,33,20,14,18,1,52,41.53
+2024/2025,Female,ALL,Public,SSS,SSS2,,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,4054,4054,12,88,21,337.8333,46.0682,193.0476,32,20,14,26,1,53,40.55
+2024/2025,Female,ALL,Public,SSS,SSS3,,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,3808,3808,11,80,19,346.1818,47.6,200.4211,32,16,15,25,1,63,47.26
+2024/2025,Female,ALL,Public,Vocational,Tech/Voc,,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,376,0,1,10,5,376.0,37.6,75.2,3,2,4,2,0,6,38.8
+2024/2025,Male,ALL,Private,Adult & Non-Formal,IQS/IQTE,,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,ALL,Private,JSS,JSS1,JSS1,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,3041,0,12,95,53,253.4167,32.0105,57.3774,29,24,36,27,1,61,40.23
+2024/2025,Male,ALL,Private,JSS,JSS2,,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,2868,0,11,65,50,260.7273,44.1231,57.36,25,13,33,19,1,39,40.9
+2024/2025,Male,ALL,Private,JSS,JSS3,,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,2780,0,11,67,49,252.7273,41.4925,56.7347,26,14,41,21,1,50,46.97
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,9058,0,35,195,44,258.8,46.4513,205.8636,57,50,35,47,2,108,39.31
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 2,,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,8702,0,33,308,43,263.697,28.2532,202.3721,116,68,36,94,4,245,47.78
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 3,,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,8446,0,32,218,41,263.9375,38.7431,206.0,67,63,37,71,2,121,43.21
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 4,,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,8192,0,31,236,40,264.2581,34.7119,204.8,80,59,25,78,2,185,43.8
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 5,,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,8244,0,32,259,40,257.625,31.8301,206.1,71,49,25,75,3,166,37.69
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 6,,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,8244,0,32,207,40,257.625,39.8261,206.1,86,59,34,68,2,139,47.79
+2024/2025,Male,ALL,Private,SSS,SSS1,SSS1,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,2764,2764,11,84,17,251.2727,32.9048,162.5882,34,16,14,23,1,53,44.02
+2024/2025,Male,ALL,Private,SSS,SSS2,,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,2534,2534,10,69,15,253.4,36.7246,168.9333,24,14,11,16,1,48,41.79
+2024/2025,Male,ALL,Private,SSS,SSS3,,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,2379,2379,9,60,14,264.3333,39.65,169.9286,18,14,12,18,1,39,43.0
+2024/2025,Male,ALL,Private,Vocational,Tech/Voc,,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,392,0,2,15,7,196.0,26.1333,56.0,6,4,6,4,0,12,48.38
+2024/2025,Male,ALL,Public,Adult & Non-Formal,IQS/IQTE,,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,ALL,Public,JSS,JSS1,JSS1,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,4757,0,14,81,44,339.7857,58.7284,108.1136,29,21,36,25,1,49,43.8
+2024/2025,Male,ALL,Public,JSS,JSS2,,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,4485,0,13,87,41,345.0,51.5517,109.3902,32,25,31,21,1,54,42.63
+2024/2025,Male,ALL,Public,JSS,JSS3,,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,4349,0,13,79,40,334.5385,55.0506,108.725,24,18,35,18,1,45,40.82
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,14167,0,41,391,258,345.5366,36.2327,54.9109,124,96,232,90,5,208,40.59
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 2,,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,13609,0,39,259,248,348.9487,52.5444,54.875,73,58,153,71,2,187,39.3
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 3,,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,13212,0,38,332,240,347.6842,39.7952,55.05,133,64,144,95,3,218,40.84
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 4,,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,12815,0,37,354,233,346.3514,36.2006,55.0,141,99,147,76,3,282,44.05
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 5,,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,12893,0,37,318,235,348.4595,40.544,54.8638,94,74,178,83,4,249,43.17
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 6,,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,12893,0,37,323,235,348.4595,39.9164,54.8638,130,81,179,97,3,258,47.33
+2024/2025,Male,ALL,Public,SSS,SSS1,SSS1,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,4323,4323,12,77,22,360.25,56.1429,196.5,32,19,14,17,1,51,41.81
+2024/2025,Male,ALL,Public,SSS,SSS2,,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,3962,3962,11,86,20,360.1818,46.0698,198.1,32,20,13,25,1,52,40.56
+2024/2025,Male,ALL,Public,SSS,SSS3,,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,3722,3722,11,78,19,338.3636,47.7179,195.8947,31,16,15,25,1,61,47.28
+2024/2025,Male,ALL,Public,Vocational,Tech/Voc,,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,613,0,2,16,8,306.5,38.3125,76.625,4,4,6,4,0,10,38.5
+2024/2025,Female,Disabled,Private,Adult & Non-Formal,IQS/IQTE,,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,Disabled,Private,JSS,JSS1,JSS1,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,222,0,1,7,4,222.0,31.7143,55.5,2,2,3,2,0,4,39.43
+2024/2025,Female,Disabled,Private,JSS,JSS2,,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,209,0,1,5,4,209.0,41.8,52.25,2,1,3,2,0,3,44.0
+2024/2025,Female,Disabled,Private,JSS,JSS3,,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,203,0,1,5,3,203.0,40.6,67.6667,2,1,3,2,0,4,52.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,630,0,2,13,3,315.0,48.4615,210.0,4,3,2,3,0,7,36.51
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 2,,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,605,0,2,21,3,302.5,28.8095,201.6667,8,5,3,6,0,17,50.29
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 3,,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,587,0,2,15,3,293.5,39.1333,195.6667,5,4,3,5,0,8,44.53
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 4,,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,570,0,2,16,3,285.0,35.625,190.0,5,4,2,5,0,13,43.67
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 5,,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,573,0,2,18,3,286.5,31.8333,191.0,5,3,2,5,0,12,38.22
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 6,,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,573,0,2,14,3,286.5,40.9286,191.0,6,4,3,5,0,9,50.0
+2024/2025,Female,Disabled,Private,SSS,SSS1,SSS1,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,184,184,1,5,1,184.0,36.8,184.0,2,1,1,1,0,3,44.8
+2024/2025,Female,Disabled,Private,SSS,SSS2,,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,168,168,1,4,1,168.0,42.0,168.0,1,1,1,1,0,3,45.0
+2024/2025,Female,Disabled,Private,SSS,SSS3,,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,159,159,1,4,1,159.0,39.75,159.0,1,1,1,1,0,3,45.0
+2024/2025,Female,Disabled,Private,Vocational,Tech/Voc,,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,16,0,0,1,1,0.0,16.0,16.0,0,0,1,0,0,1,36.0
+2024/2025,Female,Disabled,Public,Adult & Non-Formal,IQS/IQTE,,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,Disabled,Public,JSS,JSS1,JSS1,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,348,0,1,6,3,348.0,58.0,116.0,2,2,3,2,0,4,48.0
+2024/2025,Female,Disabled,Public,JSS,JSS2,,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,328,0,1,6,3,328.0,54.6667,109.3333,2,2,2,1,0,4,40.0
+2024/2025,Female,Disabled,Public,JSS,JSS3,,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,317,0,1,6,3,317.0,52.8333,105.6667,2,1,3,1,0,3,40.0
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,985,0,3,27,18,328.3333,36.4815,54.7222,9,7,16,6,0,14,40.59
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 2,,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,946,0,3,18,17,315.3333,52.5556,55.6471,5,4,11,5,0,13,39.69
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 3,,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,919,0,3,23,17,306.3333,39.9565,54.0588,9,4,10,7,0,15,40.37
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 4,,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,890,0,3,24,16,296.6667,37.0833,55.625,10,7,10,5,0,19,44.33
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 5,,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,897,0,3,22,16,299.0,40.7727,56.0625,7,5,12,6,0,17,43.45
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 6,,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,897,0,3,22,16,299.0,40.7727,56.0625,9,5,12,7,0,18,47.64
+2024/2025,Female,Disabled,Public,SSS,SSS1,SSS1,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,288,288,1,5,1,288.0,57.6,288.0,2,1,1,1,0,3,44.8
+2024/2025,Female,Disabled,Public,SSS,SSS2,,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,264,264,1,6,1,264.0,44.0,264.0,2,1,1,2,0,4,46.0
+2024/2025,Female,Disabled,Public,SSS,SSS3,,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,248,248,1,5,1,248.0,49.6,248.0,2,1,1,2,0,4,52.0
+2024/2025,Female,Disabled,Public,Vocational,Tech/Voc,,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,24,0,0,1,1,0.0,24.0,24.0,0,0,1,0,0,1,36.0
+2024/2025,Male,Disabled,Private,Adult & Non-Formal,IQS/IQTE,,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,Disabled,Private,JSS,JSS1,JSS1,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,197,0,1,6,3,197.0,32.8333,65.6667,2,2,2,2,0,4,42.67
+2024/2025,Male,Disabled,Private,JSS,JSS2,,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,187,0,1,4,3,187.0,46.75,62.3333,2,1,2,1,0,2,41.67
+2024/2025,Male,Disabled,Private,JSS,JSS3,,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,181,0,1,4,3,181.0,45.25,60.3333,2,1,3,1,0,3,52.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,589,0,2,12,3,294.5,49.0833,196.3333,3,3,2,3,0,7,36.33
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 2,,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,566,0,2,20,3,283.0,28.3,188.6667,7,4,3,6,0,16,49.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 3,,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,549,0,2,14,3,274.5,39.2143,183.0,4,4,3,5,0,8,44.57
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 4,,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,532,0,2,15,3,266.0,35.4667,177.3333,5,4,2,5,0,12,44.53
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 5,,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,536,0,2,17,3,268.0,31.5294,178.6667,5,3,2,5,0,11,38.67
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 6,,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,537,0,2,13,3,268.5,41.3077,179.0,5,4,3,4,0,9,49.23
+2024/2025,Male,Disabled,Private,SSS,SSS1,SSS1,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,180,180,1,5,1,180.0,36.0,180.0,2,1,1,1,0,3,44.8
+2024/2025,Male,Disabled,Private,SSS,SSS2,,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,165,165,1,4,1,165.0,41.25,165.0,1,1,1,1,0,3,45.0
+2024/2025,Male,Disabled,Private,SSS,SSS3,,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,154,154,1,4,1,154.0,38.5,154.0,1,1,1,1,0,3,45.0
+2024/2025,Male,Disabled,Private,Vocational,Tech/Voc,,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,25,0,0,1,1,0.0,25.0,25.0,0,0,1,0,0,1,36.0
+2024/2025,Male,Disabled,Public,Adult & Non-Formal,IQS/IQTE,,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,Disabled,Public,JSS,JSS1,JSS1,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,309,0,1,5,3,309.0,61.8,103.0,2,1,3,2,0,3,48.0
+2024/2025,Male,Disabled,Public,JSS,JSS2,,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,292,0,1,6,3,292.0,48.6667,97.3333,2,2,2,1,0,4,40.0
+2024/2025,Male,Disabled,Public,JSS,JSS3,,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,282,0,1,5,3,282.0,56.4,94.0,2,1,3,1,0,3,44.8
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,921,0,3,25,17,307.0,36.84,54.1765,8,6,15,6,0,13,40.2
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 2,,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,885,0,3,17,16,295.0,52.0588,55.3125,5,4,10,5,0,12,39.88
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 3,,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,859,0,2,21,15,429.5,40.9048,57.2667,8,4,9,6,0,14,40.46
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 4,,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,834,0,2,23,15,417.0,36.2609,55.6,9,6,9,5,0,18,42.82
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 5,,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,838,0,2,20,15,419.0,41.9,55.8667,6,5,11,5,0,16,43.13
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 6,,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,838,0,2,21,15,419.0,39.9048,55.8667,8,5,11,6,0,17,46.02
+2024/2025,Male,Disabled,Public,SSS,SSS1,SSS1,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,281,281,1,5,1,281.0,56.2,281.0,2,1,1,1,0,3,44.8
+2024/2025,Male,Disabled,Public,SSS,SSS2,,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,257,257,1,6,1,257.0,42.8333,257.0,2,1,1,2,0,4,46.0
+2024/2025,Male,Disabled,Public,SSS,SSS3,,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,242,242,1,5,1,242.0,48.4,242.0,2,1,1,2,0,4,52.0
+2024/2025,Male,Disabled,Public,Vocational,Tech/Voc,,lga,Ibadan South West,South West,Oyo,Ibadan South West,,,40,0,0,1,1,0.0,40.0,40.0,0,0,1,0,0,1,36.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal,IQS/IQTE,,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,ALL,Private,JSS,JSS1,JSS1,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,5913,0,23,193,56,257.087,30.6373,105.5893,70,55,35,43,2,115,39.28
+2024/2025,Female,ALL,Private,JSS,JSS2,,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,5575,0,21,112,53,265.4762,49.7768,105.1887,46,25,33,30,1,78,42.48
+2024/2025,Female,ALL,Private,JSS,JSS3,,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,5406,0,21,198,51,257.4286,27.303,106.0,60,45,40,64,2,151,44.19
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,16779,0,64,479,171,262.1719,35.0292,98.1228,162,134,121,108,5,281,39.5
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 2,,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,16119,0,62,360,164,259.9839,44.775,98.2866,112,81,124,79,4,195,37.93
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 3,,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,15647,0,60,481,159,260.7833,32.5301,98.4088,161,115,130,130,4,341,43.8
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 4,,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,15176,0,58,404,154,261.6552,37.5644,98.5455,119,93,140,112,4,279,43.82
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 5,,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,15271,0,58,332,155,263.2931,45.997,98.5226,106,78,134,95,3,183,41.28
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 6,,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,15271,0,58,572,155,263.2931,26.6976,98.5226,232,137,111,156,6,457,46.19
+2024/2025,Female,ALL,Private,SSS,SSS1,SSS1,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,4897,4897,19,105,66,257.7368,46.6381,74.197,30,24,61,23,1,81,44.62
+2024/2025,Female,ALL,Private,SSS,SSS2,,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,4489,4489,17,97,61,264.0588,46.2784,73.5902,29,19,41,22,1,58,37.12
+2024/2025,Female,ALL,Private,SSS,SSS3,,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,4217,4217,16,91,57,263.5625,46.3407,73.9825,32,17,34,19,1,49,36.07
+2024/2025,Female,ALL,Private,Vocational,Tech/Voc,,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,416,0,2,17,4,208.0,24.4706,104.0,5,3,3,4,0,11,39.06
+2024/2025,Female,ALL,Public,Adult & Non-Formal,IQS/IQTE,,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,ALL,Public,JSS,JSS1,JSS1,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,9248,0,27,209,176,342.5185,44.2488,52.5455,64,57,147,54,2,123,41.1
+2024/2025,Female,ALL,Public,JSS,JSS2,,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,8719,0,25,154,166,348.76,56.6169,52.5241,53,30,137,48,1,88,41.57
+2024/2025,Female,ALL,Public,JSS,JSS3,,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,8455,0,24,182,161,352.2917,46.456,52.5155,54,49,121,48,1,95,38.09
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,26244,0,76,687,132,345.3158,38.2009,198.8182,259,170,98,163,6,529,44.75
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 2,,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,25212,0,73,662,127,345.3699,38.0846,198.5197,254,174,100,209,6,516,47.31
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 3,,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,24475,0,71,505,123,344.7183,48.4653,198.9837,138,129,111,127,6,263,39.81
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 4,,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,23738,0,68,517,120,349.0882,45.9149,197.8167,195,143,93,120,5,305,41.92
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 5,,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,23886,0,69,699,121,346.1739,34.1717,197.405,245,175,102,163,7,504,44.63
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 6,,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,23885,0,69,582,121,346.1594,41.0395,197.3967,180,146,101,170,6,452,45.45
+2024/2025,Female,ALL,Public,SSS,SSS1,SSS1,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,7660,7660,22,203,123,348.1818,37.734,62.2764,64,50,81,60,2,118,38.74
+2024/2025,Female,ALL,Public,SSS,SSS2,,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,7022,7022,20,129,112,351.1,54.4341,62.6964,53,31,83,39,1,87,44.61
+2024/2025,Female,ALL,Public,SSS,SSS3,,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,6596,6596,19,119,105,347.1579,55.4286,62.819,39,30,80,34,1,81,42.72
+2024/2025,Female,ALL,Public,Vocational,Tech/Voc,,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,651,0,2,21,8,325.5,31.0,81.375,7,4,7,6,0,13,42.57
+2024/2025,Male,ALL,Private,Adult & Non-Formal,IQS/IQTE,,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,ALL,Private,JSS,JSS1,JSS1,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,5266,0,20,171,50,263.3,30.7953,105.32,62,49,31,37,2,101,39.07
+2024/2025,Male,ALL,Private,JSS,JSS2,,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,4965,0,19,100,47,261.3158,49.65,105.6383,41,22,29,27,1,70,42.45
+2024/2025,Male,ALL,Private,JSS,JSS3,,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,4814,0,18,176,46,267.4444,27.3523,104.6522,53,41,35,57,2,135,44.1
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,15686,0,60,448,160,261.4333,35.0134,98.0375,151,125,112,101,5,261,39.4
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 2,,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,15070,0,58,336,153,259.8276,44.8512,98.4967,105,76,116,74,4,182,38.02
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 3,,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,14629,0,56,450,149,261.2321,32.5089,98.1812,150,107,122,122,4,318,43.8
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 4,,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,14189,0,54,378,144,262.7593,37.537,98.5347,110,87,131,104,4,260,43.77
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 5,,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,14276,0,55,311,145,259.5636,45.9035,98.4552,99,73,126,89,3,171,41.3
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 6,,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,14277,0,55,534,145,259.5818,26.736,98.4621,217,128,104,146,6,427,46.2
+2024/2025,Male,ALL,Private,SSS,SSS1,SSS1,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,4786,4786,18,103,65,265.8889,46.466,73.6308,30,23,60,22,1,80,44.71
+2024/2025,Male,ALL,Private,SSS,SSS2,,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,4387,4387,17,95,60,258.0588,46.1789,73.1167,28,18,40,22,1,57,36.96
+2024/2025,Male,ALL,Private,SSS,SSS3,,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,4121,4121,16,89,56,257.5625,46.3034,73.5893,31,17,33,19,1,48,36.01
+2024/2025,Male,ALL,Private,Vocational,Tech/Voc,,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,678,0,3,28,7,226.0,24.2143,96.8571,8,5,6,7,0,18,40.71
+2024/2025,Male,ALL,Public,Adult & Non-Formal,IQS/IQTE,,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,ALL,Public,JSS,JSS1,JSS1,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,8236,0,24,185,157,343.1667,44.5189,52.4586,57,51,131,48,2,108,41.05
+2024/2025,Male,ALL,Public,JSS,JSS2,,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,7766,0,22,137,148,353.0,56.6861,52.473,47,26,122,43,1,78,41.45
+2024/2025,Male,ALL,Public,JSS,JSS3,,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,7531,0,22,162,144,342.3182,46.4877,52.2986,48,44,107,42,1,85,38.04
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,24536,0,71,643,124,345.5775,38.1586,197.871,243,159,92,153,6,496,44.82
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 2,,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,23571,0,68,618,119,346.6324,38.1408,198.0756,238,163,93,195,6,482,47.26
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 3,,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,22881,0,66,472,116,346.6818,48.4767,197.25,130,121,105,119,5,246,39.88
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 4,,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,22192,0,64,482,111,346.75,46.0415,199.9279,181,133,86,111,5,285,41.78
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 5,,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,22330,0,64,654,112,348.9062,34.1437,199.375,229,164,95,153,7,470,44.59
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 6,,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,22330,0,64,544,112,348.9062,41.0478,199.375,169,137,95,159,6,423,45.57
+2024/2025,Male,ALL,Public,SSS,SSS1,SSS1,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,7486,7486,22,199,120,340.2727,37.6181,62.3833,63,49,79,59,2,116,38.82
+2024/2025,Male,ALL,Public,SSS,SSS2,,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,6862,6862,20,126,109,343.1,54.4603,62.9541,52,30,81,37,1,85,44.66
+2024/2025,Male,ALL,Public,SSS,SSS3,,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,6446,6446,19,116,103,339.2632,55.569,62.5825,37,29,78,33,1,79,42.6
+2024/2025,Male,ALL,Public,Vocational,Tech/Voc,,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,1062,0,3,34,14,354.0,31.2353,75.8571,12,7,12,10,0,20,42.54
+2024/2025,Female,Disabled,Private,Adult & Non-Formal,IQS/IQTE,,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,Disabled,Private,JSS,JSS1,JSS1,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,384,0,1,12,4,384.0,32.0,96.0,4,3,3,3,0,7,40.0
+2024/2025,Female,Disabled,Private,JSS,JSS2,,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,362,0,1,7,3,362.0,51.7143,120.6667,3,2,2,2,0,5,44.95
+2024/2025,Female,Disabled,Private,JSS,JSS3,,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,352,0,1,13,3,352.0,27.0769,117.3333,4,3,2,4,0,10,42.36
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,1091,0,4,31,11,272.75,35.1935,99.1818,10,9,8,7,0,18,39.38
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 2,,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,1048,0,4,23,11,262.0,45.5652,95.2727,7,5,8,5,0,12,36.68
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 3,,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,1017,0,4,31,10,254.25,32.8065,101.7,10,7,8,8,0,22,42.86
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 4,,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,987,0,4,26,10,246.75,37.9615,98.7,8,6,9,7,0,18,43.94
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 5,,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,992,0,4,21,10,248.0,47.2381,99.2,7,5,9,6,0,12,42.59
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 6,,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,992,0,4,37,10,248.0,26.8108,99.2,15,9,7,10,0,30,46.01
+2024/2025,Female,Disabled,Private,SSS,SSS1,SSS1,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,318,318,1,7,4,318.0,45.4286,79.5,2,2,4,2,0,5,46.29
+2024/2025,Female,Disabled,Private,SSS,SSS2,,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,292,292,1,6,4,292.0,48.6667,73.0,2,1,3,1,0,4,39.33
+2024/2025,Female,Disabled,Private,SSS,SSS3,,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,274,274,1,6,4,274.0,45.6667,68.5,2,1,2,1,0,3,32.0
+2024/2025,Female,Disabled,Private,Vocational,Tech/Voc,,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,27,0,0,1,1,0.0,27.0,27.0,0,0,1,0,0,1,36.0
+2024/2025,Female,Disabled,Public,Adult & Non-Formal,IQS/IQTE,,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,Disabled,Public,JSS,JSS1,JSS1,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,601,0,2,13,11,300.5,46.2308,54.6364,4,4,9,3,0,8,41.4
+2024/2025,Female,Disabled,Public,JSS,JSS2,,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,567,0,2,10,11,283.5,56.7,51.5455,3,2,9,3,0,6,40.69
+2024/2025,Female,Disabled,Public,JSS,JSS3,,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,549,0,2,12,10,274.5,45.75,54.9,4,3,7,3,0,6,37.53
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,1706,0,5,45,8,341.2,37.9111,213.25,17,11,6,10,0,34,44.91
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 2,,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,1639,0,5,43,8,327.8,38.1163,204.875,16,11,6,13,0,33,46.48
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 3,,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,1591,0,5,32,8,318.2,49.7188,198.875,9,8,7,8,0,17,39.5
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 4,,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,1542,0,4,33,8,385.5,46.7273,192.75,12,9,6,8,0,19,40.85
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 5,,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,1553,0,4,46,8,388.25,33.7609,194.125,16,11,7,11,0,32,45.02
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 6,,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,1553,0,4,37,8,388.25,41.973,194.125,11,9,7,11,0,29,45.68
+2024/2025,Female,Disabled,Public,SSS,SSS1,SSS1,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,498,498,1,13,8,498.0,38.3077,62.25,4,3,5,4,0,8,38.62
+2024/2025,Female,Disabled,Public,SSS,SSS2,,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,457,457,1,8,7,457.0,57.125,65.2857,3,2,5,2,0,5,41.43
+2024/2025,Female,Disabled,Public,SSS,SSS3,,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,428,428,1,8,7,428.0,53.5,61.1429,3,2,5,2,0,5,41.43
+2024/2025,Female,Disabled,Public,Vocational,Tech/Voc,,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,42,0,0,1,1,0.0,42.0,42.0,0,0,1,0,0,1,36.0
+2024/2025,Male,Disabled,Private,Adult & Non-Formal,IQS/IQTE,,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,Disabled,Private,JSS,JSS1,JSS1,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,342,0,1,11,3,342.0,31.0909,114.0,4,3,2,2,0,7,39.76
+2024/2025,Male,Disabled,Private,JSS,JSS2,,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,322,0,1,6,3,322.0,53.6667,107.3333,2,1,2,2,0,4,40.67
+2024/2025,Male,Disabled,Private,JSS,JSS3,,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,313,0,1,11,3,313.0,28.4545,104.3333,3,3,2,4,0,8,41.94
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,1020,0,4,29,10,255.0,35.1724,102.0,10,8,7,7,0,17,39.75
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 2,,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,980,0,4,22,10,245.0,44.5455,98.0,7,5,8,5,0,12,38.98
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 3,,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,951,0,4,29,10,237.75,32.7931,95.1,10,7,8,8,0,20,43.56
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 4,,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,922,0,4,24,9,230.5,38.4167,102.4444,7,6,8,7,0,17,44.22
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 5,,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,928,0,4,20,9,232.0,46.4,103.1111,6,5,8,6,0,11,41.42
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 6,,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,928,0,4,34,9,232.0,27.2941,103.1111,14,8,6,9,0,27,45.14
+2024/2025,Male,Disabled,Private,SSS,SSS1,SSS1,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,311,311,1,7,4,311.0,44.4286,77.75,2,2,4,2,0,5,46.29
+2024/2025,Male,Disabled,Private,SSS,SSS2,,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,286,286,1,6,4,286.0,47.6667,71.5,2,1,3,1,0,4,39.33
+2024/2025,Male,Disabled,Private,SSS,SSS3,,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,268,268,1,6,4,268.0,44.6667,67.0,2,1,2,1,0,3,32.0
+2024/2025,Male,Disabled,Private,Vocational,Tech/Voc,,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,44,0,0,2,1,0.0,22.0,44.0,1,0,1,0,0,1,40.0
+2024/2025,Male,Disabled,Public,Adult & Non-Formal,IQS/IQTE,,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,Disabled,Public,JSS,JSS1,JSS1,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,536,0,2,12,10,268.0,44.6667,53.6,4,3,8,3,0,7,40.8
+2024/2025,Male,Disabled,Public,JSS,JSS2,,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,505,0,1,9,9,505.0,56.1111,56.1111,3,2,7,3,0,5,40.89
+2024/2025,Male,Disabled,Public,JSS,JSS3,,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,489,0,1,10,9,489.0,48.9,54.3333,3,3,7,3,0,5,39.24
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,1595,0,5,42,8,319.0,37.9762,199.375,15,10,6,10,0,32,44.68
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 2,,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,1532,0,4,41,8,383.0,37.3659,191.5,15,11,6,13,0,31,46.5
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 3,,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,1488,0,4,30,7,372.0,49.6,212.5714,8,8,6,8,0,16,39.31
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 4,,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,1443,0,4,31,7,360.75,46.5484,206.1429,12,9,5,7,0,18,40.98
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 5,,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,1451,0,4,43,7,362.75,33.7442,207.2857,15,11,6,10,0,30,44.95
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 6,,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,1451,0,4,35,7,362.75,41.4571,207.2857,11,9,6,10,0,27,45.6
+2024/2025,Male,Disabled,Public,SSS,SSS1,SSS1,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,486,486,1,13,8,486.0,37.3846,60.75,4,3,5,4,0,8,38.62
+2024/2025,Male,Disabled,Public,SSS,SSS2,,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,446,446,1,8,7,446.0,55.75,63.7143,3,2,5,2,0,5,41.43
+2024/2025,Male,Disabled,Public,SSS,SSS3,,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,419,419,1,7,7,419.0,59.8571,59.8571,2,2,5,2,0,5,41.71
+2024/2025,Male,Disabled,Public,Vocational,Tech/Voc,,lga,Ogbomosho North,South West,Oyo,Ogbomosho North,,,69,0,0,2,1,0.0,34.5,69.0,1,0,1,1,0,1,48.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal,IQS/IQTE,,lga,Oyo East,South West,Oyo,Oyo East,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,ALL,Private,JSS,JSS1,JSS1,lga,Oyo East,South West,Oyo,Oyo East,,,4674,0,18,132,32,259.6667,35.4091,146.0625,50,33,20,32,1,96,42.22
+2024/2025,Female,ALL,Private,JSS,JSS2,,lga,Oyo East,South West,Oyo,Oyo East,,,4407,0,17,116,30,259.2353,37.9914,146.9,42,26,19,30,1,64,38.27
+2024/2025,Female,ALL,Private,JSS,JSS3,,lga,Oyo East,South West,Oyo,Oyo East,,,4273,0,16,112,29,267.0625,38.1518,147.3448,44,24,25,28,1,84,46.3
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Oyo East,South West,Oyo,Oyo East,,,13263,0,51,422,77,260.0588,31.4289,172.2468,134,101,65,97,4,236,40.21
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 2,,lga,Oyo East,South West,Oyo,Oyo East,,,12741,0,49,301,74,260.0204,42.3289,172.1757,103,65,63,86,3,189,42.98
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 3,,lga,Oyo East,South West,Oyo,Oyo East,,,12368,0,47,318,72,263.1489,38.8931,171.7778,100,79,63,105,4,215,44.69
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 4,,lga,Oyo East,South West,Oyo,Oyo East,,,11997,0,46,308,70,260.8043,38.9513,171.3857,92,66,56,95,4,242,44.48
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 5,,lga,Oyo East,South West,Oyo,Oyo East,,,12071,0,46,323,71,262.413,37.3715,170.0141,107,93,56,75,3,226,43.1
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 6,,lga,Oyo East,South West,Oyo,Oyo East,,,12071,0,46,307,71,262.413,39.3192,170.0141,89,89,57,91,3,174,40.6
+2024/2025,Female,ALL,Private,SSS,SSS1,SSS1,lga,Oyo East,South West,Oyo,Oyo East,,,3870,3870,15,139,30,258.0,27.8417,129.0,46,29,20,34,2,92,39.78
+2024/2025,Female,ALL,Private,SSS,SSS2,,lga,Oyo East,South West,Oyo,Oyo East,,,3548,3548,14,78,27,253.4286,45.4872,131.4074,22,15,25,24,1,44,41.41
+2024/2025,Female,ALL,Private,SSS,SSS3,,lga,Oyo East,South West,Oyo,Oyo East,,,3333,3333,13,107,26,256.3846,31.1495,128.1923,33,30,16,31,1,81,41.81
+2024/2025,Female,ALL,Private,Vocational,Tech/Voc,,lga,Oyo East,South West,Oyo,Oyo East,,,329,0,1,15,2,329.0,21.9333,164.5,6,4,1,5,0,9,39.73
+2024/2025,Female,ALL,Public,Adult & Non-Formal,IQS/IQTE,,lga,Oyo East,South West,Oyo,Oyo East,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,ALL,Public,JSS,JSS1,JSS1,lga,Oyo East,South West,Oyo,Oyo East,,,7310,0,21,135,51,348.0952,54.1481,143.3333,49,36,41,30,1,83,42.15
+2024/2025,Female,ALL,Public,JSS,JSS2,,lga,Oyo East,South West,Oyo,Oyo East,,,6892,0,20,109,48,344.6,63.2294,143.5833,44,26,44,34,1,71,46.75
+2024/2025,Female,ALL,Public,JSS,JSS3,,lga,Oyo East,South West,Oyo,Oyo East,,,6683,0,19,112,47,351.7368,59.6696,142.1915,40,23,37,32,1,81,44.29
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Oyo East,South West,Oyo,Oyo East,,,20744,0,60,418,98,345.7333,49.6268,211.6735,148,103,79,92,3,283,42.9
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 2,,lga,Oyo East,South West,Oyo,Oyo East,,,19928,0,57,412,94,349.614,48.3689,212.0,173,118,74,96,5,224,42.44
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 3,,lga,Oyo East,South West,Oyo,Oyo East,,,19347,0,56,481,92,345.4821,40.2225,210.2935,178,134,59,147,5,248,39.19
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 4,,lga,Oyo East,South West,Oyo,Oyo East,,,18764,0,54,514,89,347.4815,36.5058,210.8315,209,148,75,150,6,405,48.83
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 5,,lga,Oyo East,South West,Oyo,Oyo East,,,18881,0,54,431,89,349.6481,43.8074,212.1461,134,92,69,92,3,231,37.84
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 6,,lga,Oyo East,South West,Oyo,Oyo East,,,18881,0,54,488,89,349.6481,38.6906,212.1461,150,126,76,139,5,376,45.35
+2024/2025,Female,ALL,Public,SSS,SSS1,SSS1,lga,Oyo East,South West,Oyo,Oyo East,,,6054,6054,17,139,40,356.1176,43.554,151.35,42,39,31,31,1,86,40.51
+2024/2025,Female,ALL,Public,SSS,SSS2,,lga,Oyo East,South West,Oyo,Oyo East,,,5550,5550,16,123,36,346.875,45.122,154.1667,48,34,27,33,1,96,46.38
+2024/2025,Female,ALL,Public,SSS,SSS3,,lga,Oyo East,South West,Oyo,Oyo East,,,5214,5214,15,101,34,347.6,51.6238,153.3529,29,21,32,33,1,57,42.26
+2024/2025,Female,ALL,Public,Vocational,Tech/Voc,,lga,Oyo East,South West,Oyo,Oyo East,,,515,0,1,20,2,515.0,25.75,257.5,6,6,1,6,0,10,34.8
+2024/2025,Male,ALL,Private,Adult & Non-Formal,IQS/IQTE,,lga,Oyo East,South West,Oyo,Oyo East,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,ALL,Private,JSS,JSS1,JSS1,lga,Oyo East,South West,Oyo,Oyo East,,,4162,0,16,117,28,260.125,35.5726,148.6429,45,29,18,29,1,85,42.74
+2024/2025,Male,ALL,Private,JSS,JSS2,,lga,Oyo East,South West,Oyo,Oyo East,,,3925,0,15,103,27,261.6667,38.1068,145.3704,37,23,17,27,1,57,38.23
+2024/2025,Male,ALL,Private,JSS,JSS3,,lga,Oyo East,South West,Oyo,Oyo East,,,3806,0,15,100,26,253.7333,38.06,146.3846,39,21,22,25,1,75,45.9
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Oyo East,South West,Oyo,Oyo East,,,12400,0,47,394,72,263.8298,31.4721,172.2222,126,95,61,90,4,221,40.3
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 2,,lga,Oyo East,South West,Oyo,Oyo East,,,11911,0,46,282,70,258.9348,42.2376,170.1571,97,61,60,80,3,176,43.09
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 3,,lga,Oyo East,South West,Oyo,Oyo East,,,11564,0,44,298,68,262.8182,38.8054,170.0588,94,74,59,98,4,201,44.54
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 4,,lga,Oyo East,South West,Oyo,Oyo East,,,11215,0,43,289,66,260.814,38.8062,169.9242,86,62,53,89,3,227,44.46
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 5,,lga,Oyo East,South West,Oyo,Oyo East,,,11285,0,43,302,66,262.4419,37.3675,170.9848,100,87,52,70,3,212,43.13
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 6,,lga,Oyo East,South West,Oyo,Oyo East,,,11285,0,43,287,66,262.4419,39.3206,170.9848,83,84,53,85,3,163,40.64
+2024/2025,Male,ALL,Private,SSS,SSS1,SSS1,lga,Oyo East,South West,Oyo,Oyo East,,,3783,3783,14,135,29,270.2143,28.0222,130.4483,44,29,19,33,1,89,39.42
+2024/2025,Male,ALL,Private,SSS,SSS2,,lga,Oyo East,South West,Oyo,Oyo East,,,3468,3468,13,77,27,266.7692,45.039,128.4444,21,14,25,24,1,44,41.24
+2024/2025,Male,ALL,Private,SSS,SSS3,,lga,Oyo East,South West,Oyo,Oyo East,,,3258,3258,12,105,25,271.5,31.0286,130.32,32,30,15,30,1,80,41.56
+2024/2025,Male,ALL,Private,Vocational,Tech/Voc,,lga,Oyo East,South West,Oyo,Oyo East,,,537,0,2,24,3,268.5,22.375,179.0,9,7,2,8,0,14,41.67
+2024/2025,Male,ALL,Public,Adult & Non-Formal,IQS/IQTE,,lga,Oyo East,South West,Oyo,Oyo East,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,ALL,Public,JSS,JSS1,JSS1,lga,Oyo East,South West,Oyo,Oyo East,,,6511,0,19,121,45,342.6842,53.8099,144.6889,44,32,35,27,1,74,42.04
+2024/2025,Male,ALL,Public,JSS,JSS2,,lga,Oyo East,South West,Oyo,Oyo East,,,6139,0,18,98,43,341.0556,62.6429,142.7674,40,24,39,31,1,64,46.89
+2024/2025,Male,ALL,Public,JSS,JSS3,,lga,Oyo East,South West,Oyo,Oyo East,,,5953,0,17,100,42,350.1765,59.53,141.7381,35,20,33,28,1,72,44.15
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Oyo East,South West,Oyo,Oyo East,,,19394,0,56,390,92,346.3214,49.7282,210.8043,139,96,74,86,3,263,42.86
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 2,,lga,Oyo East,South West,Oyo,Oyo East,,,18631,0,54,386,88,345.0185,48.2668,211.7159,162,110,69,90,4,210,42.39
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 3,,lga,Oyo East,South West,Oyo,Oyo East,,,18087,0,52,450,86,347.8269,40.1933,210.314,166,125,56,137,4,232,39.27
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 4,,lga,Oyo East,South West,Oyo,Oyo East,,,17542,0,51,480,83,343.9608,36.5458,211.3494,196,139,70,141,6,379,48.91
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 5,,lga,Oyo East,South West,Oyo,Oyo East,,,17651,0,51,402,84,346.098,43.908,210.131,125,86,65,86,3,216,37.8
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 6,,lga,Oyo East,South West,Oyo,Oyo East,,,17651,0,51,457,84,346.098,38.6236,210.131,141,118,71,130,5,352,45.23
+2024/2025,Male,ALL,Public,SSS,SSS1,SSS1,lga,Oyo East,South West,Oyo,Oyo East,,,5917,5917,17,136,39,348.0588,43.5074,151.7179,41,37,30,30,1,84,40.33
+2024/2025,Male,ALL,Public,SSS,SSS2,,lga,Oyo East,South West,Oyo,Oyo East,,,5424,5424,16,120,35,339.0,45.2,154.9714,46,34,26,32,1,93,46.02
+2024/2025,Male,ALL,Public,SSS,SSS3,,lga,Oyo East,South West,Oyo,Oyo East,,,5095,5095,15,99,33,339.6667,51.4646,154.3939,28,21,31,32,1,56,42.13
+2024/2025,Male,ALL,Public,Vocational,Tech/Voc,,lga,Oyo East,South West,Oyo,Oyo East,,,839,0,2,32,4,419.5,26.2188,209.75,9,9,3,9,0,17,38.38
+2024/2025,Female,Disabled,Private,Adult & Non-Formal,IQS/IQTE,,lga,Oyo East,South West,Oyo,Oyo East,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,Disabled,Private,JSS,JSS1,JSS1,lga,Oyo East,South West,Oyo,Oyo East,,,303,0,1,9,2,303.0,33.6667,151.5,3,2,1,2,0,7,39.11
+2024/2025,Female,Disabled,Private,JSS,JSS2,,lga,Oyo East,South West,Oyo,Oyo East,,,287,0,1,8,2,287.0,35.875,143.5,3,2,1,2,0,4,35.5
+2024/2025,Female,Disabled,Private,JSS,JSS3,,lga,Oyo East,South West,Oyo,Oyo East,,,277,0,1,7,2,277.0,39.5714,138.5,3,1,2,2,0,5,48.57
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Oyo East,South West,Oyo,Oyo East,,,862,0,3,27,5,287.3333,31.9259,172.4,9,7,4,6,0,15,39.91
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 2,,lga,Oyo East,South West,Oyo,Oyo East,,,828,0,3,19,5,276.0,43.5789,165.6,7,4,4,5,0,12,42.48
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 3,,lga,Oyo East,South West,Oyo,Oyo East,,,804,0,3,20,5,268.0,40.2,160.8,6,5,4,7,0,13,42.8
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 4,,lga,Oyo East,South West,Oyo,Oyo East,,,780,0,3,20,4,260.0,39.0,195.0,6,4,3,6,0,16,43.6
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 5,,lga,Oyo East,South West,Oyo,Oyo East,,,785,0,3,21,5,261.6667,37.381,157.0,7,6,4,5,0,15,43.66
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 6,,lga,Oyo East,South West,Oyo,Oyo East,,,784,0,3,20,5,261.3333,39.2,156.8,6,6,4,6,0,11,40.6
+2024/2025,Female,Disabled,Private,SSS,SSS1,SSS1,lga,Oyo East,South West,Oyo,Oyo East,,,252,252,1,9,2,252.0,28.0,126.0,3,2,1,2,0,6,36.89
+2024/2025,Female,Disabled,Private,SSS,SSS2,,lga,Oyo East,South West,Oyo,Oyo East,,,231,231,1,5,2,231.0,46.2,115.5,1,1,2,2,0,3,42.4
+2024/2025,Female,Disabled,Private,SSS,SSS3,,lga,Oyo East,South West,Oyo,Oyo East,,,216,216,1,7,2,216.0,30.8571,108.0,2,2,1,2,0,5,38.29
+2024/2025,Female,Disabled,Private,Vocational,Tech/Voc,,lga,Oyo East,South West,Oyo,Oyo East,,,21,0,0,1,1,0.0,21.0,21.0,0,0,1,0,0,1,36.0
+2024/2025,Female,Disabled,Public,Adult & Non-Formal,IQS/IQTE,,lga,Oyo East,South West,Oyo,Oyo East,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,Disabled,Public,JSS,JSS1,JSS1,lga,Oyo East,South West,Oyo,Oyo East,,,476,0,1,9,3,476.0,52.8889,158.6667,3,2,2,2,0,6,39.56
+2024/2025,Female,Disabled,Public,JSS,JSS2,,lga,Oyo East,South West,Oyo,Oyo East,,,448,0,1,7,3,448.0,64.0,149.3333,3,2,3,2,0,5,50.29
+2024/2025,Female,Disabled,Public,JSS,JSS3,,lga,Oyo East,South West,Oyo,Oyo East,,,435,0,1,7,3,435.0,62.1429,145.0,2,1,2,2,0,5,39.24
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Oyo East,South West,Oyo,Oyo East,,,1348,0,4,27,6,337.0,49.9259,224.6667,10,7,5,6,0,18,43.7
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 2,,lga,Oyo East,South West,Oyo,Oyo East,,,1296,0,4,26,6,324.0,49.8462,216.0,11,7,5,6,0,14,42.87
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 3,,lga,Oyo East,South West,Oyo,Oyo East,,,1257,0,4,31,6,314.25,40.5484,209.5,11,9,4,9,0,16,39.05
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 4,,lga,Oyo East,South West,Oyo,Oyo East,,,1219,0,4,33,6,304.75,36.9394,203.1667,13,10,5,10,0,26,48.61
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 5,,lga,Oyo East,South West,Oyo,Oyo East,,,1227,0,4,28,6,306.75,43.8214,204.5,9,6,5,6,0,15,39.05
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 6,,lga,Oyo East,South West,Oyo,Oyo East,,,1227,0,4,31,6,306.75,39.5806,204.5,10,8,5,9,0,24,45.59
+2024/2025,Female,Disabled,Public,SSS,SSS1,SSS1,lga,Oyo East,South West,Oyo,Oyo East,,,394,394,1,9,3,394.0,43.7778,131.3333,3,2,2,2,0,6,39.56
+2024/2025,Female,Disabled,Public,SSS,SSS2,,lga,Oyo East,South West,Oyo,Oyo East,,,361,361,1,8,2,361.0,45.125,180.5,3,2,1,2,0,6,40.5
+2024/2025,Female,Disabled,Public,SSS,SSS3,,lga,Oyo East,South West,Oyo,Oyo East,,,339,339,1,6,2,339.0,56.5,169.5,2,1,2,2,0,3,42.67
+2024/2025,Female,Disabled,Public,Vocational,Tech/Voc,,lga,Oyo East,South West,Oyo,Oyo East,,,34,0,0,1,1,0.0,34.0,34.0,0,0,1,0,0,1,36.0
+2024/2025,Male,Disabled,Private,Adult & Non-Formal,IQS/IQTE,,lga,Oyo East,South West,Oyo,Oyo East,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,Disabled,Private,JSS,JSS1,JSS1,lga,Oyo East,South West,Oyo,Oyo East,,,271,0,1,8,2,271.0,33.875,135.5,3,2,1,2,0,6,40.5
+2024/2025,Male,Disabled,Private,JSS,JSS2,,lga,Oyo East,South West,Oyo,Oyo East,,,255,0,1,7,2,255.0,36.4286,127.5,3,2,1,2,0,4,39.43
+2024/2025,Male,Disabled,Private,JSS,JSS3,,lga,Oyo East,South West,Oyo,Oyo East,,,248,0,1,7,2,248.0,35.4286,124.0,3,1,2,2,0,5,48.57
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Oyo East,South West,Oyo,Oyo East,,,805,0,3,25,5,268.3333,32.2,161.0,8,6,4,6,0,14,39.68
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 2,,lga,Oyo East,South West,Oyo,Oyo East,,,774,0,3,18,4,258.0,43.0,193.5,6,4,3,5,0,11,40.67
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 3,,lga,Oyo East,South West,Oyo,Oyo East,,,752,0,3,19,4,250.6667,39.5789,188.0,6,5,3,6,0,13,42.74
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 4,,lga,Oyo East,South West,Oyo,Oyo East,,,729,0,3,18,4,243.0,40.5,182.25,5,4,3,6,0,14,43.33
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 5,,lga,Oyo East,South West,Oyo,Oyo East,,,734,0,3,19,4,244.6667,38.6316,183.5,6,5,3,4,0,13,41.05
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 6,,lga,Oyo East,South West,Oyo,Oyo East,,,734,0,3,18,4,244.6667,40.7778,183.5,5,5,3,5,0,10,38.67
+2024/2025,Male,Disabled,Private,SSS,SSS1,SSS1,lga,Oyo East,South West,Oyo,Oyo East,,,246,246,1,9,2,246.0,27.3333,123.0,3,2,1,2,0,6,36.89
+2024/2025,Male,Disabled,Private,SSS,SSS2,,lga,Oyo East,South West,Oyo,Oyo East,,,226,226,1,5,2,226.0,45.2,113.0,1,1,2,2,0,3,42.4
+2024/2025,Male,Disabled,Private,SSS,SSS3,,lga,Oyo East,South West,Oyo,Oyo East,,,212,212,1,7,2,212.0,30.2857,106.0,2,2,1,2,0,5,38.29
+2024/2025,Male,Disabled,Private,Vocational,Tech/Voc,,lga,Oyo East,South West,Oyo,Oyo East,,,35,0,0,2,1,0.0,17.5,35.0,1,1,1,1,0,1,54.0
+2024/2025,Male,Disabled,Public,Adult & Non-Formal,IQS/IQTE,,lga,Oyo East,South West,Oyo,Oyo East,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,Disabled,Public,JSS,JSS1,JSS1,lga,Oyo East,South West,Oyo,Oyo East,,,423,0,1,8,3,423.0,52.875,141.0,3,2,2,2,0,5,40.67
+2024/2025,Male,Disabled,Public,JSS,JSS2,,lga,Oyo East,South West,Oyo,Oyo East,,,399,0,1,6,3,399.0,66.5,133.0,2,1,3,2,0,4,46.0
+2024/2025,Male,Disabled,Public,JSS,JSS3,,lga,Oyo East,South West,Oyo,Oyo East,,,386,0,1,6,3,386.0,64.3333,128.6667,2,1,2,2,0,4,40.67
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Oyo East,South West,Oyo,Oyo East,,,1260,0,4,25,6,315.0,50.4,210.0,9,6,5,6,0,17,43.73
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 2,,lga,Oyo East,South West,Oyo,Oyo East,,,1211,0,3,25,6,403.6667,48.44,201.8333,10,7,5,6,0,14,42.93
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 3,,lga,Oyo East,South West,Oyo,Oyo East,,,1175,0,3,29,6,391.6667,40.5172,195.8333,11,8,4,9,0,15,39.91
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 4,,lga,Oyo East,South West,Oyo,Oyo East,,,1140,0,3,31,5,380.0,36.7742,228.0,13,9,4,9,0,24,48.15
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 5,,lga,Oyo East,South West,Oyo,Oyo East,,,1148,0,3,26,5,382.6667,44.1538,229.6,8,6,4,6,0,14,38.65
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 6,,lga,Oyo East,South West,Oyo,Oyo East,,,1148,0,3,29,5,382.6667,39.5862,229.6,9,7,4,8,0,22,43.97
+2024/2025,Male,Disabled,Public,SSS,SSS1,SSS1,lga,Oyo East,South West,Oyo,Oyo East,,,384,384,1,9,2,384.0,42.6667,192.0,3,2,2,2,0,6,44.89
+2024/2025,Male,Disabled,Public,SSS,SSS2,,lga,Oyo East,South West,Oyo,Oyo East,,,353,353,1,8,2,353.0,44.125,176.5,3,2,1,2,0,6,40.5
+2024/2025,Male,Disabled,Public,SSS,SSS3,,lga,Oyo East,South West,Oyo,Oyo East,,,331,331,1,6,2,331.0,55.1667,165.5,2,1,2,2,0,3,42.67
+2024/2025,Male,Disabled,Public,Vocational,Tech/Voc,,lga,Oyo East,South West,Oyo,Oyo East,,,55,0,0,2,1,0.0,27.5,55.0,1,1,1,1,0,1,54.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal,IQS/IQTE,,lga,Saki East,South West,Oyo,Saki East,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,ALL,Private,JSS,JSS1,JSS1,lga,Saki East,South West,Oyo,Saki East,,,4315,0,17,126,20,253.8235,34.246,215.75,51,31,13,40,1,93,44.63
+2024/2025,Female,ALL,Private,JSS,JSS2,,lga,Saki East,South West,Oyo,Saki East,,,4068,0,16,108,19,254.25,37.6667,214.1053,46,25,14,25,1,82,45.32
+2024/2025,Female,ALL,Private,JSS,JSS3,,lga,Saki East,South West,Oyo,Saki East,,,3945,0,15,96,18,263.0,41.0938,219.1667,39,19,16,31,1,67,47.02
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Saki East,South West,Oyo,Saki East,,,12245,0,47,306,68,260.5319,40.0163,180.0735,114,85,45,85,4,169,39.85
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 2,,lga,Saki East,South West,Oyo,Saki East,,,11763,0,45,392,66,261.4,30.0077,178.2273,110,76,52,94,3,203,37.01
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 3,,lga,Saki East,South West,Oyo,Saki East,,,11420,0,44,346,64,259.5455,33.0058,178.4375,112,90,57,110,3,245,45.85
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 4,,lga,Saki East,South West,Oyo,Saki East,,,11076,0,42,265,62,263.7143,41.7962,178.6452,87,70,55,78,3,166,43.94
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 5,,lga,Saki East,South West,Oyo,Saki East,,,11144,0,43,326,62,259.1628,34.184,179.7419,127,91,43,105,4,170,40.94
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 6,,lga,Saki East,South West,Oyo,Saki East,,,11144,0,43,438,62,259.1628,25.4429,179.7419,171,121,53,129,4,300,46.38
+2024/2025,Female,ALL,Private,SSS,SSS1,SSS1,lga,Saki East,South West,Oyo,Saki East,,,3574,3574,14,106,29,255.2857,33.717,123.2414,44,28,22,26,1,61,42.27
+2024/2025,Female,ALL,Private,SSS,SSS2,,lga,Saki East,South West,Oyo,Saki East,,,3276,3276,13,73,26,252.0,44.8767,126.0,26,20,21,20,1,59,47.03
+2024/2025,Female,ALL,Private,SSS,SSS3,,lga,Saki East,South West,Oyo,Saki East,,,3078,3078,12,85,25,256.5,36.2118,123.12,31,20,15,24,1,57,40.79
+2024/2025,Female,ALL,Private,Vocational,Tech/Voc,,lga,Saki East,South West,Oyo,Saki East,,,303,0,1,11,3,303.0,27.5455,101.0,4,3,2,3,0,7,41.21
+2024/2025,Female,ALL,Public,Adult & Non-Formal,IQS/IQTE,,lga,Saki East,South West,Oyo,Saki East,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,ALL,Public,JSS,JSS1,JSS1,lga,Saki East,South West,Oyo,Saki East,,,6750,0,19,139,68,355.2632,48.5612,99.2647,58,27,51,39,1,107,45.93
+2024/2025,Female,ALL,Public,JSS,JSS2,,lga,Saki East,South West,Oyo,Saki East,,,6364,0,18,136,64,353.5556,46.7941,99.4375,37,34,39,33,1,84,36.81
+2024/2025,Female,ALL,Public,JSS,JSS3,,lga,Saki East,South West,Oyo,Saki East,,,6171,0,18,121,62,342.8333,51.0,99.5323,49,34,44,31,1,93,45.7
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Saki East,South West,Oyo,Saki East,,,19152,0,55,437,129,348.2182,43.8261,148.4651,155,112,99,103,5,315,43.69
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 2,,lga,Saki East,South West,Oyo,Saki East,,,18400,0,53,384,124,347.1698,47.9167,148.3871,119,96,89,118,4,261,41.79
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 3,,lga,Saki East,South West,Oyo,Saki East,,,17861,0,51,448,121,350.2157,39.8683,147.6116,150,125,98,100,5,348,44.95
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 4,,lga,Saki East,South West,Oyo,Saki East,,,17323,0,50,375,117,346.46,46.1947,148.0598,147,87,80,93,3,281,43.77
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 5,,lga,Saki East,South West,Oyo,Saki East,,,17430,0,50,528,118,348.6,33.0114,147.7119,179,101,99,161,4,377,44.56
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 6,,lga,Saki East,South West,Oyo,Saki East,,,17430,0,50,329,118,348.6,52.9787,147.7119,132,81,100,107,3,183,44.24
+2024/2025,Female,ALL,Public,SSS,SSS1,SSS1,lga,Saki East,South West,Oyo,Saki East,,,5590,5590,16,114,44,349.375,49.0351,127.0455,30,21,33,33,1,87,42.17
+2024/2025,Female,ALL,Public,SSS,SSS2,,lga,Saki East,South West,Oyo,Saki East,,,5124,5124,15,104,40,341.6,49.2692,128.1,33,22,30,34,1,67,42.02
+2024/2025,Female,ALL,Public,SSS,SSS3,,lga,Saki East,South West,Oyo,Saki East,,,4813,4813,14,105,37,343.7857,45.8381,130.0811,30,24,23,28,1,61,36.72
+2024/2025,Female,ALL,Public,Vocational,Tech/Voc,,lga,Saki East,South West,Oyo,Saki East,,,475,0,1,12,2,475.0,39.5833,237.5,5,2,2,4,0,9,50.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal,IQS/IQTE,,lga,Saki East,South West,Oyo,Saki East,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,ALL,Private,JSS,JSS1,JSS1,lga,Saki East,South West,Oyo,Saki East,,,3843,0,15,111,18,256.2,34.6216,213.5,45,27,12,35,1,83,44.88
+2024/2025,Male,ALL,Private,JSS,JSS2,,lga,Saki East,South West,Oyo,Saki East,,,3624,0,14,97,17,258.8571,37.3608,213.1765,41,22,13,23,1,74,45.78
+2024/2025,Male,ALL,Private,JSS,JSS3,,lga,Saki East,South West,Oyo,Saki East,,,3514,0,13,86,16,270.3077,40.8605,219.625,34,17,14,28,1,60,46.85
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Saki East,South West,Oyo,Saki East,,,11448,0,44,286,64,260.1818,40.028,178.875,105,80,42,80,3,158,39.73
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 2,,lga,Saki East,South West,Oyo,Saki East,,,10998,0,42,367,61,261.8571,29.9673,180.2951,102,71,48,88,3,190,36.91
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 3,,lga,Saki East,South West,Oyo,Saki East,,,10677,0,41,323,60,260.4146,33.0557,177.95,105,84,53,103,3,230,45.78
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 4,,lga,Saki East,South West,Oyo,Saki East,,,10354,0,40,247,58,258.85,41.919,178.5172,82,65,52,73,3,155,44.12
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 5,,lga,Saki East,South West,Oyo,Saki East,,,10418,0,40,305,58,260.45,34.1574,179.6207,119,85,40,98,4,159,40.87
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 6,,lga,Saki East,South West,Oyo,Saki East,,,10418,0,40,409,58,260.45,25.4719,179.6207,160,112,49,121,4,280,46.18
+2024/2025,Male,ALL,Private,SSS,SSS1,SSS1,lga,Saki East,South West,Oyo,Saki East,,,3492,3492,13,104,28,268.6154,33.5769,124.7143,43,28,22,26,1,60,42.82
+2024/2025,Male,ALL,Private,SSS,SSS2,,lga,Saki East,South West,Oyo,Saki East,,,3202,3202,12,71,26,266.8333,45.0986,123.1538,25,20,21,19,1,57,46.81
+2024/2025,Male,ALL,Private,SSS,SSS3,,lga,Saki East,South West,Oyo,Saki East,,,3007,3007,12,83,24,250.5833,36.2289,125.2917,30,19,14,23,1,55,40.11
+2024/2025,Male,ALL,Private,Vocational,Tech/Voc,,lga,Saki East,South West,Oyo,Saki East,,,496,0,2,17,6,248.0,29.1765,82.6667,6,5,4,4,0,10,39.61
+2024/2025,Male,ALL,Public,Adult & Non-Formal,IQS/IQTE,,lga,Saki East,South West,Oyo,Saki East,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,ALL,Public,JSS,JSS1,JSS1,lga,Saki East,South West,Oyo,Saki East,,,6011,0,17,124,60,353.5882,48.4758,100.1833,52,24,45,34,1,96,46.1
+2024/2025,Male,ALL,Public,JSS,JSS2,,lga,Saki East,South West,Oyo,Saki East,,,5668,0,16,122,57,354.25,46.459,99.4386,34,31,34,30,1,75,37.15
+2024/2025,Male,ALL,Public,JSS,JSS3,,lga,Saki East,South West,Oyo,Saki East,,,5496,0,16,107,55,343.5,51.3645,99.9273,44,30,39,28,1,83,45.79
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Saki East,South West,Oyo,Saki East,,,17905,0,52,408,121,344.3269,43.8848,147.9752,145,105,93,96,5,295,43.71
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 2,,lga,Saki East,South West,Oyo,Saki East,,,17202,0,50,360,116,344.04,47.7833,148.2931,111,90,83,109,4,245,41.78
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 3,,lga,Saki East,South West,Oyo,Saki East,,,16699,0,48,420,112,347.8958,39.7595,149.0982,141,117,91,93,4,325,44.85
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 4,,lga,Saki East,South West,Oyo,Saki East,,,16196,0,47,351,109,344.5957,46.1425,148.5872,138,81,75,87,3,262,43.76
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 5,,lga,Saki East,South West,Oyo,Saki East,,,16296,0,47,494,109,346.7234,32.9879,149.5046,167,95,92,151,4,353,44.54
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 6,,lga,Saki East,South West,Oyo,Saki East,,,16295,0,47,307,109,346.7021,53.0782,149.4954,123,75,93,100,3,171,44.2
+2024/2025,Male,ALL,Public,SSS,SSS1,SSS1,lga,Saki East,South West,Oyo,Saki East,,,5463,5463,16,111,43,341.4375,49.2162,127.0465,30,21,32,32,1,86,42.3
+2024/2025,Male,ALL,Public,SSS,SSS2,,lga,Saki East,South West,Oyo,Saki East,,,5008,5008,14,101,39,357.7143,49.5842,128.4103,33,21,29,33,1,65,42.13
+2024/2025,Male,ALL,Public,SSS,SSS3,,lga,Saki East,South West,Oyo,Saki East,,,4704,4704,14,103,36,336.0,45.6699,130.6667,29,24,23,27,1,60,36.89
+2024/2025,Male,ALL,Public,Vocational,Tech/Voc,,lga,Saki East,South West,Oyo,Saki East,,,775,0,2,20,4,387.5,38.75,193.75,8,4,3,6,0,15,45.4
+2024/2025,Female,Disabled,Private,Adult & Non-Formal,IQS/IQTE,,lga,Saki East,South West,Oyo,Saki East,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,Disabled,Private,JSS,JSS1,JSS1,lga,Saki East,South West,Oyo,Saki East,,,280,0,1,8,1,280.0,35.0,280.0,3,2,1,3,0,6,50.5
+2024/2025,Female,Disabled,Private,JSS,JSS2,,lga,Saki East,South West,Oyo,Saki East,,,265,0,1,7,1,265.0,37.8571,265.0,3,2,1,2,0,5,50.29
+2024/2025,Female,Disabled,Private,JSS,JSS3,,lga,Saki East,South West,Oyo,Saki East,,,256,0,1,6,1,256.0,42.6667,256.0,2,1,1,2,0,4,46.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Saki East,South West,Oyo,Saki East,,,796,0,3,20,4,265.3333,39.8,199.0,7,6,3,6,0,11,41.2
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 2,,lga,Saki East,South West,Oyo,Saki East,,,764,0,3,25,4,254.6667,30.56,191.0,7,5,3,6,0,13,36.48
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 3,,lga,Saki East,South West,Oyo,Saki East,,,742,0,3,22,4,247.3333,33.7273,185.5,7,6,4,7,0,16,47.82
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 4,,lga,Saki East,South West,Oyo,Saki East,,,720,0,3,17,4,240.0,42.3529,180.0,6,4,4,5,0,11,46.35
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 5,,lga,Saki East,South West,Oyo,Saki East,,,725,0,3,21,4,241.6667,34.5238,181.25,8,6,3,7,0,11,41.9
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 6,,lga,Saki East,South West,Oyo,Saki East,,,725,0,3,28,4,241.6667,25.8929,181.25,11,8,3,8,0,19,44.57
+2024/2025,Female,Disabled,Private,SSS,SSS1,SSS1,lga,Saki East,South West,Oyo,Saki East,,,232,232,1,7,2,232.0,33.1429,116.0,3,2,2,2,0,4,47.43
+2024/2025,Female,Disabled,Private,SSS,SSS2,,lga,Saki East,South West,Oyo,Saki East,,,213,213,1,5,2,213.0,42.6,106.5,2,1,2,1,0,4,48.8
+2024/2025,Female,Disabled,Private,SSS,SSS3,,lga,Saki East,South West,Oyo,Saki East,,,201,201,1,5,2,201.0,40.2,100.5,2,1,1,1,0,3,36.8
+2024/2025,Female,Disabled,Private,Vocational,Tech/Voc,,lga,Saki East,South West,Oyo,Saki East,,,20,0,0,1,1,0.0,20.0,20.0,0,0,1,0,0,1,36.0
+2024/2025,Female,Disabled,Public,Adult & Non-Formal,IQS/IQTE,,lga,Saki East,South West,Oyo,Saki East,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,Disabled,Public,JSS,JSS1,JSS1,lga,Saki East,South West,Oyo,Saki East,,,439,0,1,9,4,439.0,48.7778,109.75,4,2,3,3,0,7,48.0
+2024/2025,Female,Disabled,Public,JSS,JSS2,,lga,Saki East,South West,Oyo,Saki East,,,414,0,1,9,4,414.0,46.0,103.5,3,2,2,2,0,6,36.89
+2024/2025,Female,Disabled,Public,JSS,JSS3,,lga,Saki East,South West,Oyo,Saki East,,,401,0,1,8,4,401.0,50.125,100.25,3,2,3,2,0,6,44.5
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Saki East,South West,Oyo,Saki East,,,1245,0,4,28,8,311.25,44.4643,155.625,10,7,6,7,0,20,43.29
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 2,,lga,Saki East,South West,Oyo,Saki East,,,1196,0,3,25,8,398.6667,47.84,149.5,8,6,6,8,0,17,42.56
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 3,,lga,Saki East,South West,Oyo,Saki East,,,1161,0,3,29,8,387.0,40.0345,145.125,10,8,6,6,0,22,43.45
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 4,,lga,Saki East,South West,Oyo,Saki East,,,1126,0,3,24,7,375.3333,46.9167,160.8571,9,6,5,6,0,18,43.93
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 5,,lga,Saki East,South West,Oyo,Saki East,,,1133,0,3,34,8,377.6667,33.3235,141.625,12,7,7,10,0,24,45.18
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 6,,lga,Saki East,South West,Oyo,Saki East,,,1133,0,3,21,8,377.6667,53.9524,141.625,8,5,7,7,0,12,44.29
+2024/2025,Female,Disabled,Public,SSS,SSS1,SSS1,lga,Saki East,South West,Oyo,Saki East,,,363,363,1,7,3,363.0,51.8571,121.0,2,1,2,2,0,5,39.24
+2024/2025,Female,Disabled,Public,SSS,SSS2,,lga,Saki East,South West,Oyo,Saki East,,,333,333,1,7,3,333.0,47.5714,111.0,2,1,2,2,0,4,36.38
+2024/2025,Female,Disabled,Public,SSS,SSS3,,lga,Saki East,South West,Oyo,Saki East,,,313,313,1,7,2,313.0,44.7143,156.5,2,2,1,2,0,4,35.43
+2024/2025,Female,Disabled,Public,Vocational,Tech/Voc,,lga,Saki East,South West,Oyo,Saki East,,,30,0,0,1,1,0.0,30.0,30.0,0,0,1,0,0,1,36.0
+2024/2025,Male,Disabled,Private,Adult & Non-Formal,IQS/IQTE,,lga,Saki East,South West,Oyo,Saki East,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,Disabled,Private,JSS,JSS1,JSS1,lga,Saki East,South West,Oyo,Saki East,,,250,0,1,7,1,250.0,35.7143,250.0,3,2,1,2,0,5,50.29
+2024/2025,Male,Disabled,Private,JSS,JSS2,,lga,Saki East,South West,Oyo,Saki East,,,235,0,1,6,1,235.0,39.1667,235.0,3,1,1,1,0,5,51.33
+2024/2025,Male,Disabled,Private,JSS,JSS3,,lga,Saki East,South West,Oyo,Saki East,,,229,0,1,6,1,229.0,38.1667,229.0,2,1,1,2,0,4,46.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Saki East,South West,Oyo,Saki East,,,743,0,3,18,4,247.6667,41.2778,185.75,7,5,3,5,0,10,41.78
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 2,,lga,Saki East,South West,Oyo,Saki East,,,715,0,3,23,4,238.3333,31.087,178.75,6,4,3,6,0,12,36.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 3,,lga,Saki East,South West,Oyo,Saki East,,,694,0,3,21,4,231.3333,33.0476,173.5,7,5,4,7,0,15,47.81
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 4,,lga,Saki East,South West,Oyo,Saki East,,,673,0,3,16,4,224.3333,42.0625,168.25,5,4,4,5,0,10,45.25
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 5,,lga,Saki East,South West,Oyo,Saki East,,,677,0,3,19,4,225.6667,35.6316,169.25,7,5,3,6,0,10,41.05
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 6,,lga,Saki East,South West,Oyo,Saki East,,,677,0,3,26,4,225.6667,26.0385,169.25,10,7,3,8,0,18,44.77
+2024/2025,Male,Disabled,Private,SSS,SSS1,SSS1,lga,Saki East,South West,Oyo,Saki East,,,227,227,1,7,2,227.0,32.4286,113.5,3,2,2,2,0,4,47.43
+2024/2025,Male,Disabled,Private,SSS,SSS2,,lga,Saki East,South West,Oyo,Saki East,,,208,208,1,5,2,208.0,41.6,104.0,2,1,2,1,0,4,48.8
+2024/2025,Male,Disabled,Private,SSS,SSS3,,lga,Saki East,South West,Oyo,Saki East,,,195,195,1,5,2,195.0,39.0,97.5,2,1,1,1,0,3,36.8
+2024/2025,Male,Disabled,Private,Vocational,Tech/Voc,,lga,Saki East,South West,Oyo,Saki East,,,33,0,0,1,1,0.0,33.0,33.0,0,0,1,0,0,1,36.0
+2024/2025,Male,Disabled,Public,Adult & Non-Formal,IQS/IQTE,,lga,Saki East,South West,Oyo,Saki East,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,Disabled,Public,JSS,JSS1,JSS1,lga,Saki East,South West,Oyo,Saki East,,,391,0,1,8,4,391.0,48.875,97.75,3,2,3,2,0,6,44.5
+2024/2025,Male,Disabled,Public,JSS,JSS2,,lga,Saki East,South West,Oyo,Saki East,,,369,0,1,8,4,369.0,46.125,92.25,2,2,2,2,0,5,34.5
+2024/2025,Male,Disabled,Public,JSS,JSS3,,lga,Saki East,South West,Oyo,Saki East,,,357,0,1,7,4,357.0,51.0,89.25,3,2,3,2,0,5,46.29
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Saki East,South West,Oyo,Saki East,,,1163,0,3,26,8,387.6667,44.7308,145.375,9,7,6,6,0,19,43.23
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 2,,lga,Saki East,South West,Oyo,Saki East,,,1118,0,3,23,7,372.6667,48.6087,159.7143,7,6,5,7,0,16,41.86
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 3,,lga,Saki East,South West,Oyo,Saki East,,,1086,0,3,27,7,362.0,40.2222,155.1429,9,7,6,6,0,21,45.27
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 4,,lga,Saki East,South West,Oyo,Saki East,,,1053,0,3,22,7,351.0,47.8636,150.4286,9,5,5,5,0,16,43.79
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 5,,lga,Saki East,South West,Oyo,Saki East,,,1059,0,3,32,7,353.0,33.0938,151.2857,11,6,6,10,0,23,44.96
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 6,,lga,Saki East,South West,Oyo,Saki East,,,1059,0,3,20,7,353.0,52.95,151.2857,8,5,6,7,0,11,44.51
+2024/2025,Male,Disabled,Public,SSS,SSS1,SSS1,lga,Saki East,South West,Oyo,Saki East,,,355,355,1,7,3,355.0,50.7143,118.3333,2,1,2,2,0,5,39.24
+2024/2025,Male,Disabled,Public,SSS,SSS2,,lga,Saki East,South West,Oyo,Saki East,,,326,326,1,7,2,326.0,46.5714,163.0,2,1,2,2,0,4,41.71
+2024/2025,Male,Disabled,Public,SSS,SSS3,,lga,Saki East,South West,Oyo,Saki East,,,306,306,1,7,2,306.0,43.7143,153.0,2,2,1,2,0,4,35.43
+2024/2025,Male,Disabled,Public,Vocational,Tech/Voc,,lga,Saki East,South West,Oyo,Saki East,,,50,0,0,1,1,0.0,50.0,50.0,0,0,1,0,0,1,36.0

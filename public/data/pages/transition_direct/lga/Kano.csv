@@ -1,0 +1,541 @@
+session,gender,disability,exam_body,institution_type,loc_level,loc_label,zone,state,lga,ward,school,ss3_total,o_level_candidates,utme_participants,admitted_students,matriculated_students,delayed_transition_students,loss_ss3_to_olevel,loss_olevel_to_utme,loss_utme_to_admitted,loss_admitted_to_matriculated,median_time_to_matriculation_years
+2022/2023,Female,ALL,WAEC,University,lga,Kano Municipal,North West,Kano,Kano Municipal,,,2165,6496,4701,1969,1809,99,0,1795,2732,160,1.8
+2022/2023,Female,ALL,WAEC,Polytechnic,lga,Kano Municipal,North West,Kano,Kano Municipal,,,984,2953,2137,895,822,45,0,816,1242,73,1.8
+2022/2023,Female,ALL,WAEC,College of Education,lga,Kano Municipal,North West,Kano,Kano Municipal,,,787,2362,1709,716,658,36,0,653,993,58,1.8
+2022/2023,Female,ALL,NECO,University,lga,Kano Municipal,North West,Kano,Kano Municipal,,,1013,3038,2199,921,846,47,0,839,1278,75,1.8
+2022/2023,Female,ALL,NECO,Polytechnic,lga,Kano Municipal,North West,Kano,Kano Municipal,,,460,1381,999,419,385,21,0,382,580,34,1.8
+2022/2023,Female,ALL,NECO,College of Education,lga,Kano Municipal,North West,Kano,Kano Municipal,,,368,1105,800,335,308,17,0,305,465,27,1.8
+2022/2023,Female,ALL,NABTEB,University,lga,Kano Municipal,North West,Kano,Kano Municipal,,,314,943,682,286,263,14,0,261,396,23,1.8
+2022/2023,Female,ALL,NABTEB,Polytechnic,lga,Kano Municipal,North West,Kano,Kano Municipal,,,143,429,310,130,119,7,0,119,180,11,1.8
+2022/2023,Female,ALL,NABTEB,College of Education,lga,Kano Municipal,North West,Kano,Kano Municipal,,,114,343,248,104,95,5,0,95,144,9,1.8
+2022/2023,Female,Disabled,WAEC,University,lga,Kano Municipal,North West,Kano,Kano Municipal,,,141,422,306,128,118,6,0,116,178,10,1.8
+2022/2023,Female,Disabled,WAEC,Polytechnic,lga,Kano Municipal,North West,Kano,Kano Municipal,,,64,192,139,58,53,3,0,53,81,5,1.8
+2022/2023,Female,Disabled,WAEC,College of Education,lga,Kano Municipal,North West,Kano,Kano Municipal,,,51,154,111,47,43,2,0,43,64,4,1.8
+2022/2023,Female,Disabled,NECO,University,lga,Kano Municipal,North West,Kano,Kano Municipal,,,66,198,143,60,55,3,0,55,83,5,1.8
+2022/2023,Female,Disabled,NECO,Polytechnic,lga,Kano Municipal,North West,Kano,Kano Municipal,,,30,90,65,27,25,1,0,25,38,2,1.8
+2022/2023,Female,Disabled,NECO,College of Education,lga,Kano Municipal,North West,Kano,Kano Municipal,,,24,72,52,22,20,1,0,20,30,2,1.8
+2022/2023,Female,Disabled,NABTEB,University,lga,Kano Municipal,North West,Kano,Kano Municipal,,,20,61,44,19,17,1,0,17,25,2,1.8
+2022/2023,Female,Disabled,NABTEB,Polytechnic,lga,Kano Municipal,North West,Kano,Kano Municipal,,,9,28,20,8,8,0,0,8,12,0,1.8
+2022/2023,Female,Disabled,NABTEB,College of Education,lga,Kano Municipal,North West,Kano,Kano Municipal,,,7,22,16,7,6,0,0,6,9,1,1.8
+2022/2023,Female,ALL,WAEC,University,lga,Fagge,North West,Kano,Fagge,,,3433,10299,7453,3122,2868,158,0,2846,4331,254,1.8
+2022/2023,Female,ALL,WAEC,Polytechnic,lga,Fagge,North West,Kano,Fagge,,,1561,4681,3388,1419,1304,72,0,1293,1969,115,1.8
+2022/2023,Female,ALL,WAEC,College of Education,lga,Fagge,North West,Kano,Fagge,,,1248,3745,2710,1135,1043,57,0,1035,1575,92,1.8
+2022/2023,Female,ALL,NECO,University,lga,Fagge,North West,Kano,Fagge,,,1606,4817,3486,1460,1342,74,0,1331,2026,118,1.8
+2022/2023,Female,ALL,NECO,Polytechnic,lga,Fagge,North West,Kano,Fagge,,,730,2190,1584,664,610,34,0,606,920,54,1.8
+2022/2023,Female,ALL,NECO,College of Education,lga,Fagge,North West,Kano,Fagge,,,584,1752,1268,531,488,27,0,484,737,43,1.8
+2022/2023,Female,ALL,NABTEB,University,lga,Fagge,North West,Kano,Fagge,,,498,1495,1082,453,416,23,0,413,629,37,1.8
+2022/2023,Female,ALL,NABTEB,Polytechnic,lga,Fagge,North West,Kano,Fagge,,,227,680,492,206,189,10,0,188,286,17,1.8
+2022/2023,Female,ALL,NABTEB,College of Education,lga,Fagge,North West,Kano,Fagge,,,181,544,393,165,151,8,0,151,228,14,1.8
+2022/2023,Female,Disabled,WAEC,University,lga,Fagge,North West,Kano,Fagge,,,223,669,484,203,186,10,0,185,281,17,1.8
+2022/2023,Female,Disabled,WAEC,Polytechnic,lga,Fagge,North West,Kano,Fagge,,,101,304,220,92,85,5,0,84,128,7,1.8
+2022/2023,Female,Disabled,WAEC,College of Education,lga,Fagge,North West,Kano,Fagge,,,81,243,176,74,68,4,0,67,102,6,1.8
+2022/2023,Female,Disabled,NECO,University,lga,Fagge,North West,Kano,Fagge,,,104,313,227,95,87,5,0,86,132,8,1.8
+2022/2023,Female,Disabled,NECO,Polytechnic,lga,Fagge,North West,Kano,Fagge,,,47,142,103,43,40,2,0,39,60,3,1.8
+2022/2023,Female,Disabled,NECO,College of Education,lga,Fagge,North West,Kano,Fagge,,,38,114,82,35,32,2,0,32,47,3,1.8
+2022/2023,Female,Disabled,NABTEB,University,lga,Fagge,North West,Kano,Fagge,,,32,97,70,29,27,1,0,27,41,2,1.8
+2022/2023,Female,Disabled,NABTEB,Polytechnic,lga,Fagge,North West,Kano,Fagge,,,15,44,32,13,12,1,0,12,19,1,1.8
+2022/2023,Female,Disabled,NABTEB,College of Education,lga,Fagge,North West,Kano,Fagge,,,12,35,26,11,10,1,0,9,15,1,1.8
+2022/2023,Female,ALL,WAEC,University,lga,Dala,North West,Kano,Dala,,,3312,9938,7191,3012,2768,152,0,2747,4179,244,1.8
+2022/2023,Female,ALL,WAEC,Polytechnic,lga,Dala,North West,Kano,Dala,,,1506,4517,3269,1369,1258,69,0,1248,1900,111,1.8
+2022/2023,Female,ALL,WAEC,College of Education,lga,Dala,North West,Kano,Dala,,,1205,3614,2615,1095,1006,55,0,999,1520,89,1.8
+2022/2023,Female,ALL,NECO,University,lga,Dala,North West,Kano,Dala,,,1549,4648,3364,1409,1295,71,0,1284,1955,114,1.8
+2022/2023,Female,ALL,NECO,Polytechnic,lga,Dala,North West,Kano,Dala,,,704,2113,1529,640,588,32,0,584,889,52,1.8
+2022/2023,Female,ALL,NECO,College of Education,lga,Dala,North West,Kano,Dala,,,563,1690,1223,512,471,26,0,467,711,41,1.8
+2022/2023,Female,ALL,NABTEB,University,lga,Dala,North West,Kano,Dala,,,481,1443,1044,437,402,22,0,399,607,35,1.8
+2022/2023,Female,ALL,NABTEB,Polytechnic,lga,Dala,North West,Kano,Dala,,,219,656,474,199,183,10,0,182,275,16,1.8
+2022/2023,Female,ALL,NABTEB,College of Education,lga,Dala,North West,Kano,Dala,,,175,525,380,159,146,8,0,145,221,13,1.8
+2022/2023,Female,Disabled,WAEC,University,lga,Dala,North West,Kano,Dala,,,215,646,467,196,180,10,0,179,271,16,1.8
+2022/2023,Female,Disabled,WAEC,Polytechnic,lga,Dala,North West,Kano,Dala,,,98,294,212,89,82,5,0,82,123,7,1.8
+2022/2023,Female,Disabled,WAEC,College of Education,lga,Dala,North West,Kano,Dala,,,78,235,170,71,65,4,0,65,99,6,1.8
+2022/2023,Female,Disabled,NECO,University,lga,Dala,North West,Kano,Dala,,,101,302,219,92,84,5,0,83,127,8,1.8
+2022/2023,Female,Disabled,NECO,Polytechnic,lga,Dala,North West,Kano,Dala,,,46,137,99,42,38,2,0,38,57,4,1.8
+2022/2023,Female,Disabled,NECO,College of Education,lga,Dala,North West,Kano,Dala,,,37,110,80,33,31,2,0,30,47,2,1.8
+2022/2023,Female,Disabled,NABTEB,University,lga,Dala,North West,Kano,Dala,,,31,94,68,28,26,1,0,26,40,2,1.8
+2022/2023,Female,Disabled,NABTEB,Polytechnic,lga,Dala,North West,Kano,Dala,,,14,43,31,13,12,1,0,12,18,1,1.8
+2022/2023,Female,Disabled,NABTEB,College of Education,lga,Dala,North West,Kano,Dala,,,11,34,25,10,9,0,0,9,15,1,1.8
+2022/2023,Female,ALL,WAEC,University,lga,Nasarawa,North West,Kano,Nasarawa,,,7632,22897,16569,6940,6376,351,0,6328,9629,564,1.8
+2022/2023,Female,ALL,WAEC,Polytechnic,lga,Nasarawa,North West,Kano,Nasarawa,,,3469,10408,7531,3155,2898,159,0,2877,4376,257,1.8
+2022/2023,Female,ALL,WAEC,College of Education,lga,Nasarawa,North West,Kano,Nasarawa,,,2775,8326,6025,2524,2319,128,0,2301,3501,205,1.8
+2022/2023,Female,ALL,NECO,University,lga,Nasarawa,North West,Kano,Nasarawa,,,3570,10710,7750,3246,2982,164,0,2960,4504,264,1.8
+2022/2023,Female,ALL,NECO,Polytechnic,lga,Nasarawa,North West,Kano,Nasarawa,,,1623,4868,3523,1476,1356,75,0,1345,2047,120,1.8
+2022/2023,Female,ALL,NECO,College of Education,lga,Nasarawa,North West,Kano,Nasarawa,,,1298,3895,2818,1180,1085,60,0,1077,1638,95,1.8
+2022/2023,Female,ALL,NABTEB,University,lga,Nasarawa,North West,Kano,Nasarawa,,,1108,3324,2405,1007,926,51,0,919,1398,81,1.8
+2022/2023,Female,ALL,NABTEB,Polytechnic,lga,Nasarawa,North West,Kano,Nasarawa,,,504,1511,1093,458,421,23,0,418,635,37,1.8
+2022/2023,Female,ALL,NABTEB,College of Education,lga,Nasarawa,North West,Kano,Nasarawa,,,403,1209,875,366,337,19,0,334,509,29,1.8
+2022/2023,Female,Disabled,WAEC,University,lga,Nasarawa,North West,Kano,Nasarawa,,,496,1488,1077,451,414,23,0,411,626,37,1.8
+2022/2023,Female,Disabled,WAEC,Polytechnic,lga,Nasarawa,North West,Kano,Nasarawa,,,225,677,490,205,188,10,0,187,285,17,1.8
+2022/2023,Female,Disabled,WAEC,College of Education,lga,Nasarawa,North West,Kano,Nasarawa,,,180,541,392,164,151,8,0,149,228,13,1.8
+2022/2023,Female,Disabled,NECO,University,lga,Nasarawa,North West,Kano,Nasarawa,,,232,696,504,211,194,11,0,192,293,17,1.8
+2022/2023,Female,Disabled,NECO,Polytechnic,lga,Nasarawa,North West,Kano,Nasarawa,,,105,316,229,96,88,5,0,87,133,8,1.8
+2022/2023,Female,Disabled,NECO,College of Education,lga,Nasarawa,North West,Kano,Nasarawa,,,84,253,183,77,70,4,0,70,106,7,1.8
+2022/2023,Female,Disabled,NABTEB,University,lga,Nasarawa,North West,Kano,Nasarawa,,,72,216,156,65,60,3,0,60,91,5,1.8
+2022/2023,Female,Disabled,NABTEB,Polytechnic,lga,Nasarawa,North West,Kano,Nasarawa,,,33,98,71,30,27,1,0,27,41,3,1.8
+2022/2023,Female,Disabled,NABTEB,College of Education,lga,Nasarawa,North West,Kano,Nasarawa,,,26,79,57,24,22,1,0,22,33,2,1.8
+2022/2023,Female,ALL,WAEC,University,lga,Gwale,North West,Kano,Gwale,,,3496,10486,7588,3178,2920,161,0,2898,4410,258,1.8
+2022/2023,Female,ALL,WAEC,Polytechnic,lga,Gwale,North West,Kano,Gwale,,,1589,4766,3449,1445,1327,73,0,1317,2004,118,1.8
+2022/2023,Female,ALL,WAEC,College of Education,lga,Gwale,North West,Kano,Gwale,,,1271,3813,2759,1156,1062,58,0,1054,1603,94,1.8
+2022/2023,Female,ALL,NECO,University,lga,Gwale,North West,Kano,Gwale,,,1635,4905,3549,1487,1366,75,0,1356,2062,121,1.8
+2022/2023,Female,ALL,NECO,Polytechnic,lga,Gwale,North West,Kano,Gwale,,,743,2229,1613,676,621,34,0,616,937,55,1.8
+2022/2023,Female,ALL,NECO,College of Education,lga,Gwale,North West,Kano,Gwale,,,595,1784,1291,541,497,27,0,493,750,44,1.8
+2022/2023,Female,ALL,NABTEB,University,lga,Gwale,North West,Kano,Gwale,,,507,1522,1102,461,424,23,0,420,641,37,1.8
+2022/2023,Female,ALL,NABTEB,Polytechnic,lga,Gwale,North West,Kano,Gwale,,,231,692,501,210,193,11,0,191,291,17,1.8
+2022/2023,Female,ALL,NABTEB,College of Education,lga,Gwale,North West,Kano,Gwale,,,185,554,401,168,154,8,0,153,233,14,1.8
+2022/2023,Female,Disabled,WAEC,University,lga,Gwale,North West,Kano,Gwale,,,227,682,493,207,190,10,0,189,286,17,1.8
+2022/2023,Female,Disabled,WAEC,Polytechnic,lga,Gwale,North West,Kano,Gwale,,,103,310,224,94,86,5,0,86,130,8,1.8
+2022/2023,Female,Disabled,WAEC,College of Education,lga,Gwale,North West,Kano,Gwale,,,83,248,179,75,69,4,0,69,104,6,1.8
+2022/2023,Female,Disabled,NECO,University,lga,Gwale,North West,Kano,Gwale,,,106,319,231,97,89,5,0,88,134,8,1.8
+2022/2023,Female,Disabled,NECO,Polytechnic,lga,Gwale,North West,Kano,Gwale,,,48,145,105,44,40,2,0,40,61,4,1.8
+2022/2023,Female,Disabled,NECO,College of Education,lga,Gwale,North West,Kano,Gwale,,,39,116,84,35,32,2,0,32,49,3,1.8
+2022/2023,Female,Disabled,NABTEB,University,lga,Gwale,North West,Kano,Gwale,,,33,99,72,30,28,2,0,27,42,2,1.8
+2022/2023,Female,Disabled,NABTEB,Polytechnic,lga,Gwale,North West,Kano,Gwale,,,15,45,33,14,13,1,0,12,19,1,1.8
+2022/2023,Female,Disabled,NABTEB,College of Education,lga,Gwale,North West,Kano,Gwale,,,12,36,26,11,10,1,0,10,15,1,1.8
+2022/2023,Male,ALL,WAEC,University,lga,Kano Municipal,North West,Kano,Kano Municipal,,,2044,6130,4436,1858,1707,94,0,1694,2578,151,1.8
+2022/2023,Male,ALL,WAEC,Polytechnic,lga,Kano Municipal,North West,Kano,Kano Municipal,,,929,2786,2016,845,776,43,0,770,1171,69,1.8
+2022/2023,Male,ALL,WAEC,College of Education,lga,Kano Municipal,North West,Kano,Kano Municipal,,,743,2229,1613,676,621,34,0,616,937,55,1.8
+2022/2023,Male,ALL,NECO,University,lga,Kano Municipal,North West,Kano,Kano Municipal,,,956,2867,2075,869,799,44,0,792,1206,70,1.8
+2022/2023,Male,ALL,NECO,Polytechnic,lga,Kano Municipal,North West,Kano,Kano Municipal,,,434,1303,943,395,363,20,0,360,548,32,1.8
+2022/2023,Male,ALL,NECO,College of Education,lga,Kano Municipal,North West,Kano,Kano Municipal,,,348,1043,755,316,290,16,0,288,439,26,1.8
+2022/2023,Male,ALL,NABTEB,University,lga,Kano Municipal,North West,Kano,Kano Municipal,,,297,890,644,270,248,14,0,246,374,22,1.8
+2022/2023,Male,ALL,NABTEB,Polytechnic,lga,Kano Municipal,North West,Kano,Kano Municipal,,,135,404,293,123,113,6,0,111,170,10,1.8
+2022/2023,Male,ALL,NABTEB,College of Education,lga,Kano Municipal,North West,Kano,Kano Municipal,,,108,324,234,98,90,5,0,90,136,8,1.8
+2022/2023,Male,Disabled,WAEC,University,lga,Kano Municipal,North West,Kano,Kano Municipal,,,133,398,288,121,111,6,0,110,167,10,1.8
+2022/2023,Male,Disabled,WAEC,Polytechnic,lga,Kano Municipal,North West,Kano,Kano Municipal,,,60,181,131,55,50,3,0,50,76,5,1.8
+2022/2023,Male,Disabled,WAEC,College of Education,lga,Kano Municipal,North West,Kano,Kano Municipal,,,48,145,105,44,40,2,0,40,61,4,1.8
+2022/2023,Male,Disabled,NECO,University,lga,Kano Municipal,North West,Kano,Kano Municipal,,,62,186,135,57,52,3,0,51,78,5,1.8
+2022/2023,Male,Disabled,NECO,Polytechnic,lga,Kano Municipal,North West,Kano,Kano Municipal,,,28,85,61,26,24,1,0,24,35,2,1.8
+2022/2023,Male,Disabled,NECO,College of Education,lga,Kano Municipal,North West,Kano,Kano Municipal,,,23,68,49,21,19,1,0,19,28,2,1.8
+2022/2023,Male,Disabled,NABTEB,University,lga,Kano Municipal,North West,Kano,Kano Municipal,,,19,58,42,18,16,1,0,16,24,2,1.8
+2022/2023,Male,Disabled,NABTEB,Polytechnic,lga,Kano Municipal,North West,Kano,Kano Municipal,,,9,26,19,8,7,0,0,7,11,1,1.8
+2022/2023,Male,Disabled,NABTEB,College of Education,lga,Kano Municipal,North West,Kano,Kano Municipal,,,7,21,15,6,6,0,0,6,9,0,1.8
+2022/2023,Male,ALL,WAEC,University,lga,Fagge,North West,Kano,Fagge,,,3240,9719,7033,2946,2707,149,0,2686,4087,239,1.8
+2022/2023,Male,ALL,WAEC,Polytechnic,lga,Fagge,North West,Kano,Fagge,,,1473,4418,3197,1339,1230,68,0,1221,1858,109,1.8
+2022/2023,Male,ALL,WAEC,College of Education,lga,Fagge,North West,Kano,Fagge,,,1178,3534,2557,1071,984,54,0,977,1486,87,1.8
+2022/2023,Male,ALL,NECO,University,lga,Fagge,North West,Kano,Fagge,,,1515,4546,3290,1378,1266,70,0,1256,1912,112,1.8
+2022/2023,Male,ALL,NECO,Polytechnic,lga,Fagge,North West,Kano,Fagge,,,689,2066,1495,626,575,32,0,571,869,51,1.8
+2022/2023,Male,ALL,NECO,College of Education,lga,Fagge,North West,Kano,Fagge,,,551,1653,1196,501,460,25,0,457,695,41,1.8
+2022/2023,Male,ALL,NABTEB,University,lga,Fagge,North West,Kano,Fagge,,,470,1411,1021,428,393,22,0,390,593,35,1.8
+2022/2023,Male,ALL,NABTEB,Polytechnic,lga,Fagge,North West,Kano,Fagge,,,214,641,464,194,179,10,0,177,270,15,1.8
+2022/2023,Male,ALL,NABTEB,College of Education,lga,Fagge,North West,Kano,Fagge,,,171,513,371,156,143,8,0,142,215,13,1.8
+2022/2023,Male,Disabled,WAEC,University,lga,Fagge,North West,Kano,Fagge,,,211,632,457,191,176,10,0,175,266,15,1.8
+2022/2023,Male,Disabled,WAEC,Polytechnic,lga,Fagge,North West,Kano,Fagge,,,96,287,208,87,80,4,0,79,121,7,1.8
+2022/2023,Male,Disabled,WAEC,College of Education,lga,Fagge,North West,Kano,Fagge,,,77,230,166,70,64,4,0,64,96,6,1.8
+2022/2023,Male,Disabled,NECO,University,lga,Fagge,North West,Kano,Fagge,,,99,295,214,90,82,5,0,81,124,8,1.8
+2022/2023,Male,Disabled,NECO,Polytechnic,lga,Fagge,North West,Kano,Fagge,,,45,134,97,41,37,2,0,37,56,4,1.8
+2022/2023,Male,Disabled,NECO,College of Education,lga,Fagge,North West,Kano,Fagge,,,36,107,78,33,30,2,0,29,45,3,1.8
+2022/2023,Male,Disabled,NABTEB,University,lga,Fagge,North West,Kano,Fagge,,,31,92,66,28,26,1,0,26,38,2,1.8
+2022/2023,Male,Disabled,NABTEB,Polytechnic,lga,Fagge,North West,Kano,Fagge,,,14,42,30,13,12,1,0,12,17,1,1.8
+2022/2023,Male,Disabled,NABTEB,College of Education,lga,Fagge,North West,Kano,Fagge,,,11,33,24,10,9,0,0,9,14,1,1.8
+2022/2023,Male,ALL,WAEC,University,lga,Dala,North West,Kano,Dala,,,3126,9378,6786,2843,2612,144,0,2592,3943,231,1.8
+2022/2023,Male,ALL,WAEC,Polytechnic,lga,Dala,North West,Kano,Dala,,,1421,4263,3085,1292,1187,65,0,1178,1793,105,1.8
+2022/2023,Male,ALL,WAEC,College of Education,lga,Dala,North West,Kano,Dala,,,1137,3410,2468,1034,950,52,0,942,1434,84,1.8
+2022/2023,Male,ALL,NECO,University,lga,Dala,North West,Kano,Dala,,,1462,4387,3174,1330,1222,67,0,1213,1844,108,1.8
+2022/2023,Male,ALL,NECO,Polytechnic,lga,Dala,North West,Kano,Dala,,,665,1994,1443,604,555,31,0,551,839,49,1.8
+2022/2023,Male,ALL,NECO,College of Education,lga,Dala,North West,Kano,Dala,,,532,1595,1154,483,444,24,0,441,671,39,1.8
+2022/2023,Male,ALL,NABTEB,University,lga,Dala,North West,Kano,Dala,,,454,1361,985,413,379,21,0,376,572,34,1.8
+2022/2023,Male,ALL,NABTEB,Polytechnic,lga,Dala,North West,Kano,Dala,,,206,619,448,188,172,9,0,171,260,16,1.8
+2022/2023,Male,ALL,NABTEB,College of Education,lga,Dala,North West,Kano,Dala,,,165,495,358,150,138,8,0,137,208,12,1.8
+2022/2023,Male,Disabled,WAEC,University,lga,Dala,North West,Kano,Dala,,,203,610,441,185,170,9,0,169,256,15,1.8
+2022/2023,Male,Disabled,WAEC,Polytechnic,lga,Dala,North West,Kano,Dala,,,92,277,201,84,77,4,0,76,117,7,1.8
+2022/2023,Male,Disabled,WAEC,College of Education,lga,Dala,North West,Kano,Dala,,,74,222,160,67,62,3,0,62,93,5,1.8
+2022/2023,Male,Disabled,NECO,University,lga,Dala,North West,Kano,Dala,,,95,285,206,86,79,4,0,79,120,7,1.8
+2022/2023,Male,Disabled,NECO,Polytechnic,lga,Dala,North West,Kano,Dala,,,43,130,94,39,36,2,0,36,55,3,1.8
+2022/2023,Male,Disabled,NECO,College of Education,lga,Dala,North West,Kano,Dala,,,35,104,75,31,29,2,0,29,44,2,1.8
+2022/2023,Male,Disabled,NABTEB,University,lga,Dala,North West,Kano,Dala,,,29,88,64,27,25,1,0,24,37,2,1.8
+2022/2023,Male,Disabled,NABTEB,Polytechnic,lga,Dala,North West,Kano,Dala,,,13,40,29,12,11,1,0,11,17,1,1.8
+2022/2023,Male,Disabled,NABTEB,College of Education,lga,Dala,North West,Kano,Dala,,,11,32,23,10,9,0,0,9,13,1,1.8
+2022/2023,Male,ALL,WAEC,University,lga,Nasarawa,North West,Kano,Nasarawa,,,7203,21608,15636,6550,6017,331,0,5972,9086,533,1.8
+2022/2023,Male,ALL,WAEC,Polytechnic,lga,Nasarawa,North West,Kano,Nasarawa,,,3274,9822,7107,2977,2735,150,0,2715,4130,242,1.8
+2022/2023,Male,ALL,WAEC,College of Education,lga,Nasarawa,North West,Kano,Nasarawa,,,2619,7858,5686,2382,2188,120,0,2172,3304,194,1.8
+2022/2023,Male,ALL,NECO,University,lga,Nasarawa,North West,Kano,Nasarawa,,,3369,10107,7314,3064,2815,155,0,2793,4250,249,1.8
+2022/2023,Male,ALL,NECO,Polytechnic,lga,Nasarawa,North West,Kano,Nasarawa,,,1531,4594,3324,1393,1279,70,0,1270,1931,114,1.8
+2022/2023,Male,ALL,NECO,College of Education,lga,Nasarawa,North West,Kano,Nasarawa,,,1225,3675,2660,1114,1023,56,0,1015,1546,91,1.8
+2022/2023,Male,ALL,NABTEB,University,lga,Nasarawa,North West,Kano,Nasarawa,,,1046,3137,2270,951,873,48,0,867,1319,78,1.8
+2022/2023,Male,ALL,NABTEB,Polytechnic,lga,Nasarawa,North West,Kano,Nasarawa,,,475,1426,1032,432,397,22,0,394,600,35,1.8
+2022/2023,Male,ALL,NABTEB,College of Education,lga,Nasarawa,North West,Kano,Nasarawa,,,380,1141,825,346,318,17,0,316,479,28,1.8
+2022/2023,Male,Disabled,WAEC,University,lga,Nasarawa,North West,Kano,Nasarawa,,,468,1405,1016,426,391,22,0,389,590,35,1.8
+2022/2023,Male,Disabled,WAEC,Polytechnic,lga,Nasarawa,North West,Kano,Nasarawa,,,213,638,462,194,178,10,0,176,268,16,1.8
+2022/2023,Male,Disabled,WAEC,College of Education,lga,Nasarawa,North West,Kano,Nasarawa,,,170,511,370,155,142,8,0,141,215,13,1.8
+2022/2023,Male,Disabled,NECO,University,lga,Nasarawa,North West,Kano,Nasarawa,,,219,657,475,199,183,10,0,182,276,16,1.8
+2022/2023,Male,Disabled,NECO,Polytechnic,lga,Nasarawa,North West,Kano,Nasarawa,,,100,299,216,91,83,5,0,83,125,8,1.8
+2022/2023,Male,Disabled,NECO,College of Education,lga,Nasarawa,North West,Kano,Nasarawa,,,80,239,173,72,67,4,0,66,101,5,1.8
+2022/2023,Male,Disabled,NABTEB,University,lga,Nasarawa,North West,Kano,Nasarawa,,,68,204,148,62,57,3,0,56,86,5,1.8
+2022/2023,Male,Disabled,NABTEB,Polytechnic,lga,Nasarawa,North West,Kano,Nasarawa,,,31,93,67,28,26,1,0,26,39,2,1.8
+2022/2023,Male,Disabled,NABTEB,College of Education,lga,Nasarawa,North West,Kano,Nasarawa,,,25,74,54,22,21,1,0,20,32,1,1.8
+2022/2023,Male,ALL,WAEC,University,lga,Gwale,North West,Kano,Gwale,,,3298,9896,7161,2999,2756,152,0,2735,4162,243,1.8
+2022/2023,Male,ALL,WAEC,Polytechnic,lga,Gwale,North West,Kano,Gwale,,,1499,4498,3255,1363,1253,69,0,1243,1892,110,1.8
+2022/2023,Male,ALL,WAEC,College of Education,lga,Gwale,North West,Kano,Gwale,,,1199,3598,2604,1091,1002,55,0,994,1513,89,1.8
+2022/2023,Male,ALL,NECO,University,lga,Gwale,North West,Kano,Gwale,,,1543,4629,3350,1403,1289,71,0,1279,1947,114,1.8
+2022/2023,Male,ALL,NECO,Polytechnic,lga,Gwale,North West,Kano,Gwale,,,701,2104,1522,638,586,32,0,582,884,52,1.8
+2022/2023,Male,ALL,NECO,College of Education,lga,Gwale,North West,Kano,Gwale,,,561,1683,1218,510,469,26,0,465,708,41,1.8
+2022/2023,Male,ALL,NABTEB,University,lga,Gwale,North West,Kano,Gwale,,,479,1436,1040,435,400,22,0,396,605,35,1.8
+2022/2023,Male,ALL,NABTEB,Polytechnic,lga,Gwale,North West,Kano,Gwale,,,218,653,472,198,182,10,0,181,274,16,1.8
+2022/2023,Male,ALL,NABTEB,College of Education,lga,Gwale,North West,Kano,Gwale,,,174,522,378,158,145,8,0,144,220,13,1.8
+2022/2023,Male,Disabled,WAEC,University,lga,Gwale,North West,Kano,Gwale,,,214,643,465,195,179,10,0,178,270,16,1.8
+2022/2023,Male,Disabled,WAEC,Polytechnic,lga,Gwale,North West,Kano,Gwale,,,97,292,212,89,81,4,0,80,123,8,1.8
+2022/2023,Male,Disabled,WAEC,College of Education,lga,Gwale,North West,Kano,Gwale,,,78,234,169,71,65,4,0,65,98,6,1.8
+2022/2023,Male,Disabled,NECO,University,lga,Gwale,North West,Kano,Gwale,,,100,301,218,91,84,5,0,83,127,7,1.8
+2022/2023,Male,Disabled,NECO,Polytechnic,lga,Gwale,North West,Kano,Gwale,,,46,137,99,41,38,2,0,38,58,3,1.8
+2022/2023,Male,Disabled,NECO,College of Education,lga,Gwale,North West,Kano,Gwale,,,36,109,79,33,30,2,0,30,46,3,1.8
+2022/2023,Male,Disabled,NABTEB,University,lga,Gwale,North West,Kano,Gwale,,,31,93,68,28,26,1,0,25,40,2,1.8
+2022/2023,Male,Disabled,NABTEB,Polytechnic,lga,Gwale,North West,Kano,Gwale,,,14,42,31,13,12,1,0,11,18,1,1.8
+2022/2023,Male,Disabled,NABTEB,College of Education,lga,Gwale,North West,Kano,Gwale,,,11,34,25,10,9,0,0,9,15,1,1.8
+2023/2024,Female,ALL,WAEC,University,lga,Kano Municipal,North West,Kano,Kano Municipal,,,2284,6743,4909,2102,1936,106,0,1834,2807,166,1.8
+2023/2024,Female,ALL,WAEC,Polytechnic,lga,Kano Municipal,North West,Kano,Kano Municipal,,,1038,3065,2231,955,880,48,0,834,1276,75,1.8
+2023/2024,Female,ALL,WAEC,College of Education,lga,Kano Municipal,North West,Kano,Kano Municipal,,,831,2452,1785,764,704,39,0,667,1021,60,1.8
+2023/2024,Female,ALL,NECO,University,lga,Kano Municipal,North West,Kano,Kano Municipal,,,1068,3154,2296,983,906,50,0,858,1313,77,1.8
+2023/2024,Female,ALL,NECO,Polytechnic,lga,Kano Municipal,North West,Kano,Kano Municipal,,,486,1434,1044,447,412,23,0,390,597,35,1.8
+2023/2024,Female,ALL,NECO,College of Education,lga,Kano Municipal,North West,Kano,Kano Municipal,,,389,1147,835,357,329,18,0,312,478,28,1.8
+2023/2024,Female,ALL,NABTEB,University,lga,Kano Municipal,North West,Kano,Kano Municipal,,,332,979,713,305,281,15,0,266,408,24,1.8
+2023/2024,Female,ALL,NABTEB,Polytechnic,lga,Kano Municipal,North West,Kano,Kano Municipal,,,151,445,324,139,128,7,0,121,185,11,1.8
+2023/2024,Female,ALL,NABTEB,College of Education,lga,Kano Municipal,North West,Kano,Kano Municipal,,,121,356,259,111,102,6,0,97,148,9,1.8
+2023/2024,Female,Disabled,WAEC,University,lga,Kano Municipal,North West,Kano,Kano Municipal,,,148,438,319,137,126,7,0,119,182,11,1.8
+2023/2024,Female,Disabled,WAEC,Polytechnic,lga,Kano Municipal,North West,Kano,Kano Municipal,,,67,199,145,62,57,3,0,54,83,5,1.8
+2023/2024,Female,Disabled,WAEC,College of Education,lga,Kano Municipal,North West,Kano,Kano Municipal,,,54,159,116,50,46,3,0,43,66,4,1.8
+2023/2024,Female,Disabled,NECO,University,lga,Kano Municipal,North West,Kano,Kano Municipal,,,69,205,149,64,59,3,0,56,85,5,1.8
+2023/2024,Female,Disabled,NECO,Polytechnic,lga,Kano Municipal,North West,Kano,Kano Municipal,,,32,93,68,29,27,1,0,25,39,2,1.8
+2023/2024,Female,Disabled,NECO,College of Education,lga,Kano Municipal,North West,Kano,Kano Municipal,,,25,75,54,23,21,1,0,21,31,2,1.8
+2023/2024,Female,Disabled,NABTEB,University,lga,Kano Municipal,North West,Kano,Kano Municipal,,,22,64,46,20,18,1,0,18,26,2,1.8
+2023/2024,Female,Disabled,NABTEB,Polytechnic,lga,Kano Municipal,North West,Kano,Kano Municipal,,,10,29,21,9,8,0,0,8,12,1,1.8
+2023/2024,Female,Disabled,NABTEB,College of Education,lga,Kano Municipal,North West,Kano,Kano Municipal,,,8,23,17,7,7,0,0,6,10,0,1.8
+2023/2024,Female,ALL,WAEC,University,lga,Fagge,North West,Kano,Fagge,,,3622,10691,7783,3332,3070,169,0,2908,4451,262,1.8
+2023/2024,Female,ALL,WAEC,Polytechnic,lga,Fagge,North West,Kano,Fagge,,,1646,4859,3538,1515,1395,77,0,1321,2023,120,1.8
+2023/2024,Female,ALL,WAEC,College of Education,lga,Fagge,North West,Kano,Fagge,,,1317,3888,2830,1212,1116,61,0,1058,1618,96,1.8
+2023/2024,Female,ALL,NECO,University,lga,Fagge,North West,Kano,Fagge,,,1694,5000,3640,1558,1436,79,0,1360,2082,122,1.8
+2023/2024,Female,ALL,NECO,Polytechnic,lga,Fagge,North West,Kano,Fagge,,,770,2273,1655,708,653,36,0,618,947,55,1.8
+2023/2024,Female,ALL,NECO,College of Education,lga,Fagge,North West,Kano,Fagge,,,616,1818,1324,567,522,29,0,494,757,45,1.8
+2023/2024,Female,ALL,NABTEB,University,lga,Fagge,North West,Kano,Fagge,,,526,1552,1130,484,446,25,0,422,646,38,1.8
+2023/2024,Female,ALL,NABTEB,Polytechnic,lga,Fagge,North West,Kano,Fagge,,,239,705,514,220,203,11,0,191,294,17,1.8
+2023/2024,Female,ALL,NABTEB,College of Education,lga,Fagge,North West,Kano,Fagge,,,191,564,411,176,162,9,0,153,235,14,1.8
+2023/2024,Female,Disabled,WAEC,University,lga,Fagge,North West,Kano,Fagge,,,235,695,506,217,200,11,0,189,289,17,1.8
+2023/2024,Female,Disabled,WAEC,Polytechnic,lga,Fagge,North West,Kano,Fagge,,,107,316,230,98,91,5,0,86,132,7,1.8
+2023/2024,Female,Disabled,WAEC,College of Education,lga,Fagge,North West,Kano,Fagge,,,86,253,184,79,73,4,0,69,105,6,1.8
+2023/2024,Female,Disabled,NECO,University,lga,Fagge,North West,Kano,Fagge,,,110,325,237,101,93,5,0,88,136,8,1.8
+2023/2024,Female,Disabled,NECO,Polytechnic,lga,Fagge,North West,Kano,Fagge,,,50,148,108,46,42,2,0,40,62,4,1.8
+2023/2024,Female,Disabled,NECO,College of Education,lga,Fagge,North West,Kano,Fagge,,,40,118,86,37,34,2,0,32,49,3,1.8
+2023/2024,Female,Disabled,NABTEB,University,lga,Fagge,North West,Kano,Fagge,,,34,101,73,31,29,2,0,28,42,2,1.8
+2023/2024,Female,Disabled,NABTEB,Polytechnic,lga,Fagge,North West,Kano,Fagge,,,16,46,33,14,13,1,0,13,19,1,1.8
+2023/2024,Female,Disabled,NABTEB,College of Education,lga,Fagge,North West,Kano,Fagge,,,12,37,27,11,11,1,0,10,16,0,1.8
+2023/2024,Female,ALL,WAEC,University,lga,Dala,North West,Kano,Dala,,,3495,10316,7510,3215,2962,163,0,2806,4295,253,1.8
+2023/2024,Female,ALL,WAEC,Polytechnic,lga,Dala,North West,Kano,Dala,,,1588,4689,3414,1461,1346,74,0,1275,1953,115,1.8
+2023/2024,Female,ALL,WAEC,College of Education,lga,Dala,North West,Kano,Dala,,,1271,3751,2731,1169,1077,59,0,1020,1562,92,1.8
+2023/2024,Female,ALL,NECO,University,lga,Dala,North West,Kano,Dala,,,1635,4825,3513,1504,1386,76,0,1312,2009,118,1.8
+2023/2024,Female,ALL,NECO,Polytechnic,lga,Dala,North West,Kano,Dala,,,743,2193,1597,684,630,35,0,596,913,54,1.8
+2023/2024,Female,ALL,NECO,College of Education,lga,Dala,North West,Kano,Dala,,,594,1755,1277,547,504,28,0,478,730,43,1.8
+2023/2024,Female,ALL,NABTEB,University,lga,Dala,North West,Kano,Dala,,,507,1497,1090,467,430,24,0,407,623,37,1.8
+2023/2024,Female,ALL,NABTEB,Polytechnic,lga,Dala,North West,Kano,Dala,,,231,681,496,212,195,11,0,185,284,17,1.8
+2023/2024,Female,ALL,NABTEB,College of Education,lga,Dala,North West,Kano,Dala,,,184,545,396,170,156,9,0,149,226,14,1.8
+2023/2024,Female,Disabled,WAEC,University,lga,Dala,North West,Kano,Dala,,,227,671,488,209,193,11,0,183,279,16,1.8
+2023/2024,Female,Disabled,WAEC,Polytechnic,lga,Dala,North West,Kano,Dala,,,103,305,222,95,88,5,0,83,127,7,1.8
+2023/2024,Female,Disabled,WAEC,College of Education,lga,Dala,North West,Kano,Dala,,,83,244,178,76,70,4,0,66,102,6,1.8
+2023/2024,Female,Disabled,NECO,University,lga,Dala,North West,Kano,Dala,,,106,314,228,98,90,5,0,86,130,8,1.8
+2023/2024,Female,Disabled,NECO,Polytechnic,lga,Dala,North West,Kano,Dala,,,48,143,104,44,41,2,0,39,60,3,1.8
+2023/2024,Female,Disabled,NECO,College of Education,lga,Dala,North West,Kano,Dala,,,39,114,83,36,33,2,0,31,47,3,1.8
+2023/2024,Female,Disabled,NABTEB,University,lga,Dala,North West,Kano,Dala,,,33,97,71,30,28,2,0,26,41,2,1.8
+2023/2024,Female,Disabled,NABTEB,Polytechnic,lga,Dala,North West,Kano,Dala,,,15,44,32,14,13,1,0,12,18,1,1.8
+2023/2024,Female,Disabled,NABTEB,College of Education,lga,Dala,North West,Kano,Dala,,,12,35,26,11,10,1,0,9,15,1,1.8
+2023/2024,Female,ALL,WAEC,University,lga,Nasarawa,North West,Kano,Nasarawa,,,8052,23768,17304,7408,6825,375,0,6464,9896,583,1.8
+2023/2024,Female,ALL,WAEC,Polytechnic,lga,Nasarawa,North West,Kano,Nasarawa,,,3660,10804,7865,3367,3102,171,0,2939,4498,265,1.8
+2023/2024,Female,ALL,WAEC,College of Education,lga,Nasarawa,North West,Kano,Nasarawa,,,2928,8643,6292,2694,2482,137,0,2351,3598,212,1.8
+2023/2024,Female,ALL,NECO,University,lga,Nasarawa,North West,Kano,Nasarawa,,,3766,11117,8094,3465,3192,176,0,3023,4629,273,1.8
+2023/2024,Female,ALL,NECO,Polytechnic,lga,Nasarawa,North West,Kano,Nasarawa,,,1712,5053,3679,1575,1451,80,0,1374,2104,124,1.8
+2023/2024,Female,ALL,NECO,College of Education,lga,Nasarawa,North West,Kano,Nasarawa,,,1369,4043,2943,1260,1161,64,0,1100,1683,99,1.8
+2023/2024,Female,ALL,NABTEB,University,lga,Nasarawa,North West,Kano,Nasarawa,,,1169,3450,2512,1075,991,55,0,938,1437,84,1.8
+2023/2024,Female,ALL,NABTEB,Polytechnic,lga,Nasarawa,North West,Kano,Nasarawa,,,531,1568,1142,489,450,25,0,426,653,39,1.8
+2023/2024,Female,ALL,NABTEB,College of Education,lga,Nasarawa,North West,Kano,Nasarawa,,,425,1255,913,391,360,20,0,342,522,31,1.8
+2023/2024,Female,Disabled,WAEC,University,lga,Nasarawa,North West,Kano,Nasarawa,,,523,1545,1125,482,444,24,0,420,643,38,1.8
+2023/2024,Female,Disabled,WAEC,Polytechnic,lga,Nasarawa,North West,Kano,Nasarawa,,,238,702,511,219,202,11,0,191,292,17,1.8
+2023/2024,Female,Disabled,WAEC,College of Education,lga,Nasarawa,North West,Kano,Nasarawa,,,190,562,409,175,161,9,0,153,234,14,1.8
+2023/2024,Female,Disabled,NECO,University,lga,Nasarawa,North West,Kano,Nasarawa,,,245,723,526,225,207,11,0,197,301,18,1.8
+2023/2024,Female,Disabled,NECO,Polytechnic,lga,Nasarawa,North West,Kano,Nasarawa,,,111,328,239,102,94,5,0,89,137,8,1.8
+2023/2024,Female,Disabled,NECO,College of Education,lga,Nasarawa,North West,Kano,Nasarawa,,,89,263,191,82,75,4,0,72,109,7,1.8
+2023/2024,Female,Disabled,NABTEB,University,lga,Nasarawa,North West,Kano,Nasarawa,,,76,224,163,70,64,4,0,61,93,6,1.8
+2023/2024,Female,Disabled,NABTEB,Polytechnic,lga,Nasarawa,North West,Kano,Nasarawa,,,35,102,74,32,29,2,0,28,42,3,1.8
+2023/2024,Female,Disabled,NABTEB,College of Education,lga,Nasarawa,North West,Kano,Nasarawa,,,28,82,59,25,23,1,0,23,34,2,1.8
+2023/2024,Female,ALL,WAEC,University,lga,Gwale,North West,Kano,Gwale,,,3688,10885,7924,3393,3126,172,0,2961,4531,267,1.8
+2023/2024,Female,ALL,WAEC,Polytechnic,lga,Gwale,North West,Kano,Gwale,,,1676,4948,3602,1542,1421,78,0,1346,2060,121,1.8
+2023/2024,Female,ALL,WAEC,College of Education,lga,Gwale,North West,Kano,Gwale,,,1341,3958,2882,1234,1137,63,0,1076,1648,97,1.8
+2023/2024,Female,ALL,NECO,University,lga,Gwale,North West,Kano,Gwale,,,1725,5091,3707,1587,1462,80,0,1384,2120,125,1.8
+2023/2024,Female,ALL,NECO,Polytechnic,lga,Gwale,North West,Kano,Gwale,,,784,2314,1685,721,665,37,0,629,964,56,1.8
+2023/2024,Female,ALL,NECO,College of Education,lga,Gwale,North West,Kano,Gwale,,,627,1851,1348,577,532,29,0,503,771,45,1.8
+2023/2024,Female,ALL,NABTEB,University,lga,Gwale,North West,Kano,Gwale,,,535,1580,1150,492,454,25,0,430,658,38,1.8
+2023/2024,Female,ALL,NABTEB,Polytechnic,lga,Gwale,North West,Kano,Gwale,,,243,718,523,224,206,11,0,195,299,18,1.8
+2023/2024,Female,ALL,NABTEB,College of Education,lga,Gwale,North West,Kano,Gwale,,,195,575,418,179,165,9,0,157,239,14,1.8
+2023/2024,Female,Disabled,WAEC,University,lga,Gwale,North West,Kano,Gwale,,,240,708,515,221,203,11,0,193,294,18,1.8
+2023/2024,Female,Disabled,WAEC,Polytechnic,lga,Gwale,North West,Kano,Gwale,,,109,322,234,100,92,5,0,88,134,8,1.8
+2023/2024,Female,Disabled,WAEC,College of Education,lga,Gwale,North West,Kano,Gwale,,,87,257,187,80,74,4,0,70,107,6,1.8
+2023/2024,Female,Disabled,NECO,University,lga,Gwale,North West,Kano,Gwale,,,112,331,241,103,95,5,0,90,138,8,1.8
+2023/2024,Female,Disabled,NECO,Polytechnic,lga,Gwale,North West,Kano,Gwale,,,51,150,110,47,43,2,0,40,63,4,1.8
+2023/2024,Female,Disabled,NECO,College of Education,lga,Gwale,North West,Kano,Gwale,,,41,120,88,38,35,2,0,32,50,3,1.8
+2023/2024,Female,Disabled,NABTEB,University,lga,Gwale,North West,Kano,Gwale,,,35,103,75,32,29,2,0,28,43,3,1.8
+2023/2024,Female,Disabled,NABTEB,Polytechnic,lga,Gwale,North West,Kano,Gwale,,,16,47,34,15,13,1,0,13,19,2,1.8
+2023/2024,Female,Disabled,NABTEB,College of Education,lga,Gwale,North West,Kano,Gwale,,,13,37,27,12,11,1,0,10,15,1,1.8
+2023/2024,Male,ALL,WAEC,University,lga,Kano Municipal,North West,Kano,Kano Municipal,,,2156,6363,4633,1984,1827,100,0,1730,2649,157,1.8
+2023/2024,Male,ALL,WAEC,Polytechnic,lga,Kano Municipal,North West,Kano,Kano Municipal,,,980,2892,2106,902,831,46,0,786,1204,71,1.8
+2023/2024,Male,ALL,WAEC,College of Education,lga,Kano Municipal,North West,Kano,Kano Municipal,,,784,2314,1685,721,665,37,0,629,964,56,1.8
+2023/2024,Male,ALL,NECO,University,lga,Kano Municipal,North West,Kano,Kano Municipal,,,1008,2976,2167,928,855,47,0,809,1239,73,1.8
+2023/2024,Male,ALL,NECO,Polytechnic,lga,Kano Municipal,North West,Kano,Kano Municipal,,,458,1353,985,422,389,21,0,368,563,33,1.8
+2023/2024,Male,ALL,NECO,College of Education,lga,Kano Municipal,North West,Kano,Kano Municipal,,,367,1082,788,337,311,17,0,294,451,26,1.8
+2023/2024,Male,ALL,NABTEB,University,lga,Kano Municipal,North West,Kano,Kano Municipal,,,313,924,673,288,265,15,0,251,385,23,1.8
+2023/2024,Male,ALL,NABTEB,Polytechnic,lga,Kano Municipal,North West,Kano,Kano Municipal,,,142,420,306,131,121,7,0,114,175,10,1.8
+2023/2024,Male,ALL,NABTEB,College of Education,lga,Kano Municipal,North West,Kano,Kano Municipal,,,114,336,245,105,96,5,0,91,140,9,1.8
+2023/2024,Male,Disabled,WAEC,University,lga,Kano Municipal,North West,Kano,Kano Municipal,,,140,414,301,129,119,7,0,113,172,10,1.8
+2023/2024,Male,Disabled,WAEC,Polytechnic,lga,Kano Municipal,North West,Kano,Kano Municipal,,,64,188,137,59,54,3,0,51,78,5,1.8
+2023/2024,Male,Disabled,WAEC,College of Education,lga,Kano Municipal,North West,Kano,Kano Municipal,,,51,150,110,47,43,2,0,40,63,4,1.8
+2023/2024,Male,Disabled,NECO,University,lga,Kano Municipal,North West,Kano,Kano Municipal,,,66,193,141,60,56,3,0,52,81,4,1.8
+2023/2024,Male,Disabled,NECO,Polytechnic,lga,Kano Municipal,North West,Kano,Kano Municipal,,,30,88,64,27,25,1,0,24,37,2,1.8
+2023/2024,Male,Disabled,NECO,College of Education,lga,Kano Municipal,North West,Kano,Kano Municipal,,,24,70,51,22,20,1,0,19,29,2,1.8
+2023/2024,Male,Disabled,NABTEB,University,lga,Kano Municipal,North West,Kano,Kano Municipal,,,20,60,44,19,17,1,0,16,25,2,1.8
+2023/2024,Male,Disabled,NABTEB,Polytechnic,lga,Kano Municipal,North West,Kano,Kano Municipal,,,9,27,20,9,8,0,0,7,11,1,1.8
+2023/2024,Male,Disabled,NABTEB,College of Education,lga,Kano Municipal,North West,Kano,Kano Municipal,,,7,22,16,7,6,0,0,6,9,1,1.8
+2023/2024,Male,ALL,WAEC,University,lga,Fagge,North West,Kano,Fagge,,,3418,10089,7345,3144,2897,159,0,2744,4201,247,1.8
+2023/2024,Male,ALL,WAEC,Polytechnic,lga,Fagge,North West,Kano,Fagge,,,1554,4586,3339,1429,1317,72,0,1247,1910,112,1.8
+2023/2024,Male,ALL,WAEC,College of Education,lga,Fagge,North West,Kano,Fagge,,,1243,3669,2671,1143,1053,58,0,998,1528,90,1.8
+2023/2024,Male,ALL,NECO,University,lga,Fagge,North West,Kano,Fagge,,,1599,4719,3435,1471,1355,75,0,1284,1964,116,1.8
+2023/2024,Male,ALL,NECO,Polytechnic,lga,Fagge,North West,Kano,Fagge,,,727,2145,1562,669,616,34,0,583,893,53,1.8
+2023/2024,Male,ALL,NECO,College of Education,lga,Fagge,North West,Kano,Fagge,,,581,1716,1249,535,493,27,0,467,714,42,1.8
+2023/2024,Male,ALL,NABTEB,University,lga,Fagge,North West,Kano,Fagge,,,496,1465,1066,456,421,23,0,399,610,35,1.8
+2023/2024,Male,ALL,NABTEB,Polytechnic,lga,Fagge,North West,Kano,Fagge,,,226,666,485,207,191,11,0,181,278,16,1.8
+2023/2024,Male,ALL,NABTEB,College of Education,lga,Fagge,North West,Kano,Fagge,,,180,533,388,166,153,8,0,145,222,13,1.8
+2023/2024,Male,Disabled,WAEC,University,lga,Fagge,North West,Kano,Fagge,,,222,656,477,204,188,10,0,179,273,16,1.8
+2023/2024,Male,Disabled,WAEC,Polytechnic,lga,Fagge,North West,Kano,Fagge,,,101,298,217,93,86,5,0,81,124,7,1.8
+2023/2024,Male,Disabled,WAEC,College of Education,lga,Fagge,North West,Kano,Fagge,,,81,238,174,74,68,4,0,64,100,6,1.8
+2023/2024,Male,Disabled,NECO,University,lga,Fagge,North West,Kano,Fagge,,,104,307,223,96,88,5,0,84,127,8,1.8
+2023/2024,Male,Disabled,NECO,Polytechnic,lga,Fagge,North West,Kano,Fagge,,,47,139,102,43,40,2,0,37,59,3,1.8
+2023/2024,Male,Disabled,NECO,College of Education,lga,Fagge,North West,Kano,Fagge,,,38,112,81,35,32,2,0,31,46,3,1.8
+2023/2024,Male,Disabled,NABTEB,University,lga,Fagge,North West,Kano,Fagge,,,32,95,69,30,27,1,0,26,39,3,1.8
+2023/2024,Male,Disabled,NABTEB,Polytechnic,lga,Fagge,North West,Kano,Fagge,,,15,43,32,13,12,1,0,11,19,1,1.8
+2023/2024,Male,Disabled,NABTEB,College of Education,lga,Fagge,North West,Kano,Fagge,,,12,35,25,11,10,1,0,10,14,1,1.8
+2023/2024,Male,ALL,WAEC,University,lga,Dala,North West,Kano,Dala,,,3298,9735,7087,3034,2795,154,0,2648,4053,239,1.8
+2023/2024,Male,ALL,WAEC,Polytechnic,lga,Dala,North West,Kano,Dala,,,1499,4425,3221,1379,1271,70,0,1204,1842,108,1.8
+2023/2024,Male,ALL,WAEC,College of Education,lga,Dala,North West,Kano,Dala,,,1199,3540,2577,1103,1016,56,0,963,1474,87,1.8
+2023/2024,Male,ALL,NECO,University,lga,Dala,North West,Kano,Dala,,,1543,4553,3315,1419,1307,72,0,1238,1896,112,1.8
+2023/2024,Male,ALL,NECO,Polytechnic,lga,Dala,North West,Kano,Dala,,,701,2070,1507,645,594,33,0,563,862,51,1.8
+2023/2024,Male,ALL,NECO,College of Education,lga,Dala,North West,Kano,Dala,,,561,1656,1205,516,475,26,0,451,689,41,1.8
+2023/2024,Male,ALL,NABTEB,University,lga,Dala,North West,Kano,Dala,,,479,1413,1029,440,406,22,0,384,589,34,1.8
+2023/2024,Male,ALL,NABTEB,Polytechnic,lga,Dala,North West,Kano,Dala,,,218,642,468,200,184,10,0,174,268,16,1.8
+2023/2024,Male,ALL,NABTEB,College of Education,lga,Dala,North West,Kano,Dala,,,174,514,374,160,148,8,0,140,214,12,1.8
+2023/2024,Male,Disabled,WAEC,University,lga,Dala,North West,Kano,Dala,,,214,633,461,197,182,10,0,172,264,15,1.8
+2023/2024,Male,Disabled,WAEC,Polytechnic,lga,Dala,North West,Kano,Dala,,,97,288,209,90,83,5,0,79,119,7,1.8
+2023/2024,Male,Disabled,WAEC,College of Education,lga,Dala,North West,Kano,Dala,,,78,230,168,72,66,4,0,62,96,6,1.8
+2023/2024,Male,Disabled,NECO,University,lga,Dala,North West,Kano,Dala,,,100,296,215,92,85,5,0,81,123,7,1.8
+2023/2024,Male,Disabled,NECO,Polytechnic,lga,Dala,North West,Kano,Dala,,,46,135,98,42,39,2,0,37,56,3,1.8
+2023/2024,Male,Disabled,NECO,College of Education,lga,Dala,North West,Kano,Dala,,,36,108,78,34,31,2,0,30,44,3,1.8
+2023/2024,Male,Disabled,NABTEB,University,lga,Dala,North West,Kano,Dala,,,31,92,67,29,26,1,0,25,38,3,1.8
+2023/2024,Male,Disabled,NABTEB,Polytechnic,lga,Dala,North West,Kano,Dala,,,14,42,30,13,12,1,0,12,17,1,1.8
+2023/2024,Male,Disabled,NABTEB,College of Education,lga,Dala,North West,Kano,Dala,,,11,33,24,10,10,1,0,9,14,0,1.8
+2023/2024,Male,ALL,WAEC,University,lga,Nasarawa,North West,Kano,Nasarawa,,,7598,22430,16329,6991,6440,354,0,6101,9338,551,1.8
+2023/2024,Male,ALL,WAEC,Polytechnic,lga,Nasarawa,North West,Kano,Nasarawa,,,3454,10196,7422,3178,2927,161,0,2774,4244,251,1.8
+2023/2024,Male,ALL,WAEC,College of Education,lga,Nasarawa,North West,Kano,Nasarawa,,,2763,8156,5938,2542,2342,129,0,2218,3396,200,1.8
+2023/2024,Male,ALL,NECO,University,lga,Nasarawa,North West,Kano,Nasarawa,,,3554,10492,7638,3270,3012,166,0,2854,4368,258,1.8
+2023/2024,Male,ALL,NECO,Polytechnic,lga,Nasarawa,North West,Kano,Nasarawa,,,1615,4769,3472,1486,1369,75,0,1297,1986,117,1.8
+2023/2024,Male,ALL,NECO,College of Education,lga,Nasarawa,North West,Kano,Nasarawa,,,1292,3815,2777,1189,1095,60,0,1038,1588,94,1.8
+2023/2024,Male,ALL,NABTEB,University,lga,Nasarawa,North West,Kano,Nasarawa,,,1103,3256,2370,1015,935,51,0,886,1355,80,1.8
+2023/2024,Male,ALL,NABTEB,Polytechnic,lga,Nasarawa,North West,Kano,Nasarawa,,,501,1480,1077,461,425,23,0,403,616,36,1.8
+2023/2024,Male,ALL,NABTEB,College of Education,lga,Nasarawa,North West,Kano,Nasarawa,,,401,1184,862,369,340,19,0,322,493,29,1.8
+2023/2024,Male,Disabled,WAEC,University,lga,Nasarawa,North West,Kano,Nasarawa,,,494,1458,1061,454,419,23,0,397,607,35,1.8
+2023/2024,Male,Disabled,WAEC,Polytechnic,lga,Nasarawa,North West,Kano,Nasarawa,,,224,663,482,207,190,10,0,181,275,17,1.8
+2023/2024,Male,Disabled,WAEC,College of Education,lga,Nasarawa,North West,Kano,Nasarawa,,,180,530,386,165,152,8,0,144,221,13,1.8
+2023/2024,Male,Disabled,NECO,University,lga,Nasarawa,North West,Kano,Nasarawa,,,231,682,496,213,196,11,0,186,283,17,1.8
+2023/2024,Male,Disabled,NECO,Polytechnic,lga,Nasarawa,North West,Kano,Nasarawa,,,105,310,226,97,89,5,0,84,129,8,1.8
+2023/2024,Male,Disabled,NECO,College of Education,lga,Nasarawa,North West,Kano,Nasarawa,,,84,248,181,77,71,4,0,67,104,6,1.8
+2023/2024,Male,Disabled,NABTEB,University,lga,Nasarawa,North West,Kano,Nasarawa,,,72,212,154,66,61,3,0,58,88,5,1.8
+2023/2024,Male,Disabled,NABTEB,Polytechnic,lga,Nasarawa,North West,Kano,Nasarawa,,,33,96,70,30,28,2,0,26,40,2,1.8
+2023/2024,Male,Disabled,NABTEB,College of Education,lga,Nasarawa,North West,Kano,Nasarawa,,,26,77,56,24,22,1,0,21,32,2,1.8
+2023/2024,Male,ALL,WAEC,University,lga,Gwale,North West,Kano,Gwale,,,3480,10272,7478,3202,2950,162,0,2794,4276,252,1.8
+2023/2024,Male,ALL,WAEC,Polytechnic,lga,Gwale,North West,Kano,Gwale,,,1582,4669,3399,1455,1341,74,0,1270,1944,114,1.8
+2023/2024,Male,ALL,WAEC,College of Education,lga,Gwale,North West,Kano,Gwale,,,1265,3735,2719,1164,1073,59,0,1016,1555,91,1.8
+2023/2024,Male,ALL,NECO,University,lga,Gwale,North West,Kano,Gwale,,,1628,4805,3498,1498,1380,76,0,1307,2000,118,1.8
+2023/2024,Male,ALL,NECO,Polytechnic,lga,Gwale,North West,Kano,Gwale,,,740,2184,1590,681,627,34,0,594,909,54,1.8
+2023/2024,Male,ALL,NECO,College of Education,lga,Gwale,North West,Kano,Gwale,,,592,1747,1272,545,502,28,0,475,727,43,1.8
+2023/2024,Male,ALL,NABTEB,University,lga,Gwale,North West,Kano,Gwale,,,505,1491,1086,465,428,24,0,405,621,37,1.8
+2023/2024,Male,ALL,NABTEB,Polytechnic,lga,Gwale,North West,Kano,Gwale,,,230,678,493,211,195,11,0,185,282,16,1.8
+2023/2024,Male,ALL,NABTEB,College of Education,lga,Gwale,North West,Kano,Gwale,,,184,542,395,169,156,9,0,147,226,13,1.8
+2023/2024,Male,Disabled,WAEC,University,lga,Gwale,North West,Kano,Gwale,,,226,668,486,208,192,11,0,182,278,16,1.8
+2023/2024,Male,Disabled,WAEC,Polytechnic,lga,Gwale,North West,Kano,Gwale,,,103,303,221,95,87,5,0,82,126,8,1.8
+2023/2024,Male,Disabled,WAEC,College of Education,lga,Gwale,North West,Kano,Gwale,,,82,243,177,76,70,4,0,66,101,6,1.8
+2023/2024,Male,Disabled,NECO,University,lga,Gwale,North West,Kano,Gwale,,,106,312,227,97,90,5,0,85,130,7,1.8
+2023/2024,Male,Disabled,NECO,Polytechnic,lga,Gwale,North West,Kano,Gwale,,,48,142,103,44,41,2,0,39,59,3,1.8
+2023/2024,Male,Disabled,NECO,College of Education,lga,Gwale,North West,Kano,Gwale,,,38,114,83,35,33,2,0,31,48,2,1.8
+2023/2024,Male,Disabled,NABTEB,University,lga,Gwale,North West,Kano,Gwale,,,33,97,71,30,28,2,0,26,41,2,1.8
+2023/2024,Male,Disabled,NABTEB,Polytechnic,lga,Gwale,North West,Kano,Gwale,,,15,44,32,14,13,1,0,12,18,1,1.8
+2023/2024,Male,Disabled,NABTEB,College of Education,lga,Gwale,North West,Kano,Gwale,,,12,35,26,11,10,1,0,9,15,1,1.8
+2024/2025,Female,ALL,WAEC,University,lga,Kano Municipal,North West,Kano,Kano Municipal,,,2379,7070,5128,2127,1956,822,0,1942,2877,171,1.8
+2024/2025,Female,ALL,WAEC,Polytechnic,lga,Kano Municipal,North West,Kano,Kano Municipal,,,1082,3213,2331,967,889,373,0,882,1308,78,1.8
+2024/2025,Female,ALL,WAEC,College of Education,lga,Kano Municipal,North West,Kano,Kano Municipal,,,865,2571,1865,774,711,299,0,706,1046,62,1.8
+2024/2025,Female,ALL,NECO,University,lga,Kano Municipal,North West,Kano,Kano Municipal,,,1113,3307,2399,995,915,384,0,908,1346,80,1.8
+2024/2025,Female,ALL,NECO,Polytechnic,lga,Kano Municipal,North West,Kano,Kano Municipal,,,506,1503,1090,452,416,175,0,413,612,36,1.8
+2024/2025,Female,ALL,NECO,College of Education,lga,Kano Municipal,North West,Kano,Kano Municipal,,,405,1202,872,362,333,140,0,330,489,29,1.8
+2024/2025,Female,ALL,NABTEB,University,lga,Kano Municipal,North West,Kano,Kano Municipal,,,345,1026,744,308,284,119,0,282,418,24,1.8
+2024/2025,Female,ALL,NABTEB,Polytechnic,lga,Kano Municipal,North West,Kano,Kano Municipal,,,157,466,338,141,129,54,0,128,189,12,1.8
+2024/2025,Female,ALL,NABTEB,College of Education,lga,Kano Municipal,North West,Kano,Kano Municipal,,,126,373,271,112,103,43,0,102,152,9,1.8
+2024/2025,Female,Disabled,WAEC,University,lga,Kano Municipal,North West,Kano,Kano Municipal,,,155,460,333,139,127,53,0,127,186,12,1.8
+2024/2025,Female,Disabled,WAEC,Polytechnic,lga,Kano Municipal,North West,Kano,Kano Municipal,,,70,209,152,62,58,24,0,57,86,5,1.8
+2024/2025,Female,Disabled,WAEC,College of Education,lga,Kano Municipal,North West,Kano,Kano Municipal,,,56,167,121,51,46,19,0,46,67,5,1.8
+2024/2025,Female,Disabled,NECO,University,lga,Kano Municipal,North West,Kano,Kano Municipal,,,72,215,156,64,60,25,0,59,88,5,1.8
+2024/2025,Female,Disabled,NECO,Polytechnic,lga,Kano Municipal,North West,Kano,Kano Municipal,,,33,98,71,29,27,11,0,27,40,2,1.8
+2024/2025,Female,Disabled,NECO,College of Education,lga,Kano Municipal,North West,Kano,Kano Municipal,,,26,78,57,23,21,9,0,21,32,2,1.8
+2024/2025,Female,Disabled,NABTEB,University,lga,Kano Municipal,North West,Kano,Kano Municipal,,,22,67,48,20,19,8,0,19,26,2,1.8
+2024/2025,Female,Disabled,NABTEB,Polytechnic,lga,Kano Municipal,North West,Kano,Kano Municipal,,,10,30,22,9,9,4,0,8,13,0,1.8
+2024/2025,Female,Disabled,NABTEB,College of Education,lga,Kano Municipal,North West,Kano,Kano Municipal,,,8,24,18,7,7,3,0,6,11,0,1.8
+2024/2025,Female,ALL,WAEC,University,lga,Fagge,North West,Kano,Fagge,,,3772,11208,8130,3371,3102,1303,0,3078,4562,269,1.8
+2024/2025,Female,ALL,WAEC,Polytechnic,lga,Fagge,North West,Kano,Fagge,,,1715,5095,3695,1533,1410,592,0,1400,2073,123,1.8
+2024/2025,Female,ALL,WAEC,College of Education,lga,Fagge,North West,Kano,Fagge,,,1372,4076,2956,1226,1128,474,0,1120,1659,98,1.8
+2024/2025,Female,ALL,NECO,University,lga,Fagge,North West,Kano,Fagge,,,1765,5242,3803,1577,1451,609,0,1439,2134,126,1.8
+2024/2025,Female,ALL,NECO,Polytechnic,lga,Fagge,North West,Kano,Fagge,,,802,2383,1728,717,660,277,0,655,969,58,1.8
+2024/2025,Female,ALL,NECO,College of Education,lga,Fagge,North West,Kano,Fagge,,,642,1906,1383,574,528,222,0,523,776,46,1.8
+2024/2025,Female,ALL,NABTEB,University,lga,Fagge,North West,Kano,Fagge,,,548,1627,1180,490,450,189,0,447,662,40,1.8
+2024/2025,Female,ALL,NABTEB,Polytechnic,lga,Fagge,North West,Kano,Fagge,,,249,740,536,222,205,86,0,204,301,18,1.8
+2024/2025,Female,ALL,NABTEB,College of Education,lga,Fagge,North West,Kano,Fagge,,,199,592,429,178,164,69,0,163,241,14,1.8
+2024/2025,Female,Disabled,WAEC,University,lga,Fagge,North West,Kano,Fagge,,,245,729,528,220,202,85,0,201,296,18,1.8
+2024/2025,Female,Disabled,WAEC,Polytechnic,lga,Fagge,North West,Kano,Fagge,,,111,331,240,100,92,39,0,91,135,8,1.8
+2024/2025,Female,Disabled,WAEC,College of Education,lga,Fagge,North West,Kano,Fagge,,,89,265,192,80,73,31,0,73,107,7,1.8
+2024/2025,Female,Disabled,NECO,University,lga,Fagge,North West,Kano,Fagge,,,115,341,247,102,95,40,0,94,139,8,1.8
+2024/2025,Female,Disabled,NECO,Polytechnic,lga,Fagge,North West,Kano,Fagge,,,52,155,112,47,43,18,0,43,62,4,1.8
+2024/2025,Female,Disabled,NECO,College of Education,lga,Fagge,North West,Kano,Fagge,,,42,124,90,37,34,14,0,34,51,3,1.8
+2024/2025,Female,Disabled,NABTEB,University,lga,Fagge,North West,Kano,Fagge,,,36,106,77,32,29,12,0,29,43,3,1.8
+2024/2025,Female,Disabled,NABTEB,Polytechnic,lga,Fagge,North West,Kano,Fagge,,,16,48,35,15,14,6,0,13,20,1,1.8
+2024/2025,Female,Disabled,NABTEB,College of Education,lga,Fagge,North West,Kano,Fagge,,,13,38,28,12,11,5,0,10,16,1,1.8
+2024/2025,Female,ALL,WAEC,University,lga,Dala,North West,Kano,Dala,,,3640,10815,7845,3253,2993,1257,0,2970,4402,261,1.8
+2024/2025,Female,ALL,WAEC,Polytechnic,lga,Dala,North West,Kano,Dala,,,1655,4916,3566,1478,1360,571,0,1350,2001,118,1.8
+2024/2025,Female,ALL,WAEC,College of Education,lga,Dala,North West,Kano,Dala,,,1324,3933,2853,1183,1088,457,0,1080,1601,95,1.8
+2024/2025,Female,ALL,NECO,University,lga,Dala,North West,Kano,Dala,,,1703,5059,3669,1521,1400,588,0,1390,2059,121,1.8
+2024/2025,Female,ALL,NECO,Polytechnic,lga,Dala,North West,Kano,Dala,,,774,2299,1668,692,636,267,0,631,936,56,1.8
+2024/2025,Female,ALL,NECO,College of Education,lga,Dala,North West,Kano,Dala,,,619,1839,1334,553,509,214,0,505,748,44,1.8
+2024/2025,Female,ALL,NABTEB,University,lga,Dala,North West,Kano,Dala,,,528,1570,1139,472,434,182,0,431,639,38,1.8
+2024/2025,Female,ALL,NABTEB,Polytechnic,lga,Dala,North West,Kano,Dala,,,240,714,518,215,197,83,0,196,291,18,1.8
+2024/2025,Female,ALL,NABTEB,College of Education,lga,Dala,North West,Kano,Dala,,,192,571,414,172,158,66,0,157,232,14,1.8
+2024/2025,Female,Disabled,WAEC,University,lga,Dala,North West,Kano,Dala,,,237,703,510,212,194,82,0,193,286,18,1.8
+2024/2025,Female,Disabled,WAEC,Polytechnic,lga,Dala,North West,Kano,Dala,,,108,320,232,97,89,37,0,88,130,8,1.8
+2024/2025,Female,Disabled,WAEC,College of Education,lga,Dala,North West,Kano,Dala,,,86,256,185,77,70,30,0,71,103,7,1.8
+2024/2025,Female,Disabled,NECO,University,lga,Dala,North West,Kano,Dala,,,111,329,239,99,91,38,0,90,135,8,1.8
+2024/2025,Female,Disabled,NECO,Polytechnic,lga,Dala,North West,Kano,Dala,,,50,149,108,45,41,17,0,41,60,4,1.8
+2024/2025,Female,Disabled,NECO,College of Education,lga,Dala,North West,Kano,Dala,,,40,120,87,36,33,14,0,33,49,3,1.8
+2024/2025,Female,Disabled,NABTEB,University,lga,Dala,North West,Kano,Dala,,,34,102,74,30,28,12,0,28,42,2,1.8
+2024/2025,Female,Disabled,NABTEB,Polytechnic,lga,Dala,North West,Kano,Dala,,,16,46,34,14,13,5,0,12,20,1,1.8
+2024/2025,Female,Disabled,NABTEB,College of Education,lga,Dala,North West,Kano,Dala,,,12,37,27,11,11,5,0,10,16,0,1.8
+2024/2025,Female,ALL,WAEC,University,lga,Nasarawa,North West,Kano,Nasarawa,,,8387,24919,18075,7496,6896,2896,0,6844,10141,600,1.8
+2024/2025,Female,ALL,WAEC,Polytechnic,lga,Nasarawa,North West,Kano,Nasarawa,,,3812,11327,8216,3407,3134,1316,0,3111,4610,273,1.8
+2024/2025,Female,ALL,WAEC,College of Education,lga,Nasarawa,North West,Kano,Nasarawa,,,3050,9061,6573,2725,2508,1053,0,2488,3689,218,1.8
+2024/2025,Female,ALL,NECO,University,lga,Nasarawa,North West,Kano,Nasarawa,,,3923,11656,8454,3506,3226,1355,0,3202,4743,280,1.8
+2024/2025,Female,ALL,NECO,Polytechnic,lga,Nasarawa,North West,Kano,Nasarawa,,,1783,5298,3843,1593,1467,616,0,1455,2157,127,1.8
+2024/2025,Female,ALL,NECO,College of Education,lga,Nasarawa,North West,Kano,Nasarawa,,,1427,4238,3074,1275,1173,493,0,1164,1724,102,1.8
+2024/2025,Female,ALL,NABTEB,University,lga,Nasarawa,North West,Kano,Nasarawa,,,1218,3617,2624,1088,1001,421,0,993,1472,87,1.8
+2024/2025,Female,ALL,NABTEB,Polytechnic,lga,Nasarawa,North West,Kano,Nasarawa,,,553,1644,1193,495,455,191,0,451,669,40,1.8
+2024/2025,Female,ALL,NABTEB,College of Education,lga,Nasarawa,North West,Kano,Nasarawa,,,443,1315,954,395,364,153,0,361,536,31,1.8
+2024/2025,Female,Disabled,WAEC,University,lga,Nasarawa,North West,Kano,Nasarawa,,,545,1620,1175,487,448,188,0,445,660,39,1.8
+2024/2025,Female,Disabled,WAEC,Polytechnic,lga,Nasarawa,North West,Kano,Nasarawa,,,248,736,534,222,204,86,0,202,300,18,1.8
+2024/2025,Female,Disabled,WAEC,College of Education,lga,Nasarawa,North West,Kano,Nasarawa,,,198,589,427,178,163,68,0,162,239,15,1.8
+2024/2025,Female,Disabled,NECO,University,lga,Nasarawa,North West,Kano,Nasarawa,,,255,758,550,228,210,88,0,208,308,19,1.8
+2024/2025,Female,Disabled,NECO,Polytechnic,lga,Nasarawa,North West,Kano,Nasarawa,,,116,344,250,103,96,40,0,94,141,8,1.8
+2024/2025,Female,Disabled,NECO,College of Education,lga,Nasarawa,North West,Kano,Nasarawa,,,93,275,200,83,76,32,0,75,112,7,1.8
+2024/2025,Female,Disabled,NABTEB,University,lga,Nasarawa,North West,Kano,Nasarawa,,,79,235,171,70,65,27,0,64,97,5,1.8
+2024/2025,Female,Disabled,NABTEB,Polytechnic,lga,Nasarawa,North West,Kano,Nasarawa,,,36,107,78,32,29,12,0,29,44,3,1.8
+2024/2025,Female,Disabled,NABTEB,College of Education,lga,Nasarawa,North West,Kano,Nasarawa,,,29,85,62,25,23,10,0,23,35,2,1.8
+2024/2025,Female,ALL,WAEC,University,lga,Gwale,North West,Kano,Gwale,,,3841,11412,8278,3433,3159,1327,0,3134,4645,274,1.8
+2024/2025,Female,ALL,WAEC,Polytechnic,lga,Gwale,North West,Kano,Gwale,,,1746,5187,3763,1560,1435,603,0,1424,2112,125,1.8
+2024/2025,Female,ALL,WAEC,College of Education,lga,Gwale,North West,Kano,Gwale,,,1397,4150,3010,1248,1149,482,0,1140,1689,100,1.8
+2024/2025,Female,ALL,NECO,University,lga,Gwale,North West,Kano,Gwale,,,1797,5338,3872,1606,1477,621,0,1466,2172,129,1.8
+2024/2025,Female,ALL,NECO,Polytechnic,lga,Gwale,North West,Kano,Gwale,,,817,2426,1760,730,671,282,0,666,988,59,1.8
+2024/2025,Female,ALL,NECO,College of Education,lga,Gwale,North West,Kano,Gwale,,,653,1941,1408,584,538,226,0,533,790,46,1.8
+2024/2025,Female,ALL,NABTEB,University,lga,Gwale,North West,Kano,Gwale,,,558,1657,1202,499,459,193,0,455,674,40,1.8
+2024/2025,Female,ALL,NABTEB,Polytechnic,lga,Gwale,North West,Kano,Gwale,,,253,753,546,226,209,88,0,207,306,18,1.8
+2024/2025,Female,ALL,NABTEB,College of Education,lga,Gwale,North West,Kano,Gwale,,,203,602,437,181,167,70,0,165,245,15,1.8
+2024/2025,Female,Disabled,WAEC,University,lga,Gwale,North West,Kano,Gwale,,,250,742,538,223,205,86,0,204,302,19,1.8
+2024/2025,Female,Disabled,WAEC,Polytechnic,lga,Gwale,North West,Kano,Gwale,,,113,337,245,101,94,39,0,92,138,8,1.8
+2024/2025,Female,Disabled,WAEC,College of Education,lga,Gwale,North West,Kano,Gwale,,,91,270,196,81,75,32,0,74,110,6,1.8
+2024/2025,Female,Disabled,NECO,University,lga,Gwale,North West,Kano,Gwale,,,117,347,252,104,96,40,0,95,141,9,1.8
+2024/2025,Female,Disabled,NECO,Polytechnic,lga,Gwale,North West,Kano,Gwale,,,53,158,114,48,44,18,0,44,63,4,1.8
+2024/2025,Female,Disabled,NECO,College of Education,lga,Gwale,North West,Kano,Gwale,,,42,126,92,38,35,15,0,34,52,3,1.8
+2024/2025,Female,Disabled,NABTEB,University,lga,Gwale,North West,Kano,Gwale,,,36,108,78,32,30,13,0,30,44,2,1.8
+2024/2025,Female,Disabled,NABTEB,Polytechnic,lga,Gwale,North West,Kano,Gwale,,,16,49,36,15,14,6,0,13,20,1,1.8
+2024/2025,Female,Disabled,NABTEB,College of Education,lga,Gwale,North West,Kano,Gwale,,,13,39,28,12,11,5,0,11,16,1,1.8
+2024/2025,Male,ALL,WAEC,University,lga,Kano Municipal,North West,Kano,Kano Municipal,,,2246,6671,4839,2007,1846,775,0,1832,2715,161,1.8
+2024/2025,Male,ALL,WAEC,Polytechnic,lga,Kano Municipal,North West,Kano,Kano Municipal,,,1021,3032,2200,912,839,352,0,832,1234,73,1.8
+2024/2025,Male,ALL,WAEC,College of Education,lga,Kano Municipal,North West,Kano,Kano Municipal,,,817,2426,1760,730,671,282,0,666,988,59,1.8
+2024/2025,Male,ALL,NECO,University,lga,Kano Municipal,North West,Kano,Kano Municipal,,,1050,3120,2263,939,864,363,0,857,1270,75,1.8
+2024/2025,Male,ALL,NECO,Polytechnic,lga,Kano Municipal,North West,Kano,Kano Municipal,,,477,1418,1029,426,392,165,0,389,578,34,1.8
+2024/2025,Male,ALL,NECO,College of Education,lga,Kano Municipal,North West,Kano,Kano Municipal,,,382,1135,823,342,314,132,0,312,462,27,1.8
+2024/2025,Male,ALL,NABTEB,University,lga,Kano Municipal,North West,Kano,Kano Municipal,,,326,968,702,292,268,113,0,266,393,23,1.8
+2024/2025,Male,ALL,NABTEB,Polytechnic,lga,Kano Municipal,North West,Kano,Kano Municipal,,,148,440,319,133,122,51,0,121,179,11,1.8
+2024/2025,Male,ALL,NABTEB,College of Education,lga,Kano Municipal,North West,Kano,Kano Municipal,,,119,352,255,106,98,41,0,97,142,9,1.8
+2024/2025,Male,Disabled,WAEC,University,lga,Kano Municipal,North West,Kano,Kano Municipal,,,146,434,315,131,120,50,0,119,177,11,1.8
+2024/2025,Male,Disabled,WAEC,Polytechnic,lga,Kano Municipal,North West,Kano,Kano Municipal,,,66,197,143,60,55,23,0,54,80,5,1.8
+2024/2025,Male,Disabled,WAEC,College of Education,lga,Kano Municipal,North West,Kano,Kano Municipal,,,53,158,114,48,44,18,0,44,63,4,1.8
+2024/2025,Male,Disabled,NECO,University,lga,Kano Municipal,North West,Kano,Kano Municipal,,,68,203,147,61,57,24,0,56,82,5,1.8
+2024/2025,Male,Disabled,NECO,Polytechnic,lga,Kano Municipal,North West,Kano,Kano Municipal,,,31,92,67,27,25,11,0,25,38,2,1.8
+2024/2025,Male,Disabled,NECO,College of Education,lga,Kano Municipal,North West,Kano,Kano Municipal,,,25,74,54,22,20,9,0,20,30,2,1.8
+2024/2025,Male,Disabled,NABTEB,University,lga,Kano Municipal,North West,Kano,Kano Municipal,,,21,63,46,19,18,7,0,17,26,1,1.8
+2024/2025,Male,Disabled,NABTEB,Polytechnic,lga,Kano Municipal,North West,Kano,Kano Municipal,,,10,29,21,9,8,3,0,8,12,1,1.8
+2024/2025,Male,Disabled,NABTEB,College of Education,lga,Kano Municipal,North West,Kano,Kano Municipal,,,8,23,17,7,6,2,0,6,10,1,1.8
+2024/2025,Male,ALL,WAEC,University,lga,Fagge,North West,Kano,Fagge,,,3560,10577,7672,3182,2927,1230,0,2905,4304,255,1.8
+2024/2025,Male,ALL,WAEC,Polytechnic,lga,Fagge,North West,Kano,Fagge,,,1618,4808,3487,1446,1331,559,0,1321,1956,115,1.8
+2024/2025,Male,ALL,WAEC,College of Education,lga,Fagge,North West,Kano,Fagge,,,1295,3846,2790,1157,1065,447,0,1056,1565,93,1.8
+2024/2025,Male,ALL,NECO,University,lga,Fagge,North West,Kano,Fagge,,,1665,4947,3589,1488,1369,575,0,1358,2014,119,1.8
+2024/2025,Male,ALL,NECO,Polytechnic,lga,Fagge,North West,Kano,Fagge,,,757,2249,1631,676,623,261,0,618,915,54,1.8
+2024/2025,Male,ALL,NECO,College of Education,lga,Fagge,North West,Kano,Fagge,,,606,1799,1305,542,498,209,0,494,732,44,1.8
+2024/2025,Male,ALL,NABTEB,University,lga,Fagge,North West,Kano,Fagge,,,517,1535,1114,462,424,178,0,421,625,37,1.8
+2024/2025,Male,ALL,NABTEB,Polytechnic,lga,Fagge,North West,Kano,Fagge,,,235,698,506,210,193,81,0,192,284,17,1.8
+2024/2025,Male,ALL,NABTEB,College of Education,lga,Fagge,North West,Kano,Fagge,,,188,558,405,168,154,65,0,153,227,14,1.8
+2024/2025,Male,Disabled,WAEC,University,lga,Fagge,North West,Kano,Fagge,,,231,688,499,207,190,80,0,189,280,17,1.8
+2024/2025,Male,Disabled,WAEC,Polytechnic,lga,Fagge,North West,Kano,Fagge,,,105,313,227,94,87,36,0,86,128,7,1.8
+2024/2025,Male,Disabled,WAEC,College of Education,lga,Fagge,North West,Kano,Fagge,,,84,250,181,75,69,29,0,69,101,6,1.8
+2024/2025,Male,Disabled,NECO,University,lga,Fagge,North West,Kano,Fagge,,,108,322,233,97,89,37,0,89,131,8,1.8
+2024/2025,Male,Disabled,NECO,Polytechnic,lga,Fagge,North West,Kano,Fagge,,,49,146,106,44,40,17,0,40,60,4,1.8
+2024/2025,Male,Disabled,NECO,College of Education,lga,Fagge,North West,Kano,Fagge,,,39,117,85,35,32,14,0,32,48,3,1.8
+2024/2025,Male,Disabled,NABTEB,University,lga,Fagge,North West,Kano,Fagge,,,34,100,72,30,27,11,0,28,40,3,1.8
+2024/2025,Male,Disabled,NABTEB,Polytechnic,lga,Fagge,North West,Kano,Fagge,,,15,45,33,14,13,5,0,12,19,1,1.8
+2024/2025,Male,Disabled,NABTEB,College of Education,lga,Fagge,North West,Kano,Fagge,,,12,36,26,11,10,4,0,10,15,1,1.8
+2024/2025,Male,ALL,WAEC,University,lga,Dala,North West,Kano,Dala,,,3435,10206,7403,3070,2825,1187,0,2803,4154,245,1.8
+2024/2025,Male,ALL,WAEC,Polytechnic,lga,Dala,North West,Kano,Dala,,,1561,4639,3365,1395,1284,539,0,1274,1888,111,1.8
+2024/2025,Male,ALL,WAEC,College of Education,lga,Dala,North West,Kano,Dala,,,1249,3711,2692,1116,1028,432,0,1019,1511,89,1.8
+2024/2025,Male,ALL,NECO,University,lga,Dala,North West,Kano,Dala,,,1607,4774,3463,1436,1321,555,0,1311,1943,115,1.8
+2024/2025,Male,ALL,NECO,Polytechnic,lga,Dala,North West,Kano,Dala,,,730,2170,1574,653,600,252,0,596,883,53,1.8
+2024/2025,Male,ALL,NECO,College of Education,lga,Dala,North West,Kano,Dala,,,584,1736,1259,522,480,202,0,477,706,42,1.8
+2024/2025,Male,ALL,NABTEB,University,lga,Dala,North West,Kano,Dala,,,499,1482,1075,446,410,172,0,407,603,36,1.8
+2024/2025,Male,ALL,NABTEB,Polytechnic,lga,Dala,North West,Kano,Dala,,,227,673,488,203,186,78,0,185,273,17,1.8
+2024/2025,Male,ALL,NABTEB,College of Education,lga,Dala,North West,Kano,Dala,,,181,539,391,162,149,63,0,148,220,13,1.8
+2024/2025,Male,Disabled,WAEC,University,lga,Dala,North West,Kano,Dala,,,223,663,481,200,183,77,0,182,269,17,1.8
+2024/2025,Male,Disabled,WAEC,Polytechnic,lga,Dala,North West,Kano,Dala,,,101,302,219,91,84,35,0,83,123,7,1.8
+2024/2025,Male,Disabled,WAEC,College of Education,lga,Dala,North West,Kano,Dala,,,81,241,175,72,66,28,0,66,99,6,1.8
+2024/2025,Male,Disabled,NECO,University,lga,Dala,North West,Kano,Dala,,,104,310,225,94,86,36,0,85,126,8,1.8
+2024/2025,Male,Disabled,NECO,Polytechnic,lga,Dala,North West,Kano,Dala,,,47,141,102,42,39,16,0,39,58,3,1.8
+2024/2025,Male,Disabled,NECO,College of Education,lga,Dala,North West,Kano,Dala,,,38,113,82,34,31,13,0,31,46,3,1.8
+2024/2025,Male,Disabled,NABTEB,University,lga,Dala,North West,Kano,Dala,,,32,96,70,29,26,11,0,26,39,3,1.8
+2024/2025,Male,Disabled,NABTEB,Polytechnic,lga,Dala,North West,Kano,Dala,,,15,44,32,13,12,5,0,12,19,1,1.8
+2024/2025,Male,Disabled,NABTEB,College of Education,lga,Dala,North West,Kano,Dala,,,12,35,25,11,10,4,0,10,14,1,1.8
+2024/2025,Male,ALL,WAEC,University,lga,Nasarawa,North West,Kano,Nasarawa,,,7915,23516,17058,7074,6508,2733,0,6458,9572,566,1.8
+2024/2025,Male,ALL,WAEC,Polytechnic,lga,Nasarawa,North West,Kano,Nasarawa,,,3598,10689,7753,3215,2958,1242,0,2936,4350,258,1.8
+2024/2025,Male,ALL,WAEC,College of Education,lga,Nasarawa,North West,Kano,Nasarawa,,,2878,8551,6203,2572,2366,994,0,2348,3481,206,1.8
+2024/2025,Male,ALL,NECO,University,lga,Nasarawa,North West,Kano,Nasarawa,,,3702,10999,7979,3309,3044,1279,0,3020,4477,264,1.8
+2024/2025,Male,ALL,NECO,Polytechnic,lga,Nasarawa,North West,Kano,Nasarawa,,,1683,5000,3627,1504,1384,581,0,1373,2036,120,1.8
+2024/2025,Male,ALL,NECO,College of Education,lga,Nasarawa,North West,Kano,Nasarawa,,,1346,4000,2901,1203,1107,465,0,1099,1628,97,1.8
+2024/2025,Male,ALL,NABTEB,University,lga,Nasarawa,North West,Kano,Nasarawa,,,1149,3414,2476,1027,945,397,0,938,1390,82,1.8
+2024/2025,Male,ALL,NABTEB,Polytechnic,lga,Nasarawa,North West,Kano,Nasarawa,,,522,1552,1125,466,429,180,0,427,631,37,1.8
+2024/2025,Male,ALL,NABTEB,College of Education,lga,Nasarawa,North West,Kano,Nasarawa,,,418,1241,900,374,343,144,0,341,504,30,1.8
+2024/2025,Male,Disabled,WAEC,University,lga,Nasarawa,North West,Kano,Nasarawa,,,514,1529,1109,460,423,178,0,420,623,36,1.8
+2024/2025,Male,Disabled,WAEC,Polytechnic,lga,Nasarawa,North West,Kano,Nasarawa,,,234,695,504,209,192,81,0,191,283,17,1.8
+2024/2025,Male,Disabled,WAEC,College of Education,lga,Nasarawa,North West,Kano,Nasarawa,,,187,556,403,167,154,65,0,153,226,13,1.8
+2024/2025,Male,Disabled,NECO,University,lga,Nasarawa,North West,Kano,Nasarawa,,,241,715,519,215,198,83,0,196,292,17,1.8
+2024/2025,Male,Disabled,NECO,Polytechnic,lga,Nasarawa,North West,Kano,Nasarawa,,,109,325,236,98,90,38,0,89,133,8,1.8
+2024/2025,Male,Disabled,NECO,College of Education,lga,Nasarawa,North West,Kano,Nasarawa,,,88,260,189,78,72,30,0,71,106,6,1.8
+2024/2025,Male,Disabled,NABTEB,University,lga,Nasarawa,North West,Kano,Nasarawa,,,75,222,161,66,61,26,0,61,91,5,1.8
+2024/2025,Male,Disabled,NABTEB,Polytechnic,lga,Nasarawa,North West,Kano,Nasarawa,,,34,101,73,30,28,12,0,28,41,2,1.8
+2024/2025,Male,Disabled,NABTEB,College of Education,lga,Nasarawa,North West,Kano,Nasarawa,,,27,81,59,24,22,9,0,22,33,2,1.8
+2024/2025,Male,ALL,WAEC,University,lga,Gwale,North West,Kano,Gwale,,,3625,10769,7812,3240,2980,1252,0,2957,4383,260,1.8
+2024/2025,Male,ALL,WAEC,Polytechnic,lga,Gwale,North West,Kano,Gwale,,,1648,4895,3551,1472,1354,569,0,1344,1993,118,1.8
+2024/2025,Male,ALL,WAEC,College of Education,lga,Gwale,North West,Kano,Gwale,,,1318,3916,2841,1178,1084,455,0,1075,1594,94,1.8
+2024/2025,Male,ALL,NECO,University,lga,Gwale,North West,Kano,Gwale,,,1695,5037,3654,1515,1394,586,0,1383,2050,121,1.8
+2024/2025,Male,ALL,NECO,Polytechnic,lga,Gwale,North West,Kano,Gwale,,,771,2290,1661,689,633,266,0,629,932,56,1.8
+2024/2025,Male,ALL,NECO,College of Education,lga,Gwale,North West,Kano,Gwale,,,617,1832,1329,551,507,213,0,503,746,44,1.8
+2024/2025,Male,ALL,NABTEB,University,lga,Gwale,North West,Kano,Gwale,,,526,1563,1134,470,432,182,0,429,636,38,1.8
+2024/2025,Male,ALL,NABTEB,Polytechnic,lga,Gwale,North West,Kano,Gwale,,,239,711,515,214,197,83,0,196,289,17,1.8
+2024/2025,Male,ALL,NABTEB,College of Education,lga,Gwale,North West,Kano,Gwale,,,191,568,412,171,157,66,0,156,231,14,1.8
+2024/2025,Male,Disabled,WAEC,University,lga,Gwale,North West,Kano,Gwale,,,236,700,508,211,194,82,0,192,285,17,1.8
+2024/2025,Male,Disabled,WAEC,Polytechnic,lga,Gwale,North West,Kano,Gwale,,,107,318,231,96,88,37,0,87,130,8,1.8
+2024/2025,Male,Disabled,WAEC,College of Education,lga,Gwale,North West,Kano,Gwale,,,86,255,185,76,70,30,0,70,104,6,1.8
+2024/2025,Male,Disabled,NECO,University,lga,Gwale,North West,Kano,Gwale,,,110,327,237,99,91,38,0,90,133,8,1.8
+2024/2025,Male,Disabled,NECO,Polytechnic,lga,Gwale,North West,Kano,Gwale,,,50,149,108,45,41,17,0,41,60,4,1.8
+2024/2025,Male,Disabled,NECO,College of Education,lga,Gwale,North West,Kano,Gwale,,,40,119,86,36,33,14,0,33,48,3,1.8
+2024/2025,Male,Disabled,NABTEB,University,lga,Gwale,North West,Kano,Gwale,,,34,102,74,30,28,12,0,28,42,2,1.8
+2024/2025,Male,Disabled,NABTEB,Polytechnic,lga,Gwale,North West,Kano,Gwale,,,16,46,34,14,13,5,0,12,20,1,1.8
+2024/2025,Male,Disabled,NABTEB,College of Education,lga,Gwale,North West,Kano,Gwale,,,12,37,27,11,10,4,0,10,16,1,1.8

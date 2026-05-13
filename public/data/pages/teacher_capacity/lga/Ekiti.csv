@@ -1,0 +1,401 @@
+session,gender,disability,school_type,school_level,class_grade,qualification_group,qualification_status,loc_level,loc_label,zone,state,lga,ward,school,student_count,teacher_count,pupil_teacher_ratio
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,18088,351,51.5328
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,1166,23,50.6957
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,6338,129,49.1318
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,419,9,46.5556
+2024/2025,Female,ALL,Public,JSS,,Qualified,Qualified,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,5621,126,44.6111
+2024/2025,Female,Disabled,Public,JSS,,Qualified,Qualified,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,359,8,44.875
+2024/2025,Female,ALL,Public,JSS,,Unqualified,Unqualified,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,1973,36,54.8056
+2024/2025,Female,Disabled,Public,JSS,,Unqualified,Unqualified,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,120,2,60.0
+2024/2025,Female,ALL,Public,SSS,,Qualified,Qualified,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,5292,116,45.6207
+2024/2025,Female,Disabled,Public,SSS,,Qualified,Qualified,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,359,8,44.875
+2024/2025,Female,ALL,Public,SSS,,Unqualified,Unqualified,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,1854,43,43.1163
+2024/2025,Female,Disabled,Public,SSS,,Unqualified,Unqualified,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,120,3,40.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,1256,21,59.8095
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,90,1,90.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,448,9,49.7778
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,30,1,30.0
+2024/2025,Female,ALL,Public,Vocational,,Qualified,Qualified,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,927,16,57.9375
+2024/2025,Female,Disabled,Public,Vocational,,Qualified,Qualified,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,60,1,60.0
+2024/2025,Female,ALL,Public,Vocational,,Unqualified,Unqualified,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,329,6,54.8333
+2024/2025,Female,Disabled,Public,Vocational,,Unqualified,Unqualified,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,30,1,30.0
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Ijero,South West,Ekiti,Ijero,,,21287,371,57.3774
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Ijero,South West,Ekiti,Ijero,,,1375,24,57.2917
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Ijero,South West,Ekiti,Ijero,,,7475,138,54.1667
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Ijero,South West,Ekiti,Ijero,,,478,9,53.1111
+2024/2025,Female,ALL,Public,JSS,,Qualified,Qualified,lga,Ijero,South West,Ekiti,Ijero,,,6607,125,52.856
+2024/2025,Female,Disabled,Public,JSS,,Qualified,Qualified,lga,Ijero,South West,Ekiti,Ijero,,,419,8,52.375
+2024/2025,Female,ALL,Public,JSS,,Unqualified,Unqualified,lga,Ijero,South West,Ekiti,Ijero,,,2332,45,51.8222
+2024/2025,Female,Disabled,Public,JSS,,Unqualified,Unqualified,lga,Ijero,South West,Ekiti,Ijero,,,149,3,49.6667
+2024/2025,Female,ALL,Public,SSS,,Qualified,Qualified,lga,Ijero,South West,Ekiti,Ijero,,,6249,101,61.8713
+2024/2025,Female,Disabled,Public,SSS,,Qualified,Qualified,lga,Ijero,South West,Ekiti,Ijero,,,419,7,59.8571
+2024/2025,Female,ALL,Public,SSS,,Unqualified,Unqualified,lga,Ijero,South West,Ekiti,Ijero,,,2183,37,59.0
+2024/2025,Female,Disabled,Public,SSS,,Unqualified,Unqualified,lga,Ijero,South West,Ekiti,Ijero,,,149,3,49.6667
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Ijero,South West,Ekiti,Ijero,,,1465,27,54.2593
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Ijero,South West,Ekiti,Ijero,,,90,1,90.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Ijero,South West,Ekiti,Ijero,,,508,9,56.4444
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Ijero,South West,Ekiti,Ijero,,,30,1,30.0
+2024/2025,Female,ALL,Public,Vocational,,Qualified,Qualified,lga,Ijero,South West,Ekiti,Ijero,,,1106,21,52.6667
+2024/2025,Female,Disabled,Public,Vocational,,Qualified,Qualified,lga,Ijero,South West,Ekiti,Ijero,,,60,1,60.0
+2024/2025,Female,ALL,Public,Vocational,,Unqualified,Unqualified,lga,Ijero,South West,Ekiti,Ijero,,,389,7,55.5714
+2024/2025,Female,Disabled,Public,Vocational,,Unqualified,Unqualified,lga,Ijero,South West,Ekiti,Ijero,,,30,1,30.0
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Efon,South West,Ekiti,Efon,,,7534,146,51.6027
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Efon,South West,Ekiti,Efon,,,478,9,53.1111
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Efon,South West,Ekiti,Efon,,,2661,49,54.3061
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Efon,South West,Ekiti,Efon,,,179,3,59.6667
+2024/2025,Female,ALL,Public,JSS,,Qualified,Qualified,lga,Efon,South West,Ekiti,Efon,,,2332,42,55.5238
+2024/2025,Female,Disabled,Public,JSS,,Qualified,Qualified,lga,Efon,South West,Ekiti,Efon,,,149,3,49.6667
+2024/2025,Female,ALL,Public,JSS,,Unqualified,Unqualified,lga,Efon,South West,Ekiti,Efon,,,807,17,47.4706
+2024/2025,Female,Disabled,Public,JSS,,Unqualified,Unqualified,lga,Efon,South West,Ekiti,Efon,,,60,1,60.0
+2024/2025,Female,ALL,Public,SSS,,Qualified,Qualified,lga,Efon,South West,Ekiti,Efon,,,2212,37,59.7838
+2024/2025,Female,Disabled,Public,SSS,,Qualified,Qualified,lga,Efon,South West,Ekiti,Efon,,,149,3,49.6667
+2024/2025,Female,ALL,Public,SSS,,Unqualified,Unqualified,lga,Efon,South West,Ekiti,Efon,,,777,18,43.1667
+2024/2025,Female,Disabled,Public,SSS,,Unqualified,Unqualified,lga,Efon,South West,Ekiti,Efon,,,60,1,60.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Efon,South West,Ekiti,Efon,,,508,9,56.4444
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Efon,South West,Ekiti,Efon,,,30,1,30.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Efon,South West,Ekiti,Efon,,,179,3,59.6667
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Efon,South West,Ekiti,Efon,,,0,0,0.0
+2024/2025,Female,ALL,Public,Vocational,,Qualified,Qualified,lga,Efon,South West,Ekiti,Efon,,,389,7,55.5714
+2024/2025,Female,Disabled,Public,Vocational,,Qualified,Qualified,lga,Efon,South West,Ekiti,Efon,,,30,1,30.0
+2024/2025,Female,ALL,Public,Vocational,,Unqualified,Unqualified,lga,Efon,South West,Ekiti,Efon,,,149,3,49.6667
+2024/2025,Female,Disabled,Public,Vocational,,Unqualified,Unqualified,lga,Efon,South West,Ekiti,Efon,,,0,0,0.0
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Emure,South West,Ekiti,Emure,,,17490,317,55.1735
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Emure,South West,Ekiti,Emure,,,1136,21,54.0952
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Emure,South West,Ekiti,Emure,,,6159,110,55.9909
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Emure,South West,Ekiti,Emure,,,389,7,55.5714
+2024/2025,Female,ALL,Public,JSS,,Qualified,Qualified,lga,Emure,South West,Ekiti,Emure,,,5441,93,58.5054
+2024/2025,Female,Disabled,Public,JSS,,Qualified,Qualified,lga,Emure,South West,Ekiti,Emure,,,359,6,59.8333
+2024/2025,Female,ALL,Public,JSS,,Unqualified,Unqualified,lga,Emure,South West,Ekiti,Emure,,,1913,35,54.6571
+2024/2025,Female,Disabled,Public,JSS,,Unqualified,Unqualified,lga,Emure,South West,Ekiti,Emure,,,120,2,60.0
+2024/2025,Female,ALL,Public,SSS,,Qualified,Qualified,lga,Emure,South West,Ekiti,Emure,,,5142,87,59.1034
+2024/2025,Female,Disabled,Public,SSS,,Qualified,Qualified,lga,Emure,South West,Ekiti,Emure,,,329,5,65.8
+2024/2025,Female,ALL,Public,SSS,,Unqualified,Unqualified,lga,Emure,South West,Ekiti,Emure,,,1794,29,61.8621
+2024/2025,Female,Disabled,Public,SSS,,Unqualified,Unqualified,lga,Emure,South West,Ekiti,Emure,,,120,2,60.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Emure,South West,Ekiti,Emure,,,1196,23,52.0
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Emure,South West,Ekiti,Emure,,,90,2,45.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Emure,South West,Ekiti,Emure,,,419,7,59.8571
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Emure,South West,Ekiti,Emure,,,30,1,30.0
+2024/2025,Female,ALL,Public,Vocational,,Qualified,Qualified,lga,Emure,South West,Ekiti,Emure,,,897,20,44.85
+2024/2025,Female,Disabled,Public,Vocational,,Qualified,Qualified,lga,Emure,South West,Ekiti,Emure,,,60,1,60.0
+2024/2025,Female,ALL,Public,Vocational,,Unqualified,Unqualified,lga,Emure,South West,Ekiti,Emure,,,329,7,47.0
+2024/2025,Female,Disabled,Public,Vocational,,Unqualified,Unqualified,lga,Emure,South West,Ekiti,Emure,,,30,1,30.0
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Gbonyin,South West,Ekiti,Gbonyin,,,12767,253,50.4625
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Gbonyin,South West,Ekiti,Gbonyin,,,837,17,49.2353
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Gbonyin,South West,Ekiti,Gbonyin,,,4485,82,54.6951
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Gbonyin,South West,Ekiti,Gbonyin,,,299,5,59.8
+2024/2025,Female,ALL,Public,JSS,,Qualified,Qualified,lga,Gbonyin,South West,Ekiti,Gbonyin,,,3947,62,63.6613
+2024/2025,Female,Disabled,Public,JSS,,Qualified,Qualified,lga,Gbonyin,South West,Ekiti,Gbonyin,,,269,4,67.25
+2024/2025,Female,ALL,Public,JSS,,Unqualified,Unqualified,lga,Gbonyin,South West,Ekiti,Gbonyin,,,1405,24,58.5417
+2024/2025,Female,Disabled,Public,JSS,,Unqualified,Unqualified,lga,Gbonyin,South West,Ekiti,Gbonyin,,,90,1,90.0
+2024/2025,Female,ALL,Public,SSS,,Qualified,Qualified,lga,Gbonyin,South West,Ekiti,Gbonyin,,,3737,80,46.7125
+2024/2025,Female,Disabled,Public,SSS,,Qualified,Qualified,lga,Gbonyin,South West,Ekiti,Gbonyin,,,239,5,47.8
+2024/2025,Female,ALL,Public,SSS,,Unqualified,Unqualified,lga,Gbonyin,South West,Ekiti,Gbonyin,,,1316,27,48.7407
+2024/2025,Female,Disabled,Public,SSS,,Unqualified,Unqualified,lga,Gbonyin,South West,Ekiti,Gbonyin,,,90,2,45.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Gbonyin,South West,Ekiti,Gbonyin,,,867,21,41.2857
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Gbonyin,South West,Ekiti,Gbonyin,,,60,1,60.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Gbonyin,South West,Ekiti,Gbonyin,,,299,6,49.8333
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Gbonyin,South West,Ekiti,Gbonyin,,,30,1,30.0
+2024/2025,Female,ALL,Public,Vocational,,Qualified,Qualified,lga,Gbonyin,South West,Ekiti,Gbonyin,,,658,12,54.8333
+2024/2025,Female,Disabled,Public,Vocational,,Qualified,Qualified,lga,Gbonyin,South West,Ekiti,Gbonyin,,,30,1,30.0
+2024/2025,Female,ALL,Public,Vocational,,Unqualified,Unqualified,lga,Gbonyin,South West,Ekiti,Gbonyin,,,239,6,39.8333
+2024/2025,Female,Disabled,Public,Vocational,,Unqualified,Unqualified,lga,Gbonyin,South West,Ekiti,Gbonyin,,,30,1,30.0
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,19494,388,50.2423
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,1256,25,50.24
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,6847,129,53.0775
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,448,9,49.7778
+2024/2025,Male,ALL,Public,JSS,,Qualified,Qualified,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,6039,126,47.9286
+2024/2025,Male,Disabled,Public,JSS,,Qualified,Qualified,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,389,8,48.625
+2024/2025,Male,ALL,Public,JSS,,Unqualified,Unqualified,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,2123,39,54.4359
+2024/2025,Male,Disabled,Public,JSS,,Unqualified,Unqualified,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,149,3,49.6667
+2024/2025,Male,ALL,Public,SSS,,Qualified,Qualified,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,5711,102,55.9902
+2024/2025,Male,Disabled,Public,SSS,,Qualified,Qualified,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,359,7,51.2857
+2024/2025,Male,ALL,Public,SSS,,Unqualified,Unqualified,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,2003,50,40.06
+2024/2025,Male,Disabled,Public,SSS,,Unqualified,Unqualified,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,120,3,40.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,1345,28,48.0357
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,90,2,45.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,478,11,43.4545
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,30,1,30.0
+2024/2025,Male,ALL,Public,Vocational,,Qualified,Qualified,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,1017,22,46.2273
+2024/2025,Male,Disabled,Public,Vocational,,Qualified,Qualified,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,60,1,60.0
+2024/2025,Male,ALL,Public,Vocational,,Unqualified,Unqualified,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,359,6,59.8333
+2024/2025,Male,Disabled,Public,Vocational,,Unqualified,Unqualified,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,30,1,30.0
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Ijero,South West,Ekiti,Ijero,,,22932,528,43.4318
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Ijero,South West,Ekiti,Ijero,,,1495,35,42.7143
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Ijero,South West,Ekiti,Ijero,,,8043,164,49.0427
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Ijero,South West,Ekiti,Ijero,,,508,11,46.1818
+2024/2025,Male,ALL,Public,JSS,,Qualified,Qualified,lga,Ijero,South West,Ekiti,Ijero,,,7116,127,56.0315
+2024/2025,Male,Disabled,Public,JSS,,Qualified,Qualified,lga,Ijero,South West,Ekiti,Ijero,,,448,8,56.0
+2024/2025,Male,ALL,Public,JSS,,Unqualified,Unqualified,lga,Ijero,South West,Ekiti,Ijero,,,2511,49,51.2449
+2024/2025,Male,Disabled,Public,JSS,,Unqualified,Unqualified,lga,Ijero,South West,Ekiti,Ijero,,,149,3,49.6667
+2024/2025,Male,ALL,Public,SSS,,Qualified,Qualified,lga,Ijero,South West,Ekiti,Ijero,,,6727,155,43.4
+2024/2025,Male,Disabled,Public,SSS,,Qualified,Qualified,lga,Ijero,South West,Ekiti,Ijero,,,448,10,44.8
+2024/2025,Male,ALL,Public,SSS,,Unqualified,Unqualified,lga,Ijero,South West,Ekiti,Ijero,,,2362,41,57.6098
+2024/2025,Male,Disabled,Public,SSS,,Unqualified,Unqualified,lga,Ijero,South West,Ekiti,Ijero,,,149,3,49.6667
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Ijero,South West,Ekiti,Ijero,,,1585,31,51.129
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Ijero,South West,Ekiti,Ijero,,,90,2,45.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Ijero,South West,Ekiti,Ijero,,,568,13,43.6923
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Ijero,South West,Ekiti,Ijero,,,30,1,30.0
+2024/2025,Male,ALL,Public,Vocational,,Qualified,Qualified,lga,Ijero,South West,Ekiti,Ijero,,,1196,28,42.7143
+2024/2025,Male,Disabled,Public,Vocational,,Qualified,Qualified,lga,Ijero,South West,Ekiti,Ijero,,,90,2,45.0
+2024/2025,Male,ALL,Public,Vocational,,Unqualified,Unqualified,lga,Ijero,South West,Ekiti,Ijero,,,419,7,59.8571
+2024/2025,Male,Disabled,Public,Vocational,,Unqualified,Unqualified,lga,Ijero,South West,Ekiti,Ijero,,,30,1,30.0
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Efon,South West,Ekiti,Efon,,,8132,132,61.6061
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Efon,South West,Ekiti,Efon,,,538,9,59.7778
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Efon,South West,Ekiti,Efon,,,2840,62,45.8065
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Efon,South West,Ekiti,Efon,,,179,4,44.75
+2024/2025,Male,ALL,Public,JSS,,Qualified,Qualified,lga,Efon,South West,Ekiti,Efon,,,2511,48,52.3125
+2024/2025,Male,Disabled,Public,JSS,,Qualified,Qualified,lga,Efon,South West,Ekiti,Efon,,,149,3,49.6667
+2024/2025,Male,ALL,Public,JSS,,Unqualified,Unqualified,lga,Efon,South West,Ekiti,Efon,,,897,18,49.8333
+2024/2025,Male,Disabled,Public,JSS,,Unqualified,Unqualified,lga,Efon,South West,Ekiti,Efon,,,60,1,60.0
+2024/2025,Male,ALL,Public,SSS,,Qualified,Qualified,lga,Efon,South West,Ekiti,Efon,,,2392,41,58.3415
+2024/2025,Male,Disabled,Public,SSS,,Qualified,Qualified,lga,Efon,South West,Ekiti,Efon,,,149,3,49.6667
+2024/2025,Male,ALL,Public,SSS,,Unqualified,Unqualified,lga,Efon,South West,Ekiti,Efon,,,837,20,41.85
+2024/2025,Male,Disabled,Public,SSS,,Unqualified,Unqualified,lga,Efon,South West,Ekiti,Efon,,,60,1,60.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Efon,South West,Ekiti,Efon,,,568,11,51.6364
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Efon,South West,Ekiti,Efon,,,30,1,30.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Efon,South West,Ekiti,Efon,,,209,4,52.25
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Efon,South West,Ekiti,Efon,,,0,0,0.0
+2024/2025,Male,ALL,Public,Vocational,,Qualified,Qualified,lga,Efon,South West,Ekiti,Efon,,,419,11,38.0909
+2024/2025,Male,Disabled,Public,Vocational,,Qualified,Qualified,lga,Efon,South West,Ekiti,Efon,,,30,1,30.0
+2024/2025,Male,ALL,Public,Vocational,,Unqualified,Unqualified,lga,Efon,South West,Ekiti,Efon,,,149,3,49.6667
+2024/2025,Male,Disabled,Public,Vocational,,Unqualified,Unqualified,lga,Efon,South West,Ekiti,Efon,,,0,0,0.0
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Emure,South West,Ekiti,Emure,,,18866,436,43.2706
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Emure,South West,Ekiti,Emure,,,1226,28,43.7857
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Emure,South West,Ekiti,Emure,,,6637,113,58.7345
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Emure,South West,Ekiti,Emure,,,419,7,59.8571
+2024/2025,Male,ALL,Public,JSS,,Qualified,Qualified,lga,Emure,South West,Ekiti,Emure,,,5860,121,48.4298
+2024/2025,Male,Disabled,Public,JSS,,Qualified,Qualified,lga,Emure,South West,Ekiti,Emure,,,389,8,48.625
+2024/2025,Male,ALL,Public,JSS,,Unqualified,Unqualified,lga,Emure,South West,Ekiti,Emure,,,2063,33,62.5152
+2024/2025,Male,Disabled,Public,JSS,,Unqualified,Unqualified,lga,Emure,South West,Ekiti,Emure,,,120,2,60.0
+2024/2025,Male,ALL,Public,SSS,,Qualified,Qualified,lga,Emure,South West,Ekiti,Emure,,,5531,105,52.6762
+2024/2025,Male,Disabled,Public,SSS,,Qualified,Qualified,lga,Emure,South West,Ekiti,Emure,,,359,7,51.2857
+2024/2025,Male,ALL,Public,SSS,,Unqualified,Unqualified,lga,Emure,South West,Ekiti,Emure,,,1943,41,47.3902
+2024/2025,Male,Disabled,Public,SSS,,Unqualified,Unqualified,lga,Emure,South West,Ekiti,Emure,,,120,3,40.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Emure,South West,Ekiti,Emure,,,1316,25,52.64
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Emure,South West,Ekiti,Emure,,,90,2,45.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Emure,South West,Ekiti,Emure,,,448,7,64.0
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Emure,South West,Ekiti,Emure,,,30,1,30.0
+2024/2025,Male,ALL,Public,Vocational,,Qualified,Qualified,lga,Emure,South West,Ekiti,Emure,,,987,21,47.0
+2024/2025,Male,Disabled,Public,Vocational,,Qualified,Qualified,lga,Emure,South West,Ekiti,Emure,,,60,1,60.0
+2024/2025,Male,ALL,Public,Vocational,,Unqualified,Unqualified,lga,Emure,South West,Ekiti,Emure,,,329,5,65.8
+2024/2025,Male,Disabled,Public,Vocational,,Unqualified,Unqualified,lga,Emure,South West,Ekiti,Emure,,,30,1,30.0
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Gbonyin,South West,Ekiti,Gbonyin,,,13753,229,60.0568
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Gbonyin,South West,Ekiti,Gbonyin,,,897,15,59.8
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Gbonyin,South West,Ekiti,Gbonyin,,,4844,110,44.0364
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Gbonyin,South West,Ekiti,Gbonyin,,,329,7,47.0
+2024/2025,Male,ALL,Public,JSS,,Qualified,Qualified,lga,Gbonyin,South West,Ekiti,Gbonyin,,,4275,92,46.4674
+2024/2025,Male,Disabled,Public,JSS,,Qualified,Qualified,lga,Gbonyin,South West,Ekiti,Gbonyin,,,269,6,44.8333
+2024/2025,Male,ALL,Public,JSS,,Unqualified,Unqualified,lga,Gbonyin,South West,Ekiti,Gbonyin,,,1495,25,59.8
+2024/2025,Male,Disabled,Public,JSS,,Unqualified,Unqualified,lga,Gbonyin,South West,Ekiti,Gbonyin,,,90,1,90.0
+2024/2025,Male,ALL,Public,SSS,,Qualified,Qualified,lga,Gbonyin,South West,Ekiti,Gbonyin,,,4036,89,45.3483
+2024/2025,Male,Disabled,Public,SSS,,Qualified,Qualified,lga,Gbonyin,South West,Ekiti,Gbonyin,,,269,6,44.8333
+2024/2025,Male,ALL,Public,SSS,,Unqualified,Unqualified,lga,Gbonyin,South West,Ekiti,Gbonyin,,,1405,29,48.4483
+2024/2025,Male,Disabled,Public,SSS,,Unqualified,Unqualified,lga,Gbonyin,South West,Ekiti,Gbonyin,,,90,2,45.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Gbonyin,South West,Ekiti,Gbonyin,,,957,17,56.2941
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Gbonyin,South West,Ekiti,Gbonyin,,,60,1,60.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Gbonyin,South West,Ekiti,Gbonyin,,,329,5,65.8
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Gbonyin,South West,Ekiti,Gbonyin,,,30,1,30.0
+2024/2025,Male,ALL,Public,Vocational,,Qualified,Qualified,lga,Gbonyin,South West,Ekiti,Gbonyin,,,718,18,39.8889
+2024/2025,Male,Disabled,Public,Vocational,,Qualified,Qualified,lga,Gbonyin,South West,Ekiti,Gbonyin,,,60,1,60.0
+2024/2025,Male,ALL,Public,Vocational,,Unqualified,Unqualified,lga,Gbonyin,South West,Ekiti,Gbonyin,,,239,4,59.75
+2024/2025,Male,Disabled,Public,Vocational,,Unqualified,Unqualified,lga,Gbonyin,South West,Ekiti,Gbonyin,,,30,1,30.0
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,28822,792,36.3914
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,1884,52,36.2308
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,10135,232,43.6853
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,658,15,43.8667
+2024/2025,Female,ALL,Private,JSS,,Qualified,Qualified,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,8940,208,42.9808
+2024/2025,Female,Disabled,Private,JSS,,Qualified,Qualified,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,568,13,43.6923
+2024/2025,Female,ALL,Private,JSS,,Unqualified,Unqualified,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,3139,96,32.6979
+2024/2025,Female,Disabled,Private,JSS,,Unqualified,Unqualified,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,209,7,29.8571
+2024/2025,Female,ALL,Private,SSS,,Qualified,Qualified,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,8461,197,42.9492
+2024/2025,Female,Disabled,Private,SSS,,Qualified,Qualified,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,538,13,41.3846
+2024/2025,Female,ALL,Private,SSS,,Unqualified,Unqualified,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,2960,79,37.4684
+2024/2025,Female,Disabled,Private,SSS,,Unqualified,Unqualified,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,179,5,35.8
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,1973,53,37.2264
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,120,3,40.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,688,15,45.8667
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,30,1,30.0
+2024/2025,Female,ALL,Private,Vocational,,Qualified,Qualified,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,1495,31,48.2258
+2024/2025,Female,Disabled,Private,Vocational,,Qualified,Qualified,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,90,2,45.0
+2024/2025,Female,ALL,Private,Vocational,,Unqualified,Unqualified,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,538,15,35.8667
+2024/2025,Female,Disabled,Private,Vocational,,Unqualified,Unqualified,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,30,1,30.0
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Ijero,South West,Ekiti,Ijero,,,33934,854,39.7354
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Ijero,South West,Ekiti,Ijero,,,2212,55,40.2182
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Ijero,South West,Ekiti,Ijero,,,11929,287,41.5645
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Ijero,South West,Ekiti,Ijero,,,777,19,40.8947
+2024/2025,Female,ALL,Private,JSS,,Qualified,Qualified,lga,Ijero,South West,Ekiti,Ijero,,,10524,224,46.9821
+2024/2025,Female,Disabled,Private,JSS,,Qualified,Qualified,lga,Ijero,South West,Ekiti,Ijero,,,688,15,45.8667
+2024/2025,Female,ALL,Private,JSS,,Unqualified,Unqualified,lga,Ijero,South West,Ekiti,Ijero,,,3707,96,38.6146
+2024/2025,Female,Disabled,Private,JSS,,Unqualified,Unqualified,lga,Ijero,South West,Ekiti,Ijero,,,239,6,39.8333
+2024/2025,Female,ALL,Private,SSS,,Qualified,Qualified,lga,Ijero,South West,Ekiti,Ijero,,,9956,239,41.6569
+2024/2025,Female,Disabled,Private,SSS,,Qualified,Qualified,lga,Ijero,South West,Ekiti,Ijero,,,658,16,41.125
+2024/2025,Female,ALL,Private,SSS,,Unqualified,Unqualified,lga,Ijero,South West,Ekiti,Ijero,,,3498,75,46.64
+2024/2025,Female,Disabled,Private,SSS,,Unqualified,Unqualified,lga,Ijero,South West,Ekiti,Ijero,,,239,5,47.8
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Ijero,South West,Ekiti,Ijero,,,2332,55,42.4
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Ijero,South West,Ekiti,Ijero,,,149,3,49.6667
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Ijero,South West,Ekiti,Ijero,,,807,17,47.4706
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Ijero,South West,Ekiti,Ijero,,,60,1,60.0
+2024/2025,Female,ALL,Private,Vocational,,Qualified,Qualified,lga,Ijero,South West,Ekiti,Ijero,,,1764,41,43.0244
+2024/2025,Female,Disabled,Private,Vocational,,Qualified,Qualified,lga,Ijero,South West,Ekiti,Ijero,,,120,3,40.0
+2024/2025,Female,ALL,Private,Vocational,,Unqualified,Unqualified,lga,Ijero,South West,Ekiti,Ijero,,,628,13,48.3077
+2024/2025,Female,Disabled,Private,Vocational,,Unqualified,Unqualified,lga,Ijero,South West,Ekiti,Ijero,,,30,1,30.0
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Efon,South West,Ekiti,Efon,,,12019,301,39.9302
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Efon,South West,Ekiti,Efon,,,777,19,40.8947
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Efon,South West,Ekiti,Efon,,,4216,85,49.6
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Efon,South West,Ekiti,Efon,,,269,5,53.8
+2024/2025,Female,ALL,Private,JSS,,Qualified,Qualified,lga,Efon,South West,Ekiti,Efon,,,3737,88,42.4659
+2024/2025,Female,Disabled,Private,JSS,,Qualified,Qualified,lga,Efon,South West,Ekiti,Efon,,,239,6,39.8333
+2024/2025,Female,ALL,Private,JSS,,Unqualified,Unqualified,lga,Efon,South West,Ekiti,Efon,,,1316,35,37.6
+2024/2025,Female,Disabled,Private,JSS,,Unqualified,Unqualified,lga,Efon,South West,Ekiti,Efon,,,90,3,30.0
+2024/2025,Female,ALL,Private,SSS,,Qualified,Qualified,lga,Efon,South West,Ekiti,Efon,,,3528,84,42.0
+2024/2025,Female,Disabled,Private,SSS,,Qualified,Qualified,lga,Efon,South West,Ekiti,Efon,,,239,5,47.8
+2024/2025,Female,ALL,Private,SSS,,Unqualified,Unqualified,lga,Efon,South West,Ekiti,Efon,,,1226,29,42.2759
+2024/2025,Female,Disabled,Private,SSS,,Unqualified,Unqualified,lga,Efon,South West,Ekiti,Efon,,,90,2,45.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Efon,South West,Ekiti,Efon,,,837,17,49.2353
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Efon,South West,Ekiti,Efon,,,60,1,60.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Efon,South West,Ekiti,Efon,,,299,7,42.7143
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Efon,South West,Ekiti,Efon,,,30,1,30.0
+2024/2025,Female,ALL,Private,Vocational,,Qualified,Qualified,lga,Efon,South West,Ekiti,Efon,,,628,16,39.25
+2024/2025,Female,Disabled,Private,Vocational,,Qualified,Qualified,lga,Efon,South West,Ekiti,Efon,,,30,1,30.0
+2024/2025,Female,ALL,Private,Vocational,,Unqualified,Unqualified,lga,Efon,South West,Ekiti,Efon,,,209,5,41.8
+2024/2025,Female,Disabled,Private,Vocational,,Unqualified,Unqualified,lga,Efon,South West,Ekiti,Efon,,,0,0,0.0
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Emure,South West,Ekiti,Emure,,,27895,541,51.5619
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Emure,South West,Ekiti,Emure,,,1824,35,52.1143
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Emure,South West,Ekiti,Emure,,,9807,246,39.8659
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Emure,South West,Ekiti,Emure,,,628,16,39.25
+2024/2025,Female,ALL,Private,JSS,,Qualified,Qualified,lga,Emure,South West,Ekiti,Emure,,,8670,222,39.0541
+2024/2025,Female,Disabled,Private,JSS,,Qualified,Qualified,lga,Emure,South West,Ekiti,Emure,,,568,15,37.8667
+2024/2025,Female,ALL,Private,JSS,,Unqualified,Unqualified,lga,Emure,South West,Ekiti,Emure,,,3050,77,39.6104
+2024/2025,Female,Disabled,Private,JSS,,Unqualified,Unqualified,lga,Emure,South West,Ekiti,Emure,,,209,5,41.8
+2024/2025,Female,ALL,Private,SSS,,Qualified,Qualified,lga,Emure,South West,Ekiti,Emure,,,8162,232,35.181
+2024/2025,Female,Disabled,Private,SSS,,Qualified,Qualified,lga,Emure,South West,Ekiti,Emure,,,538,15,35.8667
+2024/2025,Female,ALL,Private,SSS,,Unqualified,Unqualified,lga,Emure,South West,Ekiti,Emure,,,2870,75,38.2667
+2024/2025,Female,Disabled,Private,SSS,,Unqualified,Unqualified,lga,Emure,South West,Ekiti,Emure,,,179,5,35.8
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Emure,South West,Ekiti,Emure,,,1913,49,39.0408
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Emure,South West,Ekiti,Emure,,,120,3,40.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Emure,South West,Ekiti,Emure,,,688,15,45.8667
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Emure,South West,Ekiti,Emure,,,30,1,30.0
+2024/2025,Female,ALL,Private,Vocational,,Qualified,Qualified,lga,Emure,South West,Ekiti,Emure,,,1435,35,41.0
+2024/2025,Female,Disabled,Private,Vocational,,Qualified,Qualified,lga,Emure,South West,Ekiti,Emure,,,90,2,45.0
+2024/2025,Female,ALL,Private,Vocational,,Unqualified,Unqualified,lga,Emure,South West,Ekiti,Emure,,,508,15,33.8667
+2024/2025,Female,Disabled,Private,Vocational,,Unqualified,Unqualified,lga,Emure,South West,Ekiti,Emure,,,30,1,30.0
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Gbonyin,South West,Ekiti,Gbonyin,,,20331,499,40.7435
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Gbonyin,South West,Ekiti,Gbonyin,,,1316,32,41.125
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Gbonyin,South West,Ekiti,Gbonyin,,,7146,175,40.8343
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Gbonyin,South West,Ekiti,Gbonyin,,,478,12,39.8333
+2024/2025,Female,ALL,Private,JSS,,Qualified,Qualified,lga,Gbonyin,South West,Ekiti,Gbonyin,,,6309,155,40.7032
+2024/2025,Female,Disabled,Private,JSS,,Qualified,Qualified,lga,Gbonyin,South West,Ekiti,Gbonyin,,,419,10,41.9
+2024/2025,Female,ALL,Private,JSS,,Unqualified,Unqualified,lga,Gbonyin,South West,Ekiti,Gbonyin,,,2212,51,43.3725
+2024/2025,Female,Disabled,Private,JSS,,Unqualified,Unqualified,lga,Gbonyin,South West,Ekiti,Gbonyin,,,149,3,49.6667
+2024/2025,Female,ALL,Private,SSS,,Qualified,Qualified,lga,Gbonyin,South West,Ekiti,Gbonyin,,,5950,163,36.5031
+2024/2025,Female,Disabled,Private,SSS,,Qualified,Qualified,lga,Gbonyin,South West,Ekiti,Gbonyin,,,389,11,35.3636
+2024/2025,Female,ALL,Private,SSS,,Unqualified,Unqualified,lga,Gbonyin,South West,Ekiti,Gbonyin,,,2093,47,44.5319
+2024/2025,Female,Disabled,Private,SSS,,Unqualified,Unqualified,lga,Gbonyin,South West,Ekiti,Gbonyin,,,149,3,49.6667
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Gbonyin,South West,Ekiti,Gbonyin,,,1405,37,37.973
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Gbonyin,South West,Ekiti,Gbonyin,,,90,2,45.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Gbonyin,South West,Ekiti,Gbonyin,,,478,9,53.1111
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Gbonyin,South West,Ekiti,Gbonyin,,,30,1,30.0
+2024/2025,Female,ALL,Private,Vocational,,Qualified,Qualified,lga,Gbonyin,South West,Ekiti,Gbonyin,,,1046,27,38.7407
+2024/2025,Female,Disabled,Private,Vocational,,Qualified,Qualified,lga,Gbonyin,South West,Ekiti,Gbonyin,,,60,1,60.0
+2024/2025,Female,ALL,Private,Vocational,,Unqualified,Unqualified,lga,Gbonyin,South West,Ekiti,Gbonyin,,,359,9,39.8889
+2024/2025,Female,Disabled,Private,Vocational,,Unqualified,Unqualified,lga,Gbonyin,South West,Ekiti,Gbonyin,,,30,1,30.0
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,19822,414,47.8792
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,1286,27,47.6296
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,6966,206,33.8155
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,448,13,34.4615
+2024/2025,Male,ALL,Private,JSS,,Qualified,Qualified,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,6159,160,38.4937
+2024/2025,Male,Disabled,Private,JSS,,Qualified,Qualified,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,389,10,38.9
+2024/2025,Male,ALL,Private,JSS,,Unqualified,Unqualified,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,2153,48,44.8542
+2024/2025,Male,Disabled,Private,JSS,,Unqualified,Unqualified,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,149,3,49.6667
+2024/2025,Male,ALL,Private,SSS,,Qualified,Qualified,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,5800,116,50.0
+2024/2025,Male,Disabled,Private,SSS,,Qualified,Qualified,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,389,8,48.625
+2024/2025,Male,ALL,Private,SSS,,Unqualified,Unqualified,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,2033,52,39.0962
+2024/2025,Male,Disabled,Private,SSS,,Unqualified,Unqualified,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,120,3,40.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,1375,35,39.2857
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,90,2,45.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,478,10,47.8
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,30,1,30.0
+2024/2025,Male,ALL,Private,Vocational,,Qualified,Qualified,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,1017,23,44.2174
+2024/2025,Male,Disabled,Private,Vocational,,Qualified,Qualified,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,60,1,60.0
+2024/2025,Male,ALL,Private,Vocational,,Unqualified,Unqualified,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,359,9,39.8889
+2024/2025,Male,Disabled,Private,Vocational,,Unqualified,Unqualified,lga,Ado-Ekiti,South West,Ekiti,Ado-Ekiti,,,30,1,30.0
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Ijero,South West,Ekiti,Ijero,,,23350,597,39.1122
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Ijero,South West,Ekiti,Ijero,,,1525,39,39.1026
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Ijero,South West,Ekiti,Ijero,,,8192,234,35.0085
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Ijero,South West,Ekiti,Ijero,,,538,15,35.8667
+2024/2025,Male,ALL,Private,JSS,,Qualified,Qualified,lga,Ijero,South West,Ekiti,Ijero,,,7235,221,32.7376
+2024/2025,Male,Disabled,Private,JSS,,Qualified,Qualified,lga,Ijero,South West,Ekiti,Ijero,,,478,15,31.8667
+2024/2025,Male,ALL,Private,JSS,,Unqualified,Unqualified,lga,Ijero,South West,Ekiti,Ijero,,,2541,59,43.0678
+2024/2025,Male,Disabled,Private,JSS,,Unqualified,Unqualified,lga,Ijero,South West,Ekiti,Ijero,,,179,4,44.75
+2024/2025,Male,ALL,Private,SSS,,Qualified,Qualified,lga,Ijero,South West,Ekiti,Ijero,,,6847,141,48.5603
+2024/2025,Male,Disabled,Private,SSS,,Qualified,Qualified,lga,Ijero,South West,Ekiti,Ijero,,,448,9,49.7778
+2024/2025,Male,ALL,Private,SSS,,Unqualified,Unqualified,lga,Ijero,South West,Ekiti,Ijero,,,2392,66,36.2424
+2024/2025,Male,Disabled,Private,SSS,,Unqualified,Unqualified,lga,Ijero,South West,Ekiti,Ijero,,,149,4,37.25
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Ijero,South West,Ekiti,Ijero,,,1615,45,35.8889
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Ijero,South West,Ekiti,Ijero,,,120,3,40.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Ijero,South West,Ekiti,Ijero,,,568,18,31.5556
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Ijero,South West,Ekiti,Ijero,,,30,1,30.0
+2024/2025,Male,ALL,Private,Vocational,,Qualified,Qualified,lga,Ijero,South West,Ekiti,Ijero,,,1196,29,41.2414
+2024/2025,Male,Disabled,Private,Vocational,,Qualified,Qualified,lga,Ijero,South West,Ekiti,Ijero,,,90,2,45.0
+2024/2025,Male,ALL,Private,Vocational,,Unqualified,Unqualified,lga,Ijero,South West,Ekiti,Ijero,,,419,9,46.5556
+2024/2025,Male,Disabled,Private,Vocational,,Unqualified,Unqualified,lga,Ijero,South West,Ekiti,Ijero,,,30,1,30.0
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Efon,South West,Ekiti,Efon,,,8252,228,36.193
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Efon,South West,Ekiti,Efon,,,538,15,35.8667
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Efon,South West,Ekiti,Efon,,,2900,67,43.2836
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Efon,South West,Ekiti,Efon,,,179,4,44.75
+2024/2025,Male,ALL,Private,JSS,,Qualified,Qualified,lga,Efon,South West,Ekiti,Efon,,,2571,65,39.5538
+2024/2025,Male,Disabled,Private,JSS,,Qualified,Qualified,lga,Efon,South West,Ekiti,Efon,,,179,5,35.8
+2024/2025,Male,ALL,Private,JSS,,Unqualified,Unqualified,lga,Efon,South West,Ekiti,Efon,,,897,25,35.88
+2024/2025,Male,Disabled,Private,JSS,,Unqualified,Unqualified,lga,Efon,South West,Ekiti,Efon,,,60,2,30.0
+2024/2025,Male,ALL,Private,SSS,,Qualified,Qualified,lga,Efon,South West,Ekiti,Efon,,,2422,53,45.6981
+2024/2025,Male,Disabled,Private,SSS,,Qualified,Qualified,lga,Efon,South West,Ekiti,Efon,,,149,3,49.6667
+2024/2025,Male,ALL,Private,SSS,,Unqualified,Unqualified,lga,Efon,South West,Ekiti,Efon,,,837,19,44.0526
+2024/2025,Male,Disabled,Private,SSS,,Unqualified,Unqualified,lga,Efon,South West,Ekiti,Efon,,,60,1,60.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Efon,South West,Ekiti,Efon,,,568,11,51.6364
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Efon,South West,Ekiti,Efon,,,30,1,30.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Efon,South West,Ekiti,Efon,,,209,7,29.8571
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Efon,South West,Ekiti,Efon,,,0,0,0.0
+2024/2025,Male,ALL,Private,Vocational,,Qualified,Qualified,lga,Efon,South West,Ekiti,Efon,,,419,13,32.2308
+2024/2025,Male,Disabled,Private,Vocational,,Qualified,Qualified,lga,Efon,South West,Ekiti,Efon,,,30,1,30.0
+2024/2025,Male,ALL,Private,Vocational,,Unqualified,Unqualified,lga,Efon,South West,Ekiti,Efon,,,149,4,37.25
+2024/2025,Male,Disabled,Private,Vocational,,Unqualified,Unqualified,lga,Efon,South West,Ekiti,Efon,,,0,0,0.0
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Emure,South West,Ekiti,Emure,,,19195,500,38.39
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Emure,South West,Ekiti,Emure,,,1256,33,38.0606
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Emure,South West,Ekiti,Emure,,,6757,156,43.3141
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Emure,South West,Ekiti,Emure,,,448,10,44.8
+2024/2025,Male,ALL,Private,JSS,,Qualified,Qualified,lga,Emure,South West,Ekiti,Emure,,,5950,158,37.6582
+2024/2025,Male,Disabled,Private,JSS,,Qualified,Qualified,lga,Emure,South West,Ekiti,Emure,,,389,10,38.9
+2024/2025,Male,ALL,Private,JSS,,Unqualified,Unqualified,lga,Emure,South West,Ekiti,Emure,,,2093,57,36.7193
+2024/2025,Male,Disabled,Private,JSS,,Unqualified,Unqualified,lga,Emure,South West,Ekiti,Emure,,,149,4,37.25
+2024/2025,Male,ALL,Private,SSS,,Qualified,Qualified,lga,Emure,South West,Ekiti,Emure,,,5621,156,36.0321
+2024/2025,Male,Disabled,Private,SSS,,Qualified,Qualified,lga,Emure,South West,Ekiti,Emure,,,359,10,35.9
+2024/2025,Male,ALL,Private,SSS,,Unqualified,Unqualified,lga,Emure,South West,Ekiti,Emure,,,1973,37,53.3243
+2024/2025,Male,Disabled,Private,SSS,,Unqualified,Unqualified,lga,Emure,South West,Ekiti,Emure,,,120,2,60.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Emure,South West,Ekiti,Emure,,,1316,27,48.7407
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Emure,South West,Ekiti,Emure,,,90,2,45.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Emure,South West,Ekiti,Emure,,,478,13,36.7692
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Emure,South West,Ekiti,Emure,,,30,1,30.0
+2024/2025,Male,ALL,Private,Vocational,,Qualified,Qualified,lga,Emure,South West,Ekiti,Emure,,,987,19,51.9474
+2024/2025,Male,Disabled,Private,Vocational,,Qualified,Qualified,lga,Emure,South West,Ekiti,Emure,,,60,1,60.0
+2024/2025,Male,ALL,Private,Vocational,,Unqualified,Unqualified,lga,Emure,South West,Ekiti,Emure,,,359,8,44.875
+2024/2025,Male,Disabled,Private,Vocational,,Unqualified,Unqualified,lga,Emure,South West,Ekiti,Emure,,,30,1,30.0
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Gbonyin,South West,Ekiti,Gbonyin,,,13992,333,42.018
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Gbonyin,South West,Ekiti,Gbonyin,,,897,21,42.7143
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Gbonyin,South West,Ekiti,Gbonyin,,,4933,124,39.7823
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Gbonyin,South West,Ekiti,Gbonyin,,,329,8,41.125
+2024/2025,Male,ALL,Private,JSS,,Qualified,Qualified,lga,Gbonyin,South West,Ekiti,Gbonyin,,,4335,86,50.407
+2024/2025,Male,Disabled,Private,JSS,,Qualified,Qualified,lga,Gbonyin,South West,Ekiti,Gbonyin,,,269,5,53.8
+2024/2025,Male,ALL,Private,JSS,,Unqualified,Unqualified,lga,Gbonyin,South West,Ekiti,Gbonyin,,,1525,32,47.6562
+2024/2025,Male,Disabled,Private,JSS,,Unqualified,Unqualified,lga,Gbonyin,South West,Ekiti,Gbonyin,,,90,2,45.0
+2024/2025,Male,ALL,Private,SSS,,Qualified,Qualified,lga,Gbonyin,South West,Ekiti,Gbonyin,,,4096,106,38.6415
+2024/2025,Male,Disabled,Private,SSS,,Qualified,Qualified,lga,Gbonyin,South West,Ekiti,Gbonyin,,,269,7,38.4286
+2024/2025,Male,ALL,Private,SSS,,Unqualified,Unqualified,lga,Gbonyin,South West,Ekiti,Gbonyin,,,1435,36,39.8611
+2024/2025,Male,Disabled,Private,SSS,,Unqualified,Unqualified,lga,Gbonyin,South West,Ekiti,Gbonyin,,,90,2,45.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Gbonyin,South West,Ekiti,Gbonyin,,,957,24,39.875
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Gbonyin,South West,Ekiti,Gbonyin,,,60,1,60.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Gbonyin,South West,Ekiti,Gbonyin,,,329,11,29.9091
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Gbonyin,South West,Ekiti,Gbonyin,,,30,1,30.0
+2024/2025,Male,ALL,Private,Vocational,,Qualified,Qualified,lga,Gbonyin,South West,Ekiti,Gbonyin,,,718,15,47.8667
+2024/2025,Male,Disabled,Private,Vocational,,Qualified,Qualified,lga,Gbonyin,South West,Ekiti,Gbonyin,,,60,1,60.0
+2024/2025,Male,ALL,Private,Vocational,,Unqualified,Unqualified,lga,Gbonyin,South West,Ekiti,Gbonyin,,,269,7,38.4286
+2024/2025,Male,Disabled,Private,Vocational,,Unqualified,Unqualified,lga,Gbonyin,South West,Ekiti,Gbonyin,,,30,1,30.0

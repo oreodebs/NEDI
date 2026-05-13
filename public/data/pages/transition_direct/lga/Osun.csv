@@ -1,0 +1,541 @@
+session,gender,disability,exam_body,institution_type,loc_level,loc_label,zone,state,lga,ward,school,ss3_total,o_level_candidates,utme_participants,admitted_students,matriculated_students,delayed_transition_students,loss_ss3_to_olevel,loss_olevel_to_utme,loss_utme_to_admitted,loss_admitted_to_matriculated,median_time_to_matriculation_years
+2022/2023,Female,ALL,WAEC,University,lga,Osogbo,South West,Osun,Osogbo,,,194,582,421,177,162,9,0,161,244,15,1.8
+2022/2023,Female,ALL,WAEC,Polytechnic,lga,Osogbo,South West,Osun,Osogbo,,,88,265,192,80,74,4,0,73,112,6,1.8
+2022/2023,Female,ALL,WAEC,College of Education,lga,Osogbo,South West,Osun,Osogbo,,,71,212,153,64,59,3,0,59,89,5,1.8
+2022/2023,Female,ALL,NECO,University,lga,Osogbo,South West,Osun,Osogbo,,,91,272,197,83,76,4,0,75,114,7,1.8
+2022/2023,Female,ALL,NECO,Polytechnic,lga,Osogbo,South West,Osun,Osogbo,,,41,124,90,38,35,2,0,34,52,3,1.8
+2022/2023,Female,ALL,NECO,College of Education,lga,Osogbo,South West,Osun,Osogbo,,,33,99,72,30,28,2,0,27,42,2,1.8
+2022/2023,Female,ALL,NABTEB,University,lga,Osogbo,South West,Osun,Osogbo,,,28,85,61,26,24,1,0,24,35,2,1.8
+2022/2023,Female,ALL,NABTEB,Polytechnic,lga,Osogbo,South West,Osun,Osogbo,,,13,38,28,12,11,1,0,10,16,1,1.8
+2022/2023,Female,ALL,NABTEB,College of Education,lga,Osogbo,South West,Osun,Osogbo,,,10,31,22,9,9,0,0,9,13,0,1.8
+2022/2023,Female,Disabled,WAEC,University,lga,Osogbo,South West,Osun,Osogbo,,,13,38,27,11,11,1,0,11,16,0,1.8
+2022/2023,Female,Disabled,WAEC,Polytechnic,lga,Osogbo,South West,Osun,Osogbo,,,6,17,12,5,5,0,0,5,7,0,1.8
+2022/2023,Female,Disabled,WAEC,College of Education,lga,Osogbo,South West,Osun,Osogbo,,,5,14,10,4,4,0,0,4,6,0,1.8
+2022/2023,Female,Disabled,NECO,University,lga,Osogbo,South West,Osun,Osogbo,,,6,18,13,5,5,0,0,5,8,0,1.8
+2022/2023,Female,Disabled,NECO,Polytechnic,lga,Osogbo,South West,Osun,Osogbo,,,3,8,6,2,2,0,0,2,4,0,1.8
+2022/2023,Female,Disabled,NECO,College of Education,lga,Osogbo,South West,Osun,Osogbo,,,2,6,5,2,2,0,0,1,3,0,1.8
+2022/2023,Female,Disabled,NABTEB,University,lga,Osogbo,South West,Osun,Osogbo,,,2,5,4,2,2,0,0,1,2,0,1.8
+2022/2023,Female,Disabled,NABTEB,Polytechnic,lga,Osogbo,South West,Osun,Osogbo,,,1,2,2,1,1,0,0,0,1,0,1.8
+2022/2023,Female,Disabled,NABTEB,College of Education,lga,Osogbo,South West,Osun,Osogbo,,,1,2,1,1,1,0,0,1,0,0,1.8
+2022/2023,Female,ALL,WAEC,University,lga,Ife Central,South West,Osun,Ife Central,,,265,794,575,241,221,12,0,219,334,20,1.8
+2022/2023,Female,ALL,WAEC,Polytechnic,lga,Ife Central,South West,Osun,Ife Central,,,120,361,261,109,100,6,0,100,152,9,1.8
+2022/2023,Female,ALL,WAEC,College of Education,lga,Ife Central,South West,Osun,Ife Central,,,96,289,209,88,80,4,0,80,121,8,1.8
+2022/2023,Female,ALL,NECO,University,lga,Ife Central,South West,Osun,Ife Central,,,124,371,269,113,103,6,0,102,156,10,1.8
+2022/2023,Female,ALL,NECO,Polytechnic,lga,Ife Central,South West,Osun,Ife Central,,,56,169,122,51,47,3,0,47,71,4,1.8
+2022/2023,Female,ALL,NECO,College of Education,lga,Ife Central,South West,Osun,Ife Central,,,45,135,98,41,38,2,0,37,57,3,1.8
+2022/2023,Female,ALL,NABTEB,University,lga,Ife Central,South West,Osun,Ife Central,,,38,115,83,35,32,2,0,32,48,3,1.8
+2022/2023,Female,ALL,NABTEB,Polytechnic,lga,Ife Central,South West,Osun,Ife Central,,,17,52,38,16,15,1,0,14,22,1,1.8
+2022/2023,Female,ALL,NABTEB,College of Education,lga,Ife Central,South West,Osun,Ife Central,,,14,42,30,13,12,1,0,12,17,1,1.8
+2022/2023,Female,Disabled,WAEC,University,lga,Ife Central,South West,Osun,Ife Central,,,17,52,37,16,14,1,0,15,21,2,1.8
+2022/2023,Female,Disabled,WAEC,Polytechnic,lga,Ife Central,South West,Osun,Ife Central,,,8,23,17,7,7,0,0,6,10,0,1.8
+2022/2023,Female,Disabled,WAEC,College of Education,lga,Ife Central,South West,Osun,Ife Central,,,6,19,14,6,5,0,0,5,8,1,1.8
+2022/2023,Female,Disabled,NECO,University,lga,Ife Central,South West,Osun,Ife Central,,,8,24,17,7,7,0,0,7,10,0,1.8
+2022/2023,Female,Disabled,NECO,Polytechnic,lga,Ife Central,South West,Osun,Ife Central,,,4,11,8,3,3,0,0,3,5,0,1.8
+2022/2023,Female,Disabled,NECO,College of Education,lga,Ife Central,South West,Osun,Ife Central,,,3,9,6,3,2,0,0,3,3,1,1.8
+2022/2023,Female,Disabled,NABTEB,University,lga,Ife Central,South West,Osun,Ife Central,,,2,7,5,2,2,0,0,2,3,0,1.8
+2022/2023,Female,Disabled,NABTEB,Polytechnic,lga,Ife Central,South West,Osun,Ife Central,,,1,3,2,1,1,0,0,1,1,0,1.8
+2022/2023,Female,Disabled,NABTEB,College of Education,lga,Ife Central,South West,Osun,Ife Central,,,1,3,2,1,1,0,0,1,1,0,1.8
+2022/2023,Female,ALL,WAEC,University,lga,Ilesha East,South West,Osun,Ilesha East,,,210,631,457,191,176,10,0,174,266,15,1.8
+2022/2023,Female,ALL,WAEC,Polytechnic,lga,Ilesha East,South West,Osun,Ilesha East,,,96,287,208,87,80,4,0,79,121,7,1.8
+2022/2023,Female,ALL,WAEC,College of Education,lga,Ilesha East,South West,Osun,Ilesha East,,,77,230,166,70,64,4,0,64,96,6,1.8
+2022/2023,Female,ALL,NECO,University,lga,Ilesha East,South West,Osun,Ilesha East,,,98,295,214,89,82,5,0,81,125,7,1.8
+2022/2023,Female,ALL,NECO,Polytechnic,lga,Ilesha East,South West,Osun,Ilesha East,,,45,134,97,41,37,2,0,37,56,4,1.8
+2022/2023,Female,ALL,NECO,College of Education,lga,Ilesha East,South West,Osun,Ilesha East,,,36,107,78,33,30,2,0,29,45,3,1.8
+2022/2023,Female,ALL,NABTEB,University,lga,Ilesha East,South West,Osun,Ilesha East,,,31,92,66,28,26,1,0,26,38,2,1.8
+2022/2023,Female,ALL,NABTEB,Polytechnic,lga,Ilesha East,South West,Osun,Ilesha East,,,14,42,30,13,12,1,0,12,17,1,1.8
+2022/2023,Female,ALL,NABTEB,College of Education,lga,Ilesha East,South West,Osun,Ilesha East,,,11,33,24,10,9,0,0,9,14,1,1.8
+2022/2023,Female,Disabled,WAEC,University,lga,Ilesha East,South West,Osun,Ilesha East,,,14,41,30,12,11,1,0,11,18,1,1.8
+2022/2023,Female,Disabled,WAEC,Polytechnic,lga,Ilesha East,South West,Osun,Ilesha East,,,6,19,14,6,5,0,0,5,8,1,1.8
+2022/2023,Female,Disabled,WAEC,College of Education,lga,Ilesha East,South West,Osun,Ilesha East,,,5,15,11,5,4,0,0,4,6,1,1.8
+2022/2023,Female,Disabled,NECO,University,lga,Ilesha East,South West,Osun,Ilesha East,,,6,19,14,6,5,0,0,5,8,1,1.8
+2022/2023,Female,Disabled,NECO,Polytechnic,lga,Ilesha East,South West,Osun,Ilesha East,,,3,9,6,3,2,0,0,3,3,1,1.8
+2022/2023,Female,Disabled,NECO,College of Education,lga,Ilesha East,South West,Osun,Ilesha East,,,2,7,5,2,2,0,0,2,3,0,1.8
+2022/2023,Female,Disabled,NABTEB,University,lga,Ilesha East,South West,Osun,Ilesha East,,,2,6,4,2,2,0,0,2,2,0,1.8
+2022/2023,Female,Disabled,NABTEB,Polytechnic,lga,Ilesha East,South West,Osun,Ilesha East,,,1,3,2,1,1,0,0,1,1,0,1.8
+2022/2023,Female,Disabled,NABTEB,College of Education,lga,Ilesha East,South West,Osun,Ilesha East,,,1,2,2,1,1,0,0,0,1,0,1.8
+2022/2023,Female,ALL,WAEC,University,lga,Ilesha West,South West,Osun,Ilesha West,,,230,689,499,209,192,11,0,190,290,17,1.8
+2022/2023,Female,ALL,WAEC,Polytechnic,lga,Ilesha West,South West,Osun,Ilesha West,,,104,313,227,95,87,5,0,86,132,8,1.8
+2022/2023,Female,ALL,WAEC,College of Education,lga,Ilesha West,South West,Osun,Ilesha West,,,84,251,181,76,70,4,0,70,105,6,1.8
+2022/2023,Female,ALL,NECO,University,lga,Ilesha West,South West,Osun,Ilesha West,,,108,322,233,98,90,5,0,89,135,8,1.8
+2022/2023,Female,ALL,NECO,Polytechnic,lga,Ilesha West,South West,Osun,Ilesha West,,,49,147,106,44,41,2,0,41,62,3,1.8
+2022/2023,Female,ALL,NECO,College of Education,lga,Ilesha West,South West,Osun,Ilesha West,,,39,117,85,35,33,2,0,32,50,2,1.8
+2022/2023,Female,ALL,NABTEB,University,lga,Ilesha West,South West,Osun,Ilesha West,,,33,100,72,30,28,2,0,28,42,2,1.8
+2022/2023,Female,ALL,NABTEB,Polytechnic,lga,Ilesha West,South West,Osun,Ilesha West,,,15,45,33,14,13,1,0,12,19,1,1.8
+2022/2023,Female,ALL,NABTEB,College of Education,lga,Ilesha West,South West,Osun,Ilesha West,,,12,36,26,11,10,1,0,10,15,1,1.8
+2022/2023,Female,Disabled,WAEC,University,lga,Ilesha West,South West,Osun,Ilesha West,,,15,45,32,14,12,1,0,13,18,2,1.8
+2022/2023,Female,Disabled,WAEC,Polytechnic,lga,Ilesha West,South West,Osun,Ilesha West,,,7,20,15,6,6,0,0,5,9,0,1.8
+2022/2023,Female,Disabled,WAEC,College of Education,lga,Ilesha West,South West,Osun,Ilesha West,,,5,16,12,5,5,0,0,4,7,0,1.8
+2022/2023,Female,Disabled,NECO,University,lga,Ilesha West,South West,Osun,Ilesha West,,,7,21,15,6,6,0,0,6,9,0,1.8
+2022/2023,Female,Disabled,NECO,Polytechnic,lga,Ilesha West,South West,Osun,Ilesha West,,,3,10,7,3,3,0,0,3,4,0,1.8
+2022/2023,Female,Disabled,NECO,College of Education,lga,Ilesha West,South West,Osun,Ilesha West,,,3,8,6,2,2,0,0,2,4,0,1.8
+2022/2023,Female,Disabled,NABTEB,University,lga,Ilesha West,South West,Osun,Ilesha West,,,2,7,5,2,2,0,0,2,3,0,1.8
+2022/2023,Female,Disabled,NABTEB,Polytechnic,lga,Ilesha West,South West,Osun,Ilesha West,,,1,3,2,1,1,0,0,1,1,0,1.8
+2022/2023,Female,Disabled,NABTEB,College of Education,lga,Ilesha West,South West,Osun,Ilesha West,,,1,2,2,1,1,0,0,0,1,0,1.8
+2022/2023,Female,ALL,WAEC,University,lga,Ede North,South West,Osun,Ede North,,,262,786,569,238,219,12,0,217,331,19,1.8
+2022/2023,Female,ALL,WAEC,Polytechnic,lga,Ede North,South West,Osun,Ede North,,,119,357,259,108,100,6,0,98,151,8,1.8
+2022/2023,Female,ALL,WAEC,College of Education,lga,Ede North,South West,Osun,Ede North,,,95,286,207,87,80,4,0,79,120,7,1.8
+2022/2023,Female,ALL,NECO,University,lga,Ede North,South West,Osun,Ede North,,,122,368,266,111,102,6,0,102,155,9,1.8
+2022/2023,Female,ALL,NECO,Polytechnic,lga,Ede North,South West,Osun,Ede North,,,56,167,121,51,47,3,0,46,70,4,1.8
+2022/2023,Female,ALL,NECO,College of Education,lga,Ede North,South West,Osun,Ede North,,,45,134,97,41,37,2,0,37,56,4,1.8
+2022/2023,Female,ALL,NABTEB,University,lga,Ede North,South West,Osun,Ede North,,,38,114,83,35,32,2,0,31,48,3,1.8
+2022/2023,Female,ALL,NABTEB,Polytechnic,lga,Ede North,South West,Osun,Ede North,,,17,52,38,16,14,1,0,14,22,2,1.8
+2022/2023,Female,ALL,NABTEB,College of Education,lga,Ede North,South West,Osun,Ede North,,,14,41,30,13,12,1,0,11,17,1,1.8
+2022/2023,Female,Disabled,WAEC,University,lga,Ede North,South West,Osun,Ede North,,,17,51,37,15,14,1,0,14,22,1,1.8
+2022/2023,Female,Disabled,WAEC,Polytechnic,lga,Ede North,South West,Osun,Ede North,,,8,23,17,7,6,0,0,6,10,1,1.8
+2022/2023,Female,Disabled,WAEC,College of Education,lga,Ede North,South West,Osun,Ede North,,,6,19,13,6,5,0,0,6,7,1,1.8
+2022/2023,Female,Disabled,NECO,University,lga,Ede North,South West,Osun,Ede North,,,8,24,17,7,7,0,0,7,10,0,1.8
+2022/2023,Female,Disabled,NECO,Polytechnic,lga,Ede North,South West,Osun,Ede North,,,4,11,8,3,3,0,0,3,5,0,1.8
+2022/2023,Female,Disabled,NECO,College of Education,lga,Ede North,South West,Osun,Ede North,,,3,9,6,3,2,0,0,3,3,1,1.8
+2022/2023,Female,Disabled,NABTEB,University,lga,Ede North,South West,Osun,Ede North,,,2,7,5,2,2,0,0,2,3,0,1.8
+2022/2023,Female,Disabled,NABTEB,Polytechnic,lga,Ede North,South West,Osun,Ede North,,,1,3,2,1,1,0,0,1,1,0,1.8
+2022/2023,Female,Disabled,NABTEB,College of Education,lga,Ede North,South West,Osun,Ede North,,,1,3,2,1,1,0,0,1,1,0,1.8
+2022/2023,Male,ALL,WAEC,University,lga,Osogbo,South West,Osun,Osogbo,,,193,579,419,175,161,9,0,160,244,14,1.8
+2022/2023,Male,ALL,WAEC,Polytechnic,lga,Osogbo,South West,Osun,Osogbo,,,88,263,190,80,73,4,0,73,110,7,1.8
+2022/2023,Male,ALL,WAEC,College of Education,lga,Osogbo,South West,Osun,Osogbo,,,70,210,152,64,59,3,0,58,88,5,1.8
+2022/2023,Male,ALL,NECO,University,lga,Osogbo,South West,Osun,Osogbo,,,90,271,196,82,75,4,0,75,114,7,1.8
+2022/2023,Male,ALL,NECO,Polytechnic,lga,Osogbo,South West,Osun,Osogbo,,,41,123,89,37,34,2,0,34,52,3,1.8
+2022/2023,Male,ALL,NECO,College of Education,lga,Osogbo,South West,Osun,Osogbo,,,33,98,71,30,27,1,0,27,41,3,1.8
+2022/2023,Male,ALL,NABTEB,University,lga,Osogbo,South West,Osun,Osogbo,,,28,84,61,25,23,1,0,23,36,2,1.8
+2022/2023,Male,ALL,NABTEB,Polytechnic,lga,Osogbo,South West,Osun,Osogbo,,,13,38,28,12,11,1,0,10,16,1,1.8
+2022/2023,Male,ALL,NABTEB,College of Education,lga,Osogbo,South West,Osun,Osogbo,,,10,31,22,9,9,0,0,9,13,0,1.8
+2022/2023,Male,Disabled,WAEC,University,lga,Osogbo,South West,Osun,Osogbo,,,13,38,27,11,10,1,0,11,16,1,1.8
+2022/2023,Male,Disabled,WAEC,Polytechnic,lga,Osogbo,South West,Osun,Osogbo,,,6,17,12,5,5,0,0,5,7,0,1.8
+2022/2023,Male,Disabled,WAEC,College of Education,lga,Osogbo,South West,Osun,Osogbo,,,5,14,10,4,4,0,0,4,6,0,1.8
+2022/2023,Male,Disabled,NECO,University,lga,Osogbo,South West,Osun,Osogbo,,,6,18,13,5,5,0,0,5,8,0,1.8
+2022/2023,Male,Disabled,NECO,Polytechnic,lga,Osogbo,South West,Osun,Osogbo,,,3,8,6,2,2,0,0,2,4,0,1.8
+2022/2023,Male,Disabled,NECO,College of Education,lga,Osogbo,South West,Osun,Osogbo,,,2,6,5,2,2,0,0,1,3,0,1.8
+2022/2023,Male,Disabled,NABTEB,University,lga,Osogbo,South West,Osun,Osogbo,,,2,5,4,2,2,0,0,1,2,0,1.8
+2022/2023,Male,Disabled,NABTEB,Polytechnic,lga,Osogbo,South West,Osun,Osogbo,,,1,2,2,1,1,0,0,0,1,0,1.8
+2022/2023,Male,Disabled,NABTEB,College of Education,lga,Osogbo,South West,Osun,Osogbo,,,1,2,1,1,1,0,0,1,0,0,1.8
+2022/2023,Male,ALL,WAEC,University,lga,Ife Central,South West,Osun,Ife Central,,,263,789,571,239,220,12,0,218,332,19,1.8
+2022/2023,Male,ALL,WAEC,Polytechnic,lga,Ife Central,South West,Osun,Ife Central,,,120,359,259,109,100,6,0,100,150,9,1.8
+2022/2023,Male,ALL,WAEC,College of Education,lga,Ife Central,South West,Osun,Ife Central,,,96,287,208,87,80,4,0,79,121,7,1.8
+2022/2023,Male,ALL,NECO,University,lga,Ife Central,South West,Osun,Ife Central,,,123,369,267,112,103,6,0,102,155,9,1.8
+2022/2023,Male,ALL,NECO,Polytechnic,lga,Ife Central,South West,Osun,Ife Central,,,56,168,121,51,47,3,0,47,70,4,1.8
+2022/2023,Male,ALL,NECO,College of Education,lga,Ife Central,South West,Osun,Ife Central,,,45,134,97,41,37,2,0,37,56,4,1.8
+2022/2023,Male,ALL,NABTEB,University,lga,Ife Central,South West,Osun,Ife Central,,,38,114,83,35,32,2,0,31,48,3,1.8
+2022/2023,Male,ALL,NABTEB,Polytechnic,lga,Ife Central,South West,Osun,Ife Central,,,17,52,38,16,14,1,0,14,22,2,1.8
+2022/2023,Male,ALL,NABTEB,College of Education,lga,Ife Central,South West,Osun,Ife Central,,,14,42,30,13,12,1,0,12,17,1,1.8
+2022/2023,Male,Disabled,WAEC,University,lga,Ife Central,South West,Osun,Ife Central,,,17,51,37,16,14,1,0,14,21,2,1.8
+2022/2023,Male,Disabled,WAEC,Polytechnic,lga,Ife Central,South West,Osun,Ife Central,,,8,23,17,7,6,0,0,6,10,1,1.8
+2022/2023,Male,Disabled,WAEC,College of Education,lga,Ife Central,South West,Osun,Ife Central,,,6,19,13,6,5,0,0,6,7,1,1.8
+2022/2023,Male,Disabled,NECO,University,lga,Ife Central,South West,Osun,Ife Central,,,8,24,17,7,7,0,0,7,10,0,1.8
+2022/2023,Male,Disabled,NECO,Polytechnic,lga,Ife Central,South West,Osun,Ife Central,,,4,11,8,3,3,0,0,3,5,0,1.8
+2022/2023,Male,Disabled,NECO,College of Education,lga,Ife Central,South West,Osun,Ife Central,,,3,9,6,3,2,0,0,3,3,1,1.8
+2022/2023,Male,Disabled,NABTEB,University,lga,Ife Central,South West,Osun,Ife Central,,,2,7,5,2,2,0,0,2,3,0,1.8
+2022/2023,Male,Disabled,NABTEB,Polytechnic,lga,Ife Central,South West,Osun,Ife Central,,,1,3,2,1,1,0,0,1,1,0,1.8
+2022/2023,Male,Disabled,NABTEB,College of Education,lga,Ife Central,South West,Osun,Ife Central,,,1,3,2,1,1,0,0,1,1,0,1.8
+2022/2023,Male,ALL,WAEC,University,lga,Ilesha East,South West,Osun,Ilesha East,,,209,627,454,190,175,10,0,173,264,15,1.8
+2022/2023,Male,ALL,WAEC,Polytechnic,lga,Ilesha East,South West,Osun,Ilesha East,,,95,285,206,86,80,4,0,79,120,6,1.8
+2022/2023,Male,ALL,WAEC,College of Education,lga,Ilesha East,South West,Osun,Ilesha East,,,76,228,165,69,64,4,0,63,96,5,1.8
+2022/2023,Male,ALL,NECO,University,lga,Ilesha East,South West,Osun,Ilesha East,,,98,293,212,89,82,5,0,81,123,7,1.8
+2022/2023,Male,ALL,NECO,Polytechnic,lga,Ilesha East,South West,Osun,Ilesha East,,,44,133,96,40,37,2,0,37,56,3,1.8
+2022/2023,Male,ALL,NECO,College of Education,lga,Ilesha East,South West,Osun,Ilesha East,,,36,107,77,32,30,2,0,30,45,2,1.8
+2022/2023,Male,ALL,NABTEB,University,lga,Ilesha East,South West,Osun,Ilesha East,,,30,91,66,28,25,1,0,25,38,3,1.8
+2022/2023,Male,ALL,NABTEB,Polytechnic,lga,Ilesha East,South West,Osun,Ilesha East,,,14,41,30,13,12,1,0,11,17,1,1.8
+2022/2023,Male,ALL,NABTEB,College of Education,lga,Ilesha East,South West,Osun,Ilesha East,,,11,33,24,10,9,0,0,9,14,1,1.8
+2022/2023,Male,Disabled,WAEC,University,lga,Ilesha East,South West,Osun,Ilesha East,,,14,41,30,12,11,1,0,11,18,1,1.8
+2022/2023,Male,Disabled,WAEC,Polytechnic,lga,Ilesha East,South West,Osun,Ilesha East,,,6,19,13,6,5,0,0,6,7,1,1.8
+2022/2023,Male,Disabled,WAEC,College of Education,lga,Ilesha East,South West,Osun,Ilesha East,,,5,15,11,4,4,0,0,4,7,0,1.8
+2022/2023,Male,Disabled,NECO,University,lga,Ilesha East,South West,Osun,Ilesha East,,,6,19,14,6,5,0,0,5,8,1,1.8
+2022/2023,Male,Disabled,NECO,Polytechnic,lga,Ilesha East,South West,Osun,Ilesha East,,,3,9,6,3,2,0,0,3,3,1,1.8
+2022/2023,Male,Disabled,NECO,College of Education,lga,Ilesha East,South West,Osun,Ilesha East,,,2,7,5,2,2,0,0,2,3,0,1.8
+2022/2023,Male,Disabled,NABTEB,University,lga,Ilesha East,South West,Osun,Ilesha East,,,2,6,4,2,2,0,0,2,2,0,1.8
+2022/2023,Male,Disabled,NABTEB,Polytechnic,lga,Ilesha East,South West,Osun,Ilesha East,,,1,3,2,1,1,0,0,1,1,0,1.8
+2022/2023,Male,Disabled,NABTEB,College of Education,lga,Ilesha East,South West,Osun,Ilesha East,,,1,2,2,1,1,0,0,0,1,0,1.8
+2022/2023,Male,ALL,WAEC,University,lga,Ilesha West,South West,Osun,Ilesha West,,,228,685,495,208,191,11,0,190,287,17,1.8
+2022/2023,Male,ALL,WAEC,Polytechnic,lga,Ilesha West,South West,Osun,Ilesha West,,,104,311,225,94,87,5,0,86,131,7,1.8
+2022/2023,Male,ALL,WAEC,College of Education,lga,Ilesha West,South West,Osun,Ilesha West,,,83,249,180,76,69,4,0,69,104,7,1.8
+2022/2023,Male,ALL,NECO,University,lga,Ilesha West,South West,Osun,Ilesha West,,,107,320,232,97,89,5,0,88,135,8,1.8
+2022/2023,Male,ALL,NECO,Polytechnic,lga,Ilesha West,South West,Osun,Ilesha West,,,49,146,105,44,41,2,0,41,61,3,1.8
+2022/2023,Male,ALL,NECO,College of Education,lga,Ilesha West,South West,Osun,Ilesha West,,,39,116,84,35,32,2,0,32,49,3,1.8
+2022/2023,Male,ALL,NABTEB,University,lga,Ilesha West,South West,Osun,Ilesha West,,,33,99,72,30,28,2,0,27,42,2,1.8
+2022/2023,Male,ALL,NABTEB,Polytechnic,lga,Ilesha West,South West,Osun,Ilesha West,,,15,45,33,14,13,1,0,12,19,1,1.8
+2022/2023,Male,ALL,NABTEB,College of Education,lga,Ilesha West,South West,Osun,Ilesha West,,,12,36,26,11,10,1,0,10,15,1,1.8
+2022/2023,Male,Disabled,WAEC,University,lga,Ilesha West,South West,Osun,Ilesha West,,,15,45,32,13,12,1,0,13,19,1,1.8
+2022/2023,Male,Disabled,WAEC,Polytechnic,lga,Ilesha West,South West,Osun,Ilesha West,,,7,20,15,6,6,0,0,5,9,0,1.8
+2022/2023,Male,Disabled,WAEC,College of Education,lga,Ilesha West,South West,Osun,Ilesha West,,,5,16,12,5,5,0,0,4,7,0,1.8
+2022/2023,Male,Disabled,NECO,University,lga,Ilesha West,South West,Osun,Ilesha West,,,7,21,15,6,6,0,0,6,9,0,1.8
+2022/2023,Male,Disabled,NECO,Polytechnic,lga,Ilesha West,South West,Osun,Ilesha West,,,3,9,7,3,3,0,0,2,4,0,1.8
+2022/2023,Male,Disabled,NECO,College of Education,lga,Ilesha West,South West,Osun,Ilesha West,,,3,8,5,2,2,0,0,3,3,0,1.8
+2022/2023,Male,Disabled,NABTEB,University,lga,Ilesha West,South West,Osun,Ilesha West,,,2,6,5,2,2,0,0,1,3,0,1.8
+2022/2023,Male,Disabled,NABTEB,Polytechnic,lga,Ilesha West,South West,Osun,Ilesha West,,,1,3,2,1,1,0,0,1,1,0,1.8
+2022/2023,Male,Disabled,NABTEB,College of Education,lga,Ilesha West,South West,Osun,Ilesha West,,,1,2,2,1,1,0,0,0,1,0,1.8
+2022/2023,Male,ALL,WAEC,University,lga,Ede North,South West,Osun,Ede North,,,261,781,565,237,218,12,0,216,328,19,1.8
+2022/2023,Male,ALL,WAEC,Polytechnic,lga,Ede North,South West,Osun,Ede North,,,118,355,257,108,99,5,0,98,149,9,1.8
+2022/2023,Male,ALL,WAEC,College of Education,lga,Ede North,South West,Osun,Ede North,,,95,284,205,86,79,4,0,79,119,7,1.8
+2022/2023,Male,ALL,NECO,University,lga,Ede North,South West,Osun,Ede North,,,122,365,264,111,102,6,0,101,153,9,1.8
+2022/2023,Male,ALL,NECO,Polytechnic,lga,Ede North,South West,Osun,Ede North,,,55,166,120,50,46,3,0,46,70,4,1.8
+2022/2023,Male,ALL,NECO,College of Education,lga,Ede North,South West,Osun,Ede North,,,44,133,96,40,37,2,0,37,56,3,1.8
+2022/2023,Male,ALL,NABTEB,University,lga,Ede North,South West,Osun,Ede North,,,38,113,82,34,32,2,0,31,48,2,1.8
+2022/2023,Male,ALL,NABTEB,Polytechnic,lga,Ede North,South West,Osun,Ede North,,,17,52,37,16,14,1,0,15,21,2,1.8
+2022/2023,Male,ALL,NABTEB,College of Education,lga,Ede North,South West,Osun,Ede North,,,14,41,30,12,11,1,0,11,18,1,1.8
+2022/2023,Male,Disabled,WAEC,University,lga,Ede North,South West,Osun,Ede North,,,17,51,37,15,14,1,0,14,22,1,1.8
+2022/2023,Male,Disabled,WAEC,Polytechnic,lga,Ede North,South West,Osun,Ede North,,,8,23,17,7,6,0,0,6,10,1,1.8
+2022/2023,Male,Disabled,WAEC,College of Education,lga,Ede North,South West,Osun,Ede North,,,6,18,13,6,5,0,0,5,7,1,1.8
+2022/2023,Male,Disabled,NECO,University,lga,Ede North,South West,Osun,Ede North,,,8,24,17,7,7,0,0,7,10,0,1.8
+2022/2023,Male,Disabled,NECO,Polytechnic,lga,Ede North,South West,Osun,Ede North,,,4,11,8,3,3,0,0,3,5,0,1.8
+2022/2023,Male,Disabled,NECO,College of Education,lga,Ede North,South West,Osun,Ede North,,,3,9,6,3,2,0,0,3,3,1,1.8
+2022/2023,Male,Disabled,NABTEB,University,lga,Ede North,South West,Osun,Ede North,,,2,7,5,2,2,0,0,2,3,0,1.8
+2022/2023,Male,Disabled,NABTEB,Polytechnic,lga,Ede North,South West,Osun,Ede North,,,1,3,2,1,1,0,0,1,1,0,1.8
+2022/2023,Male,Disabled,NABTEB,College of Education,lga,Ede North,South West,Osun,Ede North,,,1,3,2,1,1,0,0,1,1,0,1.8
+2023/2024,Female,ALL,WAEC,University,lga,Osogbo,South West,Osun,Osogbo,,,205,605,440,189,174,10,0,165,251,15,1.8
+2023/2024,Female,ALL,WAEC,Polytechnic,lga,Osogbo,South West,Osun,Osogbo,,,93,275,200,86,79,4,0,75,114,7,1.8
+2023/2024,Female,ALL,WAEC,College of Education,lga,Osogbo,South West,Osun,Osogbo,,,75,220,160,69,63,3,0,60,91,6,1.8
+2023/2024,Female,ALL,NECO,University,lga,Osogbo,South West,Osun,Osogbo,,,96,283,206,88,81,4,0,77,118,7,1.8
+2023/2024,Female,ALL,NECO,Polytechnic,lga,Osogbo,South West,Osun,Osogbo,,,44,129,94,40,37,2,0,35,54,3,1.8
+2023/2024,Female,ALL,NECO,College of Education,lga,Osogbo,South West,Osun,Osogbo,,,35,103,75,32,30,2,0,28,43,2,1.8
+2023/2024,Female,ALL,NABTEB,University,lga,Osogbo,South West,Osun,Osogbo,,,30,88,64,27,25,1,0,24,37,2,1.8
+2023/2024,Female,ALL,NABTEB,Polytechnic,lga,Osogbo,South West,Osun,Osogbo,,,14,40,29,12,11,1,0,11,17,1,1.8
+2023/2024,Female,ALL,NABTEB,College of Education,lga,Osogbo,South West,Osun,Osogbo,,,11,32,23,10,9,0,0,9,13,1,1.8
+2023/2024,Female,Disabled,WAEC,University,lga,Osogbo,South West,Osun,Osogbo,,,13,39,29,12,11,1,0,10,17,1,1.8
+2023/2024,Female,Disabled,WAEC,Polytechnic,lga,Osogbo,South West,Osun,Osogbo,,,6,18,13,6,5,0,0,5,7,1,1.8
+2023/2024,Female,Disabled,WAEC,College of Education,lga,Osogbo,South West,Osun,Osogbo,,,5,14,10,4,4,0,0,4,6,0,1.8
+2023/2024,Female,Disabled,NECO,University,lga,Osogbo,South West,Osun,Osogbo,,,6,18,13,6,5,0,0,5,7,1,1.8
+2023/2024,Female,Disabled,NECO,Polytechnic,lga,Osogbo,South West,Osun,Osogbo,,,3,8,6,3,2,0,0,2,3,1,1.8
+2023/2024,Female,Disabled,NECO,College of Education,lga,Osogbo,South West,Osun,Osogbo,,,2,7,5,2,2,0,0,2,3,0,1.8
+2023/2024,Female,Disabled,NABTEB,University,lga,Osogbo,South West,Osun,Osogbo,,,2,6,4,2,2,0,0,2,2,0,1.8
+2023/2024,Female,Disabled,NABTEB,Polytechnic,lga,Osogbo,South West,Osun,Osogbo,,,1,3,2,1,1,0,0,1,1,0,1.8
+2023/2024,Female,Disabled,NABTEB,College of Education,lga,Osogbo,South West,Osun,Osogbo,,,1,2,2,1,1,0,0,0,1,0,1.8
+2023/2024,Female,ALL,WAEC,University,lga,Ife Central,South West,Osun,Ife Central,,,279,824,600,257,237,13,0,224,343,20,1.8
+2023/2024,Female,ALL,WAEC,Polytechnic,lga,Ife Central,South West,Osun,Ife Central,,,127,375,273,117,108,6,0,102,156,9,1.8
+2023/2024,Female,ALL,WAEC,College of Education,lga,Ife Central,South West,Osun,Ife Central,,,102,300,218,93,86,5,0,82,125,7,1.8
+2023/2024,Female,ALL,NECO,University,lga,Ife Central,South West,Osun,Ife Central,,,131,386,281,120,111,6,0,105,161,9,1.8
+2023/2024,Female,ALL,NECO,Polytechnic,lga,Ife Central,South West,Osun,Ife Central,,,59,175,128,55,50,3,0,47,73,5,1.8
+2023/2024,Female,ALL,NECO,College of Education,lga,Ife Central,South West,Osun,Ife Central,,,48,140,102,44,40,2,0,38,58,4,1.8
+2023/2024,Female,ALL,NABTEB,University,lga,Ife Central,South West,Osun,Ife Central,,,41,120,87,37,34,2,0,33,50,3,1.8
+2023/2024,Female,ALL,NABTEB,Polytechnic,lga,Ife Central,South West,Osun,Ife Central,,,18,54,40,17,16,1,0,14,23,1,1.8
+2023/2024,Female,ALL,NABTEB,College of Education,lga,Ife Central,South West,Osun,Ife Central,,,15,44,32,14,12,1,0,12,18,2,1.8
+2023/2024,Female,Disabled,WAEC,University,lga,Ife Central,South West,Osun,Ife Central,,,18,54,39,17,15,1,0,15,22,2,1.8
+2023/2024,Female,Disabled,WAEC,Polytechnic,lga,Ife Central,South West,Osun,Ife Central,,,8,24,18,8,7,0,0,6,10,1,1.8
+2023/2024,Female,Disabled,WAEC,College of Education,lga,Ife Central,South West,Osun,Ife Central,,,7,19,14,6,6,0,0,5,8,0,1.8
+2023/2024,Female,Disabled,NECO,University,lga,Ife Central,South West,Osun,Ife Central,,,8,25,18,8,7,0,0,7,10,1,1.8
+2023/2024,Female,Disabled,NECO,Polytechnic,lga,Ife Central,South West,Osun,Ife Central,,,4,11,8,4,3,0,0,3,4,1,1.8
+2023/2024,Female,Disabled,NECO,College of Education,lga,Ife Central,South West,Osun,Ife Central,,,3,9,7,3,3,0,0,2,4,0,1.8
+2023/2024,Female,Disabled,NABTEB,University,lga,Ife Central,South West,Osun,Ife Central,,,3,8,6,2,2,0,0,2,4,0,1.8
+2023/2024,Female,Disabled,NABTEB,Polytechnic,lga,Ife Central,South West,Osun,Ife Central,,,1,4,3,1,1,0,0,1,2,0,1.8
+2023/2024,Female,Disabled,NABTEB,College of Education,lga,Ife Central,South West,Osun,Ife Central,,,1,3,2,1,1,0,0,1,1,0,1.8
+2023/2024,Female,ALL,WAEC,University,lga,Ilesha East,South West,Osun,Ilesha East,,,222,655,477,204,188,10,0,178,273,16,1.8
+2023/2024,Female,ALL,WAEC,Polytechnic,lga,Ilesha East,South West,Osun,Ilesha East,,,101,298,217,93,86,5,0,81,124,7,1.8
+2023/2024,Female,ALL,WAEC,College of Education,lga,Ilesha East,South West,Osun,Ilesha East,,,81,238,173,74,68,4,0,65,99,6,1.8
+2023/2024,Female,ALL,NECO,University,lga,Ilesha East,South West,Osun,Ilesha East,,,104,307,223,96,88,5,0,84,127,8,1.8
+2023/2024,Female,ALL,NECO,Polytechnic,lga,Ilesha East,South West,Osun,Ilesha East,,,47,139,101,43,40,2,0,38,58,3,1.8
+2023/2024,Female,ALL,NECO,College of Education,lga,Ilesha East,South West,Osun,Ilesha East,,,38,111,81,35,32,2,0,30,46,3,1.8
+2023/2024,Female,ALL,NABTEB,University,lga,Ilesha East,South West,Osun,Ilesha East,,,32,95,69,30,27,1,0,26,39,3,1.8
+2023/2024,Female,ALL,NABTEB,Polytechnic,lga,Ilesha East,South West,Osun,Ilesha East,,,15,43,31,13,12,1,0,12,18,1,1.8
+2023/2024,Female,ALL,NABTEB,College of Education,lga,Ilesha East,South West,Osun,Ilesha East,,,12,35,25,11,10,1,0,10,14,1,1.8
+2023/2024,Female,Disabled,WAEC,University,lga,Ilesha East,South West,Osun,Ilesha East,,,14,43,31,13,12,1,0,12,18,1,1.8
+2023/2024,Female,Disabled,WAEC,Polytechnic,lga,Ilesha East,South West,Osun,Ilesha East,,,7,19,14,6,6,0,0,5,8,0,1.8
+2023/2024,Female,Disabled,WAEC,College of Education,lga,Ilesha East,South West,Osun,Ilesha East,,,5,15,11,5,4,0,0,4,6,1,1.8
+2023/2024,Female,Disabled,NECO,University,lga,Ilesha East,South West,Osun,Ilesha East,,,7,20,15,6,6,0,0,5,9,0,1.8
+2023/2024,Female,Disabled,NECO,Polytechnic,lga,Ilesha East,South West,Osun,Ilesha East,,,3,9,7,3,3,0,0,2,4,0,1.8
+2023/2024,Female,Disabled,NECO,College of Education,lga,Ilesha East,South West,Osun,Ilesha East,,,2,7,5,2,2,0,0,2,3,0,1.8
+2023/2024,Female,Disabled,NABTEB,University,lga,Ilesha East,South West,Osun,Ilesha East,,,2,6,5,2,2,0,0,1,3,0,1.8
+2023/2024,Female,Disabled,NABTEB,Polytechnic,lga,Ilesha East,South West,Osun,Ilesha East,,,1,3,2,1,1,0,0,1,1,0,1.8
+2023/2024,Female,Disabled,NABTEB,College of Education,lga,Ilesha East,South West,Osun,Ilesha East,,,1,2,2,1,1,0,0,0,1,0,1.8
+2023/2024,Female,ALL,WAEC,University,lga,Ilesha West,South West,Osun,Ilesha West,,,242,715,521,223,206,11,0,194,298,17,1.8
+2023/2024,Female,ALL,WAEC,Polytechnic,lga,Ilesha West,South West,Osun,Ilesha West,,,110,325,237,101,93,5,0,88,136,8,1.8
+2023/2024,Female,ALL,WAEC,College of Education,lga,Ilesha West,South West,Osun,Ilesha West,,,88,260,189,81,75,4,0,71,108,6,1.8
+2023/2024,Female,ALL,NECO,University,lga,Ilesha West,South West,Osun,Ilesha West,,,113,334,244,104,96,5,0,90,140,8,1.8
+2023/2024,Female,ALL,NECO,Polytechnic,lga,Ilesha West,South West,Osun,Ilesha West,,,51,152,111,47,44,2,0,41,64,3,1.8
+2023/2024,Female,ALL,NECO,College of Education,lga,Ilesha West,South West,Osun,Ilesha West,,,41,122,89,38,35,2,0,33,51,3,1.8
+2023/2024,Female,ALL,NABTEB,University,lga,Ilesha West,South West,Osun,Ilesha West,,,35,104,76,32,30,2,0,28,44,2,1.8
+2023/2024,Female,ALL,NABTEB,Polytechnic,lga,Ilesha West,South West,Osun,Ilesha West,,,16,47,34,15,14,1,0,13,19,1,1.8
+2023/2024,Female,ALL,NABTEB,College of Education,lga,Ilesha West,South West,Osun,Ilesha West,,,13,38,27,12,11,1,0,11,15,1,1.8
+2023/2024,Female,Disabled,WAEC,University,lga,Ilesha West,South West,Osun,Ilesha West,,,16,46,34,14,13,1,0,12,20,1,1.8
+2023/2024,Female,Disabled,WAEC,Polytechnic,lga,Ilesha West,South West,Osun,Ilesha West,,,7,21,15,7,6,0,0,6,8,1,1.8
+2023/2024,Female,Disabled,WAEC,College of Education,lga,Ilesha West,South West,Osun,Ilesha West,,,6,17,12,5,5,0,0,5,7,0,1.8
+2023/2024,Female,Disabled,NECO,University,lga,Ilesha West,South West,Osun,Ilesha West,,,7,22,16,7,6,0,0,6,9,1,1.8
+2023/2024,Female,Disabled,NECO,Polytechnic,lga,Ilesha West,South West,Osun,Ilesha West,,,3,10,7,3,3,0,0,3,4,0,1.8
+2023/2024,Female,Disabled,NECO,College of Education,lga,Ilesha West,South West,Osun,Ilesha West,,,3,8,6,2,2,0,0,2,4,0,1.8
+2023/2024,Female,Disabled,NABTEB,University,lga,Ilesha West,South West,Osun,Ilesha West,,,2,7,5,2,2,0,0,2,3,0,1.8
+2023/2024,Female,Disabled,NABTEB,Polytechnic,lga,Ilesha West,South West,Osun,Ilesha West,,,1,3,2,1,1,0,0,1,1,0,1.8
+2023/2024,Female,Disabled,NABTEB,College of Education,lga,Ilesha West,South West,Osun,Ilesha West,,,1,2,2,1,1,0,0,0,1,0,1.8
+2023/2024,Female,ALL,WAEC,University,lga,Ede North,South West,Osun,Ede North,,,277,816,594,254,234,13,0,222,340,20,1.8
+2023/2024,Female,ALL,WAEC,Polytechnic,lga,Ede North,South West,Osun,Ede North,,,126,371,270,116,106,6,0,101,154,10,1.8
+2023/2024,Female,ALL,WAEC,College of Education,lga,Ede North,South West,Osun,Ede North,,,101,297,216,93,85,5,0,81,123,8,1.8
+2023/2024,Female,ALL,NECO,University,lga,Ede North,South West,Osun,Ede North,,,129,382,278,119,110,6,0,104,159,9,1.8
+2023/2024,Female,ALL,NECO,Polytechnic,lga,Ede North,South West,Osun,Ede North,,,59,173,126,54,50,3,0,47,72,4,1.8
+2023/2024,Female,ALL,NECO,College of Education,lga,Ede North,South West,Osun,Ede North,,,47,139,101,43,40,2,0,38,58,3,1.8
+2023/2024,Female,ALL,NABTEB,University,lga,Ede North,South West,Osun,Ede North,,,40,118,86,37,34,2,0,32,49,3,1.8
+2023/2024,Female,ALL,NABTEB,Polytechnic,lga,Ede North,South West,Osun,Ede North,,,18,54,39,17,15,1,0,15,22,2,1.8
+2023/2024,Female,ALL,NABTEB,College of Education,lga,Ede North,South West,Osun,Ede North,,,15,43,31,13,12,1,0,12,18,1,1.8
+2023/2024,Female,Disabled,WAEC,University,lga,Ede North,South West,Osun,Ede North,,,18,53,39,17,15,1,0,14,22,2,1.8
+2023/2024,Female,Disabled,WAEC,Polytechnic,lga,Ede North,South West,Osun,Ede North,,,8,24,18,8,7,0,0,6,10,1,1.8
+2023/2024,Female,Disabled,WAEC,College of Education,lga,Ede North,South West,Osun,Ede North,,,7,19,14,6,6,0,0,5,8,0,1.8
+2023/2024,Female,Disabled,NECO,University,lga,Ede North,South West,Osun,Ede North,,,8,25,18,8,7,0,0,7,10,1,1.8
+2023/2024,Female,Disabled,NECO,Polytechnic,lga,Ede North,South West,Osun,Ede North,,,4,11,8,4,3,0,0,3,4,1,1.8
+2023/2024,Female,Disabled,NECO,College of Education,lga,Ede North,South West,Osun,Ede North,,,3,9,7,3,3,0,0,2,4,0,1.8
+2023/2024,Female,Disabled,NABTEB,University,lga,Ede North,South West,Osun,Ede North,,,3,8,6,2,2,0,0,2,4,0,1.8
+2023/2024,Female,Disabled,NABTEB,Polytechnic,lga,Ede North,South West,Osun,Ede North,,,1,3,3,1,1,0,0,0,2,0,1.8
+2023/2024,Female,Disabled,NABTEB,College of Education,lga,Ede North,South West,Osun,Ede North,,,1,3,2,1,1,0,0,1,1,0,1.8
+2023/2024,Male,ALL,WAEC,University,lga,Osogbo,South West,Osun,Osogbo,,,204,601,438,187,173,10,0,163,251,14,1.8
+2023/2024,Male,ALL,WAEC,Polytechnic,lga,Osogbo,South West,Osun,Osogbo,,,93,273,199,85,78,4,0,74,114,7,1.8
+2023/2024,Male,ALL,WAEC,College of Education,lga,Osogbo,South West,Osun,Osogbo,,,74,218,159,68,63,3,0,59,91,5,1.8
+2023/2024,Male,ALL,NECO,University,lga,Osogbo,South West,Osun,Osogbo,,,95,281,205,88,81,4,0,76,117,7,1.8
+2023/2024,Male,ALL,NECO,Polytechnic,lga,Osogbo,South West,Osun,Osogbo,,,43,128,93,40,37,2,0,35,53,3,1.8
+2023/2024,Male,ALL,NECO,College of Education,lga,Osogbo,South West,Osun,Osogbo,,,35,102,74,32,29,2,0,28,42,3,1.8
+2023/2024,Male,ALL,NABTEB,University,lga,Osogbo,South West,Osun,Osogbo,,,30,87,64,27,25,1,0,23,37,2,1.8
+2023/2024,Male,ALL,NABTEB,Polytechnic,lga,Osogbo,South West,Osun,Osogbo,,,13,40,29,12,11,1,0,11,17,1,1.8
+2023/2024,Male,ALL,NABTEB,College of Education,lga,Osogbo,South West,Osun,Osogbo,,,11,32,23,10,9,0,0,9,13,1,1.8
+2023/2024,Male,Disabled,WAEC,University,lga,Osogbo,South West,Osun,Osogbo,,,13,39,28,12,11,1,0,11,16,1,1.8
+2023/2024,Male,Disabled,WAEC,Polytechnic,lga,Osogbo,South West,Osun,Osogbo,,,6,18,13,6,5,0,0,5,7,1,1.8
+2023/2024,Male,Disabled,WAEC,College of Education,lga,Osogbo,South West,Osun,Osogbo,,,5,14,10,4,4,0,0,4,6,0,1.8
+2023/2024,Male,Disabled,NECO,University,lga,Osogbo,South West,Osun,Osogbo,,,6,18,13,6,5,0,0,5,7,1,1.8
+2023/2024,Male,Disabled,NECO,Polytechnic,lga,Osogbo,South West,Osun,Osogbo,,,3,8,6,3,2,0,0,2,3,1,1.8
+2023/2024,Male,Disabled,NECO,College of Education,lga,Osogbo,South West,Osun,Osogbo,,,2,7,5,2,2,0,0,2,3,0,1.8
+2023/2024,Male,Disabled,NABTEB,University,lga,Osogbo,South West,Osun,Osogbo,,,2,6,4,2,2,0,0,2,2,0,1.8
+2023/2024,Male,Disabled,NABTEB,Polytechnic,lga,Osogbo,South West,Osun,Osogbo,,,1,3,2,1,1,0,0,1,1,0,1.8
+2023/2024,Male,Disabled,NABTEB,College of Education,lga,Osogbo,South West,Osun,Osogbo,,,1,2,2,1,1,0,0,0,1,0,1.8
+2023/2024,Male,ALL,WAEC,University,lga,Ife Central,South West,Osun,Ife Central,,,277,819,596,255,235,13,0,223,341,20,1.8
+2023/2024,Male,ALL,WAEC,Polytechnic,lga,Ife Central,South West,Osun,Ife Central,,,126,372,271,116,107,6,0,101,155,9,1.8
+2023/2024,Male,ALL,WAEC,College of Education,lga,Ife Central,South West,Osun,Ife Central,,,101,298,217,93,85,5,0,81,124,8,1.8
+2023/2024,Male,ALL,NECO,University,lga,Ife Central,South West,Osun,Ife Central,,,130,383,279,119,110,6,0,104,160,9,1.8
+2023/2024,Male,ALL,NECO,Polytechnic,lga,Ife Central,South West,Osun,Ife Central,,,59,174,127,54,50,3,0,47,73,4,1.8
+2023/2024,Male,ALL,NECO,College of Education,lga,Ife Central,South West,Osun,Ife Central,,,47,139,101,43,40,2,0,38,58,3,1.8
+2023/2024,Male,ALL,NABTEB,University,lga,Ife Central,South West,Osun,Ife Central,,,40,119,87,37,34,2,0,32,50,3,1.8
+2023/2024,Male,ALL,NABTEB,Polytechnic,lga,Ife Central,South West,Osun,Ife Central,,,18,54,39,17,16,1,0,15,22,1,1.8
+2023/2024,Male,ALL,NABTEB,College of Education,lga,Ife Central,South West,Osun,Ife Central,,,15,43,31,13,12,1,0,12,18,1,1.8
+2023/2024,Male,Disabled,WAEC,University,lga,Ife Central,South West,Osun,Ife Central,,,18,53,39,17,15,1,0,14,22,2,1.8
+2023/2024,Male,Disabled,WAEC,Polytechnic,lga,Ife Central,South West,Osun,Ife Central,,,8,24,18,8,7,0,0,6,10,1,1.8
+2023/2024,Male,Disabled,WAEC,College of Education,lga,Ife Central,South West,Osun,Ife Central,,,7,19,14,6,6,0,0,5,8,0,1.8
+2023/2024,Male,Disabled,NECO,University,lga,Ife Central,South West,Osun,Ife Central,,,8,25,18,8,7,0,0,7,10,1,1.8
+2023/2024,Male,Disabled,NECO,Polytechnic,lga,Ife Central,South West,Osun,Ife Central,,,4,11,8,4,3,0,0,3,4,1,1.8
+2023/2024,Male,Disabled,NECO,College of Education,lga,Ife Central,South West,Osun,Ife Central,,,3,9,7,3,3,0,0,2,4,0,1.8
+2023/2024,Male,Disabled,NABTEB,University,lga,Ife Central,South West,Osun,Ife Central,,,3,8,6,2,2,0,0,2,4,0,1.8
+2023/2024,Male,Disabled,NABTEB,Polytechnic,lga,Ife Central,South West,Osun,Ife Central,,,1,4,3,1,1,0,0,1,2,0,1.8
+2023/2024,Male,Disabled,NABTEB,College of Education,lga,Ife Central,South West,Osun,Ife Central,,,1,3,2,1,1,0,0,1,1,0,1.8
+2023/2024,Male,ALL,WAEC,University,lga,Ilesha East,South West,Osun,Ilesha East,,,221,651,474,203,187,10,0,177,271,16,1.8
+2023/2024,Male,ALL,WAEC,Polytechnic,lga,Ilesha East,South West,Osun,Ilesha East,,,100,296,215,92,85,5,0,81,123,7,1.8
+2023/2024,Male,ALL,WAEC,College of Education,lga,Ilesha East,South West,Osun,Ilesha East,,,80,237,172,74,68,4,0,65,98,6,1.8
+2023/2024,Male,ALL,NECO,University,lga,Ilesha East,South West,Osun,Ilesha East,,,103,305,222,95,87,5,0,83,127,8,1.8
+2023/2024,Male,ALL,NECO,Polytechnic,lga,Ilesha East,South West,Osun,Ilesha East,,,47,138,101,43,40,2,0,37,58,3,1.8
+2023/2024,Male,ALL,NECO,College of Education,lga,Ilesha East,South West,Osun,Ilesha East,,,38,111,81,35,32,2,0,30,46,3,1.8
+2023/2024,Male,ALL,NABTEB,University,lga,Ilesha East,South West,Osun,Ilesha East,,,32,95,69,29,27,1,0,26,40,2,1.8
+2023/2024,Male,ALL,NABTEB,Polytechnic,lga,Ilesha East,South West,Osun,Ilesha East,,,15,43,31,13,12,1,0,12,18,1,1.8
+2023/2024,Male,ALL,NABTEB,College of Education,lga,Ilesha East,South West,Osun,Ilesha East,,,12,34,25,11,10,1,0,9,14,1,1.8
+2023/2024,Male,Disabled,WAEC,University,lga,Ilesha East,South West,Osun,Ilesha East,,,14,42,31,13,12,1,0,11,18,1,1.8
+2023/2024,Male,Disabled,WAEC,Polytechnic,lga,Ilesha East,South West,Osun,Ilesha East,,,7,19,14,6,6,0,0,5,8,0,1.8
+2023/2024,Male,Disabled,WAEC,College of Education,lga,Ilesha East,South West,Osun,Ilesha East,,,5,15,11,5,4,0,0,4,6,1,1.8
+2023/2024,Male,Disabled,NECO,University,lga,Ilesha East,South West,Osun,Ilesha East,,,7,20,14,6,6,0,0,6,8,0,1.8
+2023/2024,Male,Disabled,NECO,Polytechnic,lga,Ilesha East,South West,Osun,Ilesha East,,,3,9,7,3,3,0,0,2,4,0,1.8
+2023/2024,Male,Disabled,NECO,College of Education,lga,Ilesha East,South West,Osun,Ilesha East,,,2,7,5,2,2,0,0,2,3,0,1.8
+2023/2024,Male,Disabled,NABTEB,University,lga,Ilesha East,South West,Osun,Ilesha East,,,2,6,4,2,2,0,0,2,2,0,1.8
+2023/2024,Male,Disabled,NABTEB,Polytechnic,lga,Ilesha East,South West,Osun,Ilesha East,,,1,3,2,1,1,0,0,1,1,0,1.8
+2023/2024,Male,Disabled,NABTEB,College of Education,lga,Ilesha East,South West,Osun,Ilesha East,,,1,2,2,1,1,0,0,0,1,0,1.8
+2023/2024,Male,ALL,WAEC,University,lga,Ilesha West,South West,Osun,Ilesha West,,,241,711,517,222,204,11,0,194,295,18,1.8
+2023/2024,Male,ALL,WAEC,Polytechnic,lga,Ilesha West,South West,Osun,Ilesha West,,,109,323,235,101,93,5,0,88,134,8,1.8
+2023/2024,Male,ALL,WAEC,College of Education,lga,Ilesha West,South West,Osun,Ilesha West,,,88,258,188,81,74,4,0,70,107,7,1.8
+2023/2024,Male,ALL,NECO,University,lga,Ilesha West,South West,Osun,Ilesha West,,,113,332,242,104,96,5,0,90,138,8,1.8
+2023/2024,Male,ALL,NECO,Polytechnic,lga,Ilesha West,South West,Osun,Ilesha West,,,51,151,110,47,43,2,0,41,63,4,1.8
+2023/2024,Male,ALL,NECO,College of Education,lga,Ilesha West,South West,Osun,Ilesha West,,,41,121,88,38,35,2,0,33,50,3,1.8
+2023/2024,Male,ALL,NABTEB,University,lga,Ilesha West,South West,Osun,Ilesha West,,,35,103,75,32,30,2,0,28,43,2,1.8
+2023/2024,Male,ALL,NABTEB,Polytechnic,lga,Ilesha West,South West,Osun,Ilesha West,,,16,47,34,15,13,1,0,13,19,2,1.8
+2023/2024,Male,ALL,NABTEB,College of Education,lga,Ilesha West,South West,Osun,Ilesha West,,,13,38,27,12,11,1,0,11,15,1,1.8
+2023/2024,Male,Disabled,WAEC,University,lga,Ilesha West,South West,Osun,Ilesha West,,,16,46,34,14,13,1,0,12,20,1,1.8
+2023/2024,Male,Disabled,WAEC,Polytechnic,lga,Ilesha West,South West,Osun,Ilesha West,,,7,21,15,7,6,0,0,6,8,1,1.8
+2023/2024,Male,Disabled,WAEC,College of Education,lga,Ilesha West,South West,Osun,Ilesha West,,,6,17,12,5,5,0,0,5,7,0,1.8
+2023/2024,Male,Disabled,NECO,University,lga,Ilesha West,South West,Osun,Ilesha West,,,7,22,16,7,6,0,0,6,9,1,1.8
+2023/2024,Male,Disabled,NECO,Polytechnic,lga,Ilesha West,South West,Osun,Ilesha West,,,3,10,7,3,3,0,0,3,4,0,1.8
+2023/2024,Male,Disabled,NECO,College of Education,lga,Ilesha West,South West,Osun,Ilesha West,,,3,8,6,2,2,0,0,2,4,0,1.8
+2023/2024,Male,Disabled,NABTEB,University,lga,Ilesha West,South West,Osun,Ilesha West,,,2,7,5,2,2,0,0,2,3,0,1.8
+2023/2024,Male,Disabled,NABTEB,Polytechnic,lga,Ilesha West,South West,Osun,Ilesha West,,,1,3,2,1,1,0,0,1,1,0,1.8
+2023/2024,Male,Disabled,NABTEB,College of Education,lga,Ilesha West,South West,Osun,Ilesha West,,,1,2,2,1,1,0,0,0,1,0,1.8
+2023/2024,Male,ALL,WAEC,University,lga,Ede North,South West,Osun,Ede North,,,275,811,590,253,233,13,0,221,337,20,1.8
+2023/2024,Male,ALL,WAEC,Polytechnic,lga,Ede North,South West,Osun,Ede North,,,125,369,268,115,106,6,0,101,153,9,1.8
+2023/2024,Male,ALL,WAEC,College of Education,lga,Ede North,South West,Osun,Ede North,,,100,295,215,92,85,5,0,80,123,7,1.8
+2023/2024,Male,ALL,NECO,University,lga,Ede North,South West,Osun,Ede North,,,129,379,276,118,109,6,0,103,158,9,1.8
+2023/2024,Male,ALL,NECO,Polytechnic,lga,Ede North,South West,Osun,Ede North,,,58,172,125,54,50,3,0,47,71,4,1.8
+2023/2024,Male,ALL,NECO,College of Education,lga,Ede North,South West,Osun,Ede North,,,47,138,100,43,40,2,0,38,57,3,1.8
+2023/2024,Male,ALL,NABTEB,University,lga,Ede North,South West,Osun,Ede North,,,40,118,86,37,34,2,0,32,49,3,1.8
+2023/2024,Male,ALL,NABTEB,Polytechnic,lga,Ede North,South West,Osun,Ede North,,,18,54,39,17,15,1,0,15,22,2,1.8
+2023/2024,Male,ALL,NABTEB,College of Education,lga,Ede North,South West,Osun,Ede North,,,15,43,31,13,12,1,0,12,18,1,1.8
+2023/2024,Male,Disabled,WAEC,University,lga,Ede North,South West,Osun,Ede North,,,18,53,38,16,15,1,0,15,22,1,1.8
+2023/2024,Male,Disabled,WAEC,Polytechnic,lga,Ede North,South West,Osun,Ede North,,,8,24,17,7,7,0,0,7,10,0,1.8
+2023/2024,Male,Disabled,WAEC,College of Education,lga,Ede North,South West,Osun,Ede North,,,6,19,14,6,6,0,0,5,8,0,1.8
+2023/2024,Male,Disabled,NECO,University,lga,Ede North,South West,Osun,Ede North,,,8,25,18,8,7,0,0,7,10,1,1.8
+2023/2024,Male,Disabled,NECO,Polytechnic,lga,Ede North,South West,Osun,Ede North,,,4,11,8,3,3,0,0,3,5,0,1.8
+2023/2024,Male,Disabled,NECO,College of Education,lga,Ede North,South West,Osun,Ede North,,,3,9,7,3,3,0,0,2,4,0,1.8
+2023/2024,Male,Disabled,NABTEB,University,lga,Ede North,South West,Osun,Ede North,,,3,8,6,2,2,0,0,2,4,0,1.8
+2023/2024,Male,Disabled,NABTEB,Polytechnic,lga,Ede North,South West,Osun,Ede North,,,1,3,3,1,1,0,0,0,2,0,1.8
+2023/2024,Male,Disabled,NABTEB,College of Education,lga,Ede North,South West,Osun,Ede North,,,1,3,2,1,1,0,0,1,1,0,1.8
+2024/2025,Female,ALL,WAEC,University,lga,Osogbo,South West,Osun,Osogbo,,,213,634,460,190,176,74,0,174,259,15,1.8
+2024/2025,Female,ALL,WAEC,Polytechnic,lga,Osogbo,South West,Osun,Osogbo,,,97,288,209,87,80,34,0,79,117,7,1.8
+2024/2025,Female,ALL,WAEC,College of Education,lga,Osogbo,South West,Osun,Osogbo,,,78,230,167,69,63,27,0,63,94,6,1.8
+2024/2025,Female,ALL,NECO,University,lga,Osogbo,South West,Osun,Osogbo,,,100,296,215,89,82,34,0,81,121,7,1.8
+2024/2025,Female,ALL,NECO,Polytechnic,lga,Osogbo,South West,Osun,Osogbo,,,45,135,98,41,37,16,0,37,55,4,1.8
+2024/2025,Female,ALL,NECO,College of Education,lga,Osogbo,South West,Osun,Osogbo,,,36,108,78,32,30,13,0,30,44,2,1.8
+2024/2025,Female,ALL,NABTEB,University,lga,Osogbo,South West,Osun,Osogbo,,,31,92,67,27,25,11,0,25,38,2,1.8
+2024/2025,Female,ALL,NABTEB,Polytechnic,lga,Osogbo,South West,Osun,Osogbo,,,14,42,30,13,12,5,0,12,17,1,1.8
+2024/2025,Female,ALL,NABTEB,College of Education,lga,Osogbo,South West,Osun,Osogbo,,,11,33,24,10,9,4,0,9,14,1,1.8
+2024/2025,Female,Disabled,WAEC,University,lga,Osogbo,South West,Osun,Osogbo,,,14,41,30,13,12,5,0,11,17,1,1.8
+2024/2025,Female,Disabled,WAEC,Polytechnic,lga,Osogbo,South West,Osun,Osogbo,,,6,19,14,6,5,2,0,5,8,1,1.8
+2024/2025,Female,Disabled,WAEC,College of Education,lga,Osogbo,South West,Osun,Osogbo,,,5,15,11,5,4,2,0,4,6,1,1.8
+2024/2025,Female,Disabled,NECO,University,lga,Osogbo,South West,Osun,Osogbo,,,6,19,14,6,5,2,0,5,8,1,1.8
+2024/2025,Female,Disabled,NECO,Polytechnic,lga,Osogbo,South West,Osun,Osogbo,,,3,9,6,3,2,1,0,3,3,1,1.8
+2024/2025,Female,Disabled,NECO,College of Education,lga,Osogbo,South West,Osun,Osogbo,,,2,7,5,2,2,1,0,2,3,0,1.8
+2024/2025,Female,Disabled,NABTEB,University,lga,Osogbo,South West,Osun,Osogbo,,,2,6,4,2,2,1,0,2,2,0,1.8
+2024/2025,Female,Disabled,NABTEB,Polytechnic,lga,Osogbo,South West,Osun,Osogbo,,,1,3,2,1,1,0,0,1,1,0,1.8
+2024/2025,Female,Disabled,NABTEB,College of Education,lga,Osogbo,South West,Osun,Osogbo,,,1,2,2,1,1,0,0,0,1,0,1.8
+2024/2025,Female,ALL,WAEC,University,lga,Ife Central,South West,Osun,Ife Central,,,291,864,627,260,239,100,0,237,352,20,1.8
+2024/2025,Female,ALL,WAEC,Polytechnic,lga,Ife Central,South West,Osun,Ife Central,,,132,393,285,118,108,45,0,108,160,10,1.8
+2024/2025,Female,ALL,WAEC,College of Education,lga,Ife Central,South West,Osun,Ife Central,,,106,314,228,95,87,36,0,86,128,8,1.8
+2024/2025,Female,ALL,NECO,University,lga,Ife Central,South West,Osun,Ife Central,,,136,404,293,122,112,47,0,111,164,10,1.8
+2024/2025,Female,ALL,NECO,Polytechnic,lga,Ife Central,South West,Osun,Ife Central,,,62,184,133,56,51,21,0,51,74,5,1.8
+2024/2025,Female,ALL,NECO,College of Education,lga,Ife Central,South West,Osun,Ife Central,,,49,147,107,44,41,17,0,40,60,3,1.8
+2024/2025,Female,ALL,NABTEB,University,lga,Ife Central,South West,Osun,Ife Central,,,42,125,91,38,35,15,0,34,51,3,1.8
+2024/2025,Female,ALL,NABTEB,Polytechnic,lga,Ife Central,South West,Osun,Ife Central,,,19,57,41,18,16,7,0,16,22,2,1.8
+2024/2025,Female,ALL,NABTEB,College of Education,lga,Ife Central,South West,Osun,Ife Central,,,15,46,33,14,13,5,0,13,19,1,1.8
+2024/2025,Female,Disabled,WAEC,University,lga,Ife Central,South West,Osun,Ife Central,,,19,56,41,17,16,7,0,15,23,1,1.8
+2024/2025,Female,Disabled,WAEC,Polytechnic,lga,Ife Central,South West,Osun,Ife Central,,,9,26,19,8,7,3,0,7,11,1,1.8
+2024/2025,Female,Disabled,WAEC,College of Education,lga,Ife Central,South West,Osun,Ife Central,,,7,20,15,6,6,2,0,5,9,0,1.8
+2024/2025,Female,Disabled,NECO,University,lga,Ife Central,South West,Osun,Ife Central,,,9,26,19,8,7,3,0,7,11,1,1.8
+2024/2025,Female,Disabled,NECO,Polytechnic,lga,Ife Central,South West,Osun,Ife Central,,,4,12,9,4,3,1,0,3,5,1,1.8
+2024/2025,Female,Disabled,NECO,College of Education,lga,Ife Central,South West,Osun,Ife Central,,,3,10,7,3,3,1,0,3,4,0,1.8
+2024/2025,Female,Disabled,NABTEB,University,lga,Ife Central,South West,Osun,Ife Central,,,3,8,6,3,2,1,0,2,3,1,1.8
+2024/2025,Female,Disabled,NABTEB,Polytechnic,lga,Ife Central,South West,Osun,Ife Central,,,1,4,3,1,1,0,0,1,2,0,1.8
+2024/2025,Female,Disabled,NABTEB,College of Education,lga,Ife Central,South West,Osun,Ife Central,,,1,3,2,1,1,0,0,1,1,0,1.8
+2024/2025,Female,ALL,WAEC,University,lga,Ilesha East,South West,Osun,Ilesha East,,,231,687,498,207,190,80,0,189,279,17,1.8
+2024/2025,Female,ALL,WAEC,Polytechnic,lga,Ilesha East,South West,Osun,Ilesha East,,,105,312,226,94,87,36,0,86,127,7,1.8
+2024/2025,Female,ALL,WAEC,College of Education,lga,Ilesha East,South West,Osun,Ilesha East,,,84,250,181,75,69,29,0,69,101,6,1.8
+2024/2025,Female,ALL,NECO,University,lga,Ilesha East,South West,Osun,Ilesha East,,,108,321,233,97,89,37,0,88,131,8,1.8
+2024/2025,Female,ALL,NECO,Polytechnic,lga,Ilesha East,South West,Osun,Ilesha East,,,49,146,106,44,40,17,0,40,60,4,1.8
+2024/2025,Female,ALL,NECO,College of Education,lga,Ilesha East,South West,Osun,Ilesha East,,,39,117,85,35,32,14,0,32,48,3,1.8
+2024/2025,Female,ALL,NABTEB,University,lga,Ilesha East,South West,Osun,Ilesha East,,,34,100,72,30,27,11,0,28,40,3,1.8
+2024/2025,Female,ALL,NABTEB,Polytechnic,lga,Ilesha East,South West,Osun,Ilesha East,,,15,45,33,14,13,5,0,12,19,1,1.8
+2024/2025,Female,ALL,NABTEB,College of Education,lga,Ilesha East,South West,Osun,Ilesha East,,,12,36,26,11,10,4,0,10,15,1,1.8
+2024/2025,Female,Disabled,WAEC,University,lga,Ilesha East,South West,Osun,Ilesha East,,,15,45,32,14,13,5,0,13,18,1,1.8
+2024/2025,Female,Disabled,WAEC,Polytechnic,lga,Ilesha East,South West,Osun,Ilesha East,,,7,20,15,6,6,2,0,5,9,0,1.8
+2024/2025,Female,Disabled,WAEC,College of Education,lga,Ilesha East,South West,Osun,Ilesha East,,,5,16,12,5,5,2,0,4,7,0,1.8
+2024/2025,Female,Disabled,NECO,University,lga,Ilesha East,South West,Osun,Ilesha East,,,7,21,15,6,6,2,0,6,9,0,1.8
+2024/2025,Female,Disabled,NECO,Polytechnic,lga,Ilesha East,South West,Osun,Ilesha East,,,3,9,7,3,3,1,0,2,4,0,1.8
+2024/2025,Female,Disabled,NECO,College of Education,lga,Ilesha East,South West,Osun,Ilesha East,,,3,8,6,2,2,1,0,2,4,0,1.8
+2024/2025,Female,Disabled,NABTEB,University,lga,Ilesha East,South West,Osun,Ilesha East,,,2,6,5,2,2,1,0,1,3,0,1.8
+2024/2025,Female,Disabled,NABTEB,Polytechnic,lga,Ilesha East,South West,Osun,Ilesha East,,,1,3,2,1,1,0,0,1,1,0,1.8
+2024/2025,Female,Disabled,NABTEB,College of Education,lga,Ilesha East,South West,Osun,Ilesha East,,,1,2,2,1,1,0,0,0,1,0,1.8
+2024/2025,Female,ALL,WAEC,University,lga,Ilesha West,South West,Osun,Ilesha West,,,252,750,544,225,208,87,0,206,305,18,1.8
+2024/2025,Female,ALL,WAEC,Polytechnic,lga,Ilesha West,South West,Osun,Ilesha West,,,115,341,247,102,95,40,0,94,139,8,1.8
+2024/2025,Female,ALL,WAEC,College of Education,lga,Ilesha West,South West,Osun,Ilesha West,,,92,273,198,82,75,32,0,75,111,7,1.8
+2024/2025,Female,ALL,NECO,University,lga,Ilesha West,South West,Osun,Ilesha West,,,118,351,254,105,98,41,0,97,142,8,1.8
+2024/2025,Female,ALL,NECO,Polytechnic,lga,Ilesha West,South West,Osun,Ilesha West,,,54,159,116,48,44,18,0,43,65,4,1.8
+2024/2025,Female,ALL,NECO,College of Education,lga,Ilesha West,South West,Osun,Ilesha West,,,43,128,93,38,35,15,0,35,53,3,1.8
+2024/2025,Female,ALL,NABTEB,University,lga,Ilesha West,South West,Osun,Ilesha West,,,37,109,79,33,30,13,0,30,44,3,1.8
+2024/2025,Female,ALL,NABTEB,Polytechnic,lga,Ilesha West,South West,Osun,Ilesha West,,,17,49,36,15,14,6,0,13,20,1,1.8
+2024/2025,Female,ALL,NABTEB,College of Education,lga,Ilesha West,South West,Osun,Ilesha West,,,13,40,29,12,11,5,0,11,17,1,1.8
+2024/2025,Female,Disabled,WAEC,University,lga,Ilesha West,South West,Osun,Ilesha West,,,16,49,35,15,14,6,0,14,20,1,1.8
+2024/2025,Female,Disabled,WAEC,Polytechnic,lga,Ilesha West,South West,Osun,Ilesha West,,,7,22,16,7,6,2,0,6,9,1,1.8
+2024/2025,Female,Disabled,WAEC,College of Education,lga,Ilesha West,South West,Osun,Ilesha West,,,6,18,13,5,5,2,0,5,8,0,1.8
+2024/2025,Female,Disabled,NECO,University,lga,Ilesha West,South West,Osun,Ilesha West,,,8,23,17,7,6,2,0,6,10,1,1.8
+2024/2025,Female,Disabled,NECO,Polytechnic,lga,Ilesha West,South West,Osun,Ilesha West,,,3,10,8,3,3,1,0,2,5,0,1.8
+2024/2025,Female,Disabled,NECO,College of Education,lga,Ilesha West,South West,Osun,Ilesha West,,,3,8,6,3,2,1,0,2,3,1,1.8
+2024/2025,Female,Disabled,NABTEB,University,lga,Ilesha West,South West,Osun,Ilesha West,,,2,7,5,2,2,1,0,2,3,0,1.8
+2024/2025,Female,Disabled,NABTEB,Polytechnic,lga,Ilesha West,South West,Osun,Ilesha West,,,1,3,2,1,1,0,0,1,1,0,1.8
+2024/2025,Female,Disabled,NABTEB,College of Education,lga,Ilesha West,South West,Osun,Ilesha West,,,1,3,2,1,1,0,0,1,1,0,1.8
+2024/2025,Female,ALL,WAEC,University,lga,Ede North,South West,Osun,Ede North,,,288,856,621,258,236,99,0,235,348,21,1.8
+2024/2025,Female,ALL,WAEC,Polytechnic,lga,Ede North,South West,Osun,Ede North,,,131,389,282,117,107,45,0,107,158,10,1.8
+2024/2025,Female,ALL,WAEC,College of Education,lga,Ede North,South West,Osun,Ede North,,,105,311,226,94,86,36,0,85,127,8,1.8
+2024/2025,Female,ALL,NECO,University,lga,Ede North,South West,Osun,Ede North,,,135,400,290,120,110,46,0,110,163,10,1.8
+2024/2025,Female,ALL,NECO,Polytechnic,lga,Ede North,South West,Osun,Ede North,,,61,182,132,55,51,21,0,50,74,4,1.8
+2024/2025,Female,ALL,NECO,College of Education,lga,Ede North,South West,Osun,Ede North,,,49,146,106,44,40,17,0,40,60,4,1.8
+2024/2025,Female,ALL,NABTEB,University,lga,Ede North,South West,Osun,Ede North,,,42,124,90,37,34,14,0,34,51,3,1.8
+2024/2025,Female,ALL,NABTEB,Polytechnic,lga,Ede North,South West,Osun,Ede North,,,19,56,41,17,16,7,0,15,23,1,1.8
+2024/2025,Female,ALL,NABTEB,College of Education,lga,Ede North,South West,Osun,Ede North,,,15,45,33,14,13,5,0,12,19,1,1.8
+2024/2025,Female,Disabled,WAEC,University,lga,Ede North,South West,Osun,Ede North,,,19,56,40,17,16,7,0,16,22,1,1.8
+2024/2025,Female,Disabled,WAEC,Polytechnic,lga,Ede North,South West,Osun,Ede North,,,9,25,18,8,7,3,0,7,10,1,1.8
+2024/2025,Female,Disabled,WAEC,College of Education,lga,Ede North,South West,Osun,Ede North,,,7,20,15,6,6,2,0,5,9,0,1.8
+2024/2025,Female,Disabled,NECO,University,lga,Ede North,South West,Osun,Ede North,,,9,26,19,8,7,3,0,7,11,1,1.8
+2024/2025,Female,Disabled,NECO,Polytechnic,lga,Ede North,South West,Osun,Ede North,,,4,12,9,4,3,1,0,3,5,1,1.8
+2024/2025,Female,Disabled,NECO,College of Education,lga,Ede North,South West,Osun,Ede North,,,3,9,7,3,3,1,0,2,4,0,1.8
+2024/2025,Female,Disabled,NABTEB,University,lga,Ede North,South West,Osun,Ede North,,,3,8,6,2,2,1,0,2,4,0,1.8
+2024/2025,Female,Disabled,NABTEB,Polytechnic,lga,Ede North,South West,Osun,Ede North,,,1,4,3,1,1,0,0,1,2,0,1.8
+2024/2025,Female,Disabled,NABTEB,College of Education,lga,Ede North,South West,Osun,Ede North,,,1,3,2,1,1,0,0,1,1,0,1.8
+2024/2025,Male,ALL,WAEC,University,lga,Osogbo,South West,Osun,Osogbo,,,212,630,457,189,175,73,0,173,257,15,1.8
+2024/2025,Male,ALL,WAEC,Polytechnic,lga,Osogbo,South West,Osun,Osogbo,,,96,286,208,86,79,33,0,78,117,7,1.8
+2024/2025,Male,ALL,WAEC,College of Education,lga,Osogbo,South West,Osun,Osogbo,,,77,229,166,69,63,27,0,63,93,6,1.8
+2024/2025,Male,ALL,NECO,University,lga,Osogbo,South West,Osun,Osogbo,,,99,295,214,89,82,34,0,81,120,7,1.8
+2024/2025,Male,ALL,NECO,Polytechnic,lga,Osogbo,South West,Osun,Osogbo,,,45,134,97,40,37,16,0,37,55,3,1.8
+2024/2025,Male,ALL,NECO,College of Education,lga,Osogbo,South West,Osun,Osogbo,,,36,107,78,32,29,12,0,29,44,3,1.8
+2024/2025,Male,ALL,NABTEB,University,lga,Osogbo,South West,Osun,Osogbo,,,31,91,66,27,25,11,0,25,37,2,1.8
+2024/2025,Male,ALL,NABTEB,Polytechnic,lga,Osogbo,South West,Osun,Osogbo,,,14,42,30,13,12,5,0,12,17,1,1.8
+2024/2025,Male,ALL,NABTEB,College of Education,lga,Osogbo,South West,Osun,Osogbo,,,11,33,24,10,9,4,0,9,14,1,1.8
+2024/2025,Male,Disabled,WAEC,University,lga,Osogbo,South West,Osun,Osogbo,,,14,41,30,13,12,5,0,11,17,1,1.8
+2024/2025,Male,Disabled,WAEC,Polytechnic,lga,Osogbo,South West,Osun,Osogbo,,,6,19,14,6,5,2,0,5,8,1,1.8
+2024/2025,Male,Disabled,WAEC,College of Education,lga,Osogbo,South West,Osun,Osogbo,,,5,15,11,5,4,2,0,4,6,1,1.8
+2024/2025,Male,Disabled,NECO,University,lga,Osogbo,South West,Osun,Osogbo,,,6,19,14,6,5,2,0,5,8,1,1.8
+2024/2025,Male,Disabled,NECO,Polytechnic,lga,Osogbo,South West,Osun,Osogbo,,,3,9,6,3,2,1,0,3,3,1,1.8
+2024/2025,Male,Disabled,NECO,College of Education,lga,Osogbo,South West,Osun,Osogbo,,,2,7,5,2,2,1,0,2,3,0,1.8
+2024/2025,Male,Disabled,NABTEB,University,lga,Osogbo,South West,Osun,Osogbo,,,2,6,4,2,2,1,0,2,2,0,1.8
+2024/2025,Male,Disabled,NABTEB,Polytechnic,lga,Osogbo,South West,Osun,Osogbo,,,1,3,2,1,1,0,0,1,1,0,1.8
+2024/2025,Male,Disabled,NABTEB,College of Education,lga,Osogbo,South West,Osun,Osogbo,,,1,2,2,1,1,0,0,0,1,0,1.8
+2024/2025,Male,ALL,WAEC,University,lga,Ife Central,South West,Osun,Ife Central,,,289,858,623,259,237,100,0,235,349,21,1.8
+2024/2025,Male,ALL,WAEC,Polytechnic,lga,Ife Central,South West,Osun,Ife Central,,,131,390,283,117,108,45,0,107,159,9,1.8
+2024/2025,Male,ALL,WAEC,College of Education,lga,Ife Central,South West,Osun,Ife Central,,,105,312,226,94,87,36,0,86,127,7,1.8
+2024/2025,Male,ALL,NECO,University,lga,Ife Central,South West,Osun,Ife Central,,,135,401,291,121,111,47,0,110,163,10,1.8
+2024/2025,Male,ALL,NECO,Polytechnic,lga,Ife Central,South West,Osun,Ife Central,,,61,182,132,55,51,21,0,50,74,4,1.8
+2024/2025,Male,ALL,NECO,College of Education,lga,Ife Central,South West,Osun,Ife Central,,,49,146,106,44,40,17,0,40,60,4,1.8
+2024/2025,Male,ALL,NABTEB,University,lga,Ife Central,South West,Osun,Ife Central,,,42,125,90,37,34,14,0,35,51,3,1.8
+2024/2025,Male,ALL,NABTEB,Polytechnic,lga,Ife Central,South West,Osun,Ife Central,,,19,57,41,17,16,7,0,16,23,1,1.8
+2024/2025,Male,ALL,NABTEB,College of Education,lga,Ife Central,South West,Osun,Ife Central,,,15,45,33,14,13,5,0,12,19,1,1.8
+2024/2025,Male,Disabled,WAEC,University,lga,Ife Central,South West,Osun,Ife Central,,,19,56,40,17,16,7,0,16,22,1,1.8
+2024/2025,Male,Disabled,WAEC,Polytechnic,lga,Ife Central,South West,Osun,Ife Central,,,9,25,18,8,7,3,0,7,10,1,1.8
+2024/2025,Male,Disabled,WAEC,College of Education,lga,Ife Central,South West,Osun,Ife Central,,,7,20,15,6,6,2,0,5,9,0,1.8
+2024/2025,Male,Disabled,NECO,University,lga,Ife Central,South West,Osun,Ife Central,,,9,26,19,8,7,3,0,7,11,1,1.8
+2024/2025,Male,Disabled,NECO,Polytechnic,lga,Ife Central,South West,Osun,Ife Central,,,4,12,9,4,3,1,0,3,5,1,1.8
+2024/2025,Male,Disabled,NECO,College of Education,lga,Ife Central,South West,Osun,Ife Central,,,3,9,7,3,3,1,0,2,4,0,1.8
+2024/2025,Male,Disabled,NABTEB,University,lga,Ife Central,South West,Osun,Ife Central,,,3,8,6,2,2,1,0,2,4,0,1.8
+2024/2025,Male,Disabled,NABTEB,Polytechnic,lga,Ife Central,South West,Osun,Ife Central,,,1,4,3,1,1,0,0,1,2,0,1.8
+2024/2025,Male,Disabled,NABTEB,College of Education,lga,Ife Central,South West,Osun,Ife Central,,,1,3,2,1,1,0,0,1,1,0,1.8
+2024/2025,Male,ALL,WAEC,University,lga,Ilesha East,South West,Osun,Ilesha East,,,230,683,495,205,189,80,0,188,278,16,1.8
+2024/2025,Male,ALL,WAEC,Polytechnic,lga,Ilesha East,South West,Osun,Ilesha East,,,104,310,225,94,86,36,0,85,126,8,1.8
+2024/2025,Male,ALL,WAEC,College of Education,lga,Ilesha East,South West,Osun,Ilesha East,,,84,248,180,75,68,29,0,68,101,7,1.8
+2024/2025,Male,ALL,NECO,University,lga,Ilesha East,South West,Osun,Ilesha East,,,108,319,232,96,89,37,0,87,131,7,1.8
+2024/2025,Male,ALL,NECO,Polytechnic,lga,Ilesha East,South West,Osun,Ilesha East,,,49,145,105,44,40,17,0,40,59,4,1.8
+2024/2025,Male,ALL,NECO,College of Education,lga,Ilesha East,South West,Osun,Ilesha East,,,39,116,84,35,32,14,0,32,47,3,1.8
+2024/2025,Male,ALL,NABTEB,University,lga,Ilesha East,South West,Osun,Ilesha East,,,33,99,72,30,27,11,0,27,40,3,1.8
+2024/2025,Male,ALL,NABTEB,Polytechnic,lga,Ilesha East,South West,Osun,Ilesha East,,,15,45,33,14,13,5,0,12,19,1,1.8
+2024/2025,Male,ALL,NABTEB,College of Education,lga,Ilesha East,South West,Osun,Ilesha East,,,12,36,26,11,10,4,0,10,15,1,1.8
+2024/2025,Male,Disabled,WAEC,University,lga,Ilesha East,South West,Osun,Ilesha East,,,15,44,32,14,13,5,0,12,18,1,1.8
+2024/2025,Male,Disabled,WAEC,Polytechnic,lga,Ilesha East,South West,Osun,Ilesha East,,,7,20,15,6,6,2,0,5,9,0,1.8
+2024/2025,Male,Disabled,WAEC,College of Education,lga,Ilesha East,South West,Osun,Ilesha East,,,5,16,12,5,5,2,0,4,7,0,1.8
+2024/2025,Male,Disabled,NECO,University,lga,Ilesha East,South West,Osun,Ilesha East,,,7,21,15,6,6,2,0,6,9,0,1.8
+2024/2025,Male,Disabled,NECO,Polytechnic,lga,Ilesha East,South West,Osun,Ilesha East,,,3,9,7,3,3,1,0,2,4,0,1.8
+2024/2025,Male,Disabled,NECO,College of Education,lga,Ilesha East,South West,Osun,Ilesha East,,,3,8,5,2,2,1,0,3,3,0,1.8
+2024/2025,Male,Disabled,NABTEB,University,lga,Ilesha East,South West,Osun,Ilesha East,,,2,6,5,2,2,1,0,1,3,0,1.8
+2024/2025,Male,Disabled,NABTEB,Polytechnic,lga,Ilesha East,South West,Osun,Ilesha East,,,1,3,2,1,1,0,0,1,1,0,1.8
+2024/2025,Male,Disabled,NABTEB,College of Education,lga,Ilesha East,South West,Osun,Ilesha East,,,1,2,2,1,1,0,0,0,1,0,1.8
+2024/2025,Male,ALL,WAEC,University,lga,Ilesha West,South West,Osun,Ilesha West,,,251,745,540,224,206,86,0,205,302,19,1.8
+2024/2025,Male,ALL,WAEC,Polytechnic,lga,Ilesha West,South West,Osun,Ilesha West,,,114,339,246,101,94,39,0,93,139,8,1.8
+2024/2025,Male,ALL,WAEC,College of Education,lga,Ilesha West,South West,Osun,Ilesha West,,,91,271,197,82,75,32,0,74,110,7,1.8
+2024/2025,Male,ALL,NECO,University,lga,Ilesha West,South West,Osun,Ilesha West,,,117,349,253,105,97,41,0,96,141,9,1.8
+2024/2025,Male,ALL,NECO,Polytechnic,lga,Ilesha West,South West,Osun,Ilesha West,,,53,158,115,48,44,18,0,43,64,4,1.8
+2024/2025,Male,ALL,NECO,College of Education,lga,Ilesha West,South West,Osun,Ilesha West,,,43,127,92,38,35,15,0,35,52,3,1.8
+2024/2025,Male,ALL,NABTEB,University,lga,Ilesha West,South West,Osun,Ilesha West,,,36,108,78,32,30,13,0,30,44,2,1.8
+2024/2025,Male,ALL,NABTEB,Polytechnic,lga,Ilesha West,South West,Osun,Ilesha West,,,17,49,36,15,14,6,0,13,20,1,1.8
+2024/2025,Male,ALL,NABTEB,College of Education,lga,Ilesha West,South West,Osun,Ilesha West,,,13,39,29,12,11,5,0,10,17,1,1.8
+2024/2025,Male,Disabled,WAEC,University,lga,Ilesha West,South West,Osun,Ilesha West,,,16,48,35,15,14,6,0,13,20,1,1.8
+2024/2025,Male,Disabled,WAEC,Polytechnic,lga,Ilesha West,South West,Osun,Ilesha West,,,7,22,16,7,6,2,0,6,9,1,1.8
+2024/2025,Male,Disabled,WAEC,College of Education,lga,Ilesha West,South West,Osun,Ilesha West,,,6,18,13,5,5,2,0,5,8,0,1.8
+2024/2025,Male,Disabled,NECO,University,lga,Ilesha West,South West,Osun,Ilesha West,,,8,23,16,7,6,2,0,7,9,1,1.8
+2024/2025,Male,Disabled,NECO,Polytechnic,lga,Ilesha West,South West,Osun,Ilesha West,,,3,10,7,3,3,1,0,3,4,0,1.8
+2024/2025,Male,Disabled,NECO,College of Education,lga,Ilesha West,South West,Osun,Ilesha West,,,3,8,6,3,2,1,0,2,3,1,1.8
+2024/2025,Male,Disabled,NABTEB,University,lga,Ilesha West,South West,Osun,Ilesha West,,,2,7,5,2,2,1,0,2,3,0,1.8
+2024/2025,Male,Disabled,NABTEB,Polytechnic,lga,Ilesha West,South West,Osun,Ilesha West,,,1,3,2,1,1,0,0,1,1,0,1.8
+2024/2025,Male,Disabled,NABTEB,College of Education,lga,Ilesha West,South West,Osun,Ilesha West,,,1,3,2,1,1,0,0,1,1,0,1.8
+2024/2025,Male,ALL,WAEC,University,lga,Ede North,South West,Osun,Ede North,,,286,850,617,256,235,99,0,233,346,20,1.8
+2024/2025,Male,ALL,WAEC,Polytechnic,lga,Ede North,South West,Osun,Ede North,,,130,386,280,116,107,45,0,106,157,9,1.8
+2024/2025,Male,ALL,WAEC,College of Education,lga,Ede North,South West,Osun,Ede North,,,104,309,224,93,86,36,0,85,126,7,1.8
+2024/2025,Male,ALL,NECO,University,lga,Ede North,South West,Osun,Ede North,,,134,397,288,119,110,46,0,109,162,9,1.8
+2024/2025,Male,ALL,NECO,Polytechnic,lga,Ede North,South West,Osun,Ede North,,,61,181,131,55,50,21,0,50,73,5,1.8
+2024/2025,Male,ALL,NECO,College of Education,lga,Ede North,South West,Osun,Ede North,,,49,145,105,44,40,17,0,40,59,4,1.8
+2024/2025,Male,ALL,NABTEB,University,lga,Ede North,South West,Osun,Ede North,,,42,123,89,37,34,14,0,34,50,3,1.8
+2024/2025,Male,ALL,NABTEB,Polytechnic,lga,Ede North,South West,Osun,Ede North,,,19,56,41,17,16,7,0,15,23,1,1.8
+2024/2025,Male,ALL,NABTEB,College of Education,lga,Ede North,South West,Osun,Ede North,,,15,45,33,14,13,5,0,12,19,1,1.8
+2024/2025,Male,Disabled,WAEC,University,lga,Ede North,South West,Osun,Ede North,,,19,55,40,17,16,7,0,15,22,1,1.8
+2024/2025,Male,Disabled,WAEC,Polytechnic,lga,Ede North,South West,Osun,Ede North,,,8,25,18,8,7,3,0,7,10,1,1.8
+2024/2025,Male,Disabled,WAEC,College of Education,lga,Ede North,South West,Osun,Ede North,,,7,20,15,6,6,2,0,5,9,0,1.8
+2024/2025,Male,Disabled,NECO,University,lga,Ede North,South West,Osun,Ede North,,,9,26,19,8,7,3,0,7,11,1,1.8
+2024/2025,Male,Disabled,NECO,Polytechnic,lga,Ede North,South West,Osun,Ede North,,,4,12,9,4,3,1,0,3,5,1,1.8
+2024/2025,Male,Disabled,NECO,College of Education,lga,Ede North,South West,Osun,Ede North,,,3,9,7,3,3,1,0,2,4,0,1.8
+2024/2025,Male,Disabled,NABTEB,University,lga,Ede North,South West,Osun,Ede North,,,3,8,6,2,2,1,0,2,4,0,1.8
+2024/2025,Male,Disabled,NABTEB,Polytechnic,lga,Ede North,South West,Osun,Ede North,,,1,4,3,1,1,0,0,1,2,0,1.8
+2024/2025,Male,Disabled,NABTEB,College of Education,lga,Ede North,South West,Osun,Ede North,,,1,3,2,1,1,0,0,1,1,0,1.8

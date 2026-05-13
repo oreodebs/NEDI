@@ -1,0 +1,541 @@
+session,gender,disability,exam_body,institution_type,loc_level,loc_label,zone,state,lga,ward,school,ss3_total,o_level_candidates,utme_participants,admitted_students,matriculated_students,delayed_transition_students,loss_ss3_to_olevel,loss_olevel_to_utme,loss_utme_to_admitted,loss_admitted_to_matriculated,median_time_to_matriculation_years
+2022/2023,Female,ALL,WAEC,University,lga,Jos North,North Central,Plateau,Jos North,,,252,756,547,229,211,12,0,209,318,18,1.8
+2022/2023,Female,ALL,WAEC,Polytechnic,lga,Jos North,North Central,Plateau,Jos North,,,115,343,249,104,96,5,0,94,145,8,1.8
+2022/2023,Female,ALL,WAEC,College of Education,lga,Jos North,North Central,Plateau,Jos North,,,92,275,199,83,77,4,0,76,116,6,1.8
+2022/2023,Female,ALL,NECO,University,lga,Jos North,North Central,Plateau,Jos North,,,118,353,256,107,99,5,0,97,149,8,1.8
+2022/2023,Female,ALL,NECO,Polytechnic,lga,Jos North,North Central,Plateau,Jos North,,,54,161,116,49,45,2,0,45,67,4,1.8
+2022/2023,Female,ALL,NECO,College of Education,lga,Jos North,North Central,Plateau,Jos North,,,43,129,93,39,36,2,0,36,54,3,1.8
+2022/2023,Female,ALL,NABTEB,University,lga,Jos North,North Central,Plateau,Jos North,,,37,110,79,33,31,2,0,31,46,2,1.8
+2022/2023,Female,ALL,NABTEB,Polytechnic,lga,Jos North,North Central,Plateau,Jos North,,,17,50,36,15,14,1,0,14,21,1,1.8
+2022/2023,Female,ALL,NABTEB,College of Education,lga,Jos North,North Central,Plateau,Jos North,,,13,40,29,12,11,1,0,11,17,1,1.8
+2022/2023,Female,Disabled,WAEC,University,lga,Jos North,North Central,Plateau,Jos North,,,16,49,36,15,14,1,0,13,21,1,1.8
+2022/2023,Female,Disabled,WAEC,Polytechnic,lga,Jos North,North Central,Plateau,Jos North,,,7,22,16,7,6,0,0,6,9,1,1.8
+2022/2023,Female,Disabled,WAEC,College of Education,lga,Jos North,North Central,Plateau,Jos North,,,6,18,13,5,5,0,0,5,8,0,1.8
+2022/2023,Female,Disabled,NECO,University,lga,Jos North,North Central,Plateau,Jos North,,,8,23,17,7,6,0,0,6,10,1,1.8
+2022/2023,Female,Disabled,NECO,Polytechnic,lga,Jos North,North Central,Plateau,Jos North,,,3,10,8,3,3,0,0,2,5,0,1.8
+2022/2023,Female,Disabled,NECO,College of Education,lga,Jos North,North Central,Plateau,Jos North,,,3,8,6,3,2,0,0,2,3,1,1.8
+2022/2023,Female,Disabled,NABTEB,University,lga,Jos North,North Central,Plateau,Jos North,,,2,7,5,2,2,0,0,2,3,0,1.8
+2022/2023,Female,Disabled,NABTEB,Polytechnic,lga,Jos North,North Central,Plateau,Jos North,,,1,3,2,1,1,0,0,1,1,0,1.8
+2022/2023,Female,Disabled,NABTEB,College of Education,lga,Jos North,North Central,Plateau,Jos North,,,1,3,2,1,1,0,0,1,1,0,1.8
+2022/2023,Female,ALL,WAEC,University,lga,Jos South,North Central,Plateau,Jos South,,,495,1486,1075,450,414,23,0,411,625,36,1.8
+2022/2023,Female,ALL,WAEC,Polytechnic,lga,Jos South,North Central,Plateau,Jos South,,,225,675,489,205,188,10,0,186,284,17,1.8
+2022/2023,Female,ALL,WAEC,College of Education,lga,Jos South,North Central,Plateau,Jos South,,,180,540,391,164,150,8,0,149,227,14,1.8
+2022/2023,Female,ALL,NECO,University,lga,Jos South,North Central,Plateau,Jos South,,,232,695,503,211,193,11,0,192,292,18,1.8
+2022/2023,Female,ALL,NECO,Polytechnic,lga,Jos South,North Central,Plateau,Jos South,,,105,316,229,96,88,5,0,87,133,8,1.8
+2022/2023,Female,ALL,NECO,College of Education,lga,Jos South,North Central,Plateau,Jos South,,,84,253,183,77,70,4,0,70,106,7,1.8
+2022/2023,Female,ALL,NABTEB,University,lga,Jos South,North Central,Plateau,Jos South,,,72,216,156,65,60,3,0,60,91,5,1.8
+2022/2023,Female,ALL,NABTEB,Polytechnic,lga,Jos South,North Central,Plateau,Jos South,,,33,98,71,30,27,1,0,27,41,3,1.8
+2022/2023,Female,ALL,NABTEB,College of Education,lga,Jos South,North Central,Plateau,Jos South,,,26,78,57,24,22,1,0,21,33,2,1.8
+2022/2023,Female,Disabled,WAEC,University,lga,Jos South,North Central,Plateau,Jos South,,,32,97,70,29,27,1,0,27,41,2,1.8
+2022/2023,Female,Disabled,WAEC,Polytechnic,lga,Jos South,North Central,Plateau,Jos South,,,15,44,32,13,12,1,0,12,19,1,1.8
+2022/2023,Female,Disabled,WAEC,College of Education,lga,Jos South,North Central,Plateau,Jos South,,,12,35,25,11,10,1,0,10,14,1,1.8
+2022/2023,Female,Disabled,NECO,University,lga,Jos South,North Central,Plateau,Jos South,,,15,45,33,14,13,1,0,12,19,1,1.8
+2022/2023,Female,Disabled,NECO,Polytechnic,lga,Jos South,North Central,Plateau,Jos South,,,7,21,15,6,6,0,0,6,9,0,1.8
+2022/2023,Female,Disabled,NECO,College of Education,lga,Jos South,North Central,Plateau,Jos South,,,5,16,12,5,5,0,0,4,7,0,1.8
+2022/2023,Female,Disabled,NABTEB,University,lga,Jos South,North Central,Plateau,Jos South,,,5,14,10,4,4,0,0,4,6,0,1.8
+2022/2023,Female,Disabled,NABTEB,Polytechnic,lga,Jos South,North Central,Plateau,Jos South,,,2,6,5,2,2,0,0,1,3,0,1.8
+2022/2023,Female,Disabled,NABTEB,College of Education,lga,Jos South,North Central,Plateau,Jos South,,,2,5,4,2,1,0,0,1,2,1,1.8
+2022/2023,Female,ALL,WAEC,University,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,348,1044,756,317,291,16,0,288,439,26,1.8
+2022/2023,Female,ALL,WAEC,Polytechnic,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,158,475,344,144,132,7,0,131,200,12,1.8
+2022/2023,Female,ALL,WAEC,College of Education,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,127,380,275,115,106,6,0,105,160,9,1.8
+2022/2023,Female,ALL,NECO,University,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,163,489,354,148,136,7,0,135,206,12,1.8
+2022/2023,Female,ALL,NECO,Polytechnic,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,74,222,161,67,62,3,0,61,94,5,1.8
+2022/2023,Female,ALL,NECO,College of Education,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,59,178,129,54,49,3,0,49,75,5,1.8
+2022/2023,Female,ALL,NABTEB,University,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,51,152,110,46,42,2,0,42,64,4,1.8
+2022/2023,Female,ALL,NABTEB,Polytechnic,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,23,69,50,21,19,1,0,19,29,2,1.8
+2022/2023,Female,ALL,NABTEB,College of Education,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,18,55,40,17,15,1,0,15,23,2,1.8
+2022/2023,Female,Disabled,WAEC,University,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,23,68,49,21,19,1,0,19,28,2,1.8
+2022/2023,Female,Disabled,WAEC,Polytechnic,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,10,31,22,9,9,0,0,9,13,0,1.8
+2022/2023,Female,Disabled,WAEC,College of Education,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,8,25,18,7,7,0,0,7,11,0,1.8
+2022/2023,Female,Disabled,NECO,University,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,11,32,23,10,9,0,0,9,13,1,1.8
+2022/2023,Female,Disabled,NECO,Polytechnic,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,5,14,10,4,4,0,0,4,6,0,1.8
+2022/2023,Female,Disabled,NECO,College of Education,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,4,12,8,4,3,0,0,4,4,1,1.8
+2022/2023,Female,Disabled,NABTEB,University,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,3,10,7,3,3,0,0,3,4,0,1.8
+2022/2023,Female,Disabled,NABTEB,Polytechnic,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,1,4,3,1,1,0,0,1,2,0,1.8
+2022/2023,Female,Disabled,NABTEB,College of Education,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,1,4,3,1,1,0,0,1,2,0,1.8
+2022/2023,Female,ALL,WAEC,University,lga,Mangu,North Central,Plateau,Mangu,,,427,1281,927,388,357,20,0,354,539,31,1.8
+2022/2023,Female,ALL,WAEC,Polytechnic,lga,Mangu,North Central,Plateau,Mangu,,,194,582,421,177,162,9,0,161,244,15,1.8
+2022/2023,Female,ALL,WAEC,College of Education,lga,Mangu,North Central,Plateau,Mangu,,,155,466,337,141,130,7,0,129,196,11,1.8
+2022/2023,Female,ALL,NECO,University,lga,Mangu,North Central,Plateau,Mangu,,,200,599,434,182,167,9,0,165,252,15,1.8
+2022/2023,Female,ALL,NECO,Polytechnic,lga,Mangu,North Central,Plateau,Mangu,,,91,272,197,83,76,4,0,75,114,7,1.8
+2022/2023,Female,ALL,NECO,College of Education,lga,Mangu,North Central,Plateau,Mangu,,,73,218,158,66,61,3,0,60,92,5,1.8
+2022/2023,Female,ALL,NABTEB,University,lga,Mangu,North Central,Plateau,Mangu,,,62,186,135,56,52,3,0,51,79,4,1.8
+2022/2023,Female,ALL,NABTEB,Polytechnic,lga,Mangu,North Central,Plateau,Mangu,,,28,85,61,26,24,1,0,24,35,2,1.8
+2022/2023,Female,ALL,NABTEB,College of Education,lga,Mangu,North Central,Plateau,Mangu,,,23,68,49,21,19,1,0,19,28,2,1.8
+2022/2023,Female,Disabled,WAEC,University,lga,Mangu,North Central,Plateau,Mangu,,,28,83,60,25,23,1,0,23,35,2,1.8
+2022/2023,Female,Disabled,WAEC,Polytechnic,lga,Mangu,North Central,Plateau,Mangu,,,13,38,27,11,11,1,0,11,16,0,1.8
+2022/2023,Female,Disabled,WAEC,College of Education,lga,Mangu,North Central,Plateau,Mangu,,,10,30,22,9,8,0,0,8,13,1,1.8
+2022/2023,Female,Disabled,NECO,University,lga,Mangu,North Central,Plateau,Mangu,,,13,39,28,12,11,1,0,11,16,1,1.8
+2022/2023,Female,Disabled,NECO,Polytechnic,lga,Mangu,North Central,Plateau,Mangu,,,6,18,13,5,5,0,0,5,8,0,1.8
+2022/2023,Female,Disabled,NECO,College of Education,lga,Mangu,North Central,Plateau,Mangu,,,5,14,10,4,4,0,0,4,6,0,1.8
+2022/2023,Female,Disabled,NABTEB,University,lga,Mangu,North Central,Plateau,Mangu,,,4,12,9,4,3,0,0,3,5,1,1.8
+2022/2023,Female,Disabled,NABTEB,Polytechnic,lga,Mangu,North Central,Plateau,Mangu,,,2,5,4,2,2,0,0,1,2,0,1.8
+2022/2023,Female,Disabled,NABTEB,College of Education,lga,Mangu,North Central,Plateau,Mangu,,,1,4,3,1,1,0,0,1,2,0,1.8
+2022/2023,Female,ALL,WAEC,University,lga,Pankshin,North Central,Plateau,Pankshin,,,481,1442,1043,437,402,22,0,399,606,35,1.8
+2022/2023,Female,ALL,WAEC,Polytechnic,lga,Pankshin,North Central,Plateau,Pankshin,,,219,655,474,199,183,10,0,181,275,16,1.8
+2022/2023,Female,ALL,WAEC,College of Education,lga,Pankshin,North Central,Plateau,Pankshin,,,175,524,379,159,146,8,0,145,220,13,1.8
+2022/2023,Female,ALL,NECO,University,lga,Pankshin,North Central,Plateau,Pankshin,,,225,675,488,204,188,10,0,187,284,16,1.8
+2022/2023,Female,ALL,NECO,Polytechnic,lga,Pankshin,North Central,Plateau,Pankshin,,,102,307,222,93,85,5,0,85,129,8,1.8
+2022/2023,Female,ALL,NECO,College of Education,lga,Pankshin,North Central,Plateau,Pankshin,,,82,245,177,74,68,4,0,68,103,6,1.8
+2022/2023,Female,ALL,NABTEB,University,lga,Pankshin,North Central,Plateau,Pankshin,,,70,209,151,63,58,3,0,58,88,5,1.8
+2022/2023,Female,ALL,NABTEB,Polytechnic,lga,Pankshin,North Central,Plateau,Pankshin,,,32,95,69,29,27,1,0,26,40,2,1.8
+2022/2023,Female,ALL,NABTEB,College of Education,lga,Pankshin,North Central,Plateau,Pankshin,,,25,76,55,23,21,1,0,21,32,2,1.8
+2022/2023,Female,Disabled,WAEC,University,lga,Pankshin,North Central,Plateau,Pankshin,,,31,94,68,28,26,1,0,26,40,2,1.8
+2022/2023,Female,Disabled,WAEC,Polytechnic,lga,Pankshin,North Central,Plateau,Pankshin,,,14,43,31,13,12,1,0,12,18,1,1.8
+2022/2023,Female,Disabled,WAEC,College of Education,lga,Pankshin,North Central,Plateau,Pankshin,,,11,34,25,10,9,0,0,9,15,1,1.8
+2022/2023,Female,Disabled,NECO,University,lga,Pankshin,North Central,Plateau,Pankshin,,,15,44,32,13,12,1,0,12,19,1,1.8
+2022/2023,Female,Disabled,NECO,Polytechnic,lga,Pankshin,North Central,Plateau,Pankshin,,,7,20,14,6,6,0,0,6,8,0,1.8
+2022/2023,Female,Disabled,NECO,College of Education,lga,Pankshin,North Central,Plateau,Pankshin,,,5,16,12,5,4,0,0,4,7,1,1.8
+2022/2023,Female,Disabled,NABTEB,University,lga,Pankshin,North Central,Plateau,Pankshin,,,5,14,10,4,4,0,0,4,6,0,1.8
+2022/2023,Female,Disabled,NABTEB,Polytechnic,lga,Pankshin,North Central,Plateau,Pankshin,,,2,6,4,2,2,0,0,2,2,0,1.8
+2022/2023,Female,Disabled,NABTEB,College of Education,lga,Pankshin,North Central,Plateau,Pankshin,,,2,5,4,1,1,0,0,1,3,0,1.8
+2022/2023,Male,ALL,WAEC,University,lga,Jos North,North Central,Plateau,Jos North,,,255,764,553,232,213,12,0,211,321,19,1.8
+2022/2023,Male,ALL,WAEC,Polytechnic,lga,Jos North,North Central,Plateau,Jos North,,,116,347,251,105,97,5,0,96,146,8,1.8
+2022/2023,Male,ALL,WAEC,College of Education,lga,Jos North,North Central,Plateau,Jos North,,,93,278,201,84,78,4,0,77,117,6,1.8
+2022/2023,Male,ALL,NECO,University,lga,Jos North,North Central,Plateau,Jos North,,,119,357,259,108,100,6,0,98,151,8,1.8
+2022/2023,Male,ALL,NECO,Polytechnic,lga,Jos North,North Central,Plateau,Jos North,,,54,162,118,49,45,2,0,44,69,4,1.8
+2022/2023,Male,ALL,NECO,College of Education,lga,Jos North,North Central,Plateau,Jos North,,,43,130,94,39,36,2,0,36,55,3,1.8
+2022/2023,Male,ALL,NABTEB,University,lga,Jos North,North Central,Plateau,Jos North,,,37,111,80,34,31,2,0,31,46,3,1.8
+2022/2023,Male,ALL,NABTEB,Polytechnic,lga,Jos North,North Central,Plateau,Jos North,,,17,50,36,15,14,1,0,14,21,1,1.8
+2022/2023,Male,ALL,NABTEB,College of Education,lga,Jos North,North Central,Plateau,Jos North,,,13,40,29,12,11,1,0,11,17,1,1.8
+2022/2023,Male,Disabled,WAEC,University,lga,Jos North,North Central,Plateau,Jos North,,,17,50,36,15,14,1,0,14,21,1,1.8
+2022/2023,Male,Disabled,WAEC,Polytechnic,lga,Jos North,North Central,Plateau,Jos North,,,8,23,16,7,6,0,0,7,9,1,1.8
+2022/2023,Male,Disabled,WAEC,College of Education,lga,Jos North,North Central,Plateau,Jos North,,,6,18,13,5,5,0,0,5,8,0,1.8
+2022/2023,Male,Disabled,NECO,University,lga,Jos North,North Central,Plateau,Jos North,,,8,23,17,7,6,0,0,6,10,1,1.8
+2022/2023,Male,Disabled,NECO,Polytechnic,lga,Jos North,North Central,Plateau,Jos North,,,4,11,8,3,3,0,0,3,5,0,1.8
+2022/2023,Male,Disabled,NECO,College of Education,lga,Jos North,North Central,Plateau,Jos North,,,3,8,6,3,2,0,0,2,3,1,1.8
+2022/2023,Male,Disabled,NABTEB,University,lga,Jos North,North Central,Plateau,Jos North,,,2,7,5,2,2,0,0,2,3,0,1.8
+2022/2023,Male,Disabled,NABTEB,Polytechnic,lga,Jos North,North Central,Plateau,Jos North,,,1,3,2,1,1,0,0,1,1,0,1.8
+2022/2023,Male,Disabled,NABTEB,College of Education,lga,Jos North,North Central,Plateau,Jos North,,,1,3,2,1,1,0,0,1,1,0,1.8
+2022/2023,Male,ALL,WAEC,University,lga,Jos South,North Central,Plateau,Jos South,,,501,1503,1087,456,418,23,0,416,631,38,1.8
+2022/2023,Male,ALL,WAEC,Polytechnic,lga,Jos South,North Central,Plateau,Jos South,,,228,683,494,207,190,10,0,189,287,17,1.8
+2022/2023,Male,ALL,WAEC,College of Education,lga,Jos South,North Central,Plateau,Jos South,,,182,546,395,166,152,8,0,151,229,14,1.8
+2022/2023,Male,ALL,NECO,University,lga,Jos South,North Central,Plateau,Jos South,,,234,703,509,213,196,11,0,194,296,17,1.8
+2022/2023,Male,ALL,NECO,Polytechnic,lga,Jos South,North Central,Plateau,Jos South,,,107,320,231,97,89,5,0,89,134,8,1.8
+2022/2023,Male,ALL,NECO,College of Education,lga,Jos South,North Central,Plateau,Jos South,,,85,256,185,77,71,4,0,71,108,6,1.8
+2022/2023,Male,ALL,NABTEB,University,lga,Jos South,North Central,Plateau,Jos South,,,73,218,158,66,61,3,0,60,92,5,1.8
+2022/2023,Male,ALL,NABTEB,Polytechnic,lga,Jos South,North Central,Plateau,Jos South,,,33,99,72,30,28,2,0,27,42,2,1.8
+2022/2023,Male,ALL,NABTEB,College of Education,lga,Jos South,North Central,Plateau,Jos South,,,26,79,57,24,22,1,0,22,33,2,1.8
+2022/2023,Male,Disabled,WAEC,University,lga,Jos South,North Central,Plateau,Jos South,,,33,98,71,30,27,1,0,27,41,3,1.8
+2022/2023,Male,Disabled,WAEC,Polytechnic,lga,Jos South,North Central,Plateau,Jos South,,,15,44,32,13,12,1,0,12,19,1,1.8
+2022/2023,Male,Disabled,WAEC,College of Education,lga,Jos South,North Central,Plateau,Jos South,,,12,36,26,11,10,1,0,10,15,1,1.8
+2022/2023,Male,Disabled,NECO,University,lga,Jos South,North Central,Plateau,Jos South,,,15,46,33,14,13,1,0,13,19,1,1.8
+2022/2023,Male,Disabled,NECO,Polytechnic,lga,Jos South,North Central,Plateau,Jos South,,,7,21,15,6,6,0,0,6,9,0,1.8
+2022/2023,Male,Disabled,NECO,College of Education,lga,Jos South,North Central,Plateau,Jos South,,,6,17,12,5,5,0,0,5,7,0,1.8
+2022/2023,Male,Disabled,NABTEB,University,lga,Jos South,North Central,Plateau,Jos South,,,5,14,10,4,4,0,0,4,6,0,1.8
+2022/2023,Male,Disabled,NABTEB,Polytechnic,lga,Jos South,North Central,Plateau,Jos South,,,2,6,5,2,2,0,0,1,3,0,1.8
+2022/2023,Male,Disabled,NABTEB,College of Education,lga,Jos South,North Central,Plateau,Jos South,,,2,5,4,2,1,0,0,1,2,1,1.8
+2022/2023,Male,ALL,WAEC,University,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,352,1057,765,320,294,16,0,292,445,26,1.8
+2022/2023,Male,ALL,WAEC,Polytechnic,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,160,480,348,146,134,7,0,132,202,12,1.8
+2022/2023,Male,ALL,WAEC,College of Education,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,128,384,278,116,107,6,0,106,162,9,1.8
+2022/2023,Male,ALL,NECO,University,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,165,494,358,150,138,8,0,136,208,12,1.8
+2022/2023,Male,ALL,NECO,Polytechnic,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,75,225,163,68,63,3,0,62,95,5,1.8
+2022/2023,Male,ALL,NECO,College of Education,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,60,180,130,54,50,3,0,50,76,4,1.8
+2022/2023,Male,ALL,NABTEB,University,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,51,153,111,46,43,2,0,42,65,3,1.8
+2022/2023,Male,ALL,NABTEB,Polytechnic,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,23,70,50,21,19,1,0,20,29,2,1.8
+2022/2023,Male,ALL,NABTEB,College of Education,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,19,56,40,17,16,1,0,16,23,1,1.8
+2022/2023,Male,Disabled,WAEC,University,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,23,69,50,21,19,1,0,19,29,2,1.8
+2022/2023,Male,Disabled,WAEC,Polytechnic,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,10,31,23,9,9,0,0,8,14,0,1.8
+2022/2023,Male,Disabled,WAEC,College of Education,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,8,25,18,8,7,0,0,7,10,1,1.8
+2022/2023,Male,Disabled,NECO,University,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,11,32,23,10,9,0,0,9,13,1,1.8
+2022/2023,Male,Disabled,NECO,Polytechnic,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,5,15,11,4,4,0,0,4,7,0,1.8
+2022/2023,Male,Disabled,NECO,College of Education,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,4,12,8,4,3,0,0,4,4,1,1.8
+2022/2023,Male,Disabled,NABTEB,University,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,3,10,7,3,3,0,0,3,4,0,1.8
+2022/2023,Male,Disabled,NABTEB,Polytechnic,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,2,5,3,1,1,0,0,2,2,0,1.8
+2022/2023,Male,Disabled,NABTEB,College of Education,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,1,4,3,1,1,0,0,1,2,0,1.8
+2022/2023,Male,ALL,WAEC,University,lga,Mangu,North Central,Plateau,Mangu,,,432,1296,938,393,361,20,0,358,545,32,1.8
+2022/2023,Male,ALL,WAEC,Polytechnic,lga,Mangu,North Central,Plateau,Mangu,,,196,589,426,179,164,9,0,163,247,15,1.8
+2022/2023,Male,ALL,WAEC,College of Education,lga,Mangu,North Central,Plateau,Mangu,,,157,471,341,143,131,7,0,130,198,12,1.8
+2022/2023,Male,ALL,NECO,University,lga,Mangu,North Central,Plateau,Mangu,,,202,606,439,184,169,9,0,167,255,15,1.8
+2022/2023,Male,ALL,NECO,Polytechnic,lga,Mangu,North Central,Plateau,Mangu,,,92,276,199,84,77,4,0,77,115,7,1.8
+2022/2023,Male,ALL,NECO,College of Education,lga,Mangu,North Central,Plateau,Mangu,,,73,220,160,67,61,3,0,60,93,6,1.8
+2022/2023,Male,ALL,NABTEB,University,lga,Mangu,North Central,Plateau,Mangu,,,63,188,136,57,52,3,0,52,79,5,1.8
+2022/2023,Male,ALL,NABTEB,Polytechnic,lga,Mangu,North Central,Plateau,Mangu,,,29,86,62,26,24,1,0,24,36,2,1.8
+2022/2023,Male,ALL,NABTEB,College of Education,lga,Mangu,North Central,Plateau,Mangu,,,23,68,49,21,19,1,0,19,28,2,1.8
+2022/2023,Male,Disabled,WAEC,University,lga,Mangu,North Central,Plateau,Mangu,,,28,84,61,26,23,1,0,23,35,3,1.8
+2022/2023,Male,Disabled,WAEC,Polytechnic,lga,Mangu,North Central,Plateau,Mangu,,,13,38,28,12,11,1,0,10,16,1,1.8
+2022/2023,Male,Disabled,WAEC,College of Education,lga,Mangu,North Central,Plateau,Mangu,,,10,31,22,9,9,0,0,9,13,0,1.8
+2022/2023,Male,Disabled,NECO,University,lga,Mangu,North Central,Plateau,Mangu,,,13,39,29,12,11,1,0,10,17,1,1.8
+2022/2023,Male,Disabled,NECO,Polytechnic,lga,Mangu,North Central,Plateau,Mangu,,,6,18,13,5,5,0,0,5,8,0,1.8
+2022/2023,Male,Disabled,NECO,College of Education,lga,Mangu,North Central,Plateau,Mangu,,,5,14,10,4,4,0,0,4,6,0,1.8
+2022/2023,Male,Disabled,NABTEB,University,lga,Mangu,North Central,Plateau,Mangu,,,4,12,9,4,3,0,0,3,5,1,1.8
+2022/2023,Male,Disabled,NABTEB,Polytechnic,lga,Mangu,North Central,Plateau,Mangu,,,2,6,4,2,2,0,0,2,2,0,1.8
+2022/2023,Male,Disabled,NABTEB,College of Education,lga,Mangu,North Central,Plateau,Mangu,,,1,4,3,1,1,0,0,1,2,0,1.8
+2022/2023,Male,ALL,WAEC,University,lga,Pankshin,North Central,Plateau,Pankshin,,,486,1458,1055,442,406,22,0,403,613,36,1.8
+2022/2023,Male,ALL,WAEC,Polytechnic,lga,Pankshin,North Central,Plateau,Pankshin,,,221,663,480,201,185,10,0,183,279,16,1.8
+2022/2023,Male,ALL,WAEC,College of Education,lga,Pankshin,North Central,Plateau,Pankshin,,,177,530,384,161,148,8,0,146,223,13,1.8
+2022/2023,Male,ALL,NECO,University,lga,Pankshin,North Central,Plateau,Pankshin,,,227,682,494,207,190,10,0,188,287,17,1.8
+2022/2023,Male,ALL,NECO,Polytechnic,lga,Pankshin,North Central,Plateau,Pankshin,,,103,310,224,94,86,5,0,86,130,8,1.8
+2022/2023,Male,ALL,NECO,College of Education,lga,Pankshin,North Central,Plateau,Pankshin,,,83,248,180,75,69,4,0,68,105,6,1.8
+2022/2023,Male,ALL,NABTEB,University,lga,Pankshin,North Central,Plateau,Pankshin,,,71,212,153,64,59,3,0,59,89,5,1.8
+2022/2023,Male,ALL,NABTEB,Polytechnic,lga,Pankshin,North Central,Plateau,Pankshin,,,32,96,70,29,27,1,0,26,41,2,1.8
+2022/2023,Male,ALL,NABTEB,College of Education,lga,Pankshin,North Central,Plateau,Pankshin,,,26,77,56,23,21,1,0,21,33,2,1.8
+2022/2023,Male,Disabled,WAEC,University,lga,Pankshin,North Central,Plateau,Pankshin,,,32,95,69,29,26,1,0,26,40,3,1.8
+2022/2023,Male,Disabled,WAEC,Polytechnic,lga,Pankshin,North Central,Plateau,Pankshin,,,14,43,31,13,12,1,0,12,18,1,1.8
+2022/2023,Male,Disabled,WAEC,College of Education,lga,Pankshin,North Central,Plateau,Pankshin,,,11,34,25,10,10,1,0,9,15,0,1.8
+2022/2023,Male,Disabled,NECO,University,lga,Pankshin,North Central,Plateau,Pankshin,,,15,44,32,13,12,1,0,12,19,1,1.8
+2022/2023,Male,Disabled,NECO,Polytechnic,lga,Pankshin,North Central,Plateau,Pankshin,,,7,20,15,6,6,0,0,5,9,0,1.8
+2022/2023,Male,Disabled,NECO,College of Education,lga,Pankshin,North Central,Plateau,Pankshin,,,5,16,12,5,4,0,0,4,7,1,1.8
+2022/2023,Male,Disabled,NABTEB,University,lga,Pankshin,North Central,Plateau,Pankshin,,,5,14,10,4,4,0,0,4,6,0,1.8
+2022/2023,Male,Disabled,NABTEB,Polytechnic,lga,Pankshin,North Central,Plateau,Pankshin,,,2,6,5,2,2,0,0,1,3,0,1.8
+2022/2023,Male,Disabled,NABTEB,College of Education,lga,Pankshin,North Central,Plateau,Pankshin,,,2,5,4,2,1,0,0,1,2,1,1.8
+2023/2024,Female,ALL,WAEC,University,lga,Jos North,North Central,Plateau,Jos North,,,266,784,571,244,225,12,0,213,327,19,1.8
+2023/2024,Female,ALL,WAEC,Polytechnic,lga,Jos North,North Central,Plateau,Jos North,,,121,356,260,111,102,6,0,96,149,9,1.8
+2023/2024,Female,ALL,WAEC,College of Education,lga,Jos North,North Central,Plateau,Jos North,,,97,285,208,89,82,5,0,77,119,7,1.8
+2023/2024,Female,ALL,NECO,University,lga,Jos North,North Central,Plateau,Jos North,,,124,367,267,114,105,6,0,100,153,9,1.8
+2023/2024,Female,ALL,NECO,Polytechnic,lga,Jos North,North Central,Plateau,Jos North,,,57,167,121,52,48,3,0,46,69,4,1.8
+2023/2024,Female,ALL,NECO,College of Education,lga,Jos North,North Central,Plateau,Jos North,,,45,133,97,42,38,2,0,36,55,4,1.8
+2023/2024,Female,ALL,NABTEB,University,lga,Jos North,North Central,Plateau,Jos North,,,39,114,83,35,33,2,0,31,48,2,1.8
+2023/2024,Female,ALL,NABTEB,Polytechnic,lga,Jos North,North Central,Plateau,Jos North,,,18,52,38,16,15,1,0,14,22,1,1.8
+2023/2024,Female,ALL,NABTEB,College of Education,lga,Jos North,North Central,Plateau,Jos North,,,14,41,30,13,12,1,0,11,17,1,1.8
+2023/2024,Female,Disabled,WAEC,University,lga,Jos North,North Central,Plateau,Jos North,,,17,51,37,16,15,1,0,14,21,1,1.8
+2023/2024,Female,Disabled,WAEC,Polytechnic,lga,Jos North,North Central,Plateau,Jos North,,,8,23,17,7,7,0,0,6,10,0,1.8
+2023/2024,Female,Disabled,WAEC,College of Education,lga,Jos North,North Central,Plateau,Jos North,,,6,19,14,6,5,0,0,5,8,1,1.8
+2023/2024,Female,Disabled,NECO,University,lga,Jos North,North Central,Plateau,Jos North,,,8,24,17,7,7,0,0,7,10,0,1.8
+2023/2024,Female,Disabled,NECO,Polytechnic,lga,Jos North,North Central,Plateau,Jos North,,,4,11,8,3,3,0,0,3,5,0,1.8
+2023/2024,Female,Disabled,NECO,College of Education,lga,Jos North,North Central,Plateau,Jos North,,,3,9,6,3,2,0,0,3,3,1,1.8
+2023/2024,Female,Disabled,NABTEB,University,lga,Jos North,North Central,Plateau,Jos North,,,3,7,5,2,2,0,0,2,3,0,1.8
+2023/2024,Female,Disabled,NABTEB,Polytechnic,lga,Jos North,North Central,Plateau,Jos North,,,1,3,2,1,1,0,0,1,1,0,1.8
+2023/2024,Female,Disabled,NABTEB,College of Education,lga,Jos North,North Central,Plateau,Jos North,,,1,3,2,1,1,0,0,1,1,0,1.8
+2023/2024,Female,ALL,WAEC,University,lga,Jos South,North Central,Plateau,Jos South,,,522,1542,1123,481,443,24,0,419,642,38,1.8
+2023/2024,Female,ALL,WAEC,Polytechnic,lga,Jos South,North Central,Plateau,Jos South,,,237,701,510,219,201,11,0,191,291,18,1.8
+2023/2024,Female,ALL,WAEC,College of Education,lga,Jos South,North Central,Plateau,Jos South,,,190,561,408,175,161,9,0,153,233,14,1.8
+2023/2024,Female,ALL,NECO,University,lga,Jos South,North Central,Plateau,Jos South,,,244,721,525,225,207,11,0,196,300,18,1.8
+2023/2024,Female,ALL,NECO,Polytechnic,lga,Jos South,North Central,Plateau,Jos South,,,111,328,239,102,94,5,0,89,137,8,1.8
+2023/2024,Female,ALL,NECO,College of Education,lga,Jos South,North Central,Plateau,Jos South,,,89,262,191,82,75,4,0,71,109,7,1.8
+2023/2024,Female,ALL,NABTEB,University,lga,Jos South,North Central,Plateau,Jos South,,,76,224,163,70,64,4,0,61,93,6,1.8
+2023/2024,Female,ALL,NABTEB,Polytechnic,lga,Jos South,North Central,Plateau,Jos South,,,34,102,74,32,29,2,0,28,42,3,1.8
+2023/2024,Female,ALL,NABTEB,College of Education,lga,Jos South,North Central,Plateau,Jos South,,,28,81,59,25,23,1,0,22,34,2,1.8
+2023/2024,Female,Disabled,WAEC,University,lga,Jos South,North Central,Plateau,Jos South,,,34,100,73,31,29,2,0,27,42,2,1.8
+2023/2024,Female,Disabled,WAEC,Polytechnic,lga,Jos South,North Central,Plateau,Jos South,,,15,46,33,14,13,1,0,13,19,1,1.8
+2023/2024,Female,Disabled,WAEC,College of Education,lga,Jos South,North Central,Plateau,Jos South,,,12,36,27,11,10,1,0,9,16,1,1.8
+2023/2024,Female,Disabled,NECO,University,lga,Jos South,North Central,Plateau,Jos South,,,16,47,34,15,13,1,0,13,19,2,1.8
+2023/2024,Female,Disabled,NECO,Polytechnic,lga,Jos South,North Central,Plateau,Jos South,,,7,21,16,7,6,0,0,5,9,1,1.8
+2023/2024,Female,Disabled,NECO,College of Education,lga,Jos South,North Central,Plateau,Jos South,,,6,17,12,5,5,0,0,5,7,0,1.8
+2023/2024,Female,Disabled,NABTEB,University,lga,Jos South,North Central,Plateau,Jos South,,,5,15,11,5,4,0,0,4,6,1,1.8
+2023/2024,Female,Disabled,NABTEB,Polytechnic,lga,Jos South,North Central,Plateau,Jos South,,,2,7,5,2,2,0,0,2,3,0,1.8
+2023/2024,Female,Disabled,NABTEB,College of Education,lga,Jos South,North Central,Plateau,Jos South,,,2,5,4,2,2,0,0,1,2,0,1.8
+2023/2024,Female,ALL,WAEC,University,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,367,1084,789,338,311,17,0,295,451,27,1.8
+2023/2024,Female,ALL,WAEC,Polytechnic,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,167,493,359,154,142,8,0,134,205,12,1.8
+2023/2024,Female,ALL,WAEC,College of Education,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,134,394,287,123,113,6,0,107,164,10,1.8
+2023/2024,Female,ALL,NECO,University,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,172,507,369,158,146,8,0,138,211,12,1.8
+2023/2024,Female,ALL,NECO,Polytechnic,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,78,231,168,72,66,4,0,63,96,6,1.8
+2023/2024,Female,ALL,NECO,College of Education,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,62,184,134,57,53,3,0,50,77,4,1.8
+2023/2024,Female,ALL,NABTEB,University,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,53,157,115,49,45,2,0,42,66,4,1.8
+2023/2024,Female,ALL,NABTEB,Polytechnic,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,24,72,52,22,21,1,0,20,30,1,1.8
+2023/2024,Female,ALL,NABTEB,College of Education,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,19,57,42,18,16,1,0,15,24,2,1.8
+2023/2024,Female,Disabled,WAEC,University,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,24,70,51,22,20,1,0,19,29,2,1.8
+2023/2024,Female,Disabled,WAEC,Polytechnic,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,11,32,23,10,9,0,0,9,13,1,1.8
+2023/2024,Female,Disabled,WAEC,College of Education,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,9,26,19,8,7,0,0,7,11,1,1.8
+2023/2024,Female,Disabled,NECO,University,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,11,33,24,10,9,0,0,9,14,1,1.8
+2023/2024,Female,Disabled,NECO,Polytechnic,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,5,15,11,5,4,0,0,4,6,1,1.8
+2023/2024,Female,Disabled,NECO,College of Education,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,4,12,9,4,3,0,0,3,5,1,1.8
+2023/2024,Female,Disabled,NABTEB,University,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,3,10,7,3,3,0,0,3,4,0,1.8
+2023/2024,Female,Disabled,NABTEB,Polytechnic,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,2,5,3,1,1,0,0,2,2,0,1.8
+2023/2024,Female,Disabled,NABTEB,College of Education,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,1,4,3,1,1,0,0,1,2,0,1.8
+2023/2024,Female,ALL,WAEC,University,lga,Mangu,North Central,Plateau,Mangu,,,450,1330,968,415,382,21,0,362,553,33,1.8
+2023/2024,Female,ALL,WAEC,Polytechnic,lga,Mangu,North Central,Plateau,Mangu,,,205,604,440,188,174,10,0,164,252,14,1.8
+2023/2024,Female,ALL,WAEC,College of Education,lga,Mangu,North Central,Plateau,Mangu,,,164,484,352,151,139,8,0,132,201,12,1.8
+2023/2024,Female,ALL,NECO,University,lga,Mangu,North Central,Plateau,Mangu,,,211,622,453,194,179,10,0,169,259,15,1.8
+2023/2024,Female,ALL,NECO,Polytechnic,lga,Mangu,North Central,Plateau,Mangu,,,96,283,206,88,81,4,0,77,118,7,1.8
+2023/2024,Female,ALL,NECO,College of Education,lga,Mangu,North Central,Plateau,Mangu,,,77,226,165,71,65,4,0,61,94,6,1.8
+2023/2024,Female,ALL,NABTEB,University,lga,Mangu,North Central,Plateau,Mangu,,,65,193,141,60,55,3,0,52,81,5,1.8
+2023/2024,Female,ALL,NABTEB,Polytechnic,lga,Mangu,North Central,Plateau,Mangu,,,30,88,64,27,25,1,0,24,37,2,1.8
+2023/2024,Female,ALL,NABTEB,College of Education,lga,Mangu,North Central,Plateau,Mangu,,,24,70,51,22,20,1,0,19,29,2,1.8
+2023/2024,Female,Disabled,WAEC,University,lga,Mangu,North Central,Plateau,Mangu,,,29,86,63,27,25,1,0,23,36,2,1.8
+2023/2024,Female,Disabled,WAEC,Polytechnic,lga,Mangu,North Central,Plateau,Mangu,,,13,39,29,12,11,1,0,10,17,1,1.8
+2023/2024,Female,Disabled,WAEC,College of Education,lga,Mangu,North Central,Plateau,Mangu,,,11,31,23,10,9,0,0,8,13,1,1.8
+2023/2024,Female,Disabled,NECO,University,lga,Mangu,North Central,Plateau,Mangu,,,14,40,29,13,12,1,0,11,16,1,1.8
+2023/2024,Female,Disabled,NECO,Polytechnic,lga,Mangu,North Central,Plateau,Mangu,,,6,18,13,6,5,0,0,5,7,1,1.8
+2023/2024,Female,Disabled,NECO,College of Education,lga,Mangu,North Central,Plateau,Mangu,,,5,15,11,5,4,0,0,4,6,1,1.8
+2023/2024,Female,Disabled,NABTEB,University,lga,Mangu,North Central,Plateau,Mangu,,,4,13,9,4,4,0,0,4,5,0,1.8
+2023/2024,Female,Disabled,NABTEB,Polytechnic,lga,Mangu,North Central,Plateau,Mangu,,,2,6,4,2,2,0,0,2,2,0,1.8
+2023/2024,Female,Disabled,NABTEB,College of Education,lga,Mangu,North Central,Plateau,Mangu,,,2,5,3,1,1,0,0,2,2,0,1.8
+2023/2024,Female,ALL,WAEC,University,lga,Pankshin,North Central,Plateau,Pankshin,,,507,1497,1090,466,430,24,0,407,624,36,1.8
+2023/2024,Female,ALL,WAEC,Polytechnic,lga,Pankshin,North Central,Plateau,Pankshin,,,230,680,495,212,195,11,0,185,283,17,1.8
+2023/2024,Female,ALL,WAEC,College of Education,lga,Pankshin,North Central,Plateau,Pankshin,,,184,544,396,170,156,9,0,148,226,14,1.8
+2023/2024,Female,ALL,NECO,University,lga,Pankshin,North Central,Plateau,Pankshin,,,237,700,510,218,201,11,0,190,292,17,1.8
+2023/2024,Female,ALL,NECO,Polytechnic,lga,Pankshin,North Central,Plateau,Pankshin,,,108,318,232,99,91,5,0,86,133,8,1.8
+2023/2024,Female,ALL,NECO,College of Education,lga,Pankshin,North Central,Plateau,Pankshin,,,86,255,185,79,73,4,0,70,106,6,1.8
+2023/2024,Female,ALL,NABTEB,University,lga,Pankshin,North Central,Plateau,Pankshin,,,74,217,158,68,62,3,0,59,90,6,1.8
+2023/2024,Female,ALL,NABTEB,Polytechnic,lga,Pankshin,North Central,Plateau,Pankshin,,,33,99,72,31,28,2,0,27,41,3,1.8
+2023/2024,Female,ALL,NABTEB,College of Education,lga,Pankshin,North Central,Plateau,Pankshin,,,27,79,58,25,23,1,0,21,33,2,1.8
+2023/2024,Female,Disabled,WAEC,University,lga,Pankshin,North Central,Plateau,Pankshin,,,33,97,71,30,28,2,0,26,41,2,1.8
+2023/2024,Female,Disabled,WAEC,Polytechnic,lga,Pankshin,North Central,Plateau,Pankshin,,,15,44,32,14,13,1,0,12,18,1,1.8
+2023/2024,Female,Disabled,WAEC,College of Education,lga,Pankshin,North Central,Plateau,Pankshin,,,12,35,26,11,10,1,0,9,15,1,1.8
+2023/2024,Female,Disabled,NECO,University,lga,Pankshin,North Central,Plateau,Pankshin,,,15,46,33,14,13,1,0,13,19,1,1.8
+2023/2024,Female,Disabled,NECO,Polytechnic,lga,Pankshin,North Central,Plateau,Pankshin,,,7,21,15,6,6,0,0,6,9,0,1.8
+2023/2024,Female,Disabled,NECO,College of Education,lga,Pankshin,North Central,Plateau,Pankshin,,,6,17,12,5,5,0,0,5,7,0,1.8
+2023/2024,Female,Disabled,NABTEB,University,lga,Pankshin,North Central,Plateau,Pankshin,,,5,14,10,4,4,0,0,4,6,0,1.8
+2023/2024,Female,Disabled,NABTEB,Polytechnic,lga,Pankshin,North Central,Plateau,Pankshin,,,2,6,5,2,2,0,0,1,3,0,1.8
+2023/2024,Female,Disabled,NABTEB,College of Education,lga,Pankshin,North Central,Plateau,Pankshin,,,2,5,4,2,1,0,0,1,2,1,1.8
+2023/2024,Male,ALL,WAEC,University,lga,Jos North,North Central,Plateau,Jos North,,,269,794,578,247,228,13,0,216,331,19,1.8
+2023/2024,Male,ALL,WAEC,Polytechnic,lga,Jos North,North Central,Plateau,Jos North,,,122,361,263,112,104,6,0,98,151,8,1.8
+2023/2024,Male,ALL,WAEC,College of Education,lga,Jos North,North Central,Plateau,Jos North,,,98,289,210,90,83,5,0,79,120,7,1.8
+2023/2024,Male,ALL,NECO,University,lga,Jos North,North Central,Plateau,Jos North,,,126,371,270,116,107,6,0,101,154,9,1.8
+2023/2024,Male,ALL,NECO,Polytechnic,lga,Jos North,North Central,Plateau,Jos North,,,57,169,123,53,48,3,0,46,70,5,1.8
+2023/2024,Male,ALL,NECO,College of Education,lga,Jos North,North Central,Plateau,Jos North,,,46,135,98,42,39,2,0,37,56,3,1.8
+2023/2024,Male,ALL,NABTEB,University,lga,Jos North,North Central,Plateau,Jos North,,,39,115,84,36,33,2,0,31,48,3,1.8
+2023/2024,Male,ALL,NABTEB,Polytechnic,lga,Jos North,North Central,Plateau,Jos North,,,18,52,38,16,15,1,0,14,22,1,1.8
+2023/2024,Male,ALL,NABTEB,College of Education,lga,Jos North,North Central,Plateau,Jos North,,,14,42,30,13,12,1,0,12,17,1,1.8
+2023/2024,Male,Disabled,WAEC,University,lga,Jos North,North Central,Plateau,Jos North,,,17,52,38,16,15,1,0,14,22,1,1.8
+2023/2024,Male,Disabled,WAEC,Polytechnic,lga,Jos North,North Central,Plateau,Jos North,,,8,23,17,7,7,0,0,6,10,0,1.8
+2023/2024,Male,Disabled,WAEC,College of Education,lga,Jos North,North Central,Plateau,Jos North,,,6,19,14,6,5,0,0,5,8,1,1.8
+2023/2024,Male,Disabled,NECO,University,lga,Jos North,North Central,Plateau,Jos North,,,8,24,18,8,7,0,0,6,10,1,1.8
+2023/2024,Male,Disabled,NECO,Polytechnic,lga,Jos North,North Central,Plateau,Jos North,,,4,11,8,3,3,0,0,3,5,0,1.8
+2023/2024,Male,Disabled,NECO,College of Education,lga,Jos North,North Central,Plateau,Jos North,,,3,9,6,3,3,0,0,3,3,0,1.8
+2023/2024,Male,Disabled,NABTEB,University,lga,Jos North,North Central,Plateau,Jos North,,,3,7,5,2,2,0,0,2,3,0,1.8
+2023/2024,Male,Disabled,NABTEB,Polytechnic,lga,Jos North,North Central,Plateau,Jos North,,,1,3,2,1,1,0,0,1,1,0,1.8
+2023/2024,Male,Disabled,NABTEB,College of Education,lga,Jos North,North Central,Plateau,Jos North,,,1,3,2,1,1,0,0,1,1,0,1.8
+2023/2024,Male,ALL,WAEC,University,lga,Jos South,North Central,Plateau,Jos South,,,529,1560,1136,486,448,25,0,424,650,38,1.8
+2023/2024,Male,ALL,WAEC,Polytechnic,lga,Jos South,North Central,Plateau,Jos South,,,240,709,516,221,204,11,0,193,295,17,1.8
+2023/2024,Male,ALL,WAEC,College of Education,lga,Jos South,North Central,Plateau,Jos South,,,192,567,413,177,163,9,0,154,236,14,1.8
+2023/2024,Male,ALL,NECO,University,lga,Jos South,North Central,Plateau,Jos South,,,247,730,531,227,209,11,0,199,304,18,1.8
+2023/2024,Male,ALL,NECO,Polytechnic,lga,Jos South,North Central,Plateau,Jos South,,,112,332,241,103,95,5,0,91,138,8,1.8
+2023/2024,Male,ALL,NECO,College of Education,lga,Jos South,North Central,Plateau,Jos South,,,90,265,193,83,76,4,0,72,110,7,1.8
+2023/2024,Male,ALL,NABTEB,University,lga,Jos South,North Central,Plateau,Jos South,,,77,226,165,71,65,4,0,61,94,6,1.8
+2023/2024,Male,ALL,NABTEB,Polytechnic,lga,Jos South,North Central,Plateau,Jos South,,,35,103,75,32,30,2,0,28,43,2,1.8
+2023/2024,Male,ALL,NABTEB,College of Education,lga,Jos South,North Central,Plateau,Jos South,,,28,82,60,26,24,1,0,22,34,2,1.8
+2023/2024,Male,Disabled,WAEC,University,lga,Jos South,North Central,Plateau,Jos South,,,34,101,74,32,29,2,0,27,42,3,1.8
+2023/2024,Male,Disabled,WAEC,Polytechnic,lga,Jos South,North Central,Plateau,Jos South,,,16,46,34,14,13,1,0,12,20,1,1.8
+2023/2024,Male,Disabled,WAEC,College of Education,lga,Jos South,North Central,Plateau,Jos South,,,12,37,27,11,11,1,0,10,16,0,1.8
+2023/2024,Male,Disabled,NECO,University,lga,Jos South,North Central,Plateau,Jos South,,,16,47,35,15,14,1,0,12,20,1,1.8
+2023/2024,Male,Disabled,NECO,Polytechnic,lga,Jos South,North Central,Plateau,Jos South,,,7,22,16,7,6,0,0,6,9,1,1.8
+2023/2024,Male,Disabled,NECO,College of Education,lga,Jos South,North Central,Plateau,Jos South,,,6,17,13,5,5,0,0,4,8,0,1.8
+2023/2024,Male,Disabled,NABTEB,University,lga,Jos South,North Central,Plateau,Jos South,,,5,15,11,5,4,0,0,4,6,1,1.8
+2023/2024,Male,Disabled,NABTEB,Polytechnic,lga,Jos South,North Central,Plateau,Jos South,,,2,7,5,2,2,0,0,2,3,0,1.8
+2023/2024,Male,Disabled,NABTEB,College of Education,lga,Jos South,North Central,Plateau,Jos South,,,2,5,4,2,2,0,0,1,2,0,1.8
+2023/2024,Male,ALL,WAEC,University,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,372,1097,799,342,315,17,0,298,457,27,1.8
+2023/2024,Male,ALL,WAEC,Polytechnic,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,169,498,363,155,143,8,0,135,208,12,1.8
+2023/2024,Male,ALL,WAEC,College of Education,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,135,399,290,124,115,6,0,109,166,9,1.8
+2023/2024,Male,ALL,NECO,University,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,174,513,374,160,147,8,0,139,214,13,1.8
+2023/2024,Male,ALL,NECO,Polytechnic,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,79,233,170,73,67,4,0,63,97,6,1.8
+2023/2024,Male,ALL,NECO,College of Education,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,63,187,136,58,54,3,0,51,78,4,1.8
+2023/2024,Male,ALL,NABTEB,University,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,54,159,116,50,46,3,0,43,66,4,1.8
+2023/2024,Male,ALL,NABTEB,Polytechnic,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,25,72,53,23,21,1,0,19,30,2,1.8
+2023/2024,Male,ALL,NABTEB,College of Education,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,20,58,42,18,17,1,0,16,24,1,1.8
+2023/2024,Male,Disabled,WAEC,University,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,24,71,52,22,20,1,0,19,30,2,1.8
+2023/2024,Male,Disabled,WAEC,Polytechnic,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,11,32,24,10,9,0,0,8,14,1,1.8
+2023/2024,Male,Disabled,WAEC,College of Education,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,9,26,19,8,7,0,0,7,11,1,1.8
+2023/2024,Male,Disabled,NECO,University,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,11,33,24,10,10,1,0,9,14,0,1.8
+2023/2024,Male,Disabled,NECO,Polytechnic,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,5,15,11,5,4,0,0,4,6,1,1.8
+2023/2024,Male,Disabled,NECO,College of Education,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,4,12,9,4,3,0,0,3,5,1,1.8
+2023/2024,Male,Disabled,NABTEB,University,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,4,10,8,3,3,0,0,2,5,0,1.8
+2023/2024,Male,Disabled,NABTEB,Polytechnic,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,2,5,3,1,1,0,0,2,2,0,1.8
+2023/2024,Male,Disabled,NABTEB,College of Education,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,1,4,3,1,1,0,0,1,2,0,1.8
+2023/2024,Male,ALL,WAEC,University,lga,Mangu,North Central,Plateau,Mangu,,,456,1345,979,419,386,21,0,366,560,33,1.8
+2023/2024,Male,ALL,WAEC,Polytechnic,lga,Mangu,North Central,Plateau,Mangu,,,207,611,445,190,176,10,0,166,255,14,1.8
+2023/2024,Male,ALL,WAEC,College of Education,lga,Mangu,North Central,Plateau,Mangu,,,166,489,356,152,140,8,0,133,204,12,1.8
+2023/2024,Male,ALL,NECO,University,lga,Mangu,North Central,Plateau,Mangu,,,213,629,458,196,181,10,0,171,262,15,1.8
+2023/2024,Male,ALL,NECO,Polytechnic,lga,Mangu,North Central,Plateau,Mangu,,,97,286,208,89,82,5,0,78,119,7,1.8
+2023/2024,Male,ALL,NECO,College of Education,lga,Mangu,North Central,Plateau,Mangu,,,77,229,167,71,66,4,0,62,96,5,1.8
+2023/2024,Male,ALL,NABTEB,University,lga,Mangu,North Central,Plateau,Mangu,,,66,195,142,61,56,3,0,53,81,5,1.8
+2023/2024,Male,ALL,NABTEB,Polytechnic,lga,Mangu,North Central,Plateau,Mangu,,,30,89,65,28,25,1,0,24,37,3,1.8
+2023/2024,Male,ALL,NABTEB,College of Education,lga,Mangu,North Central,Plateau,Mangu,,,24,71,52,22,20,1,0,19,30,2,1.8
+2023/2024,Male,Disabled,WAEC,University,lga,Mangu,North Central,Plateau,Mangu,,,30,87,64,27,25,1,0,23,37,2,1.8
+2023/2024,Male,Disabled,WAEC,Polytechnic,lga,Mangu,North Central,Plateau,Mangu,,,13,40,29,12,11,1,0,11,17,1,1.8
+2023/2024,Male,Disabled,WAEC,College of Education,lga,Mangu,North Central,Plateau,Mangu,,,11,32,23,10,9,0,0,9,13,1,1.8
+2023/2024,Male,Disabled,NECO,University,lga,Mangu,North Central,Plateau,Mangu,,,14,41,30,13,12,1,0,11,17,1,1.8
+2023/2024,Male,Disabled,NECO,Polytechnic,lga,Mangu,North Central,Plateau,Mangu,,,6,19,14,6,5,0,0,5,8,1,1.8
+2023/2024,Male,Disabled,NECO,College of Education,lga,Mangu,North Central,Plateau,Mangu,,,5,15,11,5,4,0,0,4,6,1,1.8
+2023/2024,Male,Disabled,NABTEB,University,lga,Mangu,North Central,Plateau,Mangu,,,4,13,9,4,4,0,0,4,5,0,1.8
+2023/2024,Male,Disabled,NABTEB,Polytechnic,lga,Mangu,North Central,Plateau,Mangu,,,2,6,4,2,2,0,0,2,2,0,1.8
+2023/2024,Male,Disabled,NABTEB,College of Education,lga,Mangu,North Central,Plateau,Mangu,,,2,5,3,1,1,0,0,2,2,0,1.8
+2023/2024,Male,ALL,WAEC,University,lga,Pankshin,North Central,Plateau,Pankshin,,,513,1514,1102,472,435,24,0,412,630,37,1.8
+2023/2024,Male,ALL,WAEC,Polytechnic,lga,Pankshin,North Central,Plateau,Pankshin,,,233,688,501,215,198,11,0,187,286,17,1.8
+2023/2024,Male,ALL,WAEC,College of Education,lga,Pankshin,North Central,Plateau,Pankshin,,,186,551,401,172,158,9,0,150,229,14,1.8
+2023/2024,Male,ALL,NECO,University,lga,Pankshin,North Central,Plateau,Pankshin,,,240,708,516,221,203,11,0,192,295,18,1.8
+2023/2024,Male,ALL,NECO,Polytechnic,lga,Pankshin,North Central,Plateau,Pankshin,,,109,322,234,100,92,5,0,88,134,8,1.8
+2023/2024,Male,ALL,NECO,College of Education,lga,Pankshin,North Central,Plateau,Pankshin,,,87,258,187,80,74,4,0,71,107,6,1.8
+2023/2024,Male,ALL,NABTEB,University,lga,Pankshin,North Central,Plateau,Pankshin,,,74,220,160,69,63,3,0,60,91,6,1.8
+2023/2024,Male,ALL,NABTEB,Polytechnic,lga,Pankshin,North Central,Plateau,Pankshin,,,34,100,73,31,29,2,0,27,42,2,1.8
+2023/2024,Male,ALL,NABTEB,College of Education,lga,Pankshin,North Central,Plateau,Pankshin,,,27,80,58,25,23,1,0,22,33,2,1.8
+2023/2024,Male,Disabled,WAEC,University,lga,Pankshin,North Central,Plateau,Pankshin,,,33,98,72,31,28,2,0,26,41,3,1.8
+2023/2024,Male,Disabled,WAEC,Polytechnic,lga,Pankshin,North Central,Plateau,Pankshin,,,15,45,33,14,13,1,0,12,19,1,1.8
+2023/2024,Male,Disabled,WAEC,College of Education,lga,Pankshin,North Central,Plateau,Pankshin,,,12,36,26,11,10,1,0,10,15,1,1.8
+2023/2024,Male,Disabled,NECO,University,lga,Pankshin,North Central,Plateau,Pankshin,,,16,46,34,14,13,1,0,12,20,1,1.8
+2023/2024,Male,Disabled,NECO,Polytechnic,lga,Pankshin,North Central,Plateau,Pankshin,,,7,21,15,7,6,0,0,6,8,1,1.8
+2023/2024,Male,Disabled,NECO,College of Education,lga,Pankshin,North Central,Plateau,Pankshin,,,6,17,12,5,5,0,0,5,7,0,1.8
+2023/2024,Male,Disabled,NABTEB,University,lga,Pankshin,North Central,Plateau,Pankshin,,,5,14,10,4,4,0,0,4,6,0,1.8
+2023/2024,Male,Disabled,NABTEB,Polytechnic,lga,Pankshin,North Central,Plateau,Pankshin,,,2,6,5,2,2,0,0,1,3,0,1.8
+2023/2024,Male,Disabled,NABTEB,College of Education,lga,Pankshin,North Central,Plateau,Pankshin,,,2,5,4,2,1,0,0,1,2,1,1.8
+2024/2025,Female,ALL,WAEC,University,lga,Jos North,North Central,Plateau,Jos North,,,277,822,597,248,227,95,0,225,335,20,1.8
+2024/2025,Female,ALL,WAEC,Polytechnic,lga,Jos North,North Central,Plateau,Jos North,,,126,374,271,112,103,43,0,103,152,9,1.8
+2024/2025,Female,ALL,WAEC,College of Education,lga,Jos North,North Central,Plateau,Jos North,,,101,299,217,90,83,35,0,82,122,7,1.8
+2024/2025,Female,ALL,NECO,University,lga,Jos North,North Central,Plateau,Jos North,,,130,385,279,116,106,45,0,106,156,10,1.8
+2024/2025,Female,ALL,NECO,Polytechnic,lga,Jos North,North Central,Plateau,Jos North,,,59,175,127,53,49,20,0,48,71,4,1.8
+2024/2025,Female,ALL,NECO,College of Education,lga,Jos North,North Central,Plateau,Jos North,,,47,140,102,42,39,16,0,38,58,3,1.8
+2024/2025,Female,ALL,NABTEB,University,lga,Jos North,North Central,Plateau,Jos North,,,40,119,87,36,33,14,0,32,49,3,1.8
+2024/2025,Female,ALL,NABTEB,Polytechnic,lga,Jos North,North Central,Plateau,Jos North,,,18,54,39,17,15,6,0,15,21,2,1.8
+2024/2025,Female,ALL,NABTEB,College of Education,lga,Jos North,North Central,Plateau,Jos North,,,15,43,31,13,12,5,0,12,18,1,1.8
+2024/2025,Female,Disabled,WAEC,University,lga,Jos North,North Central,Plateau,Jos North,,,18,53,39,16,15,6,0,14,22,1,1.8
+2024/2025,Female,Disabled,WAEC,Polytechnic,lga,Jos North,North Central,Plateau,Jos North,,,8,24,18,7,7,3,0,6,11,0,1.8
+2024/2025,Female,Disabled,WAEC,College of Education,lga,Jos North,North Central,Plateau,Jos North,,,7,19,14,6,6,2,0,5,8,0,1.8
+2024/2025,Female,Disabled,NECO,University,lga,Jos North,North Central,Plateau,Jos North,,,8,25,18,8,7,3,0,7,10,1,1.8
+2024/2025,Female,Disabled,NECO,Polytechnic,lga,Jos North,North Central,Plateau,Jos North,,,4,11,8,4,3,1,0,3,4,1,1.8
+2024/2025,Female,Disabled,NECO,College of Education,lga,Jos North,North Central,Plateau,Jos North,,,3,9,7,3,3,1,0,2,4,0,1.8
+2024/2025,Female,Disabled,NABTEB,University,lga,Jos North,North Central,Plateau,Jos North,,,3,8,6,2,2,1,0,2,4,0,1.8
+2024/2025,Female,Disabled,NABTEB,Polytechnic,lga,Jos North,North Central,Plateau,Jos North,,,1,4,3,1,1,0,0,1,2,0,1.8
+2024/2025,Female,Disabled,NABTEB,College of Education,lga,Jos North,North Central,Plateau,Jos North,,,1,3,2,1,1,0,0,1,1,0,1.8
+2024/2025,Female,ALL,WAEC,University,lga,Jos South,North Central,Plateau,Jos South,,,544,1617,1173,487,448,188,0,444,658,39,1.8
+2024/2025,Female,ALL,WAEC,Polytechnic,lga,Jos South,North Central,Plateau,Jos South,,,247,735,533,222,203,85,0,202,299,19,1.8
+2024/2025,Female,ALL,WAEC,College of Education,lga,Jos South,North Central,Plateau,Jos South,,,198,588,426,177,163,68,0,162,239,14,1.8
+2024/2025,Female,ALL,NECO,University,lga,Jos South,North Central,Plateau,Jos South,,,255,756,549,227,210,88,0,207,308,18,1.8
+2024/2025,Female,ALL,NECO,Polytechnic,lga,Jos South,North Central,Plateau,Jos South,,,116,344,249,103,96,40,0,95,140,8,1.8
+2024/2025,Female,ALL,NECO,College of Education,lga,Jos South,North Central,Plateau,Jos South,,,93,275,199,83,76,32,0,76,111,7,1.8
+2024/2025,Female,ALL,NABTEB,University,lga,Jos South,North Central,Plateau,Jos South,,,79,235,170,70,65,27,0,65,96,5,1.8
+2024/2025,Female,ALL,NABTEB,Polytechnic,lga,Jos South,North Central,Plateau,Jos South,,,36,107,77,32,29,12,0,30,43,3,1.8
+2024/2025,Female,ALL,NABTEB,College of Education,lga,Jos South,North Central,Plateau,Jos South,,,29,85,62,25,23,10,0,23,35,2,1.8
+2024/2025,Female,Disabled,WAEC,University,lga,Jos South,North Central,Plateau,Jos South,,,35,105,76,31,29,12,0,29,43,2,1.8
+2024/2025,Female,Disabled,WAEC,Polytechnic,lga,Jos South,North Central,Plateau,Jos South,,,16,48,35,15,14,6,0,13,20,1,1.8
+2024/2025,Female,Disabled,WAEC,College of Education,lga,Jos South,North Central,Plateau,Jos South,,,13,38,28,12,11,5,0,10,16,1,1.8
+2024/2025,Female,Disabled,NECO,University,lga,Jos South,North Central,Plateau,Jos South,,,17,49,36,15,14,6,0,13,20,1,1.8
+2024/2025,Female,Disabled,NECO,Polytechnic,lga,Jos South,North Central,Plateau,Jos South,,,8,22,16,7,6,2,0,6,9,1,1.8
+2024/2025,Female,Disabled,NECO,College of Education,lga,Jos South,North Central,Plateau,Jos South,,,6,18,13,6,5,2,0,5,7,1,1.8
+2024/2025,Female,Disabled,NABTEB,University,lga,Jos South,North Central,Plateau,Jos South,,,5,15,11,5,4,2,0,4,6,1,1.8
+2024/2025,Female,Disabled,NABTEB,Polytechnic,lga,Jos South,North Central,Plateau,Jos South,,,2,7,5,2,2,1,0,2,3,0,1.8
+2024/2025,Female,Disabled,NABTEB,College of Education,lga,Jos South,North Central,Plateau,Jos South,,,2,6,4,2,2,1,0,2,2,0,1.8
+2024/2025,Female,ALL,WAEC,University,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,383,1137,825,343,315,132,0,312,463,27,1.8
+2024/2025,Female,ALL,WAEC,Polytechnic,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,174,517,375,155,143,60,0,142,211,12,1.8
+2024/2025,Female,ALL,WAEC,College of Education,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,139,413,300,124,114,48,0,113,169,10,1.8
+2024/2025,Female,ALL,NECO,University,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,179,532,386,160,147,62,0,146,217,13,1.8
+2024/2025,Female,ALL,NECO,Polytechnic,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,81,242,175,73,67,28,0,67,98,6,1.8
+2024/2025,Female,ALL,NECO,College of Education,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,65,193,140,59,54,23,0,53,78,5,1.8
+2024/2025,Female,ALL,NABTEB,University,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,56,165,120,50,46,19,0,45,67,4,1.8
+2024/2025,Female,ALL,NABTEB,Polytechnic,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,25,75,54,22,20,9,0,21,30,2,1.8
+2024/2025,Female,ALL,NABTEB,College of Education,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,20,60,44,19,17,7,0,16,24,2,1.8
+2024/2025,Female,Disabled,WAEC,University,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,25,74,54,22,20,9,0,20,30,2,1.8
+2024/2025,Female,Disabled,WAEC,Polytechnic,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,11,34,24,10,10,4,0,10,14,0,1.8
+2024/2025,Female,Disabled,WAEC,College of Education,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,9,27,19,8,8,3,0,8,11,0,1.8
+2024/2025,Female,Disabled,NECO,University,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,12,35,25,11,10,4,0,10,14,1,1.8
+2024/2025,Female,Disabled,NECO,Polytechnic,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,5,16,11,5,4,2,0,5,6,1,1.8
+2024/2025,Female,Disabled,NECO,College of Education,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,4,13,9,4,4,2,0,4,5,0,1.8
+2024/2025,Female,Disabled,NABTEB,University,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,4,11,8,3,3,1,0,3,5,0,1.8
+2024/2025,Female,Disabled,NABTEB,Polytechnic,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,2,5,4,2,1,0,0,1,2,1,1.8
+2024/2025,Female,Disabled,NABTEB,College of Education,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,1,4,3,1,1,0,0,1,2,0,1.8
+2024/2025,Female,ALL,WAEC,University,lga,Mangu,North Central,Plateau,Mangu,,,469,1394,1011,420,386,162,0,383,567,33,1.8
+2024/2025,Female,ALL,WAEC,Polytechnic,lga,Mangu,North Central,Plateau,Mangu,,,213,634,460,190,176,74,0,174,259,15,1.8
+2024/2025,Female,ALL,WAEC,College of Education,lga,Mangu,North Central,Plateau,Mangu,,,171,507,368,152,141,59,0,139,207,12,1.8
+2024/2025,Female,ALL,NECO,University,lga,Mangu,North Central,Plateau,Mangu,,,219,652,473,196,181,76,0,179,265,16,1.8
+2024/2025,Female,ALL,NECO,Polytechnic,lga,Mangu,North Central,Plateau,Mangu,,,100,296,215,89,82,34,0,81,121,7,1.8
+2024/2025,Female,ALL,NECO,College of Education,lga,Mangu,North Central,Plateau,Mangu,,,80,237,172,71,65,27,0,65,97,6,1.8
+2024/2025,Female,ALL,NABTEB,University,lga,Mangu,North Central,Plateau,Mangu,,,68,202,147,60,56,23,0,55,83,5,1.8
+2024/2025,Female,ALL,NABTEB,Polytechnic,lga,Mangu,North Central,Plateau,Mangu,,,31,92,67,27,25,11,0,25,38,2,1.8
+2024/2025,Female,ALL,NABTEB,College of Education,lga,Mangu,North Central,Plateau,Mangu,,,25,74,53,22,20,9,0,21,29,2,1.8
+2024/2025,Female,Disabled,WAEC,University,lga,Mangu,North Central,Plateau,Mangu,,,30,91,66,27,25,11,0,25,37,2,1.8
+2024/2025,Female,Disabled,WAEC,Polytechnic,lga,Mangu,North Central,Plateau,Mangu,,,14,41,30,13,12,5,0,11,17,1,1.8
+2024/2025,Female,Disabled,WAEC,College of Education,lga,Mangu,North Central,Plateau,Mangu,,,11,33,24,10,9,4,0,9,14,1,1.8
+2024/2025,Female,Disabled,NECO,University,lga,Mangu,North Central,Plateau,Mangu,,,14,42,31,13,12,5,0,11,18,1,1.8
+2024/2025,Female,Disabled,NECO,Polytechnic,lga,Mangu,North Central,Plateau,Mangu,,,6,19,14,6,5,2,0,5,8,1,1.8
+2024/2025,Female,Disabled,NECO,College of Education,lga,Mangu,North Central,Plateau,Mangu,,,5,15,11,5,4,2,0,4,6,1,1.8
+2024/2025,Female,Disabled,NABTEB,University,lga,Mangu,North Central,Plateau,Mangu,,,4,13,10,4,4,2,0,3,6,0,1.8
+2024/2025,Female,Disabled,NABTEB,Polytechnic,lga,Mangu,North Central,Plateau,Mangu,,,2,6,4,2,2,1,0,2,2,0,1.8
+2024/2025,Female,Disabled,NABTEB,College of Education,lga,Mangu,North Central,Plateau,Mangu,,,2,5,3,1,1,0,0,2,2,0,1.8
+2024/2025,Female,ALL,WAEC,University,lga,Pankshin,North Central,Plateau,Pankshin,,,528,1569,1138,472,434,182,0,431,638,38,1.8
+2024/2025,Female,ALL,WAEC,Polytechnic,lga,Pankshin,North Central,Plateau,Pankshin,,,240,713,517,215,197,83,0,196,290,18,1.8
+2024/2025,Female,ALL,WAEC,College of Education,lga,Pankshin,North Central,Plateau,Pankshin,,,192,571,414,172,158,66,0,157,232,14,1.8
+2024/2025,Female,ALL,NECO,University,lga,Pankshin,North Central,Plateau,Pankshin,,,247,734,532,221,203,85,0,202,299,18,1.8
+2024/2025,Female,ALL,NECO,Polytechnic,lga,Pankshin,North Central,Plateau,Pankshin,,,112,334,242,101,93,39,0,92,136,8,1.8
+2024/2025,Female,ALL,NECO,College of Education,lga,Pankshin,North Central,Plateau,Pankshin,,,90,267,194,80,74,31,0,73,109,6,1.8
+2024/2025,Female,ALL,NABTEB,University,lga,Pankshin,North Central,Plateau,Pankshin,,,77,228,165,68,63,27,0,63,93,5,1.8
+2024/2025,Female,ALL,NABTEB,Polytechnic,lga,Pankshin,North Central,Plateau,Pankshin,,,35,104,75,31,28,12,0,29,42,3,1.8
+2024/2025,Female,ALL,NABTEB,College of Education,lga,Pankshin,North Central,Plateau,Pankshin,,,28,83,60,25,22,9,0,23,33,3,1.8
+2024/2025,Female,Disabled,WAEC,University,lga,Pankshin,North Central,Plateau,Pankshin,,,34,102,74,30,28,12,0,28,42,2,1.8
+2024/2025,Female,Disabled,WAEC,Polytechnic,lga,Pankshin,North Central,Plateau,Pankshin,,,16,46,34,14,13,5,0,12,20,1,1.8
+2024/2025,Female,Disabled,WAEC,College of Education,lga,Pankshin,North Central,Plateau,Pankshin,,,12,37,27,11,11,5,0,10,16,0,1.8
+2024/2025,Female,Disabled,NECO,University,lga,Pankshin,North Central,Plateau,Pankshin,,,16,48,35,15,14,6,0,13,20,1,1.8
+2024/2025,Female,Disabled,NECO,Polytechnic,lga,Pankshin,North Central,Plateau,Pankshin,,,7,22,16,7,6,2,0,6,9,1,1.8
+2024/2025,Female,Disabled,NECO,College of Education,lga,Pankshin,North Central,Plateau,Pankshin,,,6,17,13,5,5,2,0,4,8,0,1.8
+2024/2025,Female,Disabled,NABTEB,University,lga,Pankshin,North Central,Plateau,Pankshin,,,5,15,11,5,4,2,0,4,6,1,1.8
+2024/2025,Female,Disabled,NABTEB,Polytechnic,lga,Pankshin,North Central,Plateau,Pankshin,,,2,7,5,2,2,1,0,2,3,0,1.8
+2024/2025,Female,Disabled,NABTEB,College of Education,lga,Pankshin,North Central,Plateau,Pankshin,,,2,5,4,2,2,1,0,1,2,0,1.8
+2024/2025,Male,ALL,WAEC,University,lga,Jos North,North Central,Plateau,Jos North,,,280,832,603,250,230,97,0,229,339,20,1.8
+2024/2025,Male,ALL,WAEC,Polytechnic,lga,Jos North,North Central,Plateau,Jos North,,,127,378,274,114,104,44,0,104,153,10,1.8
+2024/2025,Male,ALL,WAEC,College of Education,lga,Jos North,North Central,Plateau,Jos North,,,102,302,219,91,84,35,0,83,123,7,1.8
+2024/2025,Male,ALL,NECO,University,lga,Jos North,North Central,Plateau,Jos North,,,131,389,282,117,107,45,0,107,158,10,1.8
+2024/2025,Male,ALL,NECO,Polytechnic,lga,Jos North,North Central,Plateau,Jos North,,,60,177,128,54,49,20,0,49,71,5,1.8
+2024/2025,Male,ALL,NECO,College of Education,lga,Jos North,North Central,Plateau,Jos North,,,48,141,103,43,39,16,0,38,58,4,1.8
+2024/2025,Male,ALL,NABTEB,University,lga,Jos North,North Central,Plateau,Jos North,,,41,121,88,36,33,14,0,33,50,3,1.8
+2024/2025,Male,ALL,NABTEB,Polytechnic,lga,Jos North,North Central,Plateau,Jos North,,,18,55,40,17,16,7,0,15,22,1,1.8
+2024/2025,Male,ALL,NABTEB,College of Education,lga,Jos North,North Central,Plateau,Jos North,,,15,44,32,14,12,5,0,12,18,2,1.8
+2024/2025,Male,Disabled,WAEC,University,lga,Jos North,North Central,Plateau,Jos North,,,18,54,39,17,15,6,0,15,21,2,1.8
+2024/2025,Male,Disabled,WAEC,Polytechnic,lga,Jos North,North Central,Plateau,Jos North,,,8,25,18,8,7,3,0,7,10,1,1.8
+2024/2025,Male,Disabled,WAEC,College of Education,lga,Jos North,North Central,Plateau,Jos North,,,7,20,14,6,6,2,0,6,8,0,1.8
+2024/2025,Male,Disabled,NECO,University,lga,Jos North,North Central,Plateau,Jos North,,,9,25,18,8,7,3,0,7,10,1,1.8
+2024/2025,Male,Disabled,NECO,Polytechnic,lga,Jos North,North Central,Plateau,Jos North,,,4,11,8,4,3,1,0,3,4,1,1.8
+2024/2025,Male,Disabled,NECO,College of Education,lga,Jos North,North Central,Plateau,Jos North,,,3,9,7,3,3,1,0,2,4,0,1.8
+2024/2025,Male,Disabled,NABTEB,University,lga,Jos North,North Central,Plateau,Jos North,,,3,8,6,2,2,1,0,2,4,0,1.8
+2024/2025,Male,Disabled,NABTEB,Polytechnic,lga,Jos North,North Central,Plateau,Jos North,,,1,4,3,1,1,0,0,1,2,0,1.8
+2024/2025,Male,Disabled,NABTEB,College of Education,lga,Jos North,North Central,Plateau,Jos North,,,1,3,2,1,1,0,0,1,1,0,1.8
+2024/2025,Male,ALL,WAEC,University,lga,Jos South,North Central,Plateau,Jos South,,,550,1635,1186,492,453,190,0,449,665,39,1.8
+2024/2025,Male,ALL,WAEC,Polytechnic,lga,Jos South,North Central,Plateau,Jos South,,,250,743,539,223,206,86,0,204,302,18,1.8
+2024/2025,Male,ALL,WAEC,College of Education,lga,Jos South,North Central,Plateau,Jos South,,,200,595,431,179,165,69,0,164,242,14,1.8
+2024/2025,Male,ALL,NECO,University,lga,Jos South,North Central,Plateau,Jos South,,,257,765,555,230,212,89,0,210,311,19,1.8
+2024/2025,Male,ALL,NECO,Polytechnic,lga,Jos South,North Central,Plateau,Jos South,,,117,348,252,104,97,41,0,96,141,8,1.8
+2024/2025,Male,ALL,NECO,College of Education,lga,Jos South,North Central,Plateau,Jos South,,,94,278,202,84,77,32,0,76,113,7,1.8
+2024/2025,Male,ALL,NABTEB,University,lga,Jos South,North Central,Plateau,Jos South,,,80,237,172,71,65,27,0,65,97,6,1.8
+2024/2025,Male,ALL,NABTEB,Polytechnic,lga,Jos South,North Central,Plateau,Jos South,,,36,108,78,32,30,13,0,30,44,2,1.8
+2024/2025,Male,ALL,NABTEB,College of Education,lga,Jos South,North Central,Plateau,Jos South,,,29,86,63,26,23,10,0,23,35,3,1.8
+2024/2025,Male,Disabled,WAEC,University,lga,Jos South,North Central,Plateau,Jos South,,,36,106,77,32,29,12,0,29,43,3,1.8
+2024/2025,Male,Disabled,WAEC,Polytechnic,lga,Jos South,North Central,Plateau,Jos South,,,16,48,35,15,14,6,0,13,20,1,1.8
+2024/2025,Male,Disabled,WAEC,College of Education,lga,Jos South,North Central,Plateau,Jos South,,,13,39,28,12,11,5,0,11,16,1,1.8
+2024/2025,Male,Disabled,NECO,University,lga,Jos South,North Central,Plateau,Jos South,,,17,50,36,15,14,6,0,14,20,1,1.8
+2024/2025,Male,Disabled,NECO,Polytechnic,lga,Jos South,North Central,Plateau,Jos South,,,8,23,16,7,6,2,0,7,9,1,1.8
+2024/2025,Male,Disabled,NECO,College of Education,lga,Jos South,North Central,Plateau,Jos South,,,6,18,13,6,5,2,0,5,7,1,1.8
+2024/2025,Male,Disabled,NABTEB,University,lga,Jos South,North Central,Plateau,Jos South,,,5,15,11,5,4,2,0,4,6,1,1.8
+2024/2025,Male,Disabled,NABTEB,Polytechnic,lga,Jos South,North Central,Plateau,Jos South,,,2,7,5,2,2,1,0,2,3,0,1.8
+2024/2025,Male,Disabled,NABTEB,College of Education,lga,Jos South,North Central,Plateau,Jos South,,,2,6,4,2,2,1,0,2,2,0,1.8
+2024/2025,Male,ALL,WAEC,University,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,387,1150,834,346,318,134,0,316,467,28,1.8
+2024/2025,Male,ALL,WAEC,Polytechnic,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,176,523,379,157,144,61,0,144,213,13,1.8
+2024/2025,Male,ALL,WAEC,College of Education,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,141,418,303,126,116,49,0,115,170,10,1.8
+2024/2025,Male,ALL,NECO,University,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,181,538,390,162,149,63,0,148,219,13,1.8
+2024/2025,Male,ALL,NECO,Polytechnic,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,82,244,177,73,67,28,0,67,100,6,1.8
+2024/2025,Male,ALL,NECO,College of Education,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,66,196,142,59,55,23,0,54,80,4,1.8
+2024/2025,Male,ALL,NABTEB,University,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,56,167,121,50,46,19,0,46,68,4,1.8
+2024/2025,Male,ALL,NABTEB,Polytechnic,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,26,76,55,22,21,9,0,21,31,1,1.8
+2024/2025,Male,ALL,NABTEB,College of Education,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,20,61,44,19,17,7,0,17,24,2,1.8
+2024/2025,Male,Disabled,WAEC,University,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,25,75,54,22,20,9,0,21,30,2,1.8
+2024/2025,Male,Disabled,WAEC,Polytechnic,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,11,34,25,10,10,4,0,9,15,0,1.8
+2024/2025,Male,Disabled,WAEC,College of Education,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,9,27,20,8,8,3,0,7,12,0,1.8
+2024/2025,Male,Disabled,NECO,University,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,12,35,25,11,10,4,0,10,14,1,1.8
+2024/2025,Male,Disabled,NECO,Polytechnic,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,5,16,12,5,5,2,0,4,7,0,1.8
+2024/2025,Male,Disabled,NECO,College of Education,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,4,13,9,4,4,2,0,4,5,0,1.8
+2024/2025,Male,Disabled,NABTEB,University,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,4,11,8,3,3,1,0,3,5,0,1.8
+2024/2025,Male,Disabled,NABTEB,Polytechnic,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,2,5,4,2,1,0,0,1,2,1,1.8
+2024/2025,Male,Disabled,NABTEB,College of Education,lga,Barkin Ladi,North Central,Plateau,Barkin Ladi,,,1,4,3,1,1,0,0,1,2,0,1.8
+2024/2025,Male,ALL,WAEC,University,lga,Mangu,North Central,Plateau,Mangu,,,475,1410,1023,424,390,164,0,387,574,34,1.8
+2024/2025,Male,ALL,WAEC,Polytechnic,lga,Mangu,North Central,Plateau,Mangu,,,216,641,465,193,178,75,0,176,261,16,1.8
+2024/2025,Male,ALL,WAEC,College of Education,lga,Mangu,North Central,Plateau,Mangu,,,173,513,372,154,141,59,0,141,209,13,1.8
+2024/2025,Male,ALL,NECO,University,lga,Mangu,North Central,Plateau,Mangu,,,222,660,478,198,182,77,0,182,268,16,1.8
+2024/2025,Male,ALL,NECO,Polytechnic,lga,Mangu,North Central,Plateau,Mangu,,,101,300,217,90,83,35,0,83,122,7,1.8
+2024/2025,Male,ALL,NECO,College of Education,lga,Mangu,North Central,Plateau,Mangu,,,81,240,174,72,66,28,0,66,98,6,1.8
+2024/2025,Male,ALL,NABTEB,University,lga,Mangu,North Central,Plateau,Mangu,,,69,205,148,61,57,24,0,57,83,5,1.8
+2024/2025,Male,ALL,NABTEB,Polytechnic,lga,Mangu,North Central,Plateau,Mangu,,,31,93,68,28,25,11,0,25,38,3,1.8
+2024/2025,Male,ALL,NABTEB,College of Education,lga,Mangu,North Central,Plateau,Mangu,,,25,74,54,22,20,9,0,20,30,2,1.8
+2024/2025,Male,Disabled,WAEC,University,lga,Mangu,North Central,Plateau,Mangu,,,31,92,66,27,25,11,0,26,37,2,1.8
+2024/2025,Male,Disabled,WAEC,Polytechnic,lga,Mangu,North Central,Plateau,Mangu,,,14,42,30,13,12,5,0,12,17,1,1.8
+2024/2025,Male,Disabled,WAEC,College of Education,lga,Mangu,North Central,Plateau,Mangu,,,11,33,24,10,9,4,0,9,14,1,1.8
+2024/2025,Male,Disabled,NECO,University,lga,Mangu,North Central,Plateau,Mangu,,,14,43,31,13,12,5,0,12,18,1,1.8
+2024/2025,Male,Disabled,NECO,Polytechnic,lga,Mangu,North Central,Plateau,Mangu,,,7,19,14,6,6,2,0,5,8,0,1.8
+2024/2025,Male,Disabled,NECO,College of Education,lga,Mangu,North Central,Plateau,Mangu,,,5,16,11,5,4,2,0,5,6,1,1.8
+2024/2025,Male,Disabled,NABTEB,University,lga,Mangu,North Central,Plateau,Mangu,,,4,13,10,4,4,2,0,3,6,0,1.8
+2024/2025,Male,Disabled,NABTEB,Polytechnic,lga,Mangu,North Central,Plateau,Mangu,,,2,6,4,2,2,1,0,2,2,0,1.8
+2024/2025,Male,Disabled,NABTEB,College of Education,lga,Mangu,North Central,Plateau,Mangu,,,2,5,4,1,1,0,0,1,3,0,1.8
+2024/2025,Male,ALL,WAEC,University,lga,Pankshin,North Central,Plateau,Pankshin,,,534,1587,1151,477,439,184,0,436,646,38,1.8
+2024/2025,Male,ALL,WAEC,Polytechnic,lga,Pankshin,North Central,Plateau,Pankshin,,,243,721,523,217,200,84,0,198,294,17,1.8
+2024/2025,Male,ALL,WAEC,College of Education,lga,Pankshin,North Central,Plateau,Pankshin,,,194,577,419,174,160,67,0,158,235,14,1.8
+2024/2025,Male,ALL,NECO,University,lga,Pankshin,North Central,Plateau,Pankshin,,,250,742,538,223,206,86,0,204,302,18,1.8
+2024/2025,Male,ALL,NECO,Polytechnic,lga,Pankshin,North Central,Plateau,Pankshin,,,114,337,245,101,94,39,0,92,138,8,1.8
+2024/2025,Male,ALL,NECO,College of Education,lga,Pankshin,North Central,Plateau,Pankshin,,,91,270,196,81,75,32,0,74,110,6,1.8
+2024/2025,Male,ALL,NABTEB,University,lga,Pankshin,North Central,Plateau,Pankshin,,,78,230,167,69,63,27,0,63,94,6,1.8
+2024/2025,Male,ALL,NABTEB,Polytechnic,lga,Pankshin,North Central,Plateau,Pankshin,,,35,105,76,31,29,12,0,29,43,2,1.8
+2024/2025,Male,ALL,NABTEB,College of Education,lga,Pankshin,North Central,Plateau,Pankshin,,,28,84,61,25,23,10,0,23,34,2,1.8
+2024/2025,Male,Disabled,WAEC,University,lga,Pankshin,North Central,Plateau,Pankshin,,,35,103,75,31,28,12,0,28,42,3,1.8
+2024/2025,Male,Disabled,WAEC,Polytechnic,lga,Pankshin,North Central,Plateau,Pankshin,,,16,47,34,14,13,5,0,13,20,1,1.8
+2024/2025,Male,Disabled,WAEC,College of Education,lga,Pankshin,North Central,Plateau,Pankshin,,,13,38,27,12,11,5,0,11,15,1,1.8
+2024/2025,Male,Disabled,NECO,University,lga,Pankshin,North Central,Plateau,Pankshin,,,16,48,35,15,14,6,0,13,20,1,1.8
+2024/2025,Male,Disabled,NECO,Polytechnic,lga,Pankshin,North Central,Plateau,Pankshin,,,7,22,16,7,6,2,0,6,9,1,1.8
+2024/2025,Male,Disabled,NECO,College of Education,lga,Pankshin,North Central,Plateau,Pankshin,,,6,18,13,5,5,2,0,5,8,0,1.8
+2024/2025,Male,Disabled,NABTEB,University,lga,Pankshin,North Central,Plateau,Pankshin,,,5,15,11,5,4,2,0,4,6,1,1.8
+2024/2025,Male,Disabled,NABTEB,Polytechnic,lga,Pankshin,North Central,Plateau,Pankshin,,,2,7,5,2,2,1,0,2,3,0,1.8
+2024/2025,Male,Disabled,NABTEB,College of Education,lga,Pankshin,North Central,Plateau,Pankshin,,,2,5,4,2,2,1,0,1,2,0,1.8

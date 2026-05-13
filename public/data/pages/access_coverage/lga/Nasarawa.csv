@@ -1,0 +1,561 @@
+session,gender,disability,school_type,school_level,class_grade,key_entry_level,loc_level,loc_label,zone,state,lga,ward,school,student_count,is_o_level_student,school_count,classroom_count,computer_count,avg_students_per_school,learners_per_classroom,students_per_computer,usable_classroom_count,laboratory_count,computer_access_count,water_source_count,handwashing_facility_count,toilet_count,infrastructure_score
+2024/2025,Female,ALL,Private,Adult & Non-Formal,IQS/IQTE,,lga,Akwanga,North Central,Nasarawa,Akwanga,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,ALL,Private,JSS,JSS1,JSS1,lga,Akwanga,North Central,Nasarawa,Akwanga,,,33,0,6,41,41,5.5,0.8049,0.8049,0,0,41,0,0,41,36.0
+2024/2025,Female,ALL,Private,JSS,JSS2,,lga,Akwanga,North Central,Nasarawa,Akwanga,,,31,0,5,41,41,6.2,0.7561,0.7561,41,0,41,0,0,41,64.0
+2024/2025,Female,ALL,Private,JSS,JSS3,,lga,Akwanga,North Central,Nasarawa,Akwanga,,,30,0,5,41,41,6.0,0.7317,0.7317,41,0,41,0,0,0,44.0
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Akwanga,North Central,Nasarawa,Akwanga,,,92,0,16,163,41,5.75,0.5644,2.2439,41,81,41,81,0,81,47.0
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 2,,lga,Akwanga,North Central,Nasarawa,Akwanga,,,89,0,15,163,41,5.9333,0.546,2.1707,81,41,41,41,0,122,52.0
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 3,,lga,Akwanga,North Central,Nasarawa,Akwanga,,,87,0,15,122,41,5.8,0.7131,2.122,41,41,41,41,0,81,48.0
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 4,,lga,Akwanga,North Central,Nasarawa,Akwanga,,,84,0,15,81,41,5.6,1.037,2.0488,41,41,0,41,0,41,38.0
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 5,,lga,Akwanga,North Central,Nasarawa,Akwanga,,,85,0,15,81,41,5.6667,1.0494,2.0732,41,41,41,41,0,41,54.0
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 6,,lga,Akwanga,North Central,Nasarawa,Akwanga,,,85,0,15,122,41,5.6667,0.6967,2.0732,41,41,41,41,0,41,41.33
+2024/2025,Female,ALL,Private,SSS,SSS1,SSS1,lga,Akwanga,North Central,Nasarawa,Akwanga,,,21,21,4,41,41,5.25,0.5122,0.5122,0,0,41,0,0,41,36.0
+2024/2025,Female,ALL,Private,SSS,SSS2,,lga,Akwanga,North Central,Nasarawa,Akwanga,,,20,20,4,41,41,5.0,0.4878,0.4878,0,0,41,0,0,41,36.0
+2024/2025,Female,ALL,Private,SSS,SSS3,,lga,Akwanga,North Central,Nasarawa,Akwanga,,,19,19,3,41,41,6.3333,0.4634,0.4634,0,0,41,0,0,41,36.0
+2024/2025,Female,ALL,Private,Vocational,Tech/Voc,,lga,Akwanga,North Central,Nasarawa,Akwanga,,,2,0,0,41,41,0.0,0.0488,0.0488,41,0,41,0,0,0,44.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal,IQS/IQTE,,lga,Akwanga,North Central,Nasarawa,Akwanga,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,ALL,Public,JSS,JSS1,JSS1,lga,Akwanga,North Central,Nasarawa,Akwanga,,,116,0,15,122,41,7.7333,0.9508,2.8293,81,41,41,41,0,81,57.33
+2024/2025,Female,ALL,Public,JSS,JSS2,,lga,Akwanga,North Central,Nasarawa,Akwanga,,,109,0,14,163,41,7.7857,0.6687,2.6585,81,41,0,81,0,81,35.0
+2024/2025,Female,ALL,Public,JSS,JSS3,,lga,Akwanga,North Central,Nasarawa,Akwanga,,,106,0,14,81,41,7.5714,1.3086,2.5854,41,41,41,41,0,41,54.0
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Akwanga,North Central,Nasarawa,Akwanga,,,328,0,43,325,122,7.6279,1.0092,2.6885,163,122,81,81,0,163,43.17
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 2,,lga,Akwanga,North Central,Nasarawa,Akwanga,,,315,0,41,407,81,7.6829,0.774,3.8889,122,163,41,122,0,203,36.0
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 3,,lga,Akwanga,North Central,Nasarawa,Akwanga,,,306,0,40,285,81,7.65,1.0737,3.7778,122,122,41,122,0,163,43.43
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 4,,lga,Akwanga,North Central,Nasarawa,Akwanga,,,297,0,39,285,81,7.6154,1.0421,3.6667,122,81,41,122,0,122,38.86
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 5,,lga,Akwanga,North Central,Nasarawa,Akwanga,,,299,0,39,325,81,7.6667,0.92,3.6914,163,122,41,122,0,203,45.0
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 6,,lga,Akwanga,North Central,Nasarawa,Akwanga,,,299,0,39,244,81,7.6667,1.2254,3.6914,81,81,41,122,0,163,42.67
+2024/2025,Female,ALL,Public,SSS,SSS1,SSS1,lga,Akwanga,North Central,Nasarawa,Akwanga,,,77,77,10,81,41,7.7,0.9506,1.878,41,41,41,41,0,41,54.0
+2024/2025,Female,ALL,Public,SSS,SSS2,,lga,Akwanga,North Central,Nasarawa,Akwanga,,,71,71,9,81,41,7.8889,0.8765,1.7317,41,41,41,41,0,41,54.0
+2024/2025,Female,ALL,Public,SSS,SSS3,,lga,Akwanga,North Central,Nasarawa,Akwanga,,,66,66,9,81,41,7.3333,0.8148,1.6098,41,41,41,41,0,41,54.0
+2024/2025,Female,ALL,Public,Vocational,Tech/Voc,,lga,Akwanga,North Central,Nasarawa,Akwanga,,,8,0,1,41,41,8.0,0.1951,0.1951,0,0,41,0,0,41,36.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal,IQS/IQTE,,lga,Akwanga,North Central,Nasarawa,Akwanga,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,ALL,Private,JSS,JSS1,JSS1,lga,Akwanga,North Central,Nasarawa,Akwanga,,,28,0,5,41,41,5.6,0.6829,0.6829,0,0,41,0,0,41,36.0
+2024/2025,Male,ALL,Private,JSS,JSS2,,lga,Akwanga,North Central,Nasarawa,Akwanga,,,27,0,5,41,41,5.4,0.6585,0.6585,41,0,41,0,0,41,64.0
+2024/2025,Male,ALL,Private,JSS,JSS3,,lga,Akwanga,North Central,Nasarawa,Akwanga,,,26,0,5,41,41,5.2,0.6341,0.6341,41,0,41,0,0,0,44.0
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Akwanga,North Central,Nasarawa,Akwanga,,,85,0,15,163,41,5.6667,0.5215,2.0732,41,81,41,81,0,81,47.0
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 2,,lga,Akwanga,North Central,Nasarawa,Akwanga,,,81,0,14,122,41,5.7857,0.6639,1.9756,41,41,41,41,0,81,48.0
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 3,,lga,Akwanga,North Central,Nasarawa,Akwanga,,,78,0,14,122,41,5.5714,0.6393,1.9024,41,41,41,41,0,81,48.0
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 4,,lga,Akwanga,North Central,Nasarawa,Akwanga,,,76,0,13,81,41,5.8462,0.9383,1.8537,41,41,0,41,0,41,38.0
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 5,,lga,Akwanga,North Central,Nasarawa,Akwanga,,,76,0,13,81,41,5.8462,0.9383,1.8537,41,41,41,41,0,41,54.0
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 6,,lga,Akwanga,North Central,Nasarawa,Akwanga,,,76,0,13,122,41,5.8462,0.623,1.8537,41,41,41,41,0,41,41.33
+2024/2025,Male,ALL,Private,SSS,SSS1,SSS1,lga,Akwanga,North Central,Nasarawa,Akwanga,,,20,20,4,41,41,5.0,0.4878,0.4878,0,0,41,0,0,41,36.0
+2024/2025,Male,ALL,Private,SSS,SSS2,,lga,Akwanga,North Central,Nasarawa,Akwanga,,,20,20,3,41,41,6.6667,0.4878,0.4878,0,0,41,0,0,41,36.0
+2024/2025,Male,ALL,Private,SSS,SSS3,,lga,Akwanga,North Central,Nasarawa,Akwanga,,,18,18,3,41,41,6.0,0.439,0.439,0,0,41,0,0,41,36.0
+2024/2025,Male,ALL,Private,Vocational,Tech/Voc,,lga,Akwanga,North Central,Nasarawa,Akwanga,,,4,0,1,41,41,4.0,0.0976,0.0976,41,0,41,0,0,0,44.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal,IQS/IQTE,,lga,Akwanga,North Central,Nasarawa,Akwanga,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,ALL,Public,JSS,JSS1,JSS1,lga,Akwanga,North Central,Nasarawa,Akwanga,,,101,0,13,81,41,7.7692,1.2469,2.4634,41,41,41,41,0,41,54.0
+2024/2025,Male,ALL,Public,JSS,JSS2,,lga,Akwanga,North Central,Nasarawa,Akwanga,,,94,0,12,122,41,7.8333,0.7705,2.2927,41,41,0,41,0,81,32.0
+2024/2025,Male,ALL,Public,JSS,JSS3,,lga,Akwanga,North Central,Nasarawa,Akwanga,,,91,0,12,81,41,7.5833,1.1235,2.2195,41,41,41,41,0,41,54.0
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Akwanga,North Central,Nasarawa,Akwanga,,,298,0,39,285,81,7.641,1.0456,3.679,122,81,41,81,0,122,36.57
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 2,,lga,Akwanga,North Central,Nasarawa,Akwanga,,,287,0,37,366,81,7.7568,0.7842,3.5432,122,122,41,122,0,203,37.78
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 3,,lga,Akwanga,North Central,Nasarawa,Akwanga,,,278,0,36,285,81,7.7222,0.9754,3.4321,122,122,41,122,0,163,43.43
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 4,,lga,Akwanga,North Central,Nasarawa,Akwanga,,,270,0,35,244,81,7.7143,1.1066,3.3333,122,81,41,81,0,122,41.33
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 5,,lga,Akwanga,North Central,Nasarawa,Akwanga,,,272,0,35,285,81,7.7714,0.9544,3.358,122,122,41,81,0,163,41.14
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 6,,lga,Akwanga,North Central,Nasarawa,Akwanga,,,271,0,35,244,81,7.7429,1.1107,3.3457,81,81,41,122,0,163,42.67
+2024/2025,Male,ALL,Public,SSS,SSS1,SSS1,lga,Akwanga,North Central,Nasarawa,Akwanga,,,73,73,9,81,41,8.1111,0.9012,1.7805,41,41,41,41,0,41,54.0
+2024/2025,Male,ALL,Public,SSS,SSS2,,lga,Akwanga,North Central,Nasarawa,Akwanga,,,67,67,9,41,41,7.4444,1.6341,1.6341,0,0,41,0,0,41,36.0
+2024/2025,Male,ALL,Public,SSS,SSS3,,lga,Akwanga,North Central,Nasarawa,Akwanga,,,63,63,8,81,41,7.875,0.7778,1.5366,41,41,41,41,0,41,54.0
+2024/2025,Male,ALL,Public,Vocational,Tech/Voc,,lga,Akwanga,North Central,Nasarawa,Akwanga,,,13,0,2,41,41,6.5,0.3171,0.3171,0,0,41,0,0,41,36.0
+2024/2025,Female,Disabled,Private,Adult & Non-Formal,IQS/IQTE,,lga,Akwanga,North Central,Nasarawa,Akwanga,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,Disabled,Private,JSS,JSS1,JSS1,lga,Akwanga,North Central,Nasarawa,Akwanga,,,2,0,0,41,41,0.0,0.0488,0.0488,0,0,41,0,0,41,36.0
+2024/2025,Female,Disabled,Private,JSS,JSS2,,lga,Akwanga,North Central,Nasarawa,Akwanga,,,2,0,0,41,41,0.0,0.0488,0.0488,41,0,41,0,0,41,64.0
+2024/2025,Female,Disabled,Private,JSS,JSS3,,lga,Akwanga,North Central,Nasarawa,Akwanga,,,2,0,0,41,41,0.0,0.0488,0.0488,41,0,41,0,0,0,44.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Akwanga,North Central,Nasarawa,Akwanga,,,7,0,1,81,41,7.0,0.0864,0.1707,41,41,41,41,0,41,54.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 2,,lga,Akwanga,North Central,Nasarawa,Akwanga,,,7,0,1,81,41,7.0,0.0864,0.1707,41,41,41,41,0,41,54.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 3,,lga,Akwanga,North Central,Nasarawa,Akwanga,,,6,0,1,81,41,6.0,0.0741,0.1463,41,41,41,41,0,41,54.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 4,,lga,Akwanga,North Central,Nasarawa,Akwanga,,,6,0,1,81,41,6.0,0.0741,0.1463,41,41,0,41,0,41,38.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 5,,lga,Akwanga,North Central,Nasarawa,Akwanga,,,6,0,1,81,41,6.0,0.0741,0.1463,41,41,41,41,0,41,54.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 6,,lga,Akwanga,North Central,Nasarawa,Akwanga,,,6,0,1,81,41,6.0,0.0741,0.1463,41,41,41,41,0,41,54.0
+2024/2025,Female,Disabled,Private,SSS,SSS1,SSS1,lga,Akwanga,North Central,Nasarawa,Akwanga,,,1,1,0,41,41,0.0,0.0244,0.0244,0,0,41,0,0,41,36.0
+2024/2025,Female,Disabled,Private,SSS,SSS2,,lga,Akwanga,North Central,Nasarawa,Akwanga,,,1,1,0,41,41,0.0,0.0244,0.0244,0,0,41,0,0,41,36.0
+2024/2025,Female,Disabled,Private,SSS,SSS3,,lga,Akwanga,North Central,Nasarawa,Akwanga,,,1,1,0,41,41,0.0,0.0244,0.0244,0,0,41,0,0,41,36.0
+2024/2025,Female,Disabled,Private,Vocational,Tech/Voc,,lga,Akwanga,North Central,Nasarawa,Akwanga,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,Disabled,Public,Adult & Non-Formal,IQS/IQTE,,lga,Akwanga,North Central,Nasarawa,Akwanga,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,Disabled,Public,JSS,JSS1,JSS1,lga,Akwanga,North Central,Nasarawa,Akwanga,,,7,0,1,41,41,7.0,0.1707,0.1707,41,0,41,0,0,41,64.0
+2024/2025,Female,Disabled,Public,JSS,JSS2,,lga,Akwanga,North Central,Nasarawa,Akwanga,,,7,0,1,41,41,7.0,0.1707,0.1707,0,0,0,0,0,41,20.0
+2024/2025,Female,Disabled,Public,JSS,JSS3,,lga,Akwanga,North Central,Nasarawa,Akwanga,,,7,0,1,41,41,7.0,0.1707,0.1707,41,0,41,0,0,0,44.0
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Akwanga,North Central,Nasarawa,Akwanga,,,21,0,3,81,41,7.0,0.2593,0.5122,41,41,41,41,0,41,54.0
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 2,,lga,Akwanga,North Central,Nasarawa,Akwanga,,,20,0,3,41,41,6.6667,0.4878,0.4878,0,0,41,0,0,41,36.0
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 3,,lga,Akwanga,North Central,Nasarawa,Akwanga,,,20,0,3,81,41,6.6667,0.2469,0.4878,41,41,0,41,0,41,38.0
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 4,,lga,Akwanga,North Central,Nasarawa,Akwanga,,,20,0,3,81,41,6.6667,0.2469,0.4878,41,41,41,41,0,41,54.0
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 5,,lga,Akwanga,North Central,Nasarawa,Akwanga,,,20,0,3,81,41,6.6667,0.2469,0.4878,41,41,0,41,0,41,38.0
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 6,,lga,Akwanga,North Central,Nasarawa,Akwanga,,,20,0,3,81,41,6.6667,0.2469,0.4878,41,41,41,41,0,41,54.0
+2024/2025,Female,Disabled,Public,SSS,SSS1,SSS1,lga,Akwanga,North Central,Nasarawa,Akwanga,,,5,5,1,41,41,5.0,0.122,0.122,0,0,41,0,0,41,36.0
+2024/2025,Female,Disabled,Public,SSS,SSS2,,lga,Akwanga,North Central,Nasarawa,Akwanga,,,5,5,1,41,41,5.0,0.122,0.122,0,0,41,0,0,41,36.0
+2024/2025,Female,Disabled,Public,SSS,SSS3,,lga,Akwanga,North Central,Nasarawa,Akwanga,,,5,5,1,41,41,5.0,0.122,0.122,0,0,41,0,0,0,16.0
+2024/2025,Female,Disabled,Public,Vocational,Tech/Voc,,lga,Akwanga,North Central,Nasarawa,Akwanga,,,1,0,0,41,41,0.0,0.0244,0.0244,0,0,41,0,0,41,36.0
+2024/2025,Male,Disabled,Private,Adult & Non-Formal,IQS/IQTE,,lga,Akwanga,North Central,Nasarawa,Akwanga,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,Disabled,Private,JSS,JSS1,JSS1,lga,Akwanga,North Central,Nasarawa,Akwanga,,,2,0,0,41,41,0.0,0.0488,0.0488,0,0,41,0,0,41,36.0
+2024/2025,Male,Disabled,Private,JSS,JSS2,,lga,Akwanga,North Central,Nasarawa,Akwanga,,,2,0,0,41,41,0.0,0.0488,0.0488,41,0,41,0,0,41,64.0
+2024/2025,Male,Disabled,Private,JSS,JSS3,,lga,Akwanga,North Central,Nasarawa,Akwanga,,,2,0,0,41,41,0.0,0.0488,0.0488,41,0,41,0,0,0,44.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Akwanga,North Central,Nasarawa,Akwanga,,,6,0,1,81,41,6.0,0.0741,0.1463,41,41,41,41,0,41,54.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 2,,lga,Akwanga,North Central,Nasarawa,Akwanga,,,6,0,1,81,41,6.0,0.0741,0.1463,41,41,41,41,0,41,54.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 3,,lga,Akwanga,North Central,Nasarawa,Akwanga,,,5,0,1,81,41,5.0,0.0617,0.122,41,41,41,41,0,41,54.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 4,,lga,Akwanga,North Central,Nasarawa,Akwanga,,,5,0,1,81,41,5.0,0.0617,0.122,41,41,0,41,0,41,38.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 5,,lga,Akwanga,North Central,Nasarawa,Akwanga,,,5,0,1,81,41,5.0,0.0617,0.122,41,41,41,41,0,41,54.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 6,,lga,Akwanga,North Central,Nasarawa,Akwanga,,,5,0,1,81,41,5.0,0.0617,0.122,41,41,41,41,0,41,54.0
+2024/2025,Male,Disabled,Private,SSS,SSS1,SSS1,lga,Akwanga,North Central,Nasarawa,Akwanga,,,1,1,0,41,41,0.0,0.0244,0.0244,0,0,41,0,0,41,36.0
+2024/2025,Male,Disabled,Private,SSS,SSS2,,lga,Akwanga,North Central,Nasarawa,Akwanga,,,1,1,0,41,41,0.0,0.0244,0.0244,0,0,41,0,0,41,36.0
+2024/2025,Male,Disabled,Private,SSS,SSS3,,lga,Akwanga,North Central,Nasarawa,Akwanga,,,1,1,0,41,41,0.0,0.0244,0.0244,0,0,41,0,0,41,36.0
+2024/2025,Male,Disabled,Private,Vocational,Tech/Voc,,lga,Akwanga,North Central,Nasarawa,Akwanga,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,Disabled,Public,Adult & Non-Formal,IQS/IQTE,,lga,Akwanga,North Central,Nasarawa,Akwanga,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,Disabled,Public,JSS,JSS1,JSS1,lga,Akwanga,North Central,Nasarawa,Akwanga,,,7,0,1,41,41,7.0,0.1707,0.1707,41,0,41,0,0,41,64.0
+2024/2025,Male,Disabled,Public,JSS,JSS2,,lga,Akwanga,North Central,Nasarawa,Akwanga,,,7,0,1,41,41,7.0,0.1707,0.1707,0,0,0,0,0,41,20.0
+2024/2025,Male,Disabled,Public,JSS,JSS3,,lga,Akwanga,North Central,Nasarawa,Akwanga,,,6,0,1,41,41,6.0,0.1463,0.1463,41,0,41,0,0,0,44.0
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Akwanga,North Central,Nasarawa,Akwanga,,,20,0,3,41,41,6.6667,0.4878,0.4878,0,0,41,0,0,0,16.0
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 2,,lga,Akwanga,North Central,Nasarawa,Akwanga,,,19,0,2,41,41,9.5,0.4634,0.4634,0,0,41,0,0,41,36.0
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 3,,lga,Akwanga,North Central,Nasarawa,Akwanga,,,19,0,2,41,41,9.5,0.4634,0.4634,0,0,0,0,0,41,20.0
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 4,,lga,Akwanga,North Central,Nasarawa,Akwanga,,,18,0,2,41,41,9.0,0.439,0.439,0,0,41,0,0,0,16.0
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 5,,lga,Akwanga,North Central,Nasarawa,Akwanga,,,18,0,2,41,41,9.0,0.439,0.439,0,0,0,0,0,41,20.0
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 6,,lga,Akwanga,North Central,Nasarawa,Akwanga,,,18,0,2,81,41,9.0,0.2222,0.439,41,41,41,41,0,41,54.0
+2024/2025,Male,Disabled,Public,SSS,SSS1,SSS1,lga,Akwanga,North Central,Nasarawa,Akwanga,,,5,5,1,41,41,5.0,0.122,0.122,0,0,41,0,0,41,36.0
+2024/2025,Male,Disabled,Public,SSS,SSS2,,lga,Akwanga,North Central,Nasarawa,Akwanga,,,5,5,1,41,41,5.0,0.122,0.122,0,0,41,0,0,41,36.0
+2024/2025,Male,Disabled,Public,SSS,SSS3,,lga,Akwanga,North Central,Nasarawa,Akwanga,,,4,4,0,41,41,0.0,0.0976,0.0976,0,0,41,0,0,0,16.0
+2024/2025,Male,Disabled,Public,Vocational,Tech/Voc,,lga,Akwanga,North Central,Nasarawa,Akwanga,,,1,0,0,41,41,0.0,0.0244,0.0244,0,0,41,0,0,41,36.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal,IQS/IQTE,,lga,Doma,North Central,Nasarawa,Doma,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,ALL,Private,JSS,JSS1,JSS1,lga,Doma,North Central,Nasarawa,Doma,,,42,0,7,81,41,6.0,0.5185,1.0244,41,41,41,41,0,41,54.0
+2024/2025,Female,ALL,Private,JSS,JSS2,,lga,Doma,North Central,Nasarawa,Doma,,,40,0,7,81,41,5.7143,0.4938,0.9756,41,41,41,41,0,41,54.0
+2024/2025,Female,ALL,Private,JSS,JSS3,,lga,Doma,North Central,Nasarawa,Doma,,,38,0,7,41,41,5.4286,0.9268,0.9268,0,0,0,0,0,0,0.0
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Doma,North Central,Nasarawa,Doma,,,119,0,21,203,41,5.6667,0.5862,2.9024,81,81,41,81,0,122,50.4
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 2,,lga,Doma,North Central,Nasarawa,Doma,,,114,0,20,163,41,5.7,0.6994,2.7805,81,81,41,41,0,81,50.0
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 3,,lga,Doma,North Central,Nasarawa,Doma,,,111,0,19,203,41,5.8421,0.5468,2.7073,81,81,41,81,0,81,46.4
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 4,,lga,Doma,North Central,Nasarawa,Doma,,,108,0,19,163,41,5.6842,0.6626,2.6341,81,41,41,41,0,122,52.0
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 5,,lga,Doma,North Central,Nasarawa,Doma,,,109,0,19,163,41,5.7368,0.6687,2.6585,81,41,41,81,0,81,51.0
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 6,,lga,Doma,North Central,Nasarawa,Doma,,,108,0,19,163,41,5.6842,0.6626,2.6341,81,41,41,41,0,81,47.0
+2024/2025,Female,ALL,Private,SSS,SSS1,SSS1,lga,Doma,North Central,Nasarawa,Doma,,,28,28,5,41,41,5.6,0.6829,0.6829,0,0,41,0,0,41,36.0
+2024/2025,Female,ALL,Private,SSS,SSS2,,lga,Doma,North Central,Nasarawa,Doma,,,25,25,4,41,41,6.25,0.6098,0.6098,0,0,0,0,0,41,20.0
+2024/2025,Female,ALL,Private,SSS,SSS3,,lga,Doma,North Central,Nasarawa,Doma,,,24,24,4,41,41,6.0,0.5854,0.5854,0,0,41,0,0,41,36.0
+2024/2025,Female,ALL,Private,Vocational,Tech/Voc,,lga,Doma,North Central,Nasarawa,Doma,,,3,0,0,41,41,0.0,0.0732,0.0732,0,0,41,0,0,41,36.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal,IQS/IQTE,,lga,Doma,North Central,Nasarawa,Doma,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,ALL,Public,JSS,JSS1,JSS1,lga,Doma,North Central,Nasarawa,Doma,,,149,0,19,163,41,7.8421,0.9141,3.6341,41,81,41,81,0,81,47.0
+2024/2025,Female,ALL,Public,JSS,JSS2,,lga,Doma,North Central,Nasarawa,Doma,,,141,0,18,122,41,7.8333,1.1557,3.439,41,41,41,41,0,81,48.0
+2024/2025,Female,ALL,Public,JSS,JSS3,,lga,Doma,North Central,Nasarawa,Doma,,,137,0,18,122,41,7.6111,1.123,3.3415,41,41,41,41,0,81,48.0
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Doma,North Central,Nasarawa,Doma,,,423,0,55,407,122,7.6909,1.0393,3.4672,203,163,81,163,0,203,45.87
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 2,,lga,Doma,North Central,Nasarawa,Doma,,,406,0,53,366,122,7.6604,1.1093,3.3279,122,122,81,122,0,163,38.22
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 3,,lga,Doma,North Central,Nasarawa,Doma,,,395,0,51,488,122,7.7451,0.8094,3.2377,244,203,81,203,0,244,46.33
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 4,,lga,Doma,North Central,Nasarawa,Doma,,,382,0,50,407,122,7.64,0.9386,3.1311,163,122,81,163,0,203,41.87
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 5,,lga,Doma,North Central,Nasarawa,Doma,,,384,0,50,366,122,7.68,1.0492,3.1475,163,122,81,122,0,244,45.78
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 6,,lga,Doma,North Central,Nasarawa,Doma,,,385,0,50,529,122,7.7,0.7278,3.1557,203,163,81,244,0,285,43.28
+2024/2025,Female,ALL,Public,SSS,SSS1,SSS1,lga,Doma,North Central,Nasarawa,Doma,,,99,99,13,81,41,7.6154,1.2222,2.4146,41,41,41,41,0,41,54.0
+2024/2025,Female,ALL,Public,SSS,SSS2,,lga,Doma,North Central,Nasarawa,Doma,,,90,90,12,81,41,7.5,1.1111,2.1951,41,41,41,41,0,41,54.0
+2024/2025,Female,ALL,Public,SSS,SSS3,,lga,Doma,North Central,Nasarawa,Doma,,,85,85,11,81,41,7.7273,1.0494,2.0732,41,41,41,41,0,41,54.0
+2024/2025,Female,ALL,Public,Vocational,Tech/Voc,,lga,Doma,North Central,Nasarawa,Doma,,,11,0,1,41,41,11.0,0.2683,0.2683,0,0,41,0,0,0,16.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal,IQS/IQTE,,lga,Doma,North Central,Nasarawa,Doma,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,ALL,Private,JSS,JSS1,JSS1,lga,Doma,North Central,Nasarawa,Doma,,,36,0,6,81,41,6.0,0.4444,0.878,41,41,41,41,0,41,54.0
+2024/2025,Male,ALL,Private,JSS,JSS2,,lga,Doma,North Central,Nasarawa,Doma,,,34,0,6,41,41,5.6667,0.8293,0.8293,0,0,41,0,0,41,36.0
+2024/2025,Male,ALL,Private,JSS,JSS3,,lga,Doma,North Central,Nasarawa,Doma,,,34,0,6,41,41,5.6667,0.8293,0.8293,0,0,0,0,0,0,0.0
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Doma,North Central,Nasarawa,Doma,,,109,0,19,163,41,5.7368,0.6687,2.6585,81,81,41,81,0,81,54.0
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 2,,lga,Doma,North Central,Nasarawa,Doma,,,104,0,18,122,41,5.7778,0.8525,2.5366,41,41,41,41,0,41,41.33
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 3,,lga,Doma,North Central,Nasarawa,Doma,,,101,0,18,203,41,5.6111,0.4975,2.4634,81,81,41,81,0,81,46.4
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 4,,lga,Doma,North Central,Nasarawa,Doma,,,98,0,17,122,41,5.7647,0.8033,2.3902,41,41,41,41,0,81,48.0
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 5,,lga,Doma,North Central,Nasarawa,Doma,,,99,0,17,122,41,5.8235,0.8115,2.4146,41,41,41,41,0,81,48.0
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 6,,lga,Doma,North Central,Nasarawa,Doma,,,99,0,17,163,41,5.8235,0.6074,2.4146,81,41,41,41,0,81,47.0
+2024/2025,Male,ALL,Private,SSS,SSS1,SSS1,lga,Doma,North Central,Nasarawa,Doma,,,27,27,5,41,41,5.4,0.6585,0.6585,0,0,41,0,0,41,36.0
+2024/2025,Male,ALL,Private,SSS,SSS2,,lga,Doma,North Central,Nasarawa,Doma,,,24,24,4,41,41,6.0,0.5854,0.5854,0,0,0,0,0,41,20.0
+2024/2025,Male,ALL,Private,SSS,SSS3,,lga,Doma,North Central,Nasarawa,Doma,,,23,23,4,41,41,5.75,0.561,0.561,0,0,41,0,0,41,36.0
+2024/2025,Male,ALL,Private,Vocational,Tech/Voc,,lga,Doma,North Central,Nasarawa,Doma,,,5,0,1,41,41,5.0,0.122,0.122,0,0,41,0,0,41,36.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal,IQS/IQTE,,lga,Doma,North Central,Nasarawa,Doma,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,ALL,Public,JSS,JSS1,JSS1,lga,Doma,North Central,Nasarawa,Doma,,,129,0,17,122,41,7.5882,1.0574,3.1463,41,41,41,41,0,81,48.0
+2024/2025,Male,ALL,Public,JSS,JSS2,,lga,Doma,North Central,Nasarawa,Doma,,,122,0,16,122,41,7.625,1.0,2.9756,41,41,41,41,0,81,48.0
+2024/2025,Male,ALL,Public,JSS,JSS3,,lga,Doma,North Central,Nasarawa,Doma,,,118,0,15,122,41,7.8667,0.9672,2.878,41,41,41,41,0,81,48.0
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Doma,North Central,Nasarawa,Doma,,,384,0,50,366,122,7.68,1.0492,3.1475,203,122,81,163,0,203,48.44
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 2,,lga,Doma,North Central,Nasarawa,Doma,,,369,0,48,325,122,7.6875,1.1354,3.0246,122,81,81,122,0,122,37.67
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 3,,lga,Doma,North Central,Nasarawa,Doma,,,358,0,47,447,81,7.617,0.8009,4.4198,244,163,41,203,0,203,44.0
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 4,,lga,Doma,North Central,Nasarawa,Doma,,,347,0,45,366,81,7.7111,0.9481,4.284,122,122,41,122,0,163,35.56
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 5,,lga,Doma,North Central,Nasarawa,Doma,,,349,0,46,325,81,7.587,1.0738,4.3086,163,122,41,122,0,203,45.0
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 6,,lga,Doma,North Central,Nasarawa,Doma,,,350,0,46,447,81,7.6087,0.783,4.321,163,163,41,203,0,244,40.73
+2024/2025,Male,ALL,Public,SSS,SSS1,SSS1,lga,Doma,North Central,Nasarawa,Doma,,,94,94,12,81,41,7.8333,1.1605,2.2927,41,41,41,41,0,41,54.0
+2024/2025,Male,ALL,Public,SSS,SSS2,,lga,Doma,North Central,Nasarawa,Doma,,,86,86,11,81,41,7.8182,1.0617,2.0976,41,41,41,41,0,41,54.0
+2024/2025,Male,ALL,Public,SSS,SSS3,,lga,Doma,North Central,Nasarawa,Doma,,,81,81,11,81,41,7.3636,1.0,1.9756,41,41,41,41,0,41,54.0
+2024/2025,Male,ALL,Public,Vocational,Tech/Voc,,lga,Doma,North Central,Nasarawa,Doma,,,17,0,2,41,41,8.5,0.4146,0.4146,0,0,41,0,0,0,16.0
+2024/2025,Female,Disabled,Private,Adult & Non-Formal,IQS/IQTE,,lga,Doma,North Central,Nasarawa,Doma,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,Disabled,Private,JSS,JSS1,JSS1,lga,Doma,North Central,Nasarawa,Doma,,,3,0,0,41,41,0.0,0.0732,0.0732,0,0,41,0,0,0,16.0
+2024/2025,Female,Disabled,Private,JSS,JSS2,,lga,Doma,North Central,Nasarawa,Doma,,,3,0,0,41,41,0.0,0.0732,0.0732,0,0,41,0,0,41,36.0
+2024/2025,Female,Disabled,Private,JSS,JSS3,,lga,Doma,North Central,Nasarawa,Doma,,,3,0,0,41,41,0.0,0.0732,0.0732,0,0,0,0,0,0,0.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Doma,North Central,Nasarawa,Doma,,,7,0,1,81,41,7.0,0.0864,0.1707,41,41,41,41,0,41,54.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 2,,lga,Doma,North Central,Nasarawa,Doma,,,7,0,1,81,41,7.0,0.0864,0.1707,41,41,41,41,0,41,54.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 3,,lga,Doma,North Central,Nasarawa,Doma,,,7,0,1,81,41,7.0,0.0864,0.1707,41,41,41,41,0,41,54.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 4,,lga,Doma,North Central,Nasarawa,Doma,,,7,0,1,81,41,7.0,0.0864,0.1707,41,41,41,41,0,41,54.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 5,,lga,Doma,North Central,Nasarawa,Doma,,,7,0,1,81,41,7.0,0.0864,0.1707,41,41,41,41,0,41,54.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 6,,lga,Doma,North Central,Nasarawa,Doma,,,7,0,1,81,41,7.0,0.0864,0.1707,41,41,41,41,0,41,54.0
+2024/2025,Female,Disabled,Private,SSS,SSS1,SSS1,lga,Doma,North Central,Nasarawa,Doma,,,2,2,0,41,41,0.0,0.0488,0.0488,0,0,41,0,0,41,36.0
+2024/2025,Female,Disabled,Private,SSS,SSS2,,lga,Doma,North Central,Nasarawa,Doma,,,2,2,0,41,41,0.0,0.0488,0.0488,0,0,0,0,0,41,20.0
+2024/2025,Female,Disabled,Private,SSS,SSS3,,lga,Doma,North Central,Nasarawa,Doma,,,2,2,0,41,41,0.0,0.0488,0.0488,0,0,41,0,0,41,36.0
+2024/2025,Female,Disabled,Private,Vocational,Tech/Voc,,lga,Doma,North Central,Nasarawa,Doma,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,Disabled,Public,Adult & Non-Formal,IQS/IQTE,,lga,Doma,North Central,Nasarawa,Doma,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,Disabled,Public,JSS,JSS1,JSS1,lga,Doma,North Central,Nasarawa,Doma,,,9,0,1,41,41,9.0,0.2195,0.2195,0,0,41,0,0,41,36.0
+2024/2025,Female,Disabled,Public,JSS,JSS2,,lga,Doma,North Central,Nasarawa,Doma,,,9,0,1,41,41,9.0,0.2195,0.2195,0,0,41,0,0,41,36.0
+2024/2025,Female,Disabled,Public,JSS,JSS3,,lga,Doma,North Central,Nasarawa,Doma,,,9,0,1,41,41,9.0,0.2195,0.2195,0,0,41,0,0,41,36.0
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Doma,North Central,Nasarawa,Doma,,,28,0,4,81,41,7.0,0.3457,0.6829,41,41,41,41,0,41,54.0
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 2,,lga,Doma,North Central,Nasarawa,Doma,,,26,0,3,81,41,8.6667,0.321,0.6341,41,41,41,41,0,41,54.0
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 3,,lga,Doma,North Central,Nasarawa,Doma,,,26,0,3,81,41,8.6667,0.321,0.6341,41,41,41,41,0,41,54.0
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 4,,lga,Doma,North Central,Nasarawa,Doma,,,25,0,3,81,41,8.3333,0.3086,0.6098,41,41,41,41,0,41,54.0
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 5,,lga,Doma,North Central,Nasarawa,Doma,,,25,0,3,81,41,8.3333,0.3086,0.6098,41,41,41,41,0,41,54.0
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 6,,lga,Doma,North Central,Nasarawa,Doma,,,25,0,3,81,41,8.3333,0.3086,0.6098,41,41,41,41,0,41,54.0
+2024/2025,Female,Disabled,Public,SSS,SSS1,SSS1,lga,Doma,North Central,Nasarawa,Doma,,,7,7,1,41,41,7.0,0.1707,0.1707,0,0,41,0,0,0,16.0
+2024/2025,Female,Disabled,Public,SSS,SSS2,,lga,Doma,North Central,Nasarawa,Doma,,,6,6,1,41,41,6.0,0.1463,0.1463,0,0,41,0,0,0,16.0
+2024/2025,Female,Disabled,Public,SSS,SSS3,,lga,Doma,North Central,Nasarawa,Doma,,,6,6,1,41,41,6.0,0.1463,0.1463,41,0,41,0,0,41,64.0
+2024/2025,Female,Disabled,Public,Vocational,Tech/Voc,,lga,Doma,North Central,Nasarawa,Doma,,,1,0,0,41,41,0.0,0.0244,0.0244,0,0,41,0,0,0,16.0
+2024/2025,Male,Disabled,Private,Adult & Non-Formal,IQS/IQTE,,lga,Doma,North Central,Nasarawa,Doma,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,Disabled,Private,JSS,JSS1,JSS1,lga,Doma,North Central,Nasarawa,Doma,,,3,0,0,41,41,0.0,0.0732,0.0732,0,0,41,0,0,0,16.0
+2024/2025,Male,Disabled,Private,JSS,JSS2,,lga,Doma,North Central,Nasarawa,Doma,,,2,0,0,41,41,0.0,0.0488,0.0488,0,0,41,0,0,41,36.0
+2024/2025,Male,Disabled,Private,JSS,JSS3,,lga,Doma,North Central,Nasarawa,Doma,,,2,0,0,41,41,0.0,0.0488,0.0488,0,0,0,0,0,0,0.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Doma,North Central,Nasarawa,Doma,,,7,0,1,81,41,7.0,0.0864,0.1707,41,41,41,41,0,41,54.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 2,,lga,Doma,North Central,Nasarawa,Doma,,,7,0,1,81,41,7.0,0.0864,0.1707,41,41,41,41,0,41,54.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 3,,lga,Doma,North Central,Nasarawa,Doma,,,7,0,1,81,41,7.0,0.0864,0.1707,41,41,41,41,0,41,54.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 4,,lga,Doma,North Central,Nasarawa,Doma,,,7,0,1,41,41,7.0,0.1707,0.1707,0,0,41,0,0,41,36.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 5,,lga,Doma,North Central,Nasarawa,Doma,,,7,0,1,41,41,7.0,0.1707,0.1707,0,0,41,0,0,41,36.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 6,,lga,Doma,North Central,Nasarawa,Doma,,,7,0,1,41,41,7.0,0.1707,0.1707,0,0,41,0,0,0,16.0
+2024/2025,Male,Disabled,Private,SSS,SSS1,SSS1,lga,Doma,North Central,Nasarawa,Doma,,,2,2,0,41,41,0.0,0.0488,0.0488,0,0,41,0,0,41,36.0
+2024/2025,Male,Disabled,Private,SSS,SSS2,,lga,Doma,North Central,Nasarawa,Doma,,,2,2,0,41,41,0.0,0.0488,0.0488,0,0,0,0,0,41,20.0
+2024/2025,Male,Disabled,Private,SSS,SSS3,,lga,Doma,North Central,Nasarawa,Doma,,,2,2,0,41,41,0.0,0.0488,0.0488,0,0,41,0,0,41,36.0
+2024/2025,Male,Disabled,Private,Vocational,Tech/Voc,,lga,Doma,North Central,Nasarawa,Doma,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,Disabled,Public,Adult & Non-Formal,IQS/IQTE,,lga,Doma,North Central,Nasarawa,Doma,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,Disabled,Public,JSS,JSS1,JSS1,lga,Doma,North Central,Nasarawa,Doma,,,8,0,1,41,41,8.0,0.1951,0.1951,0,0,41,0,0,41,36.0
+2024/2025,Male,Disabled,Public,JSS,JSS2,,lga,Doma,North Central,Nasarawa,Doma,,,8,0,1,41,41,8.0,0.1951,0.1951,0,0,41,0,0,41,36.0
+2024/2025,Male,Disabled,Public,JSS,JSS3,,lga,Doma,North Central,Nasarawa,Doma,,,7,0,1,41,41,7.0,0.1707,0.1707,0,0,41,0,0,41,36.0
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Doma,North Central,Nasarawa,Doma,,,25,0,3,41,41,8.3333,0.6098,0.6098,41,0,41,0,0,41,64.0
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 2,,lga,Doma,North Central,Nasarawa,Doma,,,24,0,3,41,41,8.0,0.5854,0.5854,0,0,41,0,0,0,16.0
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 3,,lga,Doma,North Central,Nasarawa,Doma,,,23,0,3,41,41,7.6667,0.561,0.561,41,0,41,0,0,0,44.0
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 4,,lga,Doma,North Central,Nasarawa,Doma,,,22,0,3,41,41,7.3333,0.5366,0.5366,0,0,41,0,0,0,16.0
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 5,,lga,Doma,North Central,Nasarawa,Doma,,,22,0,3,41,41,7.3333,0.5366,0.5366,0,0,41,0,0,41,36.0
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 6,,lga,Doma,North Central,Nasarawa,Doma,,,23,0,3,41,41,7.6667,0.561,0.561,0,0,41,0,0,41,36.0
+2024/2025,Male,Disabled,Public,SSS,SSS1,SSS1,lga,Doma,North Central,Nasarawa,Doma,,,7,7,1,41,41,7.0,0.1707,0.1707,0,0,41,0,0,0,16.0
+2024/2025,Male,Disabled,Public,SSS,SSS2,,lga,Doma,North Central,Nasarawa,Doma,,,6,6,1,41,41,6.0,0.1463,0.1463,0,0,41,0,0,0,16.0
+2024/2025,Male,Disabled,Public,SSS,SSS3,,lga,Doma,North Central,Nasarawa,Doma,,,6,6,1,41,41,6.0,0.1463,0.1463,41,0,41,0,0,41,64.0
+2024/2025,Male,Disabled,Public,Vocational,Tech/Voc,,lga,Doma,North Central,Nasarawa,Doma,,,1,0,0,41,41,0.0,0.0244,0.0244,0,0,41,0,0,0,16.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal,IQS/IQTE,,lga,Keffi,North Central,Nasarawa,Keffi,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,ALL,Private,JSS,JSS1,JSS1,lga,Keffi,North Central,Nasarawa,Keffi,,,101,0,18,122,41,5.6111,0.8279,2.4634,41,41,41,41,0,81,48.0
+2024/2025,Female,ALL,Private,JSS,JSS2,,lga,Keffi,North Central,Nasarawa,Keffi,,,96,0,17,163,41,5.6471,0.589,2.3415,41,81,41,81,0,81,47.0
+2024/2025,Female,ALL,Private,JSS,JSS3,,lga,Keffi,North Central,Nasarawa,Keffi,,,93,0,16,81,41,5.8125,1.1481,2.2683,41,41,41,41,0,41,54.0
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Keffi,North Central,Nasarawa,Keffi,,,289,0,50,325,81,5.78,0.8892,3.5679,163,122,41,122,0,122,40.0
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 2,,lga,Keffi,North Central,Nasarawa,Keffi,,,277,0,48,325,81,5.7708,0.8523,3.4198,122,81,41,122,0,203,40.0
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 3,,lga,Keffi,North Central,Nasarawa,Keffi,,,269,0,47,285,81,5.7234,0.9439,3.321,122,81,41,122,0,163,41.71
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 4,,lga,Keffi,North Central,Nasarawa,Keffi,,,262,0,45,366,81,5.8222,0.7158,3.2346,203,81,41,122,0,244,44.89
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 5,,lga,Keffi,North Central,Nasarawa,Keffi,,,263,0,46,447,81,5.7174,0.5884,3.2469,163,122,41,163,0,203,36.36
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 6,,lga,Keffi,North Central,Nasarawa,Keffi,,,263,0,46,325,81,5.7174,0.8092,3.2469,122,81,41,122,0,163,37.5
+2024/2025,Female,ALL,Private,SSS,SSS1,SSS1,lga,Keffi,North Central,Nasarawa,Keffi,,,67,67,12,122,41,5.5833,0.5492,1.6341,41,41,41,41,0,81,48.0
+2024/2025,Female,ALL,Private,SSS,SSS2,,lga,Keffi,North Central,Nasarawa,Keffi,,,61,61,11,81,41,5.5455,0.7531,1.4878,41,41,41,41,0,41,54.0
+2024/2025,Female,ALL,Private,SSS,SSS3,,lga,Keffi,North Central,Nasarawa,Keffi,,,57,57,10,81,41,5.7,0.7037,1.3902,41,41,0,41,0,41,38.0
+2024/2025,Female,ALL,Private,Vocational,Tech/Voc,,lga,Keffi,North Central,Nasarawa,Keffi,,,7,0,1,41,41,7.0,0.1707,0.1707,0,0,41,0,0,0,16.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal,IQS/IQTE,,lga,Keffi,North Central,Nasarawa,Keffi,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,ALL,Public,JSS,JSS1,JSS1,lga,Keffi,North Central,Nasarawa,Keffi,,,362,0,47,366,163,7.7021,0.9891,2.2209,122,122,122,163,0,203,43.56
+2024/2025,Female,ALL,Public,JSS,JSS2,,lga,Keffi,North Central,Nasarawa,Keffi,,,341,0,44,285,163,7.75,1.1965,2.092,163,81,81,122,0,122,42.86
+2024/2025,Female,ALL,Public,JSS,JSS3,,lga,Keffi,North Central,Nasarawa,Keffi,,,331,0,43,285,122,7.6977,1.1614,2.7131,122,122,81,122,0,163,46.1
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Keffi,North Central,Nasarawa,Keffi,,,1028,0,134,894,529,7.6716,1.1499,1.9433,407,325,366,285,0,407,42.35
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 2,,lga,Keffi,North Central,Nasarawa,Keffi,,,988,0,129,1382,529,7.6589,0.7149,1.8677,732,407,325,488,0,691,43.85
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 3,,lga,Keffi,North Central,Nasarawa,Keffi,,,959,0,125,813,488,7.672,1.1796,1.9652,366,244,325,325,0,447,44.27
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 4,,lga,Keffi,North Central,Nasarawa,Keffi,,,930,0,121,1016,488,7.686,0.9154,1.9057,447,407,325,447,0,529,45.23
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 5,,lga,Keffi,North Central,Nasarawa,Keffi,,,936,0,122,1220,488,7.6721,0.7672,1.918,447,366,285,447,0,650,39.73
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 6,,lga,Keffi,North Central,Nasarawa,Keffi,,,936,0,122,854,488,7.6721,1.096,1.918,407,244,325,325,0,488,44.95
+2024/2025,Female,ALL,Public,SSS,SSS1,SSS1,lga,Keffi,North Central,Nasarawa,Keffi,,,239,239,31,244,203,7.7097,0.9795,1.1773,81,81,81,81,0,163,38.4
+2024/2025,Female,ALL,Public,SSS,SSS2,,lga,Keffi,North Central,Nasarawa,Keffi,,,220,220,29,203,163,7.5862,1.0837,1.3497,81,81,81,41,0,122,39.2
+2024/2025,Female,ALL,Public,SSS,SSS3,,lga,Keffi,North Central,Nasarawa,Keffi,,,207,207,27,203,163,7.6667,1.0197,1.2699,122,41,122,81,0,122,49.6
+2024/2025,Female,ALL,Public,Vocational,Tech/Voc,,lga,Keffi,North Central,Nasarawa,Keffi,,,26,0,3,41,41,8.6667,0.6341,0.6341,0,0,0,0,0,41,20.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal,IQS/IQTE,,lga,Keffi,North Central,Nasarawa,Keffi,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,ALL,Private,JSS,JSS1,JSS1,lga,Keffi,North Central,Nasarawa,Keffi,,,87,0,15,81,41,5.8,1.0741,2.122,41,41,41,41,0,41,54.0
+2024/2025,Male,ALL,Private,JSS,JSS2,,lga,Keffi,North Central,Nasarawa,Keffi,,,83,0,14,163,41,5.9286,0.5092,2.0244,41,81,41,81,0,81,47.0
+2024/2025,Male,ALL,Private,JSS,JSS3,,lga,Keffi,North Central,Nasarawa,Keffi,,,80,0,14,81,41,5.7143,0.9877,1.9512,41,41,41,41,0,41,54.0
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Keffi,North Central,Nasarawa,Keffi,,,262,0,45,325,81,5.8222,0.8062,3.2346,163,122,41,122,0,122,40.0
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 2,,lga,Keffi,North Central,Nasarawa,Keffi,,,252,0,44,325,81,5.7273,0.7754,3.1111,122,81,41,122,0,203,40.0
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 3,,lga,Keffi,North Central,Nasarawa,Keffi,,,245,0,42,244,81,5.8333,1.0041,3.0247,81,81,41,122,0,122,39.33
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 4,,lga,Keffi,North Central,Nasarawa,Keffi,,,237,0,41,325,81,5.7805,0.7292,2.9259,163,81,41,122,0,203,43.5
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 5,,lga,Keffi,North Central,Nasarawa,Keffi,,,239,0,41,407,81,5.8293,0.5872,2.9506,163,122,41,163,0,163,37.2
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 6,,lga,Keffi,North Central,Nasarawa,Keffi,,,238,0,41,285,81,5.8049,0.8351,2.9383,122,81,41,122,0,122,38.86
+2024/2025,Male,ALL,Private,SSS,SSS1,SSS1,lga,Keffi,North Central,Nasarawa,Keffi,,,63,63,11,81,41,5.7273,0.7778,1.5366,41,41,41,41,0,41,54.0
+2024/2025,Male,ALL,Private,SSS,SSS2,,lga,Keffi,North Central,Nasarawa,Keffi,,,58,58,10,81,41,5.8,0.716,1.4146,41,41,41,41,0,41,54.0
+2024/2025,Male,ALL,Private,SSS,SSS3,,lga,Keffi,North Central,Nasarawa,Keffi,,,55,55,10,81,41,5.5,0.679,1.3415,41,41,0,41,0,41,38.0
+2024/2025,Male,ALL,Private,Vocational,Tech/Voc,,lga,Keffi,North Central,Nasarawa,Keffi,,,11,0,2,41,41,5.5,0.2683,0.2683,0,0,41,0,0,0,16.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal,IQS/IQTE,,lga,Keffi,North Central,Nasarawa,Keffi,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,ALL,Public,JSS,JSS1,JSS1,lga,Keffi,North Central,Nasarawa,Keffi,,,313,0,41,285,122,7.6341,1.0982,2.5656,81,122,81,122,0,163,42.1
+2024/2025,Male,ALL,Public,JSS,JSS2,,lga,Keffi,North Central,Nasarawa,Keffi,,,295,0,38,244,122,7.7632,1.209,2.418,122,81,41,81,0,122,38.67
+2024/2025,Male,ALL,Public,JSS,JSS3,,lga,Keffi,North Central,Nasarawa,Keffi,,,287,0,37,244,122,7.7568,1.1762,2.3525,122,81,81,81,0,122,44.0
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Keffi,North Central,Nasarawa,Keffi,,,933,0,122,813,488,7.6475,1.1476,1.9119,366,325,325,285,0,366,42.67
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 2,,lga,Keffi,North Central,Nasarawa,Keffi,,,896,0,117,1260,488,7.6581,0.7111,1.8361,650,407,285,447,0,650,43.66
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 3,,lga,Keffi,North Central,Nasarawa,Keffi,,,870,0,113,732,447,7.6991,1.1885,1.9463,325,244,285,285,0,407,43.96
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 4,,lga,Keffi,North Central,Nasarawa,Keffi,,,844,0,110,935,447,7.6727,0.9027,1.8881,407,366,285,407,0,488,44.44
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 5,,lga,Keffi,North Central,Nasarawa,Keffi,,,849,0,111,1098,447,7.6486,0.7732,1.8993,407,325,244,407,0,610,39.69
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 6,,lga,Keffi,North Central,Nasarawa,Keffi,,,850,0,111,772,447,7.6577,1.101,1.9016,366,244,325,285,0,447,46.16
+2024/2025,Male,ALL,Public,SSS,SSS1,SSS1,lga,Keffi,North Central,Nasarawa,Keffi,,,227,227,30,203,203,7.5667,1.1182,1.1182,81,81,81,81,0,122,40.8
+2024/2025,Male,ALL,Public,SSS,SSS2,,lga,Keffi,North Central,Nasarawa,Keffi,,,208,208,27,203,163,7.7037,1.0246,1.2761,81,81,81,41,0,122,39.2
+2024/2025,Male,ALL,Public,SSS,SSS3,,lga,Keffi,North Central,Nasarawa,Keffi,,,195,195,25,203,163,7.8,0.9606,1.1963,122,41,122,81,0,122,49.6
+2024/2025,Male,ALL,Public,Vocational,Tech/Voc,,lga,Keffi,North Central,Nasarawa,Keffi,,,41,0,5,81,41,8.2,0.5062,1.0,41,41,0,41,0,41,38.0
+2024/2025,Female,Disabled,Private,Adult & Non-Formal,IQS/IQTE,,lga,Keffi,North Central,Nasarawa,Keffi,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,Disabled,Private,JSS,JSS1,JSS1,lga,Keffi,North Central,Nasarawa,Keffi,,,7,0,1,41,41,7.0,0.1707,0.1707,0,0,41,0,0,41,36.0
+2024/2025,Female,Disabled,Private,JSS,JSS2,,lga,Keffi,North Central,Nasarawa,Keffi,,,7,0,1,41,41,7.0,0.1707,0.1707,0,0,41,0,0,41,36.0
+2024/2025,Female,Disabled,Private,JSS,JSS3,,lga,Keffi,North Central,Nasarawa,Keffi,,,6,0,1,41,41,6.0,0.1463,0.1463,0,0,41,0,0,41,36.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Keffi,North Central,Nasarawa,Keffi,,,19,0,3,41,41,6.3333,0.4634,0.4634,41,0,0,0,0,0,28.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 2,,lga,Keffi,North Central,Nasarawa,Keffi,,,18,0,3,41,41,6.0,0.439,0.439,0,0,41,0,0,41,36.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 3,,lga,Keffi,North Central,Nasarawa,Keffi,,,18,0,3,41,41,6.0,0.439,0.439,0,0,41,0,0,41,36.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 4,,lga,Keffi,North Central,Nasarawa,Keffi,,,17,0,3,41,41,5.6667,0.4146,0.4146,41,0,0,0,0,41,48.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 5,,lga,Keffi,North Central,Nasarawa,Keffi,,,17,0,3,41,41,5.6667,0.4146,0.4146,0,0,41,0,0,0,16.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 6,,lga,Keffi,North Central,Nasarawa,Keffi,,,17,0,3,41,41,5.6667,0.4146,0.4146,0,0,41,0,0,0,16.0
+2024/2025,Female,Disabled,Private,SSS,SSS1,SSS1,lga,Keffi,North Central,Nasarawa,Keffi,,,5,5,1,41,41,5.0,0.122,0.122,0,0,41,0,0,41,36.0
+2024/2025,Female,Disabled,Private,SSS,SSS2,,lga,Keffi,North Central,Nasarawa,Keffi,,,4,4,1,41,41,4.0,0.0976,0.0976,0,0,41,0,0,41,36.0
+2024/2025,Female,Disabled,Private,SSS,SSS3,,lga,Keffi,North Central,Nasarawa,Keffi,,,4,4,1,41,41,4.0,0.0976,0.0976,0,0,0,0,0,0,0.0
+2024/2025,Female,Disabled,Private,Vocational,Tech/Voc,,lga,Keffi,North Central,Nasarawa,Keffi,,,1,0,0,41,41,0.0,0.0244,0.0244,0,0,41,0,0,0,16.0
+2024/2025,Female,Disabled,Public,Adult & Non-Formal,IQS/IQTE,,lga,Keffi,North Central,Nasarawa,Keffi,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,Disabled,Public,JSS,JSS1,JSS1,lga,Keffi,North Central,Nasarawa,Keffi,,,23,0,3,41,41,7.6667,0.561,0.561,0,0,41,0,0,41,36.0
+2024/2025,Female,Disabled,Public,JSS,JSS2,,lga,Keffi,North Central,Nasarawa,Keffi,,,22,0,3,41,41,7.3333,0.5366,0.5366,41,0,0,0,0,0,28.0
+2024/2025,Female,Disabled,Public,JSS,JSS3,,lga,Keffi,North Central,Nasarawa,Keffi,,,21,0,3,41,41,7.0,0.5122,0.5122,0,0,41,0,0,41,36.0
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Keffi,North Central,Nasarawa,Keffi,,,66,0,9,81,41,7.3333,0.8148,1.6098,41,41,41,41,0,41,54.0
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 2,,lga,Keffi,North Central,Nasarawa,Keffi,,,64,0,8,81,41,8.0,0.7901,1.561,41,41,41,41,0,41,54.0
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 3,,lga,Keffi,North Central,Nasarawa,Keffi,,,62,0,8,41,41,7.75,1.5122,1.5122,0,0,41,0,0,41,36.0
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 4,,lga,Keffi,North Central,Nasarawa,Keffi,,,60,0,8,81,41,7.5,0.7407,1.4634,41,41,41,41,0,41,54.0
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 5,,lga,Keffi,North Central,Nasarawa,Keffi,,,60,0,8,81,41,7.5,0.7407,1.4634,41,41,41,41,0,41,54.0
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 6,,lga,Keffi,North Central,Nasarawa,Keffi,,,60,0,8,81,41,7.5,0.7407,1.4634,41,41,41,41,0,41,54.0
+2024/2025,Female,Disabled,Public,SSS,SSS1,SSS1,lga,Keffi,North Central,Nasarawa,Keffi,,,16,16,2,41,41,8.0,0.3902,0.3902,0,0,0,0,0,41,20.0
+2024/2025,Female,Disabled,Public,SSS,SSS2,,lga,Keffi,North Central,Nasarawa,Keffi,,,14,14,2,41,41,7.0,0.3415,0.3415,0,0,41,0,0,41,36.0
+2024/2025,Female,Disabled,Public,SSS,SSS3,,lga,Keffi,North Central,Nasarawa,Keffi,,,13,13,2,41,41,6.5,0.3171,0.3171,41,0,41,0,0,41,64.0
+2024/2025,Female,Disabled,Public,Vocational,Tech/Voc,,lga,Keffi,North Central,Nasarawa,Keffi,,,2,0,0,41,41,0.0,0.0488,0.0488,0,0,0,0,0,41,20.0
+2024/2025,Male,Disabled,Private,Adult & Non-Formal,IQS/IQTE,,lga,Keffi,North Central,Nasarawa,Keffi,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,Disabled,Private,JSS,JSS1,JSS1,lga,Keffi,North Central,Nasarawa,Keffi,,,6,0,1,41,41,6.0,0.1463,0.1463,0,0,41,0,0,41,36.0
+2024/2025,Male,Disabled,Private,JSS,JSS2,,lga,Keffi,North Central,Nasarawa,Keffi,,,6,0,1,41,41,6.0,0.1463,0.1463,0,0,41,0,0,41,36.0
+2024/2025,Male,Disabled,Private,JSS,JSS3,,lga,Keffi,North Central,Nasarawa,Keffi,,,6,0,1,41,41,6.0,0.1463,0.1463,0,0,41,0,0,41,36.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Keffi,North Central,Nasarawa,Keffi,,,17,0,3,41,41,5.6667,0.4146,0.4146,41,0,0,0,0,0,28.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 2,,lga,Keffi,North Central,Nasarawa,Keffi,,,16,0,3,41,41,5.3333,0.3902,0.3902,0,0,41,0,0,41,36.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 3,,lga,Keffi,North Central,Nasarawa,Keffi,,,16,0,3,41,41,5.3333,0.3902,0.3902,0,0,41,0,0,41,36.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 4,,lga,Keffi,North Central,Nasarawa,Keffi,,,15,0,3,41,41,5.0,0.3659,0.3659,41,0,0,0,0,41,48.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 5,,lga,Keffi,North Central,Nasarawa,Keffi,,,16,0,3,41,41,5.3333,0.3902,0.3902,0,0,41,0,0,0,16.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 6,,lga,Keffi,North Central,Nasarawa,Keffi,,,16,0,3,41,41,5.3333,0.3902,0.3902,0,0,41,0,0,0,16.0
+2024/2025,Male,Disabled,Private,SSS,SSS1,SSS1,lga,Keffi,North Central,Nasarawa,Keffi,,,4,4,1,41,41,4.0,0.0976,0.0976,0,0,41,0,0,41,36.0
+2024/2025,Male,Disabled,Private,SSS,SSS2,,lga,Keffi,North Central,Nasarawa,Keffi,,,4,4,1,41,41,4.0,0.0976,0.0976,0,0,41,0,0,41,36.0
+2024/2025,Male,Disabled,Private,SSS,SSS3,,lga,Keffi,North Central,Nasarawa,Keffi,,,4,4,1,41,41,4.0,0.0976,0.0976,0,0,0,0,0,0,0.0
+2024/2025,Male,Disabled,Private,Vocational,Tech/Voc,,lga,Keffi,North Central,Nasarawa,Keffi,,,1,0,0,41,41,0.0,0.0244,0.0244,0,0,41,0,0,0,16.0
+2024/2025,Male,Disabled,Public,Adult & Non-Formal,IQS/IQTE,,lga,Keffi,North Central,Nasarawa,Keffi,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,Disabled,Public,JSS,JSS1,JSS1,lga,Keffi,North Central,Nasarawa,Keffi,,,20,0,3,41,41,6.6667,0.4878,0.4878,0,0,41,0,0,41,36.0
+2024/2025,Male,Disabled,Public,JSS,JSS2,,lga,Keffi,North Central,Nasarawa,Keffi,,,20,0,3,41,41,6.6667,0.4878,0.4878,41,0,0,0,0,0,28.0
+2024/2025,Male,Disabled,Public,JSS,JSS3,,lga,Keffi,North Central,Nasarawa,Keffi,,,19,0,2,41,41,9.5,0.4634,0.4634,0,0,41,0,0,41,36.0
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Keffi,North Central,Nasarawa,Keffi,,,60,0,8,41,41,7.5,1.4634,1.4634,0,0,41,0,0,0,16.0
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 2,,lga,Keffi,North Central,Nasarawa,Keffi,,,59,0,8,81,41,7.375,0.7284,1.439,41,41,41,41,0,41,54.0
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 3,,lga,Keffi,North Central,Nasarawa,Keffi,,,57,0,7,41,41,8.1429,1.3902,1.3902,0,0,41,0,0,41,36.0
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 4,,lga,Keffi,North Central,Nasarawa,Keffi,,,55,0,7,81,41,7.8571,0.679,1.3415,41,41,41,41,0,41,54.0
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 5,,lga,Keffi,North Central,Nasarawa,Keffi,,,55,0,7,81,41,7.8571,0.679,1.3415,41,41,41,41,0,41,54.0
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 6,,lga,Keffi,North Central,Nasarawa,Keffi,,,56,0,7,41,41,8.0,1.3659,1.3659,0,0,41,0,0,41,36.0
+2024/2025,Male,Disabled,Public,SSS,SSS1,SSS1,lga,Keffi,North Central,Nasarawa,Keffi,,,15,15,2,41,41,7.5,0.3659,0.3659,0,0,0,0,0,41,20.0
+2024/2025,Male,Disabled,Public,SSS,SSS2,,lga,Keffi,North Central,Nasarawa,Keffi,,,14,14,2,41,41,7.0,0.3415,0.3415,0,0,41,0,0,41,36.0
+2024/2025,Male,Disabled,Public,SSS,SSS3,,lga,Keffi,North Central,Nasarawa,Keffi,,,13,13,2,41,41,6.5,0.3171,0.3171,41,0,41,0,0,41,64.0
+2024/2025,Male,Disabled,Public,Vocational,Tech/Voc,,lga,Keffi,North Central,Nasarawa,Keffi,,,3,0,0,41,41,0.0,0.0732,0.0732,0,0,0,0,0,41,20.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal,IQS/IQTE,,lga,Lafia,North Central,Nasarawa,Lafia,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,ALL,Private,JSS,JSS1,JSS1,lga,Lafia,North Central,Nasarawa,Lafia,,,42,0,7,41,41,6.0,1.0244,1.0244,0,0,41,0,0,41,36.0
+2024/2025,Female,ALL,Private,JSS,JSS2,,lga,Lafia,North Central,Nasarawa,Lafia,,,39,0,7,41,41,5.5714,0.9512,0.9512,0,0,41,0,0,0,16.0
+2024/2025,Female,ALL,Private,JSS,JSS3,,lga,Lafia,North Central,Nasarawa,Lafia,,,38,0,7,81,41,5.4286,0.4691,0.9268,41,41,41,41,0,41,54.0
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Lafia,North Central,Nasarawa,Lafia,,,119,0,21,163,41,5.6667,0.7301,2.9024,81,41,41,81,0,81,51.0
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 2,,lga,Lafia,North Central,Nasarawa,Lafia,,,114,0,20,163,41,5.7,0.6994,2.7805,81,41,41,81,0,81,51.0
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 3,,lga,Lafia,North Central,Nasarawa,Lafia,,,111,0,19,122,41,5.8421,0.9098,2.7073,41,41,41,41,0,81,48.0
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 4,,lga,Lafia,North Central,Nasarawa,Lafia,,,107,0,19,163,41,5.6316,0.6564,2.6098,81,41,41,81,0,81,51.0
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 5,,lga,Lafia,North Central,Nasarawa,Lafia,,,108,0,19,163,41,5.6842,0.6626,2.6341,81,41,41,41,0,81,47.0
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 6,,lga,Lafia,North Central,Nasarawa,Lafia,,,108,0,19,122,41,5.6842,0.8852,2.6341,81,41,41,41,0,41,50.67
+2024/2025,Female,ALL,Private,SSS,SSS1,SSS1,lga,Lafia,North Central,Nasarawa,Lafia,,,28,28,5,41,41,5.6,0.6829,0.6829,0,0,41,0,0,0,16.0
+2024/2025,Female,ALL,Private,SSS,SSS2,,lga,Lafia,North Central,Nasarawa,Lafia,,,25,25,4,41,41,6.25,0.6098,0.6098,0,0,41,0,0,41,36.0
+2024/2025,Female,ALL,Private,SSS,SSS3,,lga,Lafia,North Central,Nasarawa,Lafia,,,24,24,4,41,41,6.0,0.5854,0.5854,0,0,41,0,0,0,16.0
+2024/2025,Female,ALL,Private,Vocational,Tech/Voc,,lga,Lafia,North Central,Nasarawa,Lafia,,,3,0,0,41,41,0.0,0.0732,0.0732,0,0,41,0,0,41,36.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal,IQS/IQTE,,lga,Lafia,North Central,Nasarawa,Lafia,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,ALL,Public,JSS,JSS1,JSS1,lga,Lafia,North Central,Nasarawa,Lafia,,,148,0,19,122,41,7.7895,1.2131,3.6098,41,41,41,41,0,41,41.33
+2024/2025,Female,ALL,Public,JSS,JSS2,,lga,Lafia,North Central,Nasarawa,Lafia,,,140,0,18,163,41,7.7778,0.8589,3.4146,81,41,41,81,0,81,51.0
+2024/2025,Female,ALL,Public,JSS,JSS3,,lga,Lafia,North Central,Nasarawa,Lafia,,,135,0,18,122,41,7.5,1.1066,3.2927,41,41,41,41,0,81,48.0
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Lafia,North Central,Nasarawa,Lafia,,,419,0,55,529,122,7.6182,0.7921,3.4344,285,203,81,244,0,203,45.44
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 2,,lga,Lafia,North Central,Nasarawa,Lafia,,,402,0,52,447,122,7.7308,0.8993,3.2951,163,163,81,163,0,203,40.12
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 3,,lga,Lafia,North Central,Nasarawa,Lafia,,,391,0,51,447,122,7.6667,0.8747,3.2049,244,122,81,122,0,244,44.48
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 4,,lga,Lafia,North Central,Nasarawa,Lafia,,,379,0,49,407,122,7.7347,0.9312,3.1066,163,163,81,163,0,203,43.07
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 5,,lga,Lafia,North Central,Nasarawa,Lafia,,,382,0,50,366,122,7.64,1.0437,3.1311,163,163,81,122,0,244,47.11
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 6,,lga,Lafia,North Central,Nasarawa,Lafia,,,382,0,50,447,122,7.64,0.8546,3.1311,203,122,41,163,0,203,36.24
+2024/2025,Female,ALL,Public,SSS,SSS1,SSS1,lga,Lafia,North Central,Nasarawa,Lafia,,,98,98,13,81,41,7.5385,1.2099,2.3902,41,41,41,41,0,41,54.0
+2024/2025,Female,ALL,Public,SSS,SSS2,,lga,Lafia,North Central,Nasarawa,Lafia,,,90,90,12,81,41,7.5,1.1111,2.1951,41,41,41,41,0,41,54.0
+2024/2025,Female,ALL,Public,SSS,SSS3,,lga,Lafia,North Central,Nasarawa,Lafia,,,85,85,11,81,41,7.7273,1.0494,2.0732,41,41,41,41,0,41,54.0
+2024/2025,Female,ALL,Public,Vocational,Tech/Voc,,lga,Lafia,North Central,Nasarawa,Lafia,,,10,0,1,41,41,10.0,0.2439,0.2439,0,0,41,0,0,41,36.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal,IQS/IQTE,,lga,Lafia,North Central,Nasarawa,Lafia,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,ALL,Private,JSS,JSS1,JSS1,lga,Lafia,North Central,Nasarawa,Lafia,,,36,0,6,41,41,6.0,0.878,0.878,0,0,41,0,0,41,36.0
+2024/2025,Male,ALL,Private,JSS,JSS2,,lga,Lafia,North Central,Nasarawa,Lafia,,,34,0,6,41,41,5.6667,0.8293,0.8293,0,0,41,0,0,0,16.0
+2024/2025,Male,ALL,Private,JSS,JSS3,,lga,Lafia,North Central,Nasarawa,Lafia,,,33,0,6,41,41,5.5,0.8049,0.8049,0,0,41,0,0,41,36.0
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Lafia,North Central,Nasarawa,Lafia,,,107,0,19,163,41,5.6316,0.6564,2.6098,81,41,41,81,0,81,51.0
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 2,,lga,Lafia,North Central,Nasarawa,Lafia,,,103,0,18,163,41,5.7222,0.6319,2.5122,81,41,41,81,0,81,51.0
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 3,,lga,Lafia,North Central,Nasarawa,Lafia,,,101,0,17,122,41,5.9412,0.8279,2.4634,41,41,41,41,0,81,48.0
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 4,,lga,Lafia,North Central,Nasarawa,Lafia,,,97,0,17,163,41,5.7059,0.5951,2.3659,81,41,41,81,0,81,51.0
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 5,,lga,Lafia,North Central,Nasarawa,Lafia,,,98,0,17,163,41,5.7647,0.6012,2.3902,81,41,41,41,0,81,47.0
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 6,,lga,Lafia,North Central,Nasarawa,Lafia,,,98,0,17,122,41,5.7647,0.8033,2.3902,81,41,41,41,0,41,50.67
+2024/2025,Male,ALL,Private,SSS,SSS1,SSS1,lga,Lafia,North Central,Nasarawa,Lafia,,,26,26,5,41,41,5.2,0.6341,0.6341,0,0,41,0,0,0,16.0
+2024/2025,Male,ALL,Private,SSS,SSS2,,lga,Lafia,North Central,Nasarawa,Lafia,,,24,24,4,41,41,6.0,0.5854,0.5854,0,0,41,0,0,41,36.0
+2024/2025,Male,ALL,Private,SSS,SSS3,,lga,Lafia,North Central,Nasarawa,Lafia,,,22,22,4,41,41,5.5,0.5366,0.5366,0,0,41,0,0,0,16.0
+2024/2025,Male,ALL,Private,Vocational,Tech/Voc,,lga,Lafia,North Central,Nasarawa,Lafia,,,5,0,1,41,41,5.0,0.122,0.122,0,0,41,0,0,41,36.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal,IQS/IQTE,,lga,Lafia,North Central,Nasarawa,Lafia,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,ALL,Public,JSS,JSS1,JSS1,lga,Lafia,North Central,Nasarawa,Lafia,,,127,0,17,122,41,7.4706,1.041,3.0976,41,41,41,41,0,41,41.33
+2024/2025,Male,ALL,Public,JSS,JSS2,,lga,Lafia,North Central,Nasarawa,Lafia,,,120,0,16,122,41,7.5,0.9836,2.9268,41,41,41,41,0,81,48.0
+2024/2025,Male,ALL,Public,JSS,JSS3,,lga,Lafia,North Central,Nasarawa,Lafia,,,117,0,15,122,41,7.8,0.959,2.8537,41,41,41,41,0,81,48.0
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Lafia,North Central,Nasarawa,Lafia,,,380,0,50,488,122,7.6,0.7787,3.1148,244,203,81,203,0,203,44.67
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 2,,lga,Lafia,North Central,Nasarawa,Lafia,,,365,0,48,407,122,7.6042,0.8968,2.9918,163,122,81,163,0,203,41.87
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 3,,lga,Lafia,North Central,Nasarawa,Lafia,,,355,0,46,407,122,7.7174,0.8722,2.9098,203,122,81,122,0,203,43.07
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 4,,lga,Lafia,North Central,Nasarawa,Lafia,,,343,0,45,366,122,7.6222,0.9372,2.8115,122,122,81,163,0,203,42.22
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 5,,lga,Lafia,North Central,Nasarawa,Lafia,,,346,0,45,325,122,7.6889,1.0646,2.8361,163,122,81,122,0,203,47.67
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 6,,lga,Lafia,North Central,Nasarawa,Lafia,,,345,0,45,407,122,7.6667,0.8477,2.8279,203,122,41,122,0,203,37.73
+2024/2025,Male,ALL,Public,SSS,SSS1,SSS1,lga,Lafia,North Central,Nasarawa,Lafia,,,93,93,12,81,41,7.75,1.1481,2.2683,41,41,41,41,0,41,54.0
+2024/2025,Male,ALL,Public,SSS,SSS2,,lga,Lafia,North Central,Nasarawa,Lafia,,,86,86,11,81,41,7.8182,1.0617,2.0976,41,41,41,41,0,41,54.0
+2024/2025,Male,ALL,Public,SSS,SSS3,,lga,Lafia,North Central,Nasarawa,Lafia,,,80,80,10,81,41,8.0,0.9877,1.9512,41,41,41,41,0,41,54.0
+2024/2025,Male,ALL,Public,Vocational,Tech/Voc,,lga,Lafia,North Central,Nasarawa,Lafia,,,17,0,2,41,41,8.5,0.4146,0.4146,0,0,41,0,0,41,36.0
+2024/2025,Female,Disabled,Private,Adult & Non-Formal,IQS/IQTE,,lga,Lafia,North Central,Nasarawa,Lafia,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,Disabled,Private,JSS,JSS1,JSS1,lga,Lafia,North Central,Nasarawa,Lafia,,,3,0,0,41,41,0.0,0.0732,0.0732,0,0,41,0,0,41,36.0
+2024/2025,Female,Disabled,Private,JSS,JSS2,,lga,Lafia,North Central,Nasarawa,Lafia,,,3,0,0,41,41,0.0,0.0732,0.0732,0,0,41,0,0,0,16.0
+2024/2025,Female,Disabled,Private,JSS,JSS3,,lga,Lafia,North Central,Nasarawa,Lafia,,,3,0,0,41,41,0.0,0.0732,0.0732,0,0,41,0,0,41,36.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Lafia,North Central,Nasarawa,Lafia,,,7,0,1,41,41,7.0,0.1707,0.1707,41,0,41,0,0,41,64.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 2,,lga,Lafia,North Central,Nasarawa,Lafia,,,7,0,1,41,41,7.0,0.1707,0.1707,0,0,41,0,0,0,16.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 3,,lga,Lafia,North Central,Nasarawa,Lafia,,,7,0,1,41,41,7.0,0.1707,0.1707,0,0,41,0,0,41,36.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 4,,lga,Lafia,North Central,Nasarawa,Lafia,,,7,0,1,41,41,7.0,0.1707,0.1707,41,0,41,0,0,41,64.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 5,,lga,Lafia,North Central,Nasarawa,Lafia,,,7,0,1,41,41,7.0,0.1707,0.1707,0,0,41,0,0,41,36.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 6,,lga,Lafia,North Central,Nasarawa,Lafia,,,7,0,1,41,41,7.0,0.1707,0.1707,41,0,41,0,0,0,44.0
+2024/2025,Female,Disabled,Private,SSS,SSS1,SSS1,lga,Lafia,North Central,Nasarawa,Lafia,,,2,2,0,41,41,0.0,0.0488,0.0488,0,0,41,0,0,0,16.0
+2024/2025,Female,Disabled,Private,SSS,SSS2,,lga,Lafia,North Central,Nasarawa,Lafia,,,2,2,0,41,41,0.0,0.0488,0.0488,0,0,41,0,0,41,36.0
+2024/2025,Female,Disabled,Private,SSS,SSS3,,lga,Lafia,North Central,Nasarawa,Lafia,,,2,2,0,41,41,0.0,0.0488,0.0488,0,0,41,0,0,0,16.0
+2024/2025,Female,Disabled,Private,Vocational,Tech/Voc,,lga,Lafia,North Central,Nasarawa,Lafia,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,Disabled,Public,Adult & Non-Formal,IQS/IQTE,,lga,Lafia,North Central,Nasarawa,Lafia,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,Disabled,Public,JSS,JSS1,JSS1,lga,Lafia,North Central,Nasarawa,Lafia,,,9,0,1,41,41,9.0,0.2195,0.2195,0,0,41,0,0,0,16.0
+2024/2025,Female,Disabled,Public,JSS,JSS2,,lga,Lafia,North Central,Nasarawa,Lafia,,,9,0,1,41,41,9.0,0.2195,0.2195,0,0,41,0,0,41,36.0
+2024/2025,Female,Disabled,Public,JSS,JSS3,,lga,Lafia,North Central,Nasarawa,Lafia,,,8,0,1,41,41,8.0,0.1951,0.1951,0,0,41,0,0,41,36.0
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Lafia,North Central,Nasarawa,Lafia,,,27,0,4,41,41,6.75,0.6585,0.6585,41,0,41,0,0,0,44.0
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 2,,lga,Lafia,North Central,Nasarawa,Lafia,,,26,0,3,41,41,8.6667,0.6341,0.6341,0,0,41,0,0,0,16.0
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 3,,lga,Lafia,North Central,Nasarawa,Lafia,,,25,0,3,41,41,8.3333,0.6098,0.6098,41,0,41,0,0,41,64.0
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 4,,lga,Lafia,North Central,Nasarawa,Lafia,,,24,0,3,41,41,8.0,0.5854,0.5854,0,0,41,0,0,41,36.0
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 5,,lga,Lafia,North Central,Nasarawa,Lafia,,,25,0,3,41,41,8.3333,0.6098,0.6098,0,0,41,0,0,41,36.0
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 6,,lga,Lafia,North Central,Nasarawa,Lafia,,,25,0,3,41,41,8.3333,0.6098,0.6098,0,0,0,0,0,0,0.0
+2024/2025,Female,Disabled,Public,SSS,SSS1,SSS1,lga,Lafia,North Central,Nasarawa,Lafia,,,7,7,1,41,41,7.0,0.1707,0.1707,0,0,41,0,0,0,16.0
+2024/2025,Female,Disabled,Public,SSS,SSS2,,lga,Lafia,North Central,Nasarawa,Lafia,,,6,6,1,41,41,6.0,0.1463,0.1463,0,0,41,0,0,0,16.0
+2024/2025,Female,Disabled,Public,SSS,SSS3,,lga,Lafia,North Central,Nasarawa,Lafia,,,6,6,1,41,41,6.0,0.1463,0.1463,0,0,41,0,0,0,16.0
+2024/2025,Female,Disabled,Public,Vocational,Tech/Voc,,lga,Lafia,North Central,Nasarawa,Lafia,,,1,0,0,41,41,0.0,0.0244,0.0244,0,0,41,0,0,41,36.0
+2024/2025,Male,Disabled,Private,Adult & Non-Formal,IQS/IQTE,,lga,Lafia,North Central,Nasarawa,Lafia,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,Disabled,Private,JSS,JSS1,JSS1,lga,Lafia,North Central,Nasarawa,Lafia,,,3,0,0,41,41,0.0,0.0732,0.0732,0,0,41,0,0,41,36.0
+2024/2025,Male,Disabled,Private,JSS,JSS2,,lga,Lafia,North Central,Nasarawa,Lafia,,,2,0,0,41,41,0.0,0.0488,0.0488,0,0,41,0,0,0,16.0
+2024/2025,Male,Disabled,Private,JSS,JSS3,,lga,Lafia,North Central,Nasarawa,Lafia,,,2,0,0,41,41,0.0,0.0488,0.0488,0,0,41,0,0,41,36.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Lafia,North Central,Nasarawa,Lafia,,,7,0,1,41,41,7.0,0.1707,0.1707,41,0,41,0,0,41,64.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 2,,lga,Lafia,North Central,Nasarawa,Lafia,,,7,0,1,41,41,7.0,0.1707,0.1707,0,0,41,0,0,0,16.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 3,,lga,Lafia,North Central,Nasarawa,Lafia,,,7,0,1,41,41,7.0,0.1707,0.1707,0,0,41,0,0,41,36.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 4,,lga,Lafia,North Central,Nasarawa,Lafia,,,6,0,1,41,41,6.0,0.1463,0.1463,41,0,41,0,0,41,64.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 5,,lga,Lafia,North Central,Nasarawa,Lafia,,,7,0,1,41,41,7.0,0.1707,0.1707,0,0,41,0,0,41,36.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 6,,lga,Lafia,North Central,Nasarawa,Lafia,,,7,0,1,41,41,7.0,0.1707,0.1707,41,0,41,0,0,0,44.0
+2024/2025,Male,Disabled,Private,SSS,SSS1,SSS1,lga,Lafia,North Central,Nasarawa,Lafia,,,2,2,0,41,41,0.0,0.0488,0.0488,0,0,41,0,0,0,16.0
+2024/2025,Male,Disabled,Private,SSS,SSS2,,lga,Lafia,North Central,Nasarawa,Lafia,,,2,2,0,41,41,0.0,0.0488,0.0488,0,0,41,0,0,41,36.0
+2024/2025,Male,Disabled,Private,SSS,SSS3,,lga,Lafia,North Central,Nasarawa,Lafia,,,2,2,0,41,41,0.0,0.0488,0.0488,0,0,41,0,0,0,16.0
+2024/2025,Male,Disabled,Private,Vocational,Tech/Voc,,lga,Lafia,North Central,Nasarawa,Lafia,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,Disabled,Public,Adult & Non-Formal,IQS/IQTE,,lga,Lafia,North Central,Nasarawa,Lafia,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,Disabled,Public,JSS,JSS1,JSS1,lga,Lafia,North Central,Nasarawa,Lafia,,,8,0,1,41,41,8.0,0.1951,0.1951,0,0,41,0,0,0,16.0
+2024/2025,Male,Disabled,Public,JSS,JSS2,,lga,Lafia,North Central,Nasarawa,Lafia,,,7,0,1,41,41,7.0,0.1707,0.1707,0,0,41,0,0,41,36.0
+2024/2025,Male,Disabled,Public,JSS,JSS3,,lga,Lafia,North Central,Nasarawa,Lafia,,,7,0,1,41,41,7.0,0.1707,0.1707,0,0,41,0,0,41,36.0
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Lafia,North Central,Nasarawa,Lafia,,,25,0,3,41,41,8.3333,0.6098,0.6098,41,0,41,0,0,0,44.0
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 2,,lga,Lafia,North Central,Nasarawa,Lafia,,,24,0,3,41,41,8.0,0.5854,0.5854,0,0,41,0,0,0,16.0
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 3,,lga,Lafia,North Central,Nasarawa,Lafia,,,23,0,3,41,41,7.6667,0.561,0.561,41,0,41,0,0,41,64.0
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 4,,lga,Lafia,North Central,Nasarawa,Lafia,,,22,0,3,41,41,7.3333,0.5366,0.5366,0,0,41,0,0,41,36.0
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 5,,lga,Lafia,North Central,Nasarawa,Lafia,,,22,0,3,41,41,7.3333,0.5366,0.5366,0,0,41,0,0,41,36.0
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 6,,lga,Lafia,North Central,Nasarawa,Lafia,,,22,0,3,41,41,7.3333,0.5366,0.5366,0,0,0,0,0,0,0.0
+2024/2025,Male,Disabled,Public,SSS,SSS1,SSS1,lga,Lafia,North Central,Nasarawa,Lafia,,,6,6,1,41,41,6.0,0.1463,0.1463,0,0,41,0,0,0,16.0
+2024/2025,Male,Disabled,Public,SSS,SSS2,,lga,Lafia,North Central,Nasarawa,Lafia,,,6,6,1,41,41,6.0,0.1463,0.1463,0,0,41,0,0,0,16.0
+2024/2025,Male,Disabled,Public,SSS,SSS3,,lga,Lafia,North Central,Nasarawa,Lafia,,,6,6,1,41,41,6.0,0.1463,0.1463,0,0,41,0,0,0,16.0
+2024/2025,Male,Disabled,Public,Vocational,Tech/Voc,,lga,Lafia,North Central,Nasarawa,Lafia,,,1,0,0,41,41,0.0,0.0244,0.0244,0,0,41,0,0,41,36.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal,IQS/IQTE,,lga,Nasarawa,North Central,Nasarawa,Nasarawa,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,ALL,Private,JSS,JSS1,JSS1,lga,Nasarawa,North Central,Nasarawa,Nasarawa,,,22,0,4,41,41,5.5,0.5366,0.5366,0,0,41,0,0,41,36.0
+2024/2025,Female,ALL,Private,JSS,JSS2,,lga,Nasarawa,North Central,Nasarawa,Nasarawa,,,21,0,4,41,41,5.25,0.5122,0.5122,0,0,41,0,0,0,16.0
+2024/2025,Female,ALL,Private,JSS,JSS3,,lga,Nasarawa,North Central,Nasarawa,Nasarawa,,,20,0,4,41,41,5.0,0.4878,0.4878,0,0,41,0,0,41,36.0
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Nasarawa,North Central,Nasarawa,Nasarawa,,,62,0,11,81,41,5.6364,0.7654,1.5122,41,41,41,41,0,41,54.0
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 2,,lga,Nasarawa,North Central,Nasarawa,Nasarawa,,,60,0,10,122,41,6.0,0.4918,1.4634,41,41,41,41,0,41,41.33
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 3,,lga,Nasarawa,North Central,Nasarawa,Nasarawa,,,59,0,10,81,41,5.9,0.7284,1.439,41,41,0,41,0,41,38.0
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 4,,lga,Nasarawa,North Central,Nasarawa,Nasarawa,,,57,0,10,81,41,5.7,0.7037,1.3902,41,41,41,41,0,41,54.0
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 5,,lga,Nasarawa,North Central,Nasarawa,Nasarawa,,,57,0,10,81,41,5.7,0.7037,1.3902,41,41,0,41,0,41,38.0
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,Primary 6,,lga,Nasarawa,North Central,Nasarawa,Nasarawa,,,57,0,10,81,41,5.7,0.7037,1.3902,41,41,41,41,0,41,54.0
+2024/2025,Female,ALL,Private,SSS,SSS1,SSS1,lga,Nasarawa,North Central,Nasarawa,Nasarawa,,,15,15,3,41,41,5.0,0.3659,0.3659,0,0,41,0,0,41,36.0
+2024/2025,Female,ALL,Private,SSS,SSS2,,lga,Nasarawa,North Central,Nasarawa,Nasarawa,,,14,14,2,41,41,7.0,0.3415,0.3415,0,0,0,0,0,41,20.0
+2024/2025,Female,ALL,Private,SSS,SSS3,,lga,Nasarawa,North Central,Nasarawa,Nasarawa,,,13,13,2,41,41,6.5,0.3171,0.3171,41,0,41,0,0,41,64.0
+2024/2025,Female,ALL,Private,Vocational,Tech/Voc,,lga,Nasarawa,North Central,Nasarawa,Nasarawa,,,2,0,0,41,41,0.0,0.0488,0.0488,0,0,41,0,0,0,16.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal,IQS/IQTE,,lga,Nasarawa,North Central,Nasarawa,Nasarawa,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,ALL,Public,JSS,JSS1,JSS1,lga,Nasarawa,North Central,Nasarawa,Nasarawa,,,77,0,10,81,41,7.7,0.9506,1.878,41,41,41,41,0,41,54.0
+2024/2025,Female,ALL,Public,JSS,JSS2,,lga,Nasarawa,North Central,Nasarawa,Nasarawa,,,74,0,10,81,41,7.4,0.9136,1.8049,41,41,41,41,0,41,54.0
+2024/2025,Female,ALL,Public,JSS,JSS3,,lga,Nasarawa,North Central,Nasarawa,Nasarawa,,,71,0,9,81,41,7.8889,0.8765,1.7317,41,41,41,41,0,41,54.0
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Nasarawa,North Central,Nasarawa,Nasarawa,,,220,0,29,285,81,7.5862,0.7719,2.716,163,81,41,122,0,163,45.71
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 2,,lga,Nasarawa,North Central,Nasarawa,Nasarawa,,,211,0,28,244,81,7.5357,0.8648,2.6049,122,81,41,81,0,163,44.67
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 3,,lga,Nasarawa,North Central,Nasarawa,Nasarawa,,,205,0,27,203,81,7.5926,1.0099,2.5309,81,81,41,81,0,122,42.4
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 4,,lga,Nasarawa,North Central,Nasarawa,Nasarawa,,,199,0,26,203,81,7.6538,0.9803,2.4568,81,81,41,81,0,81,38.4
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 5,,lga,Nasarawa,North Central,Nasarawa,Nasarawa,,,200,0,26,203,81,7.6923,0.9852,2.4691,122,81,41,81,0,81,44.0
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,Primary 6,,lga,Nasarawa,North Central,Nasarawa,Nasarawa,,,200,0,26,285,81,7.6923,0.7018,2.4691,81,122,41,122,0,122,36.57
+2024/2025,Female,ALL,Public,SSS,SSS1,SSS1,lga,Nasarawa,North Central,Nasarawa,Nasarawa,,,52,52,7,81,41,7.4286,0.642,1.2683,41,41,41,41,0,41,54.0
+2024/2025,Female,ALL,Public,SSS,SSS2,,lga,Nasarawa,North Central,Nasarawa,Nasarawa,,,47,47,6,41,41,7.8333,1.1463,1.1463,0,0,41,0,0,41,36.0
+2024/2025,Female,ALL,Public,SSS,SSS3,,lga,Nasarawa,North Central,Nasarawa,Nasarawa,,,45,45,6,41,41,7.5,1.0976,1.0976,41,0,41,0,0,0,44.0
+2024/2025,Female,ALL,Public,Vocational,Tech/Voc,,lga,Nasarawa,North Central,Nasarawa,Nasarawa,,,6,0,1,41,41,6.0,0.1463,0.1463,0,0,41,0,0,0,16.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal,IQS/IQTE,,lga,Nasarawa,North Central,Nasarawa,Nasarawa,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,ALL,Private,JSS,JSS1,JSS1,lga,Nasarawa,North Central,Nasarawa,Nasarawa,,,20,0,3,41,41,6.6667,0.4878,0.4878,0,0,41,0,0,41,36.0
+2024/2025,Male,ALL,Private,JSS,JSS2,,lga,Nasarawa,North Central,Nasarawa,Nasarawa,,,18,0,3,41,41,6.0,0.439,0.439,0,0,41,0,0,0,16.0
+2024/2025,Male,ALL,Private,JSS,JSS3,,lga,Nasarawa,North Central,Nasarawa,Nasarawa,,,18,0,3,41,41,6.0,0.439,0.439,0,0,41,0,0,41,36.0
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Nasarawa,North Central,Nasarawa,Nasarawa,,,57,0,10,81,41,5.7,0.7037,1.3902,41,41,41,41,0,41,54.0
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 2,,lga,Nasarawa,North Central,Nasarawa,Nasarawa,,,55,0,9,81,41,6.1111,0.679,1.3415,41,41,41,41,0,41,54.0
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 3,,lga,Nasarawa,North Central,Nasarawa,Nasarawa,,,53,0,9,81,41,5.8889,0.6543,1.2927,41,41,0,41,0,41,38.0
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 4,,lga,Nasarawa,North Central,Nasarawa,Nasarawa,,,51,0,9,81,41,5.6667,0.6296,1.2439,41,41,41,41,0,41,54.0
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 5,,lga,Nasarawa,North Central,Nasarawa,Nasarawa,,,51,0,9,81,41,5.6667,0.6296,1.2439,41,41,0,41,0,41,38.0
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,Primary 6,,lga,Nasarawa,North Central,Nasarawa,Nasarawa,,,51,0,9,41,41,5.6667,1.2439,1.2439,0,0,41,0,0,0,16.0
+2024/2025,Male,ALL,Private,SSS,SSS1,SSS1,lga,Nasarawa,North Central,Nasarawa,Nasarawa,,,14,14,2,41,41,7.0,0.3415,0.3415,0,0,41,0,0,41,36.0
+2024/2025,Male,ALL,Private,SSS,SSS2,,lga,Nasarawa,North Central,Nasarawa,Nasarawa,,,13,13,2,41,41,6.5,0.3171,0.3171,0,0,0,0,0,41,20.0
+2024/2025,Male,ALL,Private,SSS,SSS3,,lga,Nasarawa,North Central,Nasarawa,Nasarawa,,,12,12,2,41,41,6.0,0.2927,0.2927,41,0,41,0,0,41,64.0
+2024/2025,Male,ALL,Private,Vocational,Tech/Voc,,lga,Nasarawa,North Central,Nasarawa,Nasarawa,,,3,0,0,41,41,0.0,0.0732,0.0732,0,0,41,0,0,0,16.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal,IQS/IQTE,,lga,Nasarawa,North Central,Nasarawa,Nasarawa,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,ALL,Public,JSS,JSS1,JSS1,lga,Nasarawa,North Central,Nasarawa,Nasarawa,,,67,0,9,81,41,7.4444,0.8272,1.6341,41,41,41,41,0,41,54.0
+2024/2025,Male,ALL,Public,JSS,JSS2,,lga,Nasarawa,North Central,Nasarawa,Nasarawa,,,63,0,8,81,41,7.875,0.7778,1.5366,41,41,41,41,0,41,54.0
+2024/2025,Male,ALL,Public,JSS,JSS3,,lga,Nasarawa,North Central,Nasarawa,Nasarawa,,,61,0,8,41,41,7.625,1.4878,1.4878,0,0,41,0,0,0,16.0
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Nasarawa,North Central,Nasarawa,Nasarawa,,,199,0,26,244,81,7.6538,0.8156,2.4568,122,81,41,122,0,163,47.33
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 2,,lga,Nasarawa,North Central,Nasarawa,Nasarawa,,,192,0,25,244,81,7.68,0.7869,2.3704,122,81,41,81,0,163,44.67
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 3,,lga,Nasarawa,North Central,Nasarawa,Nasarawa,,,186,0,24,203,41,7.75,0.9163,4.5366,81,81,41,81,0,122,50.4
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 4,,lga,Nasarawa,North Central,Nasarawa,Nasarawa,,,180,0,24,163,41,7.5,1.1043,4.3902,81,41,0,81,0,81,35.0
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 5,,lga,Nasarawa,North Central,Nasarawa,Nasarawa,,,181,0,24,203,41,7.5417,0.8916,4.4146,122,81,41,81,0,81,52.0
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,Primary 6,,lga,Nasarawa,North Central,Nasarawa,Nasarawa,,,181,0,24,244,41,7.5417,0.7418,4.4146,81,81,41,122,0,122,47.33
+2024/2025,Male,ALL,Public,SSS,SSS1,SSS1,lga,Nasarawa,North Central,Nasarawa,Nasarawa,,,49,49,6,81,41,8.1667,0.6049,1.1951,41,41,41,41,0,41,54.0
+2024/2025,Male,ALL,Public,SSS,SSS2,,lga,Nasarawa,North Central,Nasarawa,Nasarawa,,,45,45,6,41,41,7.5,1.0976,1.0976,0,0,41,0,0,41,36.0
+2024/2025,Male,ALL,Public,SSS,SSS3,,lga,Nasarawa,North Central,Nasarawa,Nasarawa,,,42,42,5,41,41,8.4,1.0244,1.0244,41,0,41,0,0,0,44.0
+2024/2025,Male,ALL,Public,Vocational,Tech/Voc,,lga,Nasarawa,North Central,Nasarawa,Nasarawa,,,8,0,1,41,41,8.0,0.1951,0.1951,0,0,41,0,0,0,16.0
+2024/2025,Female,Disabled,Private,Adult & Non-Formal,IQS/IQTE,,lga,Nasarawa,North Central,Nasarawa,Nasarawa,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,Disabled,Private,JSS,JSS1,JSS1,lga,Nasarawa,North Central,Nasarawa,Nasarawa,,,2,0,0,41,41,0.0,0.0488,0.0488,0,0,41,0,0,41,36.0
+2024/2025,Female,Disabled,Private,JSS,JSS2,,lga,Nasarawa,North Central,Nasarawa,Nasarawa,,,1,0,0,41,41,0.0,0.0244,0.0244,0,0,41,0,0,0,16.0
+2024/2025,Female,Disabled,Private,JSS,JSS3,,lga,Nasarawa,North Central,Nasarawa,Nasarawa,,,1,0,0,41,41,0.0,0.0244,0.0244,0,0,41,0,0,41,36.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Nasarawa,North Central,Nasarawa,Nasarawa,,,4,0,1,41,41,4.0,0.0976,0.0976,0,0,41,0,0,0,16.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 2,,lga,Nasarawa,North Central,Nasarawa,Nasarawa,,,4,0,1,41,41,4.0,0.0976,0.0976,0,0,41,0,0,0,16.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 3,,lga,Nasarawa,North Central,Nasarawa,Nasarawa,,,4,0,1,41,41,4.0,0.0976,0.0976,0,0,0,0,0,0,0.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 4,,lga,Nasarawa,North Central,Nasarawa,Nasarawa,,,3,0,1,41,41,3.0,0.0732,0.0732,41,0,41,0,0,0,44.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 5,,lga,Nasarawa,North Central,Nasarawa,Nasarawa,,,4,0,1,41,41,4.0,0.0976,0.0976,0,0,0,0,0,0,0.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,Primary 6,,lga,Nasarawa,North Central,Nasarawa,Nasarawa,,,4,0,1,41,41,4.0,0.0976,0.0976,0,0,41,0,0,0,16.0
+2024/2025,Female,Disabled,Private,SSS,SSS1,SSS1,lga,Nasarawa,North Central,Nasarawa,Nasarawa,,,1,1,0,41,41,0.0,0.0244,0.0244,0,0,41,0,0,41,36.0
+2024/2025,Female,Disabled,Private,SSS,SSS2,,lga,Nasarawa,North Central,Nasarawa,Nasarawa,,,1,1,0,41,41,0.0,0.0244,0.0244,0,0,0,0,0,41,20.0
+2024/2025,Female,Disabled,Private,SSS,SSS3,,lga,Nasarawa,North Central,Nasarawa,Nasarawa,,,1,1,0,41,41,0.0,0.0244,0.0244,41,0,41,0,0,41,64.0
+2024/2025,Female,Disabled,Private,Vocational,Tech/Voc,,lga,Nasarawa,North Central,Nasarawa,Nasarawa,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,Disabled,Public,Adult & Non-Formal,IQS/IQTE,,lga,Nasarawa,North Central,Nasarawa,Nasarawa,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Female,Disabled,Public,JSS,JSS1,JSS1,lga,Nasarawa,North Central,Nasarawa,Nasarawa,,,5,0,1,41,41,5.0,0.122,0.122,0,0,41,0,0,41,36.0
+2024/2025,Female,Disabled,Public,JSS,JSS2,,lga,Nasarawa,North Central,Nasarawa,Nasarawa,,,5,0,1,41,41,5.0,0.122,0.122,0,0,41,0,0,41,36.0
+2024/2025,Female,Disabled,Public,JSS,JSS3,,lga,Nasarawa,North Central,Nasarawa,Nasarawa,,,5,0,1,41,41,5.0,0.122,0.122,0,0,41,0,0,0,16.0
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Nasarawa,North Central,Nasarawa,Nasarawa,,,15,0,2,41,41,7.5,0.3659,0.3659,41,0,41,0,0,41,64.0
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 2,,lga,Nasarawa,North Central,Nasarawa,Nasarawa,,,14,0,2,41,41,7.0,0.3415,0.3415,0,0,41,0,0,41,36.0
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 3,,lga,Nasarawa,North Central,Nasarawa,Nasarawa,,,13,0,2,41,41,6.5,0.3171,0.3171,0,0,41,0,0,41,36.0
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 4,,lga,Nasarawa,North Central,Nasarawa,Nasarawa,,,13,0,2,41,41,6.5,0.3171,0.3171,0,0,0,0,0,0,0.0
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 5,,lga,Nasarawa,North Central,Nasarawa,Nasarawa,,,13,0,2,41,41,6.5,0.3171,0.3171,41,0,41,0,0,0,44.0
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,Primary 6,,lga,Nasarawa,North Central,Nasarawa,Nasarawa,,,13,0,2,41,41,6.5,0.3171,0.3171,0,0,41,0,0,0,16.0
+2024/2025,Female,Disabled,Public,SSS,SSS1,SSS1,lga,Nasarawa,North Central,Nasarawa,Nasarawa,,,4,4,0,41,41,0.0,0.0976,0.0976,0,0,41,0,0,0,16.0
+2024/2025,Female,Disabled,Public,SSS,SSS2,,lga,Nasarawa,North Central,Nasarawa,Nasarawa,,,3,3,0,41,41,0.0,0.0732,0.0732,0,0,41,0,0,41,36.0
+2024/2025,Female,Disabled,Public,SSS,SSS3,,lga,Nasarawa,North Central,Nasarawa,Nasarawa,,,3,3,0,41,41,0.0,0.0732,0.0732,41,0,41,0,0,0,44.0
+2024/2025,Female,Disabled,Public,Vocational,Tech/Voc,,lga,Nasarawa,North Central,Nasarawa,Nasarawa,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,Disabled,Private,Adult & Non-Formal,IQS/IQTE,,lga,Nasarawa,North Central,Nasarawa,Nasarawa,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,Disabled,Private,JSS,JSS1,JSS1,lga,Nasarawa,North Central,Nasarawa,Nasarawa,,,1,0,0,41,41,0.0,0.0244,0.0244,0,0,41,0,0,41,36.0
+2024/2025,Male,Disabled,Private,JSS,JSS2,,lga,Nasarawa,North Central,Nasarawa,Nasarawa,,,1,0,0,41,41,0.0,0.0244,0.0244,0,0,41,0,0,0,16.0
+2024/2025,Male,Disabled,Private,JSS,JSS3,,lga,Nasarawa,North Central,Nasarawa,Nasarawa,,,1,0,0,41,41,0.0,0.0244,0.0244,0,0,41,0,0,41,36.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 1,Primary 1,lga,Nasarawa,North Central,Nasarawa,Nasarawa,,,4,0,1,41,41,4.0,0.0976,0.0976,0,0,41,0,0,0,16.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 2,,lga,Nasarawa,North Central,Nasarawa,Nasarawa,,,4,0,1,41,41,4.0,0.0976,0.0976,0,0,41,0,0,0,16.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 3,,lga,Nasarawa,North Central,Nasarawa,Nasarawa,,,4,0,1,41,41,4.0,0.0976,0.0976,0,0,0,0,0,0,0.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 4,,lga,Nasarawa,North Central,Nasarawa,Nasarawa,,,3,0,1,41,41,3.0,0.0732,0.0732,41,0,41,0,0,0,44.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 5,,lga,Nasarawa,North Central,Nasarawa,Nasarawa,,,4,0,1,41,41,4.0,0.0976,0.0976,0,0,0,0,0,0,0.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,Primary 6,,lga,Nasarawa,North Central,Nasarawa,Nasarawa,,,3,0,1,41,41,3.0,0.0732,0.0732,0,0,41,0,0,0,16.0
+2024/2025,Male,Disabled,Private,SSS,SSS1,SSS1,lga,Nasarawa,North Central,Nasarawa,Nasarawa,,,1,1,0,41,41,0.0,0.0244,0.0244,0,0,41,0,0,41,36.0
+2024/2025,Male,Disabled,Private,SSS,SSS2,,lga,Nasarawa,North Central,Nasarawa,Nasarawa,,,1,1,0,41,41,0.0,0.0244,0.0244,0,0,0,0,0,41,20.0
+2024/2025,Male,Disabled,Private,SSS,SSS3,,lga,Nasarawa,North Central,Nasarawa,Nasarawa,,,1,1,0,41,41,0.0,0.0244,0.0244,41,0,41,0,0,41,64.0
+2024/2025,Male,Disabled,Private,Vocational,Tech/Voc,,lga,Nasarawa,North Central,Nasarawa,Nasarawa,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,Disabled,Public,Adult & Non-Formal,IQS/IQTE,,lga,Nasarawa,North Central,Nasarawa,Nasarawa,,,0,0,0,0,0,0.0,0.0,0.0,0,0,0,0,0,0,0.0
+2024/2025,Male,Disabled,Public,JSS,JSS1,JSS1,lga,Nasarawa,North Central,Nasarawa,Nasarawa,,,5,0,1,41,41,5.0,0.122,0.122,0,0,41,0,0,41,36.0
+2024/2025,Male,Disabled,Public,JSS,JSS2,,lga,Nasarawa,North Central,Nasarawa,Nasarawa,,,4,0,0,41,41,0.0,0.0976,0.0976,0,0,41,0,0,41,36.0
+2024/2025,Male,Disabled,Public,JSS,JSS3,,lga,Nasarawa,North Central,Nasarawa,Nasarawa,,,4,0,0,41,41,0.0,0.0976,0.0976,0,0,41,0,0,0,16.0
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 1,Primary 1,lga,Nasarawa,North Central,Nasarawa,Nasarawa,,,13,0,2,41,41,6.5,0.3171,0.3171,41,0,41,0,0,41,64.0
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 2,,lga,Nasarawa,North Central,Nasarawa,Nasarawa,,,12,0,2,41,41,6.0,0.2927,0.2927,0,0,41,0,0,41,36.0
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 3,,lga,Nasarawa,North Central,Nasarawa,Nasarawa,,,12,0,2,41,41,6.0,0.2927,0.2927,0,0,41,0,0,41,36.0
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 4,,lga,Nasarawa,North Central,Nasarawa,Nasarawa,,,12,0,2,41,41,6.0,0.2927,0.2927,0,0,0,0,0,0,0.0
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 5,,lga,Nasarawa,North Central,Nasarawa,Nasarawa,,,12,0,2,41,41,6.0,0.2927,0.2927,41,0,41,0,0,0,44.0
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,Primary 6,,lga,Nasarawa,North Central,Nasarawa,Nasarawa,,,12,0,2,41,41,6.0,0.2927,0.2927,0,0,41,0,0,0,16.0
+2024/2025,Male,Disabled,Public,SSS,SSS1,SSS1,lga,Nasarawa,North Central,Nasarawa,Nasarawa,,,3,3,0,41,41,0.0,0.0732,0.0732,0,0,41,0,0,0,16.0
+2024/2025,Male,Disabled,Public,SSS,SSS2,,lga,Nasarawa,North Central,Nasarawa,Nasarawa,,,3,3,0,41,41,0.0,0.0732,0.0732,0,0,41,0,0,41,36.0
+2024/2025,Male,Disabled,Public,SSS,SSS3,,lga,Nasarawa,North Central,Nasarawa,Nasarawa,,,3,3,0,41,41,0.0,0.0732,0.0732,41,0,41,0,0,0,44.0
+2024/2025,Male,Disabled,Public,Vocational,Tech/Voc,,lga,Nasarawa,North Central,Nasarawa,Nasarawa,,,1,0,0,41,41,0.0,0.0244,0.0244,0,0,41,0,0,0,16.0

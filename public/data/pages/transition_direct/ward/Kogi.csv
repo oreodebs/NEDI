@@ -1,0 +1,1621 @@
+session,gender,disability,exam_body,institution_type,loc_level,loc_label,zone,state,lga,ward,school,ss3_total,o_level_candidates,utme_participants,admitted_students,matriculated_students,delayed_transition_students,loss_ss3_to_olevel,loss_olevel_to_utme,loss_utme_to_admitted,loss_admitted_to_matriculated,median_time_to_matriculation_years
+2022/2023,Female,ALL,WAEC,University,ward,Eggan,North Central,Kogi,Lokoja,Eggan,,80,241,174,73,67,4,0,67,101,6,1.8
+2022/2023,Female,ALL,WAEC,Polytechnic,ward,Eggan,North Central,Kogi,Lokoja,Eggan,,37,109,79,33,31,2,0,30,46,2,1.8
+2022/2023,Female,ALL,WAEC,College of Education,ward,Eggan,North Central,Kogi,Lokoja,Eggan,,29,88,63,27,24,1,0,25,36,3,1.8
+2022/2023,Female,ALL,NECO,University,ward,Eggan,North Central,Kogi,Lokoja,Eggan,,38,113,82,34,31,2,0,31,48,3,1.8
+2022/2023,Female,ALL,NECO,Polytechnic,ward,Eggan,North Central,Kogi,Lokoja,Eggan,,17,51,37,16,14,1,0,14,21,2,1.8
+2022/2023,Female,ALL,NECO,College of Education,ward,Eggan,North Central,Kogi,Lokoja,Eggan,,14,41,30,12,11,1,0,11,18,1,1.8
+2022/2023,Female,ALL,NABTEB,University,ward,Eggan,North Central,Kogi,Lokoja,Eggan,,12,35,25,11,10,1,0,10,14,1,1.8
+2022/2023,Female,ALL,NABTEB,Polytechnic,ward,Eggan,North Central,Kogi,Lokoja,Eggan,,5,16,11,5,4,0,0,5,6,1,1.8
+2022/2023,Female,ALL,NABTEB,College of Education,ward,Eggan,North Central,Kogi,Lokoja,Eggan,,4,13,9,4,4,0,0,4,5,0,1.8
+2022/2023,Female,Disabled,WAEC,University,ward,Eggan,North Central,Kogi,Lokoja,Eggan,,5,16,11,5,4,0,0,5,6,1,1.8
+2022/2023,Female,Disabled,WAEC,Polytechnic,ward,Eggan,North Central,Kogi,Lokoja,Eggan,,2,7,5,2,2,0,0,2,3,0,1.8
+2022/2023,Female,Disabled,WAEC,College of Education,ward,Eggan,North Central,Kogi,Lokoja,Eggan,,2,6,4,2,2,0,0,2,2,0,1.8
+2022/2023,Female,Disabled,NECO,University,ward,Eggan,North Central,Kogi,Lokoja,Eggan,,2,7,5,2,2,0,0,2,3,0,1.8
+2022/2023,Female,Disabled,NECO,Polytechnic,ward,Eggan,North Central,Kogi,Lokoja,Eggan,,1,3,2,1,1,0,0,1,1,0,1.8
+2022/2023,Female,Disabled,NECO,College of Education,ward,Eggan,North Central,Kogi,Lokoja,Eggan,,1,3,2,1,1,0,0,1,1,0,1.8
+2022/2023,Female,Disabled,NABTEB,University,ward,Eggan,North Central,Kogi,Lokoja,Eggan,,1,2,2,1,1,0,0,0,1,0,1.8
+2022/2023,Female,Disabled,NABTEB,Polytechnic,ward,Eggan,North Central,Kogi,Lokoja,Eggan,,0,1,1,0,0,0,0,0,1,0,1.8
+2022/2023,Female,Disabled,NABTEB,College of Education,ward,Eggan,North Central,Kogi,Lokoja,Eggan,,0,1,1,0,0,0,0,0,1,0,1.8
+2022/2023,Female,ALL,WAEC,University,ward,Kakanda,North Central,Kogi,Lokoja,Kakanda,,36,109,79,33,31,2,0,30,46,2,1.8
+2022/2023,Female,ALL,WAEC,Polytechnic,ward,Kakanda,North Central,Kogi,Lokoja,Kakanda,,17,50,36,15,14,1,0,14,21,1,1.8
+2022/2023,Female,ALL,WAEC,College of Education,ward,Kakanda,North Central,Kogi,Lokoja,Kakanda,,13,40,29,12,11,1,0,11,17,1,1.8
+2022/2023,Female,ALL,NECO,University,ward,Kakanda,North Central,Kogi,Lokoja,Kakanda,,17,51,37,16,14,1,0,14,21,2,1.8
+2022/2023,Female,ALL,NECO,Polytechnic,ward,Kakanda,North Central,Kogi,Lokoja,Kakanda,,8,23,17,7,7,0,0,6,10,0,1.8
+2022/2023,Female,ALL,NECO,College of Education,ward,Kakanda,North Central,Kogi,Lokoja,Kakanda,,6,19,13,6,5,0,0,6,7,1,1.8
+2022/2023,Female,ALL,NABTEB,University,ward,Kakanda,North Central,Kogi,Lokoja,Kakanda,,5,16,11,5,4,0,0,5,6,1,1.8
+2022/2023,Female,ALL,NABTEB,Polytechnic,ward,Kakanda,North Central,Kogi,Lokoja,Kakanda,,2,7,5,2,2,0,0,2,3,0,1.8
+2022/2023,Female,ALL,NABTEB,College of Education,ward,Kakanda,North Central,Kogi,Lokoja,Kakanda,,2,6,4,2,2,0,0,2,2,0,1.8
+2022/2023,Female,Disabled,WAEC,University,ward,Kakanda,North Central,Kogi,Lokoja,Kakanda,,2,7,5,2,2,0,0,2,3,0,1.8
+2022/2023,Female,Disabled,WAEC,Polytechnic,ward,Kakanda,North Central,Kogi,Lokoja,Kakanda,,1,3,2,1,1,0,0,1,1,0,1.8
+2022/2023,Female,Disabled,WAEC,College of Education,ward,Kakanda,North Central,Kogi,Lokoja,Kakanda,,1,3,2,1,1,0,0,1,1,0,1.8
+2022/2023,Female,Disabled,NECO,University,ward,Kakanda,North Central,Kogi,Lokoja,Kakanda,,1,3,2,1,1,0,0,1,1,0,1.8
+2022/2023,Female,Disabled,NECO,Polytechnic,ward,Kakanda,North Central,Kogi,Lokoja,Kakanda,,1,2,1,0,0,0,0,1,1,0,1.8
+2022/2023,Female,Disabled,NECO,College of Education,ward,Kakanda,North Central,Kogi,Lokoja,Kakanda,,0,1,1,0,0,0,0,0,1,0,1.8
+2022/2023,Female,Disabled,NABTEB,University,ward,Kakanda,North Central,Kogi,Lokoja,Kakanda,,0,1,1,0,0,0,0,0,1,0,1.8
+2022/2023,Female,Disabled,NABTEB,Polytechnic,ward,Kakanda,North Central,Kogi,Lokoja,Kakanda,,0,0,0,0,0,0,0,0,0,0,1.8
+2022/2023,Female,Disabled,NABTEB,College of Education,ward,Kakanda,North Central,Kogi,Lokoja,Kakanda,,0,0,0,0,0,0,0,0,0,0,1.8
+2022/2023,Female,ALL,WAEC,University,ward,Kupa North East,North Central,Kogi,Lokoja,Kupa North East,,99,295,214,89,82,5,0,81,125,7,1.8
+2022/2023,Female,ALL,WAEC,Polytechnic,ward,Kupa North East,North Central,Kogi,Lokoja,Kupa North East,,45,134,97,41,37,2,0,37,56,4,1.8
+2022/2023,Female,ALL,WAEC,College of Education,ward,Kupa North East,North Central,Kogi,Lokoja,Kupa North East,,36,107,78,32,30,2,0,29,46,2,1.8
+2022/2023,Female,ALL,NECO,University,ward,Kupa North East,North Central,Kogi,Lokoja,Kupa North East,,46,138,100,42,38,2,0,38,58,4,1.8
+2022/2023,Female,ALL,NECO,Polytechnic,ward,Kupa North East,North Central,Kogi,Lokoja,Kupa North East,,21,63,45,19,17,1,0,18,26,2,1.8
+2022/2023,Female,ALL,NECO,College of Education,ward,Kupa North East,North Central,Kogi,Lokoja,Kupa North East,,17,50,36,15,14,1,0,14,21,1,1.8
+2022/2023,Female,ALL,NABTEB,University,ward,Kupa North East,North Central,Kogi,Lokoja,Kupa North East,,14,43,31,13,12,1,0,12,18,1,1.8
+2022/2023,Female,ALL,NABTEB,Polytechnic,ward,Kupa North East,North Central,Kogi,Lokoja,Kupa North East,,7,19,14,6,5,0,0,5,8,1,1.8
+2022/2023,Female,ALL,NABTEB,College of Education,ward,Kupa North East,North Central,Kogi,Lokoja,Kupa North East,,5,16,11,5,4,0,0,5,6,1,1.8
+2022/2023,Female,Disabled,WAEC,University,ward,Kupa North East,North Central,Kogi,Lokoja,Kupa North East,,6,19,14,6,5,0,0,5,8,1,1.8
+2022/2023,Female,Disabled,WAEC,Polytechnic,ward,Kupa North East,North Central,Kogi,Lokoja,Kupa North East,,3,9,6,3,2,0,0,3,3,1,1.8
+2022/2023,Female,Disabled,WAEC,College of Education,ward,Kupa North East,North Central,Kogi,Lokoja,Kupa North East,,2,7,5,2,2,0,0,2,3,0,1.8
+2022/2023,Female,Disabled,NECO,University,ward,Kupa North East,North Central,Kogi,Lokoja,Kupa North East,,3,9,7,3,2,0,0,2,4,1,1.8
+2022/2023,Female,Disabled,NECO,Polytechnic,ward,Kupa North East,North Central,Kogi,Lokoja,Kupa North East,,1,4,3,1,1,0,0,1,2,0,1.8
+2022/2023,Female,Disabled,NECO,College of Education,ward,Kupa North East,North Central,Kogi,Lokoja,Kupa North East,,1,3,2,1,1,0,0,1,1,0,1.8
+2022/2023,Female,Disabled,NABTEB,University,ward,Kupa North East,North Central,Kogi,Lokoja,Kupa North East,,1,3,2,1,1,0,0,1,1,0,1.8
+2022/2023,Female,Disabled,NABTEB,Polytechnic,ward,Kupa North East,North Central,Kogi,Lokoja,Kupa North East,,0,1,1,0,0,0,0,0,1,0,1.8
+2022/2023,Female,Disabled,NABTEB,College of Education,ward,Kupa North East,North Central,Kogi,Lokoja,Kupa North East,,0,1,1,0,0,0,0,0,1,0,1.8
+2022/2023,Female,ALL,WAEC,University,ward,Abuga/Ozuja,North Central,Kogi,Okene,Abuga/Ozuja,,87,261,189,79,73,4,0,72,110,6,1.8
+2022/2023,Female,ALL,WAEC,Polytechnic,ward,Abuga/Ozuja,North Central,Kogi,Okene,Abuga/Ozuja,,40,119,86,36,33,2,0,33,50,3,1.8
+2022/2023,Female,ALL,WAEC,College of Education,ward,Abuga/Ozuja,North Central,Kogi,Okene,Abuga/Ozuja,,32,95,69,29,26,1,0,26,40,3,1.8
+2022/2023,Female,ALL,NECO,University,ward,Abuga/Ozuja,North Central,Kogi,Okene,Abuga/Ozuja,,41,122,88,37,34,2,0,34,51,3,1.8
+2022/2023,Female,ALL,NECO,Polytechnic,ward,Abuga/Ozuja,North Central,Kogi,Okene,Abuga/Ozuja,,18,55,40,17,15,1,0,15,23,2,1.8
+2022/2023,Female,ALL,NECO,College of Education,ward,Abuga/Ozuja,North Central,Kogi,Okene,Abuga/Ozuja,,15,44,32,13,12,1,0,12,19,1,1.8
+2022/2023,Female,ALL,NABTEB,University,ward,Abuga/Ozuja,North Central,Kogi,Okene,Abuga/Ozuja,,13,38,27,11,11,1,0,11,16,0,1.8
+2022/2023,Female,ALL,NABTEB,Polytechnic,ward,Abuga/Ozuja,North Central,Kogi,Okene,Abuga/Ozuja,,6,17,12,5,5,0,0,5,7,0,1.8
+2022/2023,Female,ALL,NABTEB,College of Education,ward,Abuga/Ozuja,North Central,Kogi,Okene,Abuga/Ozuja,,5,14,10,4,4,0,0,4,6,0,1.8
+2022/2023,Female,Disabled,WAEC,University,ward,Abuga/Ozuja,North Central,Kogi,Okene,Abuga/Ozuja,,6,17,12,5,5,0,0,5,7,0,1.8
+2022/2023,Female,Disabled,WAEC,Polytechnic,ward,Abuga/Ozuja,North Central,Kogi,Okene,Abuga/Ozuja,,3,8,6,2,2,0,0,2,4,0,1.8
+2022/2023,Female,Disabled,WAEC,College of Education,ward,Abuga/Ozuja,North Central,Kogi,Okene,Abuga/Ozuja,,2,6,4,2,2,0,0,2,2,0,1.8
+2022/2023,Female,Disabled,NECO,University,ward,Abuga/Ozuja,North Central,Kogi,Okene,Abuga/Ozuja,,3,8,6,2,2,0,0,2,4,0,1.8
+2022/2023,Female,Disabled,NECO,Polytechnic,ward,Abuga/Ozuja,North Central,Kogi,Okene,Abuga/Ozuja,,1,4,3,1,1,0,0,1,2,0,1.8
+2022/2023,Female,Disabled,NECO,College of Education,ward,Abuga/Ozuja,North Central,Kogi,Okene,Abuga/Ozuja,,1,3,2,1,1,0,0,1,1,0,1.8
+2022/2023,Female,Disabled,NABTEB,University,ward,Abuga/Ozuja,North Central,Kogi,Okene,Abuga/Ozuja,,1,2,2,1,1,0,0,0,1,0,1.8
+2022/2023,Female,Disabled,NABTEB,Polytechnic,ward,Abuga/Ozuja,North Central,Kogi,Okene,Abuga/Ozuja,,0,1,1,0,0,0,0,0,1,0,1.8
+2022/2023,Female,Disabled,NABTEB,College of Education,ward,Abuga/Ozuja,North Central,Kogi,Okene,Abuga/Ozuja,,0,1,1,0,0,0,0,0,1,0,1.8
+2022/2023,Female,ALL,WAEC,University,ward,Bariki,North Central,Kogi,Okene,Bariki,,63,188,136,57,53,3,0,52,79,4,1.8
+2022/2023,Female,ALL,WAEC,Polytechnic,ward,Bariki,North Central,Kogi,Okene,Bariki,,29,86,62,26,24,1,0,24,36,2,1.8
+2022/2023,Female,ALL,WAEC,College of Education,ward,Bariki,North Central,Kogi,Okene,Bariki,,23,68,49,21,19,1,0,19,28,2,1.8
+2022/2023,Female,ALL,NECO,University,ward,Bariki,North Central,Kogi,Okene,Bariki,,29,88,64,27,25,1,0,24,37,2,1.8
+2022/2023,Female,ALL,NECO,Polytechnic,ward,Bariki,North Central,Kogi,Okene,Bariki,,13,40,29,12,11,1,0,11,17,1,1.8
+2022/2023,Female,ALL,NECO,College of Education,ward,Bariki,North Central,Kogi,Okene,Bariki,,11,32,23,10,9,0,0,9,13,1,1.8
+2022/2023,Female,ALL,NABTEB,University,ward,Bariki,North Central,Kogi,Okene,Bariki,,9,27,20,8,8,0,0,7,12,0,1.8
+2022/2023,Female,ALL,NABTEB,Polytechnic,ward,Bariki,North Central,Kogi,Okene,Bariki,,4,12,9,4,3,0,0,3,5,1,1.8
+2022/2023,Female,ALL,NABTEB,College of Education,ward,Bariki,North Central,Kogi,Okene,Bariki,,3,10,7,3,3,0,0,3,4,0,1.8
+2022/2023,Female,Disabled,WAEC,University,ward,Bariki,North Central,Kogi,Okene,Bariki,,4,12,9,4,3,0,0,3,5,1,1.8
+2022/2023,Female,Disabled,WAEC,Polytechnic,ward,Bariki,North Central,Kogi,Okene,Bariki,,2,6,4,2,2,0,0,2,2,0,1.8
+2022/2023,Female,Disabled,WAEC,College of Education,ward,Bariki,North Central,Kogi,Okene,Bariki,,1,4,3,1,1,0,0,1,2,0,1.8
+2022/2023,Female,Disabled,NECO,University,ward,Bariki,North Central,Kogi,Okene,Bariki,,2,6,4,2,2,0,0,2,2,0,1.8
+2022/2023,Female,Disabled,NECO,Polytechnic,ward,Bariki,North Central,Kogi,Okene,Bariki,,1,3,2,1,1,0,0,1,1,0,1.8
+2022/2023,Female,Disabled,NECO,College of Education,ward,Bariki,North Central,Kogi,Okene,Bariki,,1,2,2,1,1,0,0,0,1,0,1.8
+2022/2023,Female,Disabled,NABTEB,University,ward,Bariki,North Central,Kogi,Okene,Bariki,,1,2,1,1,0,0,0,1,0,1,1.8
+2022/2023,Female,Disabled,NABTEB,Polytechnic,ward,Bariki,North Central,Kogi,Okene,Bariki,,0,1,1,0,0,0,0,0,1,0,1.8
+2022/2023,Female,Disabled,NABTEB,College of Education,ward,Bariki,North Central,Kogi,Okene,Bariki,,0,1,0,0,0,0,0,1,0,0,1.8
+2022/2023,Female,ALL,WAEC,University,ward,Idoji,North Central,Kogi,Okene,Idoji,,37,111,80,34,31,2,0,31,46,3,1.8
+2022/2023,Female,ALL,WAEC,Polytechnic,ward,Idoji,North Central,Kogi,Okene,Idoji,,17,51,37,15,14,1,0,14,22,1,1.8
+2022/2023,Female,ALL,WAEC,College of Education,ward,Idoji,North Central,Kogi,Okene,Idoji,,14,40,29,12,11,1,0,11,17,1,1.8
+2022/2023,Female,ALL,NECO,University,ward,Idoji,North Central,Kogi,Okene,Idoji,,17,52,38,16,15,1,0,14,22,1,1.8
+2022/2023,Female,ALL,NECO,Polytechnic,ward,Idoji,North Central,Kogi,Okene,Idoji,,8,24,17,7,7,0,0,7,10,0,1.8
+2022/2023,Female,ALL,NECO,College of Education,ward,Idoji,North Central,Kogi,Okene,Idoji,,6,19,14,6,5,0,0,5,8,1,1.8
+2022/2023,Female,ALL,NABTEB,University,ward,Idoji,North Central,Kogi,Okene,Idoji,,5,16,12,5,5,0,0,4,7,0,1.8
+2022/2023,Female,ALL,NABTEB,Polytechnic,ward,Idoji,North Central,Kogi,Okene,Idoji,,2,7,5,2,2,0,0,2,3,0,1.8
+2022/2023,Female,ALL,NABTEB,College of Education,ward,Idoji,North Central,Kogi,Okene,Idoji,,2,6,4,2,2,0,0,2,2,0,1.8
+2022/2023,Female,Disabled,WAEC,University,ward,Idoji,North Central,Kogi,Okene,Idoji,,2,7,5,2,2,0,0,2,3,0,1.8
+2022/2023,Female,Disabled,WAEC,Polytechnic,ward,Idoji,North Central,Kogi,Okene,Idoji,,1,3,2,1,1,0,0,1,1,0,1.8
+2022/2023,Female,Disabled,WAEC,College of Education,ward,Idoji,North Central,Kogi,Okene,Idoji,,1,3,2,1,1,0,0,1,1,0,1.8
+2022/2023,Female,Disabled,NECO,University,ward,Idoji,North Central,Kogi,Okene,Idoji,,1,3,2,1,1,0,0,1,1,0,1.8
+2022/2023,Female,Disabled,NECO,Polytechnic,ward,Idoji,North Central,Kogi,Okene,Idoji,,1,2,1,0,0,0,0,1,1,0,1.8
+2022/2023,Female,Disabled,NECO,College of Education,ward,Idoji,North Central,Kogi,Okene,Idoji,,0,1,1,0,0,0,0,0,1,0,1.8
+2022/2023,Female,Disabled,NABTEB,University,ward,Idoji,North Central,Kogi,Okene,Idoji,,0,1,1,0,0,0,0,0,1,0,1.8
+2022/2023,Female,Disabled,NABTEB,Polytechnic,ward,Idoji,North Central,Kogi,Okene,Idoji,,0,0,0,0,0,0,0,0,0,0,1.8
+2022/2023,Female,Disabled,NABTEB,College of Education,ward,Idoji,North Central,Kogi,Okene,Idoji,,0,0,0,0,0,0,0,0,0,0,1.8
+2022/2023,Female,ALL,WAEC,University,ward,Aiyeteju,North Central,Kogi,Kabba/Bunu,Aiyeteju,,52,156,113,47,44,2,0,43,66,3,1.8
+2022/2023,Female,ALL,WAEC,Polytechnic,ward,Aiyeteju,North Central,Kogi,Kabba/Bunu,Aiyeteju,,24,71,51,22,20,1,0,20,29,2,1.8
+2022/2023,Female,ALL,WAEC,College of Education,ward,Aiyeteju,North Central,Kogi,Kabba/Bunu,Aiyeteju,,19,57,41,17,16,1,0,16,24,1,1.8
+2022/2023,Female,ALL,NECO,University,ward,Aiyeteju,North Central,Kogi,Kabba/Bunu,Aiyeteju,,24,73,53,22,20,1,0,20,31,2,1.8
+2022/2023,Female,ALL,NECO,Polytechnic,ward,Aiyeteju,North Central,Kogi,Kabba/Bunu,Aiyeteju,,11,33,24,10,9,0,0,9,14,1,1.8
+2022/2023,Female,ALL,NECO,College of Education,ward,Aiyeteju,North Central,Kogi,Kabba/Bunu,Aiyeteju,,9,27,19,8,7,0,0,8,11,1,1.8
+2022/2023,Female,ALL,NABTEB,University,ward,Aiyeteju,North Central,Kogi,Kabba/Bunu,Aiyeteju,,8,23,16,7,6,0,0,7,9,1,1.8
+2022/2023,Female,ALL,NABTEB,Polytechnic,ward,Aiyeteju,North Central,Kogi,Kabba/Bunu,Aiyeteju,,3,10,7,3,3,0,0,3,4,0,1.8
+2022/2023,Female,ALL,NABTEB,College of Education,ward,Aiyeteju,North Central,Kogi,Kabba/Bunu,Aiyeteju,,3,8,6,3,2,0,0,2,3,1,1.8
+2022/2023,Female,Disabled,WAEC,University,ward,Aiyeteju,North Central,Kogi,Kabba/Bunu,Aiyeteju,,3,10,7,3,3,0,0,3,4,0,1.8
+2022/2023,Female,Disabled,WAEC,Polytechnic,ward,Aiyeteju,North Central,Kogi,Kabba/Bunu,Aiyeteju,,2,5,3,1,1,0,0,2,2,0,1.8
+2022/2023,Female,Disabled,WAEC,College of Education,ward,Aiyeteju,North Central,Kogi,Kabba/Bunu,Aiyeteju,,1,4,3,1,1,0,0,1,2,0,1.8
+2022/2023,Female,Disabled,NECO,University,ward,Aiyeteju,North Central,Kogi,Kabba/Bunu,Aiyeteju,,2,5,3,1,1,0,0,2,2,0,1.8
+2022/2023,Female,Disabled,NECO,Polytechnic,ward,Aiyeteju,North Central,Kogi,Kabba/Bunu,Aiyeteju,,1,2,2,1,1,0,0,0,1,0,1.8
+2022/2023,Female,Disabled,NECO,College of Education,ward,Aiyeteju,North Central,Kogi,Kabba/Bunu,Aiyeteju,,1,2,1,1,0,0,0,1,0,1,1.8
+2022/2023,Female,Disabled,NABTEB,University,ward,Aiyeteju,North Central,Kogi,Kabba/Bunu,Aiyeteju,,0,1,1,0,0,0,0,0,1,0,1.8
+2022/2023,Female,Disabled,NABTEB,Polytechnic,ward,Aiyeteju,North Central,Kogi,Kabba/Bunu,Aiyeteju,,0,1,0,0,0,0,0,1,0,0,1.8
+2022/2023,Female,Disabled,NABTEB,College of Education,ward,Aiyeteju,North Central,Kogi,Kabba/Bunu,Aiyeteju,,0,1,0,0,0,0,0,1,0,0,1.8
+2022/2023,Female,ALL,WAEC,University,ward,Aiyetoro-Kiri,North Central,Kogi,Kabba/Bunu,Aiyetoro-Kiri,,108,324,235,98,90,5,0,89,137,8,1.8
+2022/2023,Female,ALL,WAEC,Polytechnic,ward,Aiyetoro-Kiri,North Central,Kogi,Kabba/Bunu,Aiyetoro-Kiri,,49,147,107,45,41,2,0,40,62,4,1.8
+2022/2023,Female,ALL,WAEC,College of Education,ward,Aiyetoro-Kiri,North Central,Kogi,Kabba/Bunu,Aiyetoro-Kiri,,39,118,85,36,33,2,0,33,49,3,1.8
+2022/2023,Female,ALL,NECO,University,ward,Aiyetoro-Kiri,North Central,Kogi,Kabba/Bunu,Aiyetoro-Kiri,,51,152,110,46,42,2,0,42,64,4,1.8
+2022/2023,Female,ALL,NECO,Polytechnic,ward,Aiyetoro-Kiri,North Central,Kogi,Kabba/Bunu,Aiyetoro-Kiri,,23,69,50,21,19,1,0,19,29,2,1.8
+2022/2023,Female,ALL,NECO,College of Education,ward,Aiyetoro-Kiri,North Central,Kogi,Kabba/Bunu,Aiyetoro-Kiri,,18,55,40,17,15,1,0,15,23,2,1.8
+2022/2023,Female,ALL,NABTEB,University,ward,Aiyetoro-Kiri,North Central,Kogi,Kabba/Bunu,Aiyetoro-Kiri,,16,47,34,14,13,1,0,13,20,1,1.8
+2022/2023,Female,ALL,NABTEB,Polytechnic,ward,Aiyetoro-Kiri,North Central,Kogi,Kabba/Bunu,Aiyetoro-Kiri,,7,21,15,6,6,0,0,6,9,0,1.8
+2022/2023,Female,ALL,NABTEB,College of Education,ward,Aiyetoro-Kiri,North Central,Kogi,Kabba/Bunu,Aiyetoro-Kiri,,6,17,12,5,5,0,0,5,7,0,1.8
+2022/2023,Female,Disabled,WAEC,University,ward,Aiyetoro-Kiri,North Central,Kogi,Kabba/Bunu,Aiyetoro-Kiri,,7,21,15,6,6,0,0,6,9,0,1.8
+2022/2023,Female,Disabled,WAEC,Polytechnic,ward,Aiyetoro-Kiri,North Central,Kogi,Kabba/Bunu,Aiyetoro-Kiri,,3,10,7,3,3,0,0,3,4,0,1.8
+2022/2023,Female,Disabled,WAEC,College of Education,ward,Aiyetoro-Kiri,North Central,Kogi,Kabba/Bunu,Aiyetoro-Kiri,,3,8,6,2,2,0,0,2,4,0,1.8
+2022/2023,Female,Disabled,NECO,University,ward,Aiyetoro-Kiri,North Central,Kogi,Kabba/Bunu,Aiyetoro-Kiri,,3,10,7,3,3,0,0,3,4,0,1.8
+2022/2023,Female,Disabled,NECO,Polytechnic,ward,Aiyetoro-Kiri,North Central,Kogi,Kabba/Bunu,Aiyetoro-Kiri,,1,4,3,1,1,0,0,1,2,0,1.8
+2022/2023,Female,Disabled,NECO,College of Education,ward,Aiyetoro-Kiri,North Central,Kogi,Kabba/Bunu,Aiyetoro-Kiri,,1,4,3,1,1,0,0,1,2,0,1.8
+2022/2023,Female,Disabled,NABTEB,University,ward,Aiyetoro-Kiri,North Central,Kogi,Kabba/Bunu,Aiyetoro-Kiri,,1,3,2,1,1,0,0,1,1,0,1.8
+2022/2023,Female,Disabled,NABTEB,Polytechnic,ward,Aiyetoro-Kiri,North Central,Kogi,Kabba/Bunu,Aiyetoro-Kiri,,0,1,1,0,0,0,0,0,1,0,1.8
+2022/2023,Female,Disabled,NABTEB,College of Education,ward,Aiyetoro-Kiri,North Central,Kogi,Kabba/Bunu,Aiyetoro-Kiri,,0,1,1,0,0,0,0,0,1,0,1.8
+2022/2023,Female,ALL,WAEC,University,ward,Aiyewa,North Central,Kogi,Kabba/Bunu,Aiyewa,,86,258,187,78,72,4,0,71,109,6,1.8
+2022/2023,Female,ALL,WAEC,Polytechnic,ward,Aiyewa,North Central,Kogi,Kabba/Bunu,Aiyewa,,39,117,85,36,33,2,0,32,49,3,1.8
+2022/2023,Female,ALL,WAEC,College of Education,ward,Aiyewa,North Central,Kogi,Kabba/Bunu,Aiyewa,,31,94,68,29,26,1,0,26,39,3,1.8
+2022/2023,Female,ALL,NECO,University,ward,Aiyewa,North Central,Kogi,Kabba/Bunu,Aiyewa,,40,121,87,37,34,2,0,34,50,3,1.8
+2022/2023,Female,ALL,NECO,Polytechnic,ward,Aiyewa,North Central,Kogi,Kabba/Bunu,Aiyewa,,18,55,40,17,15,1,0,15,23,2,1.8
+2022/2023,Female,ALL,NECO,College of Education,ward,Aiyewa,North Central,Kogi,Kabba/Bunu,Aiyewa,,15,44,32,13,12,1,0,12,19,1,1.8
+2022/2023,Female,ALL,NABTEB,University,ward,Aiyewa,North Central,Kogi,Kabba/Bunu,Aiyewa,,12,37,27,11,10,1,0,10,16,1,1.8
+2022/2023,Female,ALL,NABTEB,Polytechnic,ward,Aiyewa,North Central,Kogi,Kabba/Bunu,Aiyewa,,6,17,12,5,5,0,0,5,7,0,1.8
+2022/2023,Female,ALL,NABTEB,College of Education,ward,Aiyewa,North Central,Kogi,Kabba/Bunu,Aiyewa,,5,14,10,4,4,0,0,4,6,0,1.8
+2022/2023,Female,Disabled,WAEC,University,ward,Aiyewa,North Central,Kogi,Kabba/Bunu,Aiyewa,,6,17,12,5,5,0,0,5,7,0,1.8
+2022/2023,Female,Disabled,WAEC,Polytechnic,ward,Aiyewa,North Central,Kogi,Kabba/Bunu,Aiyewa,,3,8,6,2,2,0,0,2,4,0,1.8
+2022/2023,Female,Disabled,WAEC,College of Education,ward,Aiyewa,North Central,Kogi,Kabba/Bunu,Aiyewa,,2,6,4,2,2,0,0,2,2,0,1.8
+2022/2023,Female,Disabled,NECO,University,ward,Aiyewa,North Central,Kogi,Kabba/Bunu,Aiyewa,,3,8,6,2,2,0,0,2,4,0,1.8
+2022/2023,Female,Disabled,NECO,Polytechnic,ward,Aiyewa,North Central,Kogi,Kabba/Bunu,Aiyewa,,1,4,3,1,1,0,0,1,2,0,1.8
+2022/2023,Female,Disabled,NECO,College of Education,ward,Aiyewa,North Central,Kogi,Kabba/Bunu,Aiyewa,,1,3,2,1,1,0,0,1,1,0,1.8
+2022/2023,Female,Disabled,NABTEB,University,ward,Aiyewa,North Central,Kogi,Kabba/Bunu,Aiyewa,,1,2,2,1,1,0,0,0,1,0,1.8
+2022/2023,Female,Disabled,NABTEB,Polytechnic,ward,Aiyewa,North Central,Kogi,Kabba/Bunu,Aiyewa,,0,1,1,0,0,0,0,0,1,0,1.8
+2022/2023,Female,Disabled,NABTEB,College of Education,ward,Aiyewa,North Central,Kogi,Kabba/Bunu,Aiyewa,,0,1,1,0,0,0,0,0,1,0,1.8
+2022/2023,Female,ALL,WAEC,University,ward,Ede,North Central,Kogi,Idah,Ede,,59,177,129,54,49,3,0,48,75,5,1.8
+2022/2023,Female,ALL,WAEC,Polytechnic,ward,Ede,North Central,Kogi,Idah,Ede,,27,81,58,24,22,1,0,23,34,2,1.8
+2022/2023,Female,ALL,WAEC,College of Education,ward,Ede,North Central,Kogi,Idah,Ede,,22,64,47,20,18,1,0,17,27,2,1.8
+2022/2023,Female,ALL,NECO,University,ward,Ede,North Central,Kogi,Idah,Ede,,28,83,60,25,23,1,0,23,35,2,1.8
+2022/2023,Female,ALL,NECO,Polytechnic,ward,Ede,North Central,Kogi,Idah,Ede,,13,38,27,11,11,1,0,11,16,0,1.8
+2022/2023,Female,ALL,NECO,College of Education,ward,Ede,North Central,Kogi,Idah,Ede,,10,30,22,9,8,0,0,8,13,1,1.8
+2022/2023,Female,ALL,NABTEB,University,ward,Ede,North Central,Kogi,Idah,Ede,,9,26,19,8,7,0,0,7,11,1,1.8
+2022/2023,Female,ALL,NABTEB,Polytechnic,ward,Ede,North Central,Kogi,Idah,Ede,,4,12,8,4,3,0,0,4,4,1,1.8
+2022/2023,Female,ALL,NABTEB,College of Education,ward,Ede,North Central,Kogi,Idah,Ede,,3,9,7,3,3,0,0,2,4,0,1.8
+2022/2023,Female,Disabled,WAEC,University,ward,Ede,North Central,Kogi,Idah,Ede,,4,12,8,4,3,0,0,4,4,1,1.8
+2022/2023,Female,Disabled,WAEC,Polytechnic,ward,Ede,North Central,Kogi,Idah,Ede,,2,5,4,2,1,0,0,1,2,1,1.8
+2022/2023,Female,Disabled,WAEC,College of Education,ward,Ede,North Central,Kogi,Idah,Ede,,1,4,3,1,1,0,0,1,2,0,1.8
+2022/2023,Female,Disabled,NECO,University,ward,Ede,North Central,Kogi,Idah,Ede,,2,5,4,2,2,0,0,1,2,0,1.8
+2022/2023,Female,Disabled,NECO,Polytechnic,ward,Ede,North Central,Kogi,Idah,Ede,,1,2,2,1,1,0,0,0,1,0,1.8
+2022/2023,Female,Disabled,NECO,College of Education,ward,Ede,North Central,Kogi,Idah,Ede,,1,2,1,1,1,0,0,1,0,0,1.8
+2022/2023,Female,Disabled,NABTEB,University,ward,Ede,North Central,Kogi,Idah,Ede,,1,2,1,1,0,0,0,1,0,1,1.8
+2022/2023,Female,Disabled,NABTEB,Polytechnic,ward,Ede,North Central,Kogi,Idah,Ede,,0,1,1,0,0,0,0,0,1,0,1.8
+2022/2023,Female,Disabled,NABTEB,College of Education,ward,Ede,North Central,Kogi,Idah,Ede,,0,1,0,0,0,0,0,1,0,0,1.8
+2022/2023,Female,ALL,WAEC,University,ward,Ega,North Central,Kogi,Idah,Ega,,35,104,75,32,29,2,0,29,43,3,1.8
+2022/2023,Female,ALL,WAEC,Polytechnic,ward,Ega,North Central,Kogi,Idah,Ega,,16,47,34,14,13,1,0,13,20,1,1.8
+2022/2023,Female,ALL,WAEC,College of Education,ward,Ega,North Central,Kogi,Idah,Ega,,13,38,27,12,11,1,0,11,15,1,1.8
+2022/2023,Female,ALL,NECO,University,ward,Ega,North Central,Kogi,Idah,Ega,,16,49,35,15,14,1,0,14,20,1,1.8
+2022/2023,Female,ALL,NECO,Polytechnic,ward,Ega,North Central,Kogi,Idah,Ega,,7,22,16,7,6,0,0,6,9,1,1.8
+2022/2023,Female,ALL,NECO,College of Education,ward,Ega,North Central,Kogi,Idah,Ega,,6,18,13,5,5,0,0,5,8,0,1.8
+2022/2023,Female,ALL,NABTEB,University,ward,Ega,North Central,Kogi,Idah,Ega,,5,15,11,5,4,0,0,4,6,1,1.8
+2022/2023,Female,ALL,NABTEB,Polytechnic,ward,Ega,North Central,Kogi,Idah,Ega,,2,7,5,2,2,0,0,2,3,0,1.8
+2022/2023,Female,ALL,NABTEB,College of Education,ward,Ega,North Central,Kogi,Idah,Ega,,2,5,4,2,2,0,0,1,2,0,1.8
+2022/2023,Female,Disabled,WAEC,University,ward,Ega,North Central,Kogi,Idah,Ega,,2,7,5,2,2,0,0,2,3,0,1.8
+2022/2023,Female,Disabled,WAEC,Polytechnic,ward,Ega,North Central,Kogi,Idah,Ega,,1,3,2,1,1,0,0,1,1,0,1.8
+2022/2023,Female,Disabled,WAEC,College of Education,ward,Ega,North Central,Kogi,Idah,Ega,,1,2,2,1,1,0,0,0,1,0,1.8
+2022/2023,Female,Disabled,NECO,University,ward,Ega,North Central,Kogi,Idah,Ega,,1,3,2,1,1,0,0,1,1,0,1.8
+2022/2023,Female,Disabled,NECO,Polytechnic,ward,Ega,North Central,Kogi,Idah,Ega,,0,1,1,0,0,0,0,0,1,0,1.8
+2022/2023,Female,Disabled,NECO,College of Education,ward,Ega,North Central,Kogi,Idah,Ega,,0,1,1,0,0,0,0,0,1,0,1.8
+2022/2023,Female,Disabled,NABTEB,University,ward,Ega,North Central,Kogi,Idah,Ega,,0,1,1,0,0,0,0,0,1,0,1.8
+2022/2023,Female,Disabled,NABTEB,Polytechnic,ward,Ega,North Central,Kogi,Idah,Ega,,0,0,0,0,0,0,0,0,0,0,1.8
+2022/2023,Female,Disabled,NABTEB,College of Education,ward,Ega,North Central,Kogi,Idah,Ega,,0,0,0,0,0,0,0,0,0,0,1.8
+2022/2023,Female,ALL,WAEC,University,ward,Ichala,North Central,Kogi,Idah,Ichala,,88,263,191,80,73,4,0,72,111,7,1.8
+2022/2023,Female,ALL,WAEC,Polytechnic,ward,Ichala,North Central,Kogi,Idah,Ichala,,40,120,87,36,33,2,0,33,51,3,1.8
+2022/2023,Female,ALL,WAEC,College of Education,ward,Ichala,North Central,Kogi,Idah,Ichala,,32,96,69,29,27,1,0,27,40,2,1.8
+2022/2023,Female,ALL,NECO,University,ward,Ichala,North Central,Kogi,Idah,Ichala,,41,123,89,37,34,2,0,34,52,3,1.8
+2022/2023,Female,ALL,NECO,Polytechnic,ward,Ichala,North Central,Kogi,Idah,Ichala,,19,56,41,17,16,1,0,15,24,1,1.8
+2022/2023,Female,ALL,NECO,College of Education,ward,Ichala,North Central,Kogi,Idah,Ichala,,15,45,32,14,12,1,0,13,18,2,1.8
+2022/2023,Female,ALL,NABTEB,University,ward,Ichala,North Central,Kogi,Idah,Ichala,,13,38,28,12,11,1,0,10,16,1,1.8
+2022/2023,Female,ALL,NABTEB,Polytechnic,ward,Ichala,North Central,Kogi,Idah,Ichala,,6,17,13,5,5,0,0,4,8,0,1.8
+2022/2023,Female,ALL,NABTEB,College of Education,ward,Ichala,North Central,Kogi,Idah,Ichala,,5,14,10,4,4,0,0,4,6,0,1.8
+2022/2023,Female,Disabled,WAEC,University,ward,Ichala,North Central,Kogi,Idah,Ichala,,6,17,12,5,5,0,0,5,7,0,1.8
+2022/2023,Female,Disabled,WAEC,Polytechnic,ward,Ichala,North Central,Kogi,Idah,Ichala,,3,8,6,2,2,0,0,2,4,0,1.8
+2022/2023,Female,Disabled,WAEC,College of Education,ward,Ichala,North Central,Kogi,Idah,Ichala,,2,6,5,2,2,0,0,1,3,0,1.8
+2022/2023,Female,Disabled,NECO,University,ward,Ichala,North Central,Kogi,Idah,Ichala,,3,8,6,2,2,0,0,2,4,0,1.8
+2022/2023,Female,Disabled,NECO,Polytechnic,ward,Ichala,North Central,Kogi,Idah,Ichala,,1,4,3,1,1,0,0,1,2,0,1.8
+2022/2023,Female,Disabled,NECO,College of Education,ward,Ichala,North Central,Kogi,Idah,Ichala,,1,3,2,1,1,0,0,1,1,0,1.8
+2022/2023,Female,Disabled,NABTEB,University,ward,Ichala,North Central,Kogi,Idah,Ichala,,1,2,2,1,1,0,0,0,1,0,1.8
+2022/2023,Female,Disabled,NABTEB,Polytechnic,ward,Ichala,North Central,Kogi,Idah,Ichala,,0,1,1,0,0,0,0,0,1,0,1.8
+2022/2023,Female,Disabled,NABTEB,College of Education,ward,Ichala,North Central,Kogi,Idah,Ichala,,0,1,1,0,0,0,0,0,1,0,1.8
+2022/2023,Female,ALL,WAEC,University,ward,Ankpa I,North Central,Kogi,Ankpa,Ankpa I,,87,262,189,79,73,4,0,73,110,6,1.8
+2022/2023,Female,ALL,WAEC,Polytechnic,ward,Ankpa I,North Central,Kogi,Ankpa,Ankpa I,,40,119,86,36,33,2,0,33,50,3,1.8
+2022/2023,Female,ALL,WAEC,College of Education,ward,Ankpa I,North Central,Kogi,Ankpa,Ankpa I,,32,95,69,29,26,1,0,26,40,3,1.8
+2022/2023,Female,ALL,NECO,University,ward,Ankpa I,North Central,Kogi,Ankpa,Ankpa I,,41,122,89,37,34,2,0,33,52,3,1.8
+2022/2023,Female,ALL,NECO,Polytechnic,ward,Ankpa I,North Central,Kogi,Ankpa,Ankpa I,,19,56,40,17,15,1,0,16,23,2,1.8
+2022/2023,Female,ALL,NECO,College of Education,ward,Ankpa I,North Central,Kogi,Ankpa,Ankpa I,,15,44,32,13,12,1,0,12,19,1,1.8
+2022/2023,Female,ALL,NABTEB,University,ward,Ankpa I,North Central,Kogi,Ankpa,Ankpa I,,13,38,27,11,11,1,0,11,16,0,1.8
+2022/2023,Female,ALL,NABTEB,Polytechnic,ward,Ankpa I,North Central,Kogi,Ankpa,Ankpa I,,6,17,12,5,5,0,0,5,7,0,1.8
+2022/2023,Female,ALL,NABTEB,College of Education,ward,Ankpa I,North Central,Kogi,Ankpa,Ankpa I,,5,14,10,4,4,0,0,4,6,0,1.8
+2022/2023,Female,Disabled,WAEC,University,ward,Ankpa I,North Central,Kogi,Ankpa,Ankpa I,,6,17,12,5,5,0,0,5,7,0,1.8
+2022/2023,Female,Disabled,WAEC,Polytechnic,ward,Ankpa I,North Central,Kogi,Ankpa,Ankpa I,,3,8,6,2,2,0,0,2,4,0,1.8
+2022/2023,Female,Disabled,WAEC,College of Education,ward,Ankpa I,North Central,Kogi,Ankpa,Ankpa I,,2,6,4,2,2,0,0,2,2,0,1.8
+2022/2023,Female,Disabled,NECO,University,ward,Ankpa I,North Central,Kogi,Ankpa,Ankpa I,,3,8,6,2,2,0,0,2,4,0,1.8
+2022/2023,Female,Disabled,NECO,Polytechnic,ward,Ankpa I,North Central,Kogi,Ankpa,Ankpa I,,1,4,3,1,1,0,0,1,2,0,1.8
+2022/2023,Female,Disabled,NECO,College of Education,ward,Ankpa I,North Central,Kogi,Ankpa,Ankpa I,,1,3,2,1,1,0,0,1,1,0,1.8
+2022/2023,Female,Disabled,NABTEB,University,ward,Ankpa I,North Central,Kogi,Ankpa,Ankpa I,,1,2,2,1,1,0,0,0,1,0,1.8
+2022/2023,Female,Disabled,NABTEB,Polytechnic,ward,Ankpa I,North Central,Kogi,Ankpa,Ankpa I,,0,1,1,0,0,0,0,0,1,0,1.8
+2022/2023,Female,Disabled,NABTEB,College of Education,ward,Ankpa I,North Central,Kogi,Ankpa,Ankpa I,,0,1,1,0,0,0,0,0,1,0,1.8
+2022/2023,Female,ALL,WAEC,University,ward,Ankpa II,North Central,Kogi,Ankpa,Ankpa II,,103,308,223,93,86,5,0,85,130,7,1.8
+2022/2023,Female,ALL,WAEC,Polytechnic,ward,Ankpa II,North Central,Kogi,Ankpa,Ankpa II,,47,140,101,42,39,2,0,39,59,3,1.8
+2022/2023,Female,ALL,WAEC,College of Education,ward,Ankpa II,North Central,Kogi,Ankpa,Ankpa II,,37,112,81,34,31,2,0,31,47,3,1.8
+2022/2023,Female,ALL,NECO,University,ward,Ankpa II,North Central,Kogi,Ankpa,Ankpa II,,48,144,104,44,40,2,0,40,60,4,1.8
+2022/2023,Female,ALL,NECO,Polytechnic,ward,Ankpa II,North Central,Kogi,Ankpa,Ankpa II,,22,66,47,20,18,1,0,19,27,2,1.8
+2022/2023,Female,ALL,NECO,College of Education,ward,Ankpa II,North Central,Kogi,Ankpa,Ankpa II,,17,52,38,16,15,1,0,14,22,1,1.8
+2022/2023,Female,ALL,NABTEB,University,ward,Ankpa II,North Central,Kogi,Ankpa,Ankpa II,,15,45,32,14,12,1,0,13,18,2,1.8
+2022/2023,Female,ALL,NABTEB,Polytechnic,ward,Ankpa II,North Central,Kogi,Ankpa,Ankpa II,,7,20,15,6,6,0,0,5,9,0,1.8
+2022/2023,Female,ALL,NABTEB,College of Education,ward,Ankpa II,North Central,Kogi,Ankpa,Ankpa II,,5,16,12,5,5,0,0,4,7,0,1.8
+2022/2023,Female,Disabled,WAEC,University,ward,Ankpa II,North Central,Kogi,Ankpa,Ankpa II,,7,20,14,6,6,0,0,6,8,0,1.8
+2022/2023,Female,Disabled,WAEC,Polytechnic,ward,Ankpa II,North Central,Kogi,Ankpa,Ankpa II,,3,9,7,3,3,0,0,2,4,0,1.8
+2022/2023,Female,Disabled,WAEC,College of Education,ward,Ankpa II,North Central,Kogi,Ankpa,Ankpa II,,2,7,5,2,2,0,0,2,3,0,1.8
+2022/2023,Female,Disabled,NECO,University,ward,Ankpa II,North Central,Kogi,Ankpa,Ankpa II,,3,9,7,3,3,0,0,2,4,0,1.8
+2022/2023,Female,Disabled,NECO,Polytechnic,ward,Ankpa II,North Central,Kogi,Ankpa,Ankpa II,,1,4,3,1,1,0,0,1,2,0,1.8
+2022/2023,Female,Disabled,NECO,College of Education,ward,Ankpa II,North Central,Kogi,Ankpa,Ankpa II,,1,3,2,1,1,0,0,1,1,0,1.8
+2022/2023,Female,Disabled,NABTEB,University,ward,Ankpa II,North Central,Kogi,Ankpa,Ankpa II,,1,3,2,1,1,0,0,1,1,0,1.8
+2022/2023,Female,Disabled,NABTEB,Polytechnic,ward,Ankpa II,North Central,Kogi,Ankpa,Ankpa II,,0,1,1,0,0,0,0,0,1,0,1.8
+2022/2023,Female,Disabled,NABTEB,College of Education,ward,Ankpa II,North Central,Kogi,Ankpa,Ankpa II,,0,1,1,0,0,0,0,0,1,0,1.8
+2022/2023,Female,ALL,WAEC,University,ward,Ankpa Suburb I,North Central,Kogi,Ankpa,Ankpa Suburb I,,98,295,213,89,82,5,0,82,124,7,1.8
+2022/2023,Female,ALL,WAEC,Polytechnic,ward,Ankpa Suburb I,North Central,Kogi,Ankpa,Ankpa Suburb I,,45,134,97,41,37,2,0,37,56,4,1.8
+2022/2023,Female,ALL,WAEC,College of Education,ward,Ankpa Suburb I,North Central,Kogi,Ankpa,Ankpa Suburb I,,36,107,78,32,30,2,0,29,46,2,1.8
+2022/2023,Female,ALL,NECO,University,ward,Ankpa Suburb I,North Central,Kogi,Ankpa,Ankpa Suburb I,,46,138,100,42,38,2,0,38,58,4,1.8
+2022/2023,Female,ALL,NECO,Polytechnic,ward,Ankpa Suburb I,North Central,Kogi,Ankpa,Ankpa Suburb I,,21,63,45,19,17,1,0,18,26,2,1.8
+2022/2023,Female,ALL,NECO,College of Education,ward,Ankpa Suburb I,North Central,Kogi,Ankpa,Ankpa Suburb I,,17,50,36,15,14,1,0,14,21,1,1.8
+2022/2023,Female,ALL,NABTEB,University,ward,Ankpa Suburb I,North Central,Kogi,Ankpa,Ankpa Suburb I,,14,43,31,13,12,1,0,12,18,1,1.8
+2022/2023,Female,ALL,NABTEB,Polytechnic,ward,Ankpa Suburb I,North Central,Kogi,Ankpa,Ankpa Suburb I,,6,19,14,6,5,0,0,5,8,1,1.8
+2022/2023,Female,ALL,NABTEB,College of Education,ward,Ankpa Suburb I,North Central,Kogi,Ankpa,Ankpa Suburb I,,5,16,11,5,4,0,0,5,6,1,1.8
+2022/2023,Female,Disabled,WAEC,University,ward,Ankpa Suburb I,North Central,Kogi,Ankpa,Ankpa Suburb I,,6,19,14,6,5,0,0,5,8,1,1.8
+2022/2023,Female,Disabled,WAEC,Polytechnic,ward,Ankpa Suburb I,North Central,Kogi,Ankpa,Ankpa Suburb I,,3,9,6,3,2,0,0,3,3,1,1.8
+2022/2023,Female,Disabled,WAEC,College of Education,ward,Ankpa Suburb I,North Central,Kogi,Ankpa,Ankpa Suburb I,,2,7,5,2,2,0,0,2,3,0,1.8
+2022/2023,Female,Disabled,NECO,University,ward,Ankpa Suburb I,North Central,Kogi,Ankpa,Ankpa Suburb I,,3,9,6,3,2,0,0,3,3,1,1.8
+2022/2023,Female,Disabled,NECO,Polytechnic,ward,Ankpa Suburb I,North Central,Kogi,Ankpa,Ankpa Suburb I,,1,4,3,1,1,0,0,1,2,0,1.8
+2022/2023,Female,Disabled,NECO,College of Education,ward,Ankpa Suburb I,North Central,Kogi,Ankpa,Ankpa Suburb I,,1,3,2,1,1,0,0,1,1,0,1.8
+2022/2023,Female,Disabled,NABTEB,University,ward,Ankpa Suburb I,North Central,Kogi,Ankpa,Ankpa Suburb I,,1,3,2,1,1,0,0,1,1,0,1.8
+2022/2023,Female,Disabled,NABTEB,Polytechnic,ward,Ankpa Suburb I,North Central,Kogi,Ankpa,Ankpa Suburb I,,0,1,1,0,0,0,0,0,1,0,1.8
+2022/2023,Female,Disabled,NABTEB,College of Education,ward,Ankpa Suburb I,North Central,Kogi,Ankpa,Ankpa Suburb I,,0,1,1,0,0,0,0,0,1,0,1.8
+2022/2023,Male,ALL,WAEC,University,ward,Eggan,North Central,Kogi,Lokoja,Eggan,,83,249,180,76,70,4,0,69,104,6,1.8
+2022/2023,Male,ALL,WAEC,Polytechnic,ward,Eggan,North Central,Kogi,Lokoja,Eggan,,38,113,82,34,32,2,0,31,48,2,1.8
+2022/2023,Male,ALL,WAEC,College of Education,ward,Eggan,North Central,Kogi,Lokoja,Eggan,,30,91,66,28,25,1,0,25,38,3,1.8
+2022/2023,Male,ALL,NECO,University,ward,Eggan,North Central,Kogi,Lokoja,Eggan,,39,117,84,35,33,2,0,33,49,2,1.8
+2022/2023,Male,ALL,NECO,Polytechnic,ward,Eggan,North Central,Kogi,Lokoja,Eggan,,18,53,38,16,15,1,0,15,22,1,1.8
+2022/2023,Male,ALL,NECO,College of Education,ward,Eggan,North Central,Kogi,Lokoja,Eggan,,14,42,31,13,12,1,0,11,18,1,1.8
+2022/2023,Male,ALL,NABTEB,University,ward,Eggan,North Central,Kogi,Lokoja,Eggan,,12,36,26,11,10,1,0,10,15,1,1.8
+2022/2023,Male,ALL,NABTEB,Polytechnic,ward,Eggan,North Central,Kogi,Lokoja,Eggan,,5,16,12,5,5,0,0,4,7,0,1.8
+2022/2023,Male,ALL,NABTEB,College of Education,ward,Eggan,North Central,Kogi,Lokoja,Eggan,,4,13,10,4,4,0,0,3,6,0,1.8
+2022/2023,Male,Disabled,WAEC,University,ward,Eggan,North Central,Kogi,Lokoja,Eggan,,5,16,12,5,5,0,0,4,7,0,1.8
+2022/2023,Male,Disabled,WAEC,Polytechnic,ward,Eggan,North Central,Kogi,Lokoja,Eggan,,2,7,5,2,2,0,0,2,3,0,1.8
+2022/2023,Male,Disabled,WAEC,College of Education,ward,Eggan,North Central,Kogi,Lokoja,Eggan,,2,6,4,2,2,0,0,2,2,0,1.8
+2022/2023,Male,Disabled,NECO,University,ward,Eggan,North Central,Kogi,Lokoja,Eggan,,3,8,5,2,2,0,0,3,3,0,1.8
+2022/2023,Male,Disabled,NECO,Polytechnic,ward,Eggan,North Central,Kogi,Lokoja,Eggan,,1,3,2,1,1,0,0,1,1,0,1.8
+2022/2023,Male,Disabled,NECO,College of Education,ward,Eggan,North Central,Kogi,Lokoja,Eggan,,1,3,2,1,1,0,0,1,1,0,1.8
+2022/2023,Male,Disabled,NABTEB,University,ward,Eggan,North Central,Kogi,Lokoja,Eggan,,1,2,2,1,1,0,0,0,1,0,1.8
+2022/2023,Male,Disabled,NABTEB,Polytechnic,ward,Eggan,North Central,Kogi,Lokoja,Eggan,,0,1,1,0,0,0,0,0,1,0,1.8
+2022/2023,Male,Disabled,NABTEB,College of Education,ward,Eggan,North Central,Kogi,Lokoja,Eggan,,0,1,1,0,0,0,0,0,1,0,1.8
+2022/2023,Male,ALL,WAEC,University,ward,Kakanda,North Central,Kogi,Lokoja,Kakanda,,38,113,82,34,32,2,0,31,48,2,1.8
+2022/2023,Male,ALL,WAEC,Polytechnic,ward,Kakanda,North Central,Kogi,Lokoja,Kakanda,,17,51,37,16,14,1,0,14,21,2,1.8
+2022/2023,Male,ALL,WAEC,College of Education,ward,Kakanda,North Central,Kogi,Lokoja,Kakanda,,14,41,30,13,12,1,0,11,17,1,1.8
+2022/2023,Male,ALL,NECO,University,ward,Kakanda,North Central,Kogi,Lokoja,Kakanda,,18,53,38,16,15,1,0,15,22,1,1.8
+2022/2023,Male,ALL,NECO,Polytechnic,ward,Kakanda,North Central,Kogi,Lokoja,Kakanda,,8,24,17,7,7,0,0,7,10,0,1.8
+2022/2023,Male,ALL,NECO,College of Education,ward,Kakanda,North Central,Kogi,Lokoja,Kakanda,,6,19,14,6,5,0,0,5,8,1,1.8
+2022/2023,Male,ALL,NABTEB,University,ward,Kakanda,North Central,Kogi,Lokoja,Kakanda,,5,16,12,5,5,0,0,4,7,0,1.8
+2022/2023,Male,ALL,NABTEB,Polytechnic,ward,Kakanda,North Central,Kogi,Lokoja,Kakanda,,2,7,5,2,2,0,0,2,3,0,1.8
+2022/2023,Male,ALL,NABTEB,College of Education,ward,Kakanda,North Central,Kogi,Lokoja,Kakanda,,2,6,4,2,2,0,0,2,2,0,1.8
+2022/2023,Male,Disabled,WAEC,University,ward,Kakanda,North Central,Kogi,Lokoja,Kakanda,,2,7,5,2,2,0,0,2,3,0,1.8
+2022/2023,Male,Disabled,WAEC,Polytechnic,ward,Kakanda,North Central,Kogi,Lokoja,Kakanda,,1,3,2,1,1,0,0,1,1,0,1.8
+2022/2023,Male,Disabled,WAEC,College of Education,ward,Kakanda,North Central,Kogi,Lokoja,Kakanda,,1,3,2,1,1,0,0,1,1,0,1.8
+2022/2023,Male,Disabled,NECO,University,ward,Kakanda,North Central,Kogi,Lokoja,Kakanda,,1,3,2,1,1,0,0,1,1,0,1.8
+2022/2023,Male,Disabled,NECO,Polytechnic,ward,Kakanda,North Central,Kogi,Lokoja,Kakanda,,1,2,1,0,0,0,0,1,1,0,1.8
+2022/2023,Male,Disabled,NECO,College of Education,ward,Kakanda,North Central,Kogi,Lokoja,Kakanda,,0,1,1,0,0,0,0,0,1,0,1.8
+2022/2023,Male,Disabled,NABTEB,University,ward,Kakanda,North Central,Kogi,Lokoja,Kakanda,,0,1,1,0,0,0,0,0,1,0,1.8
+2022/2023,Male,Disabled,NABTEB,Polytechnic,ward,Kakanda,North Central,Kogi,Lokoja,Kakanda,,0,0,0,0,0,0,0,0,0,0,1.8
+2022/2023,Male,Disabled,NABTEB,College of Education,ward,Kakanda,North Central,Kogi,Lokoja,Kakanda,,0,0,0,0,0,0,0,0,0,0,1.8
+2022/2023,Male,ALL,WAEC,University,ward,Kupa North East,North Central,Kogi,Lokoja,Kupa North East,,102,306,221,93,85,5,0,85,128,8,1.8
+2022/2023,Male,ALL,WAEC,Polytechnic,ward,Kupa North East,North Central,Kogi,Lokoja,Kupa North East,,46,139,101,42,39,2,0,38,59,3,1.8
+2022/2023,Male,ALL,WAEC,College of Education,ward,Kupa North East,North Central,Kogi,Lokoja,Kupa North East,,37,111,80,34,31,2,0,31,46,3,1.8
+2022/2023,Male,ALL,NECO,University,ward,Kupa North East,North Central,Kogi,Lokoja,Kupa North East,,48,143,104,43,40,2,0,39,61,3,1.8
+2022/2023,Male,ALL,NECO,Polytechnic,ward,Kupa North East,North Central,Kogi,Lokoja,Kupa North East,,22,65,47,20,18,1,0,18,27,2,1.8
+2022/2023,Male,ALL,NECO,College of Education,ward,Kupa North East,North Central,Kogi,Lokoja,Kupa North East,,17,52,38,16,14,1,0,14,22,2,1.8
+2022/2023,Male,ALL,NABTEB,University,ward,Kupa North East,North Central,Kogi,Lokoja,Kupa North East,,15,44,32,13,12,1,0,12,19,1,1.8
+2022/2023,Male,ALL,NABTEB,Polytechnic,ward,Kupa North East,North Central,Kogi,Lokoja,Kupa North East,,7,20,15,6,6,0,0,5,9,0,1.8
+2022/2023,Male,ALL,NABTEB,College of Education,ward,Kupa North East,North Central,Kogi,Lokoja,Kupa North East,,5,16,12,5,4,0,0,4,7,1,1.8
+2022/2023,Male,Disabled,WAEC,University,ward,Kupa North East,North Central,Kogi,Lokoja,Kupa North East,,7,20,14,6,6,0,0,6,8,0,1.8
+2022/2023,Male,Disabled,WAEC,Polytechnic,ward,Kupa North East,North Central,Kogi,Lokoja,Kupa North East,,3,9,7,3,3,0,0,2,4,0,1.8
+2022/2023,Male,Disabled,WAEC,College of Education,ward,Kupa North East,North Central,Kogi,Lokoja,Kupa North East,,2,7,5,2,2,0,0,2,3,0,1.8
+2022/2023,Male,Disabled,NECO,University,ward,Kupa North East,North Central,Kogi,Lokoja,Kupa North East,,3,9,7,3,3,0,0,2,4,0,1.8
+2022/2023,Male,Disabled,NECO,Polytechnic,ward,Kupa North East,North Central,Kogi,Lokoja,Kupa North East,,1,4,3,1,1,0,0,1,2,0,1.8
+2022/2023,Male,Disabled,NECO,College of Education,ward,Kupa North East,North Central,Kogi,Lokoja,Kupa North East,,1,3,2,1,1,0,0,1,1,0,1.8
+2022/2023,Male,Disabled,NABTEB,University,ward,Kupa North East,North Central,Kogi,Lokoja,Kupa North East,,1,3,2,1,1,0,0,1,1,0,1.8
+2022/2023,Male,Disabled,NABTEB,Polytechnic,ward,Kupa North East,North Central,Kogi,Lokoja,Kupa North East,,0,1,1,0,0,0,0,0,1,0,1.8
+2022/2023,Male,Disabled,NABTEB,College of Education,ward,Kupa North East,North Central,Kogi,Lokoja,Kupa North East,,0,1,1,0,0,0,0,0,1,0,1.8
+2022/2023,Male,ALL,WAEC,University,ward,Abuga/Ozuja,North Central,Kogi,Okene,Abuga/Ozuja,,90,270,195,82,75,4,0,75,113,7,1.8
+2022/2023,Male,ALL,WAEC,Polytechnic,ward,Abuga/Ozuja,North Central,Kogi,Okene,Abuga/Ozuja,,41,123,89,37,34,2,0,34,52,3,1.8
+2022/2023,Male,ALL,WAEC,College of Education,ward,Abuga/Ozuja,North Central,Kogi,Okene,Abuga/Ozuja,,33,98,71,30,27,1,0,27,41,3,1.8
+2022/2023,Male,ALL,NECO,University,ward,Abuga/Ozuja,North Central,Kogi,Okene,Abuga/Ozuja,,42,126,91,38,35,2,0,35,53,3,1.8
+2022/2023,Male,ALL,NECO,Polytechnic,ward,Abuga/Ozuja,North Central,Kogi,Okene,Abuga/Ozuja,,19,57,42,17,16,1,0,15,25,1,1.8
+2022/2023,Male,ALL,NECO,College of Education,ward,Abuga/Ozuja,North Central,Kogi,Okene,Abuga/Ozuja,,15,46,33,14,13,1,0,13,19,1,1.8
+2022/2023,Male,ALL,NABTEB,University,ward,Abuga/Ozuja,North Central,Kogi,Okene,Abuga/Ozuja,,13,39,28,12,11,1,0,11,16,1,1.8
+2022/2023,Male,ALL,NABTEB,Polytechnic,ward,Abuga/Ozuja,North Central,Kogi,Okene,Abuga/Ozuja,,6,18,13,5,5,0,0,5,8,0,1.8
+2022/2023,Male,ALL,NABTEB,College of Education,ward,Abuga/Ozuja,North Central,Kogi,Okene,Abuga/Ozuja,,5,14,10,4,4,0,0,4,6,0,1.8
+2022/2023,Male,Disabled,WAEC,University,ward,Abuga/Ozuja,North Central,Kogi,Okene,Abuga/Ozuja,,6,18,13,5,5,0,0,5,8,0,1.8
+2022/2023,Male,Disabled,WAEC,Polytechnic,ward,Abuga/Ozuja,North Central,Kogi,Okene,Abuga/Ozuja,,3,8,6,2,2,0,0,2,4,0,1.8
+2022/2023,Male,Disabled,WAEC,College of Education,ward,Abuga/Ozuja,North Central,Kogi,Okene,Abuga/Ozuja,,2,6,5,2,2,0,0,1,3,0,1.8
+2022/2023,Male,Disabled,NECO,University,ward,Abuga/Ozuja,North Central,Kogi,Okene,Abuga/Ozuja,,3,8,6,2,2,0,0,2,4,0,1.8
+2022/2023,Male,Disabled,NECO,Polytechnic,ward,Abuga/Ozuja,North Central,Kogi,Okene,Abuga/Ozuja,,1,4,3,1,1,0,0,1,2,0,1.8
+2022/2023,Male,Disabled,NECO,College of Education,ward,Abuga/Ozuja,North Central,Kogi,Okene,Abuga/Ozuja,,1,3,2,1,1,0,0,1,1,0,1.8
+2022/2023,Male,Disabled,NABTEB,University,ward,Abuga/Ozuja,North Central,Kogi,Okene,Abuga/Ozuja,,1,3,2,1,1,0,0,1,1,0,1.8
+2022/2023,Male,Disabled,NABTEB,Polytechnic,ward,Abuga/Ozuja,North Central,Kogi,Okene,Abuga/Ozuja,,0,1,1,0,0,0,0,0,1,0,1.8
+2022/2023,Male,Disabled,NABTEB,College of Education,ward,Abuga/Ozuja,North Central,Kogi,Okene,Abuga/Ozuja,,0,1,1,0,0,0,0,0,1,0,1.8
+2022/2023,Male,ALL,WAEC,University,ward,Bariki,North Central,Kogi,Okene,Bariki,,65,195,141,59,54,3,0,54,82,5,1.8
+2022/2023,Male,ALL,WAEC,Polytechnic,ward,Bariki,North Central,Kogi,Okene,Bariki,,29,89,64,27,25,1,0,25,37,2,1.8
+2022/2023,Male,ALL,WAEC,College of Education,ward,Bariki,North Central,Kogi,Okene,Bariki,,24,71,51,21,20,1,0,20,30,1,1.8
+2022/2023,Male,ALL,NECO,University,ward,Bariki,North Central,Kogi,Okene,Bariki,,30,91,66,28,25,1,0,25,38,3,1.8
+2022/2023,Male,ALL,NECO,Polytechnic,ward,Bariki,North Central,Kogi,Okene,Bariki,,14,41,30,13,12,1,0,11,17,1,1.8
+2022/2023,Male,ALL,NECO,College of Education,ward,Bariki,North Central,Kogi,Okene,Bariki,,11,33,24,10,9,0,0,9,14,1,1.8
+2022/2023,Male,ALL,NABTEB,University,ward,Bariki,North Central,Kogi,Okene,Bariki,,9,28,20,9,8,0,0,8,11,1,1.8
+2022/2023,Male,ALL,NABTEB,Polytechnic,ward,Bariki,North Central,Kogi,Okene,Bariki,,4,13,9,4,4,0,0,4,5,0,1.8
+2022/2023,Male,ALL,NABTEB,College of Education,ward,Bariki,North Central,Kogi,Okene,Bariki,,3,10,7,3,3,0,0,3,4,0,1.8
+2022/2023,Male,Disabled,WAEC,University,ward,Bariki,North Central,Kogi,Okene,Bariki,,4,13,9,4,4,0,0,4,5,0,1.8
+2022/2023,Male,Disabled,WAEC,Polytechnic,ward,Bariki,North Central,Kogi,Okene,Bariki,,2,6,4,2,2,0,0,2,2,0,1.8
+2022/2023,Male,Disabled,WAEC,College of Education,ward,Bariki,North Central,Kogi,Okene,Bariki,,2,5,3,1,1,0,0,2,2,0,1.8
+2022/2023,Male,Disabled,NECO,University,ward,Bariki,North Central,Kogi,Okene,Bariki,,2,6,4,2,2,0,0,2,2,0,1.8
+2022/2023,Male,Disabled,NECO,Polytechnic,ward,Bariki,North Central,Kogi,Okene,Bariki,,1,3,2,1,1,0,0,1,1,0,1.8
+2022/2023,Male,Disabled,NECO,College of Education,ward,Bariki,North Central,Kogi,Okene,Bariki,,1,2,2,1,1,0,0,0,1,0,1.8
+2022/2023,Male,Disabled,NABTEB,University,ward,Bariki,North Central,Kogi,Okene,Bariki,,1,2,1,1,1,0,0,1,0,0,1.8
+2022/2023,Male,Disabled,NABTEB,Polytechnic,ward,Bariki,North Central,Kogi,Okene,Bariki,,0,1,1,0,0,0,0,0,1,0,1.8
+2022/2023,Male,Disabled,NABTEB,College of Education,ward,Bariki,North Central,Kogi,Okene,Bariki,,0,1,0,0,0,0,0,1,0,0,1.8
+2022/2023,Male,ALL,WAEC,University,ward,Idoji,North Central,Kogi,Okene,Idoji,,39,115,83,35,32,2,0,32,48,3,1.8
+2022/2023,Male,ALL,WAEC,Polytechnic,ward,Idoji,North Central,Kogi,Okene,Idoji,,18,52,38,16,15,1,0,14,22,1,1.8
+2022/2023,Male,ALL,WAEC,College of Education,ward,Idoji,North Central,Kogi,Okene,Idoji,,14,42,30,13,12,1,0,12,17,1,1.8
+2022/2023,Male,ALL,NECO,University,ward,Idoji,North Central,Kogi,Okene,Idoji,,18,54,39,16,15,1,0,15,23,1,1.8
+2022/2023,Male,ALL,NECO,Polytechnic,ward,Idoji,North Central,Kogi,Okene,Idoji,,8,24,18,7,7,0,0,6,11,0,1.8
+2022/2023,Male,ALL,NECO,College of Education,ward,Idoji,North Central,Kogi,Okene,Idoji,,7,20,14,6,5,0,0,6,8,1,1.8
+2022/2023,Male,ALL,NABTEB,University,ward,Idoji,North Central,Kogi,Okene,Idoji,,6,17,12,5,5,0,0,5,7,0,1.8
+2022/2023,Male,ALL,NABTEB,Polytechnic,ward,Idoji,North Central,Kogi,Okene,Idoji,,3,8,5,2,2,0,0,3,3,0,1.8
+2022/2023,Male,ALL,NABTEB,College of Education,ward,Idoji,North Central,Kogi,Okene,Idoji,,2,6,4,2,2,0,0,2,2,0,1.8
+2022/2023,Male,Disabled,WAEC,University,ward,Idoji,North Central,Kogi,Okene,Idoji,,3,7,5,2,2,0,0,2,3,0,1.8
+2022/2023,Male,Disabled,WAEC,Polytechnic,ward,Idoji,North Central,Kogi,Okene,Idoji,,1,3,2,1,1,0,0,1,1,0,1.8
+2022/2023,Male,Disabled,WAEC,College of Education,ward,Idoji,North Central,Kogi,Okene,Idoji,,1,3,2,1,1,0,0,1,1,0,1.8
+2022/2023,Male,Disabled,NECO,University,ward,Idoji,North Central,Kogi,Okene,Idoji,,1,3,3,1,1,0,0,0,2,0,1.8
+2022/2023,Male,Disabled,NECO,Polytechnic,ward,Idoji,North Central,Kogi,Okene,Idoji,,1,2,1,0,0,0,0,1,1,0,1.8
+2022/2023,Male,Disabled,NECO,College of Education,ward,Idoji,North Central,Kogi,Okene,Idoji,,0,1,1,0,0,0,0,0,1,0,1.8
+2022/2023,Male,Disabled,NABTEB,University,ward,Idoji,North Central,Kogi,Okene,Idoji,,0,1,1,0,0,0,0,0,1,0,1.8
+2022/2023,Male,Disabled,NABTEB,Polytechnic,ward,Idoji,North Central,Kogi,Okene,Idoji,,0,0,0,0,0,0,0,0,0,0,1.8
+2022/2023,Male,Disabled,NABTEB,College of Education,ward,Idoji,North Central,Kogi,Okene,Idoji,,0,0,0,0,0,0,0,0,0,0,1.8
+2022/2023,Male,ALL,WAEC,University,ward,Aiyeteju,North Central,Kogi,Kabba/Bunu,Aiyeteju,,54,162,117,49,45,2,0,45,68,4,1.8
+2022/2023,Male,ALL,WAEC,Polytechnic,ward,Aiyeteju,North Central,Kogi,Kabba/Bunu,Aiyeteju,,24,73,53,22,20,1,0,20,31,2,1.8
+2022/2023,Male,ALL,WAEC,College of Education,ward,Aiyeteju,North Central,Kogi,Kabba/Bunu,Aiyeteju,,20,59,43,18,16,1,0,16,25,2,1.8
+2022/2023,Male,ALL,NECO,University,ward,Aiyeteju,North Central,Kogi,Kabba/Bunu,Aiyeteju,,25,76,55,23,21,1,0,21,32,2,1.8
+2022/2023,Male,ALL,NECO,Polytechnic,ward,Aiyeteju,North Central,Kogi,Kabba/Bunu,Aiyeteju,,11,34,25,10,10,1,0,9,15,0,1.8
+2022/2023,Male,ALL,NECO,College of Education,ward,Aiyeteju,North Central,Kogi,Kabba/Bunu,Aiyeteju,,9,27,20,8,8,0,0,7,12,0,1.8
+2022/2023,Male,ALL,NABTEB,University,ward,Aiyeteju,North Central,Kogi,Kabba/Bunu,Aiyeteju,,8,23,17,7,7,0,0,6,10,0,1.8
+2022/2023,Male,ALL,NABTEB,Polytechnic,ward,Aiyeteju,North Central,Kogi,Kabba/Bunu,Aiyeteju,,4,11,8,3,3,0,0,3,5,0,1.8
+2022/2023,Male,ALL,NABTEB,College of Education,ward,Aiyeteju,North Central,Kogi,Kabba/Bunu,Aiyeteju,,3,9,6,3,2,0,0,3,3,1,1.8
+2022/2023,Male,Disabled,WAEC,University,ward,Aiyeteju,North Central,Kogi,Kabba/Bunu,Aiyeteju,,4,11,8,3,3,0,0,3,5,0,1.8
+2022/2023,Male,Disabled,WAEC,Polytechnic,ward,Aiyeteju,North Central,Kogi,Kabba/Bunu,Aiyeteju,,2,5,3,1,1,0,0,2,2,0,1.8
+2022/2023,Male,Disabled,WAEC,College of Education,ward,Aiyeteju,North Central,Kogi,Kabba/Bunu,Aiyeteju,,1,4,3,1,1,0,0,1,2,0,1.8
+2022/2023,Male,Disabled,NECO,University,ward,Aiyeteju,North Central,Kogi,Kabba/Bunu,Aiyeteju,,2,5,4,1,1,0,0,1,3,0,1.8
+2022/2023,Male,Disabled,NECO,Polytechnic,ward,Aiyeteju,North Central,Kogi,Kabba/Bunu,Aiyeteju,,1,2,2,1,1,0,0,0,1,0,1.8
+2022/2023,Male,Disabled,NECO,College of Education,ward,Aiyeteju,North Central,Kogi,Kabba/Bunu,Aiyeteju,,1,2,1,1,0,0,0,1,0,1,1.8
+2022/2023,Male,Disabled,NABTEB,University,ward,Aiyeteju,North Central,Kogi,Kabba/Bunu,Aiyeteju,,1,2,1,0,0,0,0,1,1,0,1.8
+2022/2023,Male,Disabled,NABTEB,Polytechnic,ward,Aiyeteju,North Central,Kogi,Kabba/Bunu,Aiyeteju,,0,1,1,0,0,0,0,0,1,0,1.8
+2022/2023,Male,Disabled,NABTEB,College of Education,ward,Aiyeteju,North Central,Kogi,Kabba/Bunu,Aiyeteju,,0,1,0,0,0,0,0,1,0,0,1.8
+2022/2023,Male,ALL,WAEC,University,ward,Aiyetoro-Kiri,North Central,Kogi,Kabba/Bunu,Aiyetoro-Kiri,,112,336,243,102,93,5,0,93,141,9,1.8
+2022/2023,Male,ALL,WAEC,Polytechnic,ward,Aiyetoro-Kiri,North Central,Kogi,Kabba/Bunu,Aiyetoro-Kiri,,51,153,110,46,42,2,0,43,64,4,1.8
+2022/2023,Male,ALL,WAEC,College of Education,ward,Aiyetoro-Kiri,North Central,Kogi,Kabba/Bunu,Aiyetoro-Kiri,,41,122,88,37,34,2,0,34,51,3,1.8
+2022/2023,Male,ALL,NECO,University,ward,Aiyetoro-Kiri,North Central,Kogi,Kabba/Bunu,Aiyetoro-Kiri,,52,157,114,48,44,2,0,43,66,4,1.8
+2022/2023,Male,ALL,NECO,Polytechnic,ward,Aiyetoro-Kiri,North Central,Kogi,Kabba/Bunu,Aiyetoro-Kiri,,24,71,52,22,20,1,0,19,30,2,1.8
+2022/2023,Male,ALL,NECO,College of Education,ward,Aiyetoro-Kiri,North Central,Kogi,Kabba/Bunu,Aiyetoro-Kiri,,19,57,41,17,16,1,0,16,24,1,1.8
+2022/2023,Male,ALL,NABTEB,University,ward,Aiyetoro-Kiri,North Central,Kogi,Kabba/Bunu,Aiyetoro-Kiri,,16,49,35,15,14,1,0,14,20,1,1.8
+2022/2023,Male,ALL,NABTEB,Polytechnic,ward,Aiyetoro-Kiri,North Central,Kogi,Kabba/Bunu,Aiyetoro-Kiri,,7,22,16,7,6,0,0,6,9,1,1.8
+2022/2023,Male,ALL,NABTEB,College of Education,ward,Aiyetoro-Kiri,North Central,Kogi,Kabba/Bunu,Aiyetoro-Kiri,,6,18,13,5,5,0,0,5,8,0,1.8
+2022/2023,Male,Disabled,WAEC,University,ward,Aiyetoro-Kiri,North Central,Kogi,Kabba/Bunu,Aiyetoro-Kiri,,7,22,16,7,6,0,0,6,9,1,1.8
+2022/2023,Male,Disabled,WAEC,Polytechnic,ward,Aiyetoro-Kiri,North Central,Kogi,Kabba/Bunu,Aiyetoro-Kiri,,3,10,7,3,3,0,0,3,4,0,1.8
+2022/2023,Male,Disabled,WAEC,College of Education,ward,Aiyetoro-Kiri,North Central,Kogi,Kabba/Bunu,Aiyetoro-Kiri,,3,8,6,2,2,0,0,2,4,0,1.8
+2022/2023,Male,Disabled,NECO,University,ward,Aiyetoro-Kiri,North Central,Kogi,Kabba/Bunu,Aiyetoro-Kiri,,3,10,7,3,3,0,0,3,4,0,1.8
+2022/2023,Male,Disabled,NECO,Polytechnic,ward,Aiyetoro-Kiri,North Central,Kogi,Kabba/Bunu,Aiyetoro-Kiri,,2,5,3,1,1,0,0,2,2,0,1.8
+2022/2023,Male,Disabled,NECO,College of Education,ward,Aiyetoro-Kiri,North Central,Kogi,Kabba/Bunu,Aiyetoro-Kiri,,1,4,3,1,1,0,0,1,2,0,1.8
+2022/2023,Male,Disabled,NABTEB,University,ward,Aiyetoro-Kiri,North Central,Kogi,Kabba/Bunu,Aiyetoro-Kiri,,1,3,2,1,1,0,0,1,1,0,1.8
+2022/2023,Male,Disabled,NABTEB,Polytechnic,ward,Aiyetoro-Kiri,North Central,Kogi,Kabba/Bunu,Aiyetoro-Kiri,,0,1,1,0,0,0,0,0,1,0,1.8
+2022/2023,Male,Disabled,NABTEB,College of Education,ward,Aiyetoro-Kiri,North Central,Kogi,Kabba/Bunu,Aiyetoro-Kiri,,0,1,1,0,0,0,0,0,1,0,1.8
+2022/2023,Male,ALL,WAEC,University,ward,Aiyewa,North Central,Kogi,Kabba/Bunu,Aiyewa,,89,267,193,81,74,4,0,74,112,7,1.8
+2022/2023,Male,ALL,WAEC,Polytechnic,ward,Aiyewa,North Central,Kogi,Kabba/Bunu,Aiyewa,,40,122,88,37,34,2,0,34,51,3,1.8
+2022/2023,Male,ALL,WAEC,College of Education,ward,Aiyewa,North Central,Kogi,Kabba/Bunu,Aiyewa,,32,97,70,30,27,1,0,27,40,3,1.8
+2022/2023,Male,ALL,NECO,University,ward,Aiyewa,North Central,Kogi,Kabba/Bunu,Aiyewa,,42,125,90,38,35,2,0,35,52,3,1.8
+2022/2023,Male,ALL,NECO,Polytechnic,ward,Aiyewa,North Central,Kogi,Kabba/Bunu,Aiyewa,,19,57,41,17,16,1,0,16,24,1,1.8
+2022/2023,Male,ALL,NECO,College of Education,ward,Aiyewa,North Central,Kogi,Kabba/Bunu,Aiyewa,,15,45,33,14,13,1,0,12,19,1,1.8
+2022/2023,Male,ALL,NABTEB,University,ward,Aiyewa,North Central,Kogi,Kabba/Bunu,Aiyewa,,13,39,28,12,11,1,0,11,16,1,1.8
+2022/2023,Male,ALL,NABTEB,Polytechnic,ward,Aiyewa,North Central,Kogi,Kabba/Bunu,Aiyewa,,6,18,13,5,5,0,0,5,8,0,1.8
+2022/2023,Male,ALL,NABTEB,College of Education,ward,Aiyewa,North Central,Kogi,Kabba/Bunu,Aiyewa,,5,14,10,4,4,0,0,4,6,0,1.8
+2022/2023,Male,Disabled,WAEC,University,ward,Aiyewa,North Central,Kogi,Kabba/Bunu,Aiyewa,,6,17,13,5,5,0,0,4,8,0,1.8
+2022/2023,Male,Disabled,WAEC,Polytechnic,ward,Aiyewa,North Central,Kogi,Kabba/Bunu,Aiyewa,,3,8,6,2,2,0,0,2,4,0,1.8
+2022/2023,Male,Disabled,WAEC,College of Education,ward,Aiyewa,North Central,Kogi,Kabba/Bunu,Aiyewa,,2,6,5,2,2,0,0,1,3,0,1.8
+2022/2023,Male,Disabled,NECO,University,ward,Aiyewa,North Central,Kogi,Kabba/Bunu,Aiyewa,,3,8,6,2,2,0,0,2,4,0,1.8
+2022/2023,Male,Disabled,NECO,Polytechnic,ward,Aiyewa,North Central,Kogi,Kabba/Bunu,Aiyewa,,1,4,3,1,1,0,0,1,2,0,1.8
+2022/2023,Male,Disabled,NECO,College of Education,ward,Aiyewa,North Central,Kogi,Kabba/Bunu,Aiyewa,,1,3,2,1,1,0,0,1,1,0,1.8
+2022/2023,Male,Disabled,NABTEB,University,ward,Aiyewa,North Central,Kogi,Kabba/Bunu,Aiyewa,,1,3,2,1,1,0,0,1,1,0,1.8
+2022/2023,Male,Disabled,NABTEB,Polytechnic,ward,Aiyewa,North Central,Kogi,Kabba/Bunu,Aiyewa,,0,1,1,0,0,0,0,0,1,0,1.8
+2022/2023,Male,Disabled,NABTEB,College of Education,ward,Aiyewa,North Central,Kogi,Kabba/Bunu,Aiyewa,,0,1,1,0,0,0,0,0,1,0,1.8
+2022/2023,Male,ALL,WAEC,University,ward,Ede,North Central,Kogi,Idah,Ede,,61,183,133,56,51,3,0,50,77,5,1.8
+2022/2023,Male,ALL,WAEC,Polytechnic,ward,Ede,North Central,Kogi,Idah,Ede,,28,83,60,25,23,1,0,23,35,2,1.8
+2022/2023,Male,ALL,WAEC,College of Education,ward,Ede,North Central,Kogi,Idah,Ede,,22,67,48,20,19,1,0,19,28,1,1.8
+2022/2023,Male,ALL,NECO,University,ward,Ede,North Central,Kogi,Idah,Ede,,29,86,62,26,24,1,0,24,36,2,1.8
+2022/2023,Male,ALL,NECO,Polytechnic,ward,Ede,North Central,Kogi,Idah,Ede,,13,39,28,12,11,1,0,11,16,1,1.8
+2022/2023,Male,ALL,NECO,College of Education,ward,Ede,North Central,Kogi,Idah,Ede,,10,31,23,9,9,0,0,8,14,0,1.8
+2022/2023,Male,ALL,NABTEB,University,ward,Ede,North Central,Kogi,Idah,Ede,,9,27,19,8,7,0,0,8,11,1,1.8
+2022/2023,Male,ALL,NABTEB,Polytechnic,ward,Ede,North Central,Kogi,Idah,Ede,,4,12,9,4,3,0,0,3,5,1,1.8
+2022/2023,Male,ALL,NABTEB,College of Education,ward,Ede,North Central,Kogi,Idah,Ede,,3,10,7,3,3,0,0,3,4,0,1.8
+2022/2023,Male,Disabled,WAEC,University,ward,Ede,North Central,Kogi,Idah,Ede,,4,12,9,4,3,0,0,3,5,1,1.8
+2022/2023,Male,Disabled,WAEC,Polytechnic,ward,Ede,North Central,Kogi,Idah,Ede,,2,5,4,2,2,0,0,1,2,0,1.8
+2022/2023,Male,Disabled,WAEC,College of Education,ward,Ede,North Central,Kogi,Idah,Ede,,1,4,3,1,1,0,0,1,2,0,1.8
+2022/2023,Male,Disabled,NECO,University,ward,Ede,North Central,Kogi,Idah,Ede,,2,6,4,2,2,0,0,2,2,0,1.8
+2022/2023,Male,Disabled,NECO,Polytechnic,ward,Ede,North Central,Kogi,Idah,Ede,,1,3,2,1,1,0,0,1,1,0,1.8
+2022/2023,Male,Disabled,NECO,College of Education,ward,Ede,North Central,Kogi,Idah,Ede,,1,2,1,1,1,0,0,1,0,0,1.8
+2022/2023,Male,Disabled,NABTEB,University,ward,Ede,North Central,Kogi,Idah,Ede,,1,2,1,1,0,0,0,1,0,1,1.8
+2022/2023,Male,Disabled,NABTEB,Polytechnic,ward,Ede,North Central,Kogi,Idah,Ede,,0,1,1,0,0,0,0,0,1,0,1.8
+2022/2023,Male,Disabled,NABTEB,College of Education,ward,Ede,North Central,Kogi,Idah,Ede,,0,1,0,0,0,0,0,1,0,0,1.8
+2022/2023,Male,ALL,WAEC,University,ward,Ega,North Central,Kogi,Idah,Ega,,36,107,78,33,30,2,0,29,45,3,1.8
+2022/2023,Male,ALL,WAEC,Polytechnic,ward,Ega,North Central,Kogi,Idah,Ega,,16,49,35,15,14,1,0,14,20,1,1.8
+2022/2023,Male,ALL,WAEC,College of Education,ward,Ega,North Central,Kogi,Idah,Ega,,13,39,28,12,11,1,0,11,16,1,1.8
+2022/2023,Male,ALL,NECO,University,ward,Ega,North Central,Kogi,Idah,Ega,,17,50,36,15,14,1,0,14,21,1,1.8
+2022/2023,Male,ALL,NECO,Polytechnic,ward,Ega,North Central,Kogi,Idah,Ega,,8,23,17,7,6,0,0,6,10,1,1.8
+2022/2023,Male,ALL,NECO,College of Education,ward,Ega,North Central,Kogi,Idah,Ega,,6,18,13,6,5,0,0,5,7,1,1.8
+2022/2023,Male,ALL,NABTEB,University,ward,Ega,North Central,Kogi,Idah,Ega,,5,16,11,5,4,0,0,5,6,1,1.8
+2022/2023,Male,ALL,NABTEB,Polytechnic,ward,Ega,North Central,Kogi,Idah,Ega,,2,7,5,2,2,0,0,2,3,0,1.8
+2022/2023,Male,ALL,NABTEB,College of Education,ward,Ega,North Central,Kogi,Idah,Ega,,2,6,4,2,2,0,0,2,2,0,1.8
+2022/2023,Male,Disabled,WAEC,University,ward,Ega,North Central,Kogi,Idah,Ega,,2,7,5,2,2,0,0,2,3,0,1.8
+2022/2023,Male,Disabled,WAEC,Polytechnic,ward,Ega,North Central,Kogi,Idah,Ega,,1,3,2,1,1,0,0,1,1,0,1.8
+2022/2023,Male,Disabled,WAEC,College of Education,ward,Ega,North Central,Kogi,Idah,Ega,,1,3,2,1,1,0,0,1,1,0,1.8
+2022/2023,Male,Disabled,NECO,University,ward,Ega,North Central,Kogi,Idah,Ega,,1,3,2,1,1,0,0,1,1,0,1.8
+2022/2023,Male,Disabled,NECO,Polytechnic,ward,Ega,North Central,Kogi,Idah,Ega,,0,1,1,0,0,0,0,0,1,0,1.8
+2022/2023,Male,Disabled,NECO,College of Education,ward,Ega,North Central,Kogi,Idah,Ega,,0,1,1,0,0,0,0,0,1,0,1.8
+2022/2023,Male,Disabled,NABTEB,University,ward,Ega,North Central,Kogi,Idah,Ega,,0,1,1,0,0,0,0,0,1,0,1.8
+2022/2023,Male,Disabled,NABTEB,Polytechnic,ward,Ega,North Central,Kogi,Idah,Ega,,0,0,0,0,0,0,0,0,0,0,1.8
+2022/2023,Male,Disabled,NABTEB,College of Education,ward,Ega,North Central,Kogi,Idah,Ega,,0,0,0,0,0,0,0,0,0,0,1.8
+2022/2023,Male,ALL,WAEC,University,ward,Ichala,North Central,Kogi,Idah,Ichala,,91,272,197,83,76,4,0,75,114,7,1.8
+2022/2023,Male,ALL,WAEC,Polytechnic,ward,Ichala,North Central,Kogi,Idah,Ichala,,41,124,90,38,35,2,0,34,52,3,1.8
+2022/2023,Male,ALL,WAEC,College of Education,ward,Ichala,North Central,Kogi,Idah,Ichala,,33,99,72,30,28,2,0,27,42,2,1.8
+2022/2023,Male,ALL,NECO,University,ward,Ichala,North Central,Kogi,Idah,Ichala,,42,127,92,39,36,2,0,35,53,3,1.8
+2022/2023,Male,ALL,NECO,Polytechnic,ward,Ichala,North Central,Kogi,Idah,Ichala,,19,58,42,18,16,1,0,16,24,2,1.8
+2022/2023,Male,ALL,NECO,College of Education,ward,Ichala,North Central,Kogi,Idah,Ichala,,15,46,34,14,13,1,0,12,20,1,1.8
+2022/2023,Male,ALL,NABTEB,University,ward,Ichala,North Central,Kogi,Idah,Ichala,,13,40,29,12,11,1,0,11,17,1,1.8
+2022/2023,Male,ALL,NABTEB,Polytechnic,ward,Ichala,North Central,Kogi,Idah,Ichala,,6,18,13,5,5,0,0,5,8,0,1.8
+2022/2023,Male,ALL,NABTEB,College of Education,ward,Ichala,North Central,Kogi,Idah,Ichala,,5,14,10,4,4,0,0,4,6,0,1.8
+2022/2023,Male,Disabled,WAEC,University,ward,Ichala,North Central,Kogi,Idah,Ichala,,6,18,13,5,5,0,0,5,8,0,1.8
+2022/2023,Male,Disabled,WAEC,Polytechnic,ward,Ichala,North Central,Kogi,Idah,Ichala,,3,8,6,2,2,0,0,2,4,0,1.8
+2022/2023,Male,Disabled,WAEC,College of Education,ward,Ichala,North Central,Kogi,Idah,Ichala,,2,6,5,2,2,0,0,1,3,0,1.8
+2022/2023,Male,Disabled,NECO,University,ward,Ichala,North Central,Kogi,Idah,Ichala,,3,8,6,3,2,0,0,2,3,1,1.8
+2022/2023,Male,Disabled,NECO,Polytechnic,ward,Ichala,North Central,Kogi,Idah,Ichala,,1,4,3,1,1,0,0,1,2,0,1.8
+2022/2023,Male,Disabled,NECO,College of Education,ward,Ichala,North Central,Kogi,Idah,Ichala,,1,3,2,1,1,0,0,1,1,0,1.8
+2022/2023,Male,Disabled,NABTEB,University,ward,Ichala,North Central,Kogi,Idah,Ichala,,1,3,2,1,1,0,0,1,1,0,1.8
+2022/2023,Male,Disabled,NABTEB,Polytechnic,ward,Ichala,North Central,Kogi,Idah,Ichala,,0,1,1,0,0,0,0,0,1,0,1.8
+2022/2023,Male,Disabled,NABTEB,College of Education,ward,Ichala,North Central,Kogi,Idah,Ichala,,0,1,1,0,0,0,0,0,1,0,1.8
+2022/2023,Male,ALL,WAEC,University,ward,Ankpa I,North Central,Kogi,Ankpa,Ankpa I,,90,270,196,82,75,4,0,74,114,7,1.8
+2022/2023,Male,ALL,WAEC,Polytechnic,ward,Ankpa I,North Central,Kogi,Ankpa,Ankpa I,,41,123,89,37,34,2,0,34,52,3,1.8
+2022/2023,Male,ALL,WAEC,College of Education,ward,Ankpa I,North Central,Kogi,Ankpa,Ankpa I,,33,98,71,30,27,1,0,27,41,3,1.8
+2022/2023,Male,ALL,NECO,University,ward,Ankpa I,North Central,Kogi,Ankpa,Ankpa I,,42,126,92,38,35,2,0,34,54,3,1.8
+2022/2023,Male,ALL,NECO,Polytechnic,ward,Ankpa I,North Central,Kogi,Ankpa,Ankpa I,,19,57,42,17,16,1,0,15,25,1,1.8
+2022/2023,Male,ALL,NECO,College of Education,ward,Ankpa I,North Central,Kogi,Ankpa,Ankpa I,,15,46,33,14,13,1,0,13,19,1,1.8
+2022/2023,Male,ALL,NABTEB,University,ward,Ankpa I,North Central,Kogi,Ankpa,Ankpa I,,13,39,28,12,11,1,0,11,16,1,1.8
+2022/2023,Male,ALL,NABTEB,Polytechnic,ward,Ankpa I,North Central,Kogi,Ankpa,Ankpa I,,6,18,13,5,5,0,0,5,8,0,1.8
+2022/2023,Male,ALL,NABTEB,College of Education,ward,Ankpa I,North Central,Kogi,Ankpa,Ankpa I,,5,14,10,4,4,0,0,4,6,0,1.8
+2022/2023,Male,Disabled,WAEC,University,ward,Ankpa I,North Central,Kogi,Ankpa,Ankpa I,,6,18,13,5,5,0,0,5,8,0,1.8
+2022/2023,Male,Disabled,WAEC,Polytechnic,ward,Ankpa I,North Central,Kogi,Ankpa,Ankpa I,,3,8,6,2,2,0,0,2,4,0,1.8
+2022/2023,Male,Disabled,WAEC,College of Education,ward,Ankpa I,North Central,Kogi,Ankpa,Ankpa I,,2,6,5,2,2,0,0,1,3,0,1.8
+2022/2023,Male,Disabled,NECO,University,ward,Ankpa I,North Central,Kogi,Ankpa,Ankpa I,,3,8,6,2,2,0,0,2,4,0,1.8
+2022/2023,Male,Disabled,NECO,Polytechnic,ward,Ankpa I,North Central,Kogi,Ankpa,Ankpa I,,1,4,3,1,1,0,0,1,2,0,1.8
+2022/2023,Male,Disabled,NECO,College of Education,ward,Ankpa I,North Central,Kogi,Ankpa,Ankpa I,,1,3,2,1,1,0,0,1,1,0,1.8
+2022/2023,Male,Disabled,NABTEB,University,ward,Ankpa I,North Central,Kogi,Ankpa,Ankpa I,,1,3,2,1,1,0,0,1,1,0,1.8
+2022/2023,Male,Disabled,NABTEB,Polytechnic,ward,Ankpa I,North Central,Kogi,Ankpa,Ankpa I,,0,1,1,0,0,0,0,0,1,0,1.8
+2022/2023,Male,Disabled,NABTEB,College of Education,ward,Ankpa I,North Central,Kogi,Ankpa,Ankpa I,,0,1,1,0,0,0,0,0,1,0,1.8
+2022/2023,Male,ALL,WAEC,University,ward,Ankpa II,North Central,Kogi,Ankpa,Ankpa II,,106,319,231,97,89,5,0,88,134,8,1.8
+2022/2023,Male,ALL,WAEC,Polytechnic,ward,Ankpa II,North Central,Kogi,Ankpa,Ankpa II,,48,145,105,44,40,2,0,40,61,4,1.8
+2022/2023,Male,ALL,WAEC,College of Education,ward,Ankpa II,North Central,Kogi,Ankpa,Ankpa II,,39,116,84,35,32,2,0,32,49,3,1.8
+2022/2023,Male,ALL,NECO,University,ward,Ankpa II,North Central,Kogi,Ankpa,Ankpa II,,50,149,108,45,41,2,0,41,63,4,1.8
+2022/2023,Male,ALL,NECO,Polytechnic,ward,Ankpa II,North Central,Kogi,Ankpa,Ankpa II,,23,68,49,21,19,1,0,19,28,2,1.8
+2022/2023,Male,ALL,NECO,College of Education,ward,Ankpa II,North Central,Kogi,Ankpa,Ankpa II,,18,54,39,16,15,1,0,15,23,1,1.8
+2022/2023,Male,ALL,NABTEB,University,ward,Ankpa II,North Central,Kogi,Ankpa,Ankpa II,,15,46,34,14,13,1,0,12,20,1,1.8
+2022/2023,Male,ALL,NABTEB,Polytechnic,ward,Ankpa II,North Central,Kogi,Ankpa,Ankpa II,,7,21,15,6,6,0,0,6,9,0,1.8
+2022/2023,Male,ALL,NABTEB,College of Education,ward,Ankpa II,North Central,Kogi,Ankpa,Ankpa II,,6,17,12,5,5,0,0,5,7,0,1.8
+2022/2023,Male,Disabled,WAEC,University,ward,Ankpa II,North Central,Kogi,Ankpa,Ankpa II,,7,21,15,6,6,0,0,6,9,0,1.8
+2022/2023,Male,Disabled,WAEC,Polytechnic,ward,Ankpa II,North Central,Kogi,Ankpa,Ankpa II,,3,9,7,3,3,0,0,2,4,0,1.8
+2022/2023,Male,Disabled,WAEC,College of Education,ward,Ankpa II,North Central,Kogi,Ankpa,Ankpa II,,3,8,5,2,2,0,0,3,3,0,1.8
+2022/2023,Male,Disabled,NECO,University,ward,Ankpa II,North Central,Kogi,Ankpa,Ankpa II,,3,10,7,3,3,0,0,3,4,0,1.8
+2022/2023,Male,Disabled,NECO,Polytechnic,ward,Ankpa II,North Central,Kogi,Ankpa,Ankpa II,,1,4,3,1,1,0,0,1,2,0,1.8
+2022/2023,Male,Disabled,NECO,College of Education,ward,Ankpa II,North Central,Kogi,Ankpa,Ankpa II,,1,4,3,1,1,0,0,1,2,0,1.8
+2022/2023,Male,Disabled,NABTEB,University,ward,Ankpa II,North Central,Kogi,Ankpa,Ankpa II,,1,3,2,1,1,0,0,1,1,0,1.8
+2022/2023,Male,Disabled,NABTEB,Polytechnic,ward,Ankpa II,North Central,Kogi,Ankpa,Ankpa II,,0,1,1,0,0,0,0,0,1,0,1.8
+2022/2023,Male,Disabled,NABTEB,College of Education,ward,Ankpa II,North Central,Kogi,Ankpa,Ankpa II,,0,1,1,0,0,0,0,0,1,0,1.8
+2022/2023,Male,ALL,WAEC,University,ward,Ankpa Suburb I,North Central,Kogi,Ankpa,Ankpa Suburb I,,102,306,221,92,85,5,0,85,129,7,1.8
+2022/2023,Male,ALL,WAEC,Polytechnic,ward,Ankpa Suburb I,North Central,Kogi,Ankpa,Ankpa Suburb I,,46,139,100,42,39,2,0,39,58,3,1.8
+2022/2023,Male,ALL,WAEC,College of Education,ward,Ankpa Suburb I,North Central,Kogi,Ankpa,Ankpa Suburb I,,37,111,80,34,31,2,0,31,46,3,1.8
+2022/2023,Male,ALL,NECO,University,ward,Ankpa Suburb I,North Central,Kogi,Ankpa,Ankpa Suburb I,,48,143,103,43,40,2,0,40,60,3,1.8
+2022/2023,Male,ALL,NECO,Polytechnic,ward,Ankpa Suburb I,North Central,Kogi,Ankpa,Ankpa Suburb I,,22,65,47,20,18,1,0,18,27,2,1.8
+2022/2023,Male,ALL,NECO,College of Education,ward,Ankpa Suburb I,North Central,Kogi,Ankpa,Ankpa Suburb I,,17,52,38,16,14,1,0,14,22,2,1.8
+2022/2023,Male,ALL,NABTEB,University,ward,Ankpa Suburb I,North Central,Kogi,Ankpa,Ankpa Suburb I,,15,44,32,13,12,1,0,12,19,1,1.8
+2022/2023,Male,ALL,NABTEB,Polytechnic,ward,Ankpa Suburb I,North Central,Kogi,Ankpa,Ankpa Suburb I,,7,20,15,6,6,0,0,5,9,0,1.8
+2022/2023,Male,ALL,NABTEB,College of Education,ward,Ankpa Suburb I,North Central,Kogi,Ankpa,Ankpa Suburb I,,5,16,12,5,4,0,0,4,7,1,1.8
+2022/2023,Male,Disabled,WAEC,University,ward,Ankpa Suburb I,North Central,Kogi,Ankpa,Ankpa Suburb I,,7,20,14,6,6,0,0,6,8,0,1.8
+2022/2023,Male,Disabled,WAEC,Polytechnic,ward,Ankpa Suburb I,North Central,Kogi,Ankpa,Ankpa Suburb I,,3,9,7,3,3,0,0,2,4,0,1.8
+2022/2023,Male,Disabled,WAEC,College of Education,ward,Ankpa Suburb I,North Central,Kogi,Ankpa,Ankpa Suburb I,,2,7,5,2,2,0,0,2,3,0,1.8
+2022/2023,Male,Disabled,NECO,University,ward,Ankpa Suburb I,North Central,Kogi,Ankpa,Ankpa Suburb I,,3,9,7,3,3,0,0,2,4,0,1.8
+2022/2023,Male,Disabled,NECO,Polytechnic,ward,Ankpa Suburb I,North Central,Kogi,Ankpa,Ankpa Suburb I,,1,4,3,1,1,0,0,1,2,0,1.8
+2022/2023,Male,Disabled,NECO,College of Education,ward,Ankpa Suburb I,North Central,Kogi,Ankpa,Ankpa Suburb I,,1,3,2,1,1,0,0,1,1,0,1.8
+2022/2023,Male,Disabled,NABTEB,University,ward,Ankpa Suburb I,North Central,Kogi,Ankpa,Ankpa Suburb I,,1,3,2,1,1,0,0,1,1,0,1.8
+2022/2023,Male,Disabled,NABTEB,Polytechnic,ward,Ankpa Suburb I,North Central,Kogi,Ankpa,Ankpa Suburb I,,0,1,1,0,0,0,0,0,1,0,1.8
+2022/2023,Male,Disabled,NABTEB,College of Education,ward,Ankpa Suburb I,North Central,Kogi,Ankpa,Ankpa Suburb I,,0,1,1,0,0,0,0,0,1,0,1.8
+2023/2024,Female,ALL,WAEC,University,ward,Eggan,North Central,Kogi,Lokoja,Eggan,,85,250,182,78,72,4,0,68,104,6,1.8
+2023/2024,Female,ALL,WAEC,Polytechnic,ward,Eggan,North Central,Kogi,Lokoja,Eggan,,38,114,83,35,33,2,0,31,48,2,1.8
+2023/2024,Female,ALL,WAEC,College of Education,ward,Eggan,North Central,Kogi,Lokoja,Eggan,,31,91,66,28,26,1,0,25,38,2,1.8
+2023/2024,Female,ALL,NECO,University,ward,Eggan,North Central,Kogi,Lokoja,Eggan,,40,117,85,37,34,2,0,32,48,3,1.8
+2023/2024,Female,ALL,NECO,Polytechnic,ward,Eggan,North Central,Kogi,Lokoja,Eggan,,18,53,39,17,15,1,0,14,22,2,1.8
+2023/2024,Female,ALL,NECO,College of Education,ward,Eggan,North Central,Kogi,Lokoja,Eggan,,14,43,31,13,12,1,0,12,18,1,1.8
+2023/2024,Female,ALL,NABTEB,University,ward,Eggan,North Central,Kogi,Lokoja,Eggan,,12,36,26,11,10,1,0,10,15,1,1.8
+2023/2024,Female,ALL,NABTEB,Polytechnic,ward,Eggan,North Central,Kogi,Lokoja,Eggan,,6,16,12,5,5,0,0,4,7,0,1.8
+2023/2024,Female,ALL,NABTEB,College of Education,ward,Eggan,North Central,Kogi,Lokoja,Eggan,,4,13,10,4,4,0,0,3,6,0,1.8
+2023/2024,Female,Disabled,WAEC,University,ward,Eggan,North Central,Kogi,Lokoja,Eggan,,5,16,12,5,5,0,0,4,7,0,1.8
+2023/2024,Female,Disabled,WAEC,Polytechnic,ward,Eggan,North Central,Kogi,Lokoja,Eggan,,2,7,5,2,2,0,0,2,3,0,1.8
+2023/2024,Female,Disabled,WAEC,College of Education,ward,Eggan,North Central,Kogi,Lokoja,Eggan,,2,6,4,2,2,0,0,2,2,0,1.8
+2023/2024,Female,Disabled,NECO,University,ward,Eggan,North Central,Kogi,Lokoja,Eggan,,3,8,6,2,2,0,0,2,4,0,1.8
+2023/2024,Female,Disabled,NECO,Polytechnic,ward,Eggan,North Central,Kogi,Lokoja,Eggan,,1,3,3,1,1,0,0,0,2,0,1.8
+2023/2024,Female,Disabled,NECO,College of Education,ward,Eggan,North Central,Kogi,Lokoja,Eggan,,1,3,2,1,1,0,0,1,1,0,1.8
+2023/2024,Female,Disabled,NABTEB,University,ward,Eggan,North Central,Kogi,Lokoja,Eggan,,1,2,2,1,1,0,0,0,1,0,1.8
+2023/2024,Female,Disabled,NABTEB,Polytechnic,ward,Eggan,North Central,Kogi,Lokoja,Eggan,,0,1,1,0,0,0,0,0,1,0,1.8
+2023/2024,Female,Disabled,NABTEB,College of Education,ward,Eggan,North Central,Kogi,Lokoja,Eggan,,0,1,1,0,0,0,0,0,1,0,1.8
+2023/2024,Female,ALL,WAEC,University,ward,Kakanda,North Central,Kogi,Lokoja,Kakanda,,39,114,83,35,33,2,0,31,48,2,1.8
+2023/2024,Female,ALL,WAEC,Polytechnic,ward,Kakanda,North Central,Kogi,Lokoja,Kakanda,,18,52,38,16,15,1,0,14,22,1,1.8
+2023/2024,Female,ALL,WAEC,College of Education,ward,Kakanda,North Central,Kogi,Lokoja,Kakanda,,14,41,30,13,12,1,0,11,17,1,1.8
+2023/2024,Female,ALL,NECO,University,ward,Kakanda,North Central,Kogi,Lokoja,Kakanda,,18,53,39,17,15,1,0,14,22,2,1.8
+2023/2024,Female,ALL,NECO,Polytechnic,ward,Kakanda,North Central,Kogi,Lokoja,Kakanda,,8,24,18,8,7,0,0,6,10,1,1.8
+2023/2024,Female,ALL,NECO,College of Education,ward,Kakanda,North Central,Kogi,Lokoja,Kakanda,,7,19,14,6,6,0,0,5,8,0,1.8
+2023/2024,Female,ALL,NABTEB,University,ward,Kakanda,North Central,Kogi,Lokoja,Kakanda,,6,16,12,5,5,0,0,4,7,0,1.8
+2023/2024,Female,ALL,NABTEB,Polytechnic,ward,Kakanda,North Central,Kogi,Lokoja,Kakanda,,3,7,5,2,2,0,0,2,3,0,1.8
+2023/2024,Female,ALL,NABTEB,College of Education,ward,Kakanda,North Central,Kogi,Lokoja,Kakanda,,2,6,4,2,2,0,0,2,2,0,1.8
+2023/2024,Female,Disabled,WAEC,University,ward,Kakanda,North Central,Kogi,Lokoja,Kakanda,,3,7,5,2,2,0,0,2,3,0,1.8
+2023/2024,Female,Disabled,WAEC,Polytechnic,ward,Kakanda,North Central,Kogi,Lokoja,Kakanda,,1,3,2,1,1,0,0,1,1,0,1.8
+2023/2024,Female,Disabled,WAEC,College of Education,ward,Kakanda,North Central,Kogi,Lokoja,Kakanda,,1,3,2,1,1,0,0,1,1,0,1.8
+2023/2024,Female,Disabled,NECO,University,ward,Kakanda,North Central,Kogi,Lokoja,Kakanda,,1,3,3,1,1,0,0,0,2,0,1.8
+2023/2024,Female,Disabled,NECO,Polytechnic,ward,Kakanda,North Central,Kogi,Lokoja,Kakanda,,1,2,1,0,0,0,0,1,1,0,1.8
+2023/2024,Female,Disabled,NECO,College of Education,ward,Kakanda,North Central,Kogi,Lokoja,Kakanda,,0,1,1,0,0,0,0,0,1,0,1.8
+2023/2024,Female,Disabled,NABTEB,University,ward,Kakanda,North Central,Kogi,Lokoja,Kakanda,,0,1,1,0,0,0,0,0,1,0,1.8
+2023/2024,Female,Disabled,NABTEB,Polytechnic,ward,Kakanda,North Central,Kogi,Lokoja,Kakanda,,0,0,0,0,0,0,0,0,0,0,1.8
+2023/2024,Female,Disabled,NABTEB,College of Education,ward,Kakanda,North Central,Kogi,Lokoja,Kakanda,,0,0,0,0,0,0,0,0,0,0,1.8
+2023/2024,Female,ALL,WAEC,University,ward,Kupa North East,North Central,Kogi,Lokoja,Kupa North East,,104,307,223,95,88,5,0,84,128,7,1.8
+2023/2024,Female,ALL,WAEC,Polytechnic,ward,Kupa North East,North Central,Kogi,Lokoja,Kupa North East,,47,139,102,43,40,2,0,37,59,3,1.8
+2023/2024,Female,ALL,WAEC,College of Education,ward,Kupa North East,North Central,Kogi,Lokoja,Kupa North East,,38,111,81,35,32,2,0,30,46,3,1.8
+2023/2024,Female,ALL,NECO,University,ward,Kupa North East,North Central,Kogi,Lokoja,Kupa North East,,49,143,104,45,41,2,0,39,59,4,1.8
+2023/2024,Female,ALL,NECO,Polytechnic,ward,Kupa North East,North Central,Kogi,Lokoja,Kupa North East,,22,65,47,20,19,1,0,18,27,1,1.8
+2023/2024,Female,ALL,NECO,College of Education,ward,Kupa North East,North Central,Kogi,Lokoja,Kupa North East,,18,52,38,16,15,1,0,14,22,1,1.8
+2023/2024,Female,ALL,NABTEB,University,ward,Kupa North East,North Central,Kogi,Lokoja,Kupa North East,,15,45,32,14,13,1,0,13,18,1,1.8
+2023/2024,Female,ALL,NABTEB,Polytechnic,ward,Kupa North East,North Central,Kogi,Lokoja,Kupa North East,,7,20,15,6,6,0,0,5,9,0,1.8
+2023/2024,Female,ALL,NABTEB,College of Education,ward,Kupa North East,North Central,Kogi,Lokoja,Kupa North East,,5,16,12,5,5,0,0,4,7,0,1.8
+2023/2024,Female,Disabled,WAEC,University,ward,Kupa North East,North Central,Kogi,Lokoja,Kupa North East,,7,20,15,6,6,0,0,5,9,0,1.8
+2023/2024,Female,Disabled,WAEC,Polytechnic,ward,Kupa North East,North Central,Kogi,Lokoja,Kupa North East,,3,9,7,3,3,0,0,2,4,0,1.8
+2023/2024,Female,Disabled,WAEC,College of Education,ward,Kupa North East,North Central,Kogi,Lokoja,Kupa North East,,2,7,5,2,2,0,0,2,3,0,1.8
+2023/2024,Female,Disabled,NECO,University,ward,Kupa North East,North Central,Kogi,Lokoja,Kupa North East,,3,9,7,3,3,0,0,2,4,0,1.8
+2023/2024,Female,Disabled,NECO,Polytechnic,ward,Kupa North East,North Central,Kogi,Lokoja,Kupa North East,,1,4,3,1,1,0,0,1,2,0,1.8
+2023/2024,Female,Disabled,NECO,College of Education,ward,Kupa North East,North Central,Kogi,Lokoja,Kupa North East,,1,3,2,1,1,0,0,1,1,0,1.8
+2023/2024,Female,Disabled,NABTEB,University,ward,Kupa North East,North Central,Kogi,Lokoja,Kupa North East,,1,3,2,1,1,0,0,1,1,0,1.8
+2023/2024,Female,Disabled,NABTEB,Polytechnic,ward,Kupa North East,North Central,Kogi,Lokoja,Kupa North East,,0,1,1,0,0,0,0,0,1,0,1.8
+2023/2024,Female,Disabled,NABTEB,College of Education,ward,Kupa North East,North Central,Kogi,Lokoja,Kupa North East,,0,1,1,0,0,0,0,0,1,0,1.8
+2023/2024,Female,ALL,WAEC,University,ward,Abuga/Ozuja,North Central,Kogi,Okene,Abuga/Ozuja,,92,271,197,85,78,4,0,74,112,7,1.8
+2023/2024,Female,ALL,WAEC,Polytechnic,ward,Abuga/Ozuja,North Central,Kogi,Okene,Abuga/Ozuja,,42,123,90,38,35,2,0,33,52,3,1.8
+2023/2024,Female,ALL,WAEC,College of Education,ward,Abuga/Ozuja,North Central,Kogi,Okene,Abuga/Ozuja,,33,98,72,31,28,2,0,26,41,3,1.8
+2023/2024,Female,ALL,NECO,University,ward,Abuga/Ozuja,North Central,Kogi,Okene,Abuga/Ozuja,,43,127,92,40,36,2,0,35,52,4,1.8
+2023/2024,Female,ALL,NECO,Polytechnic,ward,Abuga/Ozuja,North Central,Kogi,Okene,Abuga/Ozuja,,20,58,42,18,17,1,0,16,24,1,1.8
+2023/2024,Female,ALL,NECO,College of Education,ward,Abuga/Ozuja,North Central,Kogi,Okene,Abuga/Ozuja,,16,46,34,14,13,1,0,12,20,1,1.8
+2023/2024,Female,ALL,NABTEB,University,ward,Abuga/Ozuja,North Central,Kogi,Okene,Abuga/Ozuja,,13,39,29,12,11,1,0,10,17,1,1.8
+2023/2024,Female,ALL,NABTEB,Polytechnic,ward,Abuga/Ozuja,North Central,Kogi,Okene,Abuga/Ozuja,,6,18,13,6,5,0,0,5,7,1,1.8
+2023/2024,Female,ALL,NABTEB,College of Education,ward,Abuga/Ozuja,North Central,Kogi,Okene,Abuga/Ozuja,,5,14,10,4,4,0,0,4,6,0,1.8
+2023/2024,Female,Disabled,WAEC,University,ward,Abuga/Ozuja,North Central,Kogi,Okene,Abuga/Ozuja,,6,18,13,5,5,0,0,5,8,0,1.8
+2023/2024,Female,Disabled,WAEC,Polytechnic,ward,Abuga/Ozuja,North Central,Kogi,Okene,Abuga/Ozuja,,3,8,6,2,2,0,0,2,4,0,1.8
+2023/2024,Female,Disabled,WAEC,College of Education,ward,Abuga/Ozuja,North Central,Kogi,Okene,Abuga/Ozuja,,2,6,5,2,2,0,0,1,3,0,1.8
+2023/2024,Female,Disabled,NECO,University,ward,Abuga/Ozuja,North Central,Kogi,Okene,Abuga/Ozuja,,3,8,6,3,2,0,0,2,3,1,1.8
+2023/2024,Female,Disabled,NECO,Polytechnic,ward,Abuga/Ozuja,North Central,Kogi,Okene,Abuga/Ozuja,,1,4,3,1,1,0,0,1,2,0,1.8
+2023/2024,Female,Disabled,NECO,College of Education,ward,Abuga/Ozuja,North Central,Kogi,Okene,Abuga/Ozuja,,1,3,2,1,1,0,0,1,1,0,1.8
+2023/2024,Female,Disabled,NABTEB,University,ward,Abuga/Ozuja,North Central,Kogi,Okene,Abuga/Ozuja,,1,3,2,1,1,0,0,1,1,0,1.8
+2023/2024,Female,Disabled,NABTEB,Polytechnic,ward,Abuga/Ozuja,North Central,Kogi,Okene,Abuga/Ozuja,,0,1,1,0,0,0,0,0,1,0,1.8
+2023/2024,Female,Disabled,NABTEB,College of Education,ward,Abuga/Ozuja,North Central,Kogi,Okene,Abuga/Ozuja,,0,1,1,0,0,0,0,0,1,0,1.8
+2023/2024,Female,ALL,WAEC,University,ward,Bariki,North Central,Kogi,Okene,Bariki,,66,195,142,61,56,3,0,53,81,5,1.8
+2023/2024,Female,ALL,WAEC,Polytechnic,ward,Bariki,North Central,Kogi,Okene,Bariki,,30,89,65,28,26,1,0,24,37,2,1.8
+2023/2024,Female,ALL,WAEC,College of Education,ward,Bariki,North Central,Kogi,Okene,Bariki,,24,71,52,22,20,1,0,19,30,2,1.8
+2023/2024,Female,ALL,NECO,University,ward,Bariki,North Central,Kogi,Okene,Bariki,,31,91,67,29,26,1,0,24,38,3,1.8
+2023/2024,Female,ALL,NECO,Polytechnic,ward,Bariki,North Central,Kogi,Okene,Bariki,,14,42,30,13,12,1,0,12,17,1,1.8
+2023/2024,Female,ALL,NECO,College of Education,ward,Bariki,North Central,Kogi,Okene,Bariki,,11,33,24,10,10,1,0,9,14,0,1.8
+2023/2024,Female,ALL,NABTEB,University,ward,Bariki,North Central,Kogi,Okene,Bariki,,10,28,21,9,8,0,0,7,12,1,1.8
+2023/2024,Female,ALL,NABTEB,Polytechnic,ward,Bariki,North Central,Kogi,Okene,Bariki,,4,13,9,4,4,0,0,4,5,0,1.8
+2023/2024,Female,ALL,NABTEB,College of Education,ward,Bariki,North Central,Kogi,Okene,Bariki,,3,10,8,3,3,0,0,2,5,0,1.8
+2023/2024,Female,Disabled,WAEC,University,ward,Bariki,North Central,Kogi,Okene,Bariki,,4,13,9,4,4,0,0,4,5,0,1.8
+2023/2024,Female,Disabled,WAEC,Polytechnic,ward,Bariki,North Central,Kogi,Okene,Bariki,,2,6,4,2,2,0,0,2,2,0,1.8
+2023/2024,Female,Disabled,WAEC,College of Education,ward,Bariki,North Central,Kogi,Okene,Bariki,,2,5,3,1,1,0,0,2,2,0,1.8
+2023/2024,Female,Disabled,NECO,University,ward,Bariki,North Central,Kogi,Okene,Bariki,,2,6,4,2,2,0,0,2,2,0,1.8
+2023/2024,Female,Disabled,NECO,Polytechnic,ward,Bariki,North Central,Kogi,Okene,Bariki,,1,3,2,1,1,0,0,1,1,0,1.8
+2023/2024,Female,Disabled,NECO,College of Education,ward,Bariki,North Central,Kogi,Okene,Bariki,,1,2,2,1,1,0,0,0,1,0,1.8
+2023/2024,Female,Disabled,NABTEB,University,ward,Bariki,North Central,Kogi,Okene,Bariki,,1,2,1,1,1,0,0,1,0,0,1.8
+2023/2024,Female,Disabled,NABTEB,Polytechnic,ward,Bariki,North Central,Kogi,Okene,Bariki,,0,1,1,0,0,0,0,0,1,0,1.8
+2023/2024,Female,Disabled,NABTEB,College of Education,ward,Bariki,North Central,Kogi,Okene,Bariki,,0,1,0,0,0,0,0,1,0,0,1.8
+2023/2024,Female,ALL,WAEC,University,ward,Idoji,North Central,Kogi,Okene,Idoji,,39,116,84,36,33,2,0,32,48,3,1.8
+2023/2024,Female,ALL,WAEC,Polytechnic,ward,Idoji,North Central,Kogi,Okene,Idoji,,18,53,38,16,15,1,0,15,22,1,1.8
+2023/2024,Female,ALL,WAEC,College of Education,ward,Idoji,North Central,Kogi,Okene,Idoji,,14,42,31,13,12,1,0,11,18,1,1.8
+2023/2024,Female,ALL,NECO,University,ward,Idoji,North Central,Kogi,Okene,Idoji,,18,54,39,17,16,1,0,15,22,1,1.8
+2023/2024,Female,ALL,NECO,Polytechnic,ward,Idoji,North Central,Kogi,Okene,Idoji,,8,25,18,8,7,0,0,7,10,1,1.8
+2023/2024,Female,ALL,NECO,College of Education,ward,Idoji,North Central,Kogi,Okene,Idoji,,7,20,14,6,6,0,0,6,8,0,1.8
+2023/2024,Female,ALL,NABTEB,University,ward,Idoji,North Central,Kogi,Okene,Idoji,,6,17,12,5,5,0,0,5,7,0,1.8
+2023/2024,Female,ALL,NABTEB,Polytechnic,ward,Idoji,North Central,Kogi,Okene,Idoji,,3,8,6,2,2,0,0,2,4,0,1.8
+2023/2024,Female,ALL,NABTEB,College of Education,ward,Idoji,North Central,Kogi,Okene,Idoji,,2,6,4,2,2,0,0,2,2,0,1.8
+2023/2024,Female,Disabled,WAEC,University,ward,Idoji,North Central,Kogi,Okene,Idoji,,3,8,5,2,2,0,0,3,3,0,1.8
+2023/2024,Female,Disabled,WAEC,Polytechnic,ward,Idoji,North Central,Kogi,Okene,Idoji,,1,3,2,1,1,0,0,1,1,0,1.8
+2023/2024,Female,Disabled,WAEC,College of Education,ward,Idoji,North Central,Kogi,Okene,Idoji,,1,3,2,1,1,0,0,1,1,0,1.8
+2023/2024,Female,Disabled,NECO,University,ward,Idoji,North Central,Kogi,Okene,Idoji,,1,4,3,1,1,0,0,1,2,0,1.8
+2023/2024,Female,Disabled,NECO,Polytechnic,ward,Idoji,North Central,Kogi,Okene,Idoji,,1,2,1,0,0,0,0,1,1,0,1.8
+2023/2024,Female,Disabled,NECO,College of Education,ward,Idoji,North Central,Kogi,Okene,Idoji,,0,1,1,0,0,0,0,0,1,0,1.8
+2023/2024,Female,Disabled,NABTEB,University,ward,Idoji,North Central,Kogi,Okene,Idoji,,0,1,1,0,0,0,0,0,1,0,1.8
+2023/2024,Female,Disabled,NABTEB,Polytechnic,ward,Idoji,North Central,Kogi,Okene,Idoji,,0,0,0,0,0,0,0,0,0,0,1.8
+2023/2024,Female,Disabled,NABTEB,College of Education,ward,Idoji,North Central,Kogi,Okene,Idoji,,0,0,0,0,0,0,0,0,0,0,1.8
+2023/2024,Female,ALL,WAEC,University,ward,Aiyeteju,North Central,Kogi,Kabba/Bunu,Aiyeteju,,55,162,118,50,47,3,0,44,68,3,1.8
+2023/2024,Female,ALL,WAEC,Polytechnic,ward,Aiyeteju,North Central,Kogi,Kabba/Bunu,Aiyeteju,,25,74,54,23,21,1,0,20,31,2,1.8
+2023/2024,Female,ALL,WAEC,College of Education,ward,Aiyeteju,North Central,Kogi,Kabba/Bunu,Aiyeteju,,20,59,43,18,17,1,0,16,25,1,1.8
+2023/2024,Female,ALL,NECO,University,ward,Aiyeteju,North Central,Kogi,Kabba/Bunu,Aiyeteju,,26,76,55,24,22,1,0,21,31,2,1.8
+2023/2024,Female,ALL,NECO,Polytechnic,ward,Aiyeteju,North Central,Kogi,Kabba/Bunu,Aiyeteju,,12,34,25,11,10,1,0,9,14,1,1.8
+2023/2024,Female,ALL,NECO,College of Education,ward,Aiyeteju,North Central,Kogi,Kabba/Bunu,Aiyeteju,,9,28,20,9,8,0,0,8,11,1,1.8
+2023/2024,Female,ALL,NABTEB,University,ward,Aiyeteju,North Central,Kogi,Kabba/Bunu,Aiyeteju,,8,24,17,7,7,0,0,7,10,0,1.8
+2023/2024,Female,ALL,NABTEB,Polytechnic,ward,Aiyeteju,North Central,Kogi,Kabba/Bunu,Aiyeteju,,4,11,8,3,3,0,0,3,5,0,1.8
+2023/2024,Female,ALL,NABTEB,College of Education,ward,Aiyeteju,North Central,Kogi,Kabba/Bunu,Aiyeteju,,3,9,6,3,2,0,0,3,3,1,1.8
+2023/2024,Female,Disabled,WAEC,University,ward,Aiyeteju,North Central,Kogi,Kabba/Bunu,Aiyeteju,,4,11,8,3,3,0,0,3,5,0,1.8
+2023/2024,Female,Disabled,WAEC,Polytechnic,ward,Aiyeteju,North Central,Kogi,Kabba/Bunu,Aiyeteju,,2,5,3,1,1,0,0,2,2,0,1.8
+2023/2024,Female,Disabled,WAEC,College of Education,ward,Aiyeteju,North Central,Kogi,Kabba/Bunu,Aiyeteju,,1,4,3,1,1,0,0,1,2,0,1.8
+2023/2024,Female,Disabled,NECO,University,ward,Aiyeteju,North Central,Kogi,Kabba/Bunu,Aiyeteju,,2,5,4,2,1,0,0,1,2,1,1.8
+2023/2024,Female,Disabled,NECO,Polytechnic,ward,Aiyeteju,North Central,Kogi,Kabba/Bunu,Aiyeteju,,1,2,2,1,1,0,0,0,1,0,1.8
+2023/2024,Female,Disabled,NECO,College of Education,ward,Aiyeteju,North Central,Kogi,Kabba/Bunu,Aiyeteju,,1,2,1,1,1,0,0,1,0,0,1.8
+2023/2024,Female,Disabled,NABTEB,University,ward,Aiyeteju,North Central,Kogi,Kabba/Bunu,Aiyeteju,,1,2,1,0,0,0,0,1,1,0,1.8
+2023/2024,Female,Disabled,NABTEB,Polytechnic,ward,Aiyeteju,North Central,Kogi,Kabba/Bunu,Aiyeteju,,0,1,1,0,0,0,0,0,1,0,1.8
+2023/2024,Female,Disabled,NABTEB,College of Education,ward,Aiyeteju,North Central,Kogi,Kabba/Bunu,Aiyeteju,,0,1,0,0,0,0,0,1,0,0,1.8
+2023/2024,Female,ALL,WAEC,University,ward,Aiyetoro-Kiri,North Central,Kogi,Kabba/Bunu,Aiyetoro-Kiri,,114,337,245,105,97,5,0,92,140,8,1.8
+2023/2024,Female,ALL,WAEC,Polytechnic,ward,Aiyetoro-Kiri,North Central,Kogi,Kabba/Bunu,Aiyetoro-Kiri,,52,153,111,48,44,2,0,42,63,4,1.8
+2023/2024,Female,ALL,WAEC,College of Education,ward,Aiyetoro-Kiri,North Central,Kogi,Kabba/Bunu,Aiyetoro-Kiri,,41,122,89,38,35,2,0,33,51,3,1.8
+2023/2024,Female,ALL,NECO,University,ward,Aiyetoro-Kiri,North Central,Kogi,Kabba/Bunu,Aiyetoro-Kiri,,53,157,115,49,45,2,0,42,66,4,1.8
+2023/2024,Female,ALL,NECO,Polytechnic,ward,Aiyetoro-Kiri,North Central,Kogi,Kabba/Bunu,Aiyetoro-Kiri,,24,72,52,22,21,1,0,20,30,1,1.8
+2023/2024,Female,ALL,NECO,College of Education,ward,Aiyetoro-Kiri,North Central,Kogi,Kabba/Bunu,Aiyetoro-Kiri,,19,57,42,18,16,1,0,15,24,2,1.8
+2023/2024,Female,ALL,NABTEB,University,ward,Aiyetoro-Kiri,North Central,Kogi,Kabba/Bunu,Aiyetoro-Kiri,,17,49,36,15,14,1,0,13,21,1,1.8
+2023/2024,Female,ALL,NABTEB,Polytechnic,ward,Aiyetoro-Kiri,North Central,Kogi,Kabba/Bunu,Aiyetoro-Kiri,,8,22,16,7,6,0,0,6,9,1,1.8
+2023/2024,Female,ALL,NABTEB,College of Education,ward,Aiyetoro-Kiri,North Central,Kogi,Kabba/Bunu,Aiyetoro-Kiri,,6,18,13,6,5,0,0,5,7,1,1.8
+2023/2024,Female,Disabled,WAEC,University,ward,Aiyetoro-Kiri,North Central,Kogi,Kabba/Bunu,Aiyetoro-Kiri,,7,22,16,7,6,0,0,6,9,1,1.8
+2023/2024,Female,Disabled,WAEC,Polytechnic,ward,Aiyetoro-Kiri,North Central,Kogi,Kabba/Bunu,Aiyetoro-Kiri,,3,10,7,3,3,0,0,3,4,0,1.8
+2023/2024,Female,Disabled,WAEC,College of Education,ward,Aiyetoro-Kiri,North Central,Kogi,Kabba/Bunu,Aiyetoro-Kiri,,3,8,6,2,2,0,0,2,4,0,1.8
+2023/2024,Female,Disabled,NECO,University,ward,Aiyetoro-Kiri,North Central,Kogi,Kabba/Bunu,Aiyetoro-Kiri,,3,10,7,3,3,0,0,3,4,0,1.8
+2023/2024,Female,Disabled,NECO,Polytechnic,ward,Aiyetoro-Kiri,North Central,Kogi,Kabba/Bunu,Aiyetoro-Kiri,,2,5,3,1,1,0,0,2,2,0,1.8
+2023/2024,Female,Disabled,NECO,College of Education,ward,Aiyetoro-Kiri,North Central,Kogi,Kabba/Bunu,Aiyetoro-Kiri,,1,4,3,1,1,0,0,1,2,0,1.8
+2023/2024,Female,Disabled,NABTEB,University,ward,Aiyetoro-Kiri,North Central,Kogi,Kabba/Bunu,Aiyetoro-Kiri,,1,3,2,1,1,0,0,1,1,0,1.8
+2023/2024,Female,Disabled,NABTEB,Polytechnic,ward,Aiyetoro-Kiri,North Central,Kogi,Kabba/Bunu,Aiyetoro-Kiri,,0,1,1,0,0,0,0,0,1,0,1.8
+2023/2024,Female,Disabled,NABTEB,College of Education,ward,Aiyetoro-Kiri,North Central,Kogi,Kabba/Bunu,Aiyetoro-Kiri,,0,1,1,0,0,0,0,0,1,0,1.8
+2023/2024,Female,ALL,WAEC,University,ward,Aiyewa,North Central,Kogi,Kabba/Bunu,Aiyewa,,91,268,195,84,77,4,0,73,111,7,1.8
+2023/2024,Female,ALL,WAEC,Polytechnic,ward,Aiyewa,North Central,Kogi,Kabba/Bunu,Aiyewa,,41,122,89,38,35,2,0,33,51,3,1.8
+2023/2024,Female,ALL,WAEC,College of Education,ward,Aiyewa,North Central,Kogi,Kabba/Bunu,Aiyewa,,33,97,71,30,28,2,0,26,41,2,1.8
+2023/2024,Female,ALL,NECO,University,ward,Aiyewa,North Central,Kogi,Kabba/Bunu,Aiyewa,,42,125,91,39,36,2,0,34,52,3,1.8
+2023/2024,Female,ALL,NECO,Polytechnic,ward,Aiyewa,North Central,Kogi,Kabba/Bunu,Aiyewa,,19,57,41,18,16,1,0,16,23,2,1.8
+2023/2024,Female,ALL,NECO,College of Education,ward,Aiyewa,North Central,Kogi,Kabba/Bunu,Aiyewa,,15,46,33,14,13,1,0,13,19,1,1.8
+2023/2024,Female,ALL,NABTEB,University,ward,Aiyewa,North Central,Kogi,Kabba/Bunu,Aiyewa,,13,39,28,12,11,1,0,11,16,1,1.8
+2023/2024,Female,ALL,NABTEB,Polytechnic,ward,Aiyewa,North Central,Kogi,Kabba/Bunu,Aiyewa,,6,18,13,6,5,0,0,5,7,1,1.8
+2023/2024,Female,ALL,NABTEB,College of Education,ward,Aiyewa,North Central,Kogi,Kabba/Bunu,Aiyewa,,5,14,10,4,4,0,0,4,6,0,1.8
+2023/2024,Female,Disabled,WAEC,University,ward,Aiyewa,North Central,Kogi,Kabba/Bunu,Aiyewa,,6,17,13,5,5,0,0,4,8,0,1.8
+2023/2024,Female,Disabled,WAEC,Polytechnic,ward,Aiyewa,North Central,Kogi,Kabba/Bunu,Aiyewa,,3,8,6,2,2,0,0,2,4,0,1.8
+2023/2024,Female,Disabled,WAEC,College of Education,ward,Aiyewa,North Central,Kogi,Kabba/Bunu,Aiyewa,,2,6,5,2,2,0,0,1,3,0,1.8
+2023/2024,Female,Disabled,NECO,University,ward,Aiyewa,North Central,Kogi,Kabba/Bunu,Aiyewa,,3,8,6,3,2,0,0,2,3,1,1.8
+2023/2024,Female,Disabled,NECO,Polytechnic,ward,Aiyewa,North Central,Kogi,Kabba/Bunu,Aiyewa,,1,4,3,1,1,0,0,1,2,0,1.8
+2023/2024,Female,Disabled,NECO,College of Education,ward,Aiyewa,North Central,Kogi,Kabba/Bunu,Aiyewa,,1,3,2,1,1,0,0,1,1,0,1.8
+2023/2024,Female,Disabled,NABTEB,University,ward,Aiyewa,North Central,Kogi,Kabba/Bunu,Aiyewa,,1,3,2,1,1,0,0,1,1,0,1.8
+2023/2024,Female,Disabled,NABTEB,Polytechnic,ward,Aiyewa,North Central,Kogi,Kabba/Bunu,Aiyewa,,0,1,1,0,0,0,0,0,1,0,1.8
+2023/2024,Female,Disabled,NABTEB,College of Education,ward,Aiyewa,North Central,Kogi,Kabba/Bunu,Aiyewa,,0,1,1,0,0,0,0,0,1,0,1.8
+2023/2024,Female,ALL,WAEC,University,ward,Ede,North Central,Kogi,Idah,Ede,,62,184,134,57,53,3,0,50,77,4,1.8
+2023/2024,Female,ALL,WAEC,Polytechnic,ward,Ede,North Central,Kogi,Idah,Ede,,28,84,61,26,24,1,0,23,35,2,1.8
+2023/2024,Female,ALL,WAEC,College of Education,ward,Ede,North Central,Kogi,Idah,Ede,,23,67,49,21,19,1,0,18,28,2,1.8
+2023/2024,Female,ALL,NECO,University,ward,Ede,North Central,Kogi,Idah,Ede,,29,86,63,27,25,1,0,23,36,2,1.8
+2023/2024,Female,ALL,NECO,Polytechnic,ward,Ede,North Central,Kogi,Idah,Ede,,13,39,28,12,11,1,0,11,16,1,1.8
+2023/2024,Female,ALL,NECO,College of Education,ward,Ede,North Central,Kogi,Idah,Ede,,11,31,23,10,9,0,0,8,13,1,1.8
+2023/2024,Female,ALL,NABTEB,University,ward,Ede,North Central,Kogi,Idah,Ede,,9,27,19,8,8,0,0,8,11,0,1.8
+2023/2024,Female,ALL,NABTEB,Polytechnic,ward,Ede,North Central,Kogi,Idah,Ede,,4,12,9,4,3,0,0,3,5,1,1.8
+2023/2024,Female,ALL,NABTEB,College of Education,ward,Ede,North Central,Kogi,Idah,Ede,,3,10,7,3,3,0,0,3,4,0,1.8
+2023/2024,Female,Disabled,WAEC,University,ward,Ede,North Central,Kogi,Idah,Ede,,4,12,9,4,3,0,0,3,5,1,1.8
+2023/2024,Female,Disabled,WAEC,Polytechnic,ward,Ede,North Central,Kogi,Idah,Ede,,2,5,4,2,2,0,0,1,2,0,1.8
+2023/2024,Female,Disabled,WAEC,College of Education,ward,Ede,North Central,Kogi,Idah,Ede,,1,4,3,1,1,0,0,1,2,0,1.8
+2023/2024,Female,Disabled,NECO,University,ward,Ede,North Central,Kogi,Idah,Ede,,2,6,4,2,2,0,0,2,2,0,1.8
+2023/2024,Female,Disabled,NECO,Polytechnic,ward,Ede,North Central,Kogi,Idah,Ede,,1,3,2,1,1,0,0,1,1,0,1.8
+2023/2024,Female,Disabled,NECO,College of Education,ward,Ede,North Central,Kogi,Idah,Ede,,1,2,1,1,1,0,0,1,0,0,1.8
+2023/2024,Female,Disabled,NABTEB,University,ward,Ede,North Central,Kogi,Idah,Ede,,1,2,1,1,0,0,0,1,0,1,1.8
+2023/2024,Female,Disabled,NABTEB,Polytechnic,ward,Ede,North Central,Kogi,Idah,Ede,,0,1,1,0,0,0,0,0,1,0,1.8
+2023/2024,Female,Disabled,NABTEB,College of Education,ward,Ede,North Central,Kogi,Idah,Ede,,0,1,0,0,0,0,0,1,0,0,1.8
+2023/2024,Female,ALL,WAEC,University,ward,Ega,North Central,Kogi,Idah,Ega,,37,108,78,34,31,2,0,30,44,3,1.8
+2023/2024,Female,ALL,WAEC,Polytechnic,ward,Ega,North Central,Kogi,Idah,Ega,,17,49,36,15,14,1,0,13,21,1,1.8
+2023/2024,Female,ALL,WAEC,College of Education,ward,Ega,North Central,Kogi,Idah,Ega,,13,39,29,12,11,1,0,10,17,1,1.8
+2023/2024,Female,ALL,NECO,University,ward,Ega,North Central,Kogi,Idah,Ega,,17,50,37,16,15,1,0,13,21,1,1.8
+2023/2024,Female,ALL,NECO,Polytechnic,ward,Ega,North Central,Kogi,Idah,Ega,,8,23,17,7,7,0,0,6,10,0,1.8
+2023/2024,Female,ALL,NECO,College of Education,ward,Ega,North Central,Kogi,Idah,Ega,,6,18,13,6,5,0,0,5,7,1,1.8
+2023/2024,Female,ALL,NABTEB,University,ward,Ega,North Central,Kogi,Idah,Ega,,5,16,11,5,5,0,0,5,6,0,1.8
+2023/2024,Female,ALL,NABTEB,Polytechnic,ward,Ega,North Central,Kogi,Idah,Ega,,2,7,5,2,2,0,0,2,3,0,1.8
+2023/2024,Female,ALL,NABTEB,College of Education,ward,Ega,North Central,Kogi,Idah,Ega,,2,6,4,2,2,0,0,2,2,0,1.8
+2023/2024,Female,Disabled,WAEC,University,ward,Ega,North Central,Kogi,Idah,Ega,,2,7,5,2,2,0,0,2,3,0,1.8
+2023/2024,Female,Disabled,WAEC,Polytechnic,ward,Ega,North Central,Kogi,Idah,Ega,,1,3,2,1,1,0,0,1,1,0,1.8
+2023/2024,Female,Disabled,WAEC,College of Education,ward,Ega,North Central,Kogi,Idah,Ega,,1,3,2,1,1,0,0,1,1,0,1.8
+2023/2024,Female,Disabled,NECO,University,ward,Ega,North Central,Kogi,Idah,Ega,,1,3,2,1,1,0,0,1,1,0,1.8
+2023/2024,Female,Disabled,NECO,Polytechnic,ward,Ega,North Central,Kogi,Idah,Ega,,1,1,1,0,0,0,0,0,1,0,1.8
+2023/2024,Female,Disabled,NECO,College of Education,ward,Ega,North Central,Kogi,Idah,Ega,,0,1,1,0,0,0,0,0,1,0,1.8
+2023/2024,Female,Disabled,NABTEB,University,ward,Ega,North Central,Kogi,Idah,Ega,,0,1,1,0,0,0,0,0,1,0,1.8
+2023/2024,Female,Disabled,NABTEB,Polytechnic,ward,Ega,North Central,Kogi,Idah,Ega,,0,0,0,0,0,0,0,0,0,0,1.8
+2023/2024,Female,Disabled,NABTEB,College of Education,ward,Ega,North Central,Kogi,Idah,Ega,,0,0,0,0,0,0,0,0,0,0,1.8
+2023/2024,Female,ALL,WAEC,University,ward,Ichala,North Central,Kogi,Idah,Ichala,,93,273,199,85,78,4,0,74,114,7,1.8
+2023/2024,Female,ALL,WAEC,Polytechnic,ward,Ichala,North Central,Kogi,Idah,Ichala,,42,124,91,39,36,2,0,33,52,3,1.8
+2023/2024,Female,ALL,WAEC,College of Education,ward,Ichala,North Central,Kogi,Idah,Ichala,,34,99,72,31,29,2,0,27,41,2,1.8
+2023/2024,Female,ALL,NECO,University,ward,Ichala,North Central,Kogi,Idah,Ichala,,43,128,93,40,37,2,0,35,53,3,1.8
+2023/2024,Female,ALL,NECO,Polytechnic,ward,Ichala,North Central,Kogi,Idah,Ichala,,20,58,42,18,17,1,0,16,24,1,1.8
+2023/2024,Female,ALL,NECO,College of Education,ward,Ichala,North Central,Kogi,Idah,Ichala,,16,47,34,14,13,1,0,13,20,1,1.8
+2023/2024,Female,ALL,NABTEB,University,ward,Ichala,North Central,Kogi,Idah,Ichala,,13,40,29,12,11,1,0,11,17,1,1.8
+2023/2024,Female,ALL,NABTEB,Polytechnic,ward,Ichala,North Central,Kogi,Idah,Ichala,,6,18,13,6,5,0,0,5,7,1,1.8
+2023/2024,Female,ALL,NABTEB,College of Education,ward,Ichala,North Central,Kogi,Idah,Ichala,,5,14,11,4,4,0,0,3,7,0,1.8
+2023/2024,Female,Disabled,WAEC,University,ward,Ichala,North Central,Kogi,Idah,Ichala,,6,18,13,6,5,0,0,5,7,1,1.8
+2023/2024,Female,Disabled,WAEC,Polytechnic,ward,Ichala,North Central,Kogi,Idah,Ichala,,3,8,6,3,2,0,0,2,3,1,1.8
+2023/2024,Female,Disabled,WAEC,College of Education,ward,Ichala,North Central,Kogi,Idah,Ichala,,2,6,5,2,2,0,0,1,3,0,1.8
+2023/2024,Female,Disabled,NECO,University,ward,Ichala,North Central,Kogi,Idah,Ichala,,3,8,6,3,2,0,0,2,3,1,1.8
+2023/2024,Female,Disabled,NECO,Polytechnic,ward,Ichala,North Central,Kogi,Idah,Ichala,,1,4,3,1,1,0,0,1,2,0,1.8
+2023/2024,Female,Disabled,NECO,College of Education,ward,Ichala,North Central,Kogi,Idah,Ichala,,1,3,2,1,1,0,0,1,1,0,1.8
+2023/2024,Female,Disabled,NABTEB,University,ward,Ichala,North Central,Kogi,Idah,Ichala,,1,3,2,1,1,0,0,1,1,0,1.8
+2023/2024,Female,Disabled,NABTEB,Polytechnic,ward,Ichala,North Central,Kogi,Idah,Ichala,,0,1,1,0,0,0,0,0,1,0,1.8
+2023/2024,Female,Disabled,NABTEB,College of Education,ward,Ichala,North Central,Kogi,Idah,Ichala,,0,1,1,0,0,0,0,0,1,0,1.8
+2023/2024,Female,ALL,WAEC,University,ward,Ankpa I,North Central,Kogi,Ankpa,Ankpa I,,92,271,197,85,78,4,0,74,112,7,1.8
+2023/2024,Female,ALL,WAEC,Polytechnic,ward,Ankpa I,North Central,Kogi,Ankpa,Ankpa I,,42,123,90,38,35,2,0,33,52,3,1.8
+2023/2024,Female,ALL,WAEC,College of Education,ward,Ankpa I,North Central,Kogi,Ankpa,Ankpa I,,33,99,72,31,28,2,0,27,41,3,1.8
+2023/2024,Female,ALL,NECO,University,ward,Ankpa I,North Central,Kogi,Ankpa,Ankpa I,,43,127,92,40,36,2,0,35,52,4,1.8
+2023/2024,Female,ALL,NECO,Polytechnic,ward,Ankpa I,North Central,Kogi,Ankpa,Ankpa I,,20,58,42,18,17,1,0,16,24,1,1.8
+2023/2024,Female,ALL,NECO,College of Education,ward,Ankpa I,North Central,Kogi,Ankpa,Ankpa I,,16,46,34,14,13,1,0,12,20,1,1.8
+2023/2024,Female,ALL,NABTEB,University,ward,Ankpa I,North Central,Kogi,Ankpa,Ankpa I,,13,39,29,12,11,1,0,10,17,1,1.8
+2023/2024,Female,ALL,NABTEB,Polytechnic,ward,Ankpa I,North Central,Kogi,Ankpa,Ankpa I,,6,18,13,6,5,0,0,5,7,1,1.8
+2023/2024,Female,ALL,NABTEB,College of Education,ward,Ankpa I,North Central,Kogi,Ankpa,Ankpa I,,5,14,10,4,4,0,0,4,6,0,1.8
+2023/2024,Female,Disabled,WAEC,University,ward,Ankpa I,North Central,Kogi,Ankpa,Ankpa I,,6,18,13,5,5,0,0,5,8,0,1.8
+2023/2024,Female,Disabled,WAEC,Polytechnic,ward,Ankpa I,North Central,Kogi,Ankpa,Ankpa I,,3,8,6,2,2,0,0,2,4,0,1.8
+2023/2024,Female,Disabled,WAEC,College of Education,ward,Ankpa I,North Central,Kogi,Ankpa,Ankpa I,,2,6,5,2,2,0,0,1,3,0,1.8
+2023/2024,Female,Disabled,NECO,University,ward,Ankpa I,North Central,Kogi,Ankpa,Ankpa I,,3,8,6,3,2,0,0,2,3,1,1.8
+2023/2024,Female,Disabled,NECO,Polytechnic,ward,Ankpa I,North Central,Kogi,Ankpa,Ankpa I,,1,4,3,1,1,0,0,1,2,0,1.8
+2023/2024,Female,Disabled,NECO,College of Education,ward,Ankpa I,North Central,Kogi,Ankpa,Ankpa I,,1,3,2,1,1,0,0,1,1,0,1.8
+2023/2024,Female,Disabled,NABTEB,University,ward,Ankpa I,North Central,Kogi,Ankpa,Ankpa I,,1,3,2,1,1,0,0,1,1,0,1.8
+2023/2024,Female,Disabled,NABTEB,Polytechnic,ward,Ankpa I,North Central,Kogi,Ankpa,Ankpa I,,0,1,1,0,0,0,0,0,1,0,1.8
+2023/2024,Female,Disabled,NABTEB,College of Education,ward,Ankpa I,North Central,Kogi,Ankpa,Ankpa I,,0,1,1,0,0,0,0,0,1,0,1.8
+2023/2024,Female,ALL,WAEC,University,ward,Ankpa II,North Central,Kogi,Ankpa,Ankpa II,,108,320,233,100,92,5,0,87,133,8,1.8
+2023/2024,Female,ALL,WAEC,Polytechnic,ward,Ankpa II,North Central,Kogi,Ankpa,Ankpa II,,49,146,106,45,42,2,0,40,61,3,1.8
+2023/2024,Female,ALL,WAEC,College of Education,ward,Ankpa II,North Central,Kogi,Ankpa,Ankpa II,,39,116,85,36,33,2,0,31,49,3,1.8
+2023/2024,Female,ALL,NECO,University,ward,Ankpa II,North Central,Kogi,Ankpa,Ankpa II,,51,150,109,47,43,2,0,41,62,4,1.8
+2023/2024,Female,ALL,NECO,Polytechnic,ward,Ankpa II,North Central,Kogi,Ankpa,Ankpa II,,23,68,50,21,20,1,0,18,29,1,1.8
+2023/2024,Female,ALL,NECO,College of Education,ward,Ankpa II,North Central,Kogi,Ankpa,Ankpa II,,18,54,40,17,16,1,0,14,23,1,1.8
+2023/2024,Female,ALL,NABTEB,University,ward,Ankpa II,North Central,Kogi,Ankpa,Ankpa II,,16,46,34,14,13,1,0,12,20,1,1.8
+2023/2024,Female,ALL,NABTEB,Polytechnic,ward,Ankpa II,North Central,Kogi,Ankpa,Ankpa II,,7,21,15,7,6,0,0,6,8,1,1.8
+2023/2024,Female,ALL,NABTEB,College of Education,ward,Ankpa II,North Central,Kogi,Ankpa,Ankpa II,,6,17,12,5,5,0,0,5,7,0,1.8
+2023/2024,Female,Disabled,WAEC,University,ward,Ankpa II,North Central,Kogi,Ankpa,Ankpa II,,7,21,15,6,6,0,0,6,9,0,1.8
+2023/2024,Female,Disabled,WAEC,Polytechnic,ward,Ankpa II,North Central,Kogi,Ankpa,Ankpa II,,3,9,7,3,3,0,0,2,4,0,1.8
+2023/2024,Female,Disabled,WAEC,College of Education,ward,Ankpa II,North Central,Kogi,Ankpa,Ankpa II,,3,8,6,2,2,0,0,2,4,0,1.8
+2023/2024,Female,Disabled,NECO,University,ward,Ankpa II,North Central,Kogi,Ankpa,Ankpa II,,3,10,7,3,3,0,0,3,4,0,1.8
+2023/2024,Female,Disabled,NECO,Polytechnic,ward,Ankpa II,North Central,Kogi,Ankpa,Ankpa II,,1,4,3,1,1,0,0,1,2,0,1.8
+2023/2024,Female,Disabled,NECO,College of Education,ward,Ankpa II,North Central,Kogi,Ankpa,Ankpa II,,1,4,3,1,1,0,0,1,2,0,1.8
+2023/2024,Female,Disabled,NABTEB,University,ward,Ankpa II,North Central,Kogi,Ankpa,Ankpa II,,1,3,2,1,1,0,0,1,1,0,1.8
+2023/2024,Female,Disabled,NABTEB,Polytechnic,ward,Ankpa II,North Central,Kogi,Ankpa,Ankpa II,,0,1,1,0,0,0,0,0,1,0,1.8
+2023/2024,Female,Disabled,NABTEB,College of Education,ward,Ankpa II,North Central,Kogi,Ankpa,Ankpa II,,0,1,1,0,0,0,0,0,1,0,1.8
+2023/2024,Female,ALL,WAEC,University,ward,Ankpa Suburb I,North Central,Kogi,Ankpa,Ankpa Suburb I,,104,307,223,95,88,5,0,84,128,7,1.8
+2023/2024,Female,ALL,WAEC,Polytechnic,ward,Ankpa Suburb I,North Central,Kogi,Ankpa,Ankpa Suburb I,,47,139,101,43,40,2,0,38,58,3,1.8
+2023/2024,Female,ALL,WAEC,College of Education,ward,Ankpa Suburb I,North Central,Kogi,Ankpa,Ankpa Suburb I,,38,111,81,35,32,2,0,30,46,3,1.8
+2023/2024,Female,ALL,NECO,University,ward,Ankpa Suburb I,North Central,Kogi,Ankpa,Ankpa Suburb I,,48,143,104,45,41,2,0,39,59,4,1.8
+2023/2024,Female,ALL,NECO,Polytechnic,ward,Ankpa Suburb I,North Central,Kogi,Ankpa,Ankpa Suburb I,,22,65,47,20,19,1,0,18,27,1,1.8
+2023/2024,Female,ALL,NECO,College of Education,ward,Ankpa Suburb I,North Central,Kogi,Ankpa,Ankpa Suburb I,,18,52,38,16,15,1,0,14,22,1,1.8
+2023/2024,Female,ALL,NABTEB,University,ward,Ankpa Suburb I,North Central,Kogi,Ankpa,Ankpa Suburb I,,15,45,32,14,13,1,0,13,18,1,1.8
+2023/2024,Female,ALL,NABTEB,Polytechnic,ward,Ankpa Suburb I,North Central,Kogi,Ankpa,Ankpa Suburb I,,7,20,15,6,6,0,0,5,9,0,1.8
+2023/2024,Female,ALL,NABTEB,College of Education,ward,Ankpa Suburb I,North Central,Kogi,Ankpa,Ankpa Suburb I,,5,16,12,5,5,0,0,4,7,0,1.8
+2023/2024,Female,Disabled,WAEC,University,ward,Ankpa Suburb I,North Central,Kogi,Ankpa,Ankpa Suburb I,,7,20,14,6,6,0,0,6,8,0,1.8
+2023/2024,Female,Disabled,WAEC,Polytechnic,ward,Ankpa Suburb I,North Central,Kogi,Ankpa,Ankpa Suburb I,,3,9,7,3,3,0,0,2,4,0,1.8
+2023/2024,Female,Disabled,WAEC,College of Education,ward,Ankpa Suburb I,North Central,Kogi,Ankpa,Ankpa Suburb I,,2,7,5,2,2,0,0,2,3,0,1.8
+2023/2024,Female,Disabled,NECO,University,ward,Ankpa Suburb I,North Central,Kogi,Ankpa,Ankpa Suburb I,,3,9,7,3,3,0,0,2,4,0,1.8
+2023/2024,Female,Disabled,NECO,Polytechnic,ward,Ankpa Suburb I,North Central,Kogi,Ankpa,Ankpa Suburb I,,1,4,3,1,1,0,0,1,2,0,1.8
+2023/2024,Female,Disabled,NECO,College of Education,ward,Ankpa Suburb I,North Central,Kogi,Ankpa,Ankpa Suburb I,,1,3,2,1,1,0,0,1,1,0,1.8
+2023/2024,Female,Disabled,NABTEB,University,ward,Ankpa Suburb I,North Central,Kogi,Ankpa,Ankpa Suburb I,,1,3,2,1,1,0,0,1,1,0,1.8
+2023/2024,Female,Disabled,NABTEB,Polytechnic,ward,Ankpa Suburb I,North Central,Kogi,Ankpa,Ankpa Suburb I,,0,1,1,0,0,0,0,0,1,0,1.8
+2023/2024,Female,Disabled,NABTEB,College of Education,ward,Ankpa Suburb I,North Central,Kogi,Ankpa,Ankpa Suburb I,,0,1,1,0,0,0,0,0,1,0,1.8
+2023/2024,Male,ALL,WAEC,University,ward,Eggan,North Central,Kogi,Lokoja,Eggan,,88,259,188,80,74,4,0,71,108,6,1.8
+2023/2024,Male,ALL,WAEC,Polytechnic,ward,Eggan,North Central,Kogi,Lokoja,Eggan,,40,118,86,37,34,2,0,32,49,3,1.8
+2023/2024,Male,ALL,WAEC,College of Education,ward,Eggan,North Central,Kogi,Lokoja,Eggan,,32,94,68,29,27,1,0,26,39,2,1.8
+2023/2024,Male,ALL,NECO,University,ward,Eggan,North Central,Kogi,Lokoja,Eggan,,41,121,88,38,35,2,0,33,50,3,1.8
+2023/2024,Male,ALL,NECO,Polytechnic,ward,Eggan,North Central,Kogi,Lokoja,Eggan,,19,55,40,17,16,1,0,15,23,1,1.8
+2023/2024,Male,ALL,NECO,College of Education,ward,Eggan,North Central,Kogi,Lokoja,Eggan,,15,44,32,14,13,1,0,12,18,1,1.8
+2023/2024,Male,ALL,NABTEB,University,ward,Eggan,North Central,Kogi,Lokoja,Eggan,,13,38,27,12,11,1,0,11,15,1,1.8
+2023/2024,Male,ALL,NABTEB,Polytechnic,ward,Eggan,North Central,Kogi,Lokoja,Eggan,,6,17,12,5,5,0,0,5,7,0,1.8
+2023/2024,Male,ALL,NABTEB,College of Education,ward,Eggan,North Central,Kogi,Lokoja,Eggan,,5,14,10,4,4,0,0,4,6,0,1.8
+2023/2024,Male,Disabled,WAEC,University,ward,Eggan,North Central,Kogi,Lokoja,Eggan,,6,17,12,5,5,0,0,5,7,0,1.8
+2023/2024,Male,Disabled,WAEC,Polytechnic,ward,Eggan,North Central,Kogi,Lokoja,Eggan,,3,8,6,2,2,0,0,2,4,0,1.8
+2023/2024,Male,Disabled,WAEC,College of Education,ward,Eggan,North Central,Kogi,Lokoja,Eggan,,2,6,4,2,2,0,0,2,2,0,1.8
+2023/2024,Male,Disabled,NECO,University,ward,Eggan,North Central,Kogi,Lokoja,Eggan,,3,8,6,2,2,0,0,2,4,0,1.8
+2023/2024,Male,Disabled,NECO,Polytechnic,ward,Eggan,North Central,Kogi,Lokoja,Eggan,,1,4,3,1,1,0,0,1,2,0,1.8
+2023/2024,Male,Disabled,NECO,College of Education,ward,Eggan,North Central,Kogi,Lokoja,Eggan,,1,3,2,1,1,0,0,1,1,0,1.8
+2023/2024,Male,Disabled,NABTEB,University,ward,Eggan,North Central,Kogi,Lokoja,Eggan,,1,2,2,1,1,0,0,0,1,0,1.8
+2023/2024,Male,Disabled,NABTEB,Polytechnic,ward,Eggan,North Central,Kogi,Lokoja,Eggan,,0,1,1,0,0,0,0,0,1,0,1.8
+2023/2024,Male,Disabled,NABTEB,College of Education,ward,Eggan,North Central,Kogi,Lokoja,Eggan,,0,1,1,0,0,0,0,0,1,0,1.8
+2023/2024,Male,ALL,WAEC,University,ward,Kakanda,North Central,Kogi,Lokoja,Kakanda,,40,117,86,37,34,2,0,31,49,3,1.8
+2023/2024,Male,ALL,WAEC,Polytechnic,ward,Kakanda,North Central,Kogi,Lokoja,Kakanda,,18,53,39,17,15,1,0,14,22,2,1.8
+2023/2024,Male,ALL,WAEC,College of Education,ward,Kakanda,North Central,Kogi,Lokoja,Kakanda,,15,43,31,13,12,1,0,12,18,1,1.8
+2023/2024,Male,ALL,NECO,University,ward,Kakanda,North Central,Kogi,Lokoja,Kakanda,,19,55,40,17,16,1,0,15,23,1,1.8
+2023/2024,Male,ALL,NECO,Polytechnic,ward,Kakanda,North Central,Kogi,Lokoja,Kakanda,,8,25,18,8,7,0,0,7,10,1,1.8
+2023/2024,Male,ALL,NECO,College of Education,ward,Kakanda,North Central,Kogi,Lokoja,Kakanda,,7,20,15,6,6,0,0,5,9,0,1.8
+2023/2024,Male,ALL,NABTEB,University,ward,Kakanda,North Central,Kogi,Lokoja,Kakanda,,6,17,12,5,5,0,0,5,7,0,1.8
+2023/2024,Male,ALL,NABTEB,Polytechnic,ward,Kakanda,North Central,Kogi,Lokoja,Kakanda,,3,8,6,2,2,0,0,2,4,0,1.8
+2023/2024,Male,ALL,NABTEB,College of Education,ward,Kakanda,North Central,Kogi,Lokoja,Kakanda,,2,6,5,2,2,0,0,1,3,0,1.8
+2023/2024,Male,Disabled,WAEC,University,ward,Kakanda,North Central,Kogi,Lokoja,Kakanda,,3,8,6,2,2,0,0,2,4,0,1.8
+2023/2024,Male,Disabled,WAEC,Polytechnic,ward,Kakanda,North Central,Kogi,Lokoja,Kakanda,,1,3,3,1,1,0,0,0,2,0,1.8
+2023/2024,Male,Disabled,WAEC,College of Education,ward,Kakanda,North Central,Kogi,Lokoja,Kakanda,,1,3,2,1,1,0,0,1,1,0,1.8
+2023/2024,Male,Disabled,NECO,University,ward,Kakanda,North Central,Kogi,Lokoja,Kakanda,,1,4,3,1,1,0,0,1,2,0,1.8
+2023/2024,Male,Disabled,NECO,Polytechnic,ward,Kakanda,North Central,Kogi,Lokoja,Kakanda,,1,2,1,1,0,0,0,1,0,1,1.8
+2023/2024,Male,Disabled,NECO,College of Education,ward,Kakanda,North Central,Kogi,Lokoja,Kakanda,,0,1,1,0,0,0,0,0,1,0,1.8
+2023/2024,Male,Disabled,NABTEB,University,ward,Kakanda,North Central,Kogi,Lokoja,Kakanda,,0,1,1,0,0,0,0,0,1,0,1.8
+2023/2024,Male,Disabled,NABTEB,Polytechnic,ward,Kakanda,North Central,Kogi,Lokoja,Kakanda,,0,1,0,0,0,0,0,1,0,0,1.8
+2023/2024,Male,Disabled,NABTEB,College of Education,ward,Kakanda,North Central,Kogi,Lokoja,Kakanda,,0,0,0,0,0,0,0,0,0,0,1.8
+2023/2024,Male,ALL,WAEC,University,ward,Kupa North East,North Central,Kogi,Lokoja,Kupa North East,,107,317,231,99,91,5,0,86,132,8,1.8
+2023/2024,Male,ALL,WAEC,Polytechnic,ward,Kupa North East,North Central,Kogi,Lokoja,Kupa North East,,49,144,105,45,41,2,0,39,60,4,1.8
+2023/2024,Male,ALL,WAEC,College of Education,ward,Kupa North East,North Central,Kogi,Lokoja,Kupa North East,,39,115,84,36,33,2,0,31,48,3,1.8
+2023/2024,Male,ALL,NECO,University,ward,Kupa North East,North Central,Kogi,Lokoja,Kupa North East,,50,148,108,46,43,2,0,40,62,3,1.8
+2023/2024,Male,ALL,NECO,Polytechnic,ward,Kupa North East,North Central,Kogi,Lokoja,Kupa North East,,23,67,49,21,19,1,0,18,28,2,1.8
+2023/2024,Male,ALL,NECO,College of Education,ward,Kupa North East,North Central,Kogi,Lokoja,Kupa North East,,18,54,39,17,15,1,0,15,22,2,1.8
+2023/2024,Male,ALL,NABTEB,University,ward,Kupa North East,North Central,Kogi,Lokoja,Kupa North East,,16,46,34,14,13,1,0,12,20,1,1.8
+2023/2024,Male,ALL,NABTEB,Polytechnic,ward,Kupa North East,North Central,Kogi,Lokoja,Kupa North East,,7,21,15,7,6,0,0,6,8,1,1.8
+2023/2024,Male,ALL,NABTEB,College of Education,ward,Kupa North East,North Central,Kogi,Lokoja,Kupa North East,,6,17,12,5,5,0,0,5,7,0,1.8
+2023/2024,Male,Disabled,WAEC,University,ward,Kupa North East,North Central,Kogi,Lokoja,Kupa North East,,7,21,15,6,6,0,0,6,9,0,1.8
+2023/2024,Male,Disabled,WAEC,Polytechnic,ward,Kupa North East,North Central,Kogi,Lokoja,Kupa North East,,3,9,7,3,3,0,0,2,4,0,1.8
+2023/2024,Male,Disabled,WAEC,College of Education,ward,Kupa North East,North Central,Kogi,Lokoja,Kupa North East,,3,8,5,2,2,0,0,3,3,0,1.8
+2023/2024,Male,Disabled,NECO,University,ward,Kupa North East,North Central,Kogi,Lokoja,Kupa North East,,3,10,7,3,3,0,0,3,4,0,1.8
+2023/2024,Male,Disabled,NECO,Polytechnic,ward,Kupa North East,North Central,Kogi,Lokoja,Kupa North East,,1,4,3,1,1,0,0,1,2,0,1.8
+2023/2024,Male,Disabled,NECO,College of Education,ward,Kupa North East,North Central,Kogi,Lokoja,Kupa North East,,1,4,3,1,1,0,0,1,2,0,1.8
+2023/2024,Male,Disabled,NABTEB,University,ward,Kupa North East,North Central,Kogi,Lokoja,Kupa North East,,1,3,2,1,1,0,0,1,1,0,1.8
+2023/2024,Male,Disabled,NABTEB,Polytechnic,ward,Kupa North East,North Central,Kogi,Lokoja,Kupa North East,,0,1,1,0,0,0,0,0,1,0,1.8
+2023/2024,Male,Disabled,NABTEB,College of Education,ward,Kupa North East,North Central,Kogi,Lokoja,Kupa North East,,0,1,1,0,0,0,0,0,1,0,1.8
+2023/2024,Male,ALL,WAEC,University,ward,Abuga/Ozuja,North Central,Kogi,Okene,Abuga/Ozuja,,95,280,204,87,80,4,0,76,117,7,1.8
+2023/2024,Male,ALL,WAEC,Polytechnic,ward,Abuga/Ozuja,North Central,Kogi,Okene,Abuga/Ozuja,,43,127,93,40,37,2,0,34,53,3,1.8
+2023/2024,Male,ALL,WAEC,College of Education,ward,Abuga/Ozuja,North Central,Kogi,Okene,Abuga/Ozuja,,34,102,74,32,29,2,0,28,42,3,1.8
+2023/2024,Male,ALL,NECO,University,ward,Abuga/Ozuja,North Central,Kogi,Okene,Abuga/Ozuja,,44,131,95,41,38,2,0,36,54,3,1.8
+2023/2024,Male,ALL,NECO,Polytechnic,ward,Abuga/Ozuja,North Central,Kogi,Okene,Abuga/Ozuja,,20,60,43,19,17,1,0,17,24,2,1.8
+2023/2024,Male,ALL,NECO,College of Education,ward,Abuga/Ozuja,North Central,Kogi,Okene,Abuga/Ozuja,,16,48,35,15,14,1,0,13,20,1,1.8
+2023/2024,Male,ALL,NABTEB,University,ward,Abuga/Ozuja,North Central,Kogi,Okene,Abuga/Ozuja,,14,41,30,13,12,1,0,11,17,1,1.8
+2023/2024,Male,ALL,NABTEB,Polytechnic,ward,Abuga/Ozuja,North Central,Kogi,Okene,Abuga/Ozuja,,6,18,13,6,5,0,0,5,7,1,1.8
+2023/2024,Male,ALL,NABTEB,College of Education,ward,Abuga/Ozuja,North Central,Kogi,Okene,Abuga/Ozuja,,5,15,11,5,4,0,0,4,6,1,1.8
+2023/2024,Male,Disabled,WAEC,University,ward,Abuga/Ozuja,North Central,Kogi,Okene,Abuga/Ozuja,,6,18,13,6,5,0,0,5,7,1,1.8
+2023/2024,Male,Disabled,WAEC,Polytechnic,ward,Abuga/Ozuja,North Central,Kogi,Okene,Abuga/Ozuja,,3,8,6,3,2,0,0,2,3,1,1.8
+2023/2024,Male,Disabled,WAEC,College of Education,ward,Abuga/Ozuja,North Central,Kogi,Okene,Abuga/Ozuja,,2,7,5,2,2,0,0,2,3,0,1.8
+2023/2024,Male,Disabled,NECO,University,ward,Abuga/Ozuja,North Central,Kogi,Okene,Abuga/Ozuja,,3,9,6,3,2,0,0,3,3,1,1.8
+2023/2024,Male,Disabled,NECO,Polytechnic,ward,Abuga/Ozuja,North Central,Kogi,Okene,Abuga/Ozuja,,1,4,3,1,1,0,0,1,2,0,1.8
+2023/2024,Male,Disabled,NECO,College of Education,ward,Abuga/Ozuja,North Central,Kogi,Okene,Abuga/Ozuja,,1,3,2,1,1,0,0,1,1,0,1.8
+2023/2024,Male,Disabled,NABTEB,University,ward,Abuga/Ozuja,North Central,Kogi,Okene,Abuga/Ozuja,,1,3,2,1,1,0,0,1,1,0,1.8
+2023/2024,Male,Disabled,NABTEB,Polytechnic,ward,Abuga/Ozuja,North Central,Kogi,Okene,Abuga/Ozuja,,0,1,1,0,0,0,0,0,1,0,1.8
+2023/2024,Male,Disabled,NABTEB,College of Education,ward,Abuga/Ozuja,North Central,Kogi,Okene,Abuga/Ozuja,,0,1,1,0,0,0,0,0,1,0,1.8
+2023/2024,Male,ALL,WAEC,University,ward,Bariki,North Central,Kogi,Okene,Bariki,,69,202,147,63,58,3,0,55,84,5,1.8
+2023/2024,Male,ALL,WAEC,Polytechnic,ward,Bariki,North Central,Kogi,Okene,Bariki,,31,92,67,29,26,1,0,25,38,3,1.8
+2023/2024,Male,ALL,WAEC,College of Education,ward,Bariki,North Central,Kogi,Okene,Bariki,,25,74,54,23,21,1,0,20,31,2,1.8
+2023/2024,Male,ALL,NECO,University,ward,Bariki,North Central,Kogi,Okene,Bariki,,32,95,69,30,27,1,0,26,39,3,1.8
+2023/2024,Male,ALL,NECO,Polytechnic,ward,Bariki,North Central,Kogi,Okene,Bariki,,15,43,31,13,12,1,0,12,18,1,1.8
+2023/2024,Male,ALL,NECO,College of Education,ward,Bariki,North Central,Kogi,Okene,Bariki,,12,34,25,11,10,1,0,9,14,1,1.8
+2023/2024,Male,ALL,NABTEB,University,ward,Bariki,North Central,Kogi,Okene,Bariki,,10,29,21,9,8,0,0,8,12,1,1.8
+2023/2024,Male,ALL,NABTEB,Polytechnic,ward,Bariki,North Central,Kogi,Okene,Bariki,,5,13,10,4,4,0,0,3,6,0,1.8
+2023/2024,Male,ALL,NABTEB,College of Education,ward,Bariki,North Central,Kogi,Okene,Bariki,,4,11,8,3,3,0,0,3,5,0,1.8
+2023/2024,Male,Disabled,WAEC,University,ward,Bariki,North Central,Kogi,Okene,Bariki,,4,13,10,4,4,0,0,3,6,0,1.8
+2023/2024,Male,Disabled,WAEC,Polytechnic,ward,Bariki,North Central,Kogi,Okene,Bariki,,2,6,4,2,2,0,0,2,2,0,1.8
+2023/2024,Male,Disabled,WAEC,College of Education,ward,Bariki,North Central,Kogi,Okene,Bariki,,2,5,3,1,1,0,0,2,2,0,1.8
+2023/2024,Male,Disabled,NECO,University,ward,Bariki,North Central,Kogi,Okene,Bariki,,2,6,4,2,2,0,0,2,2,0,1.8
+2023/2024,Male,Disabled,NECO,Polytechnic,ward,Bariki,North Central,Kogi,Okene,Bariki,,1,3,2,1,1,0,0,1,1,0,1.8
+2023/2024,Male,Disabled,NECO,College of Education,ward,Bariki,North Central,Kogi,Okene,Bariki,,1,2,2,1,1,0,0,0,1,0,1.8
+2023/2024,Male,Disabled,NABTEB,University,ward,Bariki,North Central,Kogi,Okene,Bariki,,1,2,1,1,1,0,0,1,0,0,1.8
+2023/2024,Male,Disabled,NABTEB,Polytechnic,ward,Bariki,North Central,Kogi,Okene,Bariki,,0,1,1,0,0,0,0,0,1,0,1.8
+2023/2024,Male,Disabled,NABTEB,College of Education,ward,Bariki,North Central,Kogi,Okene,Bariki,,0,1,1,0,0,0,0,0,1,0,1.8
+2023/2024,Male,ALL,WAEC,University,ward,Idoji,North Central,Kogi,Okene,Idoji,,41,119,87,38,34,2,0,32,49,4,1.8
+2023/2024,Male,ALL,WAEC,Polytechnic,ward,Idoji,North Central,Kogi,Okene,Idoji,,18,54,40,17,16,1,0,14,23,1,1.8
+2023/2024,Male,ALL,WAEC,College of Education,ward,Idoji,North Central,Kogi,Okene,Idoji,,15,43,32,14,13,1,0,11,18,1,1.8
+2023/2024,Male,ALL,NECO,University,ward,Idoji,North Central,Kogi,Okene,Idoji,,19,56,41,18,16,1,0,15,23,2,1.8
+2023/2024,Male,ALL,NECO,Polytechnic,ward,Idoji,North Central,Kogi,Okene,Idoji,,9,25,18,8,7,0,0,7,10,1,1.8
+2023/2024,Male,ALL,NECO,College of Education,ward,Idoji,North Central,Kogi,Okene,Idoji,,7,20,15,6,6,0,0,5,9,0,1.8
+2023/2024,Male,ALL,NABTEB,University,ward,Idoji,North Central,Kogi,Okene,Idoji,,6,17,13,5,5,0,0,4,8,0,1.8
+2023/2024,Male,ALL,NABTEB,Polytechnic,ward,Idoji,North Central,Kogi,Okene,Idoji,,3,8,6,2,2,0,0,2,4,0,1.8
+2023/2024,Male,ALL,NABTEB,College of Education,ward,Idoji,North Central,Kogi,Okene,Idoji,,2,6,5,2,2,0,0,1,3,0,1.8
+2023/2024,Male,Disabled,WAEC,University,ward,Idoji,North Central,Kogi,Okene,Idoji,,3,8,6,2,2,0,0,2,4,0,1.8
+2023/2024,Male,Disabled,WAEC,Polytechnic,ward,Idoji,North Central,Kogi,Okene,Idoji,,1,4,3,1,1,0,0,1,2,0,1.8
+2023/2024,Male,Disabled,WAEC,College of Education,ward,Idoji,North Central,Kogi,Okene,Idoji,,1,3,2,1,1,0,0,1,1,0,1.8
+2023/2024,Male,Disabled,NECO,University,ward,Idoji,North Central,Kogi,Okene,Idoji,,1,4,3,1,1,0,0,1,2,0,1.8
+2023/2024,Male,Disabled,NECO,Polytechnic,ward,Idoji,North Central,Kogi,Okene,Idoji,,1,2,1,1,0,0,0,1,0,1,1.8
+2023/2024,Male,Disabled,NECO,College of Education,ward,Idoji,North Central,Kogi,Okene,Idoji,,0,1,1,0,0,0,0,0,1,0,1.8
+2023/2024,Male,Disabled,NABTEB,University,ward,Idoji,North Central,Kogi,Okene,Idoji,,0,1,1,0,0,0,0,0,1,0,1.8
+2023/2024,Male,Disabled,NABTEB,Polytechnic,ward,Idoji,North Central,Kogi,Okene,Idoji,,0,1,0,0,0,0,0,1,0,0,1.8
+2023/2024,Male,Disabled,NABTEB,College of Education,ward,Idoji,North Central,Kogi,Okene,Idoji,,0,0,0,0,0,0,0,0,0,0,1.8
+2023/2024,Male,ALL,WAEC,University,ward,Aiyeteju,North Central,Kogi,Kabba/Bunu,Aiyeteju,,57,168,122,52,48,3,0,46,70,4,1.8
+2023/2024,Male,ALL,WAEC,Polytechnic,ward,Aiyeteju,North Central,Kogi,Kabba/Bunu,Aiyeteju,,26,76,55,24,22,1,0,21,31,2,1.8
+2023/2024,Male,ALL,WAEC,College of Education,ward,Aiyeteju,North Central,Kogi,Kabba/Bunu,Aiyeteju,,21,61,44,19,17,1,0,17,25,2,1.8
+2023/2024,Male,ALL,NECO,University,ward,Aiyeteju,North Central,Kogi,Kabba/Bunu,Aiyeteju,,27,78,57,24,22,1,0,21,33,2,1.8
+2023/2024,Male,ALL,NECO,Polytechnic,ward,Aiyeteju,North Central,Kogi,Kabba/Bunu,Aiyeteju,,12,36,26,11,10,1,0,10,15,1,1.8
+2023/2024,Male,ALL,NECO,College of Education,ward,Aiyeteju,North Central,Kogi,Kabba/Bunu,Aiyeteju,,10,29,21,9,8,0,0,8,12,1,1.8
+2023/2024,Male,ALL,NABTEB,University,ward,Aiyeteju,North Central,Kogi,Kabba/Bunu,Aiyeteju,,8,24,18,8,7,0,0,6,10,1,1.8
+2023/2024,Male,ALL,NABTEB,Polytechnic,ward,Aiyeteju,North Central,Kogi,Kabba/Bunu,Aiyeteju,,4,11,8,3,3,0,0,3,5,0,1.8
+2023/2024,Male,ALL,NABTEB,College of Education,ward,Aiyeteju,North Central,Kogi,Kabba/Bunu,Aiyeteju,,3,9,6,3,3,0,0,3,3,0,1.8
+2023/2024,Male,Disabled,WAEC,University,ward,Aiyeteju,North Central,Kogi,Kabba/Bunu,Aiyeteju,,4,11,8,3,3,0,0,3,5,0,1.8
+2023/2024,Male,Disabled,WAEC,Polytechnic,ward,Aiyeteju,North Central,Kogi,Kabba/Bunu,Aiyeteju,,2,5,4,2,1,0,0,1,2,1,1.8
+2023/2024,Male,Disabled,WAEC,College of Education,ward,Aiyeteju,North Central,Kogi,Kabba/Bunu,Aiyeteju,,1,4,3,1,1,0,0,1,2,0,1.8
+2023/2024,Male,Disabled,NECO,University,ward,Aiyeteju,North Central,Kogi,Kabba/Bunu,Aiyeteju,,2,5,4,2,1,0,0,1,2,1,1.8
+2023/2024,Male,Disabled,NECO,Polytechnic,ward,Aiyeteju,North Central,Kogi,Kabba/Bunu,Aiyeteju,,1,2,2,1,1,0,0,0,1,0,1.8
+2023/2024,Male,Disabled,NECO,College of Education,ward,Aiyeteju,North Central,Kogi,Kabba/Bunu,Aiyeteju,,1,2,1,1,1,0,0,1,0,0,1.8
+2023/2024,Male,Disabled,NABTEB,University,ward,Aiyeteju,North Central,Kogi,Kabba/Bunu,Aiyeteju,,1,2,1,0,0,0,0,1,1,0,1.8
+2023/2024,Male,Disabled,NABTEB,Polytechnic,ward,Aiyeteju,North Central,Kogi,Kabba/Bunu,Aiyeteju,,0,1,1,0,0,0,0,0,1,0,1.8
+2023/2024,Male,Disabled,NABTEB,College of Education,ward,Aiyeteju,North Central,Kogi,Kabba/Bunu,Aiyeteju,,0,1,0,0,0,0,0,1,0,0,1.8
+2023/2024,Male,ALL,WAEC,University,ward,Aiyetoro-Kiri,North Central,Kogi,Kabba/Bunu,Aiyetoro-Kiri,,118,348,254,108,100,6,0,94,146,8,1.8
+2023/2024,Male,ALL,WAEC,Polytechnic,ward,Aiyetoro-Kiri,North Central,Kogi,Kabba/Bunu,Aiyetoro-Kiri,,54,158,115,49,45,2,0,43,66,4,1.8
+2023/2024,Male,ALL,WAEC,College of Education,ward,Aiyetoro-Kiri,North Central,Kogi,Kabba/Bunu,Aiyetoro-Kiri,,43,127,92,39,36,2,0,35,53,3,1.8
+2023/2024,Male,ALL,NECO,University,ward,Aiyetoro-Kiri,North Central,Kogi,Kabba/Bunu,Aiyetoro-Kiri,,55,163,119,51,47,3,0,44,68,4,1.8
+2023/2024,Male,ALL,NECO,Polytechnic,ward,Aiyetoro-Kiri,North Central,Kogi,Kabba/Bunu,Aiyetoro-Kiri,,25,74,54,23,21,1,0,20,31,2,1.8
+2023/2024,Male,ALL,NECO,College of Education,ward,Aiyetoro-Kiri,North Central,Kogi,Kabba/Bunu,Aiyetoro-Kiri,,20,59,43,18,17,1,0,16,25,1,1.8
+2023/2024,Male,ALL,NABTEB,University,ward,Aiyetoro-Kiri,North Central,Kogi,Kabba/Bunu,Aiyetoro-Kiri,,17,51,37,16,15,1,0,14,21,1,1.8
+2023/2024,Male,ALL,NABTEB,Polytechnic,ward,Aiyetoro-Kiri,North Central,Kogi,Kabba/Bunu,Aiyetoro-Kiri,,8,23,17,7,7,0,0,6,10,0,1.8
+2023/2024,Male,ALL,NABTEB,College of Education,ward,Aiyetoro-Kiri,North Central,Kogi,Kabba/Bunu,Aiyetoro-Kiri,,6,18,13,6,5,0,0,5,7,1,1.8
+2023/2024,Male,Disabled,WAEC,University,ward,Aiyetoro-Kiri,North Central,Kogi,Kabba/Bunu,Aiyetoro-Kiri,,8,23,16,7,6,0,0,7,9,1,1.8
+2023/2024,Male,Disabled,WAEC,Polytechnic,ward,Aiyetoro-Kiri,North Central,Kogi,Kabba/Bunu,Aiyetoro-Kiri,,3,10,7,3,3,0,0,3,4,0,1.8
+2023/2024,Male,Disabled,WAEC,College of Education,ward,Aiyetoro-Kiri,North Central,Kogi,Kabba/Bunu,Aiyetoro-Kiri,,3,8,6,3,2,0,0,2,3,1,1.8
+2023/2024,Male,Disabled,NECO,University,ward,Aiyetoro-Kiri,North Central,Kogi,Kabba/Bunu,Aiyetoro-Kiri,,4,11,8,3,3,0,0,3,5,0,1.8
+2023/2024,Male,Disabled,NECO,Polytechnic,ward,Aiyetoro-Kiri,North Central,Kogi,Kabba/Bunu,Aiyetoro-Kiri,,2,5,4,1,1,0,0,1,3,0,1.8
+2023/2024,Male,Disabled,NECO,College of Education,ward,Aiyetoro-Kiri,North Central,Kogi,Kabba/Bunu,Aiyetoro-Kiri,,1,4,3,1,1,0,0,1,2,0,1.8
+2023/2024,Male,Disabled,NABTEB,University,ward,Aiyetoro-Kiri,North Central,Kogi,Kabba/Bunu,Aiyetoro-Kiri,,1,3,2,1,1,0,0,1,1,0,1.8
+2023/2024,Male,Disabled,NABTEB,Polytechnic,ward,Aiyetoro-Kiri,North Central,Kogi,Kabba/Bunu,Aiyetoro-Kiri,,1,1,1,0,0,0,0,0,1,0,1.8
+2023/2024,Male,Disabled,NABTEB,College of Education,ward,Aiyetoro-Kiri,North Central,Kogi,Kabba/Bunu,Aiyetoro-Kiri,,0,1,1,0,0,0,0,0,1,0,1.8
+2023/2024,Male,ALL,WAEC,University,ward,Aiyewa,North Central,Kogi,Kabba/Bunu,Aiyewa,,94,277,202,86,80,4,0,75,116,6,1.8
+2023/2024,Male,ALL,WAEC,Polytechnic,ward,Aiyewa,North Central,Kogi,Kabba/Bunu,Aiyewa,,43,126,92,39,36,2,0,34,53,3,1.8
+2023/2024,Male,ALL,WAEC,College of Education,ward,Aiyewa,North Central,Kogi,Kabba/Bunu,Aiyewa,,34,101,73,31,29,2,0,28,42,2,1.8
+2023/2024,Male,ALL,NECO,University,ward,Aiyewa,North Central,Kogi,Kabba/Bunu,Aiyewa,,44,130,94,40,37,2,0,36,54,3,1.8
+2023/2024,Male,ALL,NECO,Polytechnic,ward,Aiyewa,North Central,Kogi,Kabba/Bunu,Aiyewa,,20,59,43,18,17,1,0,16,25,1,1.8
+2023/2024,Male,ALL,NECO,College of Education,ward,Aiyewa,North Central,Kogi,Kabba/Bunu,Aiyewa,,16,47,34,15,14,1,0,13,19,1,1.8
+2023/2024,Male,ALL,NABTEB,University,ward,Aiyewa,North Central,Kogi,Kabba/Bunu,Aiyewa,,14,40,29,13,12,1,0,11,16,1,1.8
+2023/2024,Male,ALL,NABTEB,Polytechnic,ward,Aiyewa,North Central,Kogi,Kabba/Bunu,Aiyewa,,6,18,13,6,5,0,0,5,7,1,1.8
+2023/2024,Male,ALL,NABTEB,College of Education,ward,Aiyewa,North Central,Kogi,Kabba/Bunu,Aiyewa,,5,15,11,5,4,0,0,4,6,1,1.8
+2023/2024,Male,Disabled,WAEC,University,ward,Aiyewa,North Central,Kogi,Kabba/Bunu,Aiyewa,,6,18,13,6,5,0,0,5,7,1,1.8
+2023/2024,Male,Disabled,WAEC,Polytechnic,ward,Aiyewa,North Central,Kogi,Kabba/Bunu,Aiyewa,,3,8,6,3,2,0,0,2,3,1,1.8
+2023/2024,Male,Disabled,WAEC,College of Education,ward,Aiyewa,North Central,Kogi,Kabba/Bunu,Aiyewa,,2,7,5,2,2,0,0,2,3,0,1.8
+2023/2024,Male,Disabled,NECO,University,ward,Aiyewa,North Central,Kogi,Kabba/Bunu,Aiyewa,,3,8,6,3,2,0,0,2,3,1,1.8
+2023/2024,Male,Disabled,NECO,Polytechnic,ward,Aiyewa,North Central,Kogi,Kabba/Bunu,Aiyewa,,1,4,3,1,1,0,0,1,2,0,1.8
+2023/2024,Male,Disabled,NECO,College of Education,ward,Aiyewa,North Central,Kogi,Kabba/Bunu,Aiyewa,,1,3,2,1,1,0,0,1,1,0,1.8
+2023/2024,Male,Disabled,NABTEB,University,ward,Aiyewa,North Central,Kogi,Kabba/Bunu,Aiyewa,,1,3,2,1,1,0,0,1,1,0,1.8
+2023/2024,Male,Disabled,NABTEB,Polytechnic,ward,Aiyewa,North Central,Kogi,Kabba/Bunu,Aiyewa,,0,1,1,0,0,0,0,0,1,0,1.8
+2023/2024,Male,Disabled,NABTEB,College of Education,ward,Aiyewa,North Central,Kogi,Kabba/Bunu,Aiyewa,,0,1,1,0,0,0,0,0,1,0,1.8
+2023/2024,Male,ALL,WAEC,University,ward,Ede,North Central,Kogi,Idah,Ede,,64,191,139,59,55,3,0,52,80,4,1.8
+2023/2024,Male,ALL,WAEC,Polytechnic,ward,Ede,North Central,Kogi,Idah,Ede,,29,87,63,27,25,1,0,24,36,2,1.8
+2023/2024,Male,ALL,WAEC,College of Education,ward,Ede,North Central,Kogi,Idah,Ede,,23,69,50,22,20,1,0,19,28,2,1.8
+2023/2024,Male,ALL,NECO,University,ward,Ede,North Central,Kogi,Idah,Ede,,30,89,65,28,26,1,0,24,37,2,1.8
+2023/2024,Male,ALL,NECO,Polytechnic,ward,Ede,North Central,Kogi,Idah,Ede,,14,41,30,13,12,1,0,11,17,1,1.8
+2023/2024,Male,ALL,NECO,College of Education,ward,Ede,North Central,Kogi,Idah,Ede,,11,32,24,10,9,0,0,8,14,1,1.8
+2023/2024,Male,ALL,NABTEB,University,ward,Ede,North Central,Kogi,Idah,Ede,,9,28,20,9,8,0,0,8,11,1,1.8
+2023/2024,Male,ALL,NABTEB,Polytechnic,ward,Ede,North Central,Kogi,Idah,Ede,,4,13,9,4,4,0,0,4,5,0,1.8
+2023/2024,Male,ALL,NABTEB,College of Education,ward,Ede,North Central,Kogi,Idah,Ede,,3,10,7,3,3,0,0,3,4,0,1.8
+2023/2024,Male,Disabled,WAEC,University,ward,Ede,North Central,Kogi,Idah,Ede,,4,12,9,4,4,0,0,3,5,0,1.8
+2023/2024,Male,Disabled,WAEC,Polytechnic,ward,Ede,North Central,Kogi,Idah,Ede,,2,6,4,2,2,0,0,2,2,0,1.8
+2023/2024,Male,Disabled,WAEC,College of Education,ward,Ede,North Central,Kogi,Idah,Ede,,2,5,3,1,1,0,0,2,2,0,1.8
+2023/2024,Male,Disabled,NECO,University,ward,Ede,North Central,Kogi,Idah,Ede,,2,6,4,2,2,0,0,2,2,0,1.8
+2023/2024,Male,Disabled,NECO,Polytechnic,ward,Ede,North Central,Kogi,Idah,Ede,,1,3,2,1,1,0,0,1,1,0,1.8
+2023/2024,Male,Disabled,NECO,College of Education,ward,Ede,North Central,Kogi,Idah,Ede,,1,2,2,1,1,0,0,0,1,0,1.8
+2023/2024,Male,Disabled,NABTEB,University,ward,Ede,North Central,Kogi,Idah,Ede,,1,2,1,1,1,0,0,1,0,0,1.8
+2023/2024,Male,Disabled,NABTEB,Polytechnic,ward,Ede,North Central,Kogi,Idah,Ede,,0,1,1,0,0,0,0,0,1,0,1.8
+2023/2024,Male,Disabled,NABTEB,College of Education,ward,Ede,North Central,Kogi,Idah,Ede,,0,1,0,0,0,0,0,1,0,0,1.8
+2023/2024,Male,ALL,WAEC,University,ward,Ega,North Central,Kogi,Idah,Ega,,38,112,81,35,32,2,0,31,46,3,1.8
+2023/2024,Male,ALL,WAEC,Polytechnic,ward,Ega,North Central,Kogi,Idah,Ega,,17,51,37,16,15,1,0,14,21,1,1.8
+2023/2024,Male,ALL,WAEC,College of Education,ward,Ega,North Central,Kogi,Idah,Ega,,14,41,30,13,12,1,0,11,17,1,1.8
+2023/2024,Male,ALL,NECO,University,ward,Ega,North Central,Kogi,Idah,Ega,,18,52,38,16,15,1,0,14,22,1,1.8
+2023/2024,Male,ALL,NECO,Polytechnic,ward,Ega,North Central,Kogi,Idah,Ega,,8,24,17,7,7,0,0,7,10,0,1.8
+2023/2024,Male,ALL,NECO,College of Education,ward,Ega,North Central,Kogi,Idah,Ega,,6,19,14,6,5,0,0,5,8,1,1.8
+2023/2024,Male,ALL,NABTEB,University,ward,Ega,North Central,Kogi,Idah,Ega,,5,16,12,5,5,0,0,4,7,0,1.8
+2023/2024,Male,ALL,NABTEB,Polytechnic,ward,Ega,North Central,Kogi,Idah,Ega,,2,7,5,2,2,0,0,2,3,0,1.8
+2023/2024,Male,ALL,NABTEB,College of Education,ward,Ega,North Central,Kogi,Idah,Ega,,2,6,4,2,2,0,0,2,2,0,1.8
+2023/2024,Male,Disabled,WAEC,University,ward,Ega,North Central,Kogi,Idah,Ega,,2,7,5,2,2,0,0,2,3,0,1.8
+2023/2024,Male,Disabled,WAEC,Polytechnic,ward,Ega,North Central,Kogi,Idah,Ega,,1,3,2,1,1,0,0,1,1,0,1.8
+2023/2024,Male,Disabled,WAEC,College of Education,ward,Ega,North Central,Kogi,Idah,Ega,,1,3,2,1,1,0,0,1,1,0,1.8
+2023/2024,Male,Disabled,NECO,University,ward,Ega,North Central,Kogi,Idah,Ega,,1,3,2,1,1,0,0,1,1,0,1.8
+2023/2024,Male,Disabled,NECO,Polytechnic,ward,Ega,North Central,Kogi,Idah,Ega,,1,2,1,0,0,0,0,1,1,0,1.8
+2023/2024,Male,Disabled,NECO,College of Education,ward,Ega,North Central,Kogi,Idah,Ega,,0,1,1,0,0,0,0,0,1,0,1.8
+2023/2024,Male,Disabled,NABTEB,University,ward,Ega,North Central,Kogi,Idah,Ega,,0,1,1,0,0,0,0,0,1,0,1.8
+2023/2024,Male,Disabled,NABTEB,Polytechnic,ward,Ega,North Central,Kogi,Idah,Ega,,0,0,0,0,0,0,0,0,0,0,1.8
+2023/2024,Male,Disabled,NABTEB,College of Education,ward,Ega,North Central,Kogi,Idah,Ega,,0,0,0,0,0,0,0,0,0,0,1.8
+2023/2024,Male,ALL,WAEC,University,ward,Ichala,North Central,Kogi,Idah,Ichala,,96,283,206,88,81,4,0,77,118,7,1.8
+2023/2024,Male,ALL,WAEC,Polytechnic,ward,Ichala,North Central,Kogi,Idah,Ichala,,44,129,94,40,37,2,0,35,54,3,1.8
+2023/2024,Male,ALL,WAEC,College of Education,ward,Ichala,North Central,Kogi,Idah,Ichala,,35,103,75,32,30,2,0,28,43,2,1.8
+2023/2024,Male,ALL,NECO,University,ward,Ichala,North Central,Kogi,Idah,Ichala,,45,132,96,41,38,2,0,36,55,3,1.8
+2023/2024,Male,ALL,NECO,Polytechnic,ward,Ichala,North Central,Kogi,Idah,Ichala,,20,60,44,19,17,1,0,16,25,2,1.8
+2023/2024,Male,ALL,NECO,College of Education,ward,Ichala,North Central,Kogi,Idah,Ichala,,16,48,35,15,14,1,0,13,20,1,1.8
+2023/2024,Male,ALL,NABTEB,University,ward,Ichala,North Central,Kogi,Idah,Ichala,,14,41,30,13,12,1,0,11,17,1,1.8
+2023/2024,Male,ALL,NABTEB,Polytechnic,ward,Ichala,North Central,Kogi,Idah,Ichala,,6,19,14,6,5,0,0,5,8,1,1.8
+2023/2024,Male,ALL,NABTEB,College of Education,ward,Ichala,North Central,Kogi,Idah,Ichala,,5,15,11,5,4,0,0,4,6,1,1.8
+2023/2024,Male,Disabled,WAEC,University,ward,Ichala,North Central,Kogi,Idah,Ichala,,6,18,13,6,5,0,0,5,7,1,1.8
+2023/2024,Male,Disabled,WAEC,Polytechnic,ward,Ichala,North Central,Kogi,Idah,Ichala,,3,8,6,3,2,0,0,2,3,1,1.8
+2023/2024,Male,Disabled,WAEC,College of Education,ward,Ichala,North Central,Kogi,Idah,Ichala,,2,7,5,2,2,0,0,2,3,0,1.8
+2023/2024,Male,Disabled,NECO,University,ward,Ichala,North Central,Kogi,Idah,Ichala,,3,9,6,3,2,0,0,3,3,1,1.8
+2023/2024,Male,Disabled,NECO,Polytechnic,ward,Ichala,North Central,Kogi,Idah,Ichala,,1,4,3,1,1,0,0,1,2,0,1.8
+2023/2024,Male,Disabled,NECO,College of Education,ward,Ichala,North Central,Kogi,Idah,Ichala,,1,3,2,1,1,0,0,1,1,0,1.8
+2023/2024,Male,Disabled,NABTEB,University,ward,Ichala,North Central,Kogi,Idah,Ichala,,1,3,2,1,1,0,0,1,1,0,1.8
+2023/2024,Male,Disabled,NABTEB,Polytechnic,ward,Ichala,North Central,Kogi,Idah,Ichala,,0,1,1,0,0,0,0,0,1,0,1.8
+2023/2024,Male,Disabled,NABTEB,College of Education,ward,Ichala,North Central,Kogi,Idah,Ichala,,0,1,1,0,0,0,0,0,1,0,1.8
+2023/2024,Male,ALL,WAEC,University,ward,Ankpa I,North Central,Kogi,Ankpa,Ankpa I,,95,281,204,88,80,4,0,77,116,8,1.8
+2023/2024,Male,ALL,WAEC,Polytechnic,ward,Ankpa I,North Central,Kogi,Ankpa,Ankpa I,,43,128,93,40,37,2,0,35,53,3,1.8
+2023/2024,Male,ALL,WAEC,College of Education,ward,Ankpa I,North Central,Kogi,Ankpa,Ankpa I,,35,102,74,32,29,2,0,28,42,3,1.8
+2023/2024,Male,ALL,NECO,University,ward,Ankpa I,North Central,Kogi,Ankpa,Ankpa I,,45,131,96,41,38,2,0,35,55,3,1.8
+2023/2024,Male,ALL,NECO,Polytechnic,ward,Ankpa I,North Central,Kogi,Ankpa,Ankpa I,,20,60,43,19,17,1,0,17,24,2,1.8
+2023/2024,Male,ALL,NECO,College of Education,ward,Ankpa I,North Central,Kogi,Ankpa,Ankpa I,,16,48,35,15,14,1,0,13,20,1,1.8
+2023/2024,Male,ALL,NABTEB,University,ward,Ankpa I,North Central,Kogi,Ankpa,Ankpa I,,14,41,30,13,12,1,0,11,17,1,1.8
+2023/2024,Male,ALL,NABTEB,Polytechnic,ward,Ankpa I,North Central,Kogi,Ankpa,Ankpa I,,6,19,13,6,5,0,0,6,7,1,1.8
+2023/2024,Male,ALL,NABTEB,College of Education,ward,Ankpa I,North Central,Kogi,Ankpa,Ankpa I,,5,15,11,5,4,0,0,4,6,1,1.8
+2023/2024,Male,Disabled,WAEC,University,ward,Ankpa I,North Central,Kogi,Ankpa,Ankpa I,,6,18,13,6,5,0,0,5,7,1,1.8
+2023/2024,Male,Disabled,WAEC,Polytechnic,ward,Ankpa I,North Central,Kogi,Ankpa,Ankpa I,,3,8,6,3,2,0,0,2,3,1,1.8
+2023/2024,Male,Disabled,WAEC,College of Education,ward,Ankpa I,North Central,Kogi,Ankpa,Ankpa I,,2,7,5,2,2,0,0,2,3,0,1.8
+2023/2024,Male,Disabled,NECO,University,ward,Ankpa I,North Central,Kogi,Ankpa,Ankpa I,,3,9,6,3,2,0,0,3,3,1,1.8
+2023/2024,Male,Disabled,NECO,Polytechnic,ward,Ankpa I,North Central,Kogi,Ankpa,Ankpa I,,1,4,3,1,1,0,0,1,2,0,1.8
+2023/2024,Male,Disabled,NECO,College of Education,ward,Ankpa I,North Central,Kogi,Ankpa,Ankpa I,,1,3,2,1,1,0,0,1,1,0,1.8
+2023/2024,Male,Disabled,NABTEB,University,ward,Ankpa I,North Central,Kogi,Ankpa,Ankpa I,,1,3,2,1,1,0,0,1,1,0,1.8
+2023/2024,Male,Disabled,NABTEB,Polytechnic,ward,Ankpa I,North Central,Kogi,Ankpa,Ankpa I,,0,1,1,0,0,0,0,0,1,0,1.8
+2023/2024,Male,Disabled,NABTEB,College of Education,ward,Ankpa I,North Central,Kogi,Ankpa,Ankpa I,,0,1,1,0,0,0,0,0,1,0,1.8
+2023/2024,Male,ALL,WAEC,University,ward,Ankpa II,North Central,Kogi,Ankpa,Ankpa II,,112,331,241,103,95,5,0,90,138,8,1.8
+2023/2024,Male,ALL,WAEC,Polytechnic,ward,Ankpa II,North Central,Kogi,Ankpa,Ankpa II,,51,151,110,47,43,2,0,41,63,4,1.8
+2023/2024,Male,ALL,WAEC,College of Education,ward,Ankpa II,North Central,Kogi,Ankpa,Ankpa II,,41,120,88,38,35,2,0,32,50,3,1.8
+2023/2024,Male,ALL,NECO,University,ward,Ankpa II,North Central,Kogi,Ankpa,Ankpa II,,52,155,113,48,45,2,0,42,65,3,1.8
+2023/2024,Male,ALL,NECO,Polytechnic,ward,Ankpa II,North Central,Kogi,Ankpa,Ankpa II,,24,70,51,22,20,1,0,19,29,2,1.8
+2023/2024,Male,ALL,NECO,College of Education,ward,Ankpa II,North Central,Kogi,Ankpa,Ankpa II,,19,56,41,18,16,1,0,15,23,2,1.8
+2023/2024,Male,ALL,NABTEB,University,ward,Ankpa II,North Central,Kogi,Ankpa,Ankpa II,,16,48,35,15,14,1,0,13,20,1,1.8
+2023/2024,Male,ALL,NABTEB,Polytechnic,ward,Ankpa II,North Central,Kogi,Ankpa,Ankpa II,,7,22,16,7,6,0,0,6,9,1,1.8
+2023/2024,Male,ALL,NABTEB,College of Education,ward,Ankpa II,North Central,Kogi,Ankpa,Ankpa II,,6,17,13,5,5,0,0,4,8,0,1.8
+2023/2024,Male,Disabled,WAEC,University,ward,Ankpa II,North Central,Kogi,Ankpa,Ankpa II,,7,22,16,7,6,0,0,6,9,1,1.8
+2023/2024,Male,Disabled,WAEC,Polytechnic,ward,Ankpa II,North Central,Kogi,Ankpa,Ankpa II,,3,10,7,3,3,0,0,3,4,0,1.8
+2023/2024,Male,Disabled,WAEC,College of Education,ward,Ankpa II,North Central,Kogi,Ankpa,Ankpa II,,3,8,6,2,2,0,0,2,4,0,1.8
+2023/2024,Male,Disabled,NECO,University,ward,Ankpa II,North Central,Kogi,Ankpa,Ankpa II,,3,10,7,3,3,0,0,3,4,0,1.8
+2023/2024,Male,Disabled,NECO,Polytechnic,ward,Ankpa II,North Central,Kogi,Ankpa,Ankpa II,,2,5,3,1,1,0,0,2,2,0,1.8
+2023/2024,Male,Disabled,NECO,College of Education,ward,Ankpa II,North Central,Kogi,Ankpa,Ankpa II,,1,4,3,1,1,0,0,1,2,0,1.8
+2023/2024,Male,Disabled,NABTEB,University,ward,Ankpa II,North Central,Kogi,Ankpa,Ankpa II,,1,3,2,1,1,0,0,1,1,0,1.8
+2023/2024,Male,Disabled,NABTEB,Polytechnic,ward,Ankpa II,North Central,Kogi,Ankpa,Ankpa II,,0,1,1,0,0,0,0,0,1,0,1.8
+2023/2024,Male,Disabled,NABTEB,College of Education,ward,Ankpa II,North Central,Kogi,Ankpa,Ankpa II,,0,1,1,0,0,0,0,0,1,0,1.8
+2023/2024,Male,ALL,WAEC,University,ward,Ankpa Suburb I,North Central,Kogi,Ankpa,Ankpa Suburb I,,107,317,231,99,91,5,0,86,132,8,1.8
+2023/2024,Male,ALL,WAEC,Polytechnic,ward,Ankpa Suburb I,North Central,Kogi,Ankpa,Ankpa Suburb I,,49,144,105,45,41,2,0,39,60,4,1.8
+2023/2024,Male,ALL,WAEC,College of Education,ward,Ankpa Suburb I,North Central,Kogi,Ankpa,Ankpa Suburb I,,39,115,84,36,33,2,0,31,48,3,1.8
+2023/2024,Male,ALL,NECO,University,ward,Ankpa Suburb I,North Central,Kogi,Ankpa,Ankpa Suburb I,,50,148,108,46,43,2,0,40,62,3,1.8
+2023/2024,Male,ALL,NECO,Polytechnic,ward,Ankpa Suburb I,North Central,Kogi,Ankpa,Ankpa Suburb I,,23,67,49,21,19,1,0,18,28,2,1.8
+2023/2024,Male,ALL,NECO,College of Education,ward,Ankpa Suburb I,North Central,Kogi,Ankpa,Ankpa Suburb I,,18,54,39,17,15,1,0,15,22,2,1.8
+2023/2024,Male,ALL,NABTEB,University,ward,Ankpa Suburb I,North Central,Kogi,Ankpa,Ankpa Suburb I,,16,46,34,14,13,1,0,12,20,1,1.8
+2023/2024,Male,ALL,NABTEB,Polytechnic,ward,Ankpa Suburb I,North Central,Kogi,Ankpa,Ankpa Suburb I,,7,21,15,7,6,0,0,6,8,1,1.8
+2023/2024,Male,ALL,NABTEB,College of Education,ward,Ankpa Suburb I,North Central,Kogi,Ankpa,Ankpa Suburb I,,6,17,12,5,5,0,0,5,7,0,1.8
+2023/2024,Male,Disabled,WAEC,University,ward,Ankpa Suburb I,North Central,Kogi,Ankpa,Ankpa Suburb I,,7,21,15,6,6,0,0,6,9,0,1.8
+2023/2024,Male,Disabled,WAEC,Polytechnic,ward,Ankpa Suburb I,North Central,Kogi,Ankpa,Ankpa Suburb I,,3,9,7,3,3,0,0,2,4,0,1.8
+2023/2024,Male,Disabled,WAEC,College of Education,ward,Ankpa Suburb I,North Central,Kogi,Ankpa,Ankpa Suburb I,,3,7,5,2,2,0,0,2,3,0,1.8
+2023/2024,Male,Disabled,NECO,University,ward,Ankpa Suburb I,North Central,Kogi,Ankpa,Ankpa Suburb I,,3,10,7,3,3,0,0,3,4,0,1.8
+2023/2024,Male,Disabled,NECO,Polytechnic,ward,Ankpa Suburb I,North Central,Kogi,Ankpa,Ankpa Suburb I,,1,4,3,1,1,0,0,1,2,0,1.8
+2023/2024,Male,Disabled,NECO,College of Education,ward,Ankpa Suburb I,North Central,Kogi,Ankpa,Ankpa Suburb I,,1,4,3,1,1,0,0,1,2,0,1.8
+2023/2024,Male,Disabled,NABTEB,University,ward,Ankpa Suburb I,North Central,Kogi,Ankpa,Ankpa Suburb I,,1,3,2,1,1,0,0,1,1,0,1.8
+2023/2024,Male,Disabled,NABTEB,Polytechnic,ward,Ankpa Suburb I,North Central,Kogi,Ankpa,Ankpa Suburb I,,0,1,1,0,0,0,0,0,1,0,1.8
+2023/2024,Male,Disabled,NABTEB,College of Education,ward,Ankpa Suburb I,North Central,Kogi,Ankpa,Ankpa Suburb I,,0,1,1,0,0,0,0,0,1,0,1.8
+2024/2025,Female,ALL,WAEC,University,ward,Eggan,North Central,Kogi,Lokoja,Eggan,,88,262,190,79,72,30,0,72,106,7,1.8
+2024/2025,Female,ALL,WAEC,Polytechnic,ward,Eggan,North Central,Kogi,Lokoja,Eggan,,40,119,86,36,33,14,0,33,48,3,1.8
+2024/2025,Female,ALL,WAEC,College of Education,ward,Eggan,North Central,Kogi,Lokoja,Eggan,,32,95,69,28,26,11,0,26,39,2,1.8
+2024/2025,Female,ALL,NECO,University,ward,Eggan,North Central,Kogi,Lokoja,Eggan,,41,123,89,37,34,14,0,34,50,3,1.8
+2024/2025,Female,ALL,NECO,Polytechnic,ward,Eggan,North Central,Kogi,Lokoja,Eggan,,19,56,40,17,16,7,0,16,22,1,1.8
+2024/2025,Female,ALL,NECO,College of Education,ward,Eggan,North Central,Kogi,Lokoja,Eggan,,15,45,32,14,13,5,0,13,18,1,1.8
+2024/2025,Female,ALL,NABTEB,University,ward,Eggan,North Central,Kogi,Lokoja,Eggan,,13,38,28,12,11,5,0,10,16,1,1.8
+2024/2025,Female,ALL,NABTEB,Polytechnic,ward,Eggan,North Central,Kogi,Lokoja,Eggan,,6,17,13,5,5,2,0,4,8,0,1.8
+2024/2025,Female,ALL,NABTEB,College of Education,ward,Eggan,North Central,Kogi,Lokoja,Eggan,,5,14,10,4,4,2,0,4,6,0,1.8
+2024/2025,Female,Disabled,WAEC,University,ward,Eggan,North Central,Kogi,Lokoja,Eggan,,6,17,12,5,5,2,0,5,7,0,1.8
+2024/2025,Female,Disabled,WAEC,Polytechnic,ward,Eggan,North Central,Kogi,Lokoja,Eggan,,3,8,6,2,2,1,0,2,4,0,1.8
+2024/2025,Female,Disabled,WAEC,College of Education,ward,Eggan,North Central,Kogi,Lokoja,Eggan,,2,6,4,2,2,1,0,2,2,0,1.8
+2024/2025,Female,Disabled,NECO,University,ward,Eggan,North Central,Kogi,Lokoja,Eggan,,3,8,6,2,2,1,0,2,4,0,1.8
+2024/2025,Female,Disabled,NECO,Polytechnic,ward,Eggan,North Central,Kogi,Lokoja,Eggan,,1,4,3,1,1,0,0,1,2,0,1.8
+2024/2025,Female,Disabled,NECO,College of Education,ward,Eggan,North Central,Kogi,Lokoja,Eggan,,1,3,2,1,1,0,0,1,1,0,1.8
+2024/2025,Female,Disabled,NABTEB,University,ward,Eggan,North Central,Kogi,Lokoja,Eggan,,1,2,2,1,1,0,0,0,1,0,1.8
+2024/2025,Female,Disabled,NABTEB,Polytechnic,ward,Eggan,North Central,Kogi,Lokoja,Eggan,,0,1,1,0,0,0,0,0,1,0,1.8
+2024/2025,Female,Disabled,NABTEB,College of Education,ward,Eggan,North Central,Kogi,Lokoja,Eggan,,0,1,1,0,0,0,0,0,1,0,1.8
+2024/2025,Female,ALL,WAEC,University,ward,Kakanda,North Central,Kogi,Lokoja,Kakanda,,40,119,86,36,33,14,0,33,48,3,1.8
+2024/2025,Female,ALL,WAEC,Polytechnic,ward,Kakanda,North Central,Kogi,Lokoja,Kakanda,,18,54,39,17,15,6,0,15,21,2,1.8
+2024/2025,Female,ALL,WAEC,College of Education,ward,Kakanda,North Central,Kogi,Lokoja,Kakanda,,15,43,31,13,12,5,0,12,18,1,1.8
+2024/2025,Female,ALL,NECO,University,ward,Kakanda,North Central,Kogi,Lokoja,Kakanda,,19,56,40,17,16,7,0,16,22,1,1.8
+2024/2025,Female,ALL,NECO,Polytechnic,ward,Kakanda,North Central,Kogi,Lokoja,Kakanda,,9,25,18,8,7,3,0,7,10,1,1.8
+2024/2025,Female,ALL,NECO,College of Education,ward,Kakanda,North Central,Kogi,Lokoja,Kakanda,,7,20,15,6,6,2,0,5,9,0,1.8
+2024/2025,Female,ALL,NABTEB,University,ward,Kakanda,North Central,Kogi,Lokoja,Kakanda,,6,17,13,5,5,2,0,4,8,0,1.8
+2024/2025,Female,ALL,NABTEB,Polytechnic,ward,Kakanda,North Central,Kogi,Lokoja,Kakanda,,3,8,6,2,2,1,0,2,4,0,1.8
+2024/2025,Female,ALL,NABTEB,College of Education,ward,Kakanda,North Central,Kogi,Lokoja,Kakanda,,2,6,5,2,2,1,0,1,3,0,1.8
+2024/2025,Female,Disabled,WAEC,University,ward,Kakanda,North Central,Kogi,Lokoja,Kakanda,,3,8,6,2,2,1,0,2,4,0,1.8
+2024/2025,Female,Disabled,WAEC,Polytechnic,ward,Kakanda,North Central,Kogi,Lokoja,Kakanda,,1,4,3,1,1,0,0,1,2,0,1.8
+2024/2025,Female,Disabled,WAEC,College of Education,ward,Kakanda,North Central,Kogi,Lokoja,Kakanda,,1,3,2,1,1,0,0,1,1,0,1.8
+2024/2025,Female,Disabled,NECO,University,ward,Kakanda,North Central,Kogi,Lokoja,Kakanda,,1,4,3,1,1,0,0,1,2,0,1.8
+2024/2025,Female,Disabled,NECO,Polytechnic,ward,Kakanda,North Central,Kogi,Lokoja,Kakanda,,1,2,1,1,0,0,0,1,0,1,1.8
+2024/2025,Female,Disabled,NECO,College of Education,ward,Kakanda,North Central,Kogi,Lokoja,Kakanda,,0,1,1,0,0,0,0,0,1,0,1.8
+2024/2025,Female,Disabled,NABTEB,University,ward,Kakanda,North Central,Kogi,Lokoja,Kakanda,,0,1,1,0,0,0,0,0,1,0,1.8
+2024/2025,Female,Disabled,NABTEB,Polytechnic,ward,Kakanda,North Central,Kogi,Lokoja,Kakanda,,0,1,0,0,0,0,0,1,0,0,1.8
+2024/2025,Female,Disabled,NABTEB,College of Education,ward,Kakanda,North Central,Kogi,Lokoja,Kakanda,,0,0,0,0,0,0,0,0,0,0,1.8
+2024/2025,Female,ALL,WAEC,University,ward,Kupa North East,North Central,Kogi,Lokoja,Kupa North East,,108,322,233,97,89,37,0,89,131,8,1.8
+2024/2025,Female,ALL,WAEC,Polytechnic,ward,Kupa North East,North Central,Kogi,Lokoja,Kupa North East,,49,146,106,44,40,17,0,40,60,4,1.8
+2024/2025,Female,ALL,WAEC,College of Education,ward,Kupa North East,North Central,Kogi,Lokoja,Kupa North East,,39,117,85,35,32,14,0,32,48,3,1.8
+2024/2025,Female,ALL,NECO,University,ward,Kupa North East,North Central,Kogi,Lokoja,Kupa North East,,51,150,109,45,42,18,0,41,61,3,1.8
+2024/2025,Female,ALL,NECO,Polytechnic,ward,Kupa North East,North Central,Kogi,Lokoja,Kupa North East,,23,68,50,20,19,8,0,18,28,2,1.8
+2024/2025,Female,ALL,NECO,College of Education,ward,Kupa North East,North Central,Kogi,Lokoja,Kupa North East,,18,55,40,17,15,6,0,15,22,2,1.8
+2024/2025,Female,ALL,NABTEB,University,ward,Kupa North East,North Central,Kogi,Lokoja,Kupa North East,,16,47,34,14,13,5,0,13,20,1,1.8
+2024/2025,Female,ALL,NABTEB,Polytechnic,ward,Kupa North East,North Central,Kogi,Lokoja,Kupa North East,,7,21,15,7,6,2,0,6,8,1,1.8
+2024/2025,Female,ALL,NABTEB,College of Education,ward,Kupa North East,North Central,Kogi,Lokoja,Kupa North East,,6,17,12,5,5,2,0,5,7,0,1.8
+2024/2025,Female,Disabled,WAEC,University,ward,Kupa North East,North Central,Kogi,Lokoja,Kupa North East,,7,21,15,6,6,2,0,6,9,0,1.8
+2024/2025,Female,Disabled,WAEC,Polytechnic,ward,Kupa North East,North Central,Kogi,Lokoja,Kupa North East,,3,10,7,3,3,1,0,3,4,0,1.8
+2024/2025,Female,Disabled,WAEC,College of Education,ward,Kupa North East,North Central,Kogi,Lokoja,Kupa North East,,3,8,6,2,2,1,0,2,4,0,1.8
+2024/2025,Female,Disabled,NECO,University,ward,Kupa North East,North Central,Kogi,Lokoja,Kupa North East,,3,10,7,3,3,1,0,3,4,0,1.8
+2024/2025,Female,Disabled,NECO,Polytechnic,ward,Kupa North East,North Central,Kogi,Lokoja,Kupa North East,,1,4,3,1,1,0,0,1,2,0,1.8
+2024/2025,Female,Disabled,NECO,College of Education,ward,Kupa North East,North Central,Kogi,Lokoja,Kupa North East,,1,4,3,1,1,0,0,1,2,0,1.8
+2024/2025,Female,Disabled,NABTEB,University,ward,Kupa North East,North Central,Kogi,Lokoja,Kupa North East,,1,3,2,1,1,0,0,1,1,0,1.8
+2024/2025,Female,Disabled,NABTEB,Polytechnic,ward,Kupa North East,North Central,Kogi,Lokoja,Kupa North East,,0,1,1,0,0,0,0,0,1,0,1.8
+2024/2025,Female,Disabled,NABTEB,College of Education,ward,Kupa North East,North Central,Kogi,Lokoja,Kupa North East,,0,1,1,0,0,0,0,0,1,0,1.8
+2024/2025,Female,ALL,WAEC,University,ward,Abuga/Ozuja,North Central,Kogi,Okene,Abuga/Ozuja,,95,284,206,86,78,33,0,78,115,8,1.8
+2024/2025,Female,ALL,WAEC,Polytechnic,ward,Abuga/Ozuja,North Central,Kogi,Okene,Abuga/Ozuja,,43,129,94,39,36,15,0,35,53,3,1.8
+2024/2025,Female,ALL,WAEC,College of Education,ward,Abuga/Ozuja,North Central,Kogi,Okene,Abuga/Ozuja,,35,103,75,31,28,12,0,28,42,3,1.8
+2024/2025,Female,ALL,NECO,University,ward,Abuga/Ozuja,North Central,Kogi,Okene,Abuga/Ozuja,,45,133,96,40,37,16,0,37,54,3,1.8
+2024/2025,Female,ALL,NECO,Polytechnic,ward,Abuga/Ozuja,North Central,Kogi,Okene,Abuga/Ozuja,,20,60,44,19,17,7,0,16,24,2,1.8
+2024/2025,Female,ALL,NECO,College of Education,ward,Abuga/Ozuja,North Central,Kogi,Okene,Abuga/Ozuja,,16,48,35,15,14,6,0,13,20,1,1.8
+2024/2025,Female,ALL,NABTEB,University,ward,Abuga/Ozuja,North Central,Kogi,Okene,Abuga/Ozuja,,14,41,30,13,12,5,0,11,17,1,1.8
+2024/2025,Female,ALL,NABTEB,Polytechnic,ward,Abuga/Ozuja,North Central,Kogi,Okene,Abuga/Ozuja,,6,19,14,6,5,2,0,5,8,1,1.8
+2024/2025,Female,ALL,NABTEB,College of Education,ward,Abuga/Ozuja,North Central,Kogi,Okene,Abuga/Ozuja,,5,15,11,5,4,2,0,4,6,1,1.8
+2024/2025,Female,Disabled,WAEC,University,ward,Abuga/Ozuja,North Central,Kogi,Okene,Abuga/Ozuja,,6,18,13,6,5,2,0,5,7,1,1.8
+2024/2025,Female,Disabled,WAEC,Polytechnic,ward,Abuga/Ozuja,North Central,Kogi,Okene,Abuga/Ozuja,,3,8,6,3,2,1,0,2,3,1,1.8
+2024/2025,Female,Disabled,WAEC,College of Education,ward,Abuga/Ozuja,North Central,Kogi,Okene,Abuga/Ozuja,,2,7,5,2,2,1,0,2,3,0,1.8
+2024/2025,Female,Disabled,NECO,University,ward,Abuga/Ozuja,North Central,Kogi,Okene,Abuga/Ozuja,,3,9,6,3,2,1,0,3,3,1,1.8
+2024/2025,Female,Disabled,NECO,Polytechnic,ward,Abuga/Ozuja,North Central,Kogi,Okene,Abuga/Ozuja,,1,4,3,1,1,0,0,1,2,0,1.8
+2024/2025,Female,Disabled,NECO,College of Education,ward,Abuga/Ozuja,North Central,Kogi,Okene,Abuga/Ozuja,,1,3,2,1,1,0,0,1,1,0,1.8
+2024/2025,Female,Disabled,NABTEB,University,ward,Abuga/Ozuja,North Central,Kogi,Okene,Abuga/Ozuja,,1,3,2,1,1,0,0,1,1,0,1.8
+2024/2025,Female,Disabled,NABTEB,Polytechnic,ward,Abuga/Ozuja,North Central,Kogi,Okene,Abuga/Ozuja,,0,1,1,0,0,0,0,0,1,0,1.8
+2024/2025,Female,Disabled,NABTEB,College of Education,ward,Abuga/Ozuja,North Central,Kogi,Okene,Abuga/Ozuja,,0,1,1,0,0,0,0,0,1,0,1.8
+2024/2025,Female,ALL,WAEC,University,ward,Bariki,North Central,Kogi,Okene,Bariki,,69,205,149,61,57,24,0,56,84,5,1.8
+2024/2025,Female,ALL,WAEC,Polytechnic,ward,Bariki,North Central,Kogi,Okene,Bariki,,31,93,68,28,26,11,0,25,38,2,1.8
+2024/2025,Female,ALL,WAEC,College of Education,ward,Bariki,North Central,Kogi,Okene,Bariki,,25,75,54,22,20,9,0,21,30,2,1.8
+2024/2025,Female,ALL,NECO,University,ward,Bariki,North Central,Kogi,Okene,Bariki,,32,96,70,29,26,11,0,26,39,3,1.8
+2024/2025,Female,ALL,NECO,Polytechnic,ward,Bariki,North Central,Kogi,Okene,Bariki,,15,44,32,13,12,5,0,12,19,1,1.8
+2024/2025,Female,ALL,NECO,College of Education,ward,Bariki,North Central,Kogi,Okene,Bariki,,12,35,25,11,10,4,0,10,14,1,1.8
+2024/2025,Female,ALL,NABTEB,University,ward,Bariki,North Central,Kogi,Okene,Bariki,,10,30,22,9,8,3,0,8,13,1,1.8
+2024/2025,Female,ALL,NABTEB,Polytechnic,ward,Bariki,North Central,Kogi,Okene,Bariki,,5,14,10,4,4,2,0,4,6,0,1.8
+2024/2025,Female,ALL,NABTEB,College of Education,ward,Bariki,North Central,Kogi,Okene,Bariki,,4,11,8,3,3,1,0,3,5,0,1.8
+2024/2025,Female,Disabled,WAEC,University,ward,Bariki,North Central,Kogi,Okene,Bariki,,4,13,10,4,4,2,0,3,6,0,1.8
+2024/2025,Female,Disabled,WAEC,Polytechnic,ward,Bariki,North Central,Kogi,Okene,Bariki,,2,6,4,2,2,1,0,2,2,0,1.8
+2024/2025,Female,Disabled,WAEC,College of Education,ward,Bariki,North Central,Kogi,Okene,Bariki,,2,5,4,1,1,0,0,1,3,0,1.8
+2024/2025,Female,Disabled,NECO,University,ward,Bariki,North Central,Kogi,Okene,Bariki,,2,6,5,2,2,1,0,1,3,0,1.8
+2024/2025,Female,Disabled,NECO,Polytechnic,ward,Bariki,North Central,Kogi,Okene,Bariki,,1,3,2,1,1,0,0,1,1,0,1.8
+2024/2025,Female,Disabled,NECO,College of Education,ward,Bariki,North Central,Kogi,Okene,Bariki,,1,2,2,1,1,0,0,0,1,0,1.8
+2024/2025,Female,Disabled,NABTEB,University,ward,Bariki,North Central,Kogi,Okene,Bariki,,1,2,1,1,1,0,0,1,0,0,1.8
+2024/2025,Female,Disabled,NABTEB,Polytechnic,ward,Bariki,North Central,Kogi,Okene,Bariki,,0,1,1,0,0,0,0,0,1,0,1.8
+2024/2025,Female,Disabled,NABTEB,College of Education,ward,Bariki,North Central,Kogi,Okene,Bariki,,0,1,1,0,0,0,0,0,1,0,1.8
+2024/2025,Female,ALL,WAEC,University,ward,Idoji,North Central,Kogi,Okene,Idoji,,41,121,88,37,33,14,0,33,49,4,1.8
+2024/2025,Female,ALL,WAEC,Polytechnic,ward,Idoji,North Central,Kogi,Okene,Idoji,,19,55,40,17,16,7,0,15,22,1,1.8
+2024/2025,Female,ALL,WAEC,College of Education,ward,Idoji,North Central,Kogi,Okene,Idoji,,15,44,32,14,13,5,0,12,18,1,1.8
+2024/2025,Female,ALL,NECO,University,ward,Idoji,North Central,Kogi,Okene,Idoji,,19,57,41,18,16,7,0,16,22,2,1.8
+2024/2025,Female,ALL,NECO,Polytechnic,ward,Idoji,North Central,Kogi,Okene,Idoji,,9,26,19,8,7,3,0,7,11,1,1.8
+2024/2025,Female,ALL,NECO,College of Education,ward,Idoji,North Central,Kogi,Okene,Idoji,,7,21,15,6,6,2,0,6,9,0,1.8
+2024/2025,Female,ALL,NABTEB,University,ward,Idoji,North Central,Kogi,Okene,Idoji,,6,18,13,5,5,2,0,5,8,0,1.8
+2024/2025,Female,ALL,NABTEB,Polytechnic,ward,Idoji,North Central,Kogi,Okene,Idoji,,3,8,6,2,2,1,0,2,4,0,1.8
+2024/2025,Female,ALL,NABTEB,College of Education,ward,Idoji,North Central,Kogi,Okene,Idoji,,2,6,5,2,2,1,0,1,3,0,1.8
+2024/2025,Female,Disabled,WAEC,University,ward,Idoji,North Central,Kogi,Okene,Idoji,,3,8,6,2,2,1,0,2,4,0,1.8
+2024/2025,Female,Disabled,WAEC,Polytechnic,ward,Idoji,North Central,Kogi,Okene,Idoji,,1,4,3,1,1,0,0,1,2,0,1.8
+2024/2025,Female,Disabled,WAEC,College of Education,ward,Idoji,North Central,Kogi,Okene,Idoji,,1,3,2,1,1,0,0,1,1,0,1.8
+2024/2025,Female,Disabled,NECO,University,ward,Idoji,North Central,Kogi,Okene,Idoji,,1,4,3,1,1,0,0,1,2,0,1.8
+2024/2025,Female,Disabled,NECO,Polytechnic,ward,Idoji,North Central,Kogi,Okene,Idoji,,1,2,1,1,0,0,0,1,0,1,1.8
+2024/2025,Female,Disabled,NECO,College of Education,ward,Idoji,North Central,Kogi,Okene,Idoji,,0,1,1,0,0,0,0,0,1,0,1.8
+2024/2025,Female,Disabled,NABTEB,University,ward,Idoji,North Central,Kogi,Okene,Idoji,,0,1,1,0,0,0,0,0,1,0,1.8
+2024/2025,Female,Disabled,NABTEB,Polytechnic,ward,Idoji,North Central,Kogi,Okene,Idoji,,0,1,0,0,0,0,0,1,0,0,1.8
+2024/2025,Female,Disabled,NABTEB,College of Education,ward,Idoji,North Central,Kogi,Okene,Idoji,,0,0,0,0,0,0,0,0,0,0,1.8
+2024/2025,Female,ALL,WAEC,University,ward,Aiyeteju,North Central,Kogi,Kabba/Bunu,Aiyeteju,,57,170,123,52,47,20,0,47,68,5,1.8
+2024/2025,Female,ALL,WAEC,Polytechnic,ward,Aiyeteju,North Central,Kogi,Kabba/Bunu,Aiyeteju,,26,77,56,23,21,9,0,21,31,2,1.8
+2024/2025,Female,ALL,WAEC,College of Education,ward,Aiyeteju,North Central,Kogi,Kabba/Bunu,Aiyeteju,,21,62,45,19,18,7,0,17,25,1,1.8
+2024/2025,Female,ALL,NECO,University,ward,Aiyeteju,North Central,Kogi,Kabba/Bunu,Aiyeteju,,27,79,58,24,22,9,0,21,32,2,1.8
+2024/2025,Female,ALL,NECO,Polytechnic,ward,Aiyeteju,North Central,Kogi,Kabba/Bunu,Aiyeteju,,12,36,26,11,10,4,0,10,15,1,1.8
+2024/2025,Female,ALL,NECO,College of Education,ward,Aiyeteju,North Central,Kogi,Kabba/Bunu,Aiyeteju,,10,29,21,9,8,3,0,8,12,1,1.8
+2024/2025,Female,ALL,NABTEB,University,ward,Aiyeteju,North Central,Kogi,Kabba/Bunu,Aiyeteju,,8,25,18,8,7,3,0,7,10,1,1.8
+2024/2025,Female,ALL,NABTEB,Polytechnic,ward,Aiyeteju,North Central,Kogi,Kabba/Bunu,Aiyeteju,,4,11,8,3,3,1,0,3,5,0,1.8
+2024/2025,Female,ALL,NABTEB,College of Education,ward,Aiyeteju,North Central,Kogi,Kabba/Bunu,Aiyeteju,,3,9,6,3,3,1,0,3,3,0,1.8
+2024/2025,Female,Disabled,WAEC,University,ward,Aiyeteju,North Central,Kogi,Kabba/Bunu,Aiyeteju,,4,11,8,3,3,1,0,3,5,0,1.8
+2024/2025,Female,Disabled,WAEC,Polytechnic,ward,Aiyeteju,North Central,Kogi,Kabba/Bunu,Aiyeteju,,2,5,4,2,1,0,0,1,2,1,1.8
+2024/2025,Female,Disabled,WAEC,College of Education,ward,Aiyeteju,North Central,Kogi,Kabba/Bunu,Aiyeteju,,1,4,3,1,1,0,0,1,2,0,1.8
+2024/2025,Female,Disabled,NECO,University,ward,Aiyeteju,North Central,Kogi,Kabba/Bunu,Aiyeteju,,2,5,4,2,1,0,0,1,2,1,1.8
+2024/2025,Female,Disabled,NECO,Polytechnic,ward,Aiyeteju,North Central,Kogi,Kabba/Bunu,Aiyeteju,,1,2,2,1,1,0,0,0,1,0,1.8
+2024/2025,Female,Disabled,NECO,College of Education,ward,Aiyeteju,North Central,Kogi,Kabba/Bunu,Aiyeteju,,1,2,1,1,1,0,0,1,0,0,1.8
+2024/2025,Female,Disabled,NABTEB,University,ward,Aiyeteju,North Central,Kogi,Kabba/Bunu,Aiyeteju,,1,2,1,0,0,0,0,1,1,0,1.8
+2024/2025,Female,Disabled,NABTEB,Polytechnic,ward,Aiyeteju,North Central,Kogi,Kabba/Bunu,Aiyeteju,,0,1,1,0,0,0,0,0,1,0,1.8
+2024/2025,Female,Disabled,NABTEB,College of Education,ward,Aiyeteju,North Central,Kogi,Kabba/Bunu,Aiyeteju,,0,1,0,0,0,0,0,1,0,0,1.8
+2024/2025,Female,ALL,WAEC,University,ward,Aiyetoro-Kiri,North Central,Kogi,Kabba/Bunu,Aiyetoro-Kiri,,119,353,256,106,98,41,0,97,143,9,1.8
+2024/2025,Female,ALL,WAEC,Polytechnic,ward,Aiyetoro-Kiri,North Central,Kogi,Kabba/Bunu,Aiyetoro-Kiri,,54,160,116,48,44,18,0,44,65,4,1.8
+2024/2025,Female,ALL,WAEC,College of Education,ward,Aiyetoro-Kiri,North Central,Kogi,Kabba/Bunu,Aiyetoro-Kiri,,43,128,93,39,35,15,0,35,52,4,1.8
+2024/2025,Female,ALL,NECO,University,ward,Aiyetoro-Kiri,North Central,Kogi,Kabba/Bunu,Aiyetoro-Kiri,,56,165,120,50,46,19,0,45,67,4,1.8
+2024/2025,Female,ALL,NECO,Polytechnic,ward,Aiyetoro-Kiri,North Central,Kogi,Kabba/Bunu,Aiyetoro-Kiri,,25,75,54,22,20,9,0,21,30,2,1.8
+2024/2025,Female,ALL,NECO,College of Education,ward,Aiyetoro-Kiri,North Central,Kogi,Kabba/Bunu,Aiyetoro-Kiri,,20,60,44,19,17,7,0,16,24,2,1.8
+2024/2025,Female,ALL,NABTEB,University,ward,Aiyetoro-Kiri,North Central,Kogi,Kabba/Bunu,Aiyetoro-Kiri,,17,51,37,16,15,6,0,14,20,1,1.8
+2024/2025,Female,ALL,NABTEB,Polytechnic,ward,Aiyetoro-Kiri,North Central,Kogi,Kabba/Bunu,Aiyetoro-Kiri,,8,23,17,7,7,3,0,6,10,0,1.8
+2024/2025,Female,ALL,NABTEB,College of Education,ward,Aiyetoro-Kiri,North Central,Kogi,Kabba/Bunu,Aiyetoro-Kiri,,6,19,14,6,5,2,0,5,8,1,1.8
+2024/2025,Female,Disabled,WAEC,University,ward,Aiyetoro-Kiri,North Central,Kogi,Kabba/Bunu,Aiyetoro-Kiri,,8,23,17,7,6,2,0,6,10,1,1.8
+2024/2025,Female,Disabled,WAEC,Polytechnic,ward,Aiyetoro-Kiri,North Central,Kogi,Kabba/Bunu,Aiyetoro-Kiri,,4,10,8,3,3,1,0,2,5,0,1.8
+2024/2025,Female,Disabled,WAEC,College of Education,ward,Aiyetoro-Kiri,North Central,Kogi,Kabba/Bunu,Aiyetoro-Kiri,,3,8,6,3,2,1,0,2,3,1,1.8
+2024/2025,Female,Disabled,NECO,University,ward,Aiyetoro-Kiri,North Central,Kogi,Kabba/Bunu,Aiyetoro-Kiri,,4,11,8,3,3,1,0,3,5,0,1.8
+2024/2025,Female,Disabled,NECO,Polytechnic,ward,Aiyetoro-Kiri,North Central,Kogi,Kabba/Bunu,Aiyetoro-Kiri,,2,5,4,2,1,0,0,1,2,1,1.8
+2024/2025,Female,Disabled,NECO,College of Education,ward,Aiyetoro-Kiri,North Central,Kogi,Kabba/Bunu,Aiyetoro-Kiri,,1,4,3,1,1,0,0,1,2,0,1.8
+2024/2025,Female,Disabled,NABTEB,University,ward,Aiyetoro-Kiri,North Central,Kogi,Kabba/Bunu,Aiyetoro-Kiri,,1,3,2,1,1,0,0,1,1,0,1.8
+2024/2025,Female,Disabled,NABTEB,Polytechnic,ward,Aiyetoro-Kiri,North Central,Kogi,Kabba/Bunu,Aiyetoro-Kiri,,1,2,1,0,0,0,0,1,1,0,1.8
+2024/2025,Female,Disabled,NABTEB,College of Education,ward,Aiyetoro-Kiri,North Central,Kogi,Kabba/Bunu,Aiyetoro-Kiri,,0,1,1,0,0,0,0,0,1,0,1.8
+2024/2025,Female,ALL,WAEC,University,ward,Aiyewa,North Central,Kogi,Kabba/Bunu,Aiyewa,,94,281,204,85,78,33,0,77,114,7,1.8
+2024/2025,Female,ALL,WAEC,Polytechnic,ward,Aiyewa,North Central,Kogi,Kabba/Bunu,Aiyewa,,43,128,93,38,35,15,0,35,53,3,1.8
+2024/2025,Female,ALL,WAEC,College of Education,ward,Aiyewa,North Central,Kogi,Kabba/Bunu,Aiyewa,,34,102,74,30,28,12,0,28,42,2,1.8
+2024/2025,Female,ALL,NECO,University,ward,Aiyewa,North Central,Kogi,Kabba/Bunu,Aiyewa,,44,131,95,40,36,15,0,36,53,4,1.8
+2024/2025,Female,ALL,NECO,Polytechnic,ward,Aiyewa,North Central,Kogi,Kabba/Bunu,Aiyewa,,20,60,43,18,17,7,0,17,24,1,1.8
+2024/2025,Female,ALL,NECO,College of Education,ward,Aiyewa,North Central,Kogi,Kabba/Bunu,Aiyewa,,16,48,35,15,14,6,0,13,20,1,1.8
+2024/2025,Female,ALL,NABTEB,University,ward,Aiyewa,North Central,Kogi,Kabba/Bunu,Aiyewa,,14,41,30,13,12,5,0,11,17,1,1.8
+2024/2025,Female,ALL,NABTEB,Polytechnic,ward,Aiyewa,North Central,Kogi,Kabba/Bunu,Aiyewa,,6,19,13,6,5,2,0,6,7,1,1.8
+2024/2025,Female,ALL,NABTEB,College of Education,ward,Aiyewa,North Central,Kogi,Kabba/Bunu,Aiyewa,,5,15,11,5,4,2,0,4,6,1,1.8
+2024/2025,Female,Disabled,WAEC,University,ward,Aiyewa,North Central,Kogi,Kabba/Bunu,Aiyewa,,6,18,13,6,5,2,0,5,7,1,1.8
+2024/2025,Female,Disabled,WAEC,Polytechnic,ward,Aiyewa,North Central,Kogi,Kabba/Bunu,Aiyewa,,3,8,6,3,2,1,0,2,3,1,1.8
+2024/2025,Female,Disabled,WAEC,College of Education,ward,Aiyewa,North Central,Kogi,Kabba/Bunu,Aiyewa,,2,7,5,2,2,1,0,2,3,0,1.8
+2024/2025,Female,Disabled,NECO,University,ward,Aiyewa,North Central,Kogi,Kabba/Bunu,Aiyewa,,3,9,6,3,2,1,0,3,3,1,1.8
+2024/2025,Female,Disabled,NECO,Polytechnic,ward,Aiyewa,North Central,Kogi,Kabba/Bunu,Aiyewa,,1,4,3,1,1,0,0,1,2,0,1.8
+2024/2025,Female,Disabled,NECO,College of Education,ward,Aiyewa,North Central,Kogi,Kabba/Bunu,Aiyewa,,1,3,2,1,1,0,0,1,1,0,1.8
+2024/2025,Female,Disabled,NABTEB,University,ward,Aiyewa,North Central,Kogi,Kabba/Bunu,Aiyewa,,1,3,2,1,1,0,0,1,1,0,1.8
+2024/2025,Female,Disabled,NABTEB,Polytechnic,ward,Aiyewa,North Central,Kogi,Kabba/Bunu,Aiyewa,,0,1,1,0,0,0,0,0,1,0,1.8
+2024/2025,Female,Disabled,NABTEB,College of Education,ward,Aiyewa,North Central,Kogi,Kabba/Bunu,Aiyewa,,0,1,1,0,0,0,0,0,1,0,1.8
+2024/2025,Female,ALL,WAEC,University,ward,Ede,North Central,Kogi,Idah,Ede,,65,193,140,59,54,23,0,53,78,5,1.8
+2024/2025,Female,ALL,WAEC,Polytechnic,ward,Ede,North Central,Kogi,Idah,Ede,,30,88,64,26,24,10,0,24,36,2,1.8
+2024/2025,Female,ALL,WAEC,College of Education,ward,Ede,North Central,Kogi,Idah,Ede,,24,70,51,21,20,8,0,19,28,2,1.8
+2024/2025,Female,ALL,NECO,University,ward,Ede,North Central,Kogi,Idah,Ede,,30,90,66,27,25,11,0,24,37,2,1.8
+2024/2025,Female,ALL,NECO,Polytechnic,ward,Ede,North Central,Kogi,Idah,Ede,,14,41,30,13,12,5,0,11,17,1,1.8
+2024/2025,Female,ALL,NECO,College of Education,ward,Ede,North Central,Kogi,Idah,Ede,,11,33,24,10,9,4,0,9,14,1,1.8
+2024/2025,Female,ALL,NABTEB,University,ward,Ede,North Central,Kogi,Idah,Ede,,9,28,20,9,8,3,0,8,11,1,1.8
+2024/2025,Female,ALL,NABTEB,Polytechnic,ward,Ede,North Central,Kogi,Idah,Ede,,4,13,9,4,4,2,0,4,5,0,1.8
+2024/2025,Female,ALL,NABTEB,College of Education,ward,Ede,North Central,Kogi,Idah,Ede,,3,10,7,3,3,1,0,3,4,0,1.8
+2024/2025,Female,Disabled,WAEC,University,ward,Ede,North Central,Kogi,Idah,Ede,,4,13,9,4,4,2,0,4,5,0,1.8
+2024/2025,Female,Disabled,WAEC,Polytechnic,ward,Ede,North Central,Kogi,Idah,Ede,,2,6,4,2,2,1,0,2,2,0,1.8
+2024/2025,Female,Disabled,WAEC,College of Education,ward,Ede,North Central,Kogi,Idah,Ede,,2,5,3,1,1,0,0,2,2,0,1.8
+2024/2025,Female,Disabled,NECO,University,ward,Ede,North Central,Kogi,Idah,Ede,,2,6,4,2,2,1,0,2,2,0,1.8
+2024/2025,Female,Disabled,NECO,Polytechnic,ward,Ede,North Central,Kogi,Idah,Ede,,1,3,2,1,1,0,0,1,1,0,1.8
+2024/2025,Female,Disabled,NECO,College of Education,ward,Ede,North Central,Kogi,Idah,Ede,,1,2,2,1,1,0,0,0,1,0,1.8
+2024/2025,Female,Disabled,NABTEB,University,ward,Ede,North Central,Kogi,Idah,Ede,,1,2,1,1,1,0,0,1,0,0,1.8
+2024/2025,Female,Disabled,NABTEB,Polytechnic,ward,Ede,North Central,Kogi,Idah,Ede,,0,1,1,0,0,0,0,0,1,0,1.8
+2024/2025,Female,Disabled,NABTEB,College of Education,ward,Ede,North Central,Kogi,Idah,Ede,,0,1,0,0,0,0,0,1,0,0,1.8
+2024/2025,Female,ALL,WAEC,University,ward,Ega,North Central,Kogi,Idah,Ega,,38,113,82,34,31,13,0,31,46,3,1.8
+2024/2025,Female,ALL,WAEC,Polytechnic,ward,Ega,North Central,Kogi,Idah,Ega,,17,51,37,16,15,6,0,14,20,1,1.8
+2024/2025,Female,ALL,WAEC,College of Education,ward,Ega,North Central,Kogi,Idah,Ega,,14,41,30,13,12,5,0,11,17,1,1.8
+2024/2025,Female,ALL,NECO,University,ward,Ega,North Central,Kogi,Idah,Ega,,18,53,38,16,15,6,0,15,21,1,1.8
+2024/2025,Female,ALL,NECO,Polytechnic,ward,Ega,North Central,Kogi,Idah,Ega,,8,24,17,7,7,3,0,7,10,0,1.8
+2024/2025,Female,ALL,NECO,College of Education,ward,Ega,North Central,Kogi,Idah,Ega,,6,19,14,6,5,2,0,5,8,1,1.8
+2024/2025,Female,ALL,NABTEB,University,ward,Ega,North Central,Kogi,Idah,Ega,,6,16,12,5,5,2,0,4,7,0,1.8
+2024/2025,Female,ALL,NABTEB,Polytechnic,ward,Ega,North Central,Kogi,Idah,Ega,,3,7,5,2,2,1,0,2,3,0,1.8
+2024/2025,Female,ALL,NABTEB,College of Education,ward,Ega,North Central,Kogi,Idah,Ega,,2,6,4,2,2,1,0,2,2,0,1.8
+2024/2025,Female,Disabled,WAEC,University,ward,Ega,North Central,Kogi,Idah,Ega,,2,7,5,2,2,1,0,2,3,0,1.8
+2024/2025,Female,Disabled,WAEC,Polytechnic,ward,Ega,North Central,Kogi,Idah,Ega,,1,3,2,1,1,0,0,1,1,0,1.8
+2024/2025,Female,Disabled,WAEC,College of Education,ward,Ega,North Central,Kogi,Idah,Ega,,1,3,2,1,1,0,0,1,1,0,1.8
+2024/2025,Female,Disabled,NECO,University,ward,Ega,North Central,Kogi,Idah,Ega,,1,3,2,1,1,0,0,1,1,0,1.8
+2024/2025,Female,Disabled,NECO,Polytechnic,ward,Ega,North Central,Kogi,Idah,Ega,,1,2,1,0,0,0,0,1,1,0,1.8
+2024/2025,Female,Disabled,NECO,College of Education,ward,Ega,North Central,Kogi,Idah,Ega,,0,1,1,0,0,0,0,0,1,0,1.8
+2024/2025,Female,Disabled,NABTEB,University,ward,Ega,North Central,Kogi,Idah,Ega,,0,1,1,0,0,0,0,0,1,0,1.8
+2024/2025,Female,Disabled,NABTEB,Polytechnic,ward,Ega,North Central,Kogi,Idah,Ega,,0,0,0,0,0,0,0,0,0,0,1.8
+2024/2025,Female,Disabled,NABTEB,College of Education,ward,Ega,North Central,Kogi,Idah,Ega,,0,0,0,0,0,0,0,0,0,0,1.8
+2024/2025,Female,ALL,WAEC,University,ward,Ichala,North Central,Kogi,Idah,Ichala,,97,287,208,86,79,33,0,79,117,7,1.8
+2024/2025,Female,ALL,WAEC,Polytechnic,ward,Ichala,North Central,Kogi,Idah,Ichala,,44,130,95,39,36,15,0,35,54,3,1.8
+2024/2025,Female,ALL,WAEC,College of Education,ward,Ichala,North Central,Kogi,Idah,Ichala,,35,104,76,31,29,12,0,28,43,2,1.8
+2024/2025,Female,ALL,NECO,University,ward,Ichala,North Central,Kogi,Idah,Ichala,,45,134,97,40,37,16,0,37,55,3,1.8
+2024/2025,Female,ALL,NECO,Polytechnic,ward,Ichala,North Central,Kogi,Idah,Ichala,,21,61,44,19,17,7,0,17,24,2,1.8
+2024/2025,Female,ALL,NECO,College of Education,ward,Ichala,North Central,Kogi,Idah,Ichala,,16,49,35,15,14,6,0,14,20,1,1.8
+2024/2025,Female,ALL,NABTEB,University,ward,Ichala,North Central,Kogi,Idah,Ichala,,14,42,30,13,12,5,0,12,17,1,1.8
+2024/2025,Female,ALL,NABTEB,Polytechnic,ward,Ichala,North Central,Kogi,Idah,Ichala,,6,19,14,6,5,2,0,5,8,1,1.8
+2024/2025,Female,ALL,NABTEB,College of Education,ward,Ichala,North Central,Kogi,Idah,Ichala,,5,15,11,5,4,2,0,4,6,1,1.8
+2024/2025,Female,Disabled,WAEC,University,ward,Ichala,North Central,Kogi,Idah,Ichala,,6,19,14,6,5,2,0,5,8,1,1.8
+2024/2025,Female,Disabled,WAEC,Polytechnic,ward,Ichala,North Central,Kogi,Idah,Ichala,,3,8,6,3,2,1,0,2,3,1,1.8
+2024/2025,Female,Disabled,WAEC,College of Education,ward,Ichala,North Central,Kogi,Idah,Ichala,,2,7,5,2,2,1,0,2,3,0,1.8
+2024/2025,Female,Disabled,NECO,University,ward,Ichala,North Central,Kogi,Idah,Ichala,,3,9,6,3,2,1,0,3,3,1,1.8
+2024/2025,Female,Disabled,NECO,Polytechnic,ward,Ichala,North Central,Kogi,Idah,Ichala,,1,4,3,1,1,0,0,1,2,0,1.8
+2024/2025,Female,Disabled,NECO,College of Education,ward,Ichala,North Central,Kogi,Idah,Ichala,,1,3,2,1,1,0,0,1,1,0,1.8
+2024/2025,Female,Disabled,NABTEB,University,ward,Ichala,North Central,Kogi,Idah,Ichala,,1,3,2,1,1,0,0,1,1,0,1.8
+2024/2025,Female,Disabled,NABTEB,Polytechnic,ward,Ichala,North Central,Kogi,Idah,Ichala,,0,1,1,0,0,0,0,0,1,0,1.8
+2024/2025,Female,Disabled,NABTEB,College of Education,ward,Ichala,North Central,Kogi,Idah,Ichala,,0,1,1,0,0,0,0,0,1,0,1.8
+2024/2025,Female,ALL,WAEC,University,ward,Ankpa I,North Central,Kogi,Ankpa,Ankpa I,,96,284,206,86,79,33,0,78,115,7,1.8
+2024/2025,Female,ALL,WAEC,Polytechnic,ward,Ankpa I,North Central,Kogi,Ankpa,Ankpa I,,44,129,94,39,36,15,0,35,53,3,1.8
+2024/2025,Female,ALL,WAEC,College of Education,ward,Ankpa I,North Central,Kogi,Ankpa,Ankpa I,,35,103,75,31,28,12,0,28,42,3,1.8
+2024/2025,Female,ALL,NECO,University,ward,Ankpa I,North Central,Kogi,Ankpa,Ankpa I,,45,133,96,40,37,16,0,37,54,3,1.8
+2024/2025,Female,ALL,NECO,Polytechnic,ward,Ankpa I,North Central,Kogi,Ankpa,Ankpa I,,20,60,44,19,17,7,0,16,24,2,1.8
+2024/2025,Female,ALL,NECO,College of Education,ward,Ankpa I,North Central,Kogi,Ankpa,Ankpa I,,16,48,35,15,14,6,0,13,20,1,1.8
+2024/2025,Female,ALL,NABTEB,University,ward,Ankpa I,North Central,Kogi,Ankpa,Ankpa I,,14,41,30,13,12,5,0,11,17,1,1.8
+2024/2025,Female,ALL,NABTEB,Polytechnic,ward,Ankpa I,North Central,Kogi,Ankpa,Ankpa I,,6,19,14,6,5,2,0,5,8,1,1.8
+2024/2025,Female,ALL,NABTEB,College of Education,ward,Ankpa I,North Central,Kogi,Ankpa,Ankpa I,,5,15,11,5,4,2,0,4,6,1,1.8
+2024/2025,Female,Disabled,WAEC,University,ward,Ankpa I,North Central,Kogi,Ankpa,Ankpa I,,6,18,13,6,5,2,0,5,7,1,1.8
+2024/2025,Female,Disabled,WAEC,Polytechnic,ward,Ankpa I,North Central,Kogi,Ankpa,Ankpa I,,3,8,6,3,2,1,0,2,3,1,1.8
+2024/2025,Female,Disabled,WAEC,College of Education,ward,Ankpa I,North Central,Kogi,Ankpa,Ankpa I,,2,7,5,2,2,1,0,2,3,0,1.8
+2024/2025,Female,Disabled,NECO,University,ward,Ankpa I,North Central,Kogi,Ankpa,Ankpa I,,3,9,6,3,2,1,0,3,3,1,1.8
+2024/2025,Female,Disabled,NECO,Polytechnic,ward,Ankpa I,North Central,Kogi,Ankpa,Ankpa I,,1,4,3,1,1,0,0,1,2,0,1.8
+2024/2025,Female,Disabled,NECO,College of Education,ward,Ankpa I,North Central,Kogi,Ankpa,Ankpa I,,1,3,2,1,1,0,0,1,1,0,1.8
+2024/2025,Female,Disabled,NABTEB,University,ward,Ankpa I,North Central,Kogi,Ankpa,Ankpa I,,1,3,2,1,1,0,0,1,1,0,1.8
+2024/2025,Female,Disabled,NABTEB,Polytechnic,ward,Ankpa I,North Central,Kogi,Ankpa,Ankpa I,,0,1,1,0,0,0,0,0,1,0,1.8
+2024/2025,Female,Disabled,NABTEB,College of Education,ward,Ankpa I,North Central,Kogi,Ankpa,Ankpa I,,0,1,1,0,0,0,0,0,1,0,1.8
+2024/2025,Female,ALL,WAEC,University,ward,Ankpa II,North Central,Kogi,Ankpa,Ankpa II,,113,336,243,101,93,39,0,93,137,8,1.8
+2024/2025,Female,ALL,WAEC,Polytechnic,ward,Ankpa II,North Central,Kogi,Ankpa,Ankpa II,,51,153,111,46,42,18,0,42,62,4,1.8
+2024/2025,Female,ALL,WAEC,College of Education,ward,Ankpa II,North Central,Kogi,Ankpa,Ankpa II,,41,122,89,37,34,14,0,33,50,3,1.8
+2024/2025,Female,ALL,NECO,University,ward,Ankpa II,North Central,Kogi,Ankpa,Ankpa II,,53,157,114,47,44,18,0,43,64,3,1.8
+2024/2025,Female,ALL,NECO,Polytechnic,ward,Ankpa II,North Central,Kogi,Ankpa,Ankpa II,,24,71,52,21,20,8,0,19,29,2,1.8
+2024/2025,Female,ALL,NECO,College of Education,ward,Ankpa II,North Central,Kogi,Ankpa,Ankpa II,,19,57,41,18,16,7,0,16,22,2,1.8
+2024/2025,Female,ALL,NABTEB,University,ward,Ankpa II,North Central,Kogi,Ankpa,Ankpa II,,16,49,35,15,14,6,0,14,20,1,1.8
+2024/2025,Female,ALL,NABTEB,Polytechnic,ward,Ankpa II,North Central,Kogi,Ankpa,Ankpa II,,7,22,16,7,6,2,0,6,9,1,1.8
+2024/2025,Female,ALL,NABTEB,College of Education,ward,Ankpa II,North Central,Kogi,Ankpa,Ankpa II,,6,18,13,5,5,2,0,5,8,0,1.8
+2024/2025,Female,Disabled,WAEC,University,ward,Ankpa II,North Central,Kogi,Ankpa,Ankpa II,,7,22,16,7,6,2,0,6,9,1,1.8
+2024/2025,Female,Disabled,WAEC,Polytechnic,ward,Ankpa II,North Central,Kogi,Ankpa,Ankpa II,,3,10,7,3,3,1,0,3,4,0,1.8
+2024/2025,Female,Disabled,WAEC,College of Education,ward,Ankpa II,North Central,Kogi,Ankpa,Ankpa II,,3,8,6,2,2,1,0,2,4,0,1.8
+2024/2025,Female,Disabled,NECO,University,ward,Ankpa II,North Central,Kogi,Ankpa,Ankpa II,,3,10,7,3,3,1,0,3,4,0,1.8
+2024/2025,Female,Disabled,NECO,Polytechnic,ward,Ankpa II,North Central,Kogi,Ankpa,Ankpa II,,2,5,3,1,1,0,0,2,2,0,1.8
+2024/2025,Female,Disabled,NECO,College of Education,ward,Ankpa II,North Central,Kogi,Ankpa,Ankpa II,,1,4,3,1,1,0,0,1,2,0,1.8
+2024/2025,Female,Disabled,NABTEB,University,ward,Ankpa II,North Central,Kogi,Ankpa,Ankpa II,,1,3,2,1,1,0,0,1,1,0,1.8
+2024/2025,Female,Disabled,NABTEB,Polytechnic,ward,Ankpa II,North Central,Kogi,Ankpa,Ankpa II,,0,1,1,0,0,0,0,0,1,0,1.8
+2024/2025,Female,Disabled,NABTEB,College of Education,ward,Ankpa II,North Central,Kogi,Ankpa,Ankpa II,,0,1,1,0,0,0,0,0,1,0,1.8
+2024/2025,Female,ALL,WAEC,University,ward,Ankpa Suburb I,North Central,Kogi,Ankpa,Ankpa Suburb I,,108,321,233,97,89,37,0,88,131,8,1.8
+2024/2025,Female,ALL,WAEC,Polytechnic,ward,Ankpa Suburb I,North Central,Kogi,Ankpa,Ankpa Suburb I,,49,146,106,44,40,17,0,40,60,4,1.8
+2024/2025,Female,ALL,WAEC,College of Education,ward,Ankpa Suburb I,North Central,Kogi,Ankpa,Ankpa Suburb I,,39,117,85,35,32,14,0,32,48,3,1.8
+2024/2025,Female,ALL,NECO,University,ward,Ankpa Suburb I,North Central,Kogi,Ankpa,Ankpa Suburb I,,51,150,109,45,42,18,0,41,61,3,1.8
+2024/2025,Female,ALL,NECO,Polytechnic,ward,Ankpa Suburb I,North Central,Kogi,Ankpa,Ankpa Suburb I,,23,68,50,20,19,8,0,18,28,2,1.8
+2024/2025,Female,ALL,NECO,College of Education,ward,Ankpa Suburb I,North Central,Kogi,Ankpa,Ankpa Suburb I,,18,55,40,17,15,6,0,15,22,2,1.8
+2024/2025,Female,ALL,NABTEB,University,ward,Ankpa Suburb I,North Central,Kogi,Ankpa,Ankpa Suburb I,,16,47,34,14,13,5,0,13,20,1,1.8
+2024/2025,Female,ALL,NABTEB,Polytechnic,ward,Ankpa Suburb I,North Central,Kogi,Ankpa,Ankpa Suburb I,,7,21,15,7,6,2,0,6,8,1,1.8
+2024/2025,Female,ALL,NABTEB,College of Education,ward,Ankpa Suburb I,North Central,Kogi,Ankpa,Ankpa Suburb I,,6,17,12,5,5,2,0,5,7,0,1.8
+2024/2025,Female,Disabled,WAEC,University,ward,Ankpa Suburb I,North Central,Kogi,Ankpa,Ankpa Suburb I,,7,21,15,6,6,2,0,6,9,0,1.8
+2024/2025,Female,Disabled,WAEC,Polytechnic,ward,Ankpa Suburb I,North Central,Kogi,Ankpa,Ankpa Suburb I,,3,9,7,3,3,1,0,2,4,0,1.8
+2024/2025,Female,Disabled,WAEC,College of Education,ward,Ankpa Suburb I,North Central,Kogi,Ankpa,Ankpa Suburb I,,3,8,6,2,2,1,0,2,4,0,1.8
+2024/2025,Female,Disabled,NECO,University,ward,Ankpa Suburb I,North Central,Kogi,Ankpa,Ankpa Suburb I,,3,10,7,3,3,1,0,3,4,0,1.8
+2024/2025,Female,Disabled,NECO,Polytechnic,ward,Ankpa Suburb I,North Central,Kogi,Ankpa,Ankpa Suburb I,,1,4,3,1,1,0,0,1,2,0,1.8
+2024/2025,Female,Disabled,NECO,College of Education,ward,Ankpa Suburb I,North Central,Kogi,Ankpa,Ankpa Suburb I,,1,4,3,1,1,0,0,1,2,0,1.8
+2024/2025,Female,Disabled,NABTEB,University,ward,Ankpa Suburb I,North Central,Kogi,Ankpa,Ankpa Suburb I,,1,3,2,1,1,0,0,1,1,0,1.8
+2024/2025,Female,Disabled,NABTEB,Polytechnic,ward,Ankpa Suburb I,North Central,Kogi,Ankpa,Ankpa Suburb I,,0,1,1,0,0,0,0,0,1,0,1.8
+2024/2025,Female,Disabled,NABTEB,College of Education,ward,Ankpa Suburb I,North Central,Kogi,Ankpa,Ankpa Suburb I,,0,1,1,0,0,0,0,0,1,0,1.8
+2024/2025,Male,ALL,WAEC,University,ward,Eggan,North Central,Kogi,Lokoja,Eggan,,91,271,197,82,75,32,0,74,110,7,1.8
+2024/2025,Male,ALL,WAEC,Polytechnic,ward,Eggan,North Central,Kogi,Lokoja,Eggan,,42,123,89,37,34,14,0,34,50,3,1.8
+2024/2025,Male,ALL,WAEC,College of Education,ward,Eggan,North Central,Kogi,Lokoja,Eggan,,33,99,72,29,27,11,0,27,41,2,1.8
+2024/2025,Male,ALL,NECO,University,ward,Eggan,North Central,Kogi,Lokoja,Eggan,,43,127,92,38,35,15,0,35,52,3,1.8
+2024/2025,Male,ALL,NECO,Polytechnic,ward,Eggan,North Central,Kogi,Lokoja,Eggan,,19,58,42,18,16,7,0,16,23,2,1.8
+2024/2025,Male,ALL,NECO,College of Education,ward,Eggan,North Central,Kogi,Lokoja,Eggan,,16,46,33,14,13,5,0,13,19,1,1.8
+2024/2025,Male,ALL,NABTEB,University,ward,Eggan,North Central,Kogi,Lokoja,Eggan,,13,39,29,12,11,5,0,10,17,1,1.8
+2024/2025,Male,ALL,NABTEB,Polytechnic,ward,Eggan,North Central,Kogi,Lokoja,Eggan,,6,18,13,6,5,2,0,5,7,1,1.8
+2024/2025,Male,ALL,NABTEB,College of Education,ward,Eggan,North Central,Kogi,Lokoja,Eggan,,5,14,10,4,4,2,0,4,6,0,1.8
+2024/2025,Male,Disabled,WAEC,University,ward,Eggan,North Central,Kogi,Lokoja,Eggan,,6,18,13,5,5,2,0,5,8,0,1.8
+2024/2025,Male,Disabled,WAEC,Polytechnic,ward,Eggan,North Central,Kogi,Lokoja,Eggan,,3,8,6,2,2,1,0,2,4,0,1.8
+2024/2025,Male,Disabled,WAEC,College of Education,ward,Eggan,North Central,Kogi,Lokoja,Eggan,,2,6,5,2,2,1,0,1,3,0,1.8
+2024/2025,Male,Disabled,NECO,University,ward,Eggan,North Central,Kogi,Lokoja,Eggan,,3,8,6,3,2,1,0,2,3,1,1.8
+2024/2025,Male,Disabled,NECO,Polytechnic,ward,Eggan,North Central,Kogi,Lokoja,Eggan,,1,4,3,1,1,0,0,1,2,0,1.8
+2024/2025,Male,Disabled,NECO,College of Education,ward,Eggan,North Central,Kogi,Lokoja,Eggan,,1,3,2,1,1,0,0,1,1,0,1.8
+2024/2025,Male,Disabled,NABTEB,University,ward,Eggan,North Central,Kogi,Lokoja,Eggan,,1,3,2,1,1,0,0,1,1,0,1.8
+2024/2025,Male,Disabled,NABTEB,Polytechnic,ward,Eggan,North Central,Kogi,Lokoja,Eggan,,0,1,1,0,0,0,0,0,1,0,1.8
+2024/2025,Male,Disabled,NABTEB,College of Education,ward,Eggan,North Central,Kogi,Lokoja,Eggan,,0,1,1,0,0,0,0,0,1,0,1.8
+2024/2025,Male,ALL,WAEC,University,ward,Kakanda,North Central,Kogi,Lokoja,Kakanda,,42,123,89,37,34,14,0,34,50,3,1.8
+2024/2025,Male,ALL,WAEC,Polytechnic,ward,Kakanda,North Central,Kogi,Lokoja,Kakanda,,19,56,41,17,16,7,0,15,23,1,1.8
+2024/2025,Male,ALL,WAEC,College of Education,ward,Kakanda,North Central,Kogi,Lokoja,Kakanda,,15,45,32,14,13,5,0,13,18,1,1.8
+2024/2025,Male,ALL,NECO,University,ward,Kakanda,North Central,Kogi,Lokoja,Kakanda,,19,58,42,18,16,7,0,16,23,2,1.8
+2024/2025,Male,ALL,NECO,Polytechnic,ward,Kakanda,North Central,Kogi,Lokoja,Kakanda,,9,26,19,8,7,3,0,7,11,1,1.8
+2024/2025,Male,ALL,NECO,College of Education,ward,Kakanda,North Central,Kogi,Lokoja,Kakanda,,7,21,15,6,6,2,0,6,9,0,1.8
+2024/2025,Male,ALL,NABTEB,University,ward,Kakanda,North Central,Kogi,Lokoja,Kakanda,,6,18,13,6,5,2,0,5,7,1,1.8
+2024/2025,Male,ALL,NABTEB,Polytechnic,ward,Kakanda,North Central,Kogi,Lokoja,Kakanda,,3,8,6,3,2,1,0,2,3,1,1.8
+2024/2025,Male,ALL,NABTEB,College of Education,ward,Kakanda,North Central,Kogi,Lokoja,Kakanda,,2,6,5,2,2,1,0,1,3,0,1.8
+2024/2025,Male,Disabled,WAEC,University,ward,Kakanda,North Central,Kogi,Lokoja,Kakanda,,3,8,6,2,2,1,0,2,4,0,1.8
+2024/2025,Male,Disabled,WAEC,Polytechnic,ward,Kakanda,North Central,Kogi,Lokoja,Kakanda,,1,4,3,1,1,0,0,1,2,0,1.8
+2024/2025,Male,Disabled,WAEC,College of Education,ward,Kakanda,North Central,Kogi,Lokoja,Kakanda,,1,3,2,1,1,0,0,1,1,0,1.8
+2024/2025,Male,Disabled,NECO,University,ward,Kakanda,North Central,Kogi,Lokoja,Kakanda,,1,4,3,1,1,0,0,1,2,0,1.8
+2024/2025,Male,Disabled,NECO,Polytechnic,ward,Kakanda,North Central,Kogi,Lokoja,Kakanda,,1,2,1,1,0,0,0,1,0,1,1.8
+2024/2025,Male,Disabled,NECO,College of Education,ward,Kakanda,North Central,Kogi,Lokoja,Kakanda,,0,1,1,0,0,0,0,0,1,0,1.8
+2024/2025,Male,Disabled,NABTEB,University,ward,Kakanda,North Central,Kogi,Lokoja,Kakanda,,0,1,1,0,0,0,0,0,1,0,1.8
+2024/2025,Male,Disabled,NABTEB,Polytechnic,ward,Kakanda,North Central,Kogi,Lokoja,Kakanda,,0,1,0,0,0,0,0,1,0,0,1.8
+2024/2025,Male,Disabled,NABTEB,College of Education,ward,Kakanda,North Central,Kogi,Lokoja,Kakanda,,0,0,0,0,0,0,0,0,0,0,1.8
+2024/2025,Male,ALL,WAEC,University,ward,Kupa North East,North Central,Kogi,Lokoja,Kupa North East,,112,333,241,101,92,39,0,92,135,9,1.8
+2024/2025,Male,ALL,WAEC,Polytechnic,ward,Kupa North East,North Central,Kogi,Lokoja,Kupa North East,,51,151,110,46,42,18,0,41,61,4,1.8
+2024/2025,Male,ALL,WAEC,College of Education,ward,Kupa North East,North Central,Kogi,Lokoja,Kupa North East,,41,121,88,36,33,14,0,33,50,3,1.8
+2024/2025,Male,ALL,NECO,University,ward,Kupa North East,North Central,Kogi,Lokoja,Kupa North East,,52,156,113,47,43,18,0,43,63,4,1.8
+2024/2025,Male,ALL,NECO,Polytechnic,ward,Kupa North East,North Central,Kogi,Lokoja,Kupa North East,,24,71,51,21,20,8,0,20,28,2,1.8
+2024/2025,Male,ALL,NECO,College of Education,ward,Kupa North East,North Central,Kogi,Lokoja,Kupa North East,,19,57,41,17,16,7,0,16,23,1,1.8
+2024/2025,Male,ALL,NABTEB,University,ward,Kupa North East,North Central,Kogi,Lokoja,Kupa North East,,16,48,35,15,14,6,0,13,20,1,1.8
+2024/2025,Male,ALL,NABTEB,Polytechnic,ward,Kupa North East,North Central,Kogi,Lokoja,Kupa North East,,7,22,16,7,6,2,0,6,9,1,1.8
+2024/2025,Male,ALL,NABTEB,College of Education,ward,Kupa North East,North Central,Kogi,Lokoja,Kupa North East,,6,18,13,5,5,2,0,5,8,0,1.8
+2024/2025,Male,Disabled,WAEC,University,ward,Kupa North East,North Central,Kogi,Lokoja,Kupa North East,,7,22,16,7,6,2,0,6,9,1,1.8
+2024/2025,Male,Disabled,WAEC,Polytechnic,ward,Kupa North East,North Central,Kogi,Lokoja,Kupa North East,,3,10,7,3,3,1,0,3,4,0,1.8
+2024/2025,Male,Disabled,WAEC,College of Education,ward,Kupa North East,North Central,Kogi,Lokoja,Kupa North East,,3,8,6,2,2,1,0,2,4,0,1.8
+2024/2025,Male,Disabled,NECO,University,ward,Kupa North East,North Central,Kogi,Lokoja,Kupa North East,,3,10,7,3,3,1,0,3,4,0,1.8
+2024/2025,Male,Disabled,NECO,Polytechnic,ward,Kupa North East,North Central,Kogi,Lokoja,Kupa North East,,2,5,3,1,1,0,0,2,2,0,1.8
+2024/2025,Male,Disabled,NECO,College of Education,ward,Kupa North East,North Central,Kogi,Lokoja,Kupa North East,,1,4,3,1,1,0,0,1,2,0,1.8
+2024/2025,Male,Disabled,NABTEB,University,ward,Kupa North East,North Central,Kogi,Lokoja,Kupa North East,,1,3,2,1,1,0,0,1,1,0,1.8
+2024/2025,Male,Disabled,NABTEB,Polytechnic,ward,Kupa North East,North Central,Kogi,Lokoja,Kupa North East,,0,1,1,0,0,0,0,0,1,0,1.8
+2024/2025,Male,Disabled,NABTEB,College of Education,ward,Kupa North East,North Central,Kogi,Lokoja,Kupa North East,,0,1,1,0,0,0,0,0,1,0,1.8
+2024/2025,Male,ALL,WAEC,University,ward,Abuga/Ozuja,North Central,Kogi,Okene,Abuga/Ozuja,,99,294,213,88,81,34,0,81,120,7,1.8
+2024/2025,Male,ALL,WAEC,Polytechnic,ward,Abuga/Ozuja,North Central,Kogi,Okene,Abuga/Ozuja,,45,134,97,40,37,16,0,37,55,3,1.8
+2024/2025,Male,ALL,WAEC,College of Education,ward,Abuga/Ozuja,North Central,Kogi,Okene,Abuga/Ozuja,,36,107,78,32,29,12,0,29,44,3,1.8
+2024/2025,Male,ALL,NECO,University,ward,Abuga/Ozuja,North Central,Kogi,Okene,Abuga/Ozuja,,46,137,100,41,38,16,0,37,57,3,1.8
+2024/2025,Male,ALL,NECO,Polytechnic,ward,Abuga/Ozuja,North Central,Kogi,Okene,Abuga/Ozuja,,21,62,45,19,18,7,0,17,25,1,1.8
+2024/2025,Male,ALL,NECO,College of Education,ward,Abuga/Ozuja,North Central,Kogi,Okene,Abuga/Ozuja,,17,50,36,15,14,6,0,14,20,1,1.8
+2024/2025,Male,ALL,NABTEB,University,ward,Abuga/Ozuja,North Central,Kogi,Okene,Abuga/Ozuja,,14,43,31,13,12,5,0,12,18,1,1.8
+2024/2025,Male,ALL,NABTEB,Polytechnic,ward,Abuga/Ozuja,North Central,Kogi,Okene,Abuga/Ozuja,,7,19,14,6,5,2,0,5,8,1,1.8
+2024/2025,Male,ALL,NABTEB,College of Education,ward,Abuga/Ozuja,North Central,Kogi,Okene,Abuga/Ozuja,,5,16,11,5,4,2,0,5,6,1,1.8
+2024/2025,Male,Disabled,WAEC,University,ward,Abuga/Ozuja,North Central,Kogi,Okene,Abuga/Ozuja,,6,19,14,6,5,2,0,5,8,1,1.8
+2024/2025,Male,Disabled,WAEC,Polytechnic,ward,Abuga/Ozuja,North Central,Kogi,Okene,Abuga/Ozuja,,3,9,6,3,2,1,0,3,3,1,1.8
+2024/2025,Male,Disabled,WAEC,College of Education,ward,Abuga/Ozuja,North Central,Kogi,Okene,Abuga/Ozuja,,2,7,5,2,2,1,0,2,3,0,1.8
+2024/2025,Male,Disabled,NECO,University,ward,Abuga/Ozuja,North Central,Kogi,Okene,Abuga/Ozuja,,3,9,6,3,3,1,0,3,3,0,1.8
+2024/2025,Male,Disabled,NECO,Polytechnic,ward,Abuga/Ozuja,North Central,Kogi,Okene,Abuga/Ozuja,,1,4,3,1,1,0,0,1,2,0,1.8
+2024/2025,Male,Disabled,NECO,College of Education,ward,Abuga/Ozuja,North Central,Kogi,Okene,Abuga/Ozuja,,1,3,2,1,1,0,0,1,1,0,1.8
+2024/2025,Male,Disabled,NABTEB,University,ward,Abuga/Ozuja,North Central,Kogi,Okene,Abuga/Ozuja,,1,3,2,1,1,0,0,1,1,0,1.8
+2024/2025,Male,Disabled,NABTEB,Polytechnic,ward,Abuga/Ozuja,North Central,Kogi,Okene,Abuga/Ozuja,,0,1,1,0,0,0,0,0,1,0,1.8
+2024/2025,Male,Disabled,NABTEB,College of Education,ward,Abuga/Ozuja,North Central,Kogi,Okene,Abuga/Ozuja,,0,1,1,0,0,0,0,0,1,0,1.8
+2024/2025,Male,ALL,WAEC,University,ward,Bariki,North Central,Kogi,Okene,Bariki,,71,212,154,63,59,25,0,58,87,5,1.8
+2024/2025,Male,ALL,WAEC,Polytechnic,ward,Bariki,North Central,Kogi,Okene,Bariki,,32,96,70,29,26,11,0,26,39,3,1.8
+2024/2025,Male,ALL,WAEC,College of Education,ward,Bariki,North Central,Kogi,Okene,Bariki,,26,77,56,23,21,9,0,21,31,2,1.8
+2024/2025,Male,ALL,NECO,University,ward,Bariki,North Central,Kogi,Okene,Bariki,,33,99,72,30,27,11,0,27,40,3,1.8
+2024/2025,Male,ALL,NECO,Polytechnic,ward,Bariki,North Central,Kogi,Okene,Bariki,,15,45,33,14,13,5,0,12,19,1,1.8
+2024/2025,Male,ALL,NECO,College of Education,ward,Bariki,North Central,Kogi,Okene,Bariki,,12,36,26,11,10,4,0,10,15,1,1.8
+2024/2025,Male,ALL,NABTEB,University,ward,Bariki,North Central,Kogi,Okene,Bariki,,10,31,22,10,9,4,0,9,12,1,1.8
+2024/2025,Male,ALL,NABTEB,Polytechnic,ward,Bariki,North Central,Kogi,Okene,Bariki,,5,14,10,4,4,2,0,4,6,0,1.8
+2024/2025,Male,ALL,NABTEB,College of Education,ward,Bariki,North Central,Kogi,Okene,Bariki,,4,11,8,3,3,1,0,3,5,0,1.8
+2024/2025,Male,Disabled,WAEC,University,ward,Bariki,North Central,Kogi,Okene,Bariki,,5,14,10,4,4,2,0,4,6,0,1.8
+2024/2025,Male,Disabled,WAEC,Polytechnic,ward,Bariki,North Central,Kogi,Okene,Bariki,,2,6,5,2,2,1,0,1,3,0,1.8
+2024/2025,Male,Disabled,WAEC,College of Education,ward,Bariki,North Central,Kogi,Okene,Bariki,,2,5,4,2,1,0,0,1,2,1,1.8
+2024/2025,Male,Disabled,NECO,University,ward,Bariki,North Central,Kogi,Okene,Bariki,,2,6,5,2,2,1,0,1,3,0,1.8
+2024/2025,Male,Disabled,NECO,Polytechnic,ward,Bariki,North Central,Kogi,Okene,Bariki,,1,3,2,1,1,0,0,1,1,0,1.8
+2024/2025,Male,Disabled,NECO,College of Education,ward,Bariki,North Central,Kogi,Okene,Bariki,,1,2,2,1,1,0,0,0,1,0,1.8
+2024/2025,Male,Disabled,NABTEB,University,ward,Bariki,North Central,Kogi,Okene,Bariki,,1,2,1,1,1,0,0,1,0,0,1.8
+2024/2025,Male,Disabled,NABTEB,Polytechnic,ward,Bariki,North Central,Kogi,Okene,Bariki,,0,1,1,0,0,0,0,0,1,0,1.8
+2024/2025,Male,Disabled,NABTEB,College of Education,ward,Bariki,North Central,Kogi,Okene,Bariki,,0,1,1,0,0,0,0,0,1,0,1.8
+2024/2025,Male,ALL,WAEC,University,ward,Idoji,North Central,Kogi,Okene,Idoji,,42,125,91,38,34,14,0,34,51,4,1.8
+2024/2025,Male,ALL,WAEC,Polytechnic,ward,Idoji,North Central,Kogi,Okene,Idoji,,19,57,41,18,16,7,0,16,22,2,1.8
+2024/2025,Male,ALL,WAEC,College of Education,ward,Idoji,North Central,Kogi,Okene,Idoji,,15,46,33,14,13,5,0,13,19,1,1.8
+2024/2025,Male,ALL,NECO,University,ward,Idoji,North Central,Kogi,Okene,Idoji,,20,59,42,18,17,7,0,17,23,1,1.8
+2024/2025,Male,ALL,NECO,Polytechnic,ward,Idoji,North Central,Kogi,Okene,Idoji,,9,27,19,8,8,3,0,8,11,0,1.8
+2024/2025,Male,ALL,NECO,College of Education,ward,Idoji,North Central,Kogi,Okene,Idoji,,7,21,15,7,6,2,0,6,8,1,1.8
+2024/2025,Male,ALL,NABTEB,University,ward,Idoji,North Central,Kogi,Okene,Idoji,,6,18,13,6,5,2,0,5,7,1,1.8
+2024/2025,Male,ALL,NABTEB,Polytechnic,ward,Idoji,North Central,Kogi,Okene,Idoji,,3,8,6,3,2,1,0,2,3,1,1.8
+2024/2025,Male,ALL,NABTEB,College of Education,ward,Idoji,North Central,Kogi,Okene,Idoji,,2,7,5,2,2,1,0,2,3,0,1.8
+2024/2025,Male,Disabled,WAEC,University,ward,Idoji,North Central,Kogi,Okene,Idoji,,3,8,6,3,2,1,0,2,3,1,1.8
+2024/2025,Male,Disabled,WAEC,Polytechnic,ward,Idoji,North Central,Kogi,Okene,Idoji,,1,4,3,1,1,0,0,1,2,0,1.8
+2024/2025,Male,Disabled,WAEC,College of Education,ward,Idoji,North Central,Kogi,Okene,Idoji,,1,3,2,1,1,0,0,1,1,0,1.8
+2024/2025,Male,Disabled,NECO,University,ward,Idoji,North Central,Kogi,Okene,Idoji,,1,4,3,1,1,0,0,1,2,0,1.8
+2024/2025,Male,Disabled,NECO,Polytechnic,ward,Idoji,North Central,Kogi,Okene,Idoji,,1,2,1,1,0,0,0,1,0,1,1.8
+2024/2025,Male,Disabled,NECO,College of Education,ward,Idoji,North Central,Kogi,Okene,Idoji,,0,1,1,0,0,0,0,0,1,0,1.8
+2024/2025,Male,Disabled,NABTEB,University,ward,Idoji,North Central,Kogi,Okene,Idoji,,0,1,1,0,0,0,0,0,1,0,1.8
+2024/2025,Male,Disabled,NABTEB,Polytechnic,ward,Idoji,North Central,Kogi,Okene,Idoji,,0,1,0,0,0,0,0,1,0,0,1.8
+2024/2025,Male,Disabled,NABTEB,College of Education,ward,Idoji,North Central,Kogi,Okene,Idoji,,0,0,0,0,0,0,0,0,0,0,1.8
+2024/2025,Male,ALL,WAEC,University,ward,Aiyeteju,North Central,Kogi,Kabba/Bunu,Aiyeteju,,59,176,128,53,49,20,0,48,72,4,1.8
+2024/2025,Male,ALL,WAEC,Polytechnic,ward,Aiyeteju,North Central,Kogi,Kabba/Bunu,Aiyeteju,,27,80,58,24,22,9,0,22,32,2,1.8
+2024/2025,Male,ALL,WAEC,College of Education,ward,Aiyeteju,North Central,Kogi,Kabba/Bunu,Aiyeteju,,22,64,46,20,18,7,0,18,25,2,1.8
+2024/2025,Male,ALL,NECO,University,ward,Aiyeteju,North Central,Kogi,Kabba/Bunu,Aiyeteju,,28,82,60,24,22,9,0,22,34,2,1.8
+2024/2025,Male,ALL,NECO,Polytechnic,ward,Aiyeteju,North Central,Kogi,Kabba/Bunu,Aiyeteju,,13,37,27,12,11,5,0,10,15,1,1.8
+2024/2025,Male,ALL,NECO,College of Education,ward,Aiyeteju,North Central,Kogi,Kabba/Bunu,Aiyeteju,,10,30,22,9,8,3,0,8,13,1,1.8
+2024/2025,Male,ALL,NABTEB,University,ward,Aiyeteju,North Central,Kogi,Kabba/Bunu,Aiyeteju,,9,25,19,8,7,3,0,6,11,1,1.8
+2024/2025,Male,ALL,NABTEB,Polytechnic,ward,Aiyeteju,North Central,Kogi,Kabba/Bunu,Aiyeteju,,4,12,8,4,3,1,0,4,4,1,1.8
+2024/2025,Male,ALL,NABTEB,College of Education,ward,Aiyeteju,North Central,Kogi,Kabba/Bunu,Aiyeteju,,3,9,7,3,3,1,0,2,4,0,1.8
+2024/2025,Male,Disabled,WAEC,University,ward,Aiyeteju,North Central,Kogi,Kabba/Bunu,Aiyeteju,,4,11,8,4,3,1,0,3,4,1,1.8
+2024/2025,Male,Disabled,WAEC,Polytechnic,ward,Aiyeteju,North Central,Kogi,Kabba/Bunu,Aiyeteju,,2,5,4,2,1,0,0,1,2,1,1.8
+2024/2025,Male,Disabled,WAEC,College of Education,ward,Aiyeteju,North Central,Kogi,Kabba/Bunu,Aiyeteju,,1,4,3,1,1,0,0,1,2,0,1.8
+2024/2025,Male,Disabled,NECO,University,ward,Aiyeteju,North Central,Kogi,Kabba/Bunu,Aiyeteju,,2,5,4,2,2,1,0,1,2,0,1.8
+2024/2025,Male,Disabled,NECO,Polytechnic,ward,Aiyeteju,North Central,Kogi,Kabba/Bunu,Aiyeteju,,1,2,2,1,1,0,0,0,1,0,1.8
+2024/2025,Male,Disabled,NECO,College of Education,ward,Aiyeteju,North Central,Kogi,Kabba/Bunu,Aiyeteju,,1,2,1,1,1,0,0,1,0,0,1.8
+2024/2025,Male,Disabled,NABTEB,University,ward,Aiyeteju,North Central,Kogi,Kabba/Bunu,Aiyeteju,,1,2,1,1,0,0,0,1,0,1,1.8
+2024/2025,Male,Disabled,NABTEB,Polytechnic,ward,Aiyeteju,North Central,Kogi,Kabba/Bunu,Aiyeteju,,0,1,1,0,0,0,0,0,1,0,1.8
+2024/2025,Male,Disabled,NABTEB,College of Education,ward,Aiyeteju,North Central,Kogi,Kabba/Bunu,Aiyeteju,,0,1,0,0,0,0,0,1,0,0,1.8
+2024/2025,Male,ALL,WAEC,University,ward,Aiyetoro-Kiri,North Central,Kogi,Kabba/Bunu,Aiyetoro-Kiri,,123,365,265,110,101,42,0,100,148,10,1.8
+2024/2025,Male,ALL,WAEC,Polytechnic,ward,Aiyetoro-Kiri,North Central,Kogi,Kabba/Bunu,Aiyetoro-Kiri,,56,166,120,50,46,19,0,46,67,4,1.8
+2024/2025,Male,ALL,WAEC,College of Education,ward,Aiyetoro-Kiri,North Central,Kogi,Kabba/Bunu,Aiyetoro-Kiri,,45,133,96,40,37,16,0,37,54,3,1.8
+2024/2025,Male,ALL,NECO,University,ward,Aiyetoro-Kiri,North Central,Kogi,Kabba/Bunu,Aiyetoro-Kiri,,57,171,124,52,47,20,0,47,69,5,1.8
+2024/2025,Male,ALL,NECO,Polytechnic,ward,Aiyetoro-Kiri,North Central,Kogi,Kabba/Bunu,Aiyetoro-Kiri,,26,78,56,23,21,9,0,22,31,2,1.8
+2024/2025,Male,ALL,NECO,College of Education,ward,Aiyetoro-Kiri,North Central,Kogi,Kabba/Bunu,Aiyetoro-Kiri,,21,62,45,19,18,7,0,17,25,1,1.8
+2024/2025,Male,ALL,NABTEB,University,ward,Aiyetoro-Kiri,North Central,Kogi,Kabba/Bunu,Aiyetoro-Kiri,,18,53,38,16,15,6,0,15,21,1,1.8
+2024/2025,Male,ALL,NABTEB,Polytechnic,ward,Aiyetoro-Kiri,North Central,Kogi,Kabba/Bunu,Aiyetoro-Kiri,,8,24,17,7,7,3,0,7,10,0,1.8
+2024/2025,Male,ALL,NABTEB,College of Education,ward,Aiyetoro-Kiri,North Central,Kogi,Kabba/Bunu,Aiyetoro-Kiri,,6,19,14,6,5,2,0,5,8,1,1.8
+2024/2025,Male,Disabled,WAEC,University,ward,Aiyetoro-Kiri,North Central,Kogi,Kabba/Bunu,Aiyetoro-Kiri,,8,24,17,7,7,3,0,7,10,0,1.8
+2024/2025,Male,Disabled,WAEC,Polytechnic,ward,Aiyetoro-Kiri,North Central,Kogi,Kabba/Bunu,Aiyetoro-Kiri,,4,11,8,3,3,1,0,3,5,0,1.8
+2024/2025,Male,Disabled,WAEC,College of Education,ward,Aiyetoro-Kiri,North Central,Kogi,Kabba/Bunu,Aiyetoro-Kiri,,3,9,6,3,2,1,0,3,3,1,1.8
+2024/2025,Male,Disabled,NECO,University,ward,Aiyetoro-Kiri,North Central,Kogi,Kabba/Bunu,Aiyetoro-Kiri,,4,11,8,3,3,1,0,3,5,0,1.8
+2024/2025,Male,Disabled,NECO,Polytechnic,ward,Aiyetoro-Kiri,North Central,Kogi,Kabba/Bunu,Aiyetoro-Kiri,,2,5,4,2,1,0,0,1,2,1,1.8
+2024/2025,Male,Disabled,NECO,College of Education,ward,Aiyetoro-Kiri,North Central,Kogi,Kabba/Bunu,Aiyetoro-Kiri,,1,4,3,1,1,0,0,1,2,0,1.8
+2024/2025,Male,Disabled,NABTEB,University,ward,Aiyetoro-Kiri,North Central,Kogi,Kabba/Bunu,Aiyetoro-Kiri,,1,3,2,1,1,0,0,1,1,0,1.8
+2024/2025,Male,Disabled,NABTEB,Polytechnic,ward,Aiyetoro-Kiri,North Central,Kogi,Kabba/Bunu,Aiyetoro-Kiri,,1,2,1,0,0,0,0,1,1,0,1.8
+2024/2025,Male,Disabled,NABTEB,College of Education,ward,Aiyetoro-Kiri,North Central,Kogi,Kabba/Bunu,Aiyetoro-Kiri,,0,1,1,0,0,0,0,0,1,0,1.8
+2024/2025,Male,ALL,WAEC,University,ward,Aiyewa,North Central,Kogi,Kabba/Bunu,Aiyewa,,98,291,211,88,81,34,0,80,118,7,1.8
+2024/2025,Male,ALL,WAEC,Polytechnic,ward,Aiyewa,North Central,Kogi,Kabba/Bunu,Aiyewa,,44,132,96,40,37,16,0,36,54,3,1.8
+2024/2025,Male,ALL,WAEC,College of Education,ward,Aiyewa,North Central,Kogi,Kabba/Bunu,Aiyewa,,36,106,77,32,29,12,0,29,43,3,1.8
+2024/2025,Male,ALL,NECO,University,ward,Aiyewa,North Central,Kogi,Kabba/Bunu,Aiyewa,,46,136,99,41,38,16,0,37,56,3,1.8
+2024/2025,Male,ALL,NECO,Polytechnic,ward,Aiyewa,North Central,Kogi,Kabba/Bunu,Aiyewa,,21,62,45,19,18,7,0,17,25,1,1.8
+2024/2025,Male,ALL,NECO,College of Education,ward,Aiyewa,North Central,Kogi,Kabba/Bunu,Aiyewa,,17,49,36,15,14,6,0,13,20,1,1.8
+2024/2025,Male,ALL,NABTEB,University,ward,Aiyewa,North Central,Kogi,Kabba/Bunu,Aiyewa,,14,42,31,13,12,5,0,11,18,1,1.8
+2024/2025,Male,ALL,NABTEB,Polytechnic,ward,Aiyewa,North Central,Kogi,Kabba/Bunu,Aiyewa,,6,19,14,6,5,2,0,5,8,1,1.8
+2024/2025,Male,ALL,NABTEB,College of Education,ward,Aiyewa,North Central,Kogi,Kabba/Bunu,Aiyewa,,5,15,11,5,4,2,0,4,6,1,1.8
+2024/2025,Male,Disabled,WAEC,University,ward,Aiyewa,North Central,Kogi,Kabba/Bunu,Aiyewa,,6,19,14,6,5,2,0,5,8,1,1.8
+2024/2025,Male,Disabled,WAEC,Polytechnic,ward,Aiyewa,North Central,Kogi,Kabba/Bunu,Aiyewa,,3,9,6,3,2,1,0,3,3,1,1.8
+2024/2025,Male,Disabled,WAEC,College of Education,ward,Aiyewa,North Central,Kogi,Kabba/Bunu,Aiyewa,,2,7,5,2,2,1,0,2,3,0,1.8
+2024/2025,Male,Disabled,NECO,University,ward,Aiyewa,North Central,Kogi,Kabba/Bunu,Aiyewa,,3,9,6,3,3,1,0,3,3,0,1.8
+2024/2025,Male,Disabled,NECO,Polytechnic,ward,Aiyewa,North Central,Kogi,Kabba/Bunu,Aiyewa,,1,4,3,1,1,0,0,1,2,0,1.8
+2024/2025,Male,Disabled,NECO,College of Education,ward,Aiyewa,North Central,Kogi,Kabba/Bunu,Aiyewa,,1,3,2,1,1,0,0,1,1,0,1.8
+2024/2025,Male,Disabled,NABTEB,University,ward,Aiyewa,North Central,Kogi,Kabba/Bunu,Aiyewa,,1,3,2,1,1,0,0,1,1,0,1.8
+2024/2025,Male,Disabled,NABTEB,Polytechnic,ward,Aiyewa,North Central,Kogi,Kabba/Bunu,Aiyewa,,0,1,1,0,0,0,0,0,1,0,1.8
+2024/2025,Male,Disabled,NABTEB,College of Education,ward,Aiyewa,North Central,Kogi,Kabba/Bunu,Aiyewa,,0,1,1,0,0,0,0,0,1,0,1.8
+2024/2025,Male,ALL,WAEC,University,ward,Ede,North Central,Kogi,Idah,Ede,,67,200,145,60,56,23,0,55,81,5,1.8
+2024/2025,Male,ALL,WAEC,Polytechnic,ward,Ede,North Central,Kogi,Idah,Ede,,31,91,66,27,25,11,0,25,37,2,1.8
+2024/2025,Male,ALL,WAEC,College of Education,ward,Ede,North Central,Kogi,Idah,Ede,,24,73,53,21,20,9,0,20,30,1,1.8
+2024/2025,Male,ALL,NECO,University,ward,Ede,North Central,Kogi,Idah,Ede,,31,93,68,28,25,11,0,25,38,3,1.8
+2024/2025,Male,ALL,NECO,Polytechnic,ward,Ede,North Central,Kogi,Idah,Ede,,14,42,31,13,12,5,0,11,18,1,1.8
+2024/2025,Male,ALL,NECO,College of Education,ward,Ede,North Central,Kogi,Idah,Ede,,11,34,25,10,10,4,0,9,15,0,1.8
+2024/2025,Male,ALL,NABTEB,University,ward,Ede,North Central,Kogi,Idah,Ede,,10,29,21,9,8,3,0,8,12,1,1.8
+2024/2025,Male,ALL,NABTEB,Polytechnic,ward,Ede,North Central,Kogi,Idah,Ede,,4,13,10,4,4,2,0,3,6,0,1.8
+2024/2025,Male,ALL,NABTEB,College of Education,ward,Ede,North Central,Kogi,Idah,Ede,,4,11,8,3,3,1,0,3,5,0,1.8
+2024/2025,Male,Disabled,WAEC,University,ward,Ede,North Central,Kogi,Idah,Ede,,4,13,9,4,4,2,0,4,5,0,1.8
+2024/2025,Male,Disabled,WAEC,Polytechnic,ward,Ede,North Central,Kogi,Idah,Ede,,2,6,4,2,2,1,0,2,2,0,1.8
+2024/2025,Male,Disabled,WAEC,College of Education,ward,Ede,North Central,Kogi,Idah,Ede,,2,5,3,1,1,0,0,2,2,0,1.8
+2024/2025,Male,Disabled,NECO,University,ward,Ede,North Central,Kogi,Idah,Ede,,2,6,4,2,2,1,0,2,2,0,1.8
+2024/2025,Male,Disabled,NECO,Polytechnic,ward,Ede,North Central,Kogi,Idah,Ede,,1,3,2,1,1,0,0,1,1,0,1.8
+2024/2025,Male,Disabled,NECO,College of Education,ward,Ede,North Central,Kogi,Idah,Ede,,1,2,2,1,1,0,0,0,1,0,1.8
+2024/2025,Male,Disabled,NABTEB,University,ward,Ede,North Central,Kogi,Idah,Ede,,1,2,1,1,1,0,0,1,0,0,1.8
+2024/2025,Male,Disabled,NABTEB,Polytechnic,ward,Ede,North Central,Kogi,Idah,Ede,,0,1,1,0,0,0,0,0,1,0,1.8
+2024/2025,Male,Disabled,NABTEB,College of Education,ward,Ede,North Central,Kogi,Idah,Ede,,0,1,0,0,0,0,0,1,0,0,1.8
+2024/2025,Male,ALL,WAEC,University,ward,Ega,North Central,Kogi,Idah,Ega,,40,117,85,35,32,14,0,32,48,3,1.8
+2024/2025,Male,ALL,WAEC,Polytechnic,ward,Ega,North Central,Kogi,Idah,Ega,,18,53,39,16,15,6,0,14,22,1,1.8
+2024/2025,Male,ALL,WAEC,College of Education,ward,Ega,North Central,Kogi,Idah,Ega,,14,43,31,13,12,5,0,12,18,1,1.8
+2024/2025,Male,ALL,NECO,University,ward,Ega,North Central,Kogi,Idah,Ega,,19,55,40,17,16,7,0,15,22,1,1.8
+2024/2025,Male,ALL,NECO,Polytechnic,ward,Ega,North Central,Kogi,Idah,Ega,,8,25,18,8,7,3,0,7,10,1,1.8
+2024/2025,Male,ALL,NECO,College of Education,ward,Ega,North Central,Kogi,Idah,Ega,,7,20,14,6,6,2,0,6,8,0,1.8
+2024/2025,Male,ALL,NABTEB,University,ward,Ega,North Central,Kogi,Idah,Ega,,6,17,12,5,5,2,0,5,7,0,1.8
+2024/2025,Male,ALL,NABTEB,Polytechnic,ward,Ega,North Central,Kogi,Idah,Ega,,3,8,6,2,2,1,0,2,4,0,1.8
+2024/2025,Male,ALL,NABTEB,College of Education,ward,Ega,North Central,Kogi,Idah,Ega,,2,6,4,2,2,1,0,2,2,0,1.8
+2024/2025,Male,Disabled,WAEC,University,ward,Ega,North Central,Kogi,Idah,Ega,,3,8,6,2,2,1,0,2,4,0,1.8
+2024/2025,Male,Disabled,WAEC,Polytechnic,ward,Ega,North Central,Kogi,Idah,Ega,,1,3,3,1,1,0,0,0,2,0,1.8
+2024/2025,Male,Disabled,WAEC,College of Education,ward,Ega,North Central,Kogi,Idah,Ega,,1,3,2,1,1,0,0,1,1,0,1.8
+2024/2025,Male,Disabled,NECO,University,ward,Ega,North Central,Kogi,Idah,Ega,,1,4,3,1,1,0,0,1,2,0,1.8
+2024/2025,Male,Disabled,NECO,Polytechnic,ward,Ega,North Central,Kogi,Idah,Ega,,1,2,1,0,0,0,0,1,1,0,1.8
+2024/2025,Male,Disabled,NECO,College of Education,ward,Ega,North Central,Kogi,Idah,Ega,,0,1,1,0,0,0,0,0,1,0,1.8
+2024/2025,Male,Disabled,NABTEB,University,ward,Ega,North Central,Kogi,Idah,Ega,,0,1,1,0,0,0,0,0,1,0,1.8
+2024/2025,Male,Disabled,NABTEB,Polytechnic,ward,Ega,North Central,Kogi,Idah,Ega,,0,1,0,0,0,0,0,1,0,0,1.8
+2024/2025,Male,Disabled,NABTEB,College of Education,ward,Ega,North Central,Kogi,Idah,Ega,,0,0,0,0,0,0,0,0,0,0,1.8
+2024/2025,Male,ALL,WAEC,University,ward,Ichala,North Central,Kogi,Idah,Ichala,,100,297,215,89,82,34,0,82,121,7,1.8
+2024/2025,Male,ALL,WAEC,Polytechnic,ward,Ichala,North Central,Kogi,Idah,Ichala,,45,135,98,41,37,16,0,37,55,4,1.8
+2024/2025,Male,ALL,WAEC,College of Education,ward,Ichala,North Central,Kogi,Idah,Ichala,,36,108,78,32,30,13,0,30,44,2,1.8
+2024/2025,Male,ALL,NECO,University,ward,Ichala,North Central,Kogi,Idah,Ichala,,47,139,101,42,38,16,0,38,57,4,1.8
+2024/2025,Male,ALL,NECO,Polytechnic,ward,Ichala,North Central,Kogi,Idah,Ichala,,21,63,46,19,18,7,0,17,26,1,1.8
+2024/2025,Male,ALL,NECO,College of Education,ward,Ichala,North Central,Kogi,Idah,Ichala,,17,50,37,16,14,6,0,13,20,2,1.8
+2024/2025,Male,ALL,NABTEB,University,ward,Ichala,North Central,Kogi,Idah,Ichala,,15,43,31,13,12,5,0,12,18,1,1.8
+2024/2025,Male,ALL,NABTEB,Polytechnic,ward,Ichala,North Central,Kogi,Idah,Ichala,,7,20,14,6,6,2,0,6,8,0,1.8
+2024/2025,Male,ALL,NABTEB,College of Education,ward,Ichala,North Central,Kogi,Idah,Ichala,,5,16,11,5,4,2,0,5,6,1,1.8
+2024/2025,Male,Disabled,WAEC,University,ward,Ichala,North Central,Kogi,Idah,Ichala,,6,19,14,6,5,2,0,5,8,1,1.8
+2024/2025,Male,Disabled,WAEC,Polytechnic,ward,Ichala,North Central,Kogi,Idah,Ichala,,3,9,6,3,2,1,0,3,3,1,1.8
+2024/2025,Male,Disabled,WAEC,College of Education,ward,Ichala,North Central,Kogi,Idah,Ichala,,2,7,5,2,2,1,0,2,3,0,1.8
+2024/2025,Male,Disabled,NECO,University,ward,Ichala,North Central,Kogi,Idah,Ichala,,3,9,7,3,3,1,0,2,4,0,1.8
+2024/2025,Male,Disabled,NECO,Polytechnic,ward,Ichala,North Central,Kogi,Idah,Ichala,,1,4,3,1,1,0,0,1,2,0,1.8
+2024/2025,Male,Disabled,NECO,College of Education,ward,Ichala,North Central,Kogi,Idah,Ichala,,1,3,2,1,1,0,0,1,1,0,1.8
+2024/2025,Male,Disabled,NABTEB,University,ward,Ichala,North Central,Kogi,Idah,Ichala,,1,3,2,1,1,0,0,1,1,0,1.8
+2024/2025,Male,Disabled,NABTEB,Polytechnic,ward,Ichala,North Central,Kogi,Idah,Ichala,,0,1,1,0,0,0,0,0,1,0,1.8
+2024/2025,Male,Disabled,NABTEB,College of Education,ward,Ichala,North Central,Kogi,Idah,Ichala,,0,1,1,0,0,0,0,0,1,0,1.8
+2024/2025,Male,ALL,WAEC,University,ward,Ankpa I,North Central,Kogi,Ankpa,Ankpa I,,99,294,213,89,82,34,0,81,119,7,1.8
+2024/2025,Male,ALL,WAEC,Polytechnic,ward,Ankpa I,North Central,Kogi,Ankpa,Ankpa I,,45,134,97,40,37,16,0,37,55,3,1.8
+2024/2025,Male,ALL,WAEC,College of Education,ward,Ankpa I,North Central,Kogi,Ankpa,Ankpa I,,36,107,78,32,29,12,0,29,44,3,1.8
+2024/2025,Male,ALL,NECO,University,ward,Ankpa I,North Central,Kogi,Ankpa,Ankpa I,,46,138,100,41,38,16,0,38,57,3,1.8
+2024/2025,Male,ALL,NECO,Polytechnic,ward,Ankpa I,North Central,Kogi,Ankpa,Ankpa I,,21,63,45,19,18,7,0,18,25,1,1.8
+2024/2025,Male,ALL,NECO,College of Education,ward,Ankpa I,North Central,Kogi,Ankpa,Ankpa I,,17,50,36,15,14,6,0,14,20,1,1.8
+2024/2025,Male,ALL,NABTEB,University,ward,Ankpa I,North Central,Kogi,Ankpa,Ankpa I,,14,43,31,13,12,5,0,12,18,1,1.8
+2024/2025,Male,ALL,NABTEB,Polytechnic,ward,Ankpa I,North Central,Kogi,Ankpa,Ankpa I,,7,19,14,6,6,2,0,5,8,0,1.8
+2024/2025,Male,ALL,NABTEB,College of Education,ward,Ankpa I,North Central,Kogi,Ankpa,Ankpa I,,5,16,11,5,4,2,0,5,6,1,1.8
+2024/2025,Male,Disabled,WAEC,University,ward,Ankpa I,North Central,Kogi,Ankpa,Ankpa I,,6,19,14,6,5,2,0,5,8,1,1.8
+2024/2025,Male,Disabled,WAEC,Polytechnic,ward,Ankpa I,North Central,Kogi,Ankpa,Ankpa I,,3,9,6,3,2,1,0,3,3,1,1.8
+2024/2025,Male,Disabled,WAEC,College of Education,ward,Ankpa I,North Central,Kogi,Ankpa,Ankpa I,,2,7,5,2,2,1,0,2,3,0,1.8
+2024/2025,Male,Disabled,NECO,University,ward,Ankpa I,North Central,Kogi,Ankpa,Ankpa I,,3,9,6,3,3,1,0,3,3,0,1.8
+2024/2025,Male,Disabled,NECO,Polytechnic,ward,Ankpa I,North Central,Kogi,Ankpa,Ankpa I,,1,4,3,1,1,0,0,1,2,0,1.8
+2024/2025,Male,Disabled,NECO,College of Education,ward,Ankpa I,North Central,Kogi,Ankpa,Ankpa I,,1,3,2,1,1,0,0,1,1,0,1.8
+2024/2025,Male,Disabled,NABTEB,University,ward,Ankpa I,North Central,Kogi,Ankpa,Ankpa I,,1,3,2,1,1,0,0,1,1,0,1.8
+2024/2025,Male,Disabled,NABTEB,Polytechnic,ward,Ankpa I,North Central,Kogi,Ankpa,Ankpa I,,0,1,1,0,0,0,0,0,1,0,1.8
+2024/2025,Male,Disabled,NABTEB,College of Education,ward,Ankpa I,North Central,Kogi,Ankpa,Ankpa I,,0,1,1,0,0,0,0,0,1,0,1.8
+2024/2025,Male,ALL,WAEC,University,ward,Ankpa II,North Central,Kogi,Ankpa,Ankpa II,,117,347,252,104,97,41,0,95,141,8,1.8
+2024/2025,Male,ALL,WAEC,Polytechnic,ward,Ankpa II,North Central,Kogi,Ankpa,Ankpa II,,53,158,115,48,44,18,0,43,64,4,1.8
+2024/2025,Male,ALL,WAEC,College of Education,ward,Ankpa II,North Central,Kogi,Ankpa,Ankpa II,,43,126,92,38,35,15,0,34,52,3,1.8
+2024/2025,Male,ALL,NECO,University,ward,Ankpa II,North Central,Kogi,Ankpa,Ankpa II,,55,162,118,49,45,19,0,44,66,4,1.8
+2024/2025,Male,ALL,NECO,Polytechnic,ward,Ankpa II,North Central,Kogi,Ankpa,Ankpa II,,25,74,54,22,20,9,0,20,30,2,1.8
+2024/2025,Male,ALL,NECO,College of Education,ward,Ankpa II,North Central,Kogi,Ankpa,Ankpa II,,20,59,43,18,17,7,0,16,24,1,1.8
+2024/2025,Male,ALL,NABTEB,University,ward,Ankpa II,North Central,Kogi,Ankpa,Ankpa II,,17,50,37,16,14,6,0,13,20,2,1.8
+2024/2025,Male,ALL,NABTEB,Polytechnic,ward,Ankpa II,North Central,Kogi,Ankpa,Ankpa II,,8,23,17,7,7,3,0,6,10,0,1.8
+2024/2025,Male,ALL,NABTEB,College of Education,ward,Ankpa II,North Central,Kogi,Ankpa,Ankpa II,,6,18,13,6,5,2,0,5,7,1,1.8
+2024/2025,Male,Disabled,WAEC,University,ward,Ankpa II,North Central,Kogi,Ankpa,Ankpa II,,8,23,16,7,6,2,0,7,9,1,1.8
+2024/2025,Male,Disabled,WAEC,Polytechnic,ward,Ankpa II,North Central,Kogi,Ankpa,Ankpa II,,3,10,7,3,3,1,0,3,4,0,1.8
+2024/2025,Male,Disabled,WAEC,College of Education,ward,Ankpa II,North Central,Kogi,Ankpa,Ankpa II,,3,8,6,3,2,1,0,2,3,1,1.8
+2024/2025,Male,Disabled,NECO,University,ward,Ankpa II,North Central,Kogi,Ankpa,Ankpa II,,4,11,8,3,3,1,0,3,5,0,1.8
+2024/2025,Male,Disabled,NECO,Polytechnic,ward,Ankpa II,North Central,Kogi,Ankpa,Ankpa II,,2,5,3,1,1,0,0,2,2,0,1.8
+2024/2025,Male,Disabled,NECO,College of Education,ward,Ankpa II,North Central,Kogi,Ankpa,Ankpa II,,1,4,3,1,1,0,0,1,2,0,1.8
+2024/2025,Male,Disabled,NABTEB,University,ward,Ankpa II,North Central,Kogi,Ankpa,Ankpa II,,1,3,2,1,1,0,0,1,1,0,1.8
+2024/2025,Male,Disabled,NABTEB,Polytechnic,ward,Ankpa II,North Central,Kogi,Ankpa,Ankpa II,,1,1,1,0,0,0,0,0,1,0,1.8
+2024/2025,Male,Disabled,NABTEB,College of Education,ward,Ankpa II,North Central,Kogi,Ankpa,Ankpa II,,0,1,1,0,0,0,0,0,1,0,1.8
+2024/2025,Male,ALL,WAEC,University,ward,Ankpa Suburb I,North Central,Kogi,Ankpa,Ankpa Suburb I,,112,332,241,100,92,39,0,91,136,8,1.8
+2024/2025,Male,ALL,WAEC,Polytechnic,ward,Ankpa Suburb I,North Central,Kogi,Ankpa,Ankpa Suburb I,,51,151,110,45,42,18,0,41,62,3,1.8
+2024/2025,Male,ALL,WAEC,College of Education,ward,Ankpa Suburb I,North Central,Kogi,Ankpa,Ankpa Suburb I,,41,121,88,36,33,14,0,33,50,3,1.8
+2024/2025,Male,ALL,NECO,University,ward,Ankpa Suburb I,North Central,Kogi,Ankpa,Ankpa Suburb I,,52,155,113,47,43,18,0,42,63,4,1.8
+2024/2025,Male,ALL,NECO,Polytechnic,ward,Ankpa Suburb I,North Central,Kogi,Ankpa,Ankpa Suburb I,,24,71,51,21,20,8,0,20,28,2,1.8
+2024/2025,Male,ALL,NECO,College of Education,ward,Ankpa Suburb I,North Central,Kogi,Ankpa,Ankpa Suburb I,,19,56,41,17,16,7,0,15,23,1,1.8
+2024/2025,Male,ALL,NABTEB,University,ward,Ankpa Suburb I,North Central,Kogi,Ankpa,Ankpa Suburb I,,16,48,35,15,14,6,0,13,20,1,1.8
+2024/2025,Male,ALL,NABTEB,Polytechnic,ward,Ankpa Suburb I,North Central,Kogi,Ankpa,Ankpa Suburb I,,7,22,16,7,6,2,0,6,9,1,1.8
+2024/2025,Male,ALL,NABTEB,College of Education,ward,Ankpa Suburb I,North Central,Kogi,Ankpa,Ankpa Suburb I,,6,18,13,5,5,2,0,5,8,0,1.8
+2024/2025,Male,Disabled,WAEC,University,ward,Ankpa Suburb I,North Central,Kogi,Ankpa,Ankpa Suburb I,,7,22,16,7,6,2,0,6,9,1,1.8
+2024/2025,Male,Disabled,WAEC,Polytechnic,ward,Ankpa Suburb I,North Central,Kogi,Ankpa,Ankpa Suburb I,,3,10,7,3,3,1,0,3,4,0,1.8
+2024/2025,Male,Disabled,WAEC,College of Education,ward,Ankpa Suburb I,North Central,Kogi,Ankpa,Ankpa Suburb I,,3,8,6,2,2,1,0,2,4,0,1.8
+2024/2025,Male,Disabled,NECO,University,ward,Ankpa Suburb I,North Central,Kogi,Ankpa,Ankpa Suburb I,,3,10,7,3,3,1,0,3,4,0,1.8
+2024/2025,Male,Disabled,NECO,Polytechnic,ward,Ankpa Suburb I,North Central,Kogi,Ankpa,Ankpa Suburb I,,2,5,3,1,1,0,0,2,2,0,1.8
+2024/2025,Male,Disabled,NECO,College of Education,ward,Ankpa Suburb I,North Central,Kogi,Ankpa,Ankpa Suburb I,,1,4,3,1,1,0,0,1,2,0,1.8
+2024/2025,Male,Disabled,NABTEB,University,ward,Ankpa Suburb I,North Central,Kogi,Ankpa,Ankpa Suburb I,,1,3,2,1,1,0,0,1,1,0,1.8
+2024/2025,Male,Disabled,NABTEB,Polytechnic,ward,Ankpa Suburb I,North Central,Kogi,Ankpa,Ankpa Suburb I,,0,1,1,0,0,0,0,0,1,0,1.8
+2024/2025,Male,Disabled,NABTEB,College of Education,ward,Ankpa Suburb I,North Central,Kogi,Ankpa,Ankpa Suburb I,,0,1,1,0,0,0,0,0,1,0,1.8

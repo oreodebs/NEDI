@@ -1,0 +1,1441 @@
+session,gender,disability,school_type,school_level,class_grade,qualification_group,qualification_status,loc_level,loc_label,zone,state,lga,ward,school,student_count,teacher_count,pupil_teacher_ratio
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Akoko North East,South West,Ondo,Akoko North East,,,2152,67,32.1194
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Akoko North East,South West,Ondo,Akoko North East,,,138,4,34.5
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Akoko North East,South West,Ondo,Akoko North East,,,756,18,42.0
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Akoko North East,South West,Ondo,Akoko North East,,,51,1,51.0
+2024/2025,Female,ALL,Public,JSS,,Qualified,Qualified,lga,Akoko North East,South West,Ondo,Akoko North East,,,668,18,37.1111
+2024/2025,Female,Disabled,Public,JSS,,Qualified,Qualified,lga,Akoko North East,South West,Ondo,Akoko North East,,,41,1,41.0
+2024/2025,Female,ALL,Public,JSS,,Unqualified,Unqualified,lga,Akoko North East,South West,Ondo,Akoko North East,,,235,7,33.5714
+2024/2025,Female,Disabled,Public,JSS,,Unqualified,Unqualified,lga,Akoko North East,South West,Ondo,Akoko North East,,,14,0,0.0
+2024/2025,Female,ALL,Public,SSS,,Qualified,Qualified,lga,Akoko North East,South West,Ondo,Akoko North East,,,631,17,37.1176
+2024/2025,Female,Disabled,Public,SSS,,Qualified,Qualified,lga,Akoko North East,South West,Ondo,Akoko North East,,,41,1,41.0
+2024/2025,Female,ALL,Public,SSS,,Unqualified,Unqualified,lga,Akoko North East,South West,Ondo,Akoko North East,,,221,6,36.8333
+2024/2025,Female,Disabled,Public,SSS,,Unqualified,Unqualified,lga,Akoko North East,South West,Ondo,Akoko North East,,,14,0,0.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Akoko North East,South West,Ondo,Akoko North East,,,147,4,36.75
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Akoko North East,South West,Ondo,Akoko North East,,,9,0,0.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Akoko North East,South West,Ondo,Akoko North East,,,51,2,25.5
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Akoko North East,South West,Ondo,Akoko North East,,,5,0,0.0
+2024/2025,Female,ALL,Public,Vocational,,Qualified,Qualified,lga,Akoko North East,South West,Ondo,Akoko North East,,,111,3,37.0
+2024/2025,Female,Disabled,Public,Vocational,,Qualified,Qualified,lga,Akoko North East,South West,Ondo,Akoko North East,,,9,0,0.0
+2024/2025,Female,ALL,Public,Vocational,,Unqualified,Unqualified,lga,Akoko North East,South West,Ondo,Akoko North East,,,37,1,37.0
+2024/2025,Female,Disabled,Public,Vocational,,Unqualified,Unqualified,lga,Akoko North East,South West,Ondo,Akoko North East,,,5,0,0.0
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Akoko North East,South West,Ondo,Akoko North East,,,2318,74,31.3243
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Akoko North East,South West,Ondo,Akoko North East,,,152,5,30.4
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Akoko North East,South West,Ondo,Akoko North East,,,816,18,45.3333
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Akoko North East,South West,Ondo,Akoko North East,,,55,1,55.0
+2024/2025,Male,ALL,Public,JSS,,Qualified,Qualified,lga,Akoko North East,South West,Ondo,Akoko North East,,,719,18,39.9444
+2024/2025,Male,Disabled,Public,JSS,,Qualified,Qualified,lga,Akoko North East,South West,Ondo,Akoko North East,,,46,1,46.0
+2024/2025,Male,ALL,Public,JSS,,Unqualified,Unqualified,lga,Akoko North East,South West,Ondo,Akoko North East,,,253,7,36.1429
+2024/2025,Male,Disabled,Public,JSS,,Unqualified,Unqualified,lga,Akoko North East,South West,Ondo,Akoko North East,,,18,1,18.0
+2024/2025,Male,ALL,Public,SSS,,Qualified,Qualified,lga,Akoko North East,South West,Ondo,Akoko North East,,,682,15,45.4667
+2024/2025,Male,Disabled,Public,SSS,,Qualified,Qualified,lga,Akoko North East,South West,Ondo,Akoko North East,,,46,1,46.0
+2024/2025,Male,ALL,Public,SSS,,Unqualified,Unqualified,lga,Akoko North East,South West,Ondo,Akoko North East,,,240,7,34.2857
+2024/2025,Male,Disabled,Public,SSS,,Unqualified,Unqualified,lga,Akoko North East,South West,Ondo,Akoko North East,,,14,0,0.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Akoko North East,South West,Ondo,Akoko North East,,,161,4,40.25
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Akoko North East,South West,Ondo,Akoko North East,,,9,0,0.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Akoko North East,South West,Ondo,Akoko North East,,,55,2,27.5
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Akoko North East,South West,Ondo,Akoko North East,,,5,0,0.0
+2024/2025,Male,ALL,Public,Vocational,,Qualified,Qualified,lga,Akoko North East,South West,Ondo,Akoko North East,,,120,3,40.0
+2024/2025,Male,Disabled,Public,Vocational,,Qualified,Qualified,lga,Akoko North East,South West,Ondo,Akoko North East,,,9,0,0.0
+2024/2025,Male,ALL,Public,Vocational,,Unqualified,Unqualified,lga,Akoko North East,South West,Ondo,Akoko North East,,,41,1,41.0
+2024/2025,Male,Disabled,Public,Vocational,,Unqualified,Unqualified,lga,Akoko North East,South West,Ondo,Akoko North East,,,5,0,0.0
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Akoko North East,South West,Ondo,Akoko North East,,,3428,90,38.0889
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Akoko North East,South West,Ondo,Akoko North East,,,221,6,36.8333
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Akoko North East,South West,Ondo,Akoko North East,,,1203,45,26.7333
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Akoko North East,South West,Ondo,Akoko North East,,,78,3,26.0
+2024/2025,Female,ALL,Private,JSS,,Qualified,Qualified,lga,Akoko North East,South West,Ondo,Akoko North East,,,1064,30,35.4667
+2024/2025,Female,Disabled,Private,JSS,,Qualified,Qualified,lga,Akoko North East,South West,Ondo,Akoko North East,,,69,2,34.5
+2024/2025,Female,ALL,Private,JSS,,Unqualified,Unqualified,lga,Akoko North East,South West,Ondo,Akoko North East,,,373,15,24.8667
+2024/2025,Female,Disabled,Private,JSS,,Unqualified,Unqualified,lga,Akoko North East,South West,Ondo,Akoko North East,,,23,1,23.0
+2024/2025,Female,ALL,Private,SSS,,Qualified,Qualified,lga,Akoko North East,South West,Ondo,Akoko North East,,,1005,27,37.2222
+2024/2025,Female,Disabled,Private,SSS,,Qualified,Qualified,lga,Akoko North East,South West,Ondo,Akoko North East,,,65,2,32.5
+2024/2025,Female,ALL,Private,SSS,,Unqualified,Unqualified,lga,Akoko North East,South West,Ondo,Akoko North East,,,355,13,27.3077
+2024/2025,Female,Disabled,Private,SSS,,Unqualified,Unqualified,lga,Akoko North East,South West,Ondo,Akoko North East,,,23,1,23.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Akoko North East,South West,Ondo,Akoko North East,,,235,6,39.1667
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Akoko North East,South West,Ondo,Akoko North East,,,14,0,0.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Akoko North East,South West,Ondo,Akoko North East,,,83,2,41.5
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Akoko North East,South West,Ondo,Akoko North East,,,5,0,0.0
+2024/2025,Female,ALL,Private,Vocational,,Qualified,Qualified,lga,Akoko North East,South West,Ondo,Akoko North East,,,175,6,29.1667
+2024/2025,Female,Disabled,Private,Vocational,,Qualified,Qualified,lga,Akoko North East,South West,Ondo,Akoko North East,,,9,0,0.0
+2024/2025,Female,ALL,Private,Vocational,,Unqualified,Unqualified,lga,Akoko North East,South West,Ondo,Akoko North East,,,65,3,21.6667
+2024/2025,Female,Disabled,Private,Vocational,,Unqualified,Unqualified,lga,Akoko North East,South West,Ondo,Akoko North East,,,5,0,0.0
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Akoko North East,South West,Ondo,Akoko North East,,,2359,62,38.0484
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Akoko North East,South West,Ondo,Akoko North East,,,152,4,38.0
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Akoko North East,South West,Ondo,Akoko North East,,,829,22,37.6818
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Akoko North East,South West,Ondo,Akoko North East,,,55,1,55.0
+2024/2025,Male,ALL,Private,JSS,,Qualified,Qualified,lga,Akoko North East,South West,Ondo,Akoko North East,,,733,20,36.65
+2024/2025,Male,Disabled,Private,JSS,,Qualified,Qualified,lga,Akoko North East,South West,Ondo,Akoko North East,,,46,1,46.0
+2024/2025,Male,ALL,Private,JSS,,Unqualified,Unqualified,lga,Akoko North East,South West,Ondo,Akoko North East,,,258,8,32.25
+2024/2025,Male,Disabled,Private,JSS,,Unqualified,Unqualified,lga,Akoko North East,South West,Ondo,Akoko North East,,,18,1,18.0
+2024/2025,Male,ALL,Private,SSS,,Qualified,Qualified,lga,Akoko North East,South West,Ondo,Akoko North East,,,691,19,36.3684
+2024/2025,Male,Disabled,Private,SSS,,Qualified,Qualified,lga,Akoko North East,South West,Ondo,Akoko North East,,,46,1,46.0
+2024/2025,Male,ALL,Private,SSS,,Unqualified,Unqualified,lga,Akoko North East,South West,Ondo,Akoko North East,,,244,8,30.5
+2024/2025,Male,Disabled,Private,SSS,,Unqualified,Unqualified,lga,Akoko North East,South West,Ondo,Akoko North East,,,14,0,0.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Akoko North East,South West,Ondo,Akoko North East,,,161,5,32.2
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Akoko North East,South West,Ondo,Akoko North East,,,9,0,0.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Akoko North East,South West,Ondo,Akoko North East,,,55,2,27.5
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Akoko North East,South West,Ondo,Akoko North East,,,5,0,0.0
+2024/2025,Male,ALL,Private,Vocational,,Qualified,Qualified,lga,Akoko North East,South West,Ondo,Akoko North East,,,120,4,30.0
+2024/2025,Male,Disabled,Private,Vocational,,Qualified,Qualified,lga,Akoko North East,South West,Ondo,Akoko North East,,,9,0,0.0
+2024/2025,Male,ALL,Private,Vocational,,Unqualified,Unqualified,lga,Akoko North East,South West,Ondo,Akoko North East,,,41,1,41.0
+2024/2025,Male,Disabled,Private,Vocational,,Unqualified,Unqualified,lga,Akoko North East,South West,Ondo,Akoko North East,,,5,0,0.0
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Akoko North West,South West,Ondo,Akoko North West,,,1276,40,31.9
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Akoko North West,South West,Ondo,Akoko North West,,,82,3,27.3333
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Akoko North West,South West,Ondo,Akoko North West,,,448,11,40.7273
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Akoko North West,South West,Ondo,Akoko North West,,,30,1,30.0
+2024/2025,Female,ALL,Public,JSS,,Qualified,Qualified,lga,Akoko North West,South West,Ondo,Akoko North West,,,396,11,36.0
+2024/2025,Female,Disabled,Public,JSS,,Qualified,Qualified,lga,Akoko North West,South West,Ondo,Akoko North West,,,25,1,25.0
+2024/2025,Female,ALL,Public,JSS,,Unqualified,Unqualified,lga,Akoko North West,South West,Ondo,Akoko North West,,,139,4,34.75
+2024/2025,Female,Disabled,Public,JSS,,Unqualified,Unqualified,lga,Akoko North West,South West,Ondo,Akoko North West,,,8,0,0.0
+2024/2025,Female,ALL,Public,SSS,,Qualified,Qualified,lga,Akoko North West,South West,Ondo,Akoko North West,,,374,10,37.4
+2024/2025,Female,Disabled,Public,SSS,,Qualified,Qualified,lga,Akoko North West,South West,Ondo,Akoko North West,,,25,1,25.0
+2024/2025,Female,ALL,Public,SSS,,Unqualified,Unqualified,lga,Akoko North West,South West,Ondo,Akoko North West,,,131,3,43.6667
+2024/2025,Female,Disabled,Public,SSS,,Unqualified,Unqualified,lga,Akoko North West,South West,Ondo,Akoko North West,,,8,0,0.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Akoko North West,South West,Ondo,Akoko North West,,,87,2,43.5
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Akoko North West,South West,Ondo,Akoko North West,,,5,0,0.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Akoko North West,South West,Ondo,Akoko North West,,,30,1,30.0
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Akoko North West,South West,Ondo,Akoko North West,,,3,0,0.0
+2024/2025,Female,ALL,Public,Vocational,,Qualified,Qualified,lga,Akoko North West,South West,Ondo,Akoko North West,,,66,2,33.0
+2024/2025,Female,Disabled,Public,Vocational,,Qualified,Qualified,lga,Akoko North West,South West,Ondo,Akoko North West,,,5,0,0.0
+2024/2025,Female,ALL,Public,Vocational,,Unqualified,Unqualified,lga,Akoko North West,South West,Ondo,Akoko North West,,,22,1,22.0
+2024/2025,Female,Disabled,Public,Vocational,,Unqualified,Unqualified,lga,Akoko North West,South West,Ondo,Akoko North West,,,3,0,0.0
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Akoko North West,South West,Ondo,Akoko North West,,,1374,44,31.2273
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Akoko North West,South West,Ondo,Akoko North West,,,90,3,30.0
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Akoko North West,South West,Ondo,Akoko North West,,,483,11,43.9091
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Akoko North West,South West,Ondo,Akoko North West,,,33,1,33.0
+2024/2025,Male,ALL,Public,JSS,,Qualified,Qualified,lga,Akoko North West,South West,Ondo,Akoko North West,,,426,11,38.7273
+2024/2025,Male,Disabled,Public,JSS,,Qualified,Qualified,lga,Akoko North West,South West,Ondo,Akoko North West,,,27,1,27.0
+2024/2025,Male,ALL,Public,JSS,,Unqualified,Unqualified,lga,Akoko North West,South West,Ondo,Akoko North West,,,150,4,37.5
+2024/2025,Male,Disabled,Public,JSS,,Unqualified,Unqualified,lga,Akoko North West,South West,Ondo,Akoko North West,,,11,0,0.0
+2024/2025,Male,ALL,Public,SSS,,Qualified,Qualified,lga,Akoko North West,South West,Ondo,Akoko North West,,,404,9,44.8889
+2024/2025,Male,Disabled,Public,SSS,,Qualified,Qualified,lga,Akoko North West,South West,Ondo,Akoko North West,,,27,1,27.0
+2024/2025,Male,ALL,Public,SSS,,Unqualified,Unqualified,lga,Akoko North West,South West,Ondo,Akoko North West,,,142,4,35.5
+2024/2025,Male,Disabled,Public,SSS,,Unqualified,Unqualified,lga,Akoko North West,South West,Ondo,Akoko North West,,,8,0,0.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Akoko North West,South West,Ondo,Akoko North West,,,96,2,48.0
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Akoko North West,South West,Ondo,Akoko North West,,,5,0,0.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Akoko North West,South West,Ondo,Akoko North West,,,33,1,33.0
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Akoko North West,South West,Ondo,Akoko North West,,,3,0,0.0
+2024/2025,Male,ALL,Public,Vocational,,Qualified,Qualified,lga,Akoko North West,South West,Ondo,Akoko North West,,,71,2,35.5
+2024/2025,Male,Disabled,Public,Vocational,,Qualified,Qualified,lga,Akoko North West,South West,Ondo,Akoko North West,,,5,0,0.0
+2024/2025,Male,ALL,Public,Vocational,,Unqualified,Unqualified,lga,Akoko North West,South West,Ondo,Akoko North West,,,25,1,25.0
+2024/2025,Male,Disabled,Public,Vocational,,Unqualified,Unqualified,lga,Akoko North West,South West,Ondo,Akoko North West,,,3,0,0.0
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Akoko North West,South West,Ondo,Akoko North West,,,2032,54,37.6296
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Akoko North West,South West,Ondo,Akoko North West,,,131,3,43.6667
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Akoko North West,South West,Ondo,Akoko North West,,,713,26,27.4231
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Akoko North West,South West,Ondo,Akoko North West,,,46,2,23.0
+2024/2025,Female,ALL,Private,JSS,,Qualified,Qualified,lga,Akoko North West,South West,Ondo,Akoko North West,,,631,18,35.0556
+2024/2025,Female,Disabled,Private,JSS,,Qualified,Qualified,lga,Akoko North West,South West,Ondo,Akoko North West,,,41,1,41.0
+2024/2025,Female,ALL,Private,JSS,,Unqualified,Unqualified,lga,Akoko North West,South West,Ondo,Akoko North West,,,221,9,24.5556
+2024/2025,Female,Disabled,Private,JSS,,Unqualified,Unqualified,lga,Akoko North West,South West,Ondo,Akoko North West,,,14,1,14.0
+2024/2025,Female,ALL,Private,SSS,,Qualified,Qualified,lga,Akoko North West,South West,Ondo,Akoko North West,,,595,16,37.1875
+2024/2025,Female,Disabled,Private,SSS,,Qualified,Qualified,lga,Akoko North West,South West,Ondo,Akoko North West,,,38,1,38.0
+2024/2025,Female,ALL,Private,SSS,,Unqualified,Unqualified,lga,Akoko North West,South West,Ondo,Akoko North West,,,210,8,26.25
+2024/2025,Female,Disabled,Private,SSS,,Unqualified,Unqualified,lga,Akoko North West,South West,Ondo,Akoko North West,,,14,0,0.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Akoko North West,South West,Ondo,Akoko North West,,,139,4,34.75
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Akoko North West,South West,Ondo,Akoko North West,,,8,0,0.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Akoko North West,South West,Ondo,Akoko North West,,,49,1,49.0
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Akoko North West,South West,Ondo,Akoko North West,,,3,0,0.0
+2024/2025,Female,ALL,Private,Vocational,,Qualified,Qualified,lga,Akoko North West,South West,Ondo,Akoko North West,,,104,4,26.0
+2024/2025,Female,Disabled,Private,Vocational,,Qualified,Qualified,lga,Akoko North West,South West,Ondo,Akoko North West,,,5,0,0.0
+2024/2025,Female,ALL,Private,Vocational,,Unqualified,Unqualified,lga,Akoko North West,South West,Ondo,Akoko North West,,,38,2,19.0
+2024/2025,Female,Disabled,Private,Vocational,,Unqualified,Unqualified,lga,Akoko North West,South West,Ondo,Akoko North West,,,3,0,0.0
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Akoko North West,South West,Ondo,Akoko North West,,,1399,37,37.8108
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Akoko North West,South West,Ondo,Akoko North West,,,90,2,45.0
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Akoko North West,South West,Ondo,Akoko North West,,,492,13,37.8462
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Akoko North West,South West,Ondo,Akoko North West,,,33,1,33.0
+2024/2025,Male,ALL,Private,JSS,,Qualified,Qualified,lga,Akoko North West,South West,Ondo,Akoko North West,,,434,12,36.1667
+2024/2025,Male,Disabled,Private,JSS,,Qualified,Qualified,lga,Akoko North West,South West,Ondo,Akoko North West,,,27,1,27.0
+2024/2025,Male,ALL,Private,JSS,,Unqualified,Unqualified,lga,Akoko North West,South West,Ondo,Akoko North West,,,153,4,38.25
+2024/2025,Male,Disabled,Private,JSS,,Unqualified,Unqualified,lga,Akoko North West,South West,Ondo,Akoko North West,,,11,0,0.0
+2024/2025,Male,ALL,Private,SSS,,Qualified,Qualified,lga,Akoko North West,South West,Ondo,Akoko North West,,,410,11,37.2727
+2024/2025,Male,Disabled,Private,SSS,,Qualified,Qualified,lga,Akoko North West,South West,Ondo,Akoko North West,,,27,1,27.0
+2024/2025,Male,ALL,Private,SSS,,Unqualified,Unqualified,lga,Akoko North West,South West,Ondo,Akoko North West,,,145,5,29.0
+2024/2025,Male,Disabled,Private,SSS,,Unqualified,Unqualified,lga,Akoko North West,South West,Ondo,Akoko North West,,,8,0,0.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Akoko North West,South West,Ondo,Akoko North West,,,96,3,32.0
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Akoko North West,South West,Ondo,Akoko North West,,,5,0,0.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Akoko North West,South West,Ondo,Akoko North West,,,33,1,33.0
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Akoko North West,South West,Ondo,Akoko North West,,,3,0,0.0
+2024/2025,Male,ALL,Private,Vocational,,Qualified,Qualified,lga,Akoko North West,South West,Ondo,Akoko North West,,,71,2,35.5
+2024/2025,Male,Disabled,Private,Vocational,,Qualified,Qualified,lga,Akoko North West,South West,Ondo,Akoko North West,,,5,0,0.0
+2024/2025,Male,ALL,Private,Vocational,,Unqualified,Unqualified,lga,Akoko North West,South West,Ondo,Akoko North West,,,25,1,25.0
+2024/2025,Male,Disabled,Private,Vocational,,Unqualified,Unqualified,lga,Akoko North West,South West,Ondo,Akoko North West,,,3,0,0.0
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Akoko South East,South West,Ondo,Akoko South East,,,304,9,33.7778
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Akoko South East,South West,Ondo,Akoko South East,,,20,1,20.0
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Akoko South East,South West,Ondo,Akoko South East,,,107,3,35.6667
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Akoko South East,South West,Ondo,Akoko South East,,,7,0,0.0
+2024/2025,Female,ALL,Public,JSS,,Qualified,Qualified,lga,Akoko South East,South West,Ondo,Akoko South East,,,95,3,31.6667
+2024/2025,Female,Disabled,Public,JSS,,Qualified,Qualified,lga,Akoko South East,South West,Ondo,Akoko South East,,,6,0,0.0
+2024/2025,Female,ALL,Public,JSS,,Unqualified,Unqualified,lga,Akoko South East,South West,Ondo,Akoko South East,,,33,1,33.0
+2024/2025,Female,Disabled,Public,JSS,,Unqualified,Unqualified,lga,Akoko South East,South West,Ondo,Akoko South East,,,2,0,0.0
+2024/2025,Female,ALL,Public,SSS,,Qualified,Qualified,lga,Akoko South East,South West,Ondo,Akoko South East,,,89,2,44.5
+2024/2025,Female,Disabled,Public,SSS,,Qualified,Qualified,lga,Akoko South East,South West,Ondo,Akoko South East,,,6,0,0.0
+2024/2025,Female,ALL,Public,SSS,,Unqualified,Unqualified,lga,Akoko South East,South West,Ondo,Akoko South East,,,31,1,31.0
+2024/2025,Female,Disabled,Public,SSS,,Unqualified,Unqualified,lga,Akoko South East,South West,Ondo,Akoko South East,,,2,0,0.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Akoko South East,South West,Ondo,Akoko South East,,,21,1,21.0
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Akoko South East,South West,Ondo,Akoko South East,,,1,0,0.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Akoko South East,South West,Ondo,Akoko South East,,,7,0,0.0
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Akoko South East,South West,Ondo,Akoko South East,,,1,0,0.0
+2024/2025,Female,ALL,Public,Vocational,,Qualified,Qualified,lga,Akoko South East,South West,Ondo,Akoko South East,,,16,0,0.0
+2024/2025,Female,Disabled,Public,Vocational,,Qualified,Qualified,lga,Akoko South East,South West,Ondo,Akoko South East,,,1,0,0.0
+2024/2025,Female,ALL,Public,Vocational,,Unqualified,Unqualified,lga,Akoko South East,South West,Ondo,Akoko South East,,,5,0,0.0
+2024/2025,Female,Disabled,Public,Vocational,,Unqualified,Unqualified,lga,Akoko South East,South West,Ondo,Akoko South East,,,1,0,0.0
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Akoko South East,South West,Ondo,Akoko South East,,,328,10,32.8
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Akoko South East,South West,Ondo,Akoko South East,,,22,1,22.0
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Akoko South East,South West,Ondo,Akoko South East,,,115,3,38.3333
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Akoko South East,South West,Ondo,Akoko South East,,,8,0,0.0
+2024/2025,Male,ALL,Public,JSS,,Qualified,Qualified,lga,Akoko South East,South West,Ondo,Akoko South East,,,102,3,34.0
+2024/2025,Male,Disabled,Public,JSS,,Qualified,Qualified,lga,Akoko South East,South West,Ondo,Akoko South East,,,7,0,0.0
+2024/2025,Male,ALL,Public,JSS,,Unqualified,Unqualified,lga,Akoko South East,South West,Ondo,Akoko South East,,,36,1,36.0
+2024/2025,Male,Disabled,Public,JSS,,Unqualified,Unqualified,lga,Akoko South East,South West,Ondo,Akoko South East,,,3,0,0.0
+2024/2025,Male,ALL,Public,SSS,,Qualified,Qualified,lga,Akoko South East,South West,Ondo,Akoko South East,,,96,2,48.0
+2024/2025,Male,Disabled,Public,SSS,,Qualified,Qualified,lga,Akoko South East,South West,Ondo,Akoko South East,,,7,0,0.0
+2024/2025,Male,ALL,Public,SSS,,Unqualified,Unqualified,lga,Akoko South East,South West,Ondo,Akoko South East,,,34,1,34.0
+2024/2025,Male,Disabled,Public,SSS,,Unqualified,Unqualified,lga,Akoko South East,South West,Ondo,Akoko South East,,,2,0,0.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Akoko South East,South West,Ondo,Akoko South East,,,23,1,23.0
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Akoko South East,South West,Ondo,Akoko South East,,,1,0,0.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Akoko South East,South West,Ondo,Akoko South East,,,8,0,0.0
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Akoko South East,South West,Ondo,Akoko South East,,,1,0,0.0
+2024/2025,Male,ALL,Public,Vocational,,Qualified,Qualified,lga,Akoko South East,South West,Ondo,Akoko South East,,,17,0,0.0
+2024/2025,Male,Disabled,Public,Vocational,,Qualified,Qualified,lga,Akoko South East,South West,Ondo,Akoko South East,,,1,0,0.0
+2024/2025,Male,ALL,Public,Vocational,,Unqualified,Unqualified,lga,Akoko South East,South West,Ondo,Akoko South East,,,6,0,0.0
+2024/2025,Male,Disabled,Public,Vocational,,Unqualified,Unqualified,lga,Akoko South East,South West,Ondo,Akoko South East,,,1,0,0.0
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Akoko South East,South West,Ondo,Akoko South East,,,485,13,37.3077
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Akoko South East,South West,Ondo,Akoko South East,,,31,1,31.0
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Akoko South East,South West,Ondo,Akoko South East,,,170,6,28.3333
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Akoko South East,South West,Ondo,Akoko South East,,,11,0,0.0
+2024/2025,Female,ALL,Private,JSS,,Qualified,Qualified,lga,Akoko South East,South West,Ondo,Akoko South East,,,151,4,37.75
+2024/2025,Female,Disabled,Private,JSS,,Qualified,Qualified,lga,Akoko South East,South West,Ondo,Akoko South East,,,10,0,0.0
+2024/2025,Female,ALL,Private,JSS,,Unqualified,Unqualified,lga,Akoko South East,South West,Ondo,Akoko South East,,,53,2,26.5
+2024/2025,Female,Disabled,Private,JSS,,Unqualified,Unqualified,lga,Akoko South East,South West,Ondo,Akoko South East,,,3,0,0.0
+2024/2025,Female,ALL,Private,SSS,,Qualified,Qualified,lga,Akoko South East,South West,Ondo,Akoko South East,,,142,4,35.5
+2024/2025,Female,Disabled,Private,SSS,,Qualified,Qualified,lga,Akoko South East,South West,Ondo,Akoko South East,,,9,0,0.0
+2024/2025,Female,ALL,Private,SSS,,Unqualified,Unqualified,lga,Akoko South East,South West,Ondo,Akoko South East,,,50,2,25.0
+2024/2025,Female,Disabled,Private,SSS,,Unqualified,Unqualified,lga,Akoko South East,South West,Ondo,Akoko South East,,,3,0,0.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Akoko South East,South West,Ondo,Akoko South East,,,33,1,33.0
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Akoko South East,South West,Ondo,Akoko South East,,,2,0,0.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Akoko South East,South West,Ondo,Akoko South East,,,12,0,0.0
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Akoko South East,South West,Ondo,Akoko South East,,,1,0,0.0
+2024/2025,Female,ALL,Private,Vocational,,Qualified,Qualified,lga,Akoko South East,South West,Ondo,Akoko South East,,,25,1,25.0
+2024/2025,Female,Disabled,Private,Vocational,,Qualified,Qualified,lga,Akoko South East,South West,Ondo,Akoko South East,,,1,0,0.0
+2024/2025,Female,ALL,Private,Vocational,,Unqualified,Unqualified,lga,Akoko South East,South West,Ondo,Akoko South East,,,9,0,0.0
+2024/2025,Female,Disabled,Private,Vocational,,Unqualified,Unqualified,lga,Akoko South East,South West,Ondo,Akoko South East,,,1,0,0.0
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Akoko South East,South West,Ondo,Akoko South East,,,334,9,37.1111
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Akoko South East,South West,Ondo,Akoko South East,,,22,1,22.0
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Akoko South East,South West,Ondo,Akoko South East,,,117,3,39.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Akoko South East,South West,Ondo,Akoko South East,,,8,0,0.0
+2024/2025,Male,ALL,Private,JSS,,Qualified,Qualified,lga,Akoko South East,South West,Ondo,Akoko South East,,,104,3,34.6667
+2024/2025,Male,Disabled,Private,JSS,,Qualified,Qualified,lga,Akoko South East,South West,Ondo,Akoko South East,,,7,0,0.0
+2024/2025,Male,ALL,Private,JSS,,Unqualified,Unqualified,lga,Akoko South East,South West,Ondo,Akoko South East,,,37,1,37.0
+2024/2025,Male,Disabled,Private,JSS,,Unqualified,Unqualified,lga,Akoko South East,South West,Ondo,Akoko South East,,,3,0,0.0
+2024/2025,Male,ALL,Private,SSS,,Qualified,Qualified,lga,Akoko South East,South West,Ondo,Akoko South East,,,98,3,32.6667
+2024/2025,Male,Disabled,Private,SSS,,Qualified,Qualified,lga,Akoko South East,South West,Ondo,Akoko South East,,,7,0,0.0
+2024/2025,Male,ALL,Private,SSS,,Unqualified,Unqualified,lga,Akoko South East,South West,Ondo,Akoko South East,,,35,1,35.0
+2024/2025,Male,Disabled,Private,SSS,,Unqualified,Unqualified,lga,Akoko South East,South West,Ondo,Akoko South East,,,2,0,0.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Akoko South East,South West,Ondo,Akoko South East,,,23,1,23.0
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Akoko South East,South West,Ondo,Akoko South East,,,1,0,0.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Akoko South East,South West,Ondo,Akoko South East,,,8,0,0.0
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Akoko South East,South West,Ondo,Akoko South East,,,1,0,0.0
+2024/2025,Male,ALL,Private,Vocational,,Qualified,Qualified,lga,Akoko South East,South West,Ondo,Akoko South East,,,17,1,17.0
+2024/2025,Male,Disabled,Private,Vocational,,Qualified,Qualified,lga,Akoko South East,South West,Ondo,Akoko South East,,,1,0,0.0
+2024/2025,Male,ALL,Private,Vocational,,Unqualified,Unqualified,lga,Akoko South East,South West,Ondo,Akoko South East,,,6,0,0.0
+2024/2025,Male,Disabled,Private,Vocational,,Unqualified,Unqualified,lga,Akoko South East,South West,Ondo,Akoko South East,,,1,0,0.0
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Akoko South West,South West,Ondo,Akoko South West,,,938,29,32.3448
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Akoko South West,South West,Ondo,Akoko South West,,,60,2,30.0
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Akoko South West,South West,Ondo,Akoko South West,,,330,8,41.25
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Akoko South West,South West,Ondo,Akoko South West,,,22,1,22.0
+2024/2025,Female,ALL,Public,JSS,,Qualified,Qualified,lga,Akoko South West,South West,Ondo,Akoko South West,,,291,8,36.375
+2024/2025,Female,Disabled,Public,JSS,,Qualified,Qualified,lga,Akoko South West,South West,Ondo,Akoko South West,,,18,0,0.0
+2024/2025,Female,ALL,Public,JSS,,Unqualified,Unqualified,lga,Akoko South West,South West,Ondo,Akoko South West,,,102,3,34.0
+2024/2025,Female,Disabled,Public,JSS,,Unqualified,Unqualified,lga,Akoko South West,South West,Ondo,Akoko South West,,,6,0,0.0
+2024/2025,Female,ALL,Public,SSS,,Qualified,Qualified,lga,Akoko South West,South West,Ondo,Akoko South West,,,275,7,39.2857
+2024/2025,Female,Disabled,Public,SSS,,Qualified,Qualified,lga,Akoko South West,South West,Ondo,Akoko South West,,,18,0,0.0
+2024/2025,Female,ALL,Public,SSS,,Unqualified,Unqualified,lga,Akoko South West,South West,Ondo,Akoko South West,,,96,2,48.0
+2024/2025,Female,Disabled,Public,SSS,,Unqualified,Unqualified,lga,Akoko South West,South West,Ondo,Akoko South West,,,6,0,0.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Akoko South West,South West,Ondo,Akoko South West,,,64,2,32.0
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Akoko South West,South West,Ondo,Akoko South West,,,4,0,0.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Akoko South West,South West,Ondo,Akoko South West,,,22,1,22.0
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Akoko South West,South West,Ondo,Akoko South West,,,2,0,0.0
+2024/2025,Female,ALL,Public,Vocational,,Qualified,Qualified,lga,Akoko South West,South West,Ondo,Akoko South West,,,48,1,48.0
+2024/2025,Female,Disabled,Public,Vocational,,Qualified,Qualified,lga,Akoko South West,South West,Ondo,Akoko South West,,,4,0,0.0
+2024/2025,Female,ALL,Public,Vocational,,Unqualified,Unqualified,lga,Akoko South West,South West,Ondo,Akoko South West,,,16,0,0.0
+2024/2025,Female,Disabled,Public,Vocational,,Unqualified,Unqualified,lga,Akoko South West,South West,Ondo,Akoko South West,,,2,0,0.0
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Akoko South West,South West,Ondo,Akoko South West,,,1011,32,31.5938
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Akoko South West,South West,Ondo,Akoko South West,,,66,2,33.0
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Akoko South West,South West,Ondo,Akoko South West,,,356,8,44.5
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Akoko South West,South West,Ondo,Akoko South West,,,24,1,24.0
+2024/2025,Male,ALL,Public,JSS,,Qualified,Qualified,lga,Akoko South West,South West,Ondo,Akoko South West,,,313,8,39.125
+2024/2025,Male,Disabled,Public,JSS,,Qualified,Qualified,lga,Akoko South West,South West,Ondo,Akoko South West,,,20,0,0.0
+2024/2025,Male,ALL,Public,JSS,,Unqualified,Unqualified,lga,Akoko South West,South West,Ondo,Akoko South West,,,111,3,37.0
+2024/2025,Male,Disabled,Public,JSS,,Unqualified,Unqualified,lga,Akoko South West,South West,Ondo,Akoko South West,,,8,0,0.0
+2024/2025,Male,ALL,Public,SSS,,Qualified,Qualified,lga,Akoko South West,South West,Ondo,Akoko South West,,,297,7,42.4286
+2024/2025,Male,Disabled,Public,SSS,,Qualified,Qualified,lga,Akoko South West,South West,Ondo,Akoko South West,,,20,0,0.0
+2024/2025,Male,ALL,Public,SSS,,Unqualified,Unqualified,lga,Akoko South West,South West,Ondo,Akoko South West,,,104,3,34.6667
+2024/2025,Male,Disabled,Public,SSS,,Unqualified,Unqualified,lga,Akoko South West,South West,Ondo,Akoko South West,,,6,0,0.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Akoko South West,South West,Ondo,Akoko South West,,,70,2,35.0
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Akoko South West,South West,Ondo,Akoko South West,,,4,0,0.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Akoko South West,South West,Ondo,Akoko South West,,,24,1,24.0
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Akoko South West,South West,Ondo,Akoko South West,,,2,0,0.0
+2024/2025,Male,ALL,Public,Vocational,,Qualified,Qualified,lga,Akoko South West,South West,Ondo,Akoko South West,,,52,1,52.0
+2024/2025,Male,Disabled,Public,Vocational,,Qualified,Qualified,lga,Akoko South West,South West,Ondo,Akoko South West,,,4,0,0.0
+2024/2025,Male,ALL,Public,Vocational,,Unqualified,Unqualified,lga,Akoko South West,South West,Ondo,Akoko South West,,,18,0,0.0
+2024/2025,Male,Disabled,Public,Vocational,,Unqualified,Unqualified,lga,Akoko South West,South West,Ondo,Akoko South West,,,2,0,0.0
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Akoko South West,South West,Ondo,Akoko South West,,,1495,39,38.3333
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Akoko South West,South West,Ondo,Akoko South West,,,96,3,32.0
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Akoko South West,South West,Ondo,Akoko South West,,,524,19,27.5789
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Akoko South West,South West,Ondo,Akoko South West,,,34,1,34.0
+2024/2025,Female,ALL,Private,JSS,,Qualified,Qualified,lga,Akoko South West,South West,Ondo,Akoko South West,,,464,13,35.6923
+2024/2025,Female,Disabled,Private,JSS,,Qualified,Qualified,lga,Akoko South West,South West,Ondo,Akoko South West,,,30,1,30.0
+2024/2025,Female,ALL,Private,JSS,,Unqualified,Unqualified,lga,Akoko South West,South West,Ondo,Akoko South West,,,163,7,23.2857
+2024/2025,Female,Disabled,Private,JSS,,Unqualified,Unqualified,lga,Akoko South West,South West,Ondo,Akoko South West,,,10,0,0.0
+2024/2025,Female,ALL,Private,SSS,,Qualified,Qualified,lga,Akoko South West,South West,Ondo,Akoko South West,,,438,12,36.5
+2024/2025,Female,Disabled,Private,SSS,,Qualified,Qualified,lga,Akoko South West,South West,Ondo,Akoko South West,,,28,1,28.0
+2024/2025,Female,ALL,Private,SSS,,Unqualified,Unqualified,lga,Akoko South West,South West,Ondo,Akoko South West,,,155,6,25.8333
+2024/2025,Female,Disabled,Private,SSS,,Unqualified,Unqualified,lga,Akoko South West,South West,Ondo,Akoko South West,,,10,0,0.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Akoko South West,South West,Ondo,Akoko South West,,,102,3,34.0
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Akoko South West,South West,Ondo,Akoko South West,,,6,0,0.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Akoko South West,South West,Ondo,Akoko South West,,,36,1,36.0
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Akoko South West,South West,Ondo,Akoko South West,,,2,0,0.0
+2024/2025,Female,ALL,Private,Vocational,,Qualified,Qualified,lga,Akoko South West,South West,Ondo,Akoko South West,,,76,3,25.3333
+2024/2025,Female,Disabled,Private,Vocational,,Qualified,Qualified,lga,Akoko South West,South West,Ondo,Akoko South West,,,4,0,0.0
+2024/2025,Female,ALL,Private,Vocational,,Unqualified,Unqualified,lga,Akoko South West,South West,Ondo,Akoko South West,,,28,1,28.0
+2024/2025,Female,Disabled,Private,Vocational,,Unqualified,Unqualified,lga,Akoko South West,South West,Ondo,Akoko South West,,,2,0,0.0
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Akoko South West,South West,Ondo,Akoko South West,,,1029,27,38.1111
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Akoko South West,South West,Ondo,Akoko South West,,,66,2,33.0
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Akoko South West,South West,Ondo,Akoko South West,,,362,9,40.2222
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Akoko South West,South West,Ondo,Akoko South West,,,24,1,24.0
+2024/2025,Male,ALL,Private,JSS,,Qualified,Qualified,lga,Akoko South West,South West,Ondo,Akoko South West,,,319,9,35.4444
+2024/2025,Male,Disabled,Private,JSS,,Qualified,Qualified,lga,Akoko South West,South West,Ondo,Akoko South West,,,20,1,20.0
+2024/2025,Male,ALL,Private,JSS,,Unqualified,Unqualified,lga,Akoko South West,South West,Ondo,Akoko South West,,,113,3,37.6667
+2024/2025,Male,Disabled,Private,JSS,,Unqualified,Unqualified,lga,Akoko South West,South West,Ondo,Akoko South West,,,8,0,0.0
+2024/2025,Male,ALL,Private,SSS,,Qualified,Qualified,lga,Akoko South West,South West,Ondo,Akoko South West,,,301,8,37.625
+2024/2025,Male,Disabled,Private,SSS,,Qualified,Qualified,lga,Akoko South West,South West,Ondo,Akoko South West,,,20,1,20.0
+2024/2025,Male,ALL,Private,SSS,,Unqualified,Unqualified,lga,Akoko South West,South West,Ondo,Akoko South West,,,106,3,35.3333
+2024/2025,Male,Disabled,Private,SSS,,Unqualified,Unqualified,lga,Akoko South West,South West,Ondo,Akoko South West,,,6,0,0.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Akoko South West,South West,Ondo,Akoko South West,,,70,2,35.0
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Akoko South West,South West,Ondo,Akoko South West,,,4,0,0.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Akoko South West,South West,Ondo,Akoko South West,,,24,1,24.0
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Akoko South West,South West,Ondo,Akoko South West,,,2,0,0.0
+2024/2025,Male,ALL,Private,Vocational,,Qualified,Qualified,lga,Akoko South West,South West,Ondo,Akoko South West,,,52,2,26.0
+2024/2025,Male,Disabled,Private,Vocational,,Qualified,Qualified,lga,Akoko South West,South West,Ondo,Akoko South West,,,4,0,0.0
+2024/2025,Male,ALL,Private,Vocational,,Unqualified,Unqualified,lga,Akoko South West,South West,Ondo,Akoko South West,,,18,0,0.0
+2024/2025,Male,Disabled,Private,Vocational,,Unqualified,Unqualified,lga,Akoko South West,South West,Ondo,Akoko South West,,,2,0,0.0
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Akure North,South West,Ondo,Akure North,,,1754,54,32.4815
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Akure North,South West,Ondo,Akure North,,,113,4,28.25
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Akure North,South West,Ondo,Akure North,,,616,15,41.0667
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Akure North,South West,Ondo,Akure North,,,41,1,41.0
+2024/2025,Female,ALL,Public,JSS,,Qualified,Qualified,lga,Akure North,South West,Ondo,Akure North,,,545,15,36.3333
+2024/2025,Female,Disabled,Public,JSS,,Qualified,Qualified,lga,Akure North,South West,Ondo,Akure North,,,34,1,34.0
+2024/2025,Female,ALL,Public,JSS,,Unqualified,Unqualified,lga,Akure North,South West,Ondo,Akure North,,,192,6,32.0
+2024/2025,Female,Disabled,Public,JSS,,Unqualified,Unqualified,lga,Akure North,South West,Ondo,Akure North,,,11,0,0.0
+2024/2025,Female,ALL,Public,SSS,,Qualified,Qualified,lga,Akure North,South West,Ondo,Akure North,,,515,14,36.7857
+2024/2025,Female,Disabled,Public,SSS,,Qualified,Qualified,lga,Akure North,South West,Ondo,Akure North,,,34,1,34.0
+2024/2025,Female,ALL,Public,SSS,,Unqualified,Unqualified,lga,Akure North,South West,Ondo,Akure North,,,180,5,36.0
+2024/2025,Female,Disabled,Public,SSS,,Unqualified,Unqualified,lga,Akure North,South West,Ondo,Akure North,,,11,0,0.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Akure North,South West,Ondo,Akure North,,,120,3,40.0
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Akure North,South West,Ondo,Akure North,,,8,0,0.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Akure North,South West,Ondo,Akure North,,,41,1,41.0
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Akure North,South West,Ondo,Akure North,,,4,0,0.0
+2024/2025,Female,ALL,Public,Vocational,,Qualified,Qualified,lga,Akure North,South West,Ondo,Akure North,,,90,3,30.0
+2024/2025,Female,Disabled,Public,Vocational,,Qualified,Qualified,lga,Akure North,South West,Ondo,Akure North,,,8,0,0.0
+2024/2025,Female,ALL,Public,Vocational,,Unqualified,Unqualified,lga,Akure North,South West,Ondo,Akure North,,,30,1,30.0
+2024/2025,Female,Disabled,Public,Vocational,,Unqualified,Unqualified,lga,Akure North,South West,Ondo,Akure North,,,4,0,0.0
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Akure North,South West,Ondo,Akure North,,,1889,60,31.4833
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Akure North,South West,Ondo,Akure North,,,124,4,31.0
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Akure North,South West,Ondo,Akure North,,,665,15,44.3333
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Akure North,South West,Ondo,Akure North,,,45,1,45.0
+2024/2025,Male,ALL,Public,JSS,,Qualified,Qualified,lga,Akure North,South West,Ondo,Akure North,,,586,14,41.8571
+2024/2025,Male,Disabled,Public,JSS,,Qualified,Qualified,lga,Akure North,South West,Ondo,Akure North,,,38,1,38.0
+2024/2025,Male,ALL,Public,JSS,,Unqualified,Unqualified,lga,Akure North,South West,Ondo,Akure North,,,207,5,41.4
+2024/2025,Male,Disabled,Public,JSS,,Unqualified,Unqualified,lga,Akure North,South West,Ondo,Akure North,,,15,0,0.0
+2024/2025,Male,ALL,Public,SSS,,Qualified,Qualified,lga,Akure North,South West,Ondo,Akure North,,,556,13,42.7692
+2024/2025,Male,Disabled,Public,SSS,,Qualified,Qualified,lga,Akure North,South West,Ondo,Akure North,,,38,1,38.0
+2024/2025,Male,ALL,Public,SSS,,Unqualified,Unqualified,lga,Akure North,South West,Ondo,Akure North,,,195,6,32.5
+2024/2025,Male,Disabled,Public,SSS,,Unqualified,Unqualified,lga,Akure North,South West,Ondo,Akure North,,,11,0,0.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Akure North,South West,Ondo,Akure North,,,131,3,43.6667
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Akure North,South West,Ondo,Akure North,,,8,0,0.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Akure North,South West,Ondo,Akure North,,,45,1,45.0
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Akure North,South West,Ondo,Akure North,,,4,0,0.0
+2024/2025,Male,ALL,Public,Vocational,,Qualified,Qualified,lga,Akure North,South West,Ondo,Akure North,,,98,2,49.0
+2024/2025,Male,Disabled,Public,Vocational,,Qualified,Qualified,lga,Akure North,South West,Ondo,Akure North,,,8,0,0.0
+2024/2025,Male,ALL,Public,Vocational,,Unqualified,Unqualified,lga,Akure North,South West,Ondo,Akure North,,,34,1,34.0
+2024/2025,Male,Disabled,Public,Vocational,,Unqualified,Unqualified,lga,Akure North,South West,Ondo,Akure North,,,4,0,0.0
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Akure North,South West,Ondo,Akure North,,,2794,74,37.7568
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Akure North,South West,Ondo,Akure North,,,180,5,36.0
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Akure North,South West,Ondo,Akure North,,,980,36,27.2222
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Akure North,South West,Ondo,Akure North,,,64,2,32.0
+2024/2025,Female,ALL,Private,JSS,,Qualified,Qualified,lga,Akure North,South West,Ondo,Akure North,,,868,25,34.72
+2024/2025,Female,Disabled,Private,JSS,,Qualified,Qualified,lga,Akure North,South West,Ondo,Akure North,,,56,2,28.0
+2024/2025,Female,ALL,Private,JSS,,Unqualified,Unqualified,lga,Akure North,South West,Ondo,Akure North,,,304,13,23.3846
+2024/2025,Female,Disabled,Private,JSS,,Unqualified,Unqualified,lga,Akure North,South West,Ondo,Akure North,,,19,1,19.0
+2024/2025,Female,ALL,Private,SSS,,Qualified,Qualified,lga,Akure North,South West,Ondo,Akure North,,,819,22,37.2273
+2024/2025,Female,Disabled,Private,SSS,,Qualified,Qualified,lga,Akure North,South West,Ondo,Akure North,,,53,1,53.0
+2024/2025,Female,ALL,Private,SSS,,Unqualified,Unqualified,lga,Akure North,South West,Ondo,Akure North,,,289,11,26.2727
+2024/2025,Female,Disabled,Private,SSS,,Unqualified,Unqualified,lga,Akure North,South West,Ondo,Akure North,,,19,1,19.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Akure North,South West,Ondo,Akure North,,,192,5,38.4
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Akure North,South West,Ondo,Akure North,,,11,0,0.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Akure North,South West,Ondo,Akure North,,,68,2,34.0
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Akure North,South West,Ondo,Akure North,,,4,0,0.0
+2024/2025,Female,ALL,Private,Vocational,,Qualified,Qualified,lga,Akure North,South West,Ondo,Akure North,,,143,5,28.6
+2024/2025,Female,Disabled,Private,Vocational,,Qualified,Qualified,lga,Akure North,South West,Ondo,Akure North,,,8,0,0.0
+2024/2025,Female,ALL,Private,Vocational,,Unqualified,Unqualified,lga,Akure North,South West,Ondo,Akure North,,,53,2,26.5
+2024/2025,Female,Disabled,Private,Vocational,,Unqualified,Unqualified,lga,Akure North,South West,Ondo,Akure North,,,4,0,0.0
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Akure North,South West,Ondo,Akure North,,,1923,50,38.46
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Akure North,South West,Ondo,Akure North,,,124,3,41.3333
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Akure North,South West,Ondo,Akure North,,,676,18,37.5556
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Akure North,South West,Ondo,Akure North,,,45,1,45.0
+2024/2025,Male,ALL,Private,JSS,,Qualified,Qualified,lga,Akure North,South West,Ondo,Akure North,,,597,16,37.3125
+2024/2025,Male,Disabled,Private,JSS,,Qualified,Qualified,lga,Akure North,South West,Ondo,Akure North,,,38,1,38.0
+2024/2025,Male,ALL,Private,JSS,,Unqualified,Unqualified,lga,Akure North,South West,Ondo,Akure North,,,210,6,35.0
+2024/2025,Male,Disabled,Private,JSS,,Unqualified,Unqualified,lga,Akure North,South West,Ondo,Akure North,,,15,0,0.0
+2024/2025,Male,ALL,Private,SSS,,Qualified,Qualified,lga,Akure North,South West,Ondo,Akure North,,,563,16,35.1875
+2024/2025,Male,Disabled,Private,SSS,,Qualified,Qualified,lga,Akure North,South West,Ondo,Akure North,,,38,1,38.0
+2024/2025,Male,ALL,Private,SSS,,Unqualified,Unqualified,lga,Akure North,South West,Ondo,Akure North,,,199,6,33.1667
+2024/2025,Male,Disabled,Private,SSS,,Unqualified,Unqualified,lga,Akure North,South West,Ondo,Akure North,,,11,0,0.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Akure North,South West,Ondo,Akure North,,,131,4,32.75
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Akure North,South West,Ondo,Akure North,,,8,0,0.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Akure North,South West,Ondo,Akure North,,,45,1,45.0
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Akure North,South West,Ondo,Akure North,,,4,0,0.0
+2024/2025,Male,ALL,Private,Vocational,,Qualified,Qualified,lga,Akure North,South West,Ondo,Akure North,,,98,3,32.6667
+2024/2025,Male,Disabled,Private,Vocational,,Qualified,Qualified,lga,Akure North,South West,Ondo,Akure North,,,8,0,0.0
+2024/2025,Male,ALL,Private,Vocational,,Unqualified,Unqualified,lga,Akure North,South West,Ondo,Akure North,,,34,1,34.0
+2024/2025,Male,Disabled,Private,Vocational,,Unqualified,Unqualified,lga,Akure North,South West,Ondo,Akure North,,,4,0,0.0
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Akure South,South West,Ondo,Akure South,,,3839,119,32.2605
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Akure South,South West,Ondo,Akure South,,,247,8,30.875
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Akure South,South West,Ondo,Akure South,,,1348,32,42.125
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Akure South,South West,Ondo,Akure South,,,90,2,45.0
+2024/2025,Female,ALL,Public,JSS,,Qualified,Qualified,lga,Akure South,South West,Ondo,Akure South,,,1192,32,37.25
+2024/2025,Female,Disabled,Public,JSS,,Qualified,Qualified,lga,Akure South,South West,Ondo,Akure South,,,74,2,37.0
+2024/2025,Female,ALL,Public,JSS,,Unqualified,Unqualified,lga,Akure South,South West,Ondo,Akure South,,,419,13,32.2308
+2024/2025,Female,Disabled,Public,JSS,,Unqualified,Unqualified,lga,Akure South,South West,Ondo,Akure South,,,25,1,25.0
+2024/2025,Female,ALL,Public,SSS,,Qualified,Qualified,lga,Akure South,South West,Ondo,Akure South,,,1126,30,37.5333
+2024/2025,Female,Disabled,Public,SSS,,Qualified,Qualified,lga,Akure South,South West,Ondo,Akure South,,,74,2,37.0
+2024/2025,Female,ALL,Public,SSS,,Unqualified,Unqualified,lga,Akure South,South West,Ondo,Akure South,,,395,10,39.5
+2024/2025,Female,Disabled,Public,SSS,,Unqualified,Unqualified,lga,Akure South,South West,Ondo,Akure South,,,25,0,0.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Akure South,South West,Ondo,Akure South,,,263,7,37.5714
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Akure South,South West,Ondo,Akure South,,,16,0,0.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Akure South,South West,Ondo,Akure South,,,90,3,30.0
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Akure South,South West,Ondo,Akure South,,,8,0,0.0
+2024/2025,Female,ALL,Public,Vocational,,Qualified,Qualified,lga,Akure South,South West,Ondo,Akure South,,,197,6,32.8333
+2024/2025,Female,Disabled,Public,Vocational,,Qualified,Qualified,lga,Akure South,South West,Ondo,Akure South,,,16,0,0.0
+2024/2025,Female,ALL,Public,Vocational,,Unqualified,Unqualified,lga,Akure South,South West,Ondo,Akure South,,,66,2,33.0
+2024/2025,Female,Disabled,Public,Vocational,,Unqualified,Unqualified,lga,Akure South,South West,Ondo,Akure South,,,8,0,0.0
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Akure South,South West,Ondo,Akure South,,,4134,132,31.3182
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Akure South,South West,Ondo,Akure South,,,271,9,30.1111
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Akure South,South West,Ondo,Akure South,,,1455,33,44.0909
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Akure South,South West,Ondo,Akure South,,,99,2,49.5
+2024/2025,Male,ALL,Public,JSS,,Qualified,Qualified,lga,Akure South,South West,Ondo,Akure South,,,1282,32,40.0625
+2024/2025,Male,Disabled,Public,JSS,,Qualified,Qualified,lga,Akure South,South West,Ondo,Akure South,,,82,2,41.0
+2024/2025,Male,ALL,Public,JSS,,Unqualified,Unqualified,lga,Akure South,South West,Ondo,Akure South,,,452,12,37.6667
+2024/2025,Male,Disabled,Public,JSS,,Unqualified,Unqualified,lga,Akure South,South West,Ondo,Akure South,,,33,1,33.0
+2024/2025,Male,ALL,Public,SSS,,Qualified,Qualified,lga,Akure South,South West,Ondo,Akure South,,,1217,27,45.0741
+2024/2025,Male,Disabled,Public,SSS,,Qualified,Qualified,lga,Akure South,South West,Ondo,Akure South,,,82,2,41.0
+2024/2025,Male,ALL,Public,SSS,,Unqualified,Unqualified,lga,Akure South,South West,Ondo,Akure South,,,427,12,35.5833
+2024/2025,Male,Disabled,Public,SSS,,Unqualified,Unqualified,lga,Akure South,South West,Ondo,Akure South,,,25,1,25.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Akure South,South West,Ondo,Akure South,,,288,7,41.1429
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Akure South,South West,Ondo,Akure South,,,16,0,0.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Akure South,South West,Ondo,Akure South,,,99,3,33.0
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Akure South,South West,Ondo,Akure South,,,8,0,0.0
+2024/2025,Male,ALL,Public,Vocational,,Qualified,Qualified,lga,Akure South,South West,Ondo,Akure South,,,214,5,42.8
+2024/2025,Male,Disabled,Public,Vocational,,Qualified,Qualified,lga,Akure South,South West,Ondo,Akure South,,,16,0,0.0
+2024/2025,Male,ALL,Public,Vocational,,Unqualified,Unqualified,lga,Akure South,South West,Ondo,Akure South,,,74,2,37.0
+2024/2025,Male,Disabled,Public,Vocational,,Unqualified,Unqualified,lga,Akure South,South West,Ondo,Akure South,,,8,0,0.0
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Akure South,South West,Ondo,Akure South,,,6115,161,37.9814
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Akure South,South West,Ondo,Akure South,,,395,10,39.5
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Akure South,South West,Ondo,Akure South,,,2145,80,26.8125
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Akure South,South West,Ondo,Akure South,,,140,5,28.0
+2024/2025,Female,ALL,Private,JSS,,Qualified,Qualified,lga,Akure South,South West,Ondo,Akure South,,,1899,54,35.1667
+2024/2025,Female,Disabled,Private,JSS,,Qualified,Qualified,lga,Akure South,South West,Ondo,Akure South,,,123,3,41.0
+2024/2025,Female,ALL,Private,JSS,,Unqualified,Unqualified,lga,Akure South,South West,Ondo,Akure South,,,666,28,23.7857
+2024/2025,Female,Disabled,Private,JSS,,Unqualified,Unqualified,lga,Akure South,South West,Ondo,Akure South,,,41,2,20.5
+2024/2025,Female,ALL,Private,SSS,,Qualified,Qualified,lga,Akure South,South West,Ondo,Akure South,,,1792,48,37.3333
+2024/2025,Female,Disabled,Private,SSS,,Qualified,Qualified,lga,Akure South,South West,Ondo,Akure South,,,115,3,38.3333
+2024/2025,Female,ALL,Private,SSS,,Unqualified,Unqualified,lga,Akure South,South West,Ondo,Akure South,,,633,24,26.375
+2024/2025,Female,Disabled,Private,SSS,,Unqualified,Unqualified,lga,Akure South,South West,Ondo,Akure South,,,41,1,41.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Akure South,South West,Ondo,Akure South,,,419,11,38.0909
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Akure South,South West,Ondo,Akure South,,,25,0,0.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Akure South,South West,Ondo,Akure South,,,148,4,37.0
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Akure South,South West,Ondo,Akure South,,,8,0,0.0
+2024/2025,Female,ALL,Private,Vocational,,Qualified,Qualified,lga,Akure South,South West,Ondo,Akure South,,,312,11,28.3636
+2024/2025,Female,Disabled,Private,Vocational,,Qualified,Qualified,lga,Akure South,South West,Ondo,Akure South,,,16,0,0.0
+2024/2025,Female,ALL,Private,Vocational,,Unqualified,Unqualified,lga,Akure South,South West,Ondo,Akure South,,,115,5,23.0
+2024/2025,Female,Disabled,Private,Vocational,,Unqualified,Unqualified,lga,Akure South,South West,Ondo,Akure South,,,8,0,0.0
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Akure South,South West,Ondo,Akure South,,,4208,110,38.2545
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Akure South,South West,Ondo,Akure South,,,271,7,38.7143
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Akure South,South West,Ondo,Akure South,,,1480,39,37.9487
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Akure South,South West,Ondo,Akure South,,,99,2,49.5
+2024/2025,Male,ALL,Private,JSS,,Qualified,Qualified,lga,Akure South,South West,Ondo,Akure South,,,1307,36,36.3056
+2024/2025,Male,Disabled,Private,JSS,,Qualified,Qualified,lga,Akure South,South West,Ondo,Akure South,,,82,2,41.0
+2024/2025,Male,ALL,Private,JSS,,Unqualified,Unqualified,lga,Akure South,South West,Ondo,Akure South,,,460,13,35.3846
+2024/2025,Male,Disabled,Private,JSS,,Unqualified,Unqualified,lga,Akure South,South West,Ondo,Akure South,,,33,1,33.0
+2024/2025,Male,ALL,Private,SSS,,Qualified,Qualified,lga,Akure South,South West,Ondo,Akure South,,,1233,34,36.2647
+2024/2025,Male,Disabled,Private,SSS,,Qualified,Qualified,lga,Akure South,South West,Ondo,Akure South,,,82,2,41.0
+2024/2025,Male,ALL,Private,SSS,,Unqualified,Unqualified,lga,Akure South,South West,Ondo,Akure South,,,436,14,31.1429
+2024/2025,Male,Disabled,Private,SSS,,Unqualified,Unqualified,lga,Akure South,South West,Ondo,Akure South,,,25,1,25.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Akure South,South West,Ondo,Akure South,,,288,9,32.0
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Akure South,South West,Ondo,Akure South,,,16,0,0.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Akure South,South West,Ondo,Akure South,,,99,3,33.0
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Akure South,South West,Ondo,Akure South,,,8,0,0.0
+2024/2025,Male,ALL,Private,Vocational,,Qualified,Qualified,lga,Akure South,South West,Ondo,Akure South,,,214,6,35.6667
+2024/2025,Male,Disabled,Private,Vocational,,Qualified,Qualified,lga,Akure South,South West,Ondo,Akure South,,,16,0,0.0
+2024/2025,Male,ALL,Private,Vocational,,Unqualified,Unqualified,lga,Akure South,South West,Ondo,Akure South,,,74,2,37.0
+2024/2025,Male,Disabled,Private,Vocational,,Unqualified,Unqualified,lga,Akure South,South West,Ondo,Akure South,,,8,0,0.0
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Ese Odo,South West,Ondo,Ese Odo,,,1143,35,32.6571
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Ese Odo,South West,Ondo,Ese Odo,,,73,2,36.5
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Ese Odo,South West,Ondo,Ese Odo,,,401,10,40.1
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Ese Odo,South West,Ondo,Ese Odo,,,27,1,27.0
+2024/2025,Female,ALL,Public,JSS,,Qualified,Qualified,lga,Ese Odo,South West,Ondo,Ese Odo,,,355,9,39.4444
+2024/2025,Female,Disabled,Public,JSS,,Qualified,Qualified,lga,Ese Odo,South West,Ondo,Ese Odo,,,22,1,22.0
+2024/2025,Female,ALL,Public,JSS,,Unqualified,Unqualified,lga,Ese Odo,South West,Ondo,Ese Odo,,,125,4,31.25
+2024/2025,Female,Disabled,Public,JSS,,Unqualified,Unqualified,lga,Ese Odo,South West,Ondo,Ese Odo,,,7,0,0.0
+2024/2025,Female,ALL,Public,SSS,,Qualified,Qualified,lga,Ese Odo,South West,Ondo,Ese Odo,,,335,9,37.2222
+2024/2025,Female,Disabled,Public,SSS,,Qualified,Qualified,lga,Ese Odo,South West,Ondo,Ese Odo,,,22,1,22.0
+2024/2025,Female,ALL,Public,SSS,,Unqualified,Unqualified,lga,Ese Odo,South West,Ondo,Ese Odo,,,117,3,39.0
+2024/2025,Female,Disabled,Public,SSS,,Unqualified,Unqualified,lga,Ese Odo,South West,Ondo,Ese Odo,,,7,0,0.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Ese Odo,South West,Ondo,Ese Odo,,,78,2,39.0
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Ese Odo,South West,Ondo,Ese Odo,,,5,0,0.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Ese Odo,South West,Ondo,Ese Odo,,,27,1,27.0
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Ese Odo,South West,Ondo,Ese Odo,,,2,0,0.0
+2024/2025,Female,ALL,Public,Vocational,,Qualified,Qualified,lga,Ese Odo,South West,Ondo,Ese Odo,,,59,2,29.5
+2024/2025,Female,Disabled,Public,Vocational,,Qualified,Qualified,lga,Ese Odo,South West,Ondo,Ese Odo,,,5,0,0.0
+2024/2025,Female,ALL,Public,Vocational,,Unqualified,Unqualified,lga,Ese Odo,South West,Ondo,Ese Odo,,,20,1,20.0
+2024/2025,Female,Disabled,Public,Vocational,,Unqualified,Unqualified,lga,Ese Odo,South West,Ondo,Ese Odo,,,2,0,0.0
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Ese Odo,South West,Ondo,Ese Odo,,,1231,39,31.5641
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Ese Odo,South West,Ondo,Ese Odo,,,81,3,27.0
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Ese Odo,South West,Ondo,Ese Odo,,,433,10,43.3
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Ese Odo,South West,Ondo,Ese Odo,,,29,1,29.0
+2024/2025,Male,ALL,Public,JSS,,Qualified,Qualified,lga,Ese Odo,South West,Ondo,Ese Odo,,,382,9,42.4444
+2024/2025,Male,Disabled,Public,JSS,,Qualified,Qualified,lga,Ese Odo,South West,Ondo,Ese Odo,,,24,1,24.0
+2024/2025,Male,ALL,Public,JSS,,Unqualified,Unqualified,lga,Ese Odo,South West,Ondo,Ese Odo,,,135,4,33.75
+2024/2025,Male,Disabled,Public,JSS,,Unqualified,Unqualified,lga,Ese Odo,South West,Ondo,Ese Odo,,,10,0,0.0
+2024/2025,Male,ALL,Public,SSS,,Qualified,Qualified,lga,Ese Odo,South West,Ondo,Ese Odo,,,362,8,45.25
+2024/2025,Male,Disabled,Public,SSS,,Qualified,Qualified,lga,Ese Odo,South West,Ondo,Ese Odo,,,24,1,24.0
+2024/2025,Male,ALL,Public,SSS,,Unqualified,Unqualified,lga,Ese Odo,South West,Ondo,Ese Odo,,,127,4,31.75
+2024/2025,Male,Disabled,Public,SSS,,Unqualified,Unqualified,lga,Ese Odo,South West,Ondo,Ese Odo,,,7,0,0.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Ese Odo,South West,Ondo,Ese Odo,,,86,2,43.0
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Ese Odo,South West,Ondo,Ese Odo,,,5,0,0.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Ese Odo,South West,Ondo,Ese Odo,,,29,1,29.0
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Ese Odo,South West,Ondo,Ese Odo,,,2,0,0.0
+2024/2025,Male,ALL,Public,Vocational,,Qualified,Qualified,lga,Ese Odo,South West,Ondo,Ese Odo,,,64,2,32.0
+2024/2025,Male,Disabled,Public,Vocational,,Qualified,Qualified,lga,Ese Odo,South West,Ondo,Ese Odo,,,5,0,0.0
+2024/2025,Male,ALL,Public,Vocational,,Unqualified,Unqualified,lga,Ese Odo,South West,Ondo,Ese Odo,,,22,1,22.0
+2024/2025,Male,Disabled,Public,Vocational,,Unqualified,Unqualified,lga,Ese Odo,South West,Ondo,Ese Odo,,,2,0,0.0
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Ese Odo,South West,Ondo,Ese Odo,,,1820,48,37.9167
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Ese Odo,South West,Ondo,Ese Odo,,,117,3,39.0
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Ese Odo,South West,Ondo,Ese Odo,,,639,24,26.625
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Ese Odo,South West,Ondo,Ese Odo,,,42,2,21.0
+2024/2025,Female,ALL,Private,JSS,,Qualified,Qualified,lga,Ese Odo,South West,Ondo,Ese Odo,,,565,16,35.3125
+2024/2025,Female,Disabled,Private,JSS,,Qualified,Qualified,lga,Ese Odo,South West,Ondo,Ese Odo,,,37,1,37.0
+2024/2025,Female,ALL,Private,JSS,,Unqualified,Unqualified,lga,Ese Odo,South West,Ondo,Ese Odo,,,198,8,24.75
+2024/2025,Female,Disabled,Private,JSS,,Unqualified,Unqualified,lga,Ese Odo,South West,Ondo,Ese Odo,,,12,1,12.0
+2024/2025,Female,ALL,Private,SSS,,Qualified,Qualified,lga,Ese Odo,South West,Ondo,Ese Odo,,,533,14,38.0714
+2024/2025,Female,Disabled,Private,SSS,,Qualified,Qualified,lga,Ese Odo,South West,Ondo,Ese Odo,,,34,1,34.0
+2024/2025,Female,ALL,Private,SSS,,Unqualified,Unqualified,lga,Ese Odo,South West,Ondo,Ese Odo,,,188,7,26.8571
+2024/2025,Female,Disabled,Private,SSS,,Unqualified,Unqualified,lga,Ese Odo,South West,Ondo,Ese Odo,,,12,0,0.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Ese Odo,South West,Ondo,Ese Odo,,,125,3,41.6667
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Ese Odo,South West,Ondo,Ese Odo,,,7,0,0.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Ese Odo,South West,Ondo,Ese Odo,,,44,1,44.0
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Ese Odo,South West,Ondo,Ese Odo,,,2,0,0.0
+2024/2025,Female,ALL,Private,Vocational,,Qualified,Qualified,lga,Ese Odo,South West,Ondo,Ese Odo,,,93,3,31.0
+2024/2025,Female,Disabled,Private,Vocational,,Qualified,Qualified,lga,Ese Odo,South West,Ondo,Ese Odo,,,5,0,0.0
+2024/2025,Female,ALL,Private,Vocational,,Unqualified,Unqualified,lga,Ese Odo,South West,Ondo,Ese Odo,,,34,1,34.0
+2024/2025,Female,Disabled,Private,Vocational,,Unqualified,Unqualified,lga,Ese Odo,South West,Ondo,Ese Odo,,,2,0,0.0
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Ese Odo,South West,Ondo,Ese Odo,,,1253,33,37.9697
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Ese Odo,South West,Ondo,Ese Odo,,,81,2,40.5
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Ese Odo,South West,Ondo,Ese Odo,,,440,12,36.6667
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Ese Odo,South West,Ondo,Ese Odo,,,29,1,29.0
+2024/2025,Male,ALL,Private,JSS,,Qualified,Qualified,lga,Ese Odo,South West,Ondo,Ese Odo,,,389,11,35.3636
+2024/2025,Male,Disabled,Private,JSS,,Qualified,Qualified,lga,Ese Odo,South West,Ondo,Ese Odo,,,24,1,24.0
+2024/2025,Male,ALL,Private,JSS,,Unqualified,Unqualified,lga,Ese Odo,South West,Ondo,Ese Odo,,,137,4,34.25
+2024/2025,Male,Disabled,Private,JSS,,Unqualified,Unqualified,lga,Ese Odo,South West,Ondo,Ese Odo,,,10,0,0.0
+2024/2025,Male,ALL,Private,SSS,,Qualified,Qualified,lga,Ese Odo,South West,Ondo,Ese Odo,,,367,10,36.7
+2024/2025,Male,Disabled,Private,SSS,,Qualified,Qualified,lga,Ese Odo,South West,Ondo,Ese Odo,,,24,1,24.0
+2024/2025,Male,ALL,Private,SSS,,Unqualified,Unqualified,lga,Ese Odo,South West,Ondo,Ese Odo,,,130,4,32.5
+2024/2025,Male,Disabled,Private,SSS,,Unqualified,Unqualified,lga,Ese Odo,South West,Ondo,Ese Odo,,,7,0,0.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Ese Odo,South West,Ondo,Ese Odo,,,86,3,28.6667
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Ese Odo,South West,Ondo,Ese Odo,,,5,0,0.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Ese Odo,South West,Ondo,Ese Odo,,,29,1,29.0
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Ese Odo,South West,Ondo,Ese Odo,,,2,0,0.0
+2024/2025,Male,ALL,Private,Vocational,,Qualified,Qualified,lga,Ese Odo,South West,Ondo,Ese Odo,,,64,2,32.0
+2024/2025,Male,Disabled,Private,Vocational,,Qualified,Qualified,lga,Ese Odo,South West,Ondo,Ese Odo,,,5,0,0.0
+2024/2025,Male,ALL,Private,Vocational,,Unqualified,Unqualified,lga,Ese Odo,South West,Ondo,Ese Odo,,,22,1,22.0
+2024/2025,Male,Disabled,Private,Vocational,,Unqualified,Unqualified,lga,Ese Odo,South West,Ondo,Ese Odo,,,2,0,0.0
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Idanre,South West,Ondo,Idanre,,,705,22,32.0455
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Idanre,South West,Ondo,Idanre,,,45,1,45.0
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Idanre,South West,Ondo,Idanre,,,247,6,41.1667
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Idanre,South West,Ondo,Idanre,,,17,0,0.0
+2024/2025,Female,ALL,Public,JSS,,Qualified,Qualified,lga,Idanre,South West,Ondo,Idanre,,,219,6,36.5
+2024/2025,Female,Disabled,Public,JSS,,Qualified,Qualified,lga,Idanre,South West,Ondo,Idanre,,,14,0,0.0
+2024/2025,Female,ALL,Public,JSS,,Unqualified,Unqualified,lga,Idanre,South West,Ondo,Idanre,,,77,2,38.5
+2024/2025,Female,Disabled,Public,JSS,,Unqualified,Unqualified,lga,Idanre,South West,Ondo,Idanre,,,5,0,0.0
+2024/2025,Female,ALL,Public,SSS,,Qualified,Qualified,lga,Idanre,South West,Ondo,Idanre,,,207,5,41.4
+2024/2025,Female,Disabled,Public,SSS,,Qualified,Qualified,lga,Idanre,South West,Ondo,Idanre,,,14,0,0.0
+2024/2025,Female,ALL,Public,SSS,,Unqualified,Unqualified,lga,Idanre,South West,Ondo,Idanre,,,72,2,36.0
+2024/2025,Female,Disabled,Public,SSS,,Unqualified,Unqualified,lga,Idanre,South West,Ondo,Idanre,,,5,0,0.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Idanre,South West,Ondo,Idanre,,,48,1,48.0
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Idanre,South West,Ondo,Idanre,,,3,0,0.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Idanre,South West,Ondo,Idanre,,,17,1,17.0
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Idanre,South West,Ondo,Idanre,,,2,0,0.0
+2024/2025,Female,ALL,Public,Vocational,,Qualified,Qualified,lga,Idanre,South West,Ondo,Idanre,,,36,1,36.0
+2024/2025,Female,Disabled,Public,Vocational,,Qualified,Qualified,lga,Idanre,South West,Ondo,Idanre,,,3,0,0.0
+2024/2025,Female,ALL,Public,Vocational,,Unqualified,Unqualified,lga,Idanre,South West,Ondo,Idanre,,,12,0,0.0
+2024/2025,Female,Disabled,Public,Vocational,,Unqualified,Unqualified,lga,Idanre,South West,Ondo,Idanre,,,2,0,0.0
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Idanre,South West,Ondo,Idanre,,,759,24,31.625
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Idanre,South West,Ondo,Idanre,,,50,2,25.0
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Idanre,South West,Ondo,Idanre,,,267,6,44.5
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Idanre,South West,Ondo,Idanre,,,18,0,0.0
+2024/2025,Male,ALL,Public,JSS,,Qualified,Qualified,lga,Idanre,South West,Ondo,Idanre,,,235,6,39.1667
+2024/2025,Male,Disabled,Public,JSS,,Qualified,Qualified,lga,Idanre,South West,Ondo,Idanre,,,15,0,0.0
+2024/2025,Male,ALL,Public,JSS,,Unqualified,Unqualified,lga,Idanre,South West,Ondo,Idanre,,,83,2,41.5
+2024/2025,Male,Disabled,Public,JSS,,Unqualified,Unqualified,lga,Idanre,South West,Ondo,Idanre,,,6,0,0.0
+2024/2025,Male,ALL,Public,SSS,,Qualified,Qualified,lga,Idanre,South West,Ondo,Idanre,,,223,5,44.6
+2024/2025,Male,Disabled,Public,SSS,,Qualified,Qualified,lga,Idanre,South West,Ondo,Idanre,,,15,0,0.0
+2024/2025,Male,ALL,Public,SSS,,Unqualified,Unqualified,lga,Idanre,South West,Ondo,Idanre,,,78,2,39.0
+2024/2025,Male,Disabled,Public,SSS,,Unqualified,Unqualified,lga,Idanre,South West,Ondo,Idanre,,,5,0,0.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Idanre,South West,Ondo,Idanre,,,53,1,53.0
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Idanre,South West,Ondo,Idanre,,,3,0,0.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Idanre,South West,Ondo,Idanre,,,18,1,18.0
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Idanre,South West,Ondo,Idanre,,,2,0,0.0
+2024/2025,Male,ALL,Public,Vocational,,Qualified,Qualified,lga,Idanre,South West,Ondo,Idanre,,,39,1,39.0
+2024/2025,Male,Disabled,Public,Vocational,,Qualified,Qualified,lga,Idanre,South West,Ondo,Idanre,,,3,0,0.0
+2024/2025,Male,ALL,Public,Vocational,,Unqualified,Unqualified,lga,Idanre,South West,Ondo,Idanre,,,14,0,0.0
+2024/2025,Male,Disabled,Public,Vocational,,Unqualified,Unqualified,lga,Idanre,South West,Ondo,Idanre,,,2,0,0.0
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Idanre,South West,Ondo,Idanre,,,1123,30,37.4333
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Idanre,South West,Ondo,Idanre,,,72,2,36.0
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Idanre,South West,Ondo,Idanre,,,394,15,26.2667
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Idanre,South West,Ondo,Idanre,,,26,1,26.0
+2024/2025,Female,ALL,Private,JSS,,Qualified,Qualified,lga,Idanre,South West,Ondo,Idanre,,,349,10,34.9
+2024/2025,Female,Disabled,Private,JSS,,Qualified,Qualified,lga,Idanre,South West,Ondo,Idanre,,,23,1,23.0
+2024/2025,Female,ALL,Private,JSS,,Unqualified,Unqualified,lga,Idanre,South West,Ondo,Idanre,,,122,5,24.4
+2024/2025,Female,Disabled,Private,JSS,,Unqualified,Unqualified,lga,Idanre,South West,Ondo,Idanre,,,8,0,0.0
+2024/2025,Female,ALL,Private,SSS,,Qualified,Qualified,lga,Idanre,South West,Ondo,Idanre,,,329,9,36.5556
+2024/2025,Female,Disabled,Private,SSS,,Qualified,Qualified,lga,Idanre,South West,Ondo,Idanre,,,21,1,21.0
+2024/2025,Female,ALL,Private,SSS,,Unqualified,Unqualified,lga,Idanre,South West,Ondo,Idanre,,,116,4,29.0
+2024/2025,Female,Disabled,Private,SSS,,Unqualified,Unqualified,lga,Idanre,South West,Ondo,Idanre,,,8,0,0.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Idanre,South West,Ondo,Idanre,,,77,2,38.5
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Idanre,South West,Ondo,Idanre,,,5,0,0.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Idanre,South West,Ondo,Idanre,,,27,1,27.0
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Idanre,South West,Ondo,Idanre,,,2,0,0.0
+2024/2025,Female,ALL,Private,Vocational,,Qualified,Qualified,lga,Idanre,South West,Ondo,Idanre,,,57,2,28.5
+2024/2025,Female,Disabled,Private,Vocational,,Qualified,Qualified,lga,Idanre,South West,Ondo,Idanre,,,3,0,0.0
+2024/2025,Female,ALL,Private,Vocational,,Unqualified,Unqualified,lga,Idanre,South West,Ondo,Idanre,,,21,1,21.0
+2024/2025,Female,Disabled,Private,Vocational,,Unqualified,Unqualified,lga,Idanre,South West,Ondo,Idanre,,,2,0,0.0
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Idanre,South West,Ondo,Idanre,,,773,20,38.65
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Idanre,South West,Ondo,Idanre,,,50,1,50.0
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Idanre,South West,Ondo,Idanre,,,272,7,38.8571
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Idanre,South West,Ondo,Idanre,,,18,0,0.0
+2024/2025,Male,ALL,Private,JSS,,Qualified,Qualified,lga,Idanre,South West,Ondo,Idanre,,,240,7,34.2857
+2024/2025,Male,Disabled,Private,JSS,,Qualified,Qualified,lga,Idanre,South West,Ondo,Idanre,,,15,0,0.0
+2024/2025,Male,ALL,Private,JSS,,Unqualified,Unqualified,lga,Idanre,South West,Ondo,Idanre,,,85,2,42.5
+2024/2025,Male,Disabled,Private,JSS,,Unqualified,Unqualified,lga,Idanre,South West,Ondo,Idanre,,,6,0,0.0
+2024/2025,Male,ALL,Private,SSS,,Qualified,Qualified,lga,Idanre,South West,Ondo,Idanre,,,226,6,37.6667
+2024/2025,Male,Disabled,Private,SSS,,Qualified,Qualified,lga,Idanre,South West,Ondo,Idanre,,,15,0,0.0
+2024/2025,Male,ALL,Private,SSS,,Unqualified,Unqualified,lga,Idanre,South West,Ondo,Idanre,,,80,3,26.6667
+2024/2025,Male,Disabled,Private,SSS,,Unqualified,Unqualified,lga,Idanre,South West,Ondo,Idanre,,,5,0,0.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Idanre,South West,Ondo,Idanre,,,53,2,26.5
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Idanre,South West,Ondo,Idanre,,,3,0,0.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Idanre,South West,Ondo,Idanre,,,18,1,18.0
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Idanre,South West,Ondo,Idanre,,,2,0,0.0
+2024/2025,Male,ALL,Private,Vocational,,Qualified,Qualified,lga,Idanre,South West,Ondo,Idanre,,,39,1,39.0
+2024/2025,Male,Disabled,Private,Vocational,,Qualified,Qualified,lga,Idanre,South West,Ondo,Idanre,,,3,0,0.0
+2024/2025,Male,ALL,Private,Vocational,,Unqualified,Unqualified,lga,Idanre,South West,Ondo,Idanre,,,14,0,0.0
+2024/2025,Male,Disabled,Private,Vocational,,Unqualified,Unqualified,lga,Idanre,South West,Ondo,Idanre,,,2,0,0.0
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Ifedore,South West,Ondo,Ifedore,,,869,27,32.1852
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Ifedore,South West,Ondo,Ifedore,,,56,2,28.0
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Ifedore,South West,Ondo,Ifedore,,,305,7,43.5714
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Ifedore,South West,Ondo,Ifedore,,,20,1,20.0
+2024/2025,Female,ALL,Public,JSS,,Qualified,Qualified,lga,Ifedore,South West,Ondo,Ifedore,,,270,7,38.5714
+2024/2025,Female,Disabled,Public,JSS,,Qualified,Qualified,lga,Ifedore,South West,Ondo,Ifedore,,,17,0,0.0
+2024/2025,Female,ALL,Public,JSS,,Unqualified,Unqualified,lga,Ifedore,South West,Ondo,Ifedore,,,95,3,31.6667
+2024/2025,Female,Disabled,Public,JSS,,Unqualified,Unqualified,lga,Ifedore,South West,Ondo,Ifedore,,,6,0,0.0
+2024/2025,Female,ALL,Public,SSS,,Qualified,Qualified,lga,Ifedore,South West,Ondo,Ifedore,,,255,7,36.4286
+2024/2025,Female,Disabled,Public,SSS,,Qualified,Qualified,lga,Ifedore,South West,Ondo,Ifedore,,,17,0,0.0
+2024/2025,Female,ALL,Public,SSS,,Unqualified,Unqualified,lga,Ifedore,South West,Ondo,Ifedore,,,89,2,44.5
+2024/2025,Female,Disabled,Public,SSS,,Unqualified,Unqualified,lga,Ifedore,South West,Ondo,Ifedore,,,6,0,0.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Ifedore,South West,Ondo,Ifedore,,,60,2,30.0
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Ifedore,South West,Ondo,Ifedore,,,4,0,0.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Ifedore,South West,Ondo,Ifedore,,,20,1,20.0
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Ifedore,South West,Ondo,Ifedore,,,2,0,0.0
+2024/2025,Female,ALL,Public,Vocational,,Qualified,Qualified,lga,Ifedore,South West,Ondo,Ifedore,,,45,1,45.0
+2024/2025,Female,Disabled,Public,Vocational,,Qualified,Qualified,lga,Ifedore,South West,Ondo,Ifedore,,,4,0,0.0
+2024/2025,Female,ALL,Public,Vocational,,Unqualified,Unqualified,lga,Ifedore,South West,Ondo,Ifedore,,,15,0,0.0
+2024/2025,Female,Disabled,Public,Vocational,,Unqualified,Unqualified,lga,Ifedore,South West,Ondo,Ifedore,,,2,0,0.0
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Ifedore,South West,Ondo,Ifedore,,,936,30,31.2
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Ifedore,South West,Ondo,Ifedore,,,61,2,30.5
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Ifedore,South West,Ondo,Ifedore,,,329,7,47.0
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Ifedore,South West,Ondo,Ifedore,,,22,1,22.0
+2024/2025,Male,ALL,Public,JSS,,Qualified,Qualified,lga,Ifedore,South West,Ondo,Ifedore,,,290,7,41.4286
+2024/2025,Male,Disabled,Public,JSS,,Qualified,Qualified,lga,Ifedore,South West,Ondo,Ifedore,,,19,0,0.0
+2024/2025,Male,ALL,Public,JSS,,Unqualified,Unqualified,lga,Ifedore,South West,Ondo,Ifedore,,,102,3,34.0
+2024/2025,Male,Disabled,Public,JSS,,Unqualified,Unqualified,lga,Ifedore,South West,Ondo,Ifedore,,,7,0,0.0
+2024/2025,Male,ALL,Public,SSS,,Qualified,Qualified,lga,Ifedore,South West,Ondo,Ifedore,,,275,6,45.8333
+2024/2025,Male,Disabled,Public,SSS,,Qualified,Qualified,lga,Ifedore,South West,Ondo,Ifedore,,,19,0,0.0
+2024/2025,Male,ALL,Public,SSS,,Unqualified,Unqualified,lga,Ifedore,South West,Ondo,Ifedore,,,97,3,32.3333
+2024/2025,Male,Disabled,Public,SSS,,Unqualified,Unqualified,lga,Ifedore,South West,Ondo,Ifedore,,,6,0,0.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Ifedore,South West,Ondo,Ifedore,,,65,2,32.5
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Ifedore,South West,Ondo,Ifedore,,,4,0,0.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Ifedore,South West,Ondo,Ifedore,,,22,1,22.0
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Ifedore,South West,Ondo,Ifedore,,,2,0,0.0
+2024/2025,Male,ALL,Public,Vocational,,Qualified,Qualified,lga,Ifedore,South West,Ondo,Ifedore,,,48,1,48.0
+2024/2025,Male,Disabled,Public,Vocational,,Qualified,Qualified,lga,Ifedore,South West,Ondo,Ifedore,,,4,0,0.0
+2024/2025,Male,ALL,Public,Vocational,,Unqualified,Unqualified,lga,Ifedore,South West,Ondo,Ifedore,,,17,0,0.0
+2024/2025,Male,Disabled,Public,Vocational,,Unqualified,Unqualified,lga,Ifedore,South West,Ondo,Ifedore,,,2,0,0.0
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Ifedore,South West,Ondo,Ifedore,,,1385,37,37.4324
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Ifedore,South West,Ondo,Ifedore,,,89,2,44.5
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Ifedore,South West,Ondo,Ifedore,,,486,18,27.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Ifedore,South West,Ondo,Ifedore,,,32,1,32.0
+2024/2025,Female,ALL,Private,JSS,,Qualified,Qualified,lga,Ifedore,South West,Ondo,Ifedore,,,430,12,35.8333
+2024/2025,Female,Disabled,Private,JSS,,Qualified,Qualified,lga,Ifedore,South West,Ondo,Ifedore,,,28,1,28.0
+2024/2025,Female,ALL,Private,JSS,,Unqualified,Unqualified,lga,Ifedore,South West,Ondo,Ifedore,,,151,6,25.1667
+2024/2025,Female,Disabled,Private,JSS,,Unqualified,Unqualified,lga,Ifedore,South West,Ondo,Ifedore,,,9,0,0.0
+2024/2025,Female,ALL,Private,SSS,,Qualified,Qualified,lga,Ifedore,South West,Ondo,Ifedore,,,406,11,36.9091
+2024/2025,Female,Disabled,Private,SSS,,Qualified,Qualified,lga,Ifedore,South West,Ondo,Ifedore,,,26,1,26.0
+2024/2025,Female,ALL,Private,SSS,,Unqualified,Unqualified,lga,Ifedore,South West,Ondo,Ifedore,,,143,5,28.6
+2024/2025,Female,Disabled,Private,SSS,,Unqualified,Unqualified,lga,Ifedore,South West,Ondo,Ifedore,,,9,0,0.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Ifedore,South West,Ondo,Ifedore,,,95,2,47.5
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Ifedore,South West,Ondo,Ifedore,,,6,0,0.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Ifedore,South West,Ondo,Ifedore,,,33,1,33.0
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Ifedore,South West,Ondo,Ifedore,,,2,0,0.0
+2024/2025,Female,ALL,Private,Vocational,,Qualified,Qualified,lga,Ifedore,South West,Ondo,Ifedore,,,71,2,35.5
+2024/2025,Female,Disabled,Private,Vocational,,Qualified,Qualified,lga,Ifedore,South West,Ondo,Ifedore,,,4,0,0.0
+2024/2025,Female,ALL,Private,Vocational,,Unqualified,Unqualified,lga,Ifedore,South West,Ondo,Ifedore,,,26,1,26.0
+2024/2025,Female,Disabled,Private,Vocational,,Unqualified,Unqualified,lga,Ifedore,South West,Ondo,Ifedore,,,2,0,0.0
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Ifedore,South West,Ondo,Ifedore,,,953,25,38.12
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Ifedore,South West,Ondo,Ifedore,,,61,2,30.5
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Ifedore,South West,Ondo,Ifedore,,,335,9,37.2222
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Ifedore,South West,Ondo,Ifedore,,,22,1,22.0
+2024/2025,Male,ALL,Private,JSS,,Qualified,Qualified,lga,Ifedore,South West,Ondo,Ifedore,,,296,8,37.0
+2024/2025,Male,Disabled,Private,JSS,,Qualified,Qualified,lga,Ifedore,South West,Ondo,Ifedore,,,19,1,19.0
+2024/2025,Male,ALL,Private,JSS,,Unqualified,Unqualified,lga,Ifedore,South West,Ondo,Ifedore,,,104,3,34.6667
+2024/2025,Male,Disabled,Private,JSS,,Unqualified,Unqualified,lga,Ifedore,South West,Ondo,Ifedore,,,7,0,0.0
+2024/2025,Male,ALL,Private,SSS,,Qualified,Qualified,lga,Ifedore,South West,Ondo,Ifedore,,,279,8,34.875
+2024/2025,Male,Disabled,Private,SSS,,Qualified,Qualified,lga,Ifedore,South West,Ondo,Ifedore,,,19,1,19.0
+2024/2025,Male,ALL,Private,SSS,,Unqualified,Unqualified,lga,Ifedore,South West,Ondo,Ifedore,,,99,3,33.0
+2024/2025,Male,Disabled,Private,SSS,,Unqualified,Unqualified,lga,Ifedore,South West,Ondo,Ifedore,,,6,0,0.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Ifedore,South West,Ondo,Ifedore,,,65,2,32.5
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Ifedore,South West,Ondo,Ifedore,,,4,0,0.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Ifedore,South West,Ondo,Ifedore,,,22,1,22.0
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Ifedore,South West,Ondo,Ifedore,,,2,0,0.0
+2024/2025,Male,ALL,Private,Vocational,,Qualified,Qualified,lga,Ifedore,South West,Ondo,Ifedore,,,48,1,48.0
+2024/2025,Male,Disabled,Private,Vocational,,Qualified,Qualified,lga,Ifedore,South West,Ondo,Ifedore,,,4,0,0.0
+2024/2025,Male,ALL,Private,Vocational,,Unqualified,Unqualified,lga,Ifedore,South West,Ondo,Ifedore,,,17,0,0.0
+2024/2025,Male,Disabled,Private,Vocational,,Unqualified,Unqualified,lga,Ifedore,South West,Ondo,Ifedore,,,2,0,0.0
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Ilaje,South West,Ondo,Ilaje,,,2475,77,32.1429
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Ilaje,South West,Ondo,Ilaje,,,159,5,31.8
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Ilaje,South West,Ondo,Ilaje,,,869,21,41.381
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Ilaje,South West,Ondo,Ilaje,,,58,1,58.0
+2024/2025,Female,ALL,Public,JSS,,Qualified,Qualified,lga,Ilaje,South West,Ondo,Ilaje,,,769,21,36.619
+2024/2025,Female,Disabled,Public,JSS,,Qualified,Qualified,lga,Ilaje,South West,Ondo,Ilaje,,,48,1,48.0
+2024/2025,Female,ALL,Public,JSS,,Unqualified,Unqualified,lga,Ilaje,South West,Ondo,Ilaje,,,270,8,33.75
+2024/2025,Female,Disabled,Public,JSS,,Unqualified,Unqualified,lga,Ilaje,South West,Ondo,Ilaje,,,16,0,0.0
+2024/2025,Female,ALL,Public,SSS,,Qualified,Qualified,lga,Ilaje,South West,Ondo,Ilaje,,,726,19,38.2105
+2024/2025,Female,Disabled,Public,SSS,,Qualified,Qualified,lga,Ilaje,South West,Ondo,Ilaje,,,48,1,48.0
+2024/2025,Female,ALL,Public,SSS,,Unqualified,Unqualified,lga,Ilaje,South West,Ondo,Ilaje,,,254,7,36.2857
+2024/2025,Female,Disabled,Public,SSS,,Unqualified,Unqualified,lga,Ilaje,South West,Ondo,Ilaje,,,16,0,0.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Ilaje,South West,Ondo,Ilaje,,,170,4,42.5
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Ilaje,South West,Ondo,Ilaje,,,11,0,0.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Ilaje,South West,Ondo,Ilaje,,,58,2,29.0
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Ilaje,South West,Ondo,Ilaje,,,5,0,0.0
+2024/2025,Female,ALL,Public,Vocational,,Qualified,Qualified,lga,Ilaje,South West,Ondo,Ilaje,,,127,4,31.75
+2024/2025,Female,Disabled,Public,Vocational,,Qualified,Qualified,lga,Ilaje,South West,Ondo,Ilaje,,,11,0,0.0
+2024/2025,Female,ALL,Public,Vocational,,Unqualified,Unqualified,lga,Ilaje,South West,Ondo,Ilaje,,,42,1,42.0
+2024/2025,Female,Disabled,Public,Vocational,,Unqualified,Unqualified,lga,Ilaje,South West,Ondo,Ilaje,,,5,0,0.0
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Ilaje,South West,Ondo,Ilaje,,,2666,85,31.3647
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Ilaje,South West,Ondo,Ilaje,,,175,6,29.1667
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Ilaje,South West,Ondo,Ilaje,,,938,21,44.6667
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Ilaje,South West,Ondo,Ilaje,,,64,1,64.0
+2024/2025,Male,ALL,Public,JSS,,Qualified,Qualified,lga,Ilaje,South West,Ondo,Ilaje,,,827,20,41.35
+2024/2025,Male,Disabled,Public,JSS,,Qualified,Qualified,lga,Ilaje,South West,Ondo,Ilaje,,,53,1,53.0
+2024/2025,Male,ALL,Public,JSS,,Unqualified,Unqualified,lga,Ilaje,South West,Ondo,Ilaje,,,292,8,36.5
+2024/2025,Male,Disabled,Public,JSS,,Unqualified,Unqualified,lga,Ilaje,South West,Ondo,Ilaje,,,21,1,21.0
+2024/2025,Male,ALL,Public,SSS,,Qualified,Qualified,lga,Ilaje,South West,Ondo,Ilaje,,,784,18,43.5556
+2024/2025,Male,Disabled,Public,SSS,,Qualified,Qualified,lga,Ilaje,South West,Ondo,Ilaje,,,53,1,53.0
+2024/2025,Male,ALL,Public,SSS,,Unqualified,Unqualified,lga,Ilaje,South West,Ondo,Ilaje,,,276,8,34.5
+2024/2025,Male,Disabled,Public,SSS,,Unqualified,Unqualified,lga,Ilaje,South West,Ondo,Ilaje,,,16,0,0.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Ilaje,South West,Ondo,Ilaje,,,186,5,37.2
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Ilaje,South West,Ondo,Ilaje,,,11,0,0.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Ilaje,South West,Ondo,Ilaje,,,64,2,32.0
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Ilaje,South West,Ondo,Ilaje,,,5,0,0.0
+2024/2025,Male,ALL,Public,Vocational,,Qualified,Qualified,lga,Ilaje,South West,Ondo,Ilaje,,,138,3,46.0
+2024/2025,Male,Disabled,Public,Vocational,,Qualified,Qualified,lga,Ilaje,South West,Ondo,Ilaje,,,11,0,0.0
+2024/2025,Male,ALL,Public,Vocational,,Unqualified,Unqualified,lga,Ilaje,South West,Ondo,Ilaje,,,48,1,48.0
+2024/2025,Male,Disabled,Public,Vocational,,Unqualified,Unqualified,lga,Ilaje,South West,Ondo,Ilaje,,,5,0,0.0
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Ilaje,South West,Ondo,Ilaje,,,3943,104,37.9135
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Ilaje,South West,Ondo,Ilaje,,,254,7,36.2857
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Ilaje,South West,Ondo,Ilaje,,,1383,51,27.1176
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Ilaje,South West,Ondo,Ilaje,,,90,3,30.0
+2024/2025,Female,ALL,Private,JSS,,Qualified,Qualified,lga,Ilaje,South West,Ondo,Ilaje,,,1224,35,34.9714
+2024/2025,Female,Disabled,Private,JSS,,Qualified,Qualified,lga,Ilaje,South West,Ondo,Ilaje,,,80,2,40.0
+2024/2025,Female,ALL,Private,JSS,,Unqualified,Unqualified,lga,Ilaje,South West,Ondo,Ilaje,,,429,18,23.8333
+2024/2025,Female,Disabled,Private,JSS,,Unqualified,Unqualified,lga,Ilaje,South West,Ondo,Ilaje,,,27,1,27.0
+2024/2025,Female,ALL,Private,SSS,,Qualified,Qualified,lga,Ilaje,South West,Ondo,Ilaje,,,1155,31,37.2581
+2024/2025,Female,Disabled,Private,SSS,,Qualified,Qualified,lga,Ilaje,South West,Ondo,Ilaje,,,74,2,37.0
+2024/2025,Female,ALL,Private,SSS,,Unqualified,Unqualified,lga,Ilaje,South West,Ondo,Ilaje,,,408,15,27.2
+2024/2025,Female,Disabled,Private,SSS,,Unqualified,Unqualified,lga,Ilaje,South West,Ondo,Ilaje,,,27,1,27.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Ilaje,South West,Ondo,Ilaje,,,270,7,38.5714
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Ilaje,South West,Ondo,Ilaje,,,16,0,0.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Ilaje,South West,Ondo,Ilaje,,,95,3,31.6667
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Ilaje,South West,Ondo,Ilaje,,,5,0,0.0
+2024/2025,Female,ALL,Private,Vocational,,Qualified,Qualified,lga,Ilaje,South West,Ondo,Ilaje,,,201,7,28.7143
+2024/2025,Female,Disabled,Private,Vocational,,Qualified,Qualified,lga,Ilaje,South West,Ondo,Ilaje,,,11,0,0.0
+2024/2025,Female,ALL,Private,Vocational,,Unqualified,Unqualified,lga,Ilaje,South West,Ondo,Ilaje,,,74,3,24.6667
+2024/2025,Female,Disabled,Private,Vocational,,Unqualified,Unqualified,lga,Ilaje,South West,Ondo,Ilaje,,,5,0,0.0
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Ilaje,South West,Ondo,Ilaje,,,2714,71,38.2254
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Ilaje,South West,Ondo,Ilaje,,,175,4,43.75
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Ilaje,South West,Ondo,Ilaje,,,954,25,38.16
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Ilaje,South West,Ondo,Ilaje,,,64,2,32.0
+2024/2025,Male,ALL,Private,JSS,,Qualified,Qualified,lga,Ilaje,South West,Ondo,Ilaje,,,843,23,36.6522
+2024/2025,Male,Disabled,Private,JSS,,Qualified,Qualified,lga,Ilaje,South West,Ondo,Ilaje,,,53,1,53.0
+2024/2025,Male,ALL,Private,JSS,,Unqualified,Unqualified,lga,Ilaje,South West,Ondo,Ilaje,,,297,9,33.0
+2024/2025,Male,Disabled,Private,JSS,,Unqualified,Unqualified,lga,Ilaje,South West,Ondo,Ilaje,,,21,1,21.0
+2024/2025,Male,ALL,Private,SSS,,Qualified,Qualified,lga,Ilaje,South West,Ondo,Ilaje,,,795,22,36.1364
+2024/2025,Male,Disabled,Private,SSS,,Qualified,Qualified,lga,Ilaje,South West,Ondo,Ilaje,,,53,1,53.0
+2024/2025,Male,ALL,Private,SSS,,Unqualified,Unqualified,lga,Ilaje,South West,Ondo,Ilaje,,,281,9,31.2222
+2024/2025,Male,Disabled,Private,SSS,,Unqualified,Unqualified,lga,Ilaje,South West,Ondo,Ilaje,,,16,0,0.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Ilaje,South West,Ondo,Ilaje,,,186,6,31.0
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Ilaje,South West,Ondo,Ilaje,,,11,0,0.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Ilaje,South West,Ondo,Ilaje,,,64,2,32.0
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Ilaje,South West,Ondo,Ilaje,,,5,0,0.0
+2024/2025,Male,ALL,Private,Vocational,,Qualified,Qualified,lga,Ilaje,South West,Ondo,Ilaje,,,138,4,34.5
+2024/2025,Male,Disabled,Private,Vocational,,Qualified,Qualified,lga,Ilaje,South West,Ondo,Ilaje,,,11,0,0.0
+2024/2025,Male,ALL,Private,Vocational,,Unqualified,Unqualified,lga,Ilaje,South West,Ondo,Ilaje,,,48,1,48.0
+2024/2025,Male,Disabled,Private,Vocational,,Unqualified,Unqualified,lga,Ilaje,South West,Ondo,Ilaje,,,5,0,0.0
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Ile-Oluji/Okeigbo,South West,Ondo,Ile-Oluji/Okeigbo,,,1354,42,32.2381
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Ile-Oluji/Okeigbo,South West,Ondo,Ile-Oluji/Okeigbo,,,87,3,29.0
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Ile-Oluji/Okeigbo,South West,Ondo,Ile-Oluji/Okeigbo,,,476,11,43.2727
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Ile-Oluji/Okeigbo,South West,Ondo,Ile-Oluji/Okeigbo,,,32,1,32.0
+2024/2025,Female,ALL,Public,JSS,,Qualified,Qualified,lga,Ile-Oluji/Okeigbo,South West,Ondo,Ile-Oluji/Okeigbo,,,420,11,38.1818
+2024/2025,Female,Disabled,Public,JSS,,Qualified,Qualified,lga,Ile-Oluji/Okeigbo,South West,Ondo,Ile-Oluji/Okeigbo,,,26,1,26.0
+2024/2025,Female,ALL,Public,JSS,,Unqualified,Unqualified,lga,Ile-Oluji/Okeigbo,South West,Ondo,Ile-Oluji/Okeigbo,,,148,4,37.0
+2024/2025,Female,Disabled,Public,JSS,,Unqualified,Unqualified,lga,Ile-Oluji/Okeigbo,South West,Ondo,Ile-Oluji/Okeigbo,,,9,0,0.0
+2024/2025,Female,ALL,Public,SSS,,Qualified,Qualified,lga,Ile-Oluji/Okeigbo,South West,Ondo,Ile-Oluji/Okeigbo,,,397,10,39.7
+2024/2025,Female,Disabled,Public,SSS,,Qualified,Qualified,lga,Ile-Oluji/Okeigbo,South West,Ondo,Ile-Oluji/Okeigbo,,,26,1,26.0
+2024/2025,Female,ALL,Public,SSS,,Unqualified,Unqualified,lga,Ile-Oluji/Okeigbo,South West,Ondo,Ile-Oluji/Okeigbo,,,139,4,34.75
+2024/2025,Female,Disabled,Public,SSS,,Unqualified,Unqualified,lga,Ile-Oluji/Okeigbo,South West,Ondo,Ile-Oluji/Okeigbo,,,9,0,0.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Ile-Oluji/Okeigbo,South West,Ondo,Ile-Oluji/Okeigbo,,,93,2,46.5
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Ile-Oluji/Okeigbo,South West,Ondo,Ile-Oluji/Okeigbo,,,6,0,0.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Ile-Oluji/Okeigbo,South West,Ondo,Ile-Oluji/Okeigbo,,,32,1,32.0
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Ile-Oluji/Okeigbo,South West,Ondo,Ile-Oluji/Okeigbo,,,3,0,0.0
+2024/2025,Female,ALL,Public,Vocational,,Qualified,Qualified,lga,Ile-Oluji/Okeigbo,South West,Ondo,Ile-Oluji/Okeigbo,,,70,2,35.0
+2024/2025,Female,Disabled,Public,Vocational,,Qualified,Qualified,lga,Ile-Oluji/Okeigbo,South West,Ondo,Ile-Oluji/Okeigbo,,,6,0,0.0
+2024/2025,Female,ALL,Public,Vocational,,Unqualified,Unqualified,lga,Ile-Oluji/Okeigbo,South West,Ondo,Ile-Oluji/Okeigbo,,,23,1,23.0
+2024/2025,Female,Disabled,Public,Vocational,,Unqualified,Unqualified,lga,Ile-Oluji/Okeigbo,South West,Ondo,Ile-Oluji/Okeigbo,,,3,0,0.0
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Ile-Oluji/Okeigbo,South West,Ondo,Ile-Oluji/Okeigbo,,,1458,46,31.6957
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Ile-Oluji/Okeigbo,South West,Ondo,Ile-Oluji/Okeigbo,,,96,3,32.0
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Ile-Oluji/Okeigbo,South West,Ondo,Ile-Oluji/Okeigbo,,,513,12,42.75
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Ile-Oluji/Okeigbo,South West,Ondo,Ile-Oluji/Okeigbo,,,35,1,35.0
+2024/2025,Male,ALL,Public,JSS,,Qualified,Qualified,lga,Ile-Oluji/Okeigbo,South West,Ondo,Ile-Oluji/Okeigbo,,,452,11,41.0909
+2024/2025,Male,Disabled,Public,JSS,,Qualified,Qualified,lga,Ile-Oluji/Okeigbo,South West,Ondo,Ile-Oluji/Okeigbo,,,29,1,29.0
+2024/2025,Male,ALL,Public,JSS,,Unqualified,Unqualified,lga,Ile-Oluji/Okeigbo,South West,Ondo,Ile-Oluji/Okeigbo,,,159,4,39.75
+2024/2025,Male,Disabled,Public,JSS,,Unqualified,Unqualified,lga,Ile-Oluji/Okeigbo,South West,Ondo,Ile-Oluji/Okeigbo,,,12,0,0.0
+2024/2025,Male,ALL,Public,SSS,,Qualified,Qualified,lga,Ile-Oluji/Okeigbo,South West,Ondo,Ile-Oluji/Okeigbo,,,429,10,42.9
+2024/2025,Male,Disabled,Public,SSS,,Qualified,Qualified,lga,Ile-Oluji/Okeigbo,South West,Ondo,Ile-Oluji/Okeigbo,,,29,1,29.0
+2024/2025,Male,ALL,Public,SSS,,Unqualified,Unqualified,lga,Ile-Oluji/Okeigbo,South West,Ondo,Ile-Oluji/Okeigbo,,,151,4,37.75
+2024/2025,Male,Disabled,Public,SSS,,Unqualified,Unqualified,lga,Ile-Oluji/Okeigbo,South West,Ondo,Ile-Oluji/Okeigbo,,,9,0,0.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Ile-Oluji/Okeigbo,South West,Ondo,Ile-Oluji/Okeigbo,,,101,3,33.6667
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Ile-Oluji/Okeigbo,South West,Ondo,Ile-Oluji/Okeigbo,,,6,0,0.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Ile-Oluji/Okeigbo,South West,Ondo,Ile-Oluji/Okeigbo,,,35,1,35.0
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Ile-Oluji/Okeigbo,South West,Ondo,Ile-Oluji/Okeigbo,,,3,0,0.0
+2024/2025,Male,ALL,Public,Vocational,,Qualified,Qualified,lga,Ile-Oluji/Okeigbo,South West,Ondo,Ile-Oluji/Okeigbo,,,75,2,37.5
+2024/2025,Male,Disabled,Public,Vocational,,Qualified,Qualified,lga,Ile-Oluji/Okeigbo,South West,Ondo,Ile-Oluji/Okeigbo,,,6,0,0.0
+2024/2025,Male,ALL,Public,Vocational,,Unqualified,Unqualified,lga,Ile-Oluji/Okeigbo,South West,Ondo,Ile-Oluji/Okeigbo,,,26,1,26.0
+2024/2025,Male,Disabled,Public,Vocational,,Unqualified,Unqualified,lga,Ile-Oluji/Okeigbo,South West,Ondo,Ile-Oluji/Okeigbo,,,3,0,0.0
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Ile-Oluji/Okeigbo,South West,Ondo,Ile-Oluji/Okeigbo,,,2157,57,37.8421
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Ile-Oluji/Okeigbo,South West,Ondo,Ile-Oluji/Okeigbo,,,139,4,34.75
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Ile-Oluji/Okeigbo,South West,Ondo,Ile-Oluji/Okeigbo,,,757,28,27.0357
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Ile-Oluji/Okeigbo,South West,Ondo,Ile-Oluji/Okeigbo,,,49,2,24.5
+2024/2025,Female,ALL,Private,JSS,,Qualified,Qualified,lga,Ile-Oluji/Okeigbo,South West,Ondo,Ile-Oluji/Okeigbo,,,670,19,35.2632
+2024/2025,Female,Disabled,Private,JSS,,Qualified,Qualified,lga,Ile-Oluji/Okeigbo,South West,Ondo,Ile-Oluji/Okeigbo,,,43,1,43.0
+2024/2025,Female,ALL,Private,JSS,,Unqualified,Unqualified,lga,Ile-Oluji/Okeigbo,South West,Ondo,Ile-Oluji/Okeigbo,,,235,10,23.5
+2024/2025,Female,Disabled,Private,JSS,,Unqualified,Unqualified,lga,Ile-Oluji/Okeigbo,South West,Ondo,Ile-Oluji/Okeigbo,,,14,1,14.0
+2024/2025,Female,ALL,Private,SSS,,Qualified,Qualified,lga,Ile-Oluji/Okeigbo,South West,Ondo,Ile-Oluji/Okeigbo,,,632,17,37.1765
+2024/2025,Female,Disabled,Private,SSS,,Qualified,Qualified,lga,Ile-Oluji/Okeigbo,South West,Ondo,Ile-Oluji/Okeigbo,,,41,1,41.0
+2024/2025,Female,ALL,Private,SSS,,Unqualified,Unqualified,lga,Ile-Oluji/Okeigbo,South West,Ondo,Ile-Oluji/Okeigbo,,,223,8,27.875
+2024/2025,Female,Disabled,Private,SSS,,Unqualified,Unqualified,lga,Ile-Oluji/Okeigbo,South West,Ondo,Ile-Oluji/Okeigbo,,,14,1,14.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Ile-Oluji/Okeigbo,South West,Ondo,Ile-Oluji/Okeigbo,,,148,4,37.0
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Ile-Oluji/Okeigbo,South West,Ondo,Ile-Oluji/Okeigbo,,,9,0,0.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Ile-Oluji/Okeigbo,South West,Ondo,Ile-Oluji/Okeigbo,,,52,1,52.0
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Ile-Oluji/Okeigbo,South West,Ondo,Ile-Oluji/Okeigbo,,,3,0,0.0
+2024/2025,Female,ALL,Private,Vocational,,Qualified,Qualified,lga,Ile-Oluji/Okeigbo,South West,Ondo,Ile-Oluji/Okeigbo,,,110,4,27.5
+2024/2025,Female,Disabled,Private,Vocational,,Qualified,Qualified,lga,Ile-Oluji/Okeigbo,South West,Ondo,Ile-Oluji/Okeigbo,,,6,0,0.0
+2024/2025,Female,ALL,Private,Vocational,,Unqualified,Unqualified,lga,Ile-Oluji/Okeigbo,South West,Ondo,Ile-Oluji/Okeigbo,,,41,2,20.5
+2024/2025,Female,Disabled,Private,Vocational,,Unqualified,Unqualified,lga,Ile-Oluji/Okeigbo,South West,Ondo,Ile-Oluji/Okeigbo,,,3,0,0.0
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Ile-Oluji/Okeigbo,South West,Ondo,Ile-Oluji/Okeigbo,,,1485,39,38.0769
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Ile-Oluji/Okeigbo,South West,Ondo,Ile-Oluji/Okeigbo,,,96,2,48.0
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Ile-Oluji/Okeigbo,South West,Ondo,Ile-Oluji/Okeigbo,,,522,14,37.2857
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Ile-Oluji/Okeigbo,South West,Ondo,Ile-Oluji/Okeigbo,,,35,1,35.0
+2024/2025,Male,ALL,Private,JSS,,Qualified,Qualified,lga,Ile-Oluji/Okeigbo,South West,Ondo,Ile-Oluji/Okeigbo,,,461,13,35.4615
+2024/2025,Male,Disabled,Private,JSS,,Qualified,Qualified,lga,Ile-Oluji/Okeigbo,South West,Ondo,Ile-Oluji/Okeigbo,,,29,1,29.0
+2024/2025,Male,ALL,Private,JSS,,Unqualified,Unqualified,lga,Ile-Oluji/Okeigbo,South West,Ondo,Ile-Oluji/Okeigbo,,,162,5,32.4
+2024/2025,Male,Disabled,Private,JSS,,Unqualified,Unqualified,lga,Ile-Oluji/Okeigbo,South West,Ondo,Ile-Oluji/Okeigbo,,,12,0,0.0
+2024/2025,Male,ALL,Private,SSS,,Qualified,Qualified,lga,Ile-Oluji/Okeigbo,South West,Ondo,Ile-Oluji/Okeigbo,,,435,12,36.25
+2024/2025,Male,Disabled,Private,SSS,,Qualified,Qualified,lga,Ile-Oluji/Okeigbo,South West,Ondo,Ile-Oluji/Okeigbo,,,29,1,29.0
+2024/2025,Male,ALL,Private,SSS,,Unqualified,Unqualified,lga,Ile-Oluji/Okeigbo,South West,Ondo,Ile-Oluji/Okeigbo,,,154,5,30.8
+2024/2025,Male,Disabled,Private,SSS,,Unqualified,Unqualified,lga,Ile-Oluji/Okeigbo,South West,Ondo,Ile-Oluji/Okeigbo,,,9,0,0.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Ile-Oluji/Okeigbo,South West,Ondo,Ile-Oluji/Okeigbo,,,101,3,33.6667
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Ile-Oluji/Okeigbo,South West,Ondo,Ile-Oluji/Okeigbo,,,6,0,0.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Ile-Oluji/Okeigbo,South West,Ondo,Ile-Oluji/Okeigbo,,,35,1,35.0
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Ile-Oluji/Okeigbo,South West,Ondo,Ile-Oluji/Okeigbo,,,3,0,0.0
+2024/2025,Male,ALL,Private,Vocational,,Qualified,Qualified,lga,Ile-Oluji/Okeigbo,South West,Ondo,Ile-Oluji/Okeigbo,,,75,2,37.5
+2024/2025,Male,Disabled,Private,Vocational,,Qualified,Qualified,lga,Ile-Oluji/Okeigbo,South West,Ondo,Ile-Oluji/Okeigbo,,,6,0,0.0
+2024/2025,Male,ALL,Private,Vocational,,Unqualified,Unqualified,lga,Ile-Oluji/Okeigbo,South West,Ondo,Ile-Oluji/Okeigbo,,,26,1,26.0
+2024/2025,Male,Disabled,Private,Vocational,,Unqualified,Unqualified,lga,Ile-Oluji/Okeigbo,South West,Ondo,Ile-Oluji/Okeigbo,,,3,0,0.0
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Irele,South West,Ondo,Irele,,,1320,41,32.1951
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Irele,South West,Ondo,Irele,,,85,3,28.3333
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Irele,South West,Ondo,Irele,,,464,11,42.1818
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Irele,South West,Ondo,Irele,,,31,1,31.0
+2024/2025,Female,ALL,Public,JSS,,Qualified,Qualified,lga,Irele,South West,Ondo,Irele,,,410,11,37.2727
+2024/2025,Female,Disabled,Public,JSS,,Qualified,Qualified,lga,Irele,South West,Ondo,Irele,,,25,1,25.0
+2024/2025,Female,ALL,Public,JSS,,Unqualified,Unqualified,lga,Irele,South West,Ondo,Irele,,,144,4,36.0
+2024/2025,Female,Disabled,Public,JSS,,Unqualified,Unqualified,lga,Irele,South West,Ondo,Irele,,,8,0,0.0
+2024/2025,Female,ALL,Public,SSS,,Qualified,Qualified,lga,Irele,South West,Ondo,Irele,,,387,10,38.7
+2024/2025,Female,Disabled,Public,SSS,,Qualified,Qualified,lga,Irele,South West,Ondo,Irele,,,25,1,25.0
+2024/2025,Female,ALL,Public,SSS,,Unqualified,Unqualified,lga,Irele,South West,Ondo,Irele,,,136,4,34.0
+2024/2025,Female,Disabled,Public,SSS,,Unqualified,Unqualified,lga,Irele,South West,Ondo,Irele,,,8,0,0.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Irele,South West,Ondo,Irele,,,90,2,45.0
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Irele,South West,Ondo,Irele,,,6,0,0.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Irele,South West,Ondo,Irele,,,31,1,31.0
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Irele,South West,Ondo,Irele,,,3,0,0.0
+2024/2025,Female,ALL,Public,Vocational,,Qualified,Qualified,lga,Irele,South West,Ondo,Irele,,,68,2,34.0
+2024/2025,Female,Disabled,Public,Vocational,,Qualified,Qualified,lga,Irele,South West,Ondo,Irele,,,6,0,0.0
+2024/2025,Female,ALL,Public,Vocational,,Unqualified,Unqualified,lga,Irele,South West,Ondo,Irele,,,23,1,23.0
+2024/2025,Female,Disabled,Public,Vocational,,Unqualified,Unqualified,lga,Irele,South West,Ondo,Irele,,,3,0,0.0
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Irele,South West,Ondo,Irele,,,1422,45,31.6
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Irele,South West,Ondo,Irele,,,93,3,31.0
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Irele,South West,Ondo,Irele,,,500,11,45.4545
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Irele,South West,Ondo,Irele,,,34,1,34.0
+2024/2025,Male,ALL,Public,JSS,,Qualified,Qualified,lga,Irele,South West,Ondo,Irele,,,441,11,40.0909
+2024/2025,Male,Disabled,Public,JSS,,Qualified,Qualified,lga,Irele,South West,Ondo,Irele,,,28,1,28.0
+2024/2025,Male,ALL,Public,JSS,,Unqualified,Unqualified,lga,Irele,South West,Ondo,Irele,,,155,4,38.75
+2024/2025,Male,Disabled,Public,JSS,,Unqualified,Unqualified,lga,Irele,South West,Ondo,Irele,,,11,0,0.0
+2024/2025,Male,ALL,Public,SSS,,Qualified,Qualified,lga,Irele,South West,Ondo,Irele,,,418,9,46.4444
+2024/2025,Male,Disabled,Public,SSS,,Qualified,Qualified,lga,Irele,South West,Ondo,Irele,,,28,1,28.0
+2024/2025,Male,ALL,Public,SSS,,Unqualified,Unqualified,lga,Irele,South West,Ondo,Irele,,,147,4,36.75
+2024/2025,Male,Disabled,Public,SSS,,Unqualified,Unqualified,lga,Irele,South West,Ondo,Irele,,,8,0,0.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Irele,South West,Ondo,Irele,,,99,2,49.5
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Irele,South West,Ondo,Irele,,,6,0,0.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Irele,South West,Ondo,Irele,,,34,1,34.0
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Irele,South West,Ondo,Irele,,,3,0,0.0
+2024/2025,Male,ALL,Public,Vocational,,Qualified,Qualified,lga,Irele,South West,Ondo,Irele,,,73,2,36.5
+2024/2025,Male,Disabled,Public,Vocational,,Qualified,Qualified,lga,Irele,South West,Ondo,Irele,,,6,0,0.0
+2024/2025,Male,ALL,Public,Vocational,,Unqualified,Unqualified,lga,Irele,South West,Ondo,Irele,,,25,1,25.0
+2024/2025,Male,Disabled,Public,Vocational,,Unqualified,Unqualified,lga,Irele,South West,Ondo,Irele,,,3,0,0.0
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Irele,South West,Ondo,Irele,,,2103,56,37.5536
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Irele,South West,Ondo,Irele,,,136,4,34.0
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Irele,South West,Ondo,Irele,,,738,27,27.3333
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Irele,South West,Ondo,Irele,,,48,2,24.0
+2024/2025,Female,ALL,Private,JSS,,Qualified,Qualified,lga,Irele,South West,Ondo,Irele,,,653,19,34.3684
+2024/2025,Female,Disabled,Private,JSS,,Qualified,Qualified,lga,Irele,South West,Ondo,Irele,,,42,1,42.0
+2024/2025,Female,ALL,Private,JSS,,Unqualified,Unqualified,lga,Irele,South West,Ondo,Irele,,,229,10,22.9
+2024/2025,Female,Disabled,Private,JSS,,Unqualified,Unqualified,lga,Irele,South West,Ondo,Irele,,,14,1,14.0
+2024/2025,Female,ALL,Private,SSS,,Qualified,Qualified,lga,Irele,South West,Ondo,Irele,,,616,17,36.2353
+2024/2025,Female,Disabled,Private,SSS,,Qualified,Qualified,lga,Irele,South West,Ondo,Irele,,,40,1,40.0
+2024/2025,Female,ALL,Private,SSS,,Unqualified,Unqualified,lga,Irele,South West,Ondo,Irele,,,218,8,27.25
+2024/2025,Female,Disabled,Private,SSS,,Unqualified,Unqualified,lga,Irele,South West,Ondo,Irele,,,14,1,14.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Irele,South West,Ondo,Irele,,,144,4,36.0
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Irele,South West,Ondo,Irele,,,8,0,0.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Irele,South West,Ondo,Irele,,,51,1,51.0
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Irele,South West,Ondo,Irele,,,3,0,0.0
+2024/2025,Female,ALL,Private,Vocational,,Qualified,Qualified,lga,Irele,South West,Ondo,Irele,,,107,4,26.75
+2024/2025,Female,Disabled,Private,Vocational,,Qualified,Qualified,lga,Irele,South West,Ondo,Irele,,,6,0,0.0
+2024/2025,Female,ALL,Private,Vocational,,Unqualified,Unqualified,lga,Irele,South West,Ondo,Irele,,,40,2,20.0
+2024/2025,Female,Disabled,Private,Vocational,,Unqualified,Unqualified,lga,Irele,South West,Ondo,Irele,,,3,0,0.0
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Irele,South West,Ondo,Irele,,,1447,38,38.0789
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Irele,South West,Ondo,Irele,,,93,2,46.5
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Irele,South West,Ondo,Irele,,,509,13,39.1538
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Irele,South West,Ondo,Irele,,,34,1,34.0
+2024/2025,Male,ALL,Private,JSS,,Qualified,Qualified,lga,Irele,South West,Ondo,Irele,,,449,12,37.4167
+2024/2025,Male,Disabled,Private,JSS,,Qualified,Qualified,lga,Irele,South West,Ondo,Irele,,,28,1,28.0
+2024/2025,Male,ALL,Private,JSS,,Unqualified,Unqualified,lga,Irele,South West,Ondo,Irele,,,158,5,31.6
+2024/2025,Male,Disabled,Private,JSS,,Unqualified,Unqualified,lga,Irele,South West,Ondo,Irele,,,11,0,0.0
+2024/2025,Male,ALL,Private,SSS,,Qualified,Qualified,lga,Irele,South West,Ondo,Irele,,,424,12,35.3333
+2024/2025,Male,Disabled,Private,SSS,,Qualified,Qualified,lga,Irele,South West,Ondo,Irele,,,28,1,28.0
+2024/2025,Male,ALL,Private,SSS,,Unqualified,Unqualified,lga,Irele,South West,Ondo,Irele,,,150,5,30.0
+2024/2025,Male,Disabled,Private,SSS,,Unqualified,Unqualified,lga,Irele,South West,Ondo,Irele,,,8,0,0.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Irele,South West,Ondo,Irele,,,99,3,33.0
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Irele,South West,Ondo,Irele,,,6,0,0.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Irele,South West,Ondo,Irele,,,34,1,34.0
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Irele,South West,Ondo,Irele,,,3,0,0.0
+2024/2025,Male,ALL,Private,Vocational,,Qualified,Qualified,lga,Irele,South West,Ondo,Irele,,,73,2,36.5
+2024/2025,Male,Disabled,Private,Vocational,,Qualified,Qualified,lga,Irele,South West,Ondo,Irele,,,6,0,0.0
+2024/2025,Male,ALL,Private,Vocational,,Unqualified,Unqualified,lga,Irele,South West,Ondo,Irele,,,25,1,25.0
+2024/2025,Male,Disabled,Private,Vocational,,Unqualified,Unqualified,lga,Irele,South West,Ondo,Irele,,,3,0,0.0
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Odigbo,South West,Ondo,Odigbo,,,887,28,31.6786
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Odigbo,South West,Ondo,Odigbo,,,57,2,28.5
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Odigbo,South West,Ondo,Odigbo,,,311,7,44.4286
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Odigbo,South West,Ondo,Odigbo,,,21,1,21.0
+2024/2025,Female,ALL,Public,JSS,,Qualified,Qualified,lga,Odigbo,South West,Ondo,Odigbo,,,275,7,39.2857
+2024/2025,Female,Disabled,Public,JSS,,Qualified,Qualified,lga,Odigbo,South West,Ondo,Odigbo,,,17,0,0.0
+2024/2025,Female,ALL,Public,JSS,,Unqualified,Unqualified,lga,Odigbo,South West,Ondo,Odigbo,,,97,3,32.3333
+2024/2025,Female,Disabled,Public,JSS,,Unqualified,Unqualified,lga,Odigbo,South West,Ondo,Odigbo,,,6,0,0.0
+2024/2025,Female,ALL,Public,SSS,,Qualified,Qualified,lga,Odigbo,South West,Ondo,Odigbo,,,260,7,37.1429
+2024/2025,Female,Disabled,Public,SSS,,Qualified,Qualified,lga,Odigbo,South West,Ondo,Odigbo,,,17,0,0.0
+2024/2025,Female,ALL,Public,SSS,,Unqualified,Unqualified,lga,Odigbo,South West,Ondo,Odigbo,,,91,2,45.5
+2024/2025,Female,Disabled,Public,SSS,,Unqualified,Unqualified,lga,Odigbo,South West,Ondo,Odigbo,,,6,0,0.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Odigbo,South West,Ondo,Odigbo,,,61,2,30.5
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Odigbo,South West,Ondo,Odigbo,,,4,0,0.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Odigbo,South West,Ondo,Odigbo,,,21,1,21.0
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Odigbo,South West,Ondo,Odigbo,,,2,0,0.0
+2024/2025,Female,ALL,Public,Vocational,,Qualified,Qualified,lga,Odigbo,South West,Ondo,Odigbo,,,46,1,46.0
+2024/2025,Female,Disabled,Public,Vocational,,Qualified,Qualified,lga,Odigbo,South West,Ondo,Odigbo,,,4,0,0.0
+2024/2025,Female,ALL,Public,Vocational,,Unqualified,Unqualified,lga,Odigbo,South West,Ondo,Odigbo,,,15,0,0.0
+2024/2025,Female,Disabled,Public,Vocational,,Unqualified,Unqualified,lga,Odigbo,South West,Ondo,Odigbo,,,2,0,0.0
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Odigbo,South West,Ondo,Odigbo,,,955,30,31.8333
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Odigbo,South West,Ondo,Odigbo,,,63,2,31.5
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Odigbo,South West,Ondo,Odigbo,,,336,8,42.0
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Odigbo,South West,Ondo,Odigbo,,,23,1,23.0
+2024/2025,Male,ALL,Public,JSS,,Qualified,Qualified,lga,Odigbo,South West,Ondo,Odigbo,,,296,7,42.2857
+2024/2025,Male,Disabled,Public,JSS,,Qualified,Qualified,lga,Odigbo,South West,Ondo,Odigbo,,,19,0,0.0
+2024/2025,Male,ALL,Public,JSS,,Unqualified,Unqualified,lga,Odigbo,South West,Ondo,Odigbo,,,104,3,34.6667
+2024/2025,Male,Disabled,Public,JSS,,Unqualified,Unqualified,lga,Odigbo,South West,Ondo,Odigbo,,,8,0,0.0
+2024/2025,Male,ALL,Public,SSS,,Qualified,Qualified,lga,Odigbo,South West,Ondo,Odigbo,,,281,6,46.8333
+2024/2025,Male,Disabled,Public,SSS,,Qualified,Qualified,lga,Odigbo,South West,Ondo,Odigbo,,,19,0,0.0
+2024/2025,Male,ALL,Public,SSS,,Unqualified,Unqualified,lga,Odigbo,South West,Ondo,Odigbo,,,99,3,33.0
+2024/2025,Male,Disabled,Public,SSS,,Unqualified,Unqualified,lga,Odigbo,South West,Ondo,Odigbo,,,6,0,0.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Odigbo,South West,Ondo,Odigbo,,,66,2,33.0
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Odigbo,South West,Ondo,Odigbo,,,4,0,0.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Odigbo,South West,Ondo,Odigbo,,,23,1,23.0
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Odigbo,South West,Ondo,Odigbo,,,2,0,0.0
+2024/2025,Male,ALL,Public,Vocational,,Qualified,Qualified,lga,Odigbo,South West,Ondo,Odigbo,,,49,1,49.0
+2024/2025,Male,Disabled,Public,Vocational,,Qualified,Qualified,lga,Odigbo,South West,Ondo,Odigbo,,,4,0,0.0
+2024/2025,Male,ALL,Public,Vocational,,Unqualified,Unqualified,lga,Odigbo,South West,Ondo,Odigbo,,,17,0,0.0
+2024/2025,Male,Disabled,Public,Vocational,,Unqualified,Unqualified,lga,Odigbo,South West,Ondo,Odigbo,,,2,0,0.0
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Odigbo,South West,Ondo,Odigbo,,,1413,37,38.1892
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Odigbo,South West,Ondo,Odigbo,,,91,2,45.5
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Odigbo,South West,Ondo,Odigbo,,,496,18,27.5556
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Odigbo,South West,Ondo,Odigbo,,,32,1,32.0
+2024/2025,Female,ALL,Private,JSS,,Qualified,Qualified,lga,Odigbo,South West,Ondo,Odigbo,,,439,13,33.7692
+2024/2025,Female,Disabled,Private,JSS,,Qualified,Qualified,lga,Odigbo,South West,Ondo,Odigbo,,,28,1,28.0
+2024/2025,Female,ALL,Private,JSS,,Unqualified,Unqualified,lga,Odigbo,South West,Ondo,Odigbo,,,154,6,25.6667
+2024/2025,Female,Disabled,Private,JSS,,Unqualified,Unqualified,lga,Odigbo,South West,Ondo,Odigbo,,,9,0,0.0
+2024/2025,Female,ALL,Private,SSS,,Qualified,Qualified,lga,Odigbo,South West,Ondo,Odigbo,,,414,11,37.6364
+2024/2025,Female,Disabled,Private,SSS,,Qualified,Qualified,lga,Odigbo,South West,Ondo,Odigbo,,,27,1,27.0
+2024/2025,Female,ALL,Private,SSS,,Unqualified,Unqualified,lga,Odigbo,South West,Ondo,Odigbo,,,146,5,29.2
+2024/2025,Female,Disabled,Private,SSS,,Unqualified,Unqualified,lga,Odigbo,South West,Ondo,Odigbo,,,9,0,0.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Odigbo,South West,Ondo,Odigbo,,,97,2,48.5
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Odigbo,South West,Ondo,Odigbo,,,6,0,0.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Odigbo,South West,Ondo,Odigbo,,,34,1,34.0
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Odigbo,South West,Ondo,Odigbo,,,2,0,0.0
+2024/2025,Female,ALL,Private,Vocational,,Qualified,Qualified,lga,Odigbo,South West,Ondo,Odigbo,,,72,2,36.0
+2024/2025,Female,Disabled,Private,Vocational,,Qualified,Qualified,lga,Odigbo,South West,Ondo,Odigbo,,,4,0,0.0
+2024/2025,Female,ALL,Private,Vocational,,Unqualified,Unqualified,lga,Odigbo,South West,Ondo,Odigbo,,,27,1,27.0
+2024/2025,Female,Disabled,Private,Vocational,,Unqualified,Unqualified,lga,Odigbo,South West,Ondo,Odigbo,,,2,0,0.0
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Odigbo,South West,Ondo,Odigbo,,,972,25,38.88
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Odigbo,South West,Ondo,Odigbo,,,63,2,31.5
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Odigbo,South West,Ondo,Odigbo,,,342,9,38.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Odigbo,South West,Ondo,Odigbo,,,23,1,23.0
+2024/2025,Male,ALL,Private,JSS,,Qualified,Qualified,lga,Odigbo,South West,Ondo,Odigbo,,,302,8,37.75
+2024/2025,Male,Disabled,Private,JSS,,Qualified,Qualified,lga,Odigbo,South West,Ondo,Odigbo,,,19,1,19.0
+2024/2025,Male,ALL,Private,JSS,,Unqualified,Unqualified,lga,Odigbo,South West,Ondo,Odigbo,,,106,3,35.3333
+2024/2025,Male,Disabled,Private,JSS,,Unqualified,Unqualified,lga,Odigbo,South West,Ondo,Odigbo,,,8,0,0.0
+2024/2025,Male,ALL,Private,SSS,,Qualified,Qualified,lga,Odigbo,South West,Ondo,Odigbo,,,285,8,35.625
+2024/2025,Male,Disabled,Private,SSS,,Qualified,Qualified,lga,Odigbo,South West,Ondo,Odigbo,,,19,1,19.0
+2024/2025,Male,ALL,Private,SSS,,Unqualified,Unqualified,lga,Odigbo,South West,Ondo,Odigbo,,,101,3,33.6667
+2024/2025,Male,Disabled,Private,SSS,,Unqualified,Unqualified,lga,Odigbo,South West,Ondo,Odigbo,,,6,0,0.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Odigbo,South West,Ondo,Odigbo,,,66,2,33.0
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Odigbo,South West,Ondo,Odigbo,,,4,0,0.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Odigbo,South West,Ondo,Odigbo,,,23,1,23.0
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Odigbo,South West,Ondo,Odigbo,,,2,0,0.0
+2024/2025,Male,ALL,Private,Vocational,,Qualified,Qualified,lga,Odigbo,South West,Ondo,Odigbo,,,49,1,49.0
+2024/2025,Male,Disabled,Private,Vocational,,Qualified,Qualified,lga,Odigbo,South West,Ondo,Odigbo,,,4,0,0.0
+2024/2025,Male,ALL,Private,Vocational,,Unqualified,Unqualified,lga,Odigbo,South West,Ondo,Odigbo,,,17,0,0.0
+2024/2025,Male,Disabled,Private,Vocational,,Unqualified,Unqualified,lga,Odigbo,South West,Ondo,Odigbo,,,2,0,0.0
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Okitipupa,South West,Ondo,Okitipupa,,,1797,56,32.0893
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Okitipupa,South West,Ondo,Okitipupa,,,115,4,28.75
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Okitipupa,South West,Ondo,Okitipupa,,,631,15,42.0667
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Okitipupa,South West,Ondo,Okitipupa,,,42,1,42.0
+2024/2025,Female,ALL,Public,JSS,,Qualified,Qualified,lga,Okitipupa,South West,Ondo,Okitipupa,,,558,15,37.2
+2024/2025,Female,Disabled,Public,JSS,,Qualified,Qualified,lga,Okitipupa,South West,Ondo,Okitipupa,,,35,1,35.0
+2024/2025,Female,ALL,Public,JSS,,Unqualified,Unqualified,lga,Okitipupa,South West,Ondo,Okitipupa,,,196,6,32.6667
+2024/2025,Female,Disabled,Public,JSS,,Unqualified,Unqualified,lga,Okitipupa,South West,Ondo,Okitipupa,,,12,0,0.0
+2024/2025,Female,ALL,Public,SSS,,Qualified,Qualified,lga,Okitipupa,South West,Ondo,Okitipupa,,,527,14,37.6429
+2024/2025,Female,Disabled,Public,SSS,,Qualified,Qualified,lga,Okitipupa,South West,Ondo,Okitipupa,,,35,1,35.0
+2024/2025,Female,ALL,Public,SSS,,Unqualified,Unqualified,lga,Okitipupa,South West,Ondo,Okitipupa,,,185,5,37.0
+2024/2025,Female,Disabled,Public,SSS,,Unqualified,Unqualified,lga,Okitipupa,South West,Ondo,Okitipupa,,,12,0,0.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Okitipupa,South West,Ondo,Okitipupa,,,123,3,41.0
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Okitipupa,South West,Ondo,Okitipupa,,,8,0,0.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Okitipupa,South West,Ondo,Okitipupa,,,42,1,42.0
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Okitipupa,South West,Ondo,Okitipupa,,,4,0,0.0
+2024/2025,Female,ALL,Public,Vocational,,Qualified,Qualified,lga,Okitipupa,South West,Ondo,Okitipupa,,,92,3,30.6667
+2024/2025,Female,Disabled,Public,Vocational,,Qualified,Qualified,lga,Okitipupa,South West,Ondo,Okitipupa,,,8,0,0.0
+2024/2025,Female,ALL,Public,Vocational,,Unqualified,Unqualified,lga,Okitipupa,South West,Ondo,Okitipupa,,,31,1,31.0
+2024/2025,Female,Disabled,Public,Vocational,,Unqualified,Unqualified,lga,Okitipupa,South West,Ondo,Okitipupa,,,4,0,0.0
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Okitipupa,South West,Ondo,Okitipupa,,,1935,62,31.2097
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Okitipupa,South West,Ondo,Okitipupa,,,127,4,31.75
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Okitipupa,South West,Ondo,Okitipupa,,,681,15,45.4
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Okitipupa,South West,Ondo,Okitipupa,,,46,1,46.0
+2024/2025,Male,ALL,Public,JSS,,Qualified,Qualified,lga,Okitipupa,South West,Ondo,Okitipupa,,,600,15,40.0
+2024/2025,Male,Disabled,Public,JSS,,Qualified,Qualified,lga,Okitipupa,South West,Ondo,Okitipupa,,,38,1,38.0
+2024/2025,Male,ALL,Public,JSS,,Unqualified,Unqualified,lga,Okitipupa,South West,Ondo,Okitipupa,,,212,6,35.3333
+2024/2025,Male,Disabled,Public,JSS,,Unqualified,Unqualified,lga,Okitipupa,South West,Ondo,Okitipupa,,,15,0,0.0
+2024/2025,Male,ALL,Public,SSS,,Qualified,Qualified,lga,Okitipupa,South West,Ondo,Okitipupa,,,569,13,43.7692
+2024/2025,Male,Disabled,Public,SSS,,Qualified,Qualified,lga,Okitipupa,South West,Ondo,Okitipupa,,,38,1,38.0
+2024/2025,Male,ALL,Public,SSS,,Unqualified,Unqualified,lga,Okitipupa,South West,Ondo,Okitipupa,,,200,6,33.3333
+2024/2025,Male,Disabled,Public,SSS,,Unqualified,Unqualified,lga,Okitipupa,South West,Ondo,Okitipupa,,,12,0,0.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Okitipupa,South West,Ondo,Okitipupa,,,135,3,45.0
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Okitipupa,South West,Ondo,Okitipupa,,,8,0,0.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Okitipupa,South West,Ondo,Okitipupa,,,46,1,46.0
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Okitipupa,South West,Ondo,Okitipupa,,,4,0,0.0
+2024/2025,Male,ALL,Public,Vocational,,Qualified,Qualified,lga,Okitipupa,South West,Ondo,Okitipupa,,,100,2,50.0
+2024/2025,Male,Disabled,Public,Vocational,,Qualified,Qualified,lga,Okitipupa,South West,Ondo,Okitipupa,,,8,0,0.0
+2024/2025,Male,ALL,Public,Vocational,,Unqualified,Unqualified,lga,Okitipupa,South West,Ondo,Okitipupa,,,35,1,35.0
+2024/2025,Male,Disabled,Public,Vocational,,Unqualified,Unqualified,lga,Okitipupa,South West,Ondo,Okitipupa,,,4,0,0.0
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Okitipupa,South West,Ondo,Okitipupa,,,2863,76,37.6711
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Okitipupa,South West,Ondo,Okitipupa,,,185,5,37.0
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Okitipupa,South West,Ondo,Okitipupa,,,1004,37,27.1351
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Okitipupa,South West,Ondo,Okitipupa,,,65,2,32.5
+2024/2025,Female,ALL,Private,JSS,,Qualified,Qualified,lga,Okitipupa,South West,Ondo,Okitipupa,,,889,25,35.56
+2024/2025,Female,Disabled,Private,JSS,,Qualified,Qualified,lga,Okitipupa,South West,Ondo,Okitipupa,,,58,2,29.0
+2024/2025,Female,ALL,Private,JSS,,Unqualified,Unqualified,lga,Okitipupa,South West,Ondo,Okitipupa,,,312,13,24.0
+2024/2025,Female,Disabled,Private,JSS,,Unqualified,Unqualified,lga,Okitipupa,South West,Ondo,Okitipupa,,,19,1,19.0
+2024/2025,Female,ALL,Private,SSS,,Qualified,Qualified,lga,Okitipupa,South West,Ondo,Okitipupa,,,839,23,36.4783
+2024/2025,Female,Disabled,Private,SSS,,Qualified,Qualified,lga,Okitipupa,South West,Ondo,Okitipupa,,,54,1,54.0
+2024/2025,Female,ALL,Private,SSS,,Unqualified,Unqualified,lga,Okitipupa,South West,Ondo,Okitipupa,,,296,11,26.9091
+2024/2025,Female,Disabled,Private,SSS,,Unqualified,Unqualified,lga,Okitipupa,South West,Ondo,Okitipupa,,,19,1,19.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Okitipupa,South West,Ondo,Okitipupa,,,196,5,39.2
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Okitipupa,South West,Ondo,Okitipupa,,,12,0,0.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Okitipupa,South West,Ondo,Okitipupa,,,69,2,34.5
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Okitipupa,South West,Ondo,Okitipupa,,,4,0,0.0
+2024/2025,Female,ALL,Private,Vocational,,Qualified,Qualified,lga,Okitipupa,South West,Ondo,Okitipupa,,,146,5,29.2
+2024/2025,Female,Disabled,Private,Vocational,,Qualified,Qualified,lga,Okitipupa,South West,Ondo,Okitipupa,,,8,0,0.0
+2024/2025,Female,ALL,Private,Vocational,,Unqualified,Unqualified,lga,Okitipupa,South West,Ondo,Okitipupa,,,54,2,27.0
+2024/2025,Female,Disabled,Private,Vocational,,Unqualified,Unqualified,lga,Okitipupa,South West,Ondo,Okitipupa,,,4,0,0.0
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Okitipupa,South West,Ondo,Okitipupa,,,1970,51,38.6275
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Okitipupa,South West,Ondo,Okitipupa,,,127,3,42.3333
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Okitipupa,South West,Ondo,Okitipupa,,,693,18,38.5
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Okitipupa,South West,Ondo,Okitipupa,,,46,1,46.0
+2024/2025,Male,ALL,Private,JSS,,Qualified,Qualified,lga,Okitipupa,South West,Ondo,Okitipupa,,,612,17,36.0
+2024/2025,Male,Disabled,Private,JSS,,Qualified,Qualified,lga,Okitipupa,South West,Ondo,Okitipupa,,,38,1,38.0
+2024/2025,Male,ALL,Private,JSS,,Unqualified,Unqualified,lga,Okitipupa,South West,Ondo,Okitipupa,,,215,6,35.8333
+2024/2025,Male,Disabled,Private,JSS,,Unqualified,Unqualified,lga,Okitipupa,South West,Ondo,Okitipupa,,,15,0,0.0
+2024/2025,Male,ALL,Private,SSS,,Qualified,Qualified,lga,Okitipupa,South West,Ondo,Okitipupa,,,577,16,36.0625
+2024/2025,Male,Disabled,Private,SSS,,Qualified,Qualified,lga,Okitipupa,South West,Ondo,Okitipupa,,,38,1,38.0
+2024/2025,Male,ALL,Private,SSS,,Unqualified,Unqualified,lga,Okitipupa,South West,Ondo,Okitipupa,,,204,7,29.1429
+2024/2025,Male,Disabled,Private,SSS,,Unqualified,Unqualified,lga,Okitipupa,South West,Ondo,Okitipupa,,,12,0,0.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Okitipupa,South West,Ondo,Okitipupa,,,135,4,33.75
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Okitipupa,South West,Ondo,Okitipupa,,,8,0,0.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Okitipupa,South West,Ondo,Okitipupa,,,46,1,46.0
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Okitipupa,South West,Ondo,Okitipupa,,,4,0,0.0
+2024/2025,Male,ALL,Private,Vocational,,Qualified,Qualified,lga,Okitipupa,South West,Ondo,Okitipupa,,,100,3,33.3333
+2024/2025,Male,Disabled,Private,Vocational,,Qualified,Qualified,lga,Okitipupa,South West,Ondo,Okitipupa,,,8,0,0.0
+2024/2025,Male,ALL,Private,Vocational,,Unqualified,Unqualified,lga,Okitipupa,South West,Ondo,Okitipupa,,,35,1,35.0
+2024/2025,Male,Disabled,Private,Vocational,,Unqualified,Unqualified,lga,Okitipupa,South West,Ondo,Okitipupa,,,4,0,0.0
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Ondo East,South West,Ondo,Ondo East,,,384,12,32.0
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Ondo East,South West,Ondo,Ondo East,,,25,1,25.0
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Ondo East,South West,Ondo,Ondo East,,,135,3,45.0
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Ondo East,South West,Ondo,Ondo East,,,9,0,0.0
+2024/2025,Female,ALL,Public,JSS,,Qualified,Qualified,lga,Ondo East,South West,Ondo,Ondo East,,,119,3,39.6667
+2024/2025,Female,Disabled,Public,JSS,,Qualified,Qualified,lga,Ondo East,South West,Ondo,Ondo East,,,7,0,0.0
+2024/2025,Female,ALL,Public,JSS,,Unqualified,Unqualified,lga,Ondo East,South West,Ondo,Ondo East,,,42,1,42.0
+2024/2025,Female,Disabled,Public,JSS,,Unqualified,Unqualified,lga,Ondo East,South West,Ondo,Ondo East,,,2,0,0.0
+2024/2025,Female,ALL,Public,SSS,,Qualified,Qualified,lga,Ondo East,South West,Ondo,Ondo East,,,113,3,37.6667
+2024/2025,Female,Disabled,Public,SSS,,Qualified,Qualified,lga,Ondo East,South West,Ondo,Ondo East,,,7,0,0.0
+2024/2025,Female,ALL,Public,SSS,,Unqualified,Unqualified,lga,Ondo East,South West,Ondo,Ondo East,,,39,1,39.0
+2024/2025,Female,Disabled,Public,SSS,,Unqualified,Unqualified,lga,Ondo East,South West,Ondo,Ondo East,,,2,0,0.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Ondo East,South West,Ondo,Ondo East,,,26,1,26.0
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Ondo East,South West,Ondo,Ondo East,,,2,0,0.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Ondo East,South West,Ondo,Ondo East,,,9,0,0.0
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Ondo East,South West,Ondo,Ondo East,,,1,0,0.0
+2024/2025,Female,ALL,Public,Vocational,,Qualified,Qualified,lga,Ondo East,South West,Ondo,Ondo East,,,20,1,20.0
+2024/2025,Female,Disabled,Public,Vocational,,Qualified,Qualified,lga,Ondo East,South West,Ondo,Ondo East,,,2,0,0.0
+2024/2025,Female,ALL,Public,Vocational,,Unqualified,Unqualified,lga,Ondo East,South West,Ondo,Ondo East,,,7,0,0.0
+2024/2025,Female,Disabled,Public,Vocational,,Unqualified,Unqualified,lga,Ondo East,South West,Ondo,Ondo East,,,1,0,0.0
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Ondo East,South West,Ondo,Ondo East,,,413,13,31.7692
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Ondo East,South West,Ondo,Ondo East,,,27,1,27.0
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Ondo East,South West,Ondo,Ondo East,,,145,3,48.3333
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Ondo East,South West,Ondo,Ondo East,,,10,0,0.0
+2024/2025,Male,ALL,Public,JSS,,Qualified,Qualified,lga,Ondo East,South West,Ondo,Ondo East,,,128,3,42.6667
+2024/2025,Male,Disabled,Public,JSS,,Qualified,Qualified,lga,Ondo East,South West,Ondo,Ondo East,,,8,0,0.0
+2024/2025,Male,ALL,Public,JSS,,Unqualified,Unqualified,lga,Ondo East,South West,Ondo,Ondo East,,,45,1,45.0
+2024/2025,Male,Disabled,Public,JSS,,Unqualified,Unqualified,lga,Ondo East,South West,Ondo,Ondo East,,,3,0,0.0
+2024/2025,Male,ALL,Public,SSS,,Qualified,Qualified,lga,Ondo East,South West,Ondo,Ondo East,,,122,3,40.6667
+2024/2025,Male,Disabled,Public,SSS,,Qualified,Qualified,lga,Ondo East,South West,Ondo,Ondo East,,,8,0,0.0
+2024/2025,Male,ALL,Public,SSS,,Unqualified,Unqualified,lga,Ondo East,South West,Ondo,Ondo East,,,43,1,43.0
+2024/2025,Male,Disabled,Public,SSS,,Unqualified,Unqualified,lga,Ondo East,South West,Ondo,Ondo East,,,2,0,0.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Ondo East,South West,Ondo,Ondo East,,,29,1,29.0
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Ondo East,South West,Ondo,Ondo East,,,2,0,0.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Ondo East,South West,Ondo,Ondo East,,,10,0,0.0
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Ondo East,South West,Ondo,Ondo East,,,1,0,0.0
+2024/2025,Male,ALL,Public,Vocational,,Qualified,Qualified,lga,Ondo East,South West,Ondo,Ondo East,,,21,1,21.0
+2024/2025,Male,Disabled,Public,Vocational,,Qualified,Qualified,lga,Ondo East,South West,Ondo,Ondo East,,,2,0,0.0
+2024/2025,Male,ALL,Public,Vocational,,Unqualified,Unqualified,lga,Ondo East,South West,Ondo,Ondo East,,,7,0,0.0
+2024/2025,Male,Disabled,Public,Vocational,,Unqualified,Unqualified,lga,Ondo East,South West,Ondo,Ondo East,,,1,0,0.0
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Ondo East,South West,Ondo,Ondo East,,,611,16,38.1875
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Ondo East,South West,Ondo,Ondo East,,,39,1,39.0
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Ondo East,South West,Ondo,Ondo East,,,214,8,26.75
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Ondo East,South West,Ondo,Ondo East,,,14,1,14.0
+2024/2025,Female,ALL,Private,JSS,,Qualified,Qualified,lga,Ondo East,South West,Ondo,Ondo East,,,190,5,38.0
+2024/2025,Female,Disabled,Private,JSS,,Qualified,Qualified,lga,Ondo East,South West,Ondo,Ondo East,,,12,0,0.0
+2024/2025,Female,ALL,Private,JSS,,Unqualified,Unqualified,lga,Ondo East,South West,Ondo,Ondo East,,,67,3,22.3333
+2024/2025,Female,Disabled,Private,JSS,,Unqualified,Unqualified,lga,Ondo East,South West,Ondo,Ondo East,,,4,0,0.0
+2024/2025,Female,ALL,Private,SSS,,Qualified,Qualified,lga,Ondo East,South West,Ondo,Ondo East,,,179,5,35.8
+2024/2025,Female,Disabled,Private,SSS,,Qualified,Qualified,lga,Ondo East,South West,Ondo,Ondo East,,,11,0,0.0
+2024/2025,Female,ALL,Private,SSS,,Unqualified,Unqualified,lga,Ondo East,South West,Ondo,Ondo East,,,63,2,31.5
+2024/2025,Female,Disabled,Private,SSS,,Unqualified,Unqualified,lga,Ondo East,South West,Ondo,Ondo East,,,4,0,0.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Ondo East,South West,Ondo,Ondo East,,,42,1,42.0
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Ondo East,South West,Ondo,Ondo East,,,2,0,0.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Ondo East,South West,Ondo,Ondo East,,,15,0,0.0
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Ondo East,South West,Ondo,Ondo East,,,1,0,0.0
+2024/2025,Female,ALL,Private,Vocational,,Qualified,Qualified,lga,Ondo East,South West,Ondo,Ondo East,,,31,1,31.0
+2024/2025,Female,Disabled,Private,Vocational,,Qualified,Qualified,lga,Ondo East,South West,Ondo,Ondo East,,,2,0,0.0
+2024/2025,Female,ALL,Private,Vocational,,Unqualified,Unqualified,lga,Ondo East,South West,Ondo,Ondo East,,,11,0,0.0
+2024/2025,Female,Disabled,Private,Vocational,,Unqualified,Unqualified,lga,Ondo East,South West,Ondo,Ondo East,,,1,0,0.0
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Ondo East,South West,Ondo,Ondo East,,,420,11,38.1818
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Ondo East,South West,Ondo,Ondo East,,,27,1,27.0
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Ondo East,South West,Ondo,Ondo East,,,148,4,37.0
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Ondo East,South West,Ondo,Ondo East,,,10,0,0.0
+2024/2025,Male,ALL,Private,JSS,,Qualified,Qualified,lga,Ondo East,South West,Ondo,Ondo East,,,131,4,32.75
+2024/2025,Male,Disabled,Private,JSS,,Qualified,Qualified,lga,Ondo East,South West,Ondo,Ondo East,,,8,0,0.0
+2024/2025,Male,ALL,Private,JSS,,Unqualified,Unqualified,lga,Ondo East,South West,Ondo,Ondo East,,,46,1,46.0
+2024/2025,Male,Disabled,Private,JSS,,Unqualified,Unqualified,lga,Ondo East,South West,Ondo,Ondo East,,,3,0,0.0
+2024/2025,Male,ALL,Private,SSS,,Qualified,Qualified,lga,Ondo East,South West,Ondo,Ondo East,,,123,3,41.0
+2024/2025,Male,Disabled,Private,SSS,,Qualified,Qualified,lga,Ondo East,South West,Ondo,Ondo East,,,8,0,0.0
+2024/2025,Male,ALL,Private,SSS,,Unqualified,Unqualified,lga,Ondo East,South West,Ondo,Ondo East,,,44,1,44.0
+2024/2025,Male,Disabled,Private,SSS,,Unqualified,Unqualified,lga,Ondo East,South West,Ondo,Ondo East,,,2,0,0.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Ondo East,South West,Ondo,Ondo East,,,29,1,29.0
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Ondo East,South West,Ondo,Ondo East,,,2,0,0.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Ondo East,South West,Ondo,Ondo East,,,10,0,0.0
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Ondo East,South West,Ondo,Ondo East,,,1,0,0.0
+2024/2025,Male,ALL,Private,Vocational,,Qualified,Qualified,lga,Ondo East,South West,Ondo,Ondo East,,,21,1,21.0
+2024/2025,Male,Disabled,Private,Vocational,,Qualified,Qualified,lga,Ondo East,South West,Ondo,Ondo East,,,2,0,0.0
+2024/2025,Male,ALL,Private,Vocational,,Unqualified,Unqualified,lga,Ondo East,South West,Ondo,Ondo East,,,7,0,0.0
+2024/2025,Male,Disabled,Private,Vocational,,Unqualified,Unqualified,lga,Ondo East,South West,Ondo,Ondo East,,,1,0,0.0
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Ondo West,South West,Ondo,Ondo West,,,1622,50,32.44
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Ondo West,South West,Ondo,Ondo West,,,104,3,34.6667
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Ondo West,South West,Ondo,Ondo West,,,570,14,40.7143
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Ondo West,South West,Ondo,Ondo West,,,38,1,38.0
+2024/2025,Female,ALL,Public,JSS,,Qualified,Qualified,lga,Ondo West,South West,Ondo,Ondo West,,,504,13,38.7692
+2024/2025,Female,Disabled,Public,JSS,,Qualified,Qualified,lga,Ondo West,South West,Ondo,Ondo West,,,31,1,31.0
+2024/2025,Female,ALL,Public,JSS,,Unqualified,Unqualified,lga,Ondo West,South West,Ondo,Ondo West,,,177,5,35.4
+2024/2025,Female,Disabled,Public,JSS,,Unqualified,Unqualified,lga,Ondo West,South West,Ondo,Ondo West,,,10,0,0.0
+2024/2025,Female,ALL,Public,SSS,,Qualified,Qualified,lga,Ondo West,South West,Ondo,Ondo West,,,476,13,36.6154
+2024/2025,Female,Disabled,Public,SSS,,Qualified,Qualified,lga,Ondo West,South West,Ondo,Ondo West,,,31,1,31.0
+2024/2025,Female,ALL,Public,SSS,,Unqualified,Unqualified,lga,Ondo West,South West,Ondo,Ondo West,,,167,4,41.75
+2024/2025,Female,Disabled,Public,SSS,,Unqualified,Unqualified,lga,Ondo West,South West,Ondo,Ondo West,,,10,0,0.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Ondo West,South West,Ondo,Ondo West,,,111,3,37.0
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Ondo West,South West,Ondo,Ondo West,,,7,0,0.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Ondo West,South West,Ondo,Ondo West,,,38,1,38.0
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Ondo West,South West,Ondo,Ondo West,,,3,0,0.0
+2024/2025,Female,ALL,Public,Vocational,,Qualified,Qualified,lga,Ondo West,South West,Ondo,Ondo West,,,83,2,41.5
+2024/2025,Female,Disabled,Public,Vocational,,Qualified,Qualified,lga,Ondo West,South West,Ondo,Ondo West,,,7,0,0.0
+2024/2025,Female,ALL,Public,Vocational,,Unqualified,Unqualified,lga,Ondo West,South West,Ondo,Ondo West,,,28,1,28.0
+2024/2025,Female,Disabled,Public,Vocational,,Unqualified,Unqualified,lga,Ondo West,South West,Ondo,Ondo West,,,3,0,0.0
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Ondo West,South West,Ondo,Ondo West,,,1747,56,31.1964
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Ondo West,South West,Ondo,Ondo West,,,115,4,28.75
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Ondo West,South West,Ondo,Ondo West,,,615,14,43.9286
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Ondo West,South West,Ondo,Ondo West,,,42,1,42.0
+2024/2025,Male,ALL,Public,JSS,,Qualified,Qualified,lga,Ondo West,South West,Ondo,Ondo West,,,542,13,41.6923
+2024/2025,Male,Disabled,Public,JSS,,Qualified,Qualified,lga,Ondo West,South West,Ondo,Ondo West,,,35,1,35.0
+2024/2025,Male,ALL,Public,JSS,,Unqualified,Unqualified,lga,Ondo West,South West,Ondo,Ondo West,,,191,5,38.2
+2024/2025,Male,Disabled,Public,JSS,,Unqualified,Unqualified,lga,Ondo West,South West,Ondo,Ondo West,,,14,0,0.0
+2024/2025,Male,ALL,Public,SSS,,Qualified,Qualified,lga,Ondo West,South West,Ondo,Ondo West,,,514,12,42.8333
+2024/2025,Male,Disabled,Public,SSS,,Qualified,Qualified,lga,Ondo West,South West,Ondo,Ondo West,,,35,1,35.0
+2024/2025,Male,ALL,Public,SSS,,Unqualified,Unqualified,lga,Ondo West,South West,Ondo,Ondo West,,,181,5,36.2
+2024/2025,Male,Disabled,Public,SSS,,Unqualified,Unqualified,lga,Ondo West,South West,Ondo,Ondo West,,,10,0,0.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Ondo West,South West,Ondo,Ondo West,,,122,3,40.6667
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Ondo West,South West,Ondo,Ondo West,,,7,0,0.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Ondo West,South West,Ondo,Ondo West,,,42,1,42.0
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Ondo West,South West,Ondo,Ondo West,,,3,0,0.0
+2024/2025,Male,ALL,Public,Vocational,,Qualified,Qualified,lga,Ondo West,South West,Ondo,Ondo West,,,90,2,45.0
+2024/2025,Male,Disabled,Public,Vocational,,Qualified,Qualified,lga,Ondo West,South West,Ondo,Ondo West,,,7,0,0.0
+2024/2025,Male,ALL,Public,Vocational,,Unqualified,Unqualified,lga,Ondo West,South West,Ondo,Ondo West,,,31,1,31.0
+2024/2025,Male,Disabled,Public,Vocational,,Unqualified,Unqualified,lga,Ondo West,South West,Ondo,Ondo West,,,3,0,0.0
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Ondo West,South West,Ondo,Ondo West,,,2584,68,38.0
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Ondo West,South West,Ondo,Ondo West,,,167,4,41.75
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Ondo West,South West,Ondo,Ondo West,,,907,34,26.6765
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Ondo West,South West,Ondo,Ondo West,,,59,2,29.5
+2024/2025,Female,ALL,Private,JSS,,Qualified,Qualified,lga,Ondo West,South West,Ondo,Ondo West,,,802,23,34.8696
+2024/2025,Female,Disabled,Private,JSS,,Qualified,Qualified,lga,Ondo West,South West,Ondo,Ondo West,,,52,1,52.0
+2024/2025,Female,ALL,Private,JSS,,Unqualified,Unqualified,lga,Ondo West,South West,Ondo,Ondo West,,,281,12,23.4167
+2024/2025,Female,Disabled,Private,JSS,,Unqualified,Unqualified,lga,Ondo West,South West,Ondo,Ondo West,,,17,1,17.0
+2024/2025,Female,ALL,Private,SSS,,Qualified,Qualified,lga,Ondo West,South West,Ondo,Ondo West,,,757,20,37.85
+2024/2025,Female,Disabled,Private,SSS,,Qualified,Qualified,lga,Ondo West,South West,Ondo,Ondo West,,,49,1,49.0
+2024/2025,Female,ALL,Private,SSS,,Unqualified,Unqualified,lga,Ondo West,South West,Ondo,Ondo West,,,267,10,26.7
+2024/2025,Female,Disabled,Private,SSS,,Unqualified,Unqualified,lga,Ondo West,South West,Ondo,Ondo West,,,17,1,17.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Ondo West,South West,Ondo,Ondo West,,,177,5,35.4
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Ondo West,South West,Ondo,Ondo West,,,10,0,0.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Ondo West,South West,Ondo,Ondo West,,,63,2,31.5
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Ondo West,South West,Ondo,Ondo West,,,3,0,0.0
+2024/2025,Female,ALL,Private,Vocational,,Qualified,Qualified,lga,Ondo West,South West,Ondo,Ondo West,,,132,5,26.4
+2024/2025,Female,Disabled,Private,Vocational,,Qualified,Qualified,lga,Ondo West,South West,Ondo,Ondo West,,,7,0,0.0
+2024/2025,Female,ALL,Private,Vocational,,Unqualified,Unqualified,lga,Ondo West,South West,Ondo,Ondo West,,,49,2,24.5
+2024/2025,Female,Disabled,Private,Vocational,,Unqualified,Unqualified,lga,Ondo West,South West,Ondo,Ondo West,,,3,0,0.0
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Ondo West,South West,Ondo,Ondo West,,,1779,46,38.6739
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Ondo West,South West,Ondo,Ondo West,,,115,3,38.3333
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Ondo West,South West,Ondo,Ondo West,,,625,16,39.0625
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Ondo West,South West,Ondo,Ondo West,,,42,1,42.0
+2024/2025,Male,ALL,Private,JSS,,Qualified,Qualified,lga,Ondo West,South West,Ondo,Ondo West,,,552,15,36.8
+2024/2025,Male,Disabled,Private,JSS,,Qualified,Qualified,lga,Ondo West,South West,Ondo,Ondo West,,,35,1,35.0
+2024/2025,Male,ALL,Private,JSS,,Unqualified,Unqualified,lga,Ondo West,South West,Ondo,Ondo West,,,195,6,32.5
+2024/2025,Male,Disabled,Private,JSS,,Unqualified,Unqualified,lga,Ondo West,South West,Ondo,Ondo West,,,14,0,0.0
+2024/2025,Male,ALL,Private,SSS,,Qualified,Qualified,lga,Ondo West,South West,Ondo,Ondo West,,,521,14,37.2143
+2024/2025,Male,Disabled,Private,SSS,,Qualified,Qualified,lga,Ondo West,South West,Ondo,Ondo West,,,35,1,35.0
+2024/2025,Male,ALL,Private,SSS,,Unqualified,Unqualified,lga,Ondo West,South West,Ondo,Ondo West,,,184,6,30.6667
+2024/2025,Male,Disabled,Private,SSS,,Unqualified,Unqualified,lga,Ondo West,South West,Ondo,Ondo West,,,10,0,0.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Ondo West,South West,Ondo,Ondo West,,,122,4,30.5
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Ondo West,South West,Ondo,Ondo West,,,7,0,0.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Ondo West,South West,Ondo,Ondo West,,,42,1,42.0
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Ondo West,South West,Ondo,Ondo West,,,3,0,0.0
+2024/2025,Male,ALL,Private,Vocational,,Qualified,Qualified,lga,Ondo West,South West,Ondo,Ondo West,,,90,3,30.0
+2024/2025,Male,Disabled,Private,Vocational,,Qualified,Qualified,lga,Ondo West,South West,Ondo,Ondo West,,,7,0,0.0
+2024/2025,Male,ALL,Private,Vocational,,Unqualified,Unqualified,lga,Ondo West,South West,Ondo,Ondo West,,,31,1,31.0
+2024/2025,Male,Disabled,Private,Vocational,,Unqualified,Unqualified,lga,Ondo West,South West,Ondo,Ondo West,,,3,0,0.0
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Ose,South West,Ondo,Ose,,,940,29,32.4138
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Ose,South West,Ondo,Ose,,,60,2,30.0
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Ose,South West,Ondo,Ose,,,330,8,41.25
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Ose,South West,Ondo,Ose,,,22,1,22.0
+2024/2025,Female,ALL,Public,JSS,,Qualified,Qualified,lga,Ose,South West,Ondo,Ose,,,292,8,36.5
+2024/2025,Female,Disabled,Public,JSS,,Qualified,Qualified,lga,Ose,South West,Ondo,Ose,,,18,0,0.0
+2024/2025,Female,ALL,Public,JSS,,Unqualified,Unqualified,lga,Ose,South West,Ondo,Ose,,,103,3,34.3333
+2024/2025,Female,Disabled,Public,JSS,,Unqualified,Unqualified,lga,Ose,South West,Ondo,Ose,,,6,0,0.0
+2024/2025,Female,ALL,Public,SSS,,Qualified,Qualified,lga,Ose,South West,Ondo,Ose,,,276,7,39.4286
+2024/2025,Female,Disabled,Public,SSS,,Qualified,Qualified,lga,Ose,South West,Ondo,Ose,,,18,0,0.0
+2024/2025,Female,ALL,Public,SSS,,Unqualified,Unqualified,lga,Ose,South West,Ondo,Ose,,,97,3,32.3333
+2024/2025,Female,Disabled,Public,SSS,,Unqualified,Unqualified,lga,Ose,South West,Ondo,Ose,,,6,0,0.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Ose,South West,Ondo,Ose,,,64,2,32.0
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Ose,South West,Ondo,Ose,,,4,0,0.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Ose,South West,Ondo,Ose,,,22,1,22.0
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Ose,South West,Ondo,Ose,,,2,0,0.0
+2024/2025,Female,ALL,Public,Vocational,,Qualified,Qualified,lga,Ose,South West,Ondo,Ose,,,48,1,48.0
+2024/2025,Female,Disabled,Public,Vocational,,Qualified,Qualified,lga,Ose,South West,Ondo,Ose,,,4,0,0.0
+2024/2025,Female,ALL,Public,Vocational,,Unqualified,Unqualified,lga,Ose,South West,Ondo,Ose,,,16,0,0.0
+2024/2025,Female,Disabled,Public,Vocational,,Unqualified,Unqualified,lga,Ose,South West,Ondo,Ose,,,2,0,0.0
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Ose,South West,Ondo,Ose,,,1012,32,31.625
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Ose,South West,Ondo,Ose,,,66,2,33.0
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Ose,South West,Ondo,Ose,,,356,8,44.5
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Ose,South West,Ondo,Ose,,,24,1,24.0
+2024/2025,Male,ALL,Public,JSS,,Qualified,Qualified,lga,Ose,South West,Ondo,Ose,,,314,8,39.25
+2024/2025,Male,Disabled,Public,JSS,,Qualified,Qualified,lga,Ose,South West,Ondo,Ose,,,20,0,0.0
+2024/2025,Male,ALL,Public,JSS,,Unqualified,Unqualified,lga,Ose,South West,Ondo,Ose,,,111,3,37.0
+2024/2025,Male,Disabled,Public,JSS,,Unqualified,Unqualified,lga,Ose,South West,Ondo,Ose,,,8,0,0.0
+2024/2025,Male,ALL,Public,SSS,,Qualified,Qualified,lga,Ose,South West,Ondo,Ose,,,298,7,42.5714
+2024/2025,Male,Disabled,Public,SSS,,Qualified,Qualified,lga,Ose,South West,Ondo,Ose,,,20,0,0.0
+2024/2025,Male,ALL,Public,SSS,,Unqualified,Unqualified,lga,Ose,South West,Ondo,Ose,,,105,3,35.0
+2024/2025,Male,Disabled,Public,SSS,,Unqualified,Unqualified,lga,Ose,South West,Ondo,Ose,,,6,0,0.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Ose,South West,Ondo,Ose,,,70,2,35.0
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Ose,South West,Ondo,Ose,,,4,0,0.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Ose,South West,Ondo,Ose,,,24,1,24.0
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Ose,South West,Ondo,Ose,,,2,0,0.0
+2024/2025,Male,ALL,Public,Vocational,,Qualified,Qualified,lga,Ose,South West,Ondo,Ose,,,52,1,52.0
+2024/2025,Male,Disabled,Public,Vocational,,Qualified,Qualified,lga,Ose,South West,Ondo,Ose,,,4,0,0.0
+2024/2025,Male,ALL,Public,Vocational,,Unqualified,Unqualified,lga,Ose,South West,Ondo,Ose,,,18,0,0.0
+2024/2025,Male,Disabled,Public,Vocational,,Unqualified,Unqualified,lga,Ose,South West,Ondo,Ose,,,2,0,0.0
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Ose,South West,Ondo,Ose,,,1498,40,37.45
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Ose,South West,Ondo,Ose,,,97,3,32.3333
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Ose,South West,Ondo,Ose,,,525,20,26.25
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Ose,South West,Ondo,Ose,,,34,1,34.0
+2024/2025,Female,ALL,Private,JSS,,Qualified,Qualified,lga,Ose,South West,Ondo,Ose,,,465,13,35.7692
+2024/2025,Female,Disabled,Private,JSS,,Qualified,Qualified,lga,Ose,South West,Ondo,Ose,,,30,1,30.0
+2024/2025,Female,ALL,Private,JSS,,Unqualified,Unqualified,lga,Ose,South West,Ondo,Ose,,,163,7,23.2857
+2024/2025,Female,Disabled,Private,JSS,,Unqualified,Unqualified,lga,Ose,South West,Ondo,Ose,,,10,0,0.0
+2024/2025,Female,ALL,Private,SSS,,Qualified,Qualified,lga,Ose,South West,Ondo,Ose,,,439,12,36.5833
+2024/2025,Female,Disabled,Private,SSS,,Qualified,Qualified,lga,Ose,South West,Ondo,Ose,,,28,1,28.0
+2024/2025,Female,ALL,Private,SSS,,Unqualified,Unqualified,lga,Ose,South West,Ondo,Ose,,,155,6,25.8333
+2024/2025,Female,Disabled,Private,SSS,,Unqualified,Unqualified,lga,Ose,South West,Ondo,Ose,,,10,0,0.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Ose,South West,Ondo,Ose,,,103,3,34.3333
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Ose,South West,Ondo,Ose,,,6,0,0.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Ose,South West,Ondo,Ose,,,36,1,36.0
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Ose,South West,Ondo,Ose,,,2,0,0.0
+2024/2025,Female,ALL,Private,Vocational,,Qualified,Qualified,lga,Ose,South West,Ondo,Ose,,,76,3,25.3333
+2024/2025,Female,Disabled,Private,Vocational,,Qualified,Qualified,lga,Ose,South West,Ondo,Ose,,,4,0,0.0
+2024/2025,Female,ALL,Private,Vocational,,Unqualified,Unqualified,lga,Ose,South West,Ondo,Ose,,,28,1,28.0
+2024/2025,Female,Disabled,Private,Vocational,,Unqualified,Unqualified,lga,Ose,South West,Ondo,Ose,,,2,0,0.0
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Ose,South West,Ondo,Ose,,,1031,27,38.1852
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Ose,South West,Ondo,Ose,,,66,2,33.0
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Ose,South West,Ondo,Ose,,,362,10,36.2
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Ose,South West,Ondo,Ose,,,24,1,24.0
+2024/2025,Male,ALL,Private,JSS,,Qualified,Qualified,lga,Ose,South West,Ondo,Ose,,,320,9,35.5556
+2024/2025,Male,Disabled,Private,JSS,,Qualified,Qualified,lga,Ose,South West,Ondo,Ose,,,20,1,20.0
+2024/2025,Male,ALL,Private,JSS,,Unqualified,Unqualified,lga,Ose,South West,Ondo,Ose,,,113,3,37.6667
+2024/2025,Male,Disabled,Private,JSS,,Unqualified,Unqualified,lga,Ose,South West,Ondo,Ose,,,8,0,0.0
+2024/2025,Male,ALL,Private,SSS,,Qualified,Qualified,lga,Ose,South West,Ondo,Ose,,,302,8,37.75
+2024/2025,Male,Disabled,Private,SSS,,Qualified,Qualified,lga,Ose,South West,Ondo,Ose,,,20,1,20.0
+2024/2025,Male,ALL,Private,SSS,,Unqualified,Unqualified,lga,Ose,South West,Ondo,Ose,,,107,3,35.6667
+2024/2025,Male,Disabled,Private,SSS,,Unqualified,Unqualified,lga,Ose,South West,Ondo,Ose,,,6,0,0.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Ose,South West,Ondo,Ose,,,70,2,35.0
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Ose,South West,Ondo,Ose,,,4,0,0.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Ose,South West,Ondo,Ose,,,24,1,24.0
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Ose,South West,Ondo,Ose,,,2,0,0.0
+2024/2025,Male,ALL,Private,Vocational,,Qualified,Qualified,lga,Ose,South West,Ondo,Ose,,,52,2,26.0
+2024/2025,Male,Disabled,Private,Vocational,,Qualified,Qualified,lga,Ose,South West,Ondo,Ose,,,4,0,0.0
+2024/2025,Male,ALL,Private,Vocational,,Unqualified,Unqualified,lga,Ose,South West,Ondo,Ose,,,18,0,0.0
+2024/2025,Male,Disabled,Private,Vocational,,Unqualified,Unqualified,lga,Ose,South West,Ondo,Ose,,,2,0,0.0
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Owo,South West,Ondo,Owo,,,2185,68,32.1324
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Owo,South West,Ondo,Owo,,,140,4,35.0
+2024/2025,Female,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Owo,South West,Ondo,Owo,,,767,18,42.6111
+2024/2025,Female,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Owo,South West,Ondo,Owo,,,51,1,51.0
+2024/2025,Female,ALL,Public,JSS,,Qualified,Qualified,lga,Owo,South West,Ondo,Owo,,,678,18,37.6667
+2024/2025,Female,Disabled,Public,JSS,,Qualified,Qualified,lga,Owo,South West,Ondo,Owo,,,42,1,42.0
+2024/2025,Female,ALL,Public,JSS,,Unqualified,Unqualified,lga,Owo,South West,Ondo,Owo,,,239,7,34.1429
+2024/2025,Female,Disabled,Public,JSS,,Unqualified,Unqualified,lga,Owo,South West,Ondo,Owo,,,14,0,0.0
+2024/2025,Female,ALL,Public,SSS,,Qualified,Qualified,lga,Owo,South West,Ondo,Owo,,,641,17,37.7059
+2024/2025,Female,Disabled,Public,SSS,,Qualified,Qualified,lga,Owo,South West,Ondo,Owo,,,42,1,42.0
+2024/2025,Female,ALL,Public,SSS,,Unqualified,Unqualified,lga,Owo,South West,Ondo,Owo,,,225,6,37.5
+2024/2025,Female,Disabled,Public,SSS,,Unqualified,Unqualified,lga,Owo,South West,Ondo,Owo,,,14,0,0.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Owo,South West,Ondo,Owo,,,150,4,37.5
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Owo,South West,Ondo,Owo,,,9,0,0.0
+2024/2025,Female,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Owo,South West,Ondo,Owo,,,51,2,25.5
+2024/2025,Female,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Owo,South West,Ondo,Owo,,,5,0,0.0
+2024/2025,Female,ALL,Public,Vocational,,Qualified,Qualified,lga,Owo,South West,Ondo,Owo,,,112,3,37.3333
+2024/2025,Female,Disabled,Public,Vocational,,Qualified,Qualified,lga,Owo,South West,Ondo,Owo,,,9,0,0.0
+2024/2025,Female,ALL,Public,Vocational,,Unqualified,Unqualified,lga,Owo,South West,Ondo,Owo,,,37,1,37.0
+2024/2025,Female,Disabled,Public,Vocational,,Unqualified,Unqualified,lga,Owo,South West,Ondo,Owo,,,5,0,0.0
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Owo,South West,Ondo,Owo,,,2353,75,31.3733
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Qualified,Qualified,lga,Owo,South West,Ondo,Owo,,,154,5,30.8
+2024/2025,Male,ALL,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Owo,South West,Ondo,Owo,,,828,19,43.5789
+2024/2025,Male,Disabled,Public,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Owo,South West,Ondo,Owo,,,56,1,56.0
+2024/2025,Male,ALL,Public,JSS,,Qualified,Qualified,lga,Owo,South West,Ondo,Owo,,,730,18,40.5556
+2024/2025,Male,Disabled,Public,JSS,,Qualified,Qualified,lga,Owo,South West,Ondo,Owo,,,47,1,47.0
+2024/2025,Male,ALL,Public,JSS,,Unqualified,Unqualified,lga,Owo,South West,Ondo,Owo,,,257,7,36.7143
+2024/2025,Male,Disabled,Public,JSS,,Unqualified,Unqualified,lga,Owo,South West,Ondo,Owo,,,19,1,19.0
+2024/2025,Male,ALL,Public,SSS,,Qualified,Qualified,lga,Owo,South West,Ondo,Owo,,,692,16,43.25
+2024/2025,Male,Disabled,Public,SSS,,Qualified,Qualified,lga,Owo,South West,Ondo,Owo,,,47,1,47.0
+2024/2025,Male,ALL,Public,SSS,,Unqualified,Unqualified,lga,Owo,South West,Ondo,Owo,,,243,7,34.7143
+2024/2025,Male,Disabled,Public,SSS,,Unqualified,Unqualified,lga,Owo,South West,Ondo,Owo,,,14,0,0.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Owo,South West,Ondo,Owo,,,164,4,41.0
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Qualified,Qualified,lga,Owo,South West,Ondo,Owo,,,9,0,0.0
+2024/2025,Male,ALL,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Owo,South West,Ondo,Owo,,,56,2,28.0
+2024/2025,Male,Disabled,Public,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Owo,South West,Ondo,Owo,,,5,0,0.0
+2024/2025,Male,ALL,Public,Vocational,,Qualified,Qualified,lga,Owo,South West,Ondo,Owo,,,122,3,40.6667
+2024/2025,Male,Disabled,Public,Vocational,,Qualified,Qualified,lga,Owo,South West,Ondo,Owo,,,9,0,0.0
+2024/2025,Male,ALL,Public,Vocational,,Unqualified,Unqualified,lga,Owo,South West,Ondo,Owo,,,42,1,42.0
+2024/2025,Male,Disabled,Public,Vocational,,Unqualified,Unqualified,lga,Owo,South West,Ondo,Owo,,,5,0,0.0
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Owo,South West,Ondo,Owo,,,3481,92,37.837
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Owo,South West,Ondo,Owo,,,225,6,37.5
+2024/2025,Female,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Owo,South West,Ondo,Owo,,,1221,45,27.1333
+2024/2025,Female,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Owo,South West,Ondo,Owo,,,80,3,26.6667
+2024/2025,Female,ALL,Private,JSS,,Qualified,Qualified,lga,Owo,South West,Ondo,Owo,,,1081,31,34.871
+2024/2025,Female,Disabled,Private,JSS,,Qualified,Qualified,lga,Owo,South West,Ondo,Owo,,,70,2,35.0
+2024/2025,Female,ALL,Private,JSS,,Unqualified,Unqualified,lga,Owo,South West,Ondo,Owo,,,379,16,23.6875
+2024/2025,Female,Disabled,Private,JSS,,Unqualified,Unqualified,lga,Owo,South West,Ondo,Owo,,,23,1,23.0
+2024/2025,Female,ALL,Private,SSS,,Qualified,Qualified,lga,Owo,South West,Ondo,Owo,,,1020,27,37.7778
+2024/2025,Female,Disabled,Private,SSS,,Qualified,Qualified,lga,Owo,South West,Ondo,Owo,,,65,2,32.5
+2024/2025,Female,ALL,Private,SSS,,Unqualified,Unqualified,lga,Owo,South West,Ondo,Owo,,,360,13,27.6923
+2024/2025,Female,Disabled,Private,SSS,,Unqualified,Unqualified,lga,Owo,South West,Ondo,Owo,,,23,1,23.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Owo,South West,Ondo,Owo,,,239,6,39.8333
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Owo,South West,Ondo,Owo,,,14,0,0.0
+2024/2025,Female,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Owo,South West,Ondo,Owo,,,84,2,42.0
+2024/2025,Female,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Owo,South West,Ondo,Owo,,,5,0,0.0
+2024/2025,Female,ALL,Private,Vocational,,Qualified,Qualified,lga,Owo,South West,Ondo,Owo,,,178,6,29.6667
+2024/2025,Female,Disabled,Private,Vocational,,Qualified,Qualified,lga,Owo,South West,Ondo,Owo,,,9,0,0.0
+2024/2025,Female,ALL,Private,Vocational,,Unqualified,Unqualified,lga,Owo,South West,Ondo,Owo,,,65,3,21.6667
+2024/2025,Female,Disabled,Private,Vocational,,Unqualified,Unqualified,lga,Owo,South West,Ondo,Owo,,,5,0,0.0
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Owo,South West,Ondo,Owo,,,2395,63,38.0159
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Qualified,Qualified,lga,Owo,South West,Ondo,Owo,,,154,4,38.5
+2024/2025,Male,ALL,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Owo,South West,Ondo,Owo,,,842,22,38.2727
+2024/2025,Male,Disabled,Private,Pre-Primary/Primary,,Unqualified,Unqualified,lga,Owo,South West,Ondo,Owo,,,56,1,56.0
+2024/2025,Male,ALL,Private,JSS,,Qualified,Qualified,lga,Owo,South West,Ondo,Owo,,,744,20,37.2
+2024/2025,Male,Disabled,Private,JSS,,Qualified,Qualified,lga,Owo,South West,Ondo,Owo,,,47,1,47.0
+2024/2025,Male,ALL,Private,JSS,,Unqualified,Unqualified,lga,Owo,South West,Ondo,Owo,,,262,8,32.75
+2024/2025,Male,Disabled,Private,JSS,,Unqualified,Unqualified,lga,Owo,South West,Ondo,Owo,,,19,1,19.0
+2024/2025,Male,ALL,Private,SSS,,Qualified,Qualified,lga,Owo,South West,Ondo,Owo,,,702,19,36.9474
+2024/2025,Male,Disabled,Private,SSS,,Qualified,Qualified,lga,Owo,South West,Ondo,Owo,,,47,1,47.0
+2024/2025,Male,ALL,Private,SSS,,Unqualified,Unqualified,lga,Owo,South West,Ondo,Owo,,,248,8,31.0
+2024/2025,Male,Disabled,Private,SSS,,Unqualified,Unqualified,lga,Owo,South West,Ondo,Owo,,,14,0,0.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Owo,South West,Ondo,Owo,,,164,5,32.8
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Qualified,Qualified,lga,Owo,South West,Ondo,Owo,,,9,0,0.0
+2024/2025,Male,ALL,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Owo,South West,Ondo,Owo,,,56,2,28.0
+2024/2025,Male,Disabled,Private,Adult & Non-Formal Education,,Unqualified,Unqualified,lga,Owo,South West,Ondo,Owo,,,5,0,0.0
+2024/2025,Male,ALL,Private,Vocational,,Qualified,Qualified,lga,Owo,South West,Ondo,Owo,,,122,4,30.5
+2024/2025,Male,Disabled,Private,Vocational,,Qualified,Qualified,lga,Owo,South West,Ondo,Owo,,,9,0,0.0
+2024/2025,Male,ALL,Private,Vocational,,Unqualified,Unqualified,lga,Owo,South West,Ondo,Owo,,,42,1,42.0
+2024/2025,Male,Disabled,Private,Vocational,,Unqualified,Unqualified,lga,Owo,South West,Ondo,Owo,,,5,0,0.0

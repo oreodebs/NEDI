@@ -1,0 +1,541 @@
+session,gender,disability,exam_body,institution_type,loc_level,loc_label,zone,state,lga,ward,school,ss3_total,o_level_candidates,utme_participants,admitted_students,matriculated_students,delayed_transition_students,loss_ss3_to_olevel,loss_olevel_to_utme,loss_utme_to_admitted,loss_admitted_to_matriculated,median_time_to_matriculation_years
+2022/2023,Female,ALL,WAEC,University,lga,Akure North,South West,Ondo,Akure North,,,276,826,598,251,230,13,0,228,347,21,1.8
+2022/2023,Female,ALL,WAEC,Polytechnic,lga,Akure North,South West,Ondo,Akure North,,,125,376,272,114,105,6,0,104,158,9,1.8
+2022/2023,Female,ALL,WAEC,College of Education,lga,Akure North,South West,Ondo,Akure North,,,100,300,217,91,84,5,0,83,126,7,1.8
+2022/2023,Female,ALL,NECO,University,lga,Akure North,South West,Ondo,Akure North,,,129,386,280,117,108,6,0,106,163,9,1.8
+2022/2023,Female,ALL,NECO,Polytechnic,lga,Akure North,South West,Ondo,Akure North,,,59,176,127,53,49,3,0,49,74,4,1.8
+2022/2023,Female,ALL,NECO,College of Education,lga,Akure North,South West,Ondo,Akure North,,,47,141,102,43,39,2,0,39,59,4,1.8
+2022/2023,Female,ALL,NABTEB,University,lga,Akure North,South West,Ondo,Akure North,,,40,120,87,36,33,2,0,33,51,3,1.8
+2022/2023,Female,ALL,NABTEB,Polytechnic,lga,Akure North,South West,Ondo,Akure North,,,18,55,39,17,15,1,0,16,22,2,1.8
+2022/2023,Female,ALL,NABTEB,College of Education,lga,Akure North,South West,Ondo,Akure North,,,15,44,32,13,12,1,0,12,19,1,1.8
+2022/2023,Female,Disabled,WAEC,University,lga,Akure North,South West,Ondo,Akure North,,,18,54,39,16,15,1,0,15,23,1,1.8
+2022/2023,Female,Disabled,WAEC,Polytechnic,lga,Akure North,South West,Ondo,Akure North,,,8,24,18,7,7,0,0,6,11,0,1.8
+2022/2023,Female,Disabled,WAEC,College of Education,lga,Akure North,South West,Ondo,Akure North,,,7,20,14,6,5,0,0,6,8,1,1.8
+2022/2023,Female,Disabled,NECO,University,lga,Akure North,South West,Ondo,Akure North,,,8,25,18,8,7,0,0,7,10,1,1.8
+2022/2023,Female,Disabled,NECO,Polytechnic,lga,Akure North,South West,Ondo,Akure North,,,4,11,8,3,3,0,0,3,5,0,1.8
+2022/2023,Female,Disabled,NECO,College of Education,lga,Akure North,South West,Ondo,Akure North,,,3,9,7,3,3,0,0,2,4,0,1.8
+2022/2023,Female,Disabled,NABTEB,University,lga,Akure North,South West,Ondo,Akure North,,,3,8,6,2,2,0,0,2,4,0,1.8
+2022/2023,Female,Disabled,NABTEB,Polytechnic,lga,Akure North,South West,Ondo,Akure North,,,1,4,3,1,1,0,0,1,2,0,1.8
+2022/2023,Female,Disabled,NABTEB,College of Education,lga,Akure North,South West,Ondo,Akure North,,,1,3,2,1,1,0,0,1,1,0,1.8
+2022/2023,Female,ALL,WAEC,University,lga,Akure South,South West,Ondo,Akure South,,,305,914,661,277,255,14,0,253,384,22,1.8
+2022/2023,Female,ALL,WAEC,Polytechnic,lga,Akure South,South West,Ondo,Akure South,,,139,415,301,126,116,6,0,114,175,10,1.8
+2022/2023,Female,ALL,WAEC,College of Education,lga,Akure South,South West,Ondo,Akure South,,,111,332,240,101,93,5,0,92,139,8,1.8
+2022/2023,Female,ALL,NECO,University,lga,Akure South,South West,Ondo,Akure South,,,143,427,309,130,119,7,0,118,179,11,1.8
+2022/2023,Female,ALL,NECO,Polytechnic,lga,Akure South,South West,Ondo,Akure South,,,65,194,141,59,54,3,0,53,82,5,1.8
+2022/2023,Female,ALL,NECO,College of Education,lga,Akure South,South West,Ondo,Akure South,,,52,155,112,47,43,2,0,43,65,4,1.8
+2022/2023,Female,ALL,NABTEB,University,lga,Akure South,South West,Ondo,Akure South,,,44,133,96,40,37,2,0,37,56,3,1.8
+2022/2023,Female,ALL,NABTEB,Polytechnic,lga,Akure South,South West,Ondo,Akure South,,,20,60,44,18,17,1,0,16,26,1,1.8
+2022/2023,Female,ALL,NABTEB,College of Education,lga,Akure South,South West,Ondo,Akure South,,,16,48,35,15,13,1,0,13,20,2,1.8
+2022/2023,Female,Disabled,WAEC,University,lga,Akure South,South West,Ondo,Akure South,,,20,59,43,18,17,1,0,16,25,1,1.8
+2022/2023,Female,Disabled,WAEC,Polytechnic,lga,Akure South,South West,Ondo,Akure South,,,9,27,20,8,8,0,0,7,12,0,1.8
+2022/2023,Female,Disabled,WAEC,College of Education,lga,Akure South,South West,Ondo,Akure South,,,7,22,16,7,6,0,0,6,9,1,1.8
+2022/2023,Female,Disabled,NECO,University,lga,Akure South,South West,Ondo,Akure South,,,9,28,20,8,8,0,0,8,12,0,1.8
+2022/2023,Female,Disabled,NECO,Polytechnic,lga,Akure South,South West,Ondo,Akure South,,,4,13,9,4,4,0,0,4,5,0,1.8
+2022/2023,Female,Disabled,NECO,College of Education,lga,Akure South,South West,Ondo,Akure South,,,3,10,7,3,3,0,0,3,4,0,1.8
+2022/2023,Female,Disabled,NABTEB,University,lga,Akure South,South West,Ondo,Akure South,,,3,9,6,3,2,0,0,3,3,1,1.8
+2022/2023,Female,Disabled,NABTEB,Polytechnic,lga,Akure South,South West,Ondo,Akure South,,,1,4,3,1,1,0,0,1,2,0,1.8
+2022/2023,Female,Disabled,NABTEB,College of Education,lga,Akure South,South West,Ondo,Akure South,,,1,3,2,1,1,0,0,1,1,0,1.8
+2022/2023,Female,ALL,WAEC,University,lga,Ondo East,South West,Ondo,Ondo East,,,395,1185,857,359,330,18,0,328,498,29,1.8
+2022/2023,Female,ALL,WAEC,Polytechnic,lga,Ondo East,South West,Ondo,Ondo East,,,179,538,390,163,150,8,0,148,227,13,1.8
+2022/2023,Female,ALL,WAEC,College of Education,lga,Ondo East,South West,Ondo,Ondo East,,,144,431,312,131,120,7,0,119,181,11,1.8
+2022/2023,Female,ALL,NECO,University,lga,Ondo East,South West,Ondo,Ondo East,,,185,554,401,168,154,8,0,153,233,14,1.8
+2022/2023,Female,ALL,NECO,Polytechnic,lga,Ondo East,South West,Ondo,Ondo East,,,84,252,182,76,70,4,0,70,106,6,1.8
+2022/2023,Female,ALL,NECO,College of Education,lga,Ondo East,South West,Ondo,Ondo East,,,67,201,146,61,56,3,0,55,85,5,1.8
+2022/2023,Female,ALL,NABTEB,University,lga,Ondo East,South West,Ondo,Ondo East,,,57,172,124,52,48,3,0,48,72,4,1.8
+2022/2023,Female,ALL,NABTEB,Polytechnic,lga,Ondo East,South West,Ondo,Ondo East,,,26,78,57,24,22,1,0,21,33,2,1.8
+2022/2023,Female,ALL,NABTEB,College of Education,lga,Ondo East,South West,Ondo,Ondo East,,,21,63,45,19,17,1,0,18,26,2,1.8
+2022/2023,Female,Disabled,WAEC,University,lga,Ondo East,South West,Ondo,Ondo East,,,26,77,56,23,21,1,0,21,33,2,1.8
+2022/2023,Female,Disabled,WAEC,Polytechnic,lga,Ondo East,South West,Ondo,Ondo East,,,12,35,25,11,10,1,0,10,14,1,1.8
+2022/2023,Female,Disabled,WAEC,College of Education,lga,Ondo East,South West,Ondo,Ondo East,,,9,28,20,8,8,0,0,8,12,0,1.8
+2022/2023,Female,Disabled,NECO,University,lga,Ondo East,South West,Ondo,Ondo East,,,12,36,26,11,10,1,0,10,15,1,1.8
+2022/2023,Female,Disabled,NECO,Polytechnic,lga,Ondo East,South West,Ondo,Ondo East,,,5,16,12,5,5,0,0,4,7,0,1.8
+2022/2023,Female,Disabled,NECO,College of Education,lga,Ondo East,South West,Ondo,Ondo East,,,4,13,9,4,4,0,0,4,5,0,1.8
+2022/2023,Female,Disabled,NABTEB,University,lga,Ondo East,South West,Ondo,Ondo East,,,4,11,8,3,3,0,0,3,5,0,1.8
+2022/2023,Female,Disabled,NABTEB,Polytechnic,lga,Ondo East,South West,Ondo,Ondo East,,,2,5,4,2,1,0,0,1,2,1,1.8
+2022/2023,Female,Disabled,NABTEB,College of Education,lga,Ondo East,South West,Ondo,Ondo East,,,1,4,3,1,1,0,0,1,2,0,1.8
+2022/2023,Female,ALL,WAEC,University,lga,Ondo West,South West,Ondo,Ondo West,,,634,1902,1377,577,530,29,0,525,800,47,1.8
+2022/2023,Female,ALL,WAEC,Polytechnic,lga,Ondo West,South West,Ondo,Ondo West,,,288,865,626,262,241,13,0,239,364,21,1.8
+2022/2023,Female,ALL,WAEC,College of Education,lga,Ondo West,South West,Ondo,Ondo West,,,231,692,501,210,193,11,0,191,291,17,1.8
+2022/2023,Female,ALL,NECO,University,lga,Ondo West,South West,Ondo,Ondo West,,,297,890,644,270,248,14,0,246,374,22,1.8
+2022/2023,Female,ALL,NECO,Polytechnic,lga,Ondo West,South West,Ondo,Ondo West,,,135,404,293,123,113,6,0,111,170,10,1.8
+2022/2023,Female,ALL,NECO,College of Education,lga,Ondo West,South West,Ondo,Ondo West,,,108,324,234,98,90,5,0,90,136,8,1.8
+2022/2023,Female,ALL,NABTEB,University,lga,Ondo West,South West,Ondo,Ondo West,,,92,276,200,84,77,4,0,76,116,7,1.8
+2022/2023,Female,ALL,NABTEB,Polytechnic,lga,Ondo West,South West,Ondo,Ondo West,,,42,126,91,38,35,2,0,35,53,3,1.8
+2022/2023,Female,ALL,NABTEB,College of Education,lga,Ondo West,South West,Ondo,Ondo West,,,33,100,73,30,28,2,0,27,43,2,1.8
+2022/2023,Female,Disabled,WAEC,University,lga,Ondo West,South West,Ondo,Ondo West,,,41,124,89,37,34,2,0,35,52,3,1.8
+2022/2023,Female,Disabled,WAEC,Polytechnic,lga,Ondo West,South West,Ondo,Ondo West,,,19,56,41,17,16,1,0,15,24,1,1.8
+2022/2023,Female,Disabled,WAEC,College of Education,lga,Ondo West,South West,Ondo,Ondo West,,,15,45,33,14,13,1,0,12,19,1,1.8
+2022/2023,Female,Disabled,NECO,University,lga,Ondo West,South West,Ondo,Ondo West,,,19,58,42,18,16,1,0,16,24,2,1.8
+2022/2023,Female,Disabled,NECO,Polytechnic,lga,Ondo West,South West,Ondo,Ondo West,,,9,26,19,8,7,0,0,7,11,1,1.8
+2022/2023,Female,Disabled,NECO,College of Education,lga,Ondo West,South West,Ondo,Ondo West,,,7,21,15,6,6,0,0,6,9,0,1.8
+2022/2023,Female,Disabled,NABTEB,University,lga,Ondo West,South West,Ondo,Ondo West,,,6,18,13,5,5,0,0,5,8,0,1.8
+2022/2023,Female,Disabled,NABTEB,Polytechnic,lga,Ondo West,South West,Ondo,Ondo West,,,3,8,6,2,2,0,0,2,4,0,1.8
+2022/2023,Female,Disabled,NABTEB,College of Education,lga,Ondo West,South West,Ondo,Ondo West,,,2,7,5,2,2,0,0,2,3,0,1.8
+2022/2023,Female,ALL,WAEC,University,lga,Odigbo,South West,Ondo,Odigbo,,,475,1426,1032,432,397,22,0,394,600,35,1.8
+2022/2023,Female,ALL,WAEC,Polytechnic,lga,Odigbo,South West,Ondo,Odigbo,,,216,648,469,196,180,10,0,179,273,16,1.8
+2022/2023,Female,ALL,WAEC,College of Education,lga,Odigbo,South West,Ondo,Odigbo,,,173,518,375,157,144,8,0,143,218,13,1.8
+2022/2023,Female,ALL,NECO,University,lga,Odigbo,South West,Ondo,Odigbo,,,222,667,483,202,186,10,0,184,281,16,1.8
+2022/2023,Female,ALL,NECO,Polytechnic,lga,Odigbo,South West,Ondo,Odigbo,,,101,303,219,92,84,5,0,84,127,8,1.8
+2022/2023,Female,ALL,NECO,College of Education,lga,Odigbo,South West,Ondo,Odigbo,,,81,242,176,73,68,4,0,66,103,5,1.8
+2022/2023,Female,ALL,NABTEB,University,lga,Odigbo,South West,Ondo,Odigbo,,,69,207,150,63,58,3,0,57,87,5,1.8
+2022/2023,Female,ALL,NABTEB,Polytechnic,lga,Odigbo,South West,Ondo,Odigbo,,,31,94,68,29,26,1,0,26,39,3,1.8
+2022/2023,Female,ALL,NABTEB,College of Education,lga,Odigbo,South West,Ondo,Odigbo,,,25,75,54,23,21,1,0,21,31,2,1.8
+2022/2023,Female,Disabled,WAEC,University,lga,Odigbo,South West,Ondo,Odigbo,,,31,93,67,28,26,1,0,26,39,2,1.8
+2022/2023,Female,Disabled,WAEC,Polytechnic,lga,Odigbo,South West,Ondo,Odigbo,,,14,42,30,13,12,1,0,12,17,1,1.8
+2022/2023,Female,Disabled,WAEC,College of Education,lga,Odigbo,South West,Ondo,Odigbo,,,11,34,24,10,9,0,0,10,14,1,1.8
+2022/2023,Female,Disabled,NECO,University,lga,Odigbo,South West,Ondo,Odigbo,,,14,43,31,13,12,1,0,12,18,1,1.8
+2022/2023,Female,Disabled,NECO,Polytechnic,lga,Odigbo,South West,Ondo,Odigbo,,,7,20,14,6,5,0,0,6,8,1,1.8
+2022/2023,Female,Disabled,NECO,College of Education,lga,Odigbo,South West,Ondo,Odigbo,,,5,16,11,5,4,0,0,5,6,1,1.8
+2022/2023,Female,Disabled,NABTEB,University,lga,Odigbo,South West,Ondo,Odigbo,,,4,13,10,4,4,0,0,3,6,0,1.8
+2022/2023,Female,Disabled,NABTEB,Polytechnic,lga,Odigbo,South West,Ondo,Odigbo,,,2,6,4,2,2,0,0,2,2,0,1.8
+2022/2023,Female,Disabled,NABTEB,College of Education,lga,Odigbo,South West,Ondo,Odigbo,,,2,5,4,1,1,0,0,1,3,0,1.8
+2022/2023,Male,ALL,WAEC,University,lga,Akure North,South West,Ondo,Akure North,,,242,727,526,221,203,11,0,201,305,18,1.8
+2022/2023,Male,ALL,WAEC,Polytechnic,lga,Akure North,South West,Ondo,Akure North,,,110,331,239,100,92,5,0,92,139,8,1.8
+2022/2023,Male,ALL,WAEC,College of Education,lga,Akure North,South West,Ondo,Akure North,,,88,264,191,80,74,4,0,73,111,6,1.8
+2022/2023,Male,ALL,NECO,University,lga,Akure North,South West,Ondo,Akure North,,,113,340,246,103,95,5,0,94,143,8,1.8
+2022/2023,Male,ALL,NECO,Polytechnic,lga,Akure North,South West,Ondo,Akure North,,,52,155,112,47,43,2,0,43,65,4,1.8
+2022/2023,Male,ALL,NECO,College of Education,lga,Akure North,South West,Ondo,Akure North,,,41,124,89,38,34,2,0,35,51,4,1.8
+2022/2023,Male,ALL,NABTEB,University,lga,Akure North,South West,Ondo,Akure North,,,35,106,76,32,29,2,0,30,44,3,1.8
+2022/2023,Male,ALL,NABTEB,Polytechnic,lga,Akure North,South West,Ondo,Akure North,,,16,48,35,15,13,1,0,13,20,2,1.8
+2022/2023,Male,ALL,NABTEB,College of Education,lga,Akure North,South West,Ondo,Akure North,,,13,38,28,12,11,1,0,10,16,1,1.8
+2022/2023,Male,Disabled,WAEC,University,lga,Akure North,South West,Ondo,Akure North,,,16,47,34,14,13,1,0,13,20,1,1.8
+2022/2023,Male,Disabled,WAEC,Polytechnic,lga,Akure North,South West,Ondo,Akure North,,,7,21,16,7,6,0,0,5,9,1,1.8
+2022/2023,Male,Disabled,WAEC,College of Education,lga,Akure North,South West,Ondo,Akure North,,,6,17,12,5,5,0,0,5,7,0,1.8
+2022/2023,Male,Disabled,NECO,University,lga,Akure North,South West,Ondo,Akure North,,,7,22,16,7,6,0,0,6,9,1,1.8
+2022/2023,Male,Disabled,NECO,Polytechnic,lga,Akure North,South West,Ondo,Akure North,,,3,10,7,3,3,0,0,3,4,0,1.8
+2022/2023,Male,Disabled,NECO,College of Education,lga,Akure North,South West,Ondo,Akure North,,,3,8,6,2,2,0,0,2,4,0,1.8
+2022/2023,Male,Disabled,NABTEB,University,lga,Akure North,South West,Ondo,Akure North,,,2,7,5,2,2,0,0,2,3,0,1.8
+2022/2023,Male,Disabled,NABTEB,Polytechnic,lga,Akure North,South West,Ondo,Akure North,,,1,3,2,1,1,0,0,1,1,0,1.8
+2022/2023,Male,Disabled,NABTEB,College of Education,lga,Akure North,South West,Ondo,Akure North,,,1,2,2,1,1,0,0,0,1,0,1.8
+2022/2023,Male,ALL,WAEC,University,lga,Akure South,South West,Ondo,Akure South,,,268,804,582,244,224,12,0,222,338,20,1.8
+2022/2023,Male,ALL,WAEC,Polytechnic,lga,Akure South,South West,Ondo,Akure South,,,122,366,265,111,102,6,0,101,154,9,1.8
+2022/2023,Male,ALL,WAEC,College of Education,lga,Akure South,South West,Ondo,Akure South,,,98,293,212,89,81,4,0,81,123,8,1.8
+2022/2023,Male,ALL,NECO,University,lga,Akure South,South West,Ondo,Akure South,,,126,376,272,114,105,6,0,104,158,9,1.8
+2022/2023,Male,ALL,NECO,Polytechnic,lga,Akure South,South West,Ondo,Akure South,,,57,171,124,52,48,3,0,47,72,4,1.8
+2022/2023,Male,ALL,NECO,College of Education,lga,Akure South,South West,Ondo,Akure South,,,46,137,99,42,38,2,0,38,57,4,1.8
+2022/2023,Male,ALL,NABTEB,University,lga,Akure South,South West,Ondo,Akure South,,,39,117,84,35,33,2,0,33,49,2,1.8
+2022/2023,Male,ALL,NABTEB,Polytechnic,lga,Akure South,South West,Ondo,Akure South,,,18,53,38,16,15,1,0,15,22,1,1.8
+2022/2023,Male,ALL,NABTEB,College of Education,lga,Akure South,South West,Ondo,Akure South,,,14,42,31,13,12,1,0,11,18,1,1.8
+2022/2023,Male,Disabled,WAEC,University,lga,Akure South,South West,Ondo,Akure South,,,17,52,38,16,15,1,0,14,22,1,1.8
+2022/2023,Male,Disabled,WAEC,Polytechnic,lga,Akure South,South West,Ondo,Akure South,,,8,24,17,7,7,0,0,7,10,0,1.8
+2022/2023,Male,Disabled,WAEC,College of Education,lga,Akure South,South West,Ondo,Akure South,,,6,19,14,6,5,0,0,5,8,1,1.8
+2022/2023,Male,Disabled,NECO,University,lga,Akure South,South West,Ondo,Akure South,,,8,24,18,7,7,0,0,6,11,0,1.8
+2022/2023,Male,Disabled,NECO,Polytechnic,lga,Akure South,South West,Ondo,Akure South,,,4,11,8,3,3,0,0,3,5,0,1.8
+2022/2023,Male,Disabled,NECO,College of Education,lga,Akure South,South West,Ondo,Akure South,,,3,9,6,3,2,0,0,3,3,1,1.8
+2022/2023,Male,Disabled,NABTEB,University,lga,Akure South,South West,Ondo,Akure South,,,3,8,5,2,2,0,0,3,3,0,1.8
+2022/2023,Male,Disabled,NABTEB,Polytechnic,lga,Akure South,South West,Ondo,Akure South,,,1,3,2,1,1,0,0,1,1,0,1.8
+2022/2023,Male,Disabled,NABTEB,College of Education,lga,Akure South,South West,Ondo,Akure South,,,1,3,2,1,1,0,0,1,1,0,1.8
+2022/2023,Male,ALL,WAEC,University,lga,Ondo East,South West,Ondo,Ondo East,,,347,1043,755,316,291,16,0,288,439,25,1.8
+2022/2023,Male,ALL,WAEC,Polytechnic,lga,Ondo East,South West,Ondo,Ondo East,,,158,474,343,144,132,7,0,131,199,12,1.8
+2022/2023,Male,ALL,WAEC,College of Education,lga,Ondo East,South West,Ondo,Ondo East,,,126,379,274,115,106,6,0,105,159,9,1.8
+2022/2023,Male,ALL,NECO,University,lga,Ondo East,South West,Ondo,Ondo East,,,163,488,353,148,136,7,0,135,205,12,1.8
+2022/2023,Male,ALL,NECO,Polytechnic,lga,Ondo East,South West,Ondo,Ondo East,,,74,222,160,67,62,3,0,62,93,5,1.8
+2022/2023,Male,ALL,NECO,College of Education,lga,Ondo East,South West,Ondo,Ondo East,,,59,177,128,54,49,3,0,49,74,5,1.8
+2022/2023,Male,ALL,NABTEB,University,lga,Ondo East,South West,Ondo,Ondo East,,,50,151,110,46,42,2,0,41,64,4,1.8
+2022/2023,Male,ALL,NABTEB,Polytechnic,lga,Ondo East,South West,Ondo,Ondo East,,,23,69,50,21,19,1,0,19,29,2,1.8
+2022/2023,Male,ALL,NABTEB,College of Education,lga,Ondo East,South West,Ondo,Ondo East,,,18,55,40,17,15,1,0,15,23,2,1.8
+2022/2023,Male,Disabled,WAEC,University,lga,Ondo East,South West,Ondo,Ondo East,,,23,68,49,21,19,1,0,19,28,2,1.8
+2022/2023,Male,Disabled,WAEC,Polytechnic,lga,Ondo East,South West,Ondo,Ondo East,,,10,31,22,9,9,0,0,9,13,0,1.8
+2022/2023,Male,Disabled,WAEC,College of Education,lga,Ondo East,South West,Ondo,Ondo East,,,8,25,18,7,7,0,0,7,11,0,1.8
+2022/2023,Male,Disabled,NECO,University,lga,Ondo East,South West,Ondo,Ondo East,,,11,32,23,10,9,0,0,9,13,1,1.8
+2022/2023,Male,Disabled,NECO,Polytechnic,lga,Ondo East,South West,Ondo,Ondo East,,,5,14,10,4,4,0,0,4,6,0,1.8
+2022/2023,Male,Disabled,NECO,College of Education,lga,Ondo East,South West,Ondo,Ondo East,,,4,12,8,3,3,0,0,4,5,0,1.8
+2022/2023,Male,Disabled,NABTEB,University,lga,Ondo East,South West,Ondo,Ondo East,,,3,10,7,3,3,0,0,3,4,0,1.8
+2022/2023,Male,Disabled,NABTEB,Polytechnic,lga,Ondo East,South West,Ondo,Ondo East,,,1,4,3,1,1,0,0,1,2,0,1.8
+2022/2023,Male,Disabled,NABTEB,College of Education,lga,Ondo East,South West,Ondo,Ondo East,,,1,4,3,1,1,0,0,1,2,0,1.8
+2022/2023,Male,ALL,WAEC,University,lga,Ondo West,South West,Ondo,Ondo West,,,558,1675,1212,507,466,26,0,463,705,41,1.8
+2022/2023,Male,ALL,WAEC,Polytechnic,lga,Ondo West,South West,Ondo,Ondo West,,,254,761,551,231,212,12,0,210,320,19,1.8
+2022/2023,Male,ALL,WAEC,College of Education,lga,Ondo West,South West,Ondo,Ondo West,,,203,609,441,185,170,9,0,168,256,15,1.8
+2022/2023,Male,ALL,NECO,University,lga,Ondo West,South West,Ondo,Ondo West,,,261,783,567,237,218,12,0,216,330,19,1.8
+2022/2023,Male,ALL,NECO,Polytechnic,lga,Ondo West,South West,Ondo,Ondo West,,,119,356,258,108,99,5,0,98,150,9,1.8
+2022/2023,Male,ALL,NECO,College of Education,lga,Ondo West,South West,Ondo,Ondo West,,,95,285,206,86,79,4,0,79,120,7,1.8
+2022/2023,Male,ALL,NABTEB,University,lga,Ondo West,South West,Ondo,Ondo West,,,81,243,176,74,68,4,0,67,102,6,1.8
+2022/2023,Male,ALL,NABTEB,Polytechnic,lga,Ondo West,South West,Ondo,Ondo West,,,37,110,80,33,31,2,0,30,47,2,1.8
+2022/2023,Male,ALL,NABTEB,College of Education,lga,Ondo West,South West,Ondo,Ondo West,,,29,88,64,27,25,1,0,24,37,2,1.8
+2022/2023,Male,Disabled,WAEC,University,lga,Ondo West,South West,Ondo,Ondo West,,,36,109,79,33,30,2,0,30,46,3,1.8
+2022/2023,Male,Disabled,WAEC,Polytechnic,lga,Ondo West,South West,Ondo,Ondo West,,,16,49,36,15,14,1,0,13,21,1,1.8
+2022/2023,Male,Disabled,WAEC,College of Education,lga,Ondo West,South West,Ondo,Ondo West,,,13,40,29,12,11,1,0,11,17,1,1.8
+2022/2023,Male,Disabled,NECO,University,lga,Ondo West,South West,Ondo,Ondo West,,,17,51,37,15,14,1,0,14,22,1,1.8
+2022/2023,Male,Disabled,NECO,Polytechnic,lga,Ondo West,South West,Ondo,Ondo West,,,8,23,17,7,6,0,0,6,10,1,1.8
+2022/2023,Male,Disabled,NECO,College of Education,lga,Ondo West,South West,Ondo,Ondo West,,,6,19,13,6,5,0,0,6,7,1,1.8
+2022/2023,Male,Disabled,NABTEB,University,lga,Ondo West,South West,Ondo,Ondo West,,,5,16,11,5,4,0,0,5,6,1,1.8
+2022/2023,Male,Disabled,NABTEB,Polytechnic,lga,Ondo West,South West,Ondo,Ondo West,,,2,7,5,2,2,0,0,2,3,0,1.8
+2022/2023,Male,Disabled,NABTEB,College of Education,lga,Ondo West,South West,Ondo,Ondo West,,,2,6,4,2,2,0,0,2,2,0,1.8
+2022/2023,Male,ALL,WAEC,University,lga,Odigbo,South West,Ondo,Odigbo,,,418,1255,908,381,350,19,0,347,527,31,1.8
+2022/2023,Male,ALL,WAEC,Polytechnic,lga,Odigbo,South West,Ondo,Odigbo,,,190,571,413,173,159,9,0,158,240,14,1.8
+2022/2023,Male,ALL,WAEC,College of Education,lga,Odigbo,South West,Ondo,Odigbo,,,152,456,330,138,127,7,0,126,192,11,1.8
+2022/2023,Male,ALL,NECO,University,lga,Odigbo,South West,Ondo,Odigbo,,,196,587,425,178,163,9,0,162,247,15,1.8
+2022/2023,Male,ALL,NECO,Polytechnic,lga,Odigbo,South West,Ondo,Odigbo,,,89,267,193,81,74,4,0,74,112,7,1.8
+2022/2023,Male,ALL,NECO,College of Education,lga,Odigbo,South West,Ondo,Odigbo,,,71,213,155,65,59,3,0,58,90,6,1.8
+2022/2023,Male,ALL,NABTEB,University,lga,Odigbo,South West,Ondo,Odigbo,,,61,182,132,55,51,3,0,50,77,4,1.8
+2022/2023,Male,ALL,NABTEB,Polytechnic,lga,Odigbo,South West,Ondo,Odigbo,,,28,83,60,25,23,1,0,23,35,2,1.8
+2022/2023,Male,ALL,NABTEB,College of Education,lga,Odigbo,South West,Ondo,Odigbo,,,22,66,48,20,18,1,0,18,28,2,1.8
+2022/2023,Male,Disabled,WAEC,University,lga,Odigbo,South West,Ondo,Odigbo,,,27,82,59,25,23,1,0,23,34,2,1.8
+2022/2023,Male,Disabled,WAEC,Polytechnic,lga,Odigbo,South West,Ondo,Odigbo,,,12,37,27,11,10,1,0,10,16,1,1.8
+2022/2023,Male,Disabled,WAEC,College of Education,lga,Odigbo,South West,Ondo,Odigbo,,,10,30,21,9,8,0,0,9,12,1,1.8
+2022/2023,Male,Disabled,NECO,University,lga,Odigbo,South West,Ondo,Odigbo,,,13,38,28,12,11,1,0,10,16,1,1.8
+2022/2023,Male,Disabled,NECO,Polytechnic,lga,Odigbo,South West,Ondo,Odigbo,,,6,17,13,5,5,0,0,4,8,0,1.8
+2022/2023,Male,Disabled,NECO,College of Education,lga,Odigbo,South West,Ondo,Odigbo,,,5,14,10,4,4,0,0,4,6,0,1.8
+2022/2023,Male,Disabled,NABTEB,University,lga,Odigbo,South West,Ondo,Odigbo,,,4,12,9,4,3,0,0,3,5,1,1.8
+2022/2023,Male,Disabled,NABTEB,Polytechnic,lga,Odigbo,South West,Ondo,Odigbo,,,2,5,4,2,1,0,0,1,2,1,1.8
+2022/2023,Male,Disabled,NABTEB,College of Education,lga,Odigbo,South West,Ondo,Odigbo,,,1,4,3,1,1,0,0,1,2,0,1.8
+2023/2024,Female,ALL,WAEC,University,lga,Akure North,South West,Ondo,Akure North,,,291,858,624,267,246,14,0,234,357,21,1.8
+2023/2024,Female,ALL,WAEC,Polytechnic,lga,Akure North,South West,Ondo,Akure North,,,132,390,284,122,112,6,0,106,162,10,1.8
+2023/2024,Female,ALL,WAEC,College of Education,lga,Akure North,South West,Ondo,Akure North,,,106,312,227,97,90,5,0,85,130,7,1.8
+2023/2024,Female,ALL,NECO,University,lga,Akure North,South West,Ondo,Akure North,,,136,401,292,125,115,6,0,109,167,10,1.8
+2023/2024,Female,ALL,NECO,Polytechnic,lga,Akure North,South West,Ondo,Akure North,,,62,182,133,57,52,3,0,49,76,5,1.8
+2023/2024,Female,ALL,NECO,College of Education,lga,Akure North,South West,Ondo,Akure North,,,49,146,106,45,42,2,0,40,61,3,1.8
+2023/2024,Female,ALL,NABTEB,University,lga,Akure North,South West,Ondo,Akure North,,,42,124,91,39,36,2,0,33,52,3,1.8
+2023/2024,Female,ALL,NABTEB,Polytechnic,lga,Akure North,South West,Ondo,Akure North,,,19,57,41,18,16,1,0,16,23,2,1.8
+2023/2024,Female,ALL,NABTEB,College of Education,lga,Akure North,South West,Ondo,Akure North,,,15,45,33,14,13,1,0,12,19,1,1.8
+2023/2024,Female,Disabled,WAEC,University,lga,Akure North,South West,Ondo,Akure North,,,19,56,41,17,16,1,0,15,24,1,1.8
+2023/2024,Female,Disabled,WAEC,Polytechnic,lga,Akure North,South West,Ondo,Akure North,,,9,25,18,8,7,0,0,7,10,1,1.8
+2023/2024,Female,Disabled,WAEC,College of Education,lga,Akure North,South West,Ondo,Akure North,,,7,20,15,6,6,0,0,5,9,0,1.8
+2023/2024,Female,Disabled,NECO,University,lga,Akure North,South West,Ondo,Akure North,,,9,26,19,8,7,0,0,7,11,1,1.8
+2023/2024,Female,Disabled,NECO,Polytechnic,lga,Akure North,South West,Ondo,Akure North,,,4,12,9,4,3,0,0,3,5,1,1.8
+2023/2024,Female,Disabled,NECO,College of Education,lga,Akure North,South West,Ondo,Akure North,,,3,9,7,3,3,0,0,2,4,0,1.8
+2023/2024,Female,Disabled,NABTEB,University,lga,Akure North,South West,Ondo,Akure North,,,3,8,6,3,2,0,0,2,3,1,1.8
+2023/2024,Female,Disabled,NABTEB,Polytechnic,lga,Akure North,South West,Ondo,Akure North,,,1,4,3,1,1,0,0,1,2,0,1.8
+2023/2024,Female,Disabled,NABTEB,College of Education,lga,Akure North,South West,Ondo,Akure North,,,1,3,2,1,1,0,0,1,1,0,1.8
+2023/2024,Female,ALL,WAEC,University,lga,Akure South,South West,Ondo,Akure South,,,322,949,691,296,272,15,0,258,395,24,1.8
+2023/2024,Female,ALL,WAEC,Polytechnic,lga,Akure South,South West,Ondo,Akure South,,,146,431,314,134,124,7,0,117,180,10,1.8
+2023/2024,Female,ALL,WAEC,College of Education,lga,Akure South,South West,Ondo,Akure South,,,117,345,251,108,99,5,0,94,143,9,1.8
+2023/2024,Female,ALL,NECO,University,lga,Akure South,South West,Ondo,Akure South,,,150,444,323,138,127,7,0,121,185,11,1.8
+2023/2024,Female,ALL,NECO,Polytechnic,lga,Akure South,South West,Ondo,Akure South,,,68,202,147,63,58,3,0,55,84,5,1.8
+2023/2024,Female,ALL,NECO,College of Education,lga,Akure South,South West,Ondo,Akure South,,,55,161,117,50,46,3,0,44,67,4,1.8
+2023/2024,Female,ALL,NABTEB,University,lga,Akure South,South West,Ondo,Akure South,,,47,138,100,43,40,2,0,38,57,3,1.8
+2023/2024,Female,ALL,NABTEB,Polytechnic,lga,Akure South,South West,Ondo,Akure South,,,21,63,46,20,18,1,0,17,26,2,1.8
+2023/2024,Female,ALL,NABTEB,College of Education,lga,Akure South,South West,Ondo,Akure South,,,17,50,36,16,14,1,0,14,20,2,1.8
+2023/2024,Female,Disabled,WAEC,University,lga,Akure South,South West,Ondo,Akure South,,,21,62,45,19,18,1,0,17,26,1,1.8
+2023/2024,Female,Disabled,WAEC,Polytechnic,lga,Akure South,South West,Ondo,Akure South,,,10,28,20,9,8,0,0,8,11,1,1.8
+2023/2024,Female,Disabled,WAEC,College of Education,lga,Akure South,South West,Ondo,Akure South,,,8,22,16,7,6,0,0,6,9,1,1.8
+2023/2024,Female,Disabled,NECO,University,lga,Akure South,South West,Ondo,Akure South,,,10,29,21,9,8,0,0,8,12,1,1.8
+2023/2024,Female,Disabled,NECO,Polytechnic,lga,Akure South,South West,Ondo,Akure South,,,4,13,10,4,4,0,0,3,6,0,1.8
+2023/2024,Female,Disabled,NECO,College of Education,lga,Akure South,South West,Ondo,Akure South,,,4,10,8,3,3,0,0,2,5,0,1.8
+2023/2024,Female,Disabled,NABTEB,University,lga,Akure South,South West,Ondo,Akure South,,,3,9,7,3,3,0,0,2,4,0,1.8
+2023/2024,Female,Disabled,NABTEB,Polytechnic,lga,Akure South,South West,Ondo,Akure South,,,1,4,3,1,1,0,0,1,2,0,1.8
+2023/2024,Female,Disabled,NABTEB,College of Education,lga,Akure South,South West,Ondo,Akure South,,,1,3,2,1,1,0,0,1,1,0,1.8
+2023/2024,Female,ALL,WAEC,University,lga,Ondo East,South West,Ondo,Ondo East,,,417,1230,895,383,353,19,0,335,512,30,1.8
+2023/2024,Female,ALL,WAEC,Polytechnic,lga,Ondo East,South West,Ondo,Ondo East,,,189,559,407,174,161,9,0,152,233,13,1.8
+2023/2024,Female,ALL,WAEC,College of Education,lga,Ondo East,South West,Ondo,Ondo East,,,152,447,326,139,128,7,0,121,187,11,1.8
+2023/2024,Female,ALL,NECO,University,lga,Ondo East,South West,Ondo,Ondo East,,,195,575,419,179,165,9,0,156,240,14,1.8
+2023/2024,Female,ALL,NECO,Polytechnic,lga,Ondo East,South West,Ondo,Ondo East,,,89,261,190,81,75,4,0,71,109,6,1.8
+2023/2024,Female,ALL,NECO,College of Education,lga,Ondo East,South West,Ondo,Ondo East,,,71,209,152,65,60,3,0,57,87,5,1.8
+2023/2024,Female,ALL,NABTEB,University,lga,Ondo East,South West,Ondo,Ondo East,,,60,178,130,56,51,3,0,48,74,5,1.8
+2023/2024,Female,ALL,NABTEB,Polytechnic,lga,Ondo East,South West,Ondo,Ondo East,,,27,81,59,25,23,1,0,22,34,2,1.8
+2023/2024,Female,ALL,NABTEB,College of Education,lga,Ondo East,South West,Ondo,Ondo East,,,22,65,47,20,19,1,0,18,27,1,1.8
+2023/2024,Female,Disabled,WAEC,University,lga,Ondo East,South West,Ondo,Ondo East,,,27,80,58,25,23,1,0,22,33,2,1.8
+2023/2024,Female,Disabled,WAEC,Polytechnic,lga,Ondo East,South West,Ondo,Ondo East,,,12,36,26,11,10,1,0,10,15,1,1.8
+2023/2024,Female,Disabled,WAEC,College of Education,lga,Ondo East,South West,Ondo,Ondo East,,,10,29,21,9,8,0,0,8,12,1,1.8
+2023/2024,Female,Disabled,NECO,University,lga,Ondo East,South West,Ondo,Ondo East,,,13,37,27,12,11,1,0,10,15,1,1.8
+2023/2024,Female,Disabled,NECO,Polytechnic,lga,Ondo East,South West,Ondo,Ondo East,,,6,17,12,5,5,0,0,5,7,0,1.8
+2023/2024,Female,Disabled,NECO,College of Education,lga,Ondo East,South West,Ondo,Ondo East,,,5,14,10,4,4,0,0,4,6,0,1.8
+2023/2024,Female,Disabled,NABTEB,University,lga,Ondo East,South West,Ondo,Ondo East,,,4,12,8,4,3,0,0,4,4,1,1.8
+2023/2024,Female,Disabled,NABTEB,Polytechnic,lga,Ondo East,South West,Ondo,Ondo East,,,2,5,4,2,2,0,0,1,2,0,1.8
+2023/2024,Female,Disabled,NABTEB,College of Education,lga,Ondo East,South West,Ondo,Ondo East,,,1,4,3,1,1,0,0,1,2,0,1.8
+2023/2024,Female,ALL,WAEC,University,lga,Ondo West,South West,Ondo,Ondo West,,,669,1975,1438,616,567,31,0,537,822,49,1.8
+2023/2024,Female,ALL,WAEC,Polytechnic,lga,Ondo West,South West,Ondo,Ondo West,,,304,898,653,280,258,14,0,245,373,22,1.8
+2023/2024,Female,ALL,WAEC,College of Education,lga,Ondo West,South West,Ondo,Ondo West,,,243,718,523,224,206,11,0,195,299,18,1.8
+2023/2024,Female,ALL,NECO,University,lga,Ondo West,South West,Ondo,Ondo West,,,313,924,672,288,265,15,0,252,384,23,1.8
+2023/2024,Female,ALL,NECO,Polytechnic,lga,Ondo West,South West,Ondo,Ondo West,,,142,420,306,131,121,7,0,114,175,10,1.8
+2023/2024,Female,ALL,NECO,College of Education,lga,Ondo West,South West,Ondo,Ondo West,,,114,336,245,105,96,5,0,91,140,9,1.8
+2023/2024,Female,ALL,NABTEB,University,lga,Ondo West,South West,Ondo,Ondo West,,,97,287,209,89,82,5,0,78,120,7,1.8
+2023/2024,Female,ALL,NABTEB,Polytechnic,lga,Ondo West,South West,Ondo,Ondo West,,,44,130,95,41,37,2,0,35,54,4,1.8
+2023/2024,Female,ALL,NABTEB,College of Education,lga,Ondo West,South West,Ondo,Ondo West,,,35,104,76,32,30,2,0,28,44,2,1.8
+2023/2024,Female,Disabled,WAEC,University,lga,Ondo West,South West,Ondo,Ondo West,,,43,128,93,40,37,2,0,35,53,3,1.8
+2023/2024,Female,Disabled,WAEC,Polytechnic,lga,Ondo West,South West,Ondo,Ondo West,,,20,58,42,18,17,1,0,16,24,1,1.8
+2023/2024,Female,Disabled,WAEC,College of Education,lga,Ondo West,South West,Ondo,Ondo West,,,16,47,34,15,13,1,0,13,19,2,1.8
+2023/2024,Female,Disabled,NECO,University,lga,Ondo West,South West,Ondo,Ondo West,,,20,60,44,19,17,1,0,16,25,2,1.8
+2023/2024,Female,Disabled,NECO,Polytechnic,lga,Ondo West,South West,Ondo,Ondo West,,,9,27,20,9,8,0,0,7,11,1,1.8
+2023/2024,Female,Disabled,NECO,College of Education,lga,Ondo West,South West,Ondo,Ondo West,,,7,22,16,7,6,0,0,6,9,1,1.8
+2023/2024,Female,Disabled,NABTEB,University,lga,Ondo West,South West,Ondo,Ondo West,,,6,19,14,6,5,0,0,5,8,1,1.8
+2023/2024,Female,Disabled,NABTEB,Polytechnic,lga,Ondo West,South West,Ondo,Ondo West,,,3,8,6,3,2,0,0,2,3,1,1.8
+2023/2024,Female,Disabled,NABTEB,College of Education,lga,Ondo West,South West,Ondo,Ondo West,,,2,7,5,2,2,0,0,2,3,0,1.8
+2023/2024,Female,ALL,WAEC,University,lga,Odigbo,South West,Ondo,Odigbo,,,501,1480,1078,461,425,23,0,402,617,36,1.8
+2023/2024,Female,ALL,WAEC,Polytechnic,lga,Odigbo,South West,Ondo,Odigbo,,,228,673,490,210,193,11,0,183,280,17,1.8
+2023/2024,Female,ALL,WAEC,College of Education,lga,Odigbo,South West,Ondo,Odigbo,,,182,538,392,168,155,9,0,146,224,13,1.8
+2023/2024,Female,ALL,NECO,University,lga,Odigbo,South West,Ondo,Odigbo,,,234,692,504,216,199,11,0,188,288,17,1.8
+2023/2024,Female,ALL,NECO,Polytechnic,lga,Odigbo,South West,Ondo,Odigbo,,,107,315,229,98,90,5,0,86,131,8,1.8
+2023/2024,Female,ALL,NECO,College of Education,lga,Odigbo,South West,Ondo,Odigbo,,,85,252,183,78,72,4,0,69,105,6,1.8
+2023/2024,Female,ALL,NABTEB,University,lga,Odigbo,South West,Ondo,Odigbo,,,73,215,156,67,62,3,0,59,89,5,1.8
+2023/2024,Female,ALL,NABTEB,Polytechnic,lga,Odigbo,South West,Ondo,Odigbo,,,33,98,71,30,28,2,0,27,41,2,1.8
+2023/2024,Female,ALL,NABTEB,College of Education,lga,Odigbo,South West,Ondo,Odigbo,,,26,78,57,24,22,1,0,21,33,2,1.8
+2023/2024,Female,Disabled,WAEC,University,lga,Odigbo,South West,Ondo,Odigbo,,,33,96,70,30,28,2,0,26,40,2,1.8
+2023/2024,Female,Disabled,WAEC,Polytechnic,lga,Odigbo,South West,Ondo,Odigbo,,,15,44,32,14,13,1,0,12,18,1,1.8
+2023/2024,Female,Disabled,WAEC,College of Education,lga,Odigbo,South West,Ondo,Odigbo,,,12,35,25,11,10,1,0,10,14,1,1.8
+2023/2024,Female,Disabled,NECO,University,lga,Odigbo,South West,Ondo,Odigbo,,,15,45,33,14,13,1,0,12,19,1,1.8
+2023/2024,Female,Disabled,NECO,Polytechnic,lga,Odigbo,South West,Ondo,Odigbo,,,7,20,15,6,6,0,0,5,9,0,1.8
+2023/2024,Female,Disabled,NECO,College of Education,lga,Odigbo,South West,Ondo,Odigbo,,,6,16,12,5,5,0,0,4,7,0,1.8
+2023/2024,Female,Disabled,NABTEB,University,lga,Odigbo,South West,Ondo,Odigbo,,,5,14,10,4,4,0,0,4,6,0,1.8
+2023/2024,Female,Disabled,NABTEB,Polytechnic,lga,Odigbo,South West,Ondo,Odigbo,,,2,6,5,2,2,0,0,1,3,0,1.8
+2023/2024,Female,Disabled,NABTEB,College of Education,lga,Odigbo,South West,Ondo,Odigbo,,,2,5,4,2,1,0,0,1,2,1,1.8
+2023/2024,Male,ALL,WAEC,University,lga,Akure North,South West,Ondo,Akure North,,,256,755,550,235,217,12,0,205,315,18,1.8
+2023/2024,Male,ALL,WAEC,Polytechnic,lga,Akure North,South West,Ondo,Akure North,,,116,343,250,107,99,5,0,93,143,8,1.8
+2023/2024,Male,ALL,WAEC,College of Education,lga,Akure North,South West,Ondo,Akure North,,,93,275,200,86,79,4,0,75,114,7,1.8
+2023/2024,Male,ALL,NECO,University,lga,Akure North,South West,Ondo,Akure North,,,120,353,257,110,101,6,0,96,147,9,1.8
+2023/2024,Male,ALL,NECO,Polytechnic,lga,Akure North,South West,Ondo,Akure North,,,54,161,117,50,46,3,0,44,67,4,1.8
+2023/2024,Male,ALL,NECO,College of Education,lga,Akure North,South West,Ondo,Akure North,,,44,128,93,40,37,2,0,35,53,3,1.8
+2023/2024,Male,ALL,NABTEB,University,lga,Akure North,South West,Ondo,Akure North,,,37,110,80,34,31,2,0,30,46,3,1.8
+2023/2024,Male,ALL,NABTEB,Polytechnic,lga,Akure North,South West,Ondo,Akure North,,,17,50,36,16,14,1,0,14,20,2,1.8
+2023/2024,Male,ALL,NABTEB,College of Education,lga,Akure North,South West,Ondo,Akure North,,,13,40,29,12,11,1,0,11,17,1,1.8
+2023/2024,Male,Disabled,WAEC,University,lga,Akure North,South West,Ondo,Akure North,,,17,49,36,15,14,1,0,13,21,1,1.8
+2023/2024,Male,Disabled,WAEC,Polytechnic,lga,Akure North,South West,Ondo,Akure North,,,8,22,16,7,6,0,0,6,9,1,1.8
+2023/2024,Male,Disabled,WAEC,College of Education,lga,Akure North,South West,Ondo,Akure North,,,6,18,13,6,5,0,0,5,7,1,1.8
+2023/2024,Male,Disabled,NECO,University,lga,Akure North,South West,Ondo,Akure North,,,8,23,17,7,7,0,0,6,10,0,1.8
+2023/2024,Male,Disabled,NECO,Polytechnic,lga,Akure North,South West,Ondo,Akure North,,,4,10,8,3,3,0,0,2,5,0,1.8
+2023/2024,Male,Disabled,NECO,College of Education,lga,Akure North,South West,Ondo,Akure North,,,3,8,6,3,2,0,0,2,3,1,1.8
+2023/2024,Male,Disabled,NABTEB,University,lga,Akure North,South West,Ondo,Akure North,,,2,7,5,2,2,0,0,2,3,0,1.8
+2023/2024,Male,Disabled,NABTEB,Polytechnic,lga,Akure North,South West,Ondo,Akure North,,,1,3,2,1,1,0,0,1,1,0,1.8
+2023/2024,Male,Disabled,NABTEB,College of Education,lga,Akure North,South West,Ondo,Akure North,,,1,3,2,1,1,0,0,1,1,0,1.8
+2023/2024,Male,ALL,WAEC,University,lga,Akure South,South West,Ondo,Akure South,,,283,835,608,260,240,13,0,227,348,20,1.8
+2023/2024,Male,ALL,WAEC,Polytechnic,lga,Akure South,South West,Ondo,Akure South,,,129,380,276,118,109,6,0,104,158,9,1.8
+2023/2024,Male,ALL,WAEC,College of Education,lga,Akure South,South West,Ondo,Akure South,,,103,304,221,95,87,5,0,83,126,8,1.8
+2023/2024,Male,ALL,NECO,University,lga,Akure South,South West,Ondo,Akure South,,,132,391,284,122,112,6,0,107,162,10,1.8
+2023/2024,Male,ALL,NECO,Polytechnic,lga,Akure South,South West,Ondo,Akure South,,,60,178,129,55,51,3,0,49,74,4,1.8
+2023/2024,Male,ALL,NECO,College of Education,lga,Akure South,South West,Ondo,Akure South,,,48,142,103,44,41,2,0,39,59,3,1.8
+2023/2024,Male,ALL,NABTEB,University,lga,Akure South,South West,Ondo,Akure South,,,41,121,88,38,35,2,0,33,50,3,1.8
+2023/2024,Male,ALL,NABTEB,Polytechnic,lga,Akure South,South West,Ondo,Akure South,,,19,55,40,17,16,1,0,15,23,1,1.8
+2023/2024,Male,ALL,NABTEB,College of Education,lga,Akure South,South West,Ondo,Akure South,,,15,44,32,14,13,1,0,12,18,1,1.8
+2023/2024,Male,Disabled,WAEC,University,lga,Akure South,South West,Ondo,Akure South,,,18,54,40,17,16,1,0,14,23,1,1.8
+2023/2024,Male,Disabled,WAEC,Polytechnic,lga,Akure South,South West,Ondo,Akure South,,,8,25,18,8,7,0,0,7,10,1,1.8
+2023/2024,Male,Disabled,WAEC,College of Education,lga,Akure South,South West,Ondo,Akure South,,,7,20,14,6,6,0,0,6,8,0,1.8
+2023/2024,Male,Disabled,NECO,University,lga,Akure South,South West,Ondo,Akure South,,,9,25,18,8,7,0,0,7,10,1,1.8
+2023/2024,Male,Disabled,NECO,Polytechnic,lga,Akure South,South West,Ondo,Akure South,,,4,12,8,4,3,0,0,4,4,1,1.8
+2023/2024,Male,Disabled,NECO,College of Education,lga,Akure South,South West,Ondo,Akure South,,,3,9,7,3,3,0,0,2,4,0,1.8
+2023/2024,Male,Disabled,NABTEB,University,lga,Akure South,South West,Ondo,Akure South,,,3,8,6,2,2,0,0,2,4,0,1.8
+2023/2024,Male,Disabled,NABTEB,Polytechnic,lga,Akure South,South West,Ondo,Akure South,,,1,4,3,1,1,0,0,1,2,0,1.8
+2023/2024,Male,Disabled,NABTEB,College of Education,lga,Akure South,South West,Ondo,Akure South,,,1,3,2,1,1,0,0,1,1,0,1.8
+2023/2024,Male,ALL,WAEC,University,lga,Ondo East,South West,Ondo,Ondo East,,,367,1083,788,338,311,17,0,295,450,27,1.8
+2023/2024,Male,ALL,WAEC,Polytechnic,lga,Ondo East,South West,Ondo,Ondo East,,,167,492,358,153,141,8,0,134,205,12,1.8
+2023/2024,Male,ALL,WAEC,College of Education,lga,Ondo East,South West,Ondo,Ondo East,,,133,394,287,123,113,6,0,107,164,10,1.8
+2023/2024,Male,ALL,NECO,University,lga,Ondo East,South West,Ondo,Ondo East,,,172,506,369,158,145,8,0,137,211,13,1.8
+2023/2024,Male,ALL,NECO,Polytechnic,lga,Ondo East,South West,Ondo,Ondo East,,,78,230,168,72,66,4,0,62,96,6,1.8
+2023/2024,Male,ALL,NECO,College of Education,lga,Ondo East,South West,Ondo,Ondo East,,,62,184,134,57,53,3,0,50,77,4,1.8
+2023/2024,Male,ALL,NABTEB,University,lga,Ondo East,South West,Ondo,Ondo East,,,53,157,114,49,45,2,0,43,65,4,1.8
+2023/2024,Male,ALL,NABTEB,Polytechnic,lga,Ondo East,South West,Ondo,Ondo East,,,24,71,52,22,21,1,0,19,30,1,1.8
+2023/2024,Male,ALL,NABTEB,College of Education,lga,Ondo East,South West,Ondo,Ondo East,,,19,57,42,18,16,1,0,15,24,2,1.8
+2023/2024,Male,Disabled,WAEC,University,lga,Ondo East,South West,Ondo,Ondo East,,,24,70,51,22,20,1,0,19,29,2,1.8
+2023/2024,Male,Disabled,WAEC,Polytechnic,lga,Ondo East,South West,Ondo,Ondo East,,,11,32,23,10,9,0,0,9,13,1,1.8
+2023/2024,Male,Disabled,WAEC,College of Education,lga,Ondo East,South West,Ondo,Ondo East,,,9,26,19,8,7,0,0,7,11,1,1.8
+2023/2024,Male,Disabled,NECO,University,lga,Ondo East,South West,Ondo,Ondo East,,,11,33,24,10,9,0,0,9,14,1,1.8
+2023/2024,Male,Disabled,NECO,Polytechnic,lga,Ondo East,South West,Ondo,Ondo East,,,5,15,11,5,4,0,0,4,6,1,1.8
+2023/2024,Male,Disabled,NECO,College of Education,lga,Ondo East,South West,Ondo,Ondo East,,,4,12,9,4,3,0,0,3,5,1,1.8
+2023/2024,Male,Disabled,NABTEB,University,lga,Ondo East,South West,Ondo,Ondo East,,,3,10,7,3,3,0,0,3,4,0,1.8
+2023/2024,Male,Disabled,NABTEB,Polytechnic,lga,Ondo East,South West,Ondo,Ondo East,,,2,5,3,1,1,0,0,2,2,0,1.8
+2023/2024,Male,Disabled,NABTEB,College of Education,lga,Ondo East,South West,Ondo,Ondo East,,,1,4,3,1,1,0,0,1,2,0,1.8
+2023/2024,Male,ALL,WAEC,University,lga,Ondo West,South West,Ondo,Ondo West,,,589,1738,1265,542,499,27,0,473,723,43,1.8
+2023/2024,Male,ALL,WAEC,Polytechnic,lga,Ondo West,South West,Ondo,Ondo West,,,268,790,575,246,227,12,0,215,329,19,1.8
+2023/2024,Male,ALL,WAEC,College of Education,lga,Ondo West,South West,Ondo,Ondo West,,,214,632,460,197,182,10,0,172,263,15,1.8
+2023/2024,Male,ALL,NECO,University,lga,Ondo West,South West,Ondo,Ondo West,,,275,813,592,253,234,13,0,221,339,19,1.8
+2023/2024,Male,ALL,NECO,Polytechnic,lga,Ondo West,South West,Ondo,Ondo West,,,125,370,269,115,106,6,0,101,154,9,1.8
+2023/2024,Male,ALL,NECO,College of Education,lga,Ondo West,South West,Ondo,Ondo West,,,100,296,215,92,85,5,0,81,123,7,1.8
+2023/2024,Male,ALL,NABTEB,University,lga,Ondo West,South West,Ondo,Ondo West,,,85,252,184,79,72,4,0,68,105,7,1.8
+2023/2024,Male,ALL,NABTEB,Polytechnic,lga,Ondo West,South West,Ondo,Ondo West,,,39,115,83,36,33,2,0,32,47,3,1.8
+2023/2024,Male,ALL,NABTEB,College of Education,lga,Ondo West,South West,Ondo,Ondo West,,,31,92,67,29,26,1,0,25,38,3,1.8
+2023/2024,Male,Disabled,WAEC,University,lga,Ondo West,South West,Ondo,Ondo West,,,38,113,82,35,32,2,0,31,47,3,1.8
+2023/2024,Male,Disabled,WAEC,Polytechnic,lga,Ondo West,South West,Ondo,Ondo West,,,17,51,37,16,15,1,0,14,21,1,1.8
+2023/2024,Male,Disabled,WAEC,College of Education,lga,Ondo West,South West,Ondo,Ondo West,,,14,41,30,13,12,1,0,11,17,1,1.8
+2023/2024,Male,Disabled,NECO,University,lga,Ondo West,South West,Ondo,Ondo West,,,18,53,38,16,15,1,0,15,22,1,1.8
+2023/2024,Male,Disabled,NECO,Polytechnic,lga,Ondo West,South West,Ondo,Ondo West,,,8,24,17,7,7,0,0,7,10,0,1.8
+2023/2024,Male,Disabled,NECO,College of Education,lga,Ondo West,South West,Ondo,Ondo West,,,7,19,14,6,6,0,0,5,8,0,1.8
+2023/2024,Male,Disabled,NABTEB,University,lga,Ondo West,South West,Ondo,Ondo West,,,6,16,12,5,5,0,0,4,7,0,1.8
+2023/2024,Male,Disabled,NABTEB,Polytechnic,lga,Ondo West,South West,Ondo,Ondo West,,,3,7,5,2,2,0,0,2,3,0,1.8
+2023/2024,Male,Disabled,NABTEB,College of Education,lga,Ondo West,South West,Ondo,Ondo West,,,2,6,4,2,2,0,0,2,2,0,1.8
+2023/2024,Male,ALL,WAEC,University,lga,Odigbo,South West,Ondo,Odigbo,,,441,1303,949,406,374,21,0,354,543,32,1.8
+2023/2024,Male,ALL,WAEC,Polytechnic,lga,Odigbo,South West,Ondo,Odigbo,,,201,592,431,185,170,9,0,161,246,15,1.8
+2023/2024,Male,ALL,WAEC,College of Education,lga,Odigbo,South West,Ondo,Odigbo,,,160,474,345,148,136,7,0,129,197,12,1.8
+2023/2024,Male,ALL,NECO,University,lga,Odigbo,South West,Ondo,Odigbo,,,206,609,444,190,175,10,0,165,254,15,1.8
+2023/2024,Male,ALL,NECO,Polytechnic,lga,Odigbo,South West,Ondo,Odigbo,,,94,277,202,86,80,4,0,75,116,6,1.8
+2023/2024,Male,ALL,NECO,College of Education,lga,Odigbo,South West,Ondo,Odigbo,,,75,222,161,69,64,4,0,61,92,5,1.8
+2023/2024,Male,ALL,NABTEB,University,lga,Odigbo,South West,Ondo,Odigbo,,,64,189,138,59,54,3,0,51,79,5,1.8
+2023/2024,Male,ALL,NABTEB,Polytechnic,lga,Odigbo,South West,Ondo,Odigbo,,,29,86,63,27,25,1,0,23,36,2,1.8
+2023/2024,Male,ALL,NABTEB,College of Education,lga,Odigbo,South West,Ondo,Odigbo,,,23,69,50,21,20,1,0,19,29,1,1.8
+2023/2024,Male,Disabled,WAEC,University,lga,Odigbo,South West,Ondo,Odigbo,,,29,85,62,26,24,1,0,23,36,2,1.8
+2023/2024,Male,Disabled,WAEC,Polytechnic,lga,Odigbo,South West,Ondo,Odigbo,,,13,38,28,12,11,1,0,10,16,1,1.8
+2023/2024,Male,Disabled,WAEC,College of Education,lga,Odigbo,South West,Ondo,Odigbo,,,10,31,22,10,9,0,0,9,12,1,1.8
+2023/2024,Male,Disabled,NECO,University,lga,Odigbo,South West,Ondo,Odigbo,,,13,40,29,12,11,1,0,11,17,1,1.8
+2023/2024,Male,Disabled,NECO,Polytechnic,lga,Odigbo,South West,Ondo,Odigbo,,,6,18,13,6,5,0,0,5,7,1,1.8
+2023/2024,Male,Disabled,NECO,College of Education,lga,Odigbo,South West,Ondo,Odigbo,,,5,14,10,4,4,0,0,4,6,0,1.8
+2023/2024,Male,Disabled,NABTEB,University,lga,Odigbo,South West,Ondo,Odigbo,,,4,12,9,4,4,0,0,3,5,0,1.8
+2023/2024,Male,Disabled,NABTEB,Polytechnic,lga,Odigbo,South West,Ondo,Odigbo,,,2,6,4,2,2,0,0,2,2,0,1.8
+2023/2024,Male,Disabled,NABTEB,College of Education,lga,Odigbo,South West,Ondo,Odigbo,,,2,4,3,1,1,0,0,1,2,0,1.8
+2024/2025,Female,ALL,WAEC,University,lga,Akure North,South West,Ondo,Akure North,,,303,899,652,270,249,105,0,247,366,21,1.8
+2024/2025,Female,ALL,WAEC,Polytechnic,lga,Akure North,South West,Ondo,Akure North,,,138,409,296,123,113,48,0,113,166,10,1.8
+2024/2025,Female,ALL,WAEC,College of Education,lga,Akure North,South West,Ondo,Akure North,,,110,327,237,99,91,38,0,90,133,8,1.8
+2024/2025,Female,ALL,NECO,University,lga,Akure North,South West,Ondo,Akure North,,,142,421,305,127,116,49,0,116,171,11,1.8
+2024/2025,Female,ALL,NECO,Polytechnic,lga,Akure North,South West,Ondo,Akure North,,,64,191,139,58,53,22,0,52,78,5,1.8
+2024/2025,Female,ALL,NECO,College of Education,lga,Akure North,South West,Ondo,Akure North,,,52,153,111,46,42,18,0,42,62,4,1.8
+2024/2025,Female,ALL,NABTEB,University,lga,Akure North,South West,Ondo,Akure North,,,44,131,95,39,36,15,0,36,54,3,1.8
+2024/2025,Female,ALL,NABTEB,Polytechnic,lga,Akure North,South West,Ondo,Akure North,,,20,59,43,18,17,7,0,16,24,1,1.8
+2024/2025,Female,ALL,NABTEB,College of Education,lga,Akure North,South West,Ondo,Akure North,,,16,47,34,15,13,5,0,13,19,2,1.8
+2024/2025,Female,Disabled,WAEC,University,lga,Akure North,South West,Ondo,Akure North,,,20,58,42,18,17,7,0,16,23,1,1.8
+2024/2025,Female,Disabled,WAEC,Polytechnic,lga,Akure North,South West,Ondo,Akure North,,,9,27,19,8,8,3,0,8,11,0,1.8
+2024/2025,Female,Disabled,WAEC,College of Education,lga,Akure North,South West,Ondo,Akure North,,,7,21,15,7,6,2,0,6,8,1,1.8
+2024/2025,Female,Disabled,NECO,University,lga,Akure North,South West,Ondo,Akure North,,,9,27,20,8,8,3,0,7,12,0,1.8
+2024/2025,Female,Disabled,NECO,Polytechnic,lga,Akure North,South West,Ondo,Akure North,,,4,12,9,4,4,2,0,3,5,0,1.8
+2024/2025,Female,Disabled,NECO,College of Education,lga,Akure North,South West,Ondo,Akure North,,,3,10,7,3,3,1,0,3,4,0,1.8
+2024/2025,Female,Disabled,NABTEB,University,lga,Akure North,South West,Ondo,Akure North,,,3,8,6,3,2,1,0,2,3,1,1.8
+2024/2025,Female,Disabled,NABTEB,Polytechnic,lga,Akure North,South West,Ondo,Akure North,,,1,4,3,1,1,0,0,1,2,0,1.8
+2024/2025,Female,Disabled,NABTEB,College of Education,lga,Akure North,South West,Ondo,Akure North,,,1,3,2,1,1,0,0,1,1,0,1.8
+2024/2025,Female,ALL,WAEC,University,lga,Akure South,South West,Ondo,Akure South,,,335,995,722,300,275,116,0,273,405,24,1.8
+2024/2025,Female,ALL,WAEC,Polytechnic,lga,Akure South,South West,Ondo,Akure South,,,152,452,328,136,125,52,0,124,184,11,1.8
+2024/2025,Female,ALL,WAEC,College of Education,lga,Akure South,South West,Ondo,Akure South,,,122,362,262,108,101,42,0,100,147,8,1.8
+2024/2025,Female,ALL,NECO,University,lga,Akure South,South West,Ondo,Akure South,,,157,465,338,140,129,54,0,127,190,11,1.8
+2024/2025,Female,ALL,NECO,Polytechnic,lga,Akure South,South West,Ondo,Akure South,,,71,211,153,63,59,25,0,58,86,5,1.8
+2024/2025,Female,ALL,NECO,College of Education,lga,Akure South,South West,Ondo,Akure South,,,57,169,123,51,47,20,0,46,69,4,1.8
+2024/2025,Female,ALL,NABTEB,University,lga,Akure South,South West,Ondo,Akure South,,,49,144,105,44,40,17,0,39,59,4,1.8
+2024/2025,Female,ALL,NABTEB,Polytechnic,lga,Akure South,South West,Ondo,Akure South,,,22,66,48,20,19,8,0,18,27,1,1.8
+2024/2025,Female,ALL,NABTEB,College of Education,lga,Akure South,South West,Ondo,Akure South,,,18,53,38,16,15,6,0,15,21,1,1.8
+2024/2025,Female,Disabled,WAEC,University,lga,Akure South,South West,Ondo,Akure South,,,22,65,47,20,18,7,0,18,26,2,1.8
+2024/2025,Female,Disabled,WAEC,Polytechnic,lga,Akure South,South West,Ondo,Akure South,,,10,29,21,9,8,3,0,8,12,1,1.8
+2024/2025,Female,Disabled,WAEC,College of Education,lga,Akure South,South West,Ondo,Akure South,,,8,24,17,7,7,3,0,7,10,0,1.8
+2024/2025,Female,Disabled,NECO,University,lga,Akure South,South West,Ondo,Akure South,,,10,30,22,9,9,4,0,8,13,0,1.8
+2024/2025,Female,Disabled,NECO,Polytechnic,lga,Akure South,South West,Ondo,Akure South,,,5,14,10,4,4,2,0,4,6,0,1.8
+2024/2025,Female,Disabled,NECO,College of Education,lga,Akure South,South West,Ondo,Akure South,,,4,11,8,3,3,1,0,3,5,0,1.8
+2024/2025,Female,Disabled,NABTEB,University,lga,Akure South,South West,Ondo,Akure South,,,3,9,7,3,3,1,0,2,4,0,1.8
+2024/2025,Female,Disabled,NABTEB,Polytechnic,lga,Akure South,South West,Ondo,Akure South,,,1,4,3,1,1,0,0,1,2,0,1.8
+2024/2025,Female,Disabled,NABTEB,College of Education,lga,Akure South,South West,Ondo,Akure South,,,1,3,2,1,1,0,0,1,1,0,1.8
+2024/2025,Female,ALL,WAEC,University,lga,Ondo East,South West,Ondo,Ondo East,,,434,1289,935,388,357,150,0,354,524,31,1.8
+2024/2025,Female,ALL,WAEC,Polytechnic,lga,Ondo East,South West,Ondo,Ondo East,,,197,586,425,177,162,68,0,161,238,15,1.8
+2024/2025,Female,ALL,WAEC,College of Education,lga,Ondo East,South West,Ondo,Ondo East,,,158,469,340,141,130,55,0,129,190,12,1.8
+2024/2025,Female,ALL,NECO,University,lga,Ondo East,South West,Ondo,Ondo East,,,203,603,438,181,167,70,0,165,246,15,1.8
+2024/2025,Female,ALL,NECO,Polytechnic,lga,Ondo East,South West,Ondo,Ondo East,,,92,274,199,83,76,32,0,75,111,7,1.8
+2024/2025,Female,ALL,NECO,College of Education,lga,Ondo East,South West,Ondo,Ondo East,,,74,219,159,66,60,25,0,60,89,6,1.8
+2024/2025,Female,ALL,NABTEB,University,lga,Ondo East,South West,Ondo,Ondo East,,,63,187,136,57,52,22,0,51,76,5,1.8
+2024/2025,Female,ALL,NABTEB,Polytechnic,lga,Ondo East,South West,Ondo,Ondo East,,,29,85,62,25,23,10,0,23,35,2,1.8
+2024/2025,Female,ALL,NABTEB,College of Education,lga,Ondo East,South West,Ondo,Ondo East,,,23,68,49,20,19,8,0,19,27,2,1.8
+2024/2025,Female,Disabled,WAEC,University,lga,Ondo East,South West,Ondo,Ondo East,,,28,84,61,25,23,10,0,23,34,2,1.8
+2024/2025,Female,Disabled,WAEC,Polytechnic,lga,Ondo East,South West,Ondo,Ondo East,,,13,38,28,12,11,5,0,10,16,1,1.8
+2024/2025,Female,Disabled,WAEC,College of Education,lga,Ondo East,South West,Ondo,Ondo East,,,10,30,22,9,9,4,0,8,13,0,1.8
+2024/2025,Female,Disabled,NECO,University,lga,Ondo East,South West,Ondo,Ondo East,,,13,39,28,12,11,5,0,11,16,1,1.8
+2024/2025,Female,Disabled,NECO,Polytechnic,lga,Ondo East,South West,Ondo,Ondo East,,,6,18,13,5,5,2,0,5,8,0,1.8
+2024/2025,Female,Disabled,NECO,College of Education,lga,Ondo East,South West,Ondo,Ondo East,,,5,14,10,4,4,2,0,4,6,0,1.8
+2024/2025,Female,Disabled,NABTEB,University,lga,Ondo East,South West,Ondo,Ondo East,,,4,12,9,4,3,1,0,3,5,1,1.8
+2024/2025,Female,Disabled,NABTEB,Polytechnic,lga,Ondo East,South West,Ondo,Ondo East,,,2,6,4,2,2,1,0,2,2,0,1.8
+2024/2025,Female,Disabled,NABTEB,College of Education,lga,Ondo East,South West,Ondo,Ondo East,,,1,4,3,1,1,0,0,1,2,0,1.8
+2024/2025,Female,ALL,WAEC,University,lga,Ondo West,South West,Ondo,Ondo West,,,697,2070,1501,623,573,241,0,569,842,50,1.8
+2024/2025,Female,ALL,WAEC,Polytechnic,lga,Ondo West,South West,Ondo,Ondo West,,,317,941,682,283,261,109,0,259,383,22,1.8
+2024/2025,Female,ALL,WAEC,College of Education,lga,Ondo West,South West,Ondo,Ondo West,,,253,753,546,226,209,88,0,207,306,18,1.8
+2024/2025,Female,ALL,NECO,University,lga,Ondo West,South West,Ondo,Ondo West,,,326,968,702,292,268,113,0,266,393,23,1.8
+2024/2025,Female,ALL,NECO,Polytechnic,lga,Ondo West,South West,Ondo,Ondo West,,,148,440,319,133,122,51,0,121,179,11,1.8
+2024/2025,Female,ALL,NECO,College of Education,lga,Ondo West,South West,Ondo,Ondo West,,,118,352,255,106,98,41,0,97,142,9,1.8
+2024/2025,Female,ALL,NABTEB,University,lga,Ondo West,South West,Ondo,Ondo West,,,101,301,218,91,83,35,0,83,122,8,1.8
+2024/2025,Female,ALL,NABTEB,Polytechnic,lga,Ondo West,South West,Ondo,Ondo West,,,46,137,99,41,38,16,0,38,56,3,1.8
+2024/2025,Female,ALL,NABTEB,College of Education,lga,Ondo West,South West,Ondo,Ondo West,,,37,109,79,33,30,13,0,30,44,3,1.8
+2024/2025,Female,Disabled,WAEC,University,lga,Ondo West,South West,Ondo,Ondo West,,,45,135,98,40,37,16,0,37,56,3,1.8
+2024/2025,Female,Disabled,WAEC,Polytechnic,lga,Ondo West,South West,Ondo,Ondo West,,,21,61,44,19,17,7,0,17,24,2,1.8
+2024/2025,Female,Disabled,WAEC,College of Education,lga,Ondo West,South West,Ondo,Ondo West,,,16,49,35,15,14,6,0,14,20,1,1.8
+2024/2025,Female,Disabled,NECO,University,lga,Ondo West,South West,Ondo,Ondo West,,,21,63,46,19,18,7,0,17,26,1,1.8
+2024/2025,Female,Disabled,NECO,Polytechnic,lga,Ondo West,South West,Ondo,Ondo West,,,10,29,21,9,8,3,0,8,12,1,1.8
+2024/2025,Female,Disabled,NECO,College of Education,lga,Ondo West,South West,Ondo,Ondo West,,,8,23,17,7,6,2,0,6,10,1,1.8
+2024/2025,Female,Disabled,NABTEB,University,lga,Ondo West,South West,Ondo,Ondo West,,,7,20,14,6,6,2,0,6,8,0,1.8
+2024/2025,Female,Disabled,NABTEB,Polytechnic,lga,Ondo West,South West,Ondo,Ondo West,,,3,9,6,3,3,1,0,3,3,0,1.8
+2024/2025,Female,Disabled,NABTEB,College of Education,lga,Ondo West,South West,Ondo,Ondo West,,,2,7,5,2,2,1,0,2,3,0,1.8
+2024/2025,Female,ALL,WAEC,University,lga,Odigbo,South West,Ondo,Odigbo,,,522,1552,1126,466,429,180,0,426,632,37,1.8
+2024/2025,Female,ALL,WAEC,Polytechnic,lga,Odigbo,South West,Ondo,Odigbo,,,237,705,512,212,195,82,0,193,288,17,1.8
+2024/2025,Female,ALL,WAEC,College of Education,lga,Odigbo,South West,Ondo,Odigbo,,,190,564,409,170,156,66,0,155,229,14,1.8
+2024/2025,Female,ALL,NECO,University,lga,Odigbo,South West,Ondo,Odigbo,,,244,726,527,219,201,84,0,199,296,18,1.8
+2024/2025,Female,ALL,NECO,Polytechnic,lga,Odigbo,South West,Ondo,Odigbo,,,111,330,239,100,92,39,0,91,134,8,1.8
+2024/2025,Female,ALL,NECO,College of Education,lga,Odigbo,South West,Ondo,Odigbo,,,89,264,191,79,73,31,0,73,107,6,1.8
+2024/2025,Female,ALL,NABTEB,University,lga,Odigbo,South West,Ondo,Odigbo,,,76,225,163,67,62,26,0,62,92,5,1.8
+2024/2025,Female,ALL,NABTEB,Polytechnic,lga,Odigbo,South West,Ondo,Odigbo,,,34,102,74,31,28,12,0,28,41,3,1.8
+2024/2025,Female,ALL,NABTEB,College of Education,lga,Odigbo,South West,Ondo,Odigbo,,,28,82,59,24,22,9,0,23,33,2,1.8
+2024/2025,Female,Disabled,WAEC,University,lga,Odigbo,South West,Ondo,Odigbo,,,34,101,73,30,28,12,0,28,41,2,1.8
+2024/2025,Female,Disabled,WAEC,Polytechnic,lga,Odigbo,South West,Ondo,Odigbo,,,15,46,33,14,13,5,0,13,19,1,1.8
+2024/2025,Female,Disabled,WAEC,College of Education,lga,Odigbo,South West,Ondo,Odigbo,,,12,37,27,11,10,4,0,10,16,1,1.8
+2024/2025,Female,Disabled,NECO,University,lga,Odigbo,South West,Ondo,Odigbo,,,16,47,34,15,13,5,0,13,19,2,1.8
+2024/2025,Female,Disabled,NECO,Polytechnic,lga,Odigbo,South West,Ondo,Odigbo,,,7,21,16,7,6,2,0,5,9,1,1.8
+2024/2025,Female,Disabled,NECO,College of Education,lga,Odigbo,South West,Ondo,Odigbo,,,6,17,12,5,5,2,0,5,7,0,1.8
+2024/2025,Female,Disabled,NABTEB,University,lga,Odigbo,South West,Ondo,Odigbo,,,5,15,11,5,4,2,0,4,6,1,1.8
+2024/2025,Female,Disabled,NABTEB,Polytechnic,lga,Odigbo,South West,Ondo,Odigbo,,,2,7,5,2,2,1,0,2,3,0,1.8
+2024/2025,Female,Disabled,NABTEB,College of Education,lga,Odigbo,South West,Ondo,Odigbo,,,2,5,4,2,2,1,0,1,2,0,1.8
+2024/2025,Male,ALL,WAEC,University,lga,Akure North,South West,Ondo,Akure North,,,266,791,574,238,220,92,0,217,322,19,1.8
+2024/2025,Male,ALL,WAEC,Polytechnic,lga,Akure North,South West,Ondo,Akure North,,,121,360,261,108,100,42,0,99,146,9,1.8
+2024/2025,Male,ALL,WAEC,College of Education,lga,Akure North,South West,Ondo,Akure North,,,97,288,209,87,80,34,0,79,117,7,1.8
+2024/2025,Male,ALL,NECO,University,lga,Akure North,South West,Ondo,Akure North,,,125,370,269,111,102,43,0,101,151,9,1.8
+2024/2025,Male,ALL,NECO,Polytechnic,lga,Akure North,South West,Ondo,Akure North,,,57,168,122,51,47,20,0,46,68,4,1.8
+2024/2025,Male,ALL,NECO,College of Education,lga,Akure North,South West,Ondo,Akure North,,,45,135,98,41,37,16,0,37,55,4,1.8
+2024/2025,Male,ALL,NABTEB,University,lga,Akure North,South West,Ondo,Akure North,,,39,115,83,34,32,14,0,32,47,2,1.8
+2024/2025,Male,ALL,NABTEB,Polytechnic,lga,Akure North,South West,Ondo,Akure North,,,18,52,38,16,15,6,0,14,21,1,1.8
+2024/2025,Male,ALL,NABTEB,College of Education,lga,Akure North,South West,Ondo,Akure North,,,14,42,30,13,12,5,0,12,17,1,1.8
+2024/2025,Male,Disabled,WAEC,University,lga,Akure North,South West,Ondo,Akure North,,,17,51,37,16,15,6,0,14,20,1,1.8
+2024/2025,Male,Disabled,WAEC,Polytechnic,lga,Akure North,South West,Ondo,Akure North,,,8,23,17,7,7,3,0,6,10,0,1.8
+2024/2025,Male,Disabled,WAEC,College of Education,lga,Akure North,South West,Ondo,Akure North,,,6,19,14,6,5,2,0,5,8,1,1.8
+2024/2025,Male,Disabled,NECO,University,lga,Akure North,South West,Ondo,Akure North,,,8,24,17,7,7,3,0,7,10,0,1.8
+2024/2025,Male,Disabled,NECO,Polytechnic,lga,Akure North,South West,Ondo,Akure North,,,4,11,8,3,3,1,0,3,5,0,1.8
+2024/2025,Male,Disabled,NECO,College of Education,lga,Akure North,South West,Ondo,Akure North,,,3,9,6,3,2,1,0,3,3,1,1.8
+2024/2025,Male,Disabled,NABTEB,University,lga,Akure North,South West,Ondo,Akure North,,,3,7,5,2,2,1,0,2,3,0,1.8
+2024/2025,Male,Disabled,NABTEB,Polytechnic,lga,Akure North,South West,Ondo,Akure North,,,1,3,2,1,1,0,0,1,1,0,1.8
+2024/2025,Male,Disabled,NABTEB,College of Education,lga,Akure North,South West,Ondo,Akure North,,,1,3,2,1,1,0,0,1,1,0,1.8
+2024/2025,Male,ALL,WAEC,University,lga,Akure South,South West,Ondo,Akure South,,,295,876,635,263,242,102,0,241,356,21,1.8
+2024/2025,Male,ALL,WAEC,Polytechnic,lga,Akure South,South West,Ondo,Akure South,,,134,398,289,120,110,46,0,109,162,10,1.8
+2024/2025,Male,ALL,WAEC,College of Education,lga,Akure South,South West,Ondo,Akure South,,,107,318,231,96,88,37,0,87,130,8,1.8
+2024/2025,Male,ALL,NECO,University,lga,Akure South,South West,Ondo,Akure South,,,138,410,297,123,113,48,0,113,167,10,1.8
+2024/2025,Male,ALL,NECO,Polytechnic,lga,Akure South,South West,Ondo,Akure South,,,63,186,135,56,52,22,0,51,76,4,1.8
+2024/2025,Male,ALL,NECO,College of Education,lga,Akure South,South West,Ondo,Akure South,,,50,149,108,45,41,17,0,41,60,4,1.8
+2024/2025,Male,ALL,NABTEB,University,lga,Akure South,South West,Ondo,Akure South,,,43,127,92,38,35,15,0,35,52,3,1.8
+2024/2025,Male,ALL,NABTEB,Polytechnic,lga,Akure South,South West,Ondo,Akure South,,,19,58,42,18,16,7,0,16,23,2,1.8
+2024/2025,Male,ALL,NABTEB,College of Education,lga,Akure South,South West,Ondo,Akure South,,,16,46,34,14,13,5,0,12,20,1,1.8
+2024/2025,Male,Disabled,WAEC,University,lga,Akure South,South West,Ondo,Akure South,,,19,57,41,18,16,7,0,16,22,2,1.8
+2024/2025,Male,Disabled,WAEC,Polytechnic,lga,Akure South,South West,Ondo,Akure South,,,9,26,19,8,7,3,0,7,11,1,1.8
+2024/2025,Male,Disabled,WAEC,College of Education,lga,Akure South,South West,Ondo,Akure South,,,7,21,15,6,6,2,0,6,9,0,1.8
+2024/2025,Male,Disabled,NECO,University,lga,Akure South,South West,Ondo,Akure South,,,9,27,19,8,8,3,0,8,11,0,1.8
+2024/2025,Male,Disabled,NECO,Polytechnic,lga,Akure South,South West,Ondo,Akure South,,,4,12,9,4,3,1,0,3,5,1,1.8
+2024/2025,Male,Disabled,NECO,College of Education,lga,Akure South,South West,Ondo,Akure South,,,3,10,7,3,3,1,0,3,4,0,1.8
+2024/2025,Male,Disabled,NABTEB,University,lga,Akure South,South West,Ondo,Akure South,,,3,8,6,3,2,1,0,2,3,1,1.8
+2024/2025,Male,Disabled,NABTEB,Polytechnic,lga,Akure South,South West,Ondo,Akure South,,,1,4,3,1,1,0,0,1,2,0,1.8
+2024/2025,Male,Disabled,NABTEB,College of Education,lga,Akure South,South West,Ondo,Akure South,,,1,3,2,1,1,0,0,1,1,0,1.8
+2024/2025,Male,ALL,WAEC,University,lga,Ondo East,South West,Ondo,Ondo East,,,382,1135,823,342,314,132,0,312,462,27,1.8
+2024/2025,Male,ALL,WAEC,Polytechnic,lga,Ondo East,South West,Ondo,Ondo East,,,174,516,374,155,142,60,0,142,210,13,1.8
+2024/2025,Male,ALL,WAEC,College of Education,lga,Ondo East,South West,Ondo,Ondo East,,,139,413,299,124,114,48,0,114,168,10,1.8
+2024/2025,Male,ALL,NECO,University,lga,Ondo East,South West,Ondo,Ondo East,,,179,531,385,160,147,62,0,146,216,13,1.8
+2024/2025,Male,ALL,NECO,Polytechnic,lga,Ondo East,South West,Ondo,Ondo East,,,81,241,175,72,66,28,0,66,99,6,1.8
+2024/2025,Male,ALL,NECO,College of Education,lga,Ondo East,South West,Ondo,Ondo East,,,65,193,140,59,54,23,0,53,78,5,1.8
+2024/2025,Male,ALL,NABTEB,University,lga,Ondo East,South West,Ondo,Ondo East,,,55,165,119,50,46,19,0,46,66,4,1.8
+2024/2025,Male,ALL,NABTEB,Polytechnic,lga,Ondo East,South West,Ondo,Ondo East,,,25,75,54,22,20,9,0,21,30,2,1.8
+2024/2025,Male,ALL,NABTEB,College of Education,lga,Ondo East,South West,Ondo,Ondo East,,,20,60,43,18,17,7,0,17,24,1,1.8
+2024/2025,Male,Disabled,WAEC,University,lga,Ondo East,South West,Ondo,Ondo East,,,25,74,54,22,20,9,0,20,30,2,1.8
+2024/2025,Male,Disabled,WAEC,Polytechnic,lga,Ondo East,South West,Ondo,Ondo East,,,11,34,24,10,10,4,0,10,14,0,1.8
+2024/2025,Male,Disabled,WAEC,College of Education,lga,Ondo East,South West,Ondo,Ondo East,,,9,27,19,8,8,3,0,8,11,0,1.8
+2024/2025,Male,Disabled,NECO,University,lga,Ondo East,South West,Ondo,Ondo East,,,12,35,25,11,10,4,0,10,14,1,1.8
+2024/2025,Male,Disabled,NECO,Polytechnic,lga,Ondo East,South West,Ondo,Ondo East,,,5,16,11,5,4,2,0,5,6,1,1.8
+2024/2025,Male,Disabled,NECO,College of Education,lga,Ondo East,South West,Ondo,Ondo East,,,4,13,9,4,4,2,0,4,5,0,1.8
+2024/2025,Male,Disabled,NABTEB,University,lga,Ondo East,South West,Ondo,Ondo East,,,4,11,8,3,3,1,0,3,5,0,1.8
+2024/2025,Male,Disabled,NABTEB,Polytechnic,lga,Ondo East,South West,Ondo,Ondo East,,,2,5,4,2,1,0,0,1,2,1,1.8
+2024/2025,Male,Disabled,NABTEB,College of Education,lga,Ondo East,South West,Ondo,Ondo East,,,1,4,3,1,1,0,0,1,2,0,1.8
+2024/2025,Male,ALL,WAEC,University,lga,Ondo West,South West,Ondo,Ondo West,,,613,1822,1322,548,504,212,0,500,742,44,1.8
+2024/2025,Male,ALL,WAEC,Polytechnic,lga,Ondo West,South West,Ondo,Ondo West,,,279,828,601,249,229,96,0,227,338,20,1.8
+2024/2025,Male,ALL,WAEC,College of Education,lga,Ondo West,South West,Ondo,Ondo West,,,223,663,481,199,183,77,0,182,270,16,1.8
+2024/2025,Male,ALL,NECO,University,lga,Ondo West,South West,Ondo,Ondo West,,,287,852,618,257,236,99,0,234,346,20,1.8
+2024/2025,Male,ALL,NECO,Polytechnic,lga,Ondo West,South West,Ondo,Ondo West,,,130,387,281,116,107,45,0,106,158,9,1.8
+2024/2025,Male,ALL,NECO,College of Education,lga,Ondo West,South West,Ondo,Ondo West,,,104,310,225,94,86,36,0,85,126,8,1.8
+2024/2025,Male,ALL,NABTEB,University,lga,Ondo West,South West,Ondo,Ondo West,,,89,265,192,80,73,31,0,73,107,7,1.8
+2024/2025,Male,ALL,NABTEB,Polytechnic,lga,Ondo West,South West,Ondo,Ondo West,,,40,120,87,36,33,14,0,33,49,3,1.8
+2024/2025,Male,ALL,NABTEB,College of Education,lga,Ondo West,South West,Ondo,Ondo West,,,32,96,70,29,26,11,0,26,39,3,1.8
+2024/2025,Male,Disabled,WAEC,University,lga,Ondo West,South West,Ondo,Ondo West,,,40,118,86,36,33,14,0,32,48,3,1.8
+2024/2025,Male,Disabled,WAEC,Polytechnic,lga,Ondo West,South West,Ondo,Ondo West,,,18,54,39,17,15,6,0,15,21,2,1.8
+2024/2025,Male,Disabled,WAEC,College of Education,lga,Ondo West,South West,Ondo,Ondo West,,,14,43,31,13,12,5,0,12,18,1,1.8
+2024/2025,Male,Disabled,NECO,University,lga,Ondo West,South West,Ondo,Ondo West,,,19,55,40,17,16,7,0,15,22,1,1.8
+2024/2025,Male,Disabled,NECO,Polytechnic,lga,Ondo West,South West,Ondo,Ondo West,,,8,25,18,8,7,3,0,7,10,1,1.8
+2024/2025,Male,Disabled,NECO,College of Education,lga,Ondo West,South West,Ondo,Ondo West,,,7,20,15,6,6,2,0,5,9,0,1.8
+2024/2025,Male,Disabled,NABTEB,University,lga,Ondo West,South West,Ondo,Ondo West,,,6,17,12,5,5,2,0,5,7,0,1.8
+2024/2025,Male,Disabled,NABTEB,Polytechnic,lga,Ondo West,South West,Ondo,Ondo West,,,3,8,6,2,2,1,0,2,4,0,1.8
+2024/2025,Male,Disabled,NABTEB,College of Education,lga,Ondo West,South West,Ondo,Ondo West,,,2,6,5,2,2,1,0,1,3,0,1.8
+2024/2025,Male,ALL,WAEC,University,lga,Odigbo,South West,Ondo,Odigbo,,,460,1366,991,411,378,159,0,375,556,33,1.8
+2024/2025,Male,ALL,WAEC,Polytechnic,lga,Odigbo,South West,Ondo,Odigbo,,,209,621,450,186,172,72,0,171,253,15,1.8
+2024/2025,Male,ALL,WAEC,College of Education,lga,Odigbo,South West,Ondo,Odigbo,,,167,497,360,149,138,58,0,137,202,12,1.8
+2024/2025,Male,ALL,NECO,University,lga,Odigbo,South West,Ondo,Odigbo,,,215,639,464,192,177,74,0,175,261,16,1.8
+2024/2025,Male,ALL,NECO,Polytechnic,lga,Odigbo,South West,Ondo,Odigbo,,,98,290,211,88,80,34,0,79,118,8,1.8
+2024/2025,Male,ALL,NECO,College of Education,lga,Odigbo,South West,Ondo,Odigbo,,,78,232,169,70,64,27,0,63,95,6,1.8
+2024/2025,Male,ALL,NABTEB,University,lga,Odigbo,South West,Ondo,Odigbo,,,67,198,144,60,55,23,0,54,81,5,1.8
+2024/2025,Male,ALL,NABTEB,Polytechnic,lga,Odigbo,South West,Ondo,Odigbo,,,30,90,65,27,25,11,0,25,36,2,1.8
+2024/2025,Male,ALL,NABTEB,College of Education,lga,Odigbo,South West,Ondo,Odigbo,,,24,72,52,21,20,8,0,20,29,2,1.8
+2024/2025,Male,Disabled,WAEC,University,lga,Odigbo,South West,Ondo,Odigbo,,,30,89,64,26,24,10,0,25,36,2,1.8
+2024/2025,Male,Disabled,WAEC,Polytechnic,lga,Odigbo,South West,Ondo,Odigbo,,,14,40,29,12,11,5,0,11,17,1,1.8
+2024/2025,Male,Disabled,WAEC,College of Education,lga,Odigbo,South West,Ondo,Odigbo,,,11,32,23,10,9,4,0,9,13,1,1.8
+2024/2025,Male,Disabled,NECO,University,lga,Odigbo,South West,Ondo,Odigbo,,,14,42,30,13,12,5,0,12,17,1,1.8
+2024/2025,Male,Disabled,NECO,Polytechnic,lga,Odigbo,South West,Ondo,Odigbo,,,6,19,14,6,5,2,0,5,8,1,1.8
+2024/2025,Male,Disabled,NECO,College of Education,lga,Odigbo,South West,Ondo,Odigbo,,,5,15,11,5,4,2,0,4,6,1,1.8
+2024/2025,Male,Disabled,NABTEB,University,lga,Odigbo,South West,Ondo,Odigbo,,,4,13,9,4,4,2,0,4,5,0,1.8
+2024/2025,Male,Disabled,NABTEB,Polytechnic,lga,Odigbo,South West,Ondo,Odigbo,,,2,6,4,2,2,1,0,2,2,0,1.8
+2024/2025,Male,Disabled,NABTEB,College of Education,lga,Odigbo,South West,Ondo,Odigbo,,,2,5,3,1,1,0,0,2,2,0,1.8
