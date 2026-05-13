@@ -2699,6 +2699,7 @@ type PartitionCell = {
   path: string;
   cx: number;
   cy: number;
+  bbox: SvgBBox;
 };
 
 function pathBBox(path: string | undefined): SvgBBox {
@@ -2723,6 +2724,137 @@ function pathBBox(path: string | undefined): SvgBBox {
     Math.max(...xs),
     Math.max(...ys),
   ];
+}
+
+function polygonBBox(points: Array<{ x: number; y: number }>): SvgBBox {
+  if (!points.length) return [0, 0, NGA_W, NGA_H];
+
+  const xs = points.map((point) => point.x);
+  const ys = points.map((point) => point.y);
+
+  return [
+    Math.min(...xs),
+    Math.min(...ys),
+    Math.max(...xs),
+    Math.max(...ys),
+  ];
+}
+
+function pathLabelAnchor(path: string): { x: number; y: number; bbox: SvgBBox } {
+  const numbers = path.match(/-?\d+(?:\.\d+)?/g)?.map(Number) ?? [];
+  const points: Array<{ x: number; y: number }> = [];
+
+  for (let index = 0; index < numbers.length - 1; index += 2) {
+    const x = numbers[index];
+    const y = numbers[index + 1];
+    if (Number.isFinite(x) && Number.isFinite(y)) {
+      points.push({ x, y });
+    }
+  }
+
+  const bbox = pathBBox(path);
+  const fallback = {
+    x: (bbox[0] + bbox[2]) / 2,
+    y: (bbox[1] + bbox[3]) / 2,
+    bbox,
+  };
+
+  if (points.length < 3) return fallback;
+
+  let twiceArea = 0;
+  let centroidX = 0;
+  let centroidY = 0;
+
+  points.forEach((point, index) => {
+    const next = points[(index + 1) % points.length];
+    if (!next) return;
+
+    const cross = point.x * next.y - next.x * point.y;
+    twiceArea += cross;
+    centroidX += (point.x + next.x) * cross;
+    centroidY += (point.y + next.y) * cross;
+  });
+
+  if (Math.abs(twiceArea) < 0.000001) return fallback;
+
+  return {
+    x: centroidX / (3 * twiceArea),
+    y: centroidY / (3 * twiceArea),
+    bbox,
+  };
+}
+
+function wrapMapLabel(label: string, level: MapLevel): string[] {
+  const normalized = compactMapLabel(displayLocationLabel(label, level), level)
+    .replace(/\//g, "/ ")
+    .replace(/\s+/g, " ")
+    .trim();
+  if (!normalized) return [];
+
+  const maxChars = level === "state" ? 15 : level === "lga" ? 11 : 9;
+  const maxLines = level === "state" ? 2 : 2;
+  const words = normalized.split(" ");
+  const lines: string[] = [];
+  let current = "";
+
+  words.forEach((word) => {
+    if (!current) {
+      current = word;
+      return;
+    }
+
+    const candidate = `${current} ${word}`;
+    if (candidate.length <= maxChars || lines.length >= maxLines - 1) {
+      current = candidate;
+      return;
+    }
+
+    lines.push(current);
+    current = word;
+  });
+
+  if (current) lines.push(current);
+  return lines.slice(0, maxLines);
+}
+
+function compactMapLabel(label: string, level: MapLevel): string {
+  if (level === "state") return label;
+
+  const compacted = label
+    .replace(/\bFederal Capital Territory\b/gi, "FCT")
+    .replace(/\bLocal Government Area\b/gi, "LGA")
+    .replace(/\bNorth[-\s]?East\b/gi, "N-E")
+    .replace(/\bNorth[-\s]?West\b/gi, "N-W")
+    .replace(/\bSouth[-\s]?East\b/gi, "S-E")
+    .replace(/\bSouth[-\s]?West\b/gi, "S-W")
+    .replace(/\bCentral\b/gi, "Ctr.")
+    .replace(/\bMunicipal\b/gi, "Mun.")
+    .replace(/\bMetropolitan\b/gi, "Metro.")
+    .replace(/\bInternational\b/gi, "Intl.")
+    .replace(/\bNorth\b/gi, "N.")
+    .replace(/\bSouth\b/gi, "S.")
+    .replace(/\bEast\b/gi, "E.")
+    .replace(/\bWest\b/gi, "W.");
+
+  if (level === "lga") return compacted;
+
+  return compacted
+    .replace(/\bWard\b/gi, "")
+    .replace(/\bExtension\b/gi, "Ext.")
+    .replace(/\bLayout\b/gi, "Lyt.");
+}
+
+function mapLabelFontSize(bbox: SvgBBox, lines: string[], level: MapLevel): number {
+  const [x0, y0, x1, y1] = bbox;
+  const width = Math.max(1, x1 - x0);
+  const height = Math.max(1, y1 - y0);
+  const longestLine = Math.max(1, ...lines.map((line) => line.length));
+  const base = level === "state" ? 11.6 : level === "lga" ? 4.2 : 2.7;
+  const floor = level === "state" ? 6.4 : level === "lga" ? 2.3 : 1.6;
+  const widthFit = (width * (level === "state" ? 0.94 : 0.84)) / (longestLine * 0.56);
+  const heightFit = (height * (level === "state" ? 0.92 : 0.74)) / Math.max(lines.length * 1.12, 1);
+
+  return Math.max(floor, Math.min(base, widthFit, heightFit));
 }
 
 function stableUnit(seed: number): number {
@@ -2843,6 +2975,7 @@ function buildFilledPartitionCells(count: number, bbox: SvgBBox): PartitionCell[
       path: polygonPath(polygon),
       cx: center.x / polygon.length,
       cy: center.y / polygon.length,
+      bbox: polygonBBox(polygon),
     };
   });
 }
@@ -2948,6 +3081,48 @@ function NigeriaStateSvgMap({
     () => buildFilledPartitionCells(partitionItems.length, parentBBox),
     [partitionItems.length, parentBBox],
   );
+  const stateLabelItems = useMemo(
+    () =>
+      Object.entries(NGA_PATHS)
+        .map(([name, path]) => {
+          const anchor = pathLabelAnchor(path);
+          const lines = wrapMapLabel(name, "state");
+          if (!lines.length) return null;
+          const fontSize = mapLabelFontSize(anchor.bbox, lines, "state");
+          return {
+            key: name,
+            x: anchor.x,
+            y: anchor.y,
+            lines,
+            fontSize,
+            lineHeight: fontSize * 1.02,
+          };
+        })
+        .filter((item): item is NonNullable<typeof item> => Boolean(item)),
+    [],
+  );
+  const partitionLabelItems = useMemo(() => {
+    const labelLevel: MapLevel = level === "ward" ? "ward" : "lga";
+
+    return partitionItems
+      .map(([name], index) => {
+        const cell = partitionCells[index];
+        if (!cell) return null;
+        const lines = wrapMapLabel(name, labelLevel);
+        if (!lines.length) return null;
+        const fontSize = mapLabelFontSize(cell.bbox, lines, labelLevel);
+
+        return {
+          key: name,
+          x: cell.cx,
+          y: cell.cy,
+          lines,
+          fontSize,
+          lineHeight: fontSize * 1.06,
+        };
+      })
+      .filter((item): item is NonNullable<typeof item> => Boolean(item));
+  }, [level, partitionCells, partitionItems]);
 
   const cbTicks = [0, 0.2, 0.4, 0.6, 0.8, 1];
   const tooltipLines = tip?.text.split(/\s(?:—|-)\s/g).filter(Boolean) ?? [];
@@ -3001,25 +3176,55 @@ function NigeriaStateSvgMap({
           shapeRendering="geometricPrecision"
         >
           {!isDrilled ? (
-            Object.entries(NGA_PATHS).map(([name, d]) => (
-              <path
-                key={name}
-                d={d}
-                fill={getStateColor(name)}
-                stroke="#ffffff"
-                strokeWidth={0.8}
-                strokeLinejoin="round"
-                style={{ cursor: "pointer", transition: "fill 0.25s" }}
-                onClick={() => onStateClick?.(name)}
-                onMouseEnter={(e: ReactMouseEvent<SVGPathElement>) => {
-                  const v = values[name] ?? 0;
-                  const text = formatTooltip ? formatTooltip(name, v) : `${displayLocationLabel(name, "state")}: ${fmtVal(v)}`;
-                  setTip({ x: e.clientX, y: e.clientY, text });
-                }}
-                onMouseMove={(e: ReactMouseEvent<SVGPathElement>) => setTip((p) => p ? { ...p, x: e.clientX, y: e.clientY } : null)}
-                onMouseLeave={() => setTip(null)}
-              />
-            ))
+            <>
+              {Object.entries(NGA_PATHS).map(([name, d]) => (
+                <path
+                  key={name}
+                  d={d}
+                  fill={getStateColor(name)}
+                  stroke="#ffffff"
+                  strokeWidth={0.8}
+                  strokeLinejoin="round"
+                  style={{ cursor: "pointer", transition: "fill 0.25s" }}
+                  onClick={() => onStateClick?.(name)}
+                  onMouseEnter={(e: ReactMouseEvent<SVGPathElement>) => {
+                    const v = values[name] ?? 0;
+                    const text = formatTooltip ? formatTooltip(name, v) : `${displayLocationLabel(name, "state")}: ${fmtVal(v)}`;
+                    setTip({ x: e.clientX, y: e.clientY, text });
+                  }}
+                  onMouseMove={(e: ReactMouseEvent<SVGPathElement>) => setTip((p) => p ? { ...p, x: e.clientX, y: e.clientY } : null)}
+                  onMouseLeave={() => setTip(null)}
+                />
+              ))}
+
+              {stateLabelItems.map((item) => (
+                <text
+                  key={`state-label-${item.key}`}
+                  x={item.x}
+                  y={item.y - ((item.lines.length - 1) * item.lineHeight) / 2}
+                  textAnchor="middle"
+                  pointerEvents="none"
+                  fontSize={item.fontSize}
+                  fontWeight={900}
+                  fontFamily="Inter, system-ui, sans-serif"
+                  fill="#0f172a"
+                  stroke="#f8fafc"
+                  strokeWidth={Math.max(1.55, item.fontSize * 0.25)}
+                  strokeLinejoin="round"
+                  paintOrder="stroke fill"
+                >
+                  {item.lines.map((line, index) => (
+                    <tspan
+                      key={`${item.key}-${line}-${index}`}
+                      x={item.x}
+                      dy={index === 0 ? 0 : item.lineHeight}
+                    >
+                      {line}
+                    </tspan>
+                  ))}
+                </text>
+              ))}
+            </>
           ) : parentPath ? (
             <>
               <defs>
@@ -3064,6 +3269,34 @@ function NigeriaStateSvgMap({
                     />
                   );
                 })}
+
+                {partitionLabelItems.map((item) => (
+                  <text
+                    key={`partition-label-${item.key}`}
+                    x={item.x}
+                    y={item.y - ((item.lines.length - 1) * item.lineHeight) / 2}
+                    textAnchor="middle"
+                    pointerEvents="none"
+                    fontSize={item.fontSize}
+                    fontWeight={800}
+                    fontFamily="Inter, system-ui, sans-serif"
+                    fill="#0f172a"
+                    stroke="#f8fafc"
+                    strokeWidth={Math.max(0.8, item.fontSize * 0.24)}
+                    strokeLinejoin="round"
+                    paintOrder="stroke fill"
+                  >
+                    {item.lines.map((line, index) => (
+                      <tspan
+                        key={`${item.key}-${line}-${index}`}
+                        x={item.x}
+                        dy={index === 0 ? 0 : item.lineHeight}
+                      >
+                        {line}
+                      </tspan>
+                    ))}
+                  </text>
+                ))}
               </g>
               <path
                 d={parentPath}
@@ -6469,5 +6702,3 @@ export default function AccessCoverageDashboard({
     </div>
   );
 }
-
-
