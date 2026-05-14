@@ -3916,8 +3916,11 @@ export default function AccessCoverageDashboard({
   const cardMetrics = useMemo(() => {
     const sumStudents = (predicate: (row: AccessWardRow) => boolean) =>
       currentRows.filter(predicate).reduce((sum, row) => sum + safeNum(row.student_count), 0);
-    const countSchools = (predicate: (row: AccessWardRow) => boolean) =>
-      currentRows.filter(predicate).reduce((sum, row) => sum + safeNum(row.school_count), 0);
+    const countSchools = (predicate: (row: AccessWardRow) => boolean) => {
+      const seen = new Map<string, number>();
+      currentRows.filter(predicate).forEach((row) => trackSchoolCount(seen, row));
+      return sumTrackedSchoolCounts(seen);
+    };
     const sumTeachers = (predicate: (row: TeacherCapacityRow) => boolean) =>
       currentTeacherRows.filter(predicate).reduce((sum, row) => sum + safeNum(row.teacher_count), 0);
     const sumTeacherStudents = (predicate: (row: TeacherCapacityRow) => boolean) =>
