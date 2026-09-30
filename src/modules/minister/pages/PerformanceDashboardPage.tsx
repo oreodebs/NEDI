@@ -8,30 +8,16 @@ import {
   FileBarChart2,
   GraduationCap,
   HelpCircle,
-  Landmark,
   Maximize2,
   Minus,
   RotateCw,
-  School,
   UserCheck,
   X,
 } from "lucide-react";
 
 import type { DimSession, MinisterFilters } from "../types";
-import {
-  canonicalState,
-  loadRefinedScopedRows,
-} from "../utils/refinedPageData";
-import {
-  PERFORMANCE_SESSIONS,
-  TRANSITION_SESSIONS,
-  filterRowsBySessionWindow,
-} from "../utils/sessionWindows";
-import {
-  filterCanonicalTransitionRows,
-  sumCanonicalTransitionMetrics,
-  type CanonicalTransitionRow,
-} from "../utils/canonicalTransitionMetrics";
+import { canonicalState } from "../utils/refinedPageData";
+import { loadCSV } from "../utils/loadCSV";
 
 type PerformanceRow = {
   session: string;
@@ -45,6 +31,8 @@ type PerformanceRow = {
   disability: string;
   olevel_exam_body: string;
   institution_type?: string;
+  exam_candidate_count: number;
+  valid_result_count: number;
   candidate_count: number;
   passed_count: number;
   pass_rate_pct: number;
@@ -55,6 +43,30 @@ type PerformanceRow = {
   admission_rate_pct: number;
   matriculated_count: number;
   matriculation_completion_rate_pct: number;
+};
+
+type GhanaPerformanceRow = {
+  academic_year: string;
+  region: string;
+  district: string;
+  exam_type: string;
+  gender: string;
+  candidate_count: number;
+  valid_result_count: number;
+  core_subject_result_opportunities: number;
+  performance_count: number;
+  performance_rate: number;
+  metric_definition: string;
+};
+
+type GhanaTransitionRow = {
+  academic_year: string;
+  region: string;
+  district: string;
+  gender: string;
+  wassce_candidate_count: number;
+  admitted_student_count: number;
+  matriculated_student_count: number;
 };
 
 
@@ -85,16 +97,6 @@ type DrillContext = {
   school?: string;
 };
 
-type DrillKey =
-  | "waecZone"
-  | "waecState"
-  | "necoZone"
-  | "necoState"
-  | "nabtebZone"
-  | "nabtebState"
-  | "utmeZone"
-  | "utmeState";
-
 type ExpandChartKey =
   | "waecGender"
   | "waecZone"
@@ -108,7 +110,9 @@ type ExpandChartKey =
   | "utmeGender"
   | "utmeZone"
   | "utmeState"
-  | "trend";
+  | "trend"
+  | "beceTrend"
+  | "wassceTrend";
 
 type ExpandState =
   | {
@@ -207,17 +211,6 @@ const COLORS = {
   matric: "#14b8a6",
 };
 
-const DRILL_START_LEVEL: Record<DrillKey, LocationLevel> = {
-  waecZone: "zone",
-  waecState: "state",
-  necoZone: "zone",
-  necoState: "state",
-  nabtebZone: "zone",
-  nabtebState: "state",
-  utmeZone: "zone",
-  utmeState: "state",
-};
-
 const ZONE_ORDER = ["North West", "North East", "North Central", "South West", "South East", "South South"] as const;
 const GENDER_ORDER = ["Male", "Female"] as const;
 
@@ -257,7 +250,6 @@ const DEFAULT_PERFORMANCE_SORT_MODES: Record<SortablePerformanceChartKey, SortMo
 };
 
 const ABUJA_STATE_NAME = "Abuja Federal Capital Territory";
-const ABUJA_STATE_LABEL = "FCT";
 const STATE_ZONE_MAP: Record<string, string> = {
   Abia: "South East",
   Adamawa: "North East",
@@ -300,50 +292,30 @@ const STATE_ZONE_MAP: Record<string, string> = {
   Yobe: "North East",
   Zamfara: "North West",
 };
-const STATE_SOURCE_NAMES = Object.keys(STATE_ZONE_MAP).filter(
-  (state) => ![ABUJA_STATE_LABEL, "Abuja FCT", "Abuja"].includes(state),
-);
-
-const BENCHMARK_BADGES: Record<"WAEC" | "NECO" | "NABTEB" | "UTME", string> = {
-  WAEC: "Benchmark: 50%",
-  NECO: "Benchmark: 50%",
-  NABTEB: "Benchmark: 50%",
-  UTME: "Benchmark: >180",
-};
-
-const BENCHMARK_EXPLANATIONS: Record<"WAEC" | "NECO" | "NABTEB" | "UTME", string> = {
-  WAEC: "Benchmark: 50% means the 5-credit threshold including English and Mathematics.",
-  NECO: "Benchmark: 50% means the 5-credit threshold including English and Mathematics.",
-  NABTEB: "Benchmark: 50% means the 5-credit threshold including English and Mathematics.",
-  UTME: "Benchmark: >180 means candidates who scored above 180 in UTME.",
-};
-
-function benchmarkedTitle(title: string, examBody: "WAEC" | "NECO" | "NABTEB" | "UTME"): string {
-  return `${title} (${BENCHMARK_BADGES[examBody]})`;
-}
-
 function genderColorsForExam(examBody: string): { male: string; female: string } {
-  if (examBody === "WAEC") return { male: "#2563eb", female: "#10b981" };
-  if (examBody === "NECO") return { male: "#f59e0b", female: "#f97316" };
+  if (examBody === "BECE") return { male: "#2563eb", female: "#10b981" };
+  if (examBody === "WASSCE") return { male: "#f59e0b", female: "#f97316" };
   if (examBody === "NABTEB") return { male: "#8b5cf6", female: "#ec4899" };
   if (examBody === "UTME") return { male: "#0ea5e9", female: "#14b8a6" };
   return { male: COLORS.male, female: COLORS.female };
 }
 
 const HELP_TEXT: Record<ExpandChartKey, string> = {
-  waecGender: `${BENCHMARK_EXPLANATIONS.WAEC} This chart compares WAEC pass rate between male and female students. The figure inside the bar is the number who passed, while the rate label shows the pass rate.`,
-  waecZone: `${BENCHMARK_EXPLANATIONS.WAEC} This chart compares WAEC pass rate across locations using one stacked horizontal bar per location, split into male and female segments with actual student counts. Click a bar to drill from Zone into State, then deeper into LGA, Ward, and School.`,
-  waecState: `${BENCHMARK_EXPLANATIONS.WAEC} This chart ranks WAEC pass rate across states and deeper sublocations using one stacked horizontal bar per location, split into male and female segments with actual student counts. Click a bar to drill deeper.`,
-  necoGender: `${BENCHMARK_EXPLANATIONS.NECO} This chart compares NECO pass rate between male and female students. The figure inside the bar is the number who passed, while the rate label shows the pass rate.`,
-  necoZone: `${BENCHMARK_EXPLANATIONS.NECO} This chart compares NECO pass rate across locations using one stacked horizontal bar per location, split into male and female segments with actual student counts. Click a bar to drill deeper.`,
-  necoState: `${BENCHMARK_EXPLANATIONS.NECO} This chart ranks NECO pass rate across states and deeper sublocations using one stacked horizontal bar per location, split into male and female segments with actual student counts. Click a bar to drill deeper.`,
-  nabtebGender: `${BENCHMARK_EXPLANATIONS.NABTEB} This chart compares NABTEB pass rate between male and female students. The figure inside the bar is the number who passed, while the rate label shows the pass rate.`,
-  nabtebZone: `${BENCHMARK_EXPLANATIONS.NABTEB} This chart compares NABTEB pass rate across locations using one stacked horizontal bar per location, split into male and female segments with actual student counts. Click a bar to drill deeper.`,
-  nabtebState: `${BENCHMARK_EXPLANATIONS.NABTEB} This chart ranks NABTEB pass rate across states and deeper sublocations using one stacked horizontal bar per location, split into male and female segments with actual student counts. Click a bar to drill deeper.`,
-  utmeGender: `${BENCHMARK_EXPLANATIONS.UTME} This chart compares UTME qualifying rate between male and female students. The figure inside the bar is the number who scored above 180, while the rate label shows the qualifying rate.`,
-  utmeZone: `${BENCHMARK_EXPLANATIONS.UTME} This chart compares UTME qualifying rate across locations using one stacked horizontal bar per location, split into male and female segments with actual student counts. Click a bar to drill deeper.`,
-  utmeState: `${BENCHMARK_EXPLANATIONS.UTME} This chart ranks UTME qualifying rate across states and deeper sublocations using one stacked horizontal bar per location, split into male and female segments with actual student counts. Click a bar to drill deeper.`,
-  trend: "This chart shows the three-year trend for WAEC, NECO, NABTEB, and UTME. The labels on the points show the rates, and hovering shows the underlying student counts.",
+  waecGender: "This chart compares BECE performance between male and female candidates. Bar figures show successful core-subject results and the labels show weighted performance rates.",
+  waecZone: "BECE performance by location.",
+  waecState: "This chart compares BECE performance across Regions. Select a Region bar to drill into its Districts.",
+  necoGender: "This chart compares WASSCE credit-pass performance between male and female candidates. Credits are grades A1-C6.",
+  necoZone: "WASSCE credit-pass performance by location.",
+  necoState: "This chart compares WASSCE A1-C6 credit-pass performance across Regions. Select a Region bar to drill into its Districts.",
+  nabtebGender: "Performance trend across the available academic years.",
+  nabtebZone: "Performance by location.",
+  nabtebState: "Performance by location.",
+  utmeGender: "Performance by gender.",
+  utmeZone: "Performance by location.",
+  utmeState: "Performance by location.",
+  trend: "This chart compares BECE performance and WASSCE A1-C6 credit-pass rates across the available academic years.",
+  beceTrend: "This chart shows the BECE performance trend across the available academic years, using Grades 1-6 across the four core subject results.",
+  wassceTrend: "This chart shows the WASSCE credit-pass trend across the available academic years. Credit passes are grades A1-C6.",
 };
 
 function safeNum(value: unknown): number {
@@ -365,18 +337,6 @@ function ratePointDelta(current: number, previous: number | null): number | null
   if (previous === null || !Number.isFinite(previous)) return null;
   const value = round1(current - previous);
   return Object.is(value, -0) ? 0 : value;
-}
-
-function rateDeltaWithCountFallback(
-  currentRate: number,
-  previousRate: number | null,
-  currentCount: number,
-  previousCount: number,
-): number | null {
-  const pointDelta = ratePointDelta(currentRate, previousRate);
-  if (pointDelta === null) return null;
-  if (Math.abs(pointDelta) >= 0.1 || previousCount <= 0 || currentCount === previousCount) return pointDelta;
-  return round1(((currentCount - previousCount) / previousCount) * 100);
 }
 
 function fmtInt(value: number): string {
@@ -461,23 +421,14 @@ function weightedRate(numerator: number, denominator: number): number {
   return (numerator / denominator) * 100;
 }
 
-function yearFromSession(session: string): string {
-  const value = `${session}`;
-  return value.includes("/") ? value.split("/")[0] ?? value : value;
-}
-
-
 function displayLocationLabel(label: string, level?: LocationLevel): string {
   const trimmed = String(label ?? "").trim();
-  if ((level === undefined || level === "state") && [ABUJA_STATE_NAME, ABUJA_STATE_LABEL, "Abuja FCT", "Abuja"].includes(trimmed)) {
-    return ABUJA_STATE_LABEL;
-  }
+  void level;
   return trimmed;
 }
 
 function sourceLocationLabel(label: string): string {
-  const trimmed = String(label ?? "").trim();
-  return [ABUJA_STATE_LABEL, "Abuja FCT", "Abuja"].includes(trimmed) ? ABUJA_STATE_NAME : trimmed;
+  return String(label ?? "").trim();
 }
 
 function zoneForState(state: string): string {
@@ -488,10 +439,6 @@ function compareLocationLabels(left: string, right: string, level?: LocationLeve
   return displayLocationLabel(left, level).localeCompare(displayLocationLabel(right, level));
 }
 
-function stateLabelsForZone(zone: string): string[] {
-  return STATE_SOURCE_NAMES.filter((state) => !zone || STATE_ZONE_MAP[state] === zone).sort((left, right) => compareLocationLabels(left, right, "state"));
-}
-
 function isSortablePerformanceChartKey(chartKey: ExpandChartKey): chartKey is SortablePerformanceChartKey {
   return (SORTABLE_PERFORMANCE_CHART_KEYS as ExpandChartKey[]).includes(chartKey);
 }
@@ -499,49 +446,6 @@ function isSortablePerformanceChartKey(chartKey: ExpandChartKey): chartKey is So
 function formatBreakdownShare(value: number, total: number): string {
   const pct = total > 0 ? (value / total) * 100 : 0;
   return `${fmtInt(value)} (${pct.toFixed(1)}%)`;
-}
-
-function scaleValuesToTotal(values: number[], targetTotal: number): number[] {
-  const cleanValues = values.map((value) => Math.max(0, safeNum(value)));
-  const cleanTarget = Math.max(0, Math.round(safeNum(targetTotal)));
-  const currentTotal = cleanValues.reduce((sum, value) => sum + value, 0);
-
-  if (cleanTarget <= 0 || currentTotal <= 0) return cleanValues.map(() => 0);
-
-  const scaled = cleanValues.map((value) => (value / currentTotal) * cleanTarget);
-  const roundedDown = scaled.map((value) => Math.floor(value));
-  let remainder = cleanTarget - roundedDown.reduce((sum, value) => sum + value, 0);
-  const order = scaled
-    .map((value, index) => ({ index, fraction: value - Math.floor(value) }))
-    .sort((left, right) => right.fraction - left.fraction);
-
-  for (const item of order) {
-    if (remainder <= 0) break;
-    roundedDown[item.index] += 1;
-    remainder -= 1;
-  }
-
-  return roundedDown;
-}
-
-function splitTotalByShares(total: number, shares: number[]): number[] {
-  const cleanTotal = Math.max(0, Math.round(safeNum(total)));
-  if (cleanTotal <= 0) return shares.map(() => 0);
-
-  const rawValues = shares.map((share) => Math.max(0, share) * cleanTotal);
-  const roundedDown = rawValues.map((value) => Math.floor(value));
-  let remainder = cleanTotal - roundedDown.reduce((sum, value) => sum + value, 0);
-  const order = rawValues
-    .map((value, index) => ({ index, fraction: value - Math.floor(value) }))
-    .sort((left, right) => right.fraction - left.fraction);
-
-  for (const item of order) {
-    if (remainder <= 0) break;
-    roundedDown[item.index] += 1;
-    remainder -= 1;
-  }
-
-  return roundedDown;
 }
 
 function titleGrandTotal(label: string, value: number): string {
@@ -584,18 +488,9 @@ function locationLabel(row: PerformanceRow, level: LocationLevel): string {
   return row.school;
 }
 
-type WardFinalScopeDepth = "top" | "lga" | "ward";
-
 function expectedWardFinalLocLevel(filters: MinisterFilters): LocationLevel {
-  if (filters.lga || filters.ward) return "ward";
-  if (filters.state) return "lga";
+  if (filters.state || filters.lga) return "lga";
   return "state";
-}
-
-function scopeDepthForWardFinal(filters: MinisterFilters): WardFinalScopeDepth {
-  if (!filters.state) return "top";
-  if (filters.lga || filters.ward) return "ward";
-  return "lga";
 }
 
 function withoutSchoolFilter(filters: MinisterFilters): MinisterFilters {
@@ -609,46 +504,20 @@ function filterRows(rows: PerformanceRow[], filters: MinisterFilters, disability
   return rows.filter((row) => {
     if (!ignoreSession && row.session !== effectiveFilters.session) return false;
     if (row.loc_level && row.loc_level.toLowerCase() !== expectedLocLevel) return false;
-    if (effectiveFilters.zone && row.zone !== effectiveFilters.zone) return false;
     if (effectiveFilters.state && canonicalState(row.state) !== canonicalState(effectiveFilters.state)) return false;
     if (effectiveFilters.lga && row.lga !== effectiveFilters.lga) return false;
-    if (effectiveFilters.ward && row.ward !== effectiveFilters.ward) return false;
-    if (effectiveFilters.gender && row.gender !== effectiveFilters.gender) return false;
-    if (effectiveFilters.exam_body && row.olevel_exam_body !== effectiveFilters.exam_body) return false;
-    if (disabilityMode ? row.disability !== "Disabled" : row.disability === "Disabled") return false;
+    void disabilityMode;
     return true;
   });
 }
 
-function filterRowsForExam(rows: PerformanceRow[], examBody: "WAEC" | "NECO" | "NABTEB"): PerformanceRow[] {
+function filterRowsForExam(rows: PerformanceRow[], examBody: "BECE" | "WASSCE"): PerformanceRow[] {
   return rows.filter((row) => row.olevel_exam_body === examBody);
 }
 
 function passRate(rows: PerformanceRow[]): number {
   const numerator = rows.reduce((sum, row) => sum + safeNum(row.passed_count), 0);
   const denominator = rows.reduce((sum, row) => sum + safeNum(row.candidate_count), 0);
-  return weightedRate(numerator, denominator);
-}
-
-function utmeRate(rows: PerformanceRow[]): number {
-  const numerator = rows.reduce((sum, row) => sum + safeNum(row.utme_qualified_count), 0);
-  const denominator = rows.reduce((sum, row) => sum + safeNum(row.utme_candidate_count), 0);
-  return weightedRate(numerator, denominator);
-}
-
-function admissionRate(rows: PerformanceRow[]): number {
-  const numerator = rows.reduce((sum, row) => sum + safeNum(row.admitted_count), 0);
-  // Use UTME candidate count (all sitters) as denominator, not just qualified.
-  // Admissions include direct entry and prior-year candidates, so dividing by
-  // qualified-only inflates the rate above 100%. Candidate count gives the
-  // honest admission rate per UTME sitting.
-  const denominator = rows.reduce((sum, row) => sum + safeNum(row.utme_candidate_count), 0);
-  return weightedRate(numerator, denominator);
-}
-
-function matricRate(rows: PerformanceRow[]): number {
-  const numerator = rows.reduce((sum, row) => sum + safeNum(row.matriculated_count), 0);
-  const denominator = rows.reduce((sum, row) => sum + safeNum(row.admitted_count), 0);
   return weightedRate(numerator, denominator);
 }
 
@@ -756,13 +625,7 @@ function buildLocationGenderSplits(
     bucket.set(label, previous);
   });
 
-  if (level === "state") {
-    stateLabelsForZone(zoneFilter).forEach((state) => {
-      if (!bucket.has(state)) {
-        bucket.set(state, { maleNumerator: 0, maleDenominator: 0, femaleNumerator: 0, femaleDenominator: 0 });
-      }
-    });
-  }
+  void zoneFilter;
 
   const overallRateMap = new Map(overall.map((item) => [item.label, item.rate]));
   const labels = sortGroupedRates(
@@ -786,8 +649,7 @@ function buildLocationGenderSplits(
     const totalNumerator = totals.maleNumerator + totals.femaleNumerator;
     const totalDenominator = totals.maleDenominator + totals.femaleDenominator;
     const sampleRow = samples.get(label);
-    if (!sampleRow && level !== "state") return [];
-    if (level !== "state" && totalDenominator <= 0) return [];
+    if (!sampleRow || totalDenominator <= 0) return [];
 
     return [{
       location: label,
@@ -821,9 +683,7 @@ function resolveLocationRows(
     level = "lga";
   }
 
-  if (effectiveFilters.lga || effectiveFilters.ward) {
-    level = "ward";
-  }
+  if (effectiveFilters.lga) level = "lga";
 
   return { level, rows };
 }
@@ -1317,7 +1177,7 @@ function ChartCard({
 function buildGenderChart(
   rows: PerformanceRow[],
   metric: RateMetric,
-  examBody: "WAEC" | "NECO" | "NABTEB" | "UTME",
+  examBody: "BECE" | "WASSCE",
   titleNote: string,
 ): ChartBundle | null {
   const grouped = groupByGender(rows, metric).filter((item) => item.denominator > 0);
@@ -1342,10 +1202,7 @@ function buildGenderChart(
       insidetextanchor: "middle",
       cliponaxis: false,
       customdata: grouped.map((item) => [item.numerator, item.denominator, round1(item.rate)]),
-      hovertemplate:
-        metric === "pass"
-          ? "<b>%{x}</b><br>Rate: %{customdata[2]:.1f}%<br>Passed: %{customdata[0]:,.0f}<br>Candidates: %{customdata[1]:,.0f}<extra></extra>"
-          : "<b>%{x}</b><br>Rate: %{customdata[2]:.1f}%<br>Qualified: %{customdata[0]:,.0f}<br>UTME Candidates: %{customdata[1]:,.0f}<extra></extra>",
+      hovertemplate: `<b>%{x}</b><br>${examBody === "BECE" ? "Performance" : "Credit-pass"} Rate: %{customdata[2]:.1f}%<br>Successful Results: %{customdata[0]:,.0f}<br>Core Subject Results: %{customdata[1]:,.0f}<extra></extra>`,
       showlegend: false,
     },
     {
@@ -1355,7 +1212,7 @@ function buildGenderChart(
       y: rates.map((value) => value + 4),
       text: rates.map((value) => `${value.toFixed(1)}%`),
       textposition: "top center",
-      textfont: { size: 11, color: examBody === "WAEC" ? COLORS.waec : examBody === "NECO" ? COLORS.neco : examBody === "NABTEB" ? COLORS.nabteb : COLORS.utme },
+      textfont: { size: 11, color: examBody === "BECE" ? COLORS.waec : COLORS.neco },
       hoverinfo: "skip",
       showlegend: false,
       cliponaxis: false,
@@ -1388,7 +1245,7 @@ function buildLocationChart(
   rows: PerformanceRow[],
   filters: MinisterFilters,
   metric: RateMetric,
-  benchmarkLabel: "WAEC" | "NECO" | "NABTEB" | "UTME",
+  benchmarkLabel: "BECE" | "WASSCE",
   startLevel: LocationLevel,
   sortMode: SortMode = DEFAULT_SORT_MODE,
 ): LocationChartResult | null {
@@ -1398,9 +1255,9 @@ function buildLocationChart(
 
   const isScrollable = startLevel === "state" || startLevel === "zone" || grouped.length > 8;
   const chartHeight = Math.max(isScrollable ? 500 : 340, grouped.length * (isScrollable ? 40 : 32) + 130);
-  const numeratorLabel = metric === "pass" ? "Passed" : "Scored >180";
-  const denominatorLabel = metric === "pass" ? "Candidates" : "UTME Candidates";
-  const grandTotalLabel = metric === "pass" ? `${benchmarkLabel} Candidates` : "UTME Candidates";
+  const numeratorLabel = benchmarkLabel === "BECE" ? "Grades 1-6 Results" : "A1-C6 Credit Results";
+  const denominatorLabel = "Core Subject Results";
+  const grandTotalLabel = `${benchmarkLabel} Core Subject Results`;
   const colors = genderColorsForExam(benchmarkLabel);
 
   const labels = grouped.map((item) => displayLocationLabel(item.location, resolved.level));
@@ -1554,100 +1411,88 @@ function buildLocationChart(
   };
 }
 
-function buildTrendChart(rows: PerformanceRow[]): ChartBundle | null {
-  const grouped = new Map<string, PerformanceRow[]>();
-
-  rows.forEach((row) => {
-    const key = yearFromSession(row.session);
-    const current = grouped.get(key) ?? [];
-    current.push(row);
-    grouped.set(key, current);
-  });
-
-  const years = Array.from(grouped.keys()).sort().slice(-3);
+function buildCombinedTrendChart(
+  rows: PerformanceRow[],
+  includeBece: boolean,
+  includeWassce: boolean,
+): ChartBundle | null {
+  const enabledExams: Array<"BECE" | "WASSCE"> = [];
+  if (includeBece) enabledExams.push("BECE");
+  if (includeWassce) enabledExams.push("WASSCE");
+  const scopedRows = rows.filter((row) => enabledExams.includes(row.olevel_exam_body as "BECE" | "WASSCE"));
+  const years = Array.from(new Set(scopedRows.map((row) => row.session))).sort();
   if (!years.length) return null;
 
-  const waec: TrendPoint[] = [];
-  const neco: TrendPoint[] = [];
-  const nabteb: TrendPoint[] = [];
-  const utme: TrendPoint[] = [];
-
-  years.forEach((year) => {
-    const yearRows = grouped.get(year) ?? [];
-    const yearWaec = filterRowsForExam(yearRows, "WAEC");
-    const yearNeco = filterRowsForExam(yearRows, "NECO");
-    const yearNabteb = filterRowsForExam(yearRows, "NABTEB");
-
-    const waecNumerator = yearWaec.reduce((sum, row) => sum + safeNum(row.passed_count), 0);
-    const waecDenominator = yearWaec.reduce((sum, row) => sum + safeNum(row.candidate_count), 0);
-    waec.push({ year, numerator: waecNumerator, denominator: waecDenominator, rate: weightedRate(waecNumerator, waecDenominator) });
-
-    const necoNumerator = yearNeco.reduce((sum, row) => sum + safeNum(row.passed_count), 0);
-    const necoDenominator = yearNeco.reduce((sum, row) => sum + safeNum(row.candidate_count), 0);
-    neco.push({ year, numerator: necoNumerator, denominator: necoDenominator, rate: weightedRate(necoNumerator, necoDenominator) });
-
-    const nabtebNumerator = yearNabteb.reduce((sum, row) => sum + safeNum(row.passed_count), 0);
-    const nabtebDenominator = yearNabteb.reduce((sum, row) => sum + safeNum(row.candidate_count), 0);
-    nabteb.push({ year, numerator: nabtebNumerator, denominator: nabtebDenominator, rate: weightedRate(nabtebNumerator, nabtebDenominator) });
-
-    const utmeNumerator = yearRows.reduce((sum, row) => sum + safeNum(row.utme_qualified_count), 0);
-    const utmeDenominator = yearRows.reduce((sum, row) => sum + safeNum(row.utme_candidate_count), 0);
-    utme.push({ year, numerator: utmeNumerator, denominator: utmeDenominator, rate: weightedRate(utmeNumerator, utmeDenominator) });
+  const valuesFor = (examBody: "BECE" | "WASSCE"): TrendPoint[] => years.map((year) => {
+    const yearRows = scopedRows.filter((row) => row.session === year && row.olevel_exam_body === examBody);
+    const numerator = yearRows.reduce((sum, row) => sum + safeNum(row.passed_count), 0);
+    const denominator = yearRows.reduce((sum, row) => sum + safeNum(row.candidate_count), 0);
+    return { year, numerator, denominator, rate: weightedRate(numerator, denominator) };
   });
+  const beceValues = includeBece ? valuesFor("BECE") : [];
+  const wassceValues = includeWassce ? valuesFor("WASSCE") : [];
+  const allRates = [...beceValues, ...wassceValues].filter((item) => item.denominator > 0).map((item) => item.rate);
+  const minimumRate = Math.min(...allRates);
+  const maximumRate = Math.max(...allRates);
+  const rangePadding = Math.max(5, (maximumRate - minimumRate) * 0.45);
+  const rangeMinimum = Math.max(0, Math.floor(minimumRate - rangePadding));
+  const rangeMaximum = Math.min(100, Math.ceil(maximumRate + rangePadding));
 
-  const buildSeriesLine = (
-    name: string,
-    color: string,
+  const buildSeries = (
+    examBody: "BECE" | "WASSCE",
     values: TrendPoint[],
-    numeratorLabel: string,
-    denominatorLabel: string,
+    color: string,
+    dash: "solid" | "dash",
   ): PlotDatum => ({
     type: "scatter",
     mode: "lines+markers",
     x: values.map((item) => item.year),
     y: values.map((item) => round1(item.rate)),
-    name,
-    line: { color, width: 3 },
-    marker: { color, size: 7 },
+    name: examBody,
+    line: { color, width: 3, dash },
+    marker: { color, size: 9, line: { color: "#ffffff", width: 2 } },
     customdata: values.map((item) => [item.numerator, item.denominator, round1(item.rate)]),
-    hovertemplate: `<b>%{x}</b><br>${name} Rate: %{customdata[2]:.1f}%<br>${numeratorLabel}: %{customdata[0]:,.0f}<br>${denominatorLabel}: %{customdata[1]:,.0f}<extra></extra>`,
+    hovertemplate: `<b>%{x}</b><br>${examBody} Rate: %{customdata[2]:.1f}%<br>${examBody === "BECE" ? "Grades 1-6 Results" : "A1-C6 Credit Results"}: %{customdata[0]:,.0f}<br>Core Subject Results: %{customdata[1]:,.0f}<extra></extra>`,
   });
 
-  const buildSeriesLabels = (name: string, color: string, values: TrendPoint[], offset: number): PlotDatum => ({
-    type: "scatter",
-    mode: "text",
-    x: values.map((item) => item.year),
-    y: values.map((item) => round1(item.rate) + offset),
-    text: values.map((item) => `${round1(item.rate).toFixed(1)}%`),
-    textposition: "middle center",
-    textfont: { size: 10, color },
-    hoverinfo: "skip",
-    showlegend: false,
-    cliponaxis: false,
-    name: `${name} labels`,
-  });
+  const data: PlotDatum[] = [];
+  if (includeBece) data.push(buildSeries("BECE", beceValues, COLORS.waec, "solid"));
+  if (includeWassce) data.push(buildSeries("WASSCE", wassceValues, COLORS.neco, "dash"));
 
-  const data: PlotDatum[] = [
-    buildSeriesLine("WAEC", COLORS.waec, waec, "Passed", "Candidates"),
-    buildSeriesLine("NECO", COLORS.neco, neco, "Passed", "Candidates"),
-    buildSeriesLine("NABTEB", COLORS.nabteb, nabteb, "Passed", "Candidates"),
-    buildSeriesLine("UTME", COLORS.utme, utme, "Qualified", "UTME Candidates"),
-    buildSeriesLabels("WAEC", COLORS.waec, waec, 4),
-    buildSeriesLabels("NECO", COLORS.neco, neco, 1.6),
-    buildSeriesLabels("NABTEB", COLORS.nabteb, nabteb, -1.6),
-    buildSeriesLabels("UTME", COLORS.utme, utme, -4),
+  const annotations = [
+    ...beceValues.map((item) => ({
+      x: item.year,
+      y: round1(item.rate),
+      text: `<b>${round1(item.rate).toFixed(1)}%</b>`,
+      showarrow: false,
+      yshift: 18,
+      font: { size: 11, color: COLORS.waec },
+      bgcolor: "rgba(255,255,255,0.90)",
+      borderpad: 2,
+    })),
+    ...wassceValues.map((item) => ({
+      x: item.year,
+      y: round1(item.rate),
+      text: `<b>${round1(item.rate).toFixed(1)}%</b>`,
+      showarrow: false,
+      yshift: -18,
+      font: { size: 11, color: COLORS.neco },
+      bgcolor: "rgba(255,255,255,0.90)",
+      borderpad: 2,
+    })),
   ];
 
-  const layout = buildCommonLayout(430);
+  const layout = buildCommonLayout(380);
   layout.showlegend = true;
   layout.legend = {
     orientation: "h",
     x: 0,
-    y: 1.15,
+    y: 1.12,
     xanchor: "left",
     yanchor: "bottom",
     font: { size: 11, color: COLORS.sub },
   };
+  layout.annotations = annotations;
   layout.xaxis = {
     type: "category",
     tickmode: "array",
@@ -1658,7 +1503,7 @@ function buildTrendChart(rows: PerformanceRow[]): ChartBundle | null {
     categoryarray: years,
   };
   layout.yaxis = {
-    range: [0, 108],
+    range: [rangeMinimum, rangeMaximum],
     ticksuffix: "%",
     gridcolor: COLORS.grid,
     tickfont: { color: COLORS.sub },
@@ -1666,15 +1511,54 @@ function buildTrendChart(rows: PerformanceRow[]): ChartBundle | null {
   };
   layout.margin = { l: 58, r: 28, t: 58, b: 52 };
 
-  return {
-    data,
-    layout,
-    expandedWidthClass: "max-w-[1100px]",
-  };
+  return { data, layout, expandedWidthClass: "max-w-[1080px]" };
+}
+
+function adaptPerformanceRows(sourceRows: GhanaPerformanceRow[]): PerformanceRow[] {
+  return sourceRows.flatMap((source) => {
+    const base: PerformanceRow = {
+      session: String(source.academic_year ?? ""),
+      zone: "",
+      state: String(source.region ?? "").trim(),
+      lga: String(source.district ?? "").trim(),
+      ward: "",
+      school: "",
+      gender: String(source.gender ?? ""),
+      disability: "",
+      olevel_exam_body: String(source.exam_type ?? "").toUpperCase(),
+      exam_candidate_count: safeNum(source.candidate_count),
+      valid_result_count: safeNum(source.valid_result_count),
+      candidate_count: safeNum(source.core_subject_result_opportunities),
+      passed_count: safeNum(source.performance_count),
+      pass_rate_pct: safeNum(source.performance_rate),
+      utme_candidate_count: 0,
+      utme_qualified_count: 0,
+      utme_qualifying_rate_pct: 0,
+      admitted_count: 0,
+      admission_rate_pct: 0,
+      matriculated_count: 0,
+      matriculation_completion_rate_pct: 0,
+    };
+
+    return [
+      { ...base, loc_level: "state" },
+      { ...base, loc_level: "lga" },
+    ];
+  });
+}
+
+function filterTransitionRows(rows: GhanaTransitionRow[], filters: MinisterFilters, session: string): GhanaTransitionRow[] {
+  return rows.filter((row) => {
+    if (String(row.academic_year ?? "") !== session) return false;
+    if (filters.state && canonicalState(String(row.region ?? "")) !== canonicalState(filters.state)) return false;
+    if (filters.lga && String(row.district ?? "") !== filters.lga) return false;
+    return true;
+  });
 }
 
 
-export default function PerformanceDashboard({
+/* Legacy Nigeria implementation retained temporarily for migration reference.
+function PerformanceDashboardLegacy({
   filters,
   setFilters,
   dimSessions,
@@ -2349,6 +2233,380 @@ export default function PerformanceDashboard({
               ) : (
                 <EmptyState title="No data available for the current filters." />
               )}
+            </div>
+          </div>
+        </div>
+      ) : null}
+    </div>
+  );
+}
+*/
+
+export default function PerformanceDashboard({
+  filters,
+  setFilters,
+  dimSessions,
+}: {
+  filters: MinisterFilters;
+  setFilters: Dispatch<SetStateAction<MinisterFilters>>;
+  dimSessions: DimSession[];
+  disabilityMode: boolean;
+}) {
+  const [rows, setRows] = useState<PerformanceRow[]>([]);
+  const [transitionRows, setTransitionRows] = useState<GhanaTransitionRow[]>([]);
+  const [loading, setLoading] = useState(true);
+  const [error, setError] = useState<string | null>(null);
+  const [expandState, setExpandState] = useState<ExpandState>(null);
+  const [sortModes, setSortModes] = useState<Record<SortablePerformanceChartKey, SortMode>>(DEFAULT_PERFORMANCE_SORT_MODES);
+  const expandedPanelRef = useRef<HTMLDivElement | null>(null);
+
+  useEffect(() => {
+    let mounted = true;
+
+    Promise.all([
+      loadCSV<GhanaPerformanceRow>("/data/fact/fact_performance.csv"),
+      loadCSV<GhanaTransitionRow>("/data/fact/fact_transition_flow.csv"),
+    ])
+      .then(([performanceSource, transitionSource]) => {
+        if (!mounted) return;
+        setRows(adaptPerformanceRows(performanceSource));
+        setTransitionRows(transitionSource);
+      })
+      .catch((loadError) => {
+        if (!mounted) return;
+        setError(loadError instanceof Error ? loadError.message : "Failed to load performance data");
+      })
+      .finally(() => {
+        if (mounted) setLoading(false);
+      });
+
+    return () => {
+      mounted = false;
+    };
+  }, []);
+
+  useEffect(() => {
+    if (!expandState) return undefined;
+    const onDocumentMouseDown = (event: MouseEvent) => {
+      const target = event.target;
+      if (!(target instanceof Node) || expandedPanelRef.current?.contains(target)) return;
+      setExpandState(null);
+    };
+    document.addEventListener("mousedown", onDocumentMouseDown);
+    return () => document.removeEventListener("mousedown", onDocumentMouseDown);
+  }, [expandState]);
+
+  const sessions = useMemo(
+    () => Array.from(new Set(rows.map((row) => row.session).filter(Boolean))).sort(),
+    [rows],
+  );
+  const currentSession = sessions.includes(filters.session) ? filters.session : sessions.at(-1) ?? filters.session;
+
+  useEffect(() => {
+    if (!sessions.length) return;
+    const sessionIsValid = sessions.includes(filters.session);
+    const examIsValid = !filters.exam_body || filters.exam_body === "BECE" || filters.exam_body === "WASSCE";
+    if (sessionIsValid && examIsValid) return;
+    setFilters((previous) => ({
+      ...previous,
+      session: sessionIsValid ? previous.session : sessions.at(-1) ?? previous.session,
+      exam_body: examIsValid ? previous.exam_body : "",
+    }));
+  }, [filters.exam_body, filters.session, sessions, setFilters]);
+
+  const previousSession = useMemo(() => {
+    const dimensionPrevious = dimSessions.find((item) => item.session_id === currentSession)?.prev_session_id ?? "";
+    if (sessions.includes(dimensionPrevious)) return dimensionPrevious;
+    const currentIndex = sessions.indexOf(currentSession);
+    return currentIndex > 0 ? sessions[currentIndex - 1] : "";
+  }, [currentSession, dimSessions, sessions]);
+
+  const baseRows = useMemo(
+    () => filterRows(rows, { ...filters, session: currentSession }, false),
+    [rows, filters, currentSession],
+  );
+  const previousRows = useMemo(
+    () => previousSession ? filterRows(rows, { ...filters, session: previousSession }, false) : [],
+    [rows, filters, previousSession],
+  );
+  const trendRows = useMemo(
+    () => filterRows(rows, { ...filters, session: currentSession }, false, true),
+    [rows, filters, currentSession],
+  );
+
+  const showBece = !filters.exam_body || filters.exam_body === "BECE";
+  const showWassce = !filters.exam_body || filters.exam_body === "WASSCE";
+  const beceRows = useMemo(() => showBece ? filterRowsForExam(baseRows, "BECE") : [], [baseRows, showBece]);
+  const wassceRows = useMemo(() => showWassce ? filterRowsForExam(baseRows, "WASSCE") : [], [baseRows, showWassce]);
+  const previousBeceRows = useMemo(
+    () => showBece ? filterRowsForExam(previousRows, "BECE") : [],
+    [previousRows, showBece],
+  );
+  const previousWassceRows = useMemo(
+    () => showWassce ? filterRowsForExam(previousRows, "WASSCE") : [],
+    [previousRows, showWassce],
+  );
+  const currentTransition = useMemo(
+    () => filterTransitionRows(transitionRows, filters, currentSession),
+    [transitionRows, filters, currentSession],
+  );
+  const previousTransition = useMemo(
+    () => previousSession ? filterTransitionRows(transitionRows, filters, previousSession) : [],
+    [transitionRows, filters, previousSession],
+  );
+
+  const cards = useMemo<MetricCard[]>(() => {
+    const beceRate = round1(passRate(beceRows));
+    const wassceRate = round1(passRate(wassceRows));
+    const previousBeceRate = previousBeceRows.length ? round1(passRate(previousBeceRows)) : null;
+    const previousWassceRate = previousWassceRows.length ? round1(passRate(previousWassceRows)) : null;
+    const beceSuccessful = beceRows.reduce((sum, row) => sum + safeNum(row.passed_count), 0);
+    const beceOpportunities = beceRows.reduce((sum, row) => sum + safeNum(row.candidate_count), 0);
+    const beceCandidates = beceRows.reduce((sum, row) => sum + safeNum(row.exam_candidate_count), 0);
+    const wassceCredits = wassceRows.reduce((sum, row) => sum + safeNum(row.passed_count), 0);
+    const wassceOpportunities = wassceRows.reduce((sum, row) => sum + safeNum(row.candidate_count), 0);
+    const wassceCandidates = wassceRows.reduce((sum, row) => sum + safeNum(row.exam_candidate_count), 0);
+
+    const transitionTotals = currentTransition.reduce(
+      (total, row) => ({
+        candidates: total.candidates + safeNum(row.wassce_candidate_count),
+        admitted: total.admitted + safeNum(row.admitted_student_count),
+        matriculated: total.matriculated + safeNum(row.matriculated_student_count),
+      }),
+      { candidates: 0, admitted: 0, matriculated: 0 },
+    );
+    const previousTransitionTotals = previousTransition.reduce(
+      (total, row) => ({
+        candidates: total.candidates + safeNum(row.wassce_candidate_count),
+        admitted: total.admitted + safeNum(row.admitted_student_count),
+        matriculated: total.matriculated + safeNum(row.matriculated_student_count),
+      }),
+      { candidates: 0, admitted: 0, matriculated: 0 },
+    );
+    const admissionRate = round1(weightedRate(transitionTotals.admitted, transitionTotals.candidates));
+    const matriculationRate = round1(weightedRate(transitionTotals.matriculated, transitionTotals.admitted));
+    const previousAdmissionRate = previousTransition.length
+      ? round1(weightedRate(previousTransitionTotals.admitted, previousTransitionTotals.candidates))
+      : null;
+    const previousMatriculationRate = previousTransition.length
+      ? round1(weightedRate(previousTransitionTotals.matriculated, previousTransitionTotals.admitted))
+      : null;
+
+    return [
+      {
+        label: "BECE Performance Rate",
+        help: "Share of Grades 1-6 across four core BECE subject results.",
+        value: beceRate,
+        delta: ratePointDelta(beceRate, previousBeceRate),
+        icon: <BadgePercent className="h-5 w-5" />,
+        accent: COLORS.waec,
+        bg: "rgba(37,99,235,0.10)",
+        numerator: beceSuccessful,
+        denominator: beceOpportunities,
+        numeratorLabel: "Grades 1-6 Results",
+        denominatorLabel: "Core Subject Results",
+        breakdown: [
+          { label: "BECE Candidates", value: fmtInt(beceCandidates) },
+          { label: "Grades 1-6 Results", value: formatBreakdownShare(beceSuccessful, beceOpportunities) },
+        ],
+      },
+      {
+        label: "WASSCE Credit Pass Rate",
+        help: "Share of A1-C6 credits across four core WASSCE subject results.",
+        value: wassceRate,
+        delta: ratePointDelta(wassceRate, previousWassceRate),
+        icon: <FileBarChart2 className="h-5 w-5" />,
+        accent: COLORS.neco,
+        bg: "rgba(16,185,129,0.10)",
+        numerator: wassceCredits,
+        denominator: wassceOpportunities,
+        numeratorLabel: "A1-C6 Credit Results",
+        denominatorLabel: "Core Subject Results",
+        breakdown: [
+          { label: "WASSCE Candidates", value: fmtInt(wassceCandidates) },
+          { label: "A1-C6 Credit Results", value: formatBreakdownShare(wassceCredits, wassceOpportunities) },
+        ],
+      },
+      {
+        label: "Tertiary Admission Rate",
+        help: "Share of WASSCE candidates admitted to tertiary education.",
+        value: admissionRate,
+        delta: ratePointDelta(admissionRate, previousAdmissionRate),
+        icon: <GraduationCap className="h-5 w-5" />,
+        accent: COLORS.admission,
+        bg: "rgba(14,165,233,0.10)",
+        numerator: transitionTotals.admitted,
+        denominator: transitionTotals.candidates,
+        numeratorLabel: "Admitted",
+        denominatorLabel: "WASSCE Candidates",
+        breakdown: [
+          { label: "Admitted", value: formatBreakdownShare(transitionTotals.admitted, transitionTotals.candidates) },
+          { label: "Not Admitted", value: formatBreakdownShare(Math.max(0, transitionTotals.candidates - transitionTotals.admitted), transitionTotals.candidates) },
+        ],
+      },
+      {
+        label: "Tertiary Matriculation Rate",
+        help: "Share of admitted students who completed tertiary matriculation.",
+        value: matriculationRate,
+        delta: ratePointDelta(matriculationRate, previousMatriculationRate),
+        icon: <UserCheck className="h-5 w-5" />,
+        accent: COLORS.matric,
+        bg: "rgba(20,184,166,0.10)",
+        numerator: transitionTotals.matriculated,
+        denominator: transitionTotals.admitted,
+        numeratorLabel: "Matriculated",
+        denominatorLabel: "Admitted",
+        breakdown: [
+          { label: "Matriculated", value: formatBreakdownShare(transitionTotals.matriculated, transitionTotals.admitted) },
+          { label: "Not Matriculated", value: formatBreakdownShare(Math.max(0, transitionTotals.admitted - transitionTotals.matriculated), transitionTotals.admitted) },
+        ],
+      },
+    ];
+  }, [beceRows, wassceRows, previousBeceRows, previousWassceRows, currentTransition, previousTransition]);
+
+  const beceGenderChart = useMemo(
+    () => buildGenderChart(beceRows, "pass", "BECE", titleGrandTotal("BECE Candidates", beceRows.reduce((sum, row) => sum + safeNum(row.exam_candidate_count), 0))),
+    [beceRows],
+  );
+  const wassceGenderChart = useMemo(
+    () => buildGenderChart(wassceRows, "pass", "WASSCE", titleGrandTotal("WASSCE Candidates", wassceRows.reduce((sum, row) => sum + safeNum(row.exam_candidate_count), 0))),
+    [wassceRows],
+  );
+  const beceRegionChart = useMemo(
+    () => buildLocationChart(beceRows, filters, "pass", "BECE", "state", sortModes.waecState),
+    [beceRows, filters, sortModes.waecState],
+  );
+  const wassceRegionChart = useMemo(
+    () => buildLocationChart(wassceRows, filters, "pass", "WASSCE", "state", sortModes.necoState),
+    [wassceRows, filters, sortModes.necoState],
+  );
+  const combinedTrendChart = useMemo(
+    () => buildCombinedTrendChart(trendRows, showBece, showWassce),
+    [trendRows, showBece, showWassce],
+  );
+
+  const handleLocationChartClick = (chart: LocationChartResult | null, event: PlotPointEvent) => {
+    if (!chart) return;
+    const context = extractDrillContext(event, chart.level);
+    if (context) syncFiltersForDrill(setFilters, context);
+  };
+  const renderSortControl = (chartKey: ExpandChartKey) => {
+    if (!isSortablePerformanceChartKey(chartKey)) return null;
+    return <ChartSortControl value={sortModes[chartKey]} onChange={(value) => setSortModes((previous) => ({ ...previous, [chartKey]: value }))} />;
+  };
+  const getExpandedChartEntry = (): ExpandedChartEntry => {
+    if (!expandState) return {};
+    switch (expandState.chartKey) {
+      case "waecGender": return { bundle: beceGenderChart ?? undefined };
+      case "waecState": return { bundle: beceRegionChart?.bundle, onPlotClick: (event) => handleLocationChartClick(beceRegionChart, event) };
+      case "necoGender": return { bundle: wassceGenderChart ?? undefined };
+      case "necoState": return { bundle: wassceRegionChart?.bundle, onPlotClick: (event) => handleLocationChartClick(wassceRegionChart, event) };
+      case "trend": return { bundle: combinedTrendChart ?? undefined };
+      default: return {};
+    }
+  };
+  const expandedEntry = getExpandedChartEntry();
+  const expandedBundle = useMemo(
+    () => expandedChartBundle(expandedEntry.bundle, expandState?.chartKey),
+    [expandedEntry.bundle, expandState?.chartKey],
+  );
+
+  if (loading && !rows.length) {
+    return <div className="rounded-xl border border-border bg-card p-10 text-center text-slate-600">Loading performance dashboard...</div>;
+  }
+  if (error) {
+    return <div className="rounded-xl border border-red-200 bg-red-50 p-10 text-center text-red-600">{error}</div>;
+  }
+
+  return (
+    <div className="space-y-6">
+      <SectionLabel id="performance-kpi" title="KPI Summary" />
+      <div className="grid grid-cols-1 gap-3 md:grid-cols-2 xl:grid-cols-4">
+        {cards.map((card) => <KpiCard key={card.label} item={card} prevSessionLabel={previousSession || undefined} />)}
+      </div>
+
+      <SectionLabel id="performance-bece" title="BECE Performance" />
+      <div className="grid grid-cols-1 gap-3 lg:grid-cols-2">
+        <ChartCard
+          title="BECE Performance Rate by Gender"
+          helpKey="waecGender"
+          bundle={beceGenderChart ?? undefined}
+          onRefresh={() => undefined}
+          onExpand={() => setExpandState({ title: "BECE Performance Rate by Gender", chartKey: "waecGender" })}
+        />
+        <ChartCard
+          title={filters.state ? "BECE Performance Rate by District" : "BECE Performance Rate by Region"}
+          helpKey="waecState"
+          bundle={beceRegionChart?.bundle ?? undefined}
+          sortControl={renderSortControl("waecState")}
+          onRefresh={() => resetLocationFilters(setFilters)}
+          onExpand={() => setExpandState({ title: filters.state ? "BECE Performance Rate by District" : "BECE Performance Rate by Region", chartKey: "waecState" })}
+          onPlotClick={(event) => handleLocationChartClick(beceRegionChart, event)}
+        />
+      </div>
+      <SectionLabel id="performance-wassce" title="WASSCE Performance" />
+      <div className="grid grid-cols-1 gap-3 lg:grid-cols-2">
+        <ChartCard
+          title="WASSCE Credit Pass Rate by Gender"
+          helpKey="necoGender"
+          bundle={wassceGenderChart ?? undefined}
+          onRefresh={() => undefined}
+          onExpand={() => setExpandState({ title: "WASSCE Credit Pass Rate by Gender", chartKey: "necoGender" })}
+        />
+        <ChartCard
+          title={filters.state ? "WASSCE Credit Pass Rate by District" : "WASSCE Credit Pass Rate by Region"}
+          helpKey="necoState"
+          bundle={wassceRegionChart?.bundle ?? undefined}
+          sortControl={renderSortControl("necoState")}
+          onRefresh={() => resetLocationFilters(setFilters)}
+          onExpand={() => setExpandState({ title: filters.state ? "WASSCE Credit Pass Rate by District" : "WASSCE Credit Pass Rate by Region", chartKey: "necoState" })}
+          onPlotClick={(event) => handleLocationChartClick(wassceRegionChart, event)}
+        />
+      </div>
+      <SectionLabel id="performance-trend" title="Performance Trend" />
+      <ChartCard
+        title="BECE and WASSCE Performance Trend"
+        helpKey="trend"
+        bundle={combinedTrendChart ?? undefined}
+        onRefresh={() => undefined}
+        onExpand={() => setExpandState({ title: "BECE and WASSCE Performance Trend", chartKey: "trend" })}
+      />
+
+      {expandState ? (
+        <div className="fixed inset-0 z-[95] flex items-center justify-center bg-slate-900/40 p-4 backdrop-blur-sm" onClick={() => setExpandState(null)}>
+          <div
+            ref={expandedPanelRef}
+            onClick={(event: ReactMouseEvent<HTMLDivElement>) => event.stopPropagation()}
+            className={["flex max-h-[90vh] w-full flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-2xl", expandedBundle?.expandedWidthClass ?? "max-w-[1120px]"].join(" ")}
+          >
+            <div className="flex items-start justify-between gap-4 border-b border-slate-100 px-5 py-4">
+              <div className="min-w-0">
+                <div className="text-base font-bold text-slate-900">{expandState.title}</div>
+                {expandedBundle?.titleNote ? <div className="mt-0.5 text-[11px] font-medium leading-4 text-slate-500">{expandedBundle.titleNote}</div> : null}
+              </div>
+              <div className="flex shrink-0 flex-nowrap items-center gap-2">
+                {isSortablePerformanceChartKey(expandState.chartKey) ? <div className="shrink-0 whitespace-nowrap">{renderSortControl(expandState.chartKey)}</div> : null}
+                <button type="button" aria-label="Close expanded chart" onClick={() => setExpandState(null)} className="grid h-8 w-8 place-items-center rounded-lg border border-slate-200 text-slate-500 hover:bg-slate-50">
+                  <X className="h-4 w-4" />
+                </button>
+              </div>
+            </div>
+            <div className="min-h-0 overflow-y-auto p-3">
+              {expandedBundle ? (
+                <>
+                  {expandedBundle.fixedLegend?.length ? <FixedLegend items={expandedBundle.fixedLegend} /> : null}
+                  <div className={expandedBundle.scrollable ? "overflow-y-auto pr-1" : undefined} style={expandedBundle.scrollable ? { maxHeight: expandedBundle.expandedMaxHeight ?? 420 } : undefined}>
+                    <Plot
+                      data={expandedBundle.data as never}
+                      layout={{ ...expandedBundle.layout, height: Math.max(chartPixelHeight(expandedBundle.layout, 420), expandedBundle.expandedMaxHeight ?? 480), showlegend: expandedBundle.fixedLegend?.length ? false : expandedBundle.layout.showlegend } as never}
+                      config={{ displayModeBar: false, responsive: true } as never}
+                      useResizeHandler
+                      style={{ display: "block", width: "100%", height: "100%" }}
+                      onClick={expandedEntry.onPlotClick as never}
+                    />
+                  </div>
+                </>
+              ) : <EmptyState title="No data available for the current filters." />}
             </div>
           </div>
         </div>

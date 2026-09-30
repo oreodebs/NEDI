@@ -1,22 +1,46 @@
-programme_key,programme_cluster,discipline_group,programme
-english-and-literary-studies,Non-STEMM,ART,English and Literary Studies
-law,Non-STEMM,ART,Law
-english-education,Non-STEMM,Education,English Education
-accounting,Non-STEMM,Social Sciences,Accounting
-banking-and-finance,Non-STEMM,Social Sciences,Banking and Finance
-business-administration,Non-STEMM,Social Sciences,Business Administration
-economics,Non-STEMM,Social Sciences,Economics
-mass-communication,Non-STEMM,Social Sciences,Mass Communication
-political-science,Non-STEMM,Social Sciences,Political Science
-public-administration,Non-STEMM,Social Sciences,Public Administration
-sociology,Non-STEMM,Social Sciences,Sociology
-computer-science,STEMM,Computing / ICT,Computer Science
-software-engineering,STEMM,Computing / ICT,Software Engineering
-civil-engineering,STEMM,Engineering,Civil Engineering
-electrical-and-electronics-engineering,STEMM,Engineering,Electrical and Electronics Engineering
-mechanical-engineering,STEMM,Engineering,Mechanical Engineering
-medical-laboratory-science,STEMM,Health Sciences,Medical Laboratory Science
-data-science,STEMM,Mathematics / Statistics,Data Science
-medicine-and-surgery,STEMM,Medicine / Health Sciences,Medicine and Surgery
-nursing-science,STEMM,Medicine / Health Sciences,Nursing Science
-information-technology,STEMM,Technology / ICT,Information Technology
+﻿programme_id,programme,programme_cluster,discipline_group
+GH-P001,Computer Science,STEM,ICT / Computing
+GH-P002,Information Technology,STEM,ICT / Computing
+GH-P003,Software Engineering,STEM,ICT / Computing
+GH-P004,Computer Engineering,STEM,Engineering & Technology
+GH-P005,Electrical and Electronic Engineering,STEM,Engineering & Technology
+GH-P006,Mechanical Engineering,STEM,Engineering & Technology
+GH-P007,Civil Engineering,STEM,Engineering & Technology
+GH-P008,Biomedical Engineering,STEM,Engineering & Technology
+GH-P009,Mathematics,STEM,Mathematics & Statistics
+GH-P010,Statistics,STEM,Mathematics & Statistics
+GH-P011,Physics,STEM,Science
+GH-P012,Chemistry,STEM,Science
+GH-P013,Biological Sciences,STEM,Science
+GH-P014,Agricultural Science,STEM,Agriculture & Applied Sciences
+GH-P015,Nursing,STEM,Health & Medical Sciences
+GH-P016,Medicine,STEM,Health & Medical Sciences
+GH-P017,Pharmacy,STEM,Health & Medical Sciences
+GH-P018,Medical Laboratory Science,STEM,Health & Medical Sciences
+GH-P019,Public Health,STEM,Health & Medical Sciences
+GH-P020,Mathematics Education,STEM,Education
+GH-P021,Science Education,STEM,Education
+GH-P022,ICT Education,STEM,Education
+GH-P023,Business Administration,Non-STEM,Business & Administration
+GH-P024,Accounting,Non-STEM,Business & Administration
+GH-P025,Finance,Non-STEM,Business & Administration
+GH-P026,Marketing,Non-STEM,Business & Administration
+GH-P027,Procurement and Supply Chain Management,Non-STEM,Business & Administration
+GH-P028,Economics,Non-STEM,Social Sciences
+GH-P029,Political Science,Non-STEM,Social Sciences
+GH-P030,Sociology,Non-STEM,Social Sciences
+GH-P031,Psychology,Non-STEM,Social Sciences
+GH-P032,Law,Non-STEM,Law
+GH-P033,Communication Studies,Non-STEM,Communication & Media
+GH-P034,Journalism,Non-STEM,Communication & Media
+GH-P035,English,Non-STEM,Arts & Humanities
+GH-P036,History,Non-STEM,Arts & Humanities
+GH-P037,Geography,Non-STEM,Social Sciences
+GH-P038,Basic Education,Non-STEM,Education
+GH-P039,Early Childhood Education,Non-STEM,Education
+GH-P040,Primary Education,Non-STEM,Education
+GH-P041,JHS Education,Non-STEM,Education
+GH-P042,Social Studies Education,Non-STEM,Education
+GH-P043,English Education,Non-STEM,Education
+GH-P044,Fine Arts,Non-STEM,Arts & Humanities
+GH-P045,Theatre Arts,Non-STEM,Arts & Humanities

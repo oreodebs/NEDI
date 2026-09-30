@@ -15,12 +15,8 @@ import {
 } from "lucide-react";
 
 import type { DimSession, MinisterFilters } from "../types";
-import {
-  canonicalState,
-  loadRefinedFile,
-  loadRefinedScopedRows,
-  scopeDepthForLocation,
-} from "../utils/refinedPageData";
+import { canonicalState } from "../utils/refinedPageData";
+import { loadCSV } from "../utils/loadCSV";
 import {
   BASIC_SECONDARY_SESSIONS,
   filterRowsBySessionWindow,
@@ -43,16 +39,70 @@ type TeacherCapacityRow = {
   disability?: string;
   student_count: number;
   teacher_count: number;
+  male_teacher_count: number;
+  female_teacher_count: number;
   pupil_teacher_ratio: number;
+  ptr_reference: number;
 };
 
-type TeacherBenchmarkRow = {
-  metric_key: string;
-  label: string;
+type GhanaTeacherCapacityRow = {
+  academic_year: string;
+  region: string;
+  district: string;
+  school_type: string;
   school_level: string;
-  benchmark_value: number;
-  source_note: string;
+  student_count: number;
+  male_teacher_count: number;
+  female_teacher_count: number;
+  total_teacher_count: number;
+  pupil_teacher_ratio: number;
+  ptr_reference: number;
 };
+
+function buildGhanaTeacherRows(sourceRows: GhanaTeacherCapacityRow[]): TeacherCapacityRow[] {
+  const grouped = new Map<string, TeacherCapacityRow>();
+
+  const add = (source: GhanaTeacherCapacityRow, locLevel: "state" | "lga") => {
+    const lga = locLevel === "lga" ? source.district : "";
+    const key = [source.academic_year, locLevel, source.region, lga, source.school_type, source.school_level].join("|");
+    const row = grouped.get(key) ?? {
+      session: source.academic_year,
+      zone: "",
+      state: source.region,
+      lga,
+      ward: "",
+      school: "",
+      loc_level: locLevel,
+      gender: "ALL",
+      school_type: source.school_type,
+      school_level: source.school_level,
+      class_grade: "",
+      qualification_group: "",
+      qualification_status: "",
+      disability: "",
+      student_count: 0,
+      teacher_count: 0,
+      male_teacher_count: 0,
+      female_teacher_count: 0,
+      pupil_teacher_ratio: 0,
+      ptr_reference: Number(source.ptr_reference) || 0,
+    };
+
+    row.student_count += Number(source.student_count) || 0;
+    row.teacher_count += Number(source.total_teacher_count) || 0;
+    row.male_teacher_count += Number(source.male_teacher_count) || 0;
+    row.female_teacher_count += Number(source.female_teacher_count) || 0;
+    row.pupil_teacher_ratio = weightedRatio(row.student_count, row.teacher_count);
+    grouped.set(key, row);
+  };
+
+  sourceRows.forEach((row) => {
+    add(row, "state");
+    add(row, "lga");
+  });
+
+  return [...grouped.values()];
+}
 
 type PlotDatum = Record<string, unknown>;
 
@@ -166,69 +216,13 @@ function sortableKeyForChart(chartKey: ExpandChartKey): SortableChartKey | null 
   return null;
 }
 
-const ABUJA_STATE_NAME = "Abuja Federal Capital Territory";
-const ABUJA_STATE_LABEL = "FCT";
-const STATE_ZONE_MAP: Record<string, string> = {
-  Abia: "South East",
-  Adamawa: "North East",
-  "Akwa Ibom": "South South",
-  Anambra: "South East",
-  Bauchi: "North East",
-  Bayelsa: "South South",
-  Benue: "North Central",
-  Borno: "North East",
-  "Cross River": "South South",
-  Delta: "South South",
-  Ebonyi: "South East",
-  Edo: "South South",
-  Ekiti: "South West",
-  Enugu: "South East",
-  [ABUJA_STATE_NAME]: "North Central",
-  FCT: "North Central",
-  "Abuja FCT": "North Central",
-  Abuja: "North Central",
-  Gombe: "North East",
-  Imo: "South East",
-  Jigawa: "North West",
-  Kaduna: "North West",
-  Kano: "North West",
-  Katsina: "North West",
-  Kebbi: "North West",
-  Kogi: "North Central",
-  Kwara: "North Central",
-  Lagos: "South West",
-  Nasarawa: "North Central",
-  Niger: "North Central",
-  Ogun: "South West",
-  Ondo: "South West",
-  Osun: "South West",
-  Oyo: "South West",
-  Plateau: "North Central",
-  Rivers: "South South",
-  Sokoto: "North West",
-  Taraba: "North East",
-  Yobe: "North East",
-  Zamfara: "North West",
-};
-const STATE_SOURCE_NAMES = Object.keys(STATE_ZONE_MAP).filter(
-  (state) => ![ABUJA_STATE_LABEL, "Abuja FCT", "Abuja"].includes(state),
-);
-
 function displayLocationLabel(label: string, level?: LocationLevel): string {
-  const trimmed = String(label ?? "").trim();
-  if ((level === undefined || level === "state") && [ABUJA_STATE_NAME, ABUJA_STATE_LABEL, "Abuja FCT", "Abuja"].includes(trimmed)) {
-    return ABUJA_STATE_LABEL;
-  }
-  return trimmed;
+  void level;
+  return String(label ?? "").trim();
 }
 
 function sourceLocationLabel(label: string): string {
-  const trimmed = String(label ?? "").trim();
-  return [ABUJA_STATE_LABEL, "Abuja FCT", "Abuja"].includes(trimmed) ? ABUJA_STATE_NAME : trimmed;
-}
-
-function zoneForState(state: string): string {
-  return STATE_ZONE_MAP[sourceLocationLabel(state)] ?? STATE_ZONE_MAP[state] ?? "";
+  return String(label ?? "").trim();
 }
 
 function compareLocationLabels(left: string, right: string, level?: LocationLevel): number {
@@ -251,10 +245,6 @@ function sortByMode<T extends { label: string }>(
   });
 }
 
-function stateLabelsForZone(zone: string): string[] {
-  return STATE_SOURCE_NAMES.filter((state) => !zone || STATE_ZONE_MAP[state] === zone).sort((left, right) => compareLocationLabels(left, right, "state"));
-}
-
 function ensureLocationBuckets<T>(
   bucket: Map<string, T>,
   rows: TeacherCapacityRow[],
@@ -262,13 +252,7 @@ function ensureLocationBuckets<T>(
   level: LocationLevel,
   createValue: () => T,
 ): void {
-  if (level === "state") {
-    stateLabelsForZone(filters.zone || "").forEach((state) => {
-      if (!bucket.has(state)) bucket.set(state, createValue());
-    });
-    return;
-  }
-
+  void filters;
   rows.forEach((row) => {
     const label = locationLabel(row, level);
     if (label && !bucket.has(label)) bucket.set(label, createValue());
@@ -283,9 +267,6 @@ function minVisibleStackValues(values: number[], totalMax: number, minShare = 0.
 function titleGrandTotal(label: string, value: number): string {
   return `Grand Total: ${fmtInt(value)} ${label}`;
 }
-
-const ACCESS_PRIMARY_STUDENTS_TOTAL = 23_894_885;
-const ACCESS_TOTAL_STUDENTS_BASIC_SENIOR_SECONDARY = 32_263_190;
 
 function horizontalValueAxis(rangeMax: number): Record<string, unknown> {
   return {
@@ -314,7 +295,13 @@ const COLORS = {
   schoolLevelNonFormal: "#8b5cf6",
 };
 
-const SCHOOL_LEVEL_ORDER = ["Pre/Primary", "JSS", "SSS", "Non Formal"] as const;
+const SCHOOL_LEVEL_ORDER = ["KG", "Primary", "JHS", "SHS"] as const;
+const PTR_REFERENCE: Record<(typeof SCHOOL_LEVEL_ORDER)[number], number> = {
+  KG: 30,
+  Primary: 35,
+  JHS: 24,
+  SHS: 20,
+};
 const GENDER_ORDER = ["Male", "Female"] as const;
 const SCHOOL_TYPE_ORDER = ["Public", "Private"] as const;
 const QUALIFICATION_GROUP_ORDER = [
@@ -329,19 +316,19 @@ const QUALIFICATION_GROUP_COLORS = ["#2563eb", "#10b981", "#8b5cf6", "#f59e0b", 
 
 const HELP_TEXT: Record<ExpandChartKey, string> = {
   ptrState:
-    "Primary pupil-teacher ratio ranked highest to lowest by location. The title note shows the UBE Pre/Primary benchmark of 35:1. Click a bar to drill deeper.",
+    "Primary pupil-teacher ratio by Region and school type. The Ghana Primary reference is 35:1. Click a Region to drill into Districts.",
   ptrPublic:
-    "Primary pupil-teacher ratio for public schools ranked highest to lowest by location. The title note shows the UBE Pre/Primary benchmark of 35:1. Click a bar to drill deeper.",
+    "Primary pupil-teacher ratio for public schools, calculated from Ghana student and teacher totals.",
   ptrPrivate:
-    "Primary pupil-teacher ratio for private schools ranked highest to lowest by location. The title note shows the UBE Pre/Primary benchmark of 35:1. Click a bar to drill deeper.",
+    "Primary pupil-teacher ratio for private schools, calculated from Ghana student and teacher totals.",
   ptrLevel:
-    "This chart compares pupil-teacher ratio across Pre/Primary, JSS, SSS, and Non Formal. It uses UBE benchmark references for Pre/Primary and JSS/SSS.",
+    "This chart compares calculated pupil-teacher ratios across KG, Primary, JHS, and SHS against Ghana reference values.",
   teachersState:
     "This chart shows how total teachers are split between public and private schools across locations. Click a bar to drill deeper.",
   studentsState:
     "This chart shows how total students are split between public and private schools across locations. Click a bar to drill deeper.",
   teacherSplit:
-    "This chart compares public and private teacher counts across Pre/Primary, JSS, SSS, and Non Formal.",
+    "This chart compares public and private teacher counts across KG, Primary, JHS, and SHS.",
   qualificationGroup:
     "This chart shows the full qualification mix of teachers. Qualified means at least NCE, BEd, or both.",
   qualificationComposition:
@@ -389,17 +376,6 @@ function orderedUnique(values: string[], preferredOrder: readonly string[]): str
 }
 
 function normalizeTeacherSchoolLevel(value: string): string {
-  if (value === "Pre-Primary" || value === "Primary" || value === "Pre-Primary/Primary") return "Pre/Primary";
-  if (
-    value === "Adult & Non-Formal Education" ||
-    value === "Adult & Non-Formal" ||
-    value === "Adult & Non-Formal (IQS/IQTE)" ||
-    value === "Non Formal"
-  ) {
-    return "Non Formal";
-  }
-  if (value === "JSS") return "JSS";
-  if (value === "SSS") return "SSS";
   return value;
 }
 
@@ -537,7 +513,6 @@ function locationBucketLabel(row: TeacherCapacityRow, level: LocationLevel): str
 
 
 function expectedTeacherLocLevelForLocation(filters: MinisterFilters): LocationLevel {
-  if (filters.lga || filters.ward) return "ward";
   if (filters.state) return "lga";
   return "state";
 }
@@ -552,58 +527,14 @@ function filterTeacherRows(
   return rows.filter((row) => {
     if (!options?.ignoreSession && row.session !== filters.session) return false;
     if (row.loc_level && row.loc_level.toLowerCase() !== expectedLocLevel) return false;
-    if (filters.zone && row.zone !== filters.zone) return false;
     if (filters.state && canonicalState(row.state) !== canonicalState(filters.state)) return false;
     if (filters.lga && row.lga !== filters.lga) return false;
-    if (filters.ward && row.ward !== filters.ward) return false;
-    if (filters.school && row.school !== filters.school) return false;
-    if (filters.gender && row.gender !== filters.gender) return false;
     if (filters.school_level && row.school_level !== filters.school_level) return false;
     if (filters.school_type && row.school_type !== filters.school_type) return false;
-    if (filters.class_grade && row.class_grade !== filters.class_grade) return false;
-    if (!options?.ignoreQualificationStatus && filters.qualification_status && row.qualification_status !== filters.qualification_status) {
-      return false;
-    }
-    if (disabilityMode ? row.disability !== "Disabled" : row.disability === "Disabled") return false;
+    void disabilityMode;
     return true;
   });
 }
-
-function rowIdentityKey(row: TeacherCapacityRow): string {
-  return [
-    row.session,
-    row.zone,
-    row.state,
-    row.lga,
-    row.ward,
-    row.school,
-    row.gender,
-    row.school_type,
-    row.school_level,
-    row.class_grade,
-    row.qualification_group,
-    row.qualification_status,
-  ].join("||");
-}
-
-function applyStudentDisabilityOverlay(allRows: TeacherCapacityRow[], disabilityRows: TeacherCapacityRow[]): TeacherCapacityRow[] {
-  if (disabilityRows.length === 0) {
-    return allRows.map((row) => ({ ...row, student_count: 0 }));
-  }
-
-  const disabilityMap = new Map(disabilityRows.map((row) => [rowIdentityKey(row), safeNum(row.student_count)]));
-
-  return allRows.map((row) => ({
-    ...row,
-    student_count: disabilityMap.get(rowIdentityKey(row)) ?? 0,
-  }));
-}
-
-type BenchmarkMeta = {
-  value: number;
-  label: string;
-  source: string;
-};
 
 
 function resolveLocationRows(
@@ -614,10 +545,6 @@ function resolveLocationRows(
   let currentLevel = startLevel;
   let scopedRows = rows;
 
-  if (filters.zone) {
-    scopedRows = scopedRows.filter((row) => row.zone === filters.zone);
-  }
-
   if (filters.state) {
     scopedRows = scopedRows.filter((row) => canonicalState(row.state) === canonicalState(filters.state));
     currentLevel = "lga";
@@ -625,12 +552,7 @@ function resolveLocationRows(
 
   if (filters.lga) {
     scopedRows = scopedRows.filter((row) => row.lga === filters.lga);
-    currentLevel = "ward";
-  }
-
-  if (filters.ward) {
-    scopedRows = scopedRows.filter((row) => row.ward === filters.ward);
-    currentLevel = "ward";
+    currentLevel = "lga";
   }
 
   return { level: currentLevel, rows: scopedRows };
@@ -663,7 +585,7 @@ function syncFiltersForDrill(
 
   setFilters((previous: MinisterFilters) => {
     if (currentLevel === "state") {
-      return { ...previous, zone: zoneForState(sourceLabel), state: sourceLabel, lga: "", ward: "", school: "" };
+      return { ...previous, zone: "", state: sourceLabel, lga: "", ward: "", school: "" };
     }
     if (currentLevel === "lga") {
       return { ...previous, lga: sourceLabel, ward: "", school: "" };
@@ -874,7 +796,7 @@ function KpiCard({ item }: { item: MetricCard }) {
               {showHelp ? (
                 <div
                   ref={helpPanelRef}
-                  className="absolute right-0 top-8 z-30 w-[240px] rounded-xl bg-slate-950 px-3 py-2.5 text-[11px] leading-4 text-white shadow-2xl"
+                  className="absolute right-0 top-8 z-30 w-[320px] max-w-[calc(100vw-2rem)] rounded-xl bg-slate-950 px-4 py-3 text-xs leading-5 text-white shadow-2xl"
                   onMouseEnter={() => setShowHelp(true)}
                   onMouseLeave={() => setShowHelp(false)}
                 >
@@ -883,8 +805,8 @@ function KpiCard({ item }: { item: MetricCard }) {
                     <div className="mt-2 space-y-1 border-t border-white/10 pt-2">
                       {item.breakdown.map((entry) => (
                         <div key={`${item.label}-${entry.label}`} className="flex items-center justify-between gap-3">
-                          <span className="text-white/70">{entry.label}</span>
-                          <span className="font-semibold text-white">{entry.value}</span>
+                          <span className="min-w-0 text-white/70">{entry.label}</span>
+                          <span className="shrink-0 whitespace-nowrap text-right font-semibold text-white">{entry.value}</span>
                         </div>
                       ))}
                     </div>
@@ -978,7 +900,7 @@ function ChartCard({
             {showHelp ? (
               <div
                 ref={helpPanelRef}
-                className="absolute right-0 top-10 z-20 w-[290px] rounded-xl bg-slate-950 px-4 py-3 text-xs leading-5 text-white shadow-2xl"
+                className="absolute right-0 top-10 z-20 w-[360px] max-w-[calc(100vw-2rem)] rounded-xl bg-slate-950 px-4 py-3 text-xs leading-5 text-white shadow-2xl"
                 onMouseEnter={() => setShowHelp(true)}
                 onMouseLeave={() => setShowHelp(false)}
               >
@@ -1057,7 +979,7 @@ function buildPupilTeacherRatioBySchoolTypeChart(
   filters: MinisterFilters,
   sortMode: SortMode = DEFAULT_SORT_MODE,
 ): LocationChartResult | null {
-  const primaryRows = rows.filter((row) => normalizeTeacherSchoolLevel(row.school_level) === "Pre/Primary");
+  const primaryRows = rows.filter((row) => normalizeTeacherSchoolLevel(row.school_level) === "Primary");
   const resolved = resolveLocationRows(primaryRows, filters, "state");
   const bucket = new Map<string, {
     students: number;
@@ -1118,21 +1040,16 @@ function buildPupilTeacherRatioBySchoolTypeChart(
   if (!grouped.length) return null;
 
   const height = Math.max(560, grouped.length * 42 + 140);
-  const maxStackedRatio = Math.max(...grouped.map((item) => item.publicRatio + item.privateRatio), UBEC_PRIMARY_BENCHMARK.value, 0);
-  const publicVisualRatios = minVisibleStackValues(grouped.map((item) => item.publicRatio), maxStackedRatio, 0.08);
-  const privateVisualRatios = minVisibleStackValues(grouped.map((item) => item.privateRatio), maxStackedRatio, 0.08);
-  const maxVisualStackedRatio = Math.max(
-    ...publicVisualRatios.map((value, index) => value + (privateVisualRatios[index] ?? 0)),
-    UBEC_PRIMARY_BENCHMARK.value,
-    0,
-  );
+  const primaryReference = PTR_REFERENCE.Primary;
+  const maxStackedRatio = Math.max(...grouped.map((item) => item.publicRatio + item.privateRatio), primaryReference, 0);
+  const primaryStudents = grouped.reduce((sum, item) => sum + item.students, 0);
 
   const data: PlotDatum[] = [
     {
       type: "bar",
       orientation: "h",
       name: "Public",
-      x: publicVisualRatios,
+      x: grouped.map((item) => item.publicRatio),
       y: grouped.map((item) => item.displayLabel),
       marker: { color: "#16a34a", line: { width: 0 } },
       text: grouped.map((item) => (item.publicTeachers > 0 ? fmtRatio(item.publicRatio) : "")),
@@ -1149,7 +1066,7 @@ function buildPupilTeacherRatioBySchoolTypeChart(
       type: "bar",
       orientation: "h",
       name: "Private",
-      x: privateVisualRatios,
+      x: grouped.map((item) => item.privateRatio),
       y: grouped.map((item) => item.displayLabel),
       marker: { color: "#2563eb", line: { width: 0 } },
       text: grouped.map((item) => (item.privateTeachers > 0 ? fmtRatio(item.privateRatio) : "")),
@@ -1169,7 +1086,7 @@ function buildPupilTeacherRatioBySchoolTypeChart(
   layout.barmode = "stack";
   layout.bargap = 0.28;
   layout.margin = { l: 88, r: 18, t: 8, b: 12 };
-  layout.xaxis = horizontalValueAxis(maxVisualStackedRatio);
+  layout.xaxis = horizontalValueAxis(maxStackedRatio);
   layout.yaxis = {
     automargin: false,
     autorange: "reversed",
@@ -1188,7 +1105,7 @@ function buildPupilTeacherRatioBySchoolTypeChart(
       scrollMaxHeight: 360,
       expandedMaxHeight: 680,
       expandedWidthClass: "max-w-[96vw]",
-      titleNote: `Benchmark: UBE Pre/Primary ${fmtRatio(UBEC_PRIMARY_BENCHMARK.value)} · ${titleGrandTotal("Primary Students", ACCESS_PRIMARY_STUDENTS_TOTAL)}`,
+      titleNote: `Ghana Primary reference: ${fmtRatio(primaryReference)} · ${titleGrandTotal("Primary Students", primaryStudents)}`,
       fixedLegend: [
         { label: "Public", color: "#16a34a" },
         { label: "Private", color: "#2563eb" },
@@ -1196,14 +1113,6 @@ function buildPupilTeacherRatioBySchoolTypeChart(
     },
   };
 }
-
-const UBEC_PRIMARY_BENCHMARK: BenchmarkMeta = {
-  value: 35,
-  label: "UBE Pre/Primary benchmark (1:35)",
-  source: "UBE national PTR guidelines",
-};
-
-
 
 function buildPublicPrivateByLocationChart(
   rows: TeacherCapacityRow[],
@@ -1249,16 +1158,13 @@ function buildPublicPrivateByLocationChart(
 
   const height = Math.max(560, grouped.length * 42 + 140);
   const maxTotal = Math.max(...grouped.map((item) => item.total), 0);
-  const publicVisualValues = minVisibleStackValues(grouped.map((item) => item.publicValue), maxTotal, 0.065);
-  const privateVisualValues = minVisibleStackValues(grouped.map((item) => item.privateValue), maxTotal, 0.065);
-  const maxVisualTotal = Math.max(...publicVisualValues.map((value, index) => value + (privateVisualValues[index] ?? 0)), 0);
 
   const data: PlotDatum[] = [
     {
       type: "bar",
       orientation: "h",
       name: "Public",
-      x: publicVisualValues,
+      x: grouped.map((item) => item.publicValue),
       y: grouped.map((item) => item.displayLabel),
       marker: { color: COLORS.public, line: { width: 0 } },
       text: grouped.map((item) => (item.publicValue > 0 ? fmtInt(item.publicValue) : "")),
@@ -1274,7 +1180,7 @@ function buildPublicPrivateByLocationChart(
       type: "bar",
       orientation: "h",
       name: "Private",
-      x: privateVisualValues,
+      x: grouped.map((item) => item.privateValue),
       y: grouped.map((item) => item.displayLabel),
       marker: { color: COLORS.private, line: { width: 0 } },
       text: grouped.map((item) => (item.privateValue > 0 ? fmtInt(item.privateValue) : "")),
@@ -1293,7 +1199,7 @@ function buildPublicPrivateByLocationChart(
   layout.barmode = "stack";
   layout.bargap = 0.28;
   layout.margin = { l: 88, r: 18, t: 8, b: 12 };
-  layout.xaxis = horizontalValueAxis(maxVisualTotal || maxTotal);
+  layout.xaxis = horizontalValueAxis(maxTotal);
   layout.yaxis = {
     automargin: false,
     autorange: "reversed",
@@ -1310,9 +1216,10 @@ function buildPublicPrivateByLocationChart(
       scrollMaxHeight: 360,
       expandedMaxHeight: 680,
       expandedWidthClass: "max-w-[96vw]",
-      titleNote: legendLabel === "Students"
-        ? titleGrandTotal("Basic & Senior Secondary Students", ACCESS_TOTAL_STUDENTS_BASIC_SENIOR_SECONDARY)
-        : titleGrandTotal(legendLabel, grouped.reduce((sum, item) => sum + item.total, 0)),
+      titleNote: titleGrandTotal(
+        legendLabel === "Students" ? "Basic & Senior High School Students" : legendLabel,
+        grouped.reduce((sum, item) => sum + item.total, 0),
+      ),
       fixedLegend: [
         { label: `Public ${legendLabel}`, color: COLORS.public },
         { label: `Private ${legendLabel}`, color: COLORS.private },
@@ -1463,9 +1370,7 @@ function buildPupilTeacherRatioBySchoolLevel(rows: TeacherCapacityRow[]): ChartB
     return weightedRatio(item?.privateStudents ?? 0, item?.privateTeachers ?? 0);
   });
 
-  const benchmarkValues = [35, 40];
-
-  const maxRatio = Math.max(...publicRatios, ...privateRatios, ...benchmarkValues, 0);
+  const maxRatio = Math.max(...publicRatios, ...privateRatios, 0);
   const layout = buildCommonLayout(360);
   layout.uirevision = `teacher-capacity-ptr-level-${orderedLevels.join("|")}`;
   layout.barmode = "group";
@@ -1518,7 +1423,7 @@ function buildPupilTeacherRatioBySchoolLevel(rows: TeacherCapacityRow[]): ChartB
       },
     ],
     layout,
-    titleNote: "Benchmarks: UBE Pre/Primary 35:1; UBE JSS/SSS 40:1.",
+    titleNote: "Ghana references: KG 30:1; Primary 35:1; JHS 24:1; SHS 20:1.",
     fixedLegend: [
       { label: "Public PTR", color: COLORS.public },
       { label: "Private PTR", color: COLORS.private },
@@ -2102,7 +2007,6 @@ export default function TeacherCapacityDashboard({
   filters,
   setFilters,
   dimSessions,
-  disabilityMode = false,
 }: {
   filters: MinisterFilters;
   setFilters: Dispatch<SetStateAction<MinisterFilters>>;
@@ -2110,38 +2014,12 @@ export default function TeacherCapacityDashboard({
   disabilityMode?: boolean;
 }) {
   const [rows, setRows] = useState<TeacherCapacityRow[]>([]);
-  const [, setBenchmarks] = useState<TeacherBenchmarkRow[]>([]);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
   const [expandState, setExpandState] = useState<ExpandState>(null);
   const [sortModes, setSortModes] = useState<Record<SortableChartKey, SortMode>>(DEFAULT_SORT_MODES);
   const expandedPanelRef = useRef<HTMLDivElement | null>(null);
-  const requestedScopeKey = useMemo(
-    () => `${canonicalState(filters.state)}|${filters.lga}|${filters.ward}|${filters.school}`,
-    [filters.state, filters.lga, filters.ward, filters.school],
-  );
-  const [loadedScopeKey, setLoadedScopeKey] = useState(requestedScopeKey);
-  const [loadedLocation, setLoadedLocation] = useState({
-    state: filters.state,
-    lga: filters.lga,
-    ward: filters.ward,
-    school: filters.school,
-  });
-  const scopePending = requestedScopeKey !== loadedScopeKey;
-  const renderFilters = useMemo(
-    () => (scopePending ? { ...filters, ...loadedLocation } : filters),
-    [scopePending, filters, loadedLocation],
-  );
-  useEffect(() => {
-    if (!filters.state) return;
-    const nextZone = zoneForState(filters.state);
-    if (!nextZone || filters.zone === nextZone) return;
-
-    setFilters((previous: MinisterFilters) => (
-      previous.state === filters.state ? { ...previous, zone: nextZone } : previous
-    ));
-  }, [filters.state, filters.zone, setFilters]);
-
+  const renderFilters = filters;
 
   useEffect(() => {
     let alive = true;
@@ -2150,24 +2028,11 @@ export default function TeacherCapacityDashboard({
       try {
         setLoading(true);
         setError(null);
-        const depth = filters.ward ? "ward" : scopeDepthForLocation(filters);
-
-        const [teacherRows, benchmarkRows] = await Promise.all([
-          loadRefinedScopedRows<TeacherCapacityRow>("teacher_capacity", filters.state, depth),
-          loadRefinedFile<TeacherBenchmarkRow>("dimensions/dim_teacher_capacity_benchmarks.csv"),
-        ]);
+        const teacherRows = await loadCSV<GhanaTeacherCapacityRow>("/data/fact/fact_teacher_capacity.csv");
 
         if (!alive) return;
 
-        setRows(filterRowsBySessionWindow(teacherRows, BASIC_SECONDARY_SESSIONS));
-        setBenchmarks(benchmarkRows);
-        setLoadedScopeKey(requestedScopeKey);
-        setLoadedLocation({
-          state: filters.state,
-          lga: filters.lga,
-          ward: filters.ward,
-          school: filters.school,
-        });
+        setRows(filterRowsBySessionWindow(buildGhanaTeacherRows(teacherRows), BASIC_SECONDARY_SESSIONS));
       } catch (err) {
         if (!alive) return;
         setError(err instanceof Error ? err.message : "Failed to load teacher capacity CSVs");
@@ -2179,7 +2044,7 @@ export default function TeacherCapacityDashboard({
     return () => {
       alive = false;
     };
-  }, [filters.state, filters.lga, filters.ward, filters.school, requestedScopeKey]);
+  }, []);
 
   useEffect(() => {
     if (!expandState) return undefined;
@@ -2195,26 +2060,11 @@ export default function TeacherCapacityDashboard({
     return () => document.removeEventListener("mousedown", onDocumentMouseDown);
   }, [expandState]);
 
-  const filteredRowsRaw = useMemo(() => filterTeacherRows(rows, renderFilters, undefined, false), [rows, renderFilters]);
-  const [lastNonEmptyFilteredRows, setLastNonEmptyFilteredRows] = useState<TeacherCapacityRow[]>([]);
-
-  useEffect(() => {
-    if (filteredRowsRaw.length) setLastNonEmptyFilteredRows(filteredRowsRaw);
-  }, [filteredRowsRaw]);
-
-  const filteredRows = useMemo(
-    () => ((loading || scopePending) && !filteredRowsRaw.length && lastNonEmptyFilteredRows.length ? lastNonEmptyFilteredRows : filteredRowsRaw),
-    [loading, scopePending, filteredRowsRaw, lastNonEmptyFilteredRows],
-  );
+  const filteredRows = useMemo(() => filterTeacherRows(rows, renderFilters, undefined, false), [rows, renderFilters]);
 
   const teacherRows = filteredRows;
 
-  const studentRows = useMemo(() => {
-    if (!disabilityMode) return filteredRows;
-
-    const disabilityScopedRows = filterTeacherRows(rows, renderFilters, undefined, true);
-    return applyStudentDisabilityOverlay(filteredRows, disabilityScopedRows);
-  }, [rows, renderFilters, filteredRows, disabilityMode]);
+  const studentRows = filteredRows;
 
   const qualificationRows = filteredRows;
 
@@ -2243,24 +2093,20 @@ export default function TeacherCapacityDashboard({
     const privateTeachers = currentTeacherRows
       .filter((row) => row.school_type === "Private")
       .reduce((sum, row) => sum + safeNum(row.teacher_count), 0);
-    const maleTeachers = currentTeacherRows
-      .filter((row) => row.gender === "Male")
-      .reduce((sum, row) => sum + safeNum(row.teacher_count), 0);
-    const femaleTeachers = currentTeacherRows
-      .filter((row) => row.gender === "Female")
-      .reduce((sum, row) => sum + safeNum(row.teacher_count), 0);
+    const maleTeachers = currentTeacherRows.reduce((sum, row) => sum + safeNum(row.male_teacher_count), 0);
+    const femaleTeachers = currentTeacherRows.reduce((sum, row) => sum + safeNum(row.female_teacher_count), 0);
     const publicMaleTeachers = currentTeacherRows
-      .filter((row) => row.school_type === "Public" && row.gender === "Male")
-      .reduce((sum, row) => sum + safeNum(row.teacher_count), 0);
+      .filter((row) => row.school_type === "Public")
+      .reduce((sum, row) => sum + safeNum(row.male_teacher_count), 0);
     const privateMaleTeachers = currentTeacherRows
-      .filter((row) => row.school_type === "Private" && row.gender === "Male")
-      .reduce((sum, row) => sum + safeNum(row.teacher_count), 0);
+      .filter((row) => row.school_type === "Private")
+      .reduce((sum, row) => sum + safeNum(row.male_teacher_count), 0);
     const publicFemaleTeachers = currentTeacherRows
-      .filter((row) => row.school_type === "Public" && row.gender === "Female")
-      .reduce((sum, row) => sum + safeNum(row.teacher_count), 0);
+      .filter((row) => row.school_type === "Public")
+      .reduce((sum, row) => sum + safeNum(row.female_teacher_count), 0);
     const privateFemaleTeachers = currentTeacherRows
-      .filter((row) => row.school_type === "Private" && row.gender === "Female")
-      .reduce((sum, row) => sum + safeNum(row.teacher_count), 0);
+      .filter((row) => row.school_type === "Private")
+      .reduce((sum, row) => sum + safeNum(row.female_teacher_count), 0);
     const students = currentStudentRows.reduce((sum, row) => sum + safeNum(row.student_count), 0);
     const teachers = currentTeacherRows.reduce((sum, row) => sum + safeNum(row.teacher_count), 0);
     const publicStudents = currentStudentRows
@@ -2273,7 +2119,7 @@ export default function TeacherCapacityDashboard({
       {
         label: "Total Teachers",
         value: fmtInt(totalTeachers),
-        help: "All teachers captured .",
+        help: "All teachers in the active Ghana filters.",
         breakdown: [
           { label: "Public Teachers", value: fmtInt(publicTeachers) },
           { label: "Private Teachers", value: fmtInt(privateTeachers) },
@@ -2311,12 +2157,13 @@ export default function TeacherCapacityDashboard({
       {
         label: "Overall Pupil-Teacher Ratio",
         value: fmtRatio(weightedRatio(students, teachers)),
-        help: "Overall student-to-teacher load.",
+        help: "Filtered students divided by filtered teachers.",
         breakdown: [
-          { label: "Total Students", value: fmtInt(ACCESS_TOTAL_STUDENTS_BASIC_SENIOR_SECONDARY) },
+          { label: "Total Students", value: fmtInt(students) },
           { label: "Total Teachers", value: fmtInt(teachers) },
           { label: "Public PTR", value: fmtRatio(weightedRatio(publicStudents, publicTeachers)) },
           { label: "Private PTR", value: fmtRatio(weightedRatio(privateStudents, privateTeachers)) },
+          { label: "References", value: "KG 30 · Primary 35 · JHS 24 · SHS 20" },
         ],
         icon: <BadgePercent className="h-5 w-5" />,
         accent: COLORS.ratio,
@@ -2446,8 +2293,7 @@ export default function TeacherCapacityDashboard({
   if (error) {
     return (
       <div className="mt-6 rounded-xl border border-red-200 bg-red-50 p-6 text-sm text-red-700 shadow-sm">
-        Failed to load Teacher Capacity CSVs: {error}. Check <b>/public/data/pages/teacher_capacity/</b> and
-        <b> /public/data/dimensions/dim_teacher_capacity_benchmarks.csv</b>.
+        Failed to load Teacher Capacity data: {error}. Check <b>/public/data/fact/fact_teacher_capacity.csv</b>.
       </div>
     );
   }
@@ -2466,12 +2312,12 @@ export default function TeacherCapacityDashboard({
       <SectionLabel id="teacher-capacity-ratio" />
       <div className="grid gap-4 lg:grid-cols-2">
         <ChartCard
-          title="Primary Level Pupil-Teacher Ratio by School Type"
+          title="Primary Pupil-Teacher Ratio by Region and School Type"
           helpKey="ptrState"
           bundle={ptrSchoolTypeChart?.bundle}
           sortControl={renderSortControl("ptrState")}
           onRefresh={resetDrill}
-          onExpand={() => setExpandState({ chartKey: "ptrState", title: "Primary Level Pupil-Teacher Ratio by School Type" })}
+          onExpand={() => setExpandState({ chartKey: "ptrState", title: "Primary Pupil-Teacher Ratio by Region and School Type" })}
           onPlotClick={(event) => handleLocationChartClick(ptrSchoolTypeChart, event)}
         />
         <ChartCard
@@ -2489,21 +2335,21 @@ export default function TeacherCapacityDashboard({
       {/* Row 1: 2 charts side by side */}
       <div className="grid gap-4 lg:grid-cols-2">
         <ChartCard
-          title="Total Public and Private Teachers by State"
+          title="Public and Private Teachers by Region"
           helpKey="teachersState"
           bundle={teachersStateChart?.bundle}
           sortControl={renderSortControl("teachersState")}
           onRefresh={resetDrill}
-          onExpand={() => setExpandState({ chartKey: "teachersState", title: "Total Public and Private Teachers by State" })}
+          onExpand={() => setExpandState({ chartKey: "teachersState", title: "Public and Private Teachers by Region" })}
           onPlotClick={(event) => handleLocationChartClick(teachersStateChart, event)}
         />
         <ChartCard
-          title="Total Public and Private Students by State"
+          title="Public and Private Students by Region"
           helpKey="studentsState"
           bundle={studentsStateChart?.bundle}
           sortControl={renderSortControl("studentsState")}
           onRefresh={resetDrill}
-          onExpand={() => setExpandState({ chartKey: "studentsState", title: "Total Public and Private Students by State" })}
+          onExpand={() => setExpandState({ chartKey: "studentsState", title: "Public and Private Students by Region" })}
           onPlotClick={(event) => handleLocationChartClick(studentsStateChart, event)}
         />
       </div>
@@ -2511,11 +2357,11 @@ export default function TeacherCapacityDashboard({
       {/* Row 2: 1 full-width chart */}
       <div className="grid gap-4 grid-cols-1">
         <ChartCard
-          title="Public vs Private Teacher Split by School Level"
+          title="Public vs Private Teachers by School Level"
           helpKey="teacherSplit"
           bundle={teacherSplitChart ?? undefined}
           onRefresh={() => undefined}
-          onExpand={() => setExpandState({ chartKey: "teacherSplit", title: "Public vs Private Teacher Split by School Level" })}
+          onExpand={() => setExpandState({ chartKey: "teacherSplit", title: "Public vs Private Teachers by School Level" })}
         />
       </div>
 

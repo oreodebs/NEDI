@@ -1,0 +1,19 @@
+{
+  "scripted_primary": {
+    "name": "GhanaGeo",
+    "api": "https://api-geo.digitalghana.dev",
+    "expected_regions": 16,
+    "expected_districts": 261
+  },
+  "official_alternative": {
+    "name": "Ghana Statistical Service Census Atlas",
+    "page": "https://statsbank.statsghana.gov.gh/censusatlas/",
+    "download": "https://statsbank.statsghana.gov.gh/assets/geofiles.zip"
+  },
+  "fallback_reference": {
+    "name": "geoBoundaries",
+    "adm1_api": "https://www.geoboundaries.org/api/current/gbOpen/GHA/ADM1/",
+    "adm2_api": "https://www.geoboundaries.org/api/current/gbOpen/GHA/ADM2/",
+    "note": "ADM2 current public layer reports 260 units (2019 vintage), so do not use alone if Guan/261-district completeness is required."
+  }
+}

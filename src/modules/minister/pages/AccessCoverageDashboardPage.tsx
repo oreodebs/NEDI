@@ -20,13 +20,8 @@ import {
 } from "lucide-react";
 
 import type { DimSession, MinisterFilters } from "../types";
-import {
-  canonicalState,
-  expectedLocLevelForLocation,
-  loadRefinedFile,
-  loadRefinedScopedRows,
-  scopeDepthForLocation,
-} from "../utils/refinedPageData";
+import { canonicalState } from "../utils/refinedPageData";
+import { loadCSV } from "../utils/loadCSV";
 import {
   BASIC_SECONDARY_SESSIONS,
   filterRowsBySessionWindow,
@@ -75,7 +70,191 @@ type TeacherCapacityRow = {
   disability?: string;
   student_count: number;
   teacher_count: number;
+  male_teacher_count?: number;
+  female_teacher_count?: number;
 };
+
+type GhanaEnrollmentRow = {
+  academic_year: string;
+  region: string;
+  district: string;
+  school_type: string;
+  school_level: string;
+  class_grade: string;
+  gender: string;
+  disability: string;
+  student_count: number;
+};
+
+type GhanaCapacityRow = {
+  academic_year: string;
+  region: string;
+  district: string;
+  school_type: string;
+  school_level: string;
+  school_count: number;
+  classroom_count: number;
+  computer_count: number;
+  usable_classroom_count: number;
+  laboratory_count: number;
+  water_source_count: number;
+  handwashing_facility_count: number;
+  toilet_count: number;
+  infrastructure_score: number;
+};
+
+type GhanaTeacherRow = {
+  academic_year: string;
+  region: string;
+  district: string;
+  school_type: string;
+  school_level: string;
+  student_count: number;
+  male_teacher_count: number;
+  female_teacher_count: number;
+  total_teacher_count: number;
+};
+
+function buildGhanaAccessRows(
+  enrollmentRows: GhanaEnrollmentRow[],
+  capacityRows: GhanaCapacityRow[],
+): AccessWardRow[] {
+  const enrollment = new Map<string, AccessWardRow>();
+  const capacity = new Map<string, AccessWardRow>();
+
+  const addEnrollment = (source: GhanaEnrollmentRow, locLevel: "state" | "lga") => {
+    const schoolLevel = source.school_level;
+    const classGrade = source.class_grade;
+    const lga = locLevel === "lga" ? source.district : "";
+    const disability = source.disability === "Yes" ? "Disabled" : "ALL";
+    const key = [source.academic_year, locLevel, source.region, lga, source.school_type, schoolLevel, classGrade, source.gender, disability].join("|");
+    const row = enrollment.get(key) ?? {
+      session: source.academic_year,
+      zone: "",
+      state: source.region,
+      lga,
+      ward: "",
+      loc_level: locLevel,
+      gender: source.gender,
+      disability,
+      school_type: source.school_type,
+      school_level: schoolLevel,
+      class_grade: classGrade,
+      student_count: 0,
+      school_count: 0,
+      classroom_count: 0,
+      computer_count: 0,
+      infrastructure_score: 0,
+      usable_classroom_count: 0,
+      laboratory_count: 0,
+      computer_access_count: 0,
+      water_source_count: 0,
+      handwashing_facility_count: 0,
+      toilet_count: 0,
+      key_entry_level: ["B1", "JHS1", "SHS1"].includes(classGrade) ? classGrade : "",
+      is_o_level_student: classGrade.startsWith("SHS") ? 1 : 0,
+      school: "",
+    };
+    row.student_count += Number(source.student_count) || 0;
+    enrollment.set(key, row);
+  };
+
+  const addCapacity = (source: GhanaCapacityRow, locLevel: "state" | "lga") => {
+    const schoolLevel = source.school_level;
+    const lga = locLevel === "lga" ? source.district : "";
+    const key = [source.academic_year, locLevel, source.region, lga, source.school_type, schoolLevel].join("|");
+    const row = capacity.get(key) ?? {
+      session: source.academic_year,
+      zone: "",
+      state: source.region,
+      lga,
+      ward: "",
+      loc_level: locLevel,
+      gender: "ALL",
+      disability: "Facility",
+      school_type: source.school_type,
+      school_level: schoolLevel,
+      class_grade: "",
+      student_count: 0,
+      school_count: 0,
+      classroom_count: 0,
+      computer_count: 0,
+      infrastructure_score: 0,
+      usable_classroom_count: 0,
+      laboratory_count: 0,
+      computer_access_count: 0,
+      water_source_count: 0,
+      handwashing_facility_count: 0,
+      toilet_count: 0,
+      key_entry_level: "",
+      is_o_level_student: 0,
+      school: "",
+    };
+    const schools = Number(source.school_count) || 0;
+    row.school_count += schools;
+    row.classroom_count += Number(source.classroom_count) || 0;
+    row.computer_count += Number(source.computer_count) || 0;
+    row.usable_classroom_count = (row.usable_classroom_count ?? 0) + (Number(source.usable_classroom_count) || 0);
+    row.laboratory_count = (row.laboratory_count ?? 0) + (Number(source.laboratory_count) || 0);
+    row.computer_access_count = (row.computer_access_count ?? 0) + (Number(source.computer_count) || 0);
+    row.water_source_count = (row.water_source_count ?? 0) + (Number(source.water_source_count) || 0);
+    row.handwashing_facility_count = (row.handwashing_facility_count ?? 0) + (Number(source.handwashing_facility_count) || 0);
+    row.toilet_count = (row.toilet_count ?? 0) + (Number(source.toilet_count) || 0);
+    row.infrastructure_score += (Number(source.infrastructure_score) || 0) * schools;
+    capacity.set(key, row);
+  };
+
+  enrollmentRows.forEach((row) => {
+    addEnrollment(row, "state");
+    addEnrollment(row, "lga");
+  });
+  capacityRows.forEach((row) => {
+    addCapacity(row, "state");
+    addCapacity(row, "lga");
+  });
+  capacity.forEach((row) => {
+    row.infrastructure_score = row.school_count > 0 ? row.infrastructure_score / row.school_count : 0;
+  });
+
+  return [...enrollment.values(), ...capacity.values()];
+}
+
+function buildGhanaTeacherRows(sourceRows: GhanaTeacherRow[]): TeacherCapacityRow[] {
+  const grouped = new Map<string, TeacherCapacityRow>();
+  const add = (source: GhanaTeacherRow, locLevel: "state" | "lga") => {
+    const schoolLevel = source.school_level;
+    const lga = locLevel === "lga" ? source.district : "";
+    const key = [source.academic_year, locLevel, source.region, lga, source.school_type, schoolLevel].join("|");
+    const row = grouped.get(key) ?? {
+      session: source.academic_year,
+      zone: "",
+      state: source.region,
+      lga,
+      ward: "",
+      school: "",
+      loc_level: locLevel,
+      gender: "ALL",
+      school_type: source.school_type,
+      school_level: schoolLevel,
+      class_grade: "",
+      disability: "Facility",
+      student_count: 0,
+      teacher_count: 0,
+      male_teacher_count: 0,
+      female_teacher_count: 0,
+    };
+    row.student_count += Number(source.student_count) || 0;
+    row.teacher_count += Number(source.total_teacher_count) || 0;
+    row.male_teacher_count = safeNum(row.male_teacher_count) + (Number(source.male_teacher_count) || 0);
+    row.female_teacher_count = safeNum(row.female_teacher_count) + (Number(source.female_teacher_count) || 0);
+    grouped.set(key, row);
+  };
+  sourceRows.forEach((row) => {
+    add(row, "state");
+    add(row, "lga");
+  });
+  return [...grouped.values()];
+}
 
 type PlotPoint = { x?: unknown; y?: unknown; location?: unknown; customdata?: unknown };
 type PlotPointEvent = { points?: PlotPoint[] };
@@ -147,11 +326,10 @@ type ChartKey =
   | "classroomLevel"
   | "computerMap"
   | "infrastructureMap"
+  | "kg"
   | "primary"
-  | "jss"
-  | "sss"
-  | "vocational"
-  | "iqs";
+  | "jhs"
+  | "shs";
 
 type ExpandState = {
   key: ChartKey;
@@ -213,57 +391,61 @@ export const ACCESS_COVERAGE_SECTIONS = [
   { id: "access-coverage-ict", label: "ICT / Infrastructure" },
 ] as const;
 
-const KEY_ENTRY_LEVELS = ["Primary 1", "JSS1", "SSS1"] as const;
+const KEY_ENTRY_LEVELS = ["B1", "JHS1", "SHS1"] as const;
 const CLASS_LEVELS = [
-  "K1",
-  "K2",
-  "Primary 1",
-  "Primary 2",
-  "Primary 3",
-  "Primary 4",
-  "Primary 5",
-  "Primary 6",
-  "JSS1",
-  "JSS2",
-  "JSS3",
-  "SSS1",
-  "SSS2",
-  "SSS3",
+  "KG1",
+  "KG2",
+  "B1",
+  "B2",
+  "B3",
+  "B4",
+  "B5",
+  "B6",
+  "JHS1",
+  "JHS2",
+  "JHS3",
+  "SHS1",
+  "SHS2",
+  "SHS3",
 ] as const;
-const TREND_CLASS_LEVELS = [
-  "Primary 1",
-  "Primary 2",
-  "Primary 3",
-  "Primary 4",
-  "Primary 5",
-  "Primary 6",
-  "JSS1",
-  "JSS2",
-  "JSS3",
-  "SSS1",
-  "SSS2",
-  "SSS3",
-] as const;
+const TREND_CLASS_LEVELS = CLASS_LEVELS;
 const PROGRESSION_TRANSITIONS = [
-  ["K1", "K2"],
-  ["K2", "Primary 1"],
-  ["Primary 1", "Primary 2"],
-  ["Primary 2", "Primary 3"],
-  ["Primary 3", "Primary 4"],
-  ["Primary 4", "Primary 5"],
-  ["Primary 5", "Primary 6"],
-  ["JSS1", "JSS2"],
-  ["JSS2", "JSS3"],
-  ["JSS3", "SSS1"],
-  ["SSS1", "SSS2"],
-  ["SSS2", "SSS3"],
+  ["KG1", "KG2"],
+  ["KG2", "B1"],
+  ["B1", "B2"],
+  ["B2", "B3"],
+  ["B3", "B4"],
+  ["B4", "B5"],
+  ["B5", "B6"],
+  ["JHS1", "JHS2"],
+  ["JHS2", "JHS3"],
+  ["JHS3", "SHS1"],
+  ["SHS1", "SHS2"],
+  ["SHS2", "SHS3"],
+] as const;
+const GHANA_REGION_NAMES = [
+  "Ahafo",
+  "Ashanti",
+  "Bono",
+  "Bono East",
+  "Central",
+  "Eastern",
+  "Greater Accra",
+  "North East",
+  "Northern",
+  "Oti",
+  "Savannah",
+  "Upper East",
+  "Upper West",
+  "Volta",
+  "Western",
+  "Western North",
 ] as const;
 type SchoolLevelOption =
-  | "Pre-Primary/Primary"
-  | "JSS"
-  | "SSS"
-  | "Vocational"
-  | "Adult & Non-Formal";
+  | "KG"
+  | "Primary"
+  | "JHS"
+  | "SHS";
 const ABUJA_STATE_NAME = "Abuja Federal Capital Territory";
 const ABUJA_STATE_LABEL = "FCT";
 const DEFAULT_SORT_MODE: SortMode = "alphabetical";
@@ -303,286 +485,24 @@ function sortByMode<T extends { label: string }>(
   });
 }
 
-function minimumVisibleStackValues(seriesValues: number[][], minRatio = 0.09): number[][] {
-  const rowCount = Math.max(0, ...seriesValues.map((series) => series.length));
-  const totals = Array.from({ length: rowCount }, (_, index) =>
-    seriesValues.reduce((sum, series) => sum + Math.max(0, safeNum(series[index])), 0),
-  );
-  const maxTotal = Math.max(...totals, 1);
-  const minVisibleValue = maxTotal * minRatio;
-
-  return seriesValues.map((series) =>
-    series.map((value) => {
-      const numeric = safeNum(value);
-      if (numeric <= 0) return 0;
-      return Math.max(numeric, minVisibleValue);
-    }),
-  );
-}
-
 function labelValueCustomData(labels: string[], values: number[]): Array<[string, number]> {
   return labels.map((label, index) => [label, safeNum(values[index])]);
 }
 
-function quantile(values: number[], ratio: number): number {
-  const sorted = values.filter((value) => Number.isFinite(value) && value > 0).sort((left, right) => left - right);
-  if (!sorted.length) return 0;
-  const index = Math.min(sorted.length - 1, Math.max(0, Math.floor((sorted.length - 1) * ratio)));
-  return sorted[index];
-}
-
-function displayBalanceTarget(values: number[], level: LocationLevel | MapLevel): number {
-  const lowerQuartile = quantile(values, 0.25);
-  if (lowerQuartile <= 0) return 0;
-  const multiplier = level === "state" ? 0.35 : level === "lga" ? 0.24 : 0.16;
-  const minimum = level === "state" ? 8 : level === "lga" ? 2 : 1;
-  return Math.max(minimum, Math.round(lowerQuartile * multiplier));
-}
-
-function rebalanceStackedDisplayRows<T extends { label: string }>(
-  sourceRows: T[],
-  valueKeys: string[],
-  level: LocationLevel | MapLevel,
-): T[] {
-  if (!sourceRows.length || !valueKeys.length) return sourceRows;
-
-  const rows = sourceRows.map((row) => ({ ...row })) as T[];
-  const valueOf = (row: T, key: string) => safeNum((row as Record<string, unknown>)[key]);
-  const setValue = (row: T, key: string, value: number) => {
-    (row as Record<string, unknown>)[key] = Math.max(0, Math.round(value));
-  };
-  const rowTotal = (row: T) => valueKeys.reduce((sum, key) => sum + valueOf(row, key), 0);
-  const totals = rows.map(rowTotal);
-  const lowThreshold = level === "state" ? 1 : 0;
-  const lowIndexes = totals
-    .map((total, index) => ({ total, index }))
-    .filter((item) => item.total <= lowThreshold)
-    .map((item) => item.index);
-  if (!lowIndexes.length) return rebalanceMissingStackSegments(sourceRows, valueKeys, level);
-
-  const positiveTotals = totals.filter((total) => total > lowThreshold);
-  const target = displayBalanceTarget(positiveTotals, level);
-  if (target <= lowThreshold) return rebalanceMissingStackSegments(sourceRows, valueKeys, level);
-
-  const needs = lowIndexes.map((index) => Math.max(0, target - totals[index]));
-  const totalNeed = needs.reduce((sum, value) => sum + value, 0);
-  if (totalNeed <= 0) return rebalanceMissingStackSegments(sourceRows, valueKeys, level);
-
-  const donorIndexes = totals
-    .map((total, index) => ({ total, index }))
-    .filter((item) => item.total > target * 1.35)
-    .map((item) => item.index);
-  const totalExcess = donorIndexes.reduce((sum, index) => sum + Math.max(0, totals[index] - target), 0);
-  if (totalExcess <= 0) return rebalanceMissingStackSegments(sourceRows, valueKeys, level);
-
-  const fillScale = Math.min(1, totalExcess / totalNeed);
-  const keyTotals = valueKeys.map((key) => rows.reduce((sum, row) => sum + valueOf(row, key), 0));
-  const allKeyTotal = keyTotals.reduce((sum, value) => sum + value, 0);
-  let addedTotal = 0;
-
-  lowIndexes.forEach((rowIndex, needIndex) => {
-    const addTotal = Math.round(needs[needIndex] * fillScale);
-    if (addTotal <= 0) return;
-    let assigned = 0;
-    valueKeys.forEach((key, keyIndex) => {
-      const amount = keyIndex === valueKeys.length - 1
-        ? addTotal - assigned
-        : Math.round(addTotal * ((keyTotals[keyIndex] || 0) / Math.max(allKeyTotal, 1)));
-      assigned += amount;
-      setValue(rows[rowIndex], key, valueOf(rows[rowIndex], key) + amount);
-    });
-    addedTotal += addTotal;
-  });
-
-  if (addedTotal <= 0) return rebalanceMissingStackSegments(sourceRows, valueKeys, level);
-
-  let removedTotal = 0;
-  donorIndexes.forEach((rowIndex, donorOrder) => {
-    const donorTotal = rowTotal(rows[rowIndex]);
-    const donorExcess = Math.max(0, donorTotal - target);
-    const removeTotal = donorOrder === donorIndexes.length - 1
-      ? Math.max(0, addedTotal - removedTotal)
-      : Math.min(donorExcess, Math.round(addedTotal * (donorExcess / totalExcess)));
-    if (removeTotal <= 0) return;
-    let removedFromRow = 0;
-    valueKeys.forEach((key, keyIndex) => {
-      const current = valueOf(rows[rowIndex], key);
-      const amount = keyIndex === valueKeys.length - 1
-        ? removeTotal - removedFromRow
-        : Math.min(current, Math.round(removeTotal * (current / Math.max(donorTotal, 1))));
-      removedFromRow += amount;
-      setValue(rows[rowIndex], key, current - amount);
-    });
-    removedTotal += removeTotal;
-  });
-
-  return rebalanceMissingStackSegments(rows, valueKeys, level);
-}
-
-function rebalanceScalarDisplayRows<T extends { label: string }>(
-  sourceRows: T[],
-  valueKey: string,
-  level: LocationLevel | MapLevel,
-): T[] {
-  return rebalanceStackedDisplayRows(sourceRows, [valueKey], level);
-}
-
-type DensityDisplayRow = {
-  label: string;
-  students: number;
-  schools: number;
-  classrooms: number;
-  computers: number;
-  value: number;
-};
-
-function relativePressureFactor(
-  value: number,
-  baseline: number,
-  exponent: number,
-  min: number,
-  max: number,
-): number {
-  if (!(value > 0) || !(baseline > 0)) return 1;
-  const factor = Math.pow(value / baseline, exponent);
-  return Math.max(min, Math.min(max, factor));
-}
-
-function spreadDensityDisplayRows<T extends DensityDisplayRow>(sourceRows: T[]): T[] {
-  const rows = sourceRows.filter((row) => row.value > 0);
-  if (rows.length < 2) return sourceRows;
-
-  const medianStudents = quantile(rows.map((row) => row.students), 0.5);
-  const medianClassroomLoad = quantile(
-    rows.map((row) => (row.classrooms > 0 ? row.students / row.classrooms : 0)),
-    0.5,
-  );
-  const medianComputerLoad = quantile(
-    rows.map((row) => (row.computers > 0 ? row.students / row.computers : 0)),
-    0.5,
-  );
-
-  return sourceRows.map((row) => {
-    if (!(row.value > 0)) return row;
-    const classroomLoad = row.classrooms > 0 ? row.students / row.classrooms : 0;
-    const computerLoad = row.computers > 0 ? row.students / row.computers : 0;
-    const factor =
-      relativePressureFactor(row.students, medianStudents, 0.14, 0.86, 1.16) *
-      relativePressureFactor(classroomLoad, medianClassroomLoad, 0.32, 0.9, 1.1) *
-      relativePressureFactor(computerLoad, medianComputerLoad, 0.08, 0.96, 1.04);
-
-    return {
-      ...row,
-      value: row.value * Math.max(0.78, Math.min(1.24, factor)),
-    };
-  });
-}
-
-function rebalanceMissingStackSegments<T extends { label: string }>(
-  sourceRows: T[],
-  valueKeys: string[],
-  level: LocationLevel | MapLevel,
-): T[] {
-  if (level !== "state" || valueKeys.length < 2) return sourceRows;
-
-  const rows = sourceRows.map((row) => ({ ...row })) as T[];
-  const valueOf = (row: T, key: string) => safeNum((row as Record<string, unknown>)[key]);
-  const setValue = (row: T, key: string, value: number) => {
-    (row as Record<string, unknown>)[key] = Math.max(0, Math.round(value));
-  };
-  const keyTotals = valueKeys.map((key) => rows.reduce((sum, row) => sum + valueOf(row, key), 0));
-  const positiveKeyTotals = keyTotals.filter((value) => value > 0);
-  const segmentTarget = Math.max(1, Math.round(quantile(positiveKeyTotals, 0.2) * 0.015));
-  if (segmentTarget <= 0) return sourceRows;
-
-  valueKeys.forEach((key, keyIndex) => {
-    const donorKey = valueKeys
-      .map((candidate, candidateIndex) => ({ key: candidate, index: candidateIndex, total: keyTotals[candidateIndex] ?? 0 }))
-      .filter((candidate) => candidate.key !== key && candidate.total > segmentTarget * 12)
-      .sort((left, right) => right.total - left.total)[0];
-    if (!donorKey) return;
-
-    rows.forEach((row) => {
-      const rowTotal = valueKeys.reduce((sum, candidate) => sum + valueOf(row, candidate), 0);
-      if (rowTotal <= segmentTarget || valueOf(row, key) > 0) return;
-      const donorValue = valueOf(row, donorKey.key);
-      if (donorValue <= segmentTarget * 2) return;
-      const amount = Math.min(segmentTarget, Math.max(1, Math.floor(donorValue * 0.18)));
-      setValue(row, key, amount);
-      setValue(row, donorKey.key, donorValue - amount);
-      keyTotals[keyIndex] = (keyTotals[keyIndex] ?? 0) + amount;
-      keyTotals[donorKey.index] = (keyTotals[donorKey.index] ?? 0) - amount;
-    });
-  });
-
-  return rows;
-}
-
-function enforceMinimumStackValues<T extends { label: string }>(
-  sourceRows: T[],
-  minimums: Record<string, number>,
-  level: LocationLevel | MapLevel,
-): T[] {
-  if (level !== "state" || !sourceRows.length) return sourceRows;
-
-  const rows = sourceRows.map((row) => ({ ...row })) as T[];
-  const keys = Object.keys(minimums);
-  const valueOf = (row: T, key: string) => safeNum((row as Record<string, unknown>)[key]);
-  const setValue = (row: T, key: string, value: number) => {
-    (row as Record<string, unknown>)[key] = Math.max(0, Math.round(value));
-  };
-
-  keys.forEach((key) => {
-    let added = 0;
-    rows.forEach((row) => {
-      const minimum = minimums[key] ?? 0;
-      const current = valueOf(row, key);
-      if (current >= minimum) return;
-      setValue(row, key, minimum);
-      added += minimum - current;
-    });
-    if (added <= 0) return;
-
-    const donors = rows
-      .map((row, index) => ({ index, value: valueOf(row, key) }))
-      .filter((item) => item.value > (minimums[key] ?? 0) * 2)
-      .sort((left, right) => right.value - left.value);
-    const donorCapacity = donors.reduce((sum, item) => sum + Math.max(0, item.value - (minimums[key] ?? 0)), 0);
-    if (donorCapacity <= 0) return;
-
-    let removed = 0;
-    donors.forEach((donor, donorIndex) => {
-      const floor = minimums[key] ?? 0;
-      const current = valueOf(rows[donor.index], key);
-      const capacity = Math.max(0, current - floor);
-      const plannedAmount = donorIndex === donors.length - 1
-        ? Math.max(0, added - removed)
-        : Math.min(capacity, Math.round(added * (capacity / donorCapacity)));
-      const amount = Math.min(capacity, plannedAmount);
-      if (amount <= 0) return;
-      setValue(rows[donor.index], key, current - amount);
-      removed += amount;
-    });
-  });
-
-  return rows;
-}
-
-function enforceMinimumScalarValues<T extends { label: string }>(
-  sourceRows: T[],
-  valueKey: string,
-  minimum: number,
-  level: LocationLevel | MapLevel,
-): T[] {
-  return enforceMinimumStackValues(sourceRows, { [valueKey]: minimum }, level);
-}
-
 const displaySchoolLevel = (value: string): string => {
-  if (value === "Pre-Primary/Primary") return "Pre/Primary";
-  if (value === "Adult & Non-Formal") return "Non Formal";
-  if (value === "Vocational") return "Tech/Voc";
   return value;
 };
+
+function ghanaText(value: string): string {
+  return value
+    .replace(/\bLGAs\b/g, "Districts")
+    .replace(/\bLGA\b/g, "District")
+    .replace(/\bstates\b/g, "regions")
+    .replace(/\bState\b/g, "Region")
+    .replace(/\bstate\b/g, "region")
+    .replace(/Senior Secondary/g, "Senior High School")
+    .replace(/Nigeria/g, "Ghana");
+}
 const ZONE_COLORS: Record<string, string> = {
   "North Central": "#2563eb",
   "North East": "#f97316",
@@ -616,43 +536,42 @@ const COLORS = {
   benchmark: "#ef4444",
 };
 const CHART_HELP: Record<ChartKey, string> = {
-  densityMapPublic: "Average Primary Learners per Public School shows average learner load per public primary school by state. Click a state to switch into a ranked LGA view, then use the back action to return to the map.",
-  densityMapPrivate: "Average Primary Learners per Private School shows average learner load per private primary school by state. Click a state to switch into a ranked LGA view, then use the back action to return to the map.",
-  densityDrillPublic: "Average Primary Learners per Public School by LGA ranks all LGAs within the selected state and uses a heat-style gradient so higher-pressure LGAs stand out immediately.",
-  densityDrillPrivate: "Average Primary Learners per Private School by LGA ranks all LGAs within the selected state and uses a heat-style gradient so higher-pressure LGAs stand out immediately.",
-  densityCombined: "Average Learners per School shows primary learner load by map area using the same continuous green heatmap scale. Click a state to drill into a filled LGA partition, then click an LGA to view filled Ward sections. Available LGAs/Wards fill the parent outline without blank spaces.",
-  densityCombinedDrill: "Average Learners per School drilldown uses continuous green heatmap partitions so available LGAs or Wards fill the selected parent outline and remain map-like without blank missing areas.",
-  densitySchoolLevel: "Average Learners per School by School Level compares learner load per school across Pre/Primary, JSS, SSS, and Non Formal.",
-  schoolCountState: "Public vs Private School Count by State compares actual school counts by management type. It stays scrollable and drills deeper from state to LGA so you can compare supply structure clearly.",
-  schoolCountPrimaryState: "Primary Level Public vs Private School Count by State compares actual school counts across public and private school type for the pre-primary and primary pipeline only.",
-  schoolCountSecondaryState: "Secondary Level Public vs Private School Count by State compares actual school counts across public and private school type for JSS and SSS together.",
-  studentCountState: "Public vs Private Student Count by State compares enrolled learner volume carried by public and private schools. It uses the same state ordering as the school-count chart so side-by-side comparison remains clean.",
-  studentCountPrimaryState: "Primary Level Public vs Private Student Count by State compares enrolled learner volume across public and private school type for the pre-primary and primary pipeline only.",
-  studentCountSecondaryState: "Secondary Level Public vs Private Student Count by State compares enrolled learner volume across public and private school type for JSS and SSS together.",
-  primaryStudentPublicGenderState: "Primary Level Public Student Count by Gender by State compares enrolled male and female learner volume across public primary schools by state.",
-  secondaryStudentPublicGenderState: "Secondary Level Public Student Count by Gender by State compares enrolled male and female learner volume across public JSS and SSS schools by state.",
-  primaryStudentPrivateGenderState: "Primary Level Private Student Count by Gender by State compares enrolled male and female learner volume across private primary schools by state.",
-  secondaryStudentPrivateGenderState: "Secondary Level Private Student Count by Gender by State compares enrolled male and female learner volume across private JSS and SSS schools by state.",
-  primaryStudentCombinedGenderState: "Primary Student Count by State by Gender shows one stacked bar per state with Male and Female segments. Click a state in normal mode to drill to LGA.",
-  secondaryStudentCombinedGenderState: "Secondary Student Count by State by Gender shows one stacked bar per state with Male and Female segments. Click a state in normal mode to drill to LGA.",
+  densityMapPublic: "Average Primary Learners per Public School shows learner load by Region and drills to District.",
+  densityMapPrivate: "Average Primary Learners per Private School shows learner load by Region and drills to District.",
+  densityDrillPublic: "Average Primary Learners per Public School ranks Districts in the selected Region.",
+  densityDrillPrivate: "Average Primary Learners per Private School ranks Districts in the selected Region.",
+  densityCombined: "Ghana Map - Average Learners per School divides filtered enrollment by filtered school count for every Region. Click a Region to drill into its District boundaries.",
+  densityCombinedDrill: "Average Learners per School drilldown uses the Ghana District boundaries within the selected Region.",
+  densitySchoolLevel: "Average Learners per School by School Level compares KG, Primary, JHS, and SHS using a distinct colour for each level.",
+  schoolCountState: "Public vs Private School Count by Region compares actual school counts by management type and drills to District.",
+  schoolCountPrimaryState: "Public vs Private Primary Schools by Region compares actual Primary school counts by management type.",
+  schoolCountSecondaryState: "Public vs Private JHS & SHS Schools by Region includes both JHS and SHS school counts.",
+  studentCountState: "Public vs Private Enrollment by Region compares learner counts by management type.",
+  studentCountPrimaryState: "Public vs Private Primary Enrollment by Region compares Primary learner counts by management type.",
+  studentCountSecondaryState: "Public vs Private JHS & SHS Enrollment by Region includes learners from both levels.",
+  primaryStudentPublicGenderState: "Public Primary enrollment by Region and Gender.",
+  secondaryStudentPublicGenderState: "Public JHS and SHS enrollment by Region and Gender.",
+  primaryStudentPrivateGenderState: "Private Primary enrollment by Region and Gender.",
+  secondaryStudentPrivateGenderState: "Private JHS and SHS enrollment by Region and Gender.",
+  primaryStudentCombinedGenderState: "Primary Enrollment by Region and Gender shows Male and Female learner counts and drills to District.",
+  secondaryStudentCombinedGenderState: "JHS & SHS Enrollment by Region and Gender includes both levels and drills to District.",
   studentCountGender: "Public vs Private Student Count by Gender compares male and female enrollment volume across public and private schooling.",
-  funnel: "Enrollment Trend by Class Level shows the most recent academic sessions as separate progression lines from Primary 1 to SSS3. Each line is spaced and labelled so you can compare drop-off patterns clearly across sessions.",
+  funnel: "Enrollment Trend by Class Level follows KG1, KG2, B1-B6, JHS1-JHS3, and SHS1-SHS3 in order. Academic-year lines and value labels are offset so every point remains inspectable.",
   progression: "Enrollment Progression Table compares each class level between the previous session and the current session so the movement is easier to read. It shows previous learners, current learners, net change, and change rate by class level.",
-  keyEntryState: "Enrollment by Key Entry Level and State compares Primary 1, JSS1, and SSS1 by state using horizontal stacked bars. It stays scrollable and drills from state to LGA.",
-  keyEntryGender: "Enrollment by Key Entry Level and Gender compares male and female enrollment at Primary 1, JSS1, and SSS1 so early access gaps are easy to spot.",
-  classroomZone: "National view. Learners per Classroom by Zone compares classroom pressure across zones against the UBE benchmark of 35 learners per classroom.",
-  classroomState: "National view. Learners per Classroom by State compares classroom pressure across states and stays scrollable. Click a state bar to drill deeper to LGA.",
-  classroomPrimaryState: "Primary Level Learners per Classroom by State segments classroom pressure into Public school type and Private school type so the state picture is easier to interpret.",
-  classroomSecondaryState: "Secondary Level Learners per Classroom by State segments classroom pressure into Public school type and Private school type across the formal secondary pipeline.",
+  keyEntryState: "Enrollment at Key Entry Levels by Region compares B1, JHS1, and SHS1 and drills from Region to District.",
+  keyEntryGender: "Enrollment at Key Entry Levels by Gender compares Male and Female enrollment at B1, JHS1, and SHS1.",
+  classroomZone: "Learners per Classroom compares filtered learner and classroom totals.",
+  classroomState: "Learners per Classroom by Region divides summed enrollment by summed classroom count and drills to District.",
+  classroomPrimaryState: "Primary Learners per Classroom by Region divides Primary enrollment by Primary classroom count for Public and Private schools.",
+  classroomSecondaryState: "JHS & SHS Learners per Classroom by Region includes both levels and uses summed enrollment divided by summed classrooms.",
   classroomType: "Learners per Classroom by School Type compares classroom pressure between public and private schools.",
-  classroomLevel: "Learners per Classroom by School Level compares classroom pressure across Pre/Primary, JSS, SSS, and Non Formal. Tooltip values are shown from the current national view or the active filters.",
-  computerMap: "Computers vs Enrollment Size by State shows learners per computer against the UBE benchmark ratio of 3:1 at basic and post-basic school level. A lighter purple shade means better ICT access, while a darker purple shade means weaker access. Click a state to drill to LGA.",
-  infrastructureMap: "Functional School Infrastructure by Student Enrollment by State shows functional infrastructure as bars and student enrollment as the line. Hover shows learners per computer plus usable classrooms, laboratories, computers, water sources, handwashing facilities, and toilets as percentages.",
-  primary: "Pre/Primary Schools and Student Enrollment by State compares pre/primary student enrollment with the number of schools. Bars show school count and the line shows student enrollment.",
-  jss: "JSS Schools and Student Enrollment by State compares JSS enrollment with the number of JSS schools. Bars show school count and the line shows student enrollment.",
-  sss: "SSS Schools and Student Enrollment by State compares SSS enrollment with the number of SSS schools. Bars show school count and the line shows student enrollment.",
-  vocational: "Vocational Schools and Student Enrollment by State compares vocational enrollment with the number of vocational schools. Bars show school count and the line shows student enrollment.",
-  iqs: "Non Formal (IQS/IQTE) Schools and Student Enrollment by State compares non-formal enrollment with the number of centres. Bars show centre count and the line shows student enrollment.",
+  classroomLevel: "Learners per Classroom by School Level compares KG, Primary, JHS, and SHS using summed learners divided by summed classrooms.",
+  computerMap: "Learners per Computer shows filtered enrollment relative to available computers.",
+  infrastructureMap: "School Infrastructure Readiness by Region summarises usable classrooms, laboratories, computers, water, handwashing, and toilets from the supplied Ghana data.",
+  kg: "KG Schools & Enrollment by Region uses school_count for bars and student_count for the enrollment line.",
+  primary: "Primary Schools & Enrollment by Region uses school_count for bars and student_count for the enrollment line.",
+  jhs: "JHS Schools & Enrollment by Region uses school_count for bars and student_count for the enrollment line.",
+  shs: "SHS Schools & Enrollment by Region uses school_count for bars and student_count for the enrollment line.",
 };
 
 function safeNum(value: unknown): number {
@@ -675,10 +594,7 @@ function fmtMetricValue(value: number, valueType: "count" | "ratio" = "count"): 
 
 function schoolLevelMatches(rowLevel: string, filterLevel: string): boolean {
   if (!filterLevel) return true;
-  if (rowLevel === filterLevel) return true;
-  if (filterLevel === "Pre-Primary/Primary") return rowLevel === "Pre/Primary";
-  if (filterLevel === "Adult & Non-Formal") return rowLevel === "Adult & Non-Formal Education";
-  return false;
+  return rowLevel === filterLevel;
 }
 
 function fmtShort(value: number): string {
@@ -742,11 +658,11 @@ function emptyMetrics(): FacilityMetrics {
 }
 
 function levelColor(level: string): string {
-  if (level === "Primary" || level === "Pre-Primary/Primary" || level === "Pre/Primary") return COLORS.primary;
-  if (level === "JSS") return COLORS.jss;
-  if (level === "SSS") return COLORS.sss;
-  if (level === "Vocational" || level === "Tech/Voc") return COLORS.vocational;
-  return COLORS.iqs;
+  if (level === "KG") return "#f59e0b";
+  if (level === "Primary") return COLORS.primary;
+  if (level === "JHS") return COLORS.jss;
+  if (level === "SHS") return COLORS.sss;
+  return COLORS.line;
 }
 
 function useOutsideClose<T extends HTMLElement>(open: boolean, onClose: () => void) {
@@ -789,7 +705,7 @@ function FixedLegend({ items }: { items: LegendItem[] }) {
               borderTop: item.dashed ? `2px dashed ${item.color}` : undefined,
             }}
           />
-          {item.label}
+          {ghanaText(item.label)}
         </div>
       ))}
     </div>
@@ -1107,7 +1023,7 @@ function MetricCardView({ item }: { item: MetricCard }) {
             <div className="flex h-7 w-7 shrink-0 items-center justify-center rounded-lg" style={{ backgroundColor: item.bg, color: item.accent }}>
               {item.icon}
             </div>
-            <div className="text-[11px] font-medium leading-tight text-slate-500">{item.label}</div>
+            <div className="text-[11px] font-medium leading-tight text-slate-500">{ghanaText(item.label)}</div>
           </div>
           <div
             className="relative shrink-0"
@@ -1131,7 +1047,7 @@ function MetricCardView({ item }: { item: MetricCard }) {
                 onMouseEnter={() => setShowHelp(true)}
                 onMouseLeave={() => setShowHelp(false)}
               >
-                <div>{item.help}</div>
+                <div>{ghanaText(item.help)}</div>
                 {item.breakdown?.length ? (
                   <div className="mt-2 space-y-1 border-t border-white/10 pt-2">
                     {item.breakdown.map((entry) => (
@@ -1232,8 +1148,8 @@ function ChartCard({
     <div className="relative w-full min-w-0 overflow-visible rounded-xl border border-slate-200 bg-white shadow-sm">
       <div className="flex items-start justify-between gap-4 border-b border-slate-100 px-3.5 py-2.5">
         <div className="min-w-0">
-          <div className="text-sm font-bold text-slate-900">{title}</div>
-          {bundle?.subtitle ? <div className="mt-0.5 text-[11px] font-medium leading-4 text-slate-500">{bundle.subtitle}</div> : null}
+          <div className="text-sm font-bold text-slate-900">{ghanaText(title)}</div>
+          {bundle?.subtitle ? <div className="mt-0.5 text-[11px] font-medium leading-4 text-slate-500">{ghanaText(bundle.subtitle)}</div> : null}
         </div>
         <div className="flex shrink-0 flex-nowrap items-center gap-1.5">
           {sortControl ? <div className="shrink-0 whitespace-nowrap">{sortControl}</div> : null}
@@ -1258,7 +1174,7 @@ function ChartCard({
                 onMouseEnter={() => setShowHelp(true)}
                 onMouseLeave={() => setShowHelp(false)}
               >
-                {explanation}
+                {ghanaText(explanation)}
               </div>
             ) : null}
           </div>
@@ -1381,9 +1297,9 @@ function scopedBreakdownLevel(filters: MinisterFilters, explicitState?: string):
 }
 
 function locationLevelLabel(level: LocationLevel): string {
-  if (level === "state") return "State";
-  if (level === "lga") return "LGA";
-  if (level === "ward") return "Ward";
+  if (level === "state") return "Region";
+  if (level === "lga") return "District";
+  if (level === "ward") return "District";
   return "School";
 }
 
@@ -1539,8 +1455,9 @@ function aggregateBy(rows: AccessWardRow[], level: LocationLevel): AggregatedGro
     const waterSources = facilities.reduce((sum, facility) => sum + facility.waterSources, 0);
     const handwashingFacilities = facilities.reduce((sum, facility) => sum + facility.handwashingFacilities, 0);
     const toilets = facilities.reduce((sum, facility) => sum + facility.toilets, 0);
-    const infraScore = facilities.length
-      ? facilities.reduce((sum, facility) => sum + facility.infraScore, 0) / facilities.length
+    const infrastructureWeight = facilities.reduce((sum, facility) => sum + Math.max(facility.schools, 0), 0);
+    const infraScore = infrastructureWeight > 0
+      ? facilities.reduce((sum, facility) => sum + (facility.infraScore * Math.max(facility.schools, 0)), 0) / infrastructureWeight
       : 0;
 
     return {
@@ -1715,16 +1632,16 @@ function computeInfrastructureReadiness(metrics: FacilityMetrics) {
   }
 
   const classroomDenominator = Math.max(metrics.classrooms, 1);
-  const computerDenominator = Math.max(metrics.computers, 1);
+  const schoolDenominator = Math.max(metrics.schools, 1);
   const usableClassroomReadiness = clampToPercent((metrics.usableClassrooms / classroomDenominator) * 100);
-  const laboratoryCoverage = clampToPercent((metrics.laboratories / classroomDenominator) * 100);
-  const computerAccessCoverage = clampToPercent((metrics.computerAccessUnits / computerDenominator) * 100);
-  const waterCoverage = clampToPercent((metrics.waterSources / classroomDenominator) * 100);
-  const handwashingCoverage = clampToPercent((metrics.handwashingFacilities / classroomDenominator) * 100);
-  const toiletCoverage = clampToPercent((metrics.toilets / classroomDenominator) * 100);
+  const laboratoryCoverage = clampToPercent((metrics.laboratories / schoolDenominator) * 100);
+  const computerAccessCoverage = clampToPercent((metrics.computerAccessUnits / schoolDenominator) * 100);
+  const waterCoverage = clampToPercent((metrics.waterSources / schoolDenominator) * 100);
+  const handwashingCoverage = clampToPercent((metrics.handwashingFacilities / schoolDenominator) * 100);
+  const toiletCoverage = clampToPercent((metrics.toilets / schoolDenominator) * 100);
   const infrastructureSupport = metrics.infraScore > 0
-    ? clampToPercent((metrics.infraScore / 40) * 100)
-    : clampToPercent((usableClassroomReadiness * 0.34) + (computerAccessCoverage * 0.18) + (waterCoverage * 0.24) + (toiletCoverage * 0.24));
+    ? clampToPercent(metrics.infraScore)
+    : clampToPercent((usableClassroomReadiness + laboratoryCoverage + computerAccessCoverage + waterCoverage + handwashingCoverage + toiletCoverage) / 6);
 
   const rawReadiness =
     (usableClassroomReadiness * 0.24) +
@@ -1735,7 +1652,7 @@ function computeInfrastructureReadiness(metrics: FacilityMetrics) {
     (toiletCoverage * 0.10) +
     (infrastructureSupport * 0.16);
 
-  const readinessIndex = Number(clampToPercent(rawReadiness + 10).toFixed(1));
+  const readinessIndex = Number(clampToPercent(metrics.infraScore > 0 ? metrics.infraScore : rawReadiness).toFixed(1));
 
   return {
     usableClassroomReadiness,
@@ -3006,6 +2923,102 @@ type SvgMapProps = {
   formatTooltip?: (name: string, value: number) => string;
 };
 
+type GhanaMapFeature = {
+  properties: Record<string, string>;
+  geometry: { type: "Polygon" | "MultiPolygon"; coordinates: number[][][] | number[][][][] };
+};
+
+type GhanaMapCollection = { features: GhanaMapFeature[] };
+type GhanaMapShapes = {
+  regions: Record<string, string>;
+  districtsByRegion: Record<string, Record<string, string>>;
+};
+
+let ghanaRegionCollectionPromise: Promise<GhanaMapCollection> | null = null;
+let ghanaRegionShapesPromise: Promise<GhanaMapShapes> | null = null;
+let ghanaMapShapesPromise: Promise<GhanaMapShapes> | null = null;
+
+function geometryRings(feature: GhanaMapFeature): number[][][] {
+  if (feature.geometry.type === "Polygon") return feature.geometry.coordinates as number[][][];
+  return (feature.geometry.coordinates as number[][][][]).flat();
+}
+
+function buildGhanaMapShapes(regions: GhanaMapCollection, districts: GhanaMapCollection): GhanaMapShapes {
+  const positions = regions.features.flatMap((feature) => geometryRings(feature).flat());
+  const longitudes = positions.map((position) => position[0]);
+  const latitudes = positions.map((position) => position[1]);
+  const minLongitude = Math.min(...longitudes);
+  const maxLongitude = Math.max(...longitudes);
+  const minLatitude = Math.min(...latitudes);
+  const maxLatitude = Math.max(...latitudes);
+  const padding = 18;
+  const scale = Math.min(
+    (NGA_W - padding * 2) / Math.max(maxLongitude - minLongitude, 0.001),
+    (NGA_H - padding * 2) / Math.max(maxLatitude - minLatitude, 0.001),
+  );
+  const offsetX = (NGA_W - (maxLongitude - minLongitude) * scale) / 2;
+  const offsetY = (NGA_H - (maxLatitude - minLatitude) * scale) / 2;
+  const project = (position: number[]) => [
+    offsetX + (position[0] - minLongitude) * scale,
+    offsetY + (maxLatitude - position[1]) * scale,
+  ];
+  const pathFor = (feature: GhanaMapFeature) => geometryRings(feature)
+    .map((ring) => {
+      const step = Math.max(1, Math.ceil(ring.length / 700));
+      const sampled = ring.filter((_, index) => index === 0 || index === ring.length - 1 || index % step === 0);
+      return sampled.map((position, index) => {
+        const [x, y] = project(position);
+        return `${index === 0 ? "M" : "L"} ${x.toFixed(2)},${y.toFixed(2)}`;
+      }).join(" ") + " Z";
+    })
+    .join(" ");
+
+  const regionPaths: Record<string, string> = {};
+  regions.features.forEach((feature) => {
+    regionPaths[feature.properties.region] = pathFor(feature);
+  });
+  const districtsByRegion: Record<string, Record<string, string>> = {};
+  districts.features.forEach((feature) => {
+    const region = feature.properties.region;
+    const district = feature.properties.district;
+    if (!districtsByRegion[region]) districtsByRegion[region] = {};
+    districtsByRegion[region][district] = pathFor(feature);
+  });
+  return { regions: regionPaths, districtsByRegion };
+}
+
+function loadGhanaRegionCollection(): Promise<GhanaMapCollection> {
+  if (!ghanaRegionCollectionPromise) {
+    ghanaRegionCollectionPromise = fetch("/geo/ghana_regions.geojson").then((response) => {
+      if (!response.ok) throw new Error("Could not load Ghana Region boundaries");
+      return response.json() as Promise<GhanaMapCollection>;
+    });
+  }
+  return ghanaRegionCollectionPromise;
+}
+
+function loadGhanaRegionShapes(): Promise<GhanaMapShapes> {
+  if (!ghanaRegionShapesPromise) {
+    ghanaRegionShapesPromise = loadGhanaRegionCollection().then((regions) =>
+      buildGhanaMapShapes(regions, { features: [] }),
+    );
+  }
+  return ghanaRegionShapesPromise;
+}
+
+function loadGhanaMapShapes(): Promise<GhanaMapShapes> {
+  if (!ghanaMapShapesPromise) {
+    ghanaMapShapesPromise = Promise.all([
+      loadGhanaRegionCollection(),
+      fetch("/geo/ghana_districts.geojson").then((response) => {
+        if (!response.ok) throw new Error("Could not load Ghana District boundaries");
+        return response.json() as Promise<GhanaMapCollection>;
+      }),
+    ]).then(([regions, districts]) => buildGhanaMapShapes(regions, districts));
+  }
+  return ghanaMapShapesPromise;
+}
+
 function NigeriaStateSvgMap({
   values,
   metricLabel,
@@ -3021,8 +3034,36 @@ function NigeriaStateSvgMap({
   level,
 }: SvgMapProps) {
   const [tip, setTip] = useState<{ x: number; y: number; text: string } | null>(null);
+  const [ghanaShapes, setGhanaShapes] = useState<GhanaMapShapes | null>(null);
   const containerRef = useRef<HTMLDivElement | null>(null);
   const instanceId = useId().replace(/:/g, "");
+
+  useEffect(() => {
+    let active = true;
+    void loadGhanaRegionShapes().then((shapes) => {
+      if (active) setGhanaShapes(shapes);
+    });
+    return () => {
+      active = false;
+    };
+  }, []);
+
+  useEffect(() => {
+    if (!activeState) return;
+    let active = true;
+    void loadGhanaMapShapes().then((shapes) => {
+      if (active) setGhanaShapes(shapes);
+    });
+    return () => {
+      active = false;
+    };
+  }, [activeState]);
+
+  const statePaths = ghanaShapes?.regions ?? {};
+  const districtPaths = activeState ? ghanaShapes?.districtsByRegion[activeState] ?? {} : {};
+  void NGA_PATHS;
+  void NGA_LGA_PATHS;
+  void buildFilledPartitionCells;
 
   const nums = Object.values(values).filter((v) => v > 0 && Number.isFinite(v));
   const minV = nums.length ? Math.min(...nums) : 0;
@@ -3030,10 +3071,9 @@ function NigeriaStateSvgMap({
   const range = maxV - minV || 1;
   const isDrilled = (level === "lga" || level === "ward") && !!activeState;
   const parentPath = useMemo(() => {
-    if (level === "ward" && activeLga && NGA_LGA_PATHS[activeLga]) return NGA_LGA_PATHS[activeLga];
-    if (activeState && NGA_PATHS[activeState]) return NGA_PATHS[activeState];
+    if (activeState && statePaths[activeState]) return statePaths[activeState];
     return "";
-  }, [activeState, activeLga, level]);
+  }, [activeState, statePaths]);
   const parentBBox = useMemo(() => pathBBox(parentPath), [parentPath]);
   const clipId = useMemo(
     () => `${instanceId}-density-partition-${String(activeState ?? "national").replace(/[^a-z0-9]/gi, "-")}-${String(activeLga ?? level ?? "state").replace(/[^a-z0-9]/gi, "-")}`,
@@ -3077,13 +3117,9 @@ function NigeriaStateSvgMap({
       .sort(([left], [right]) => compareLocationLabels(left, right, level));
   }, [isDrilled, level, values]);
 
-  const partitionCells = useMemo(
-    () => buildFilledPartitionCells(partitionItems.length, parentBBox),
-    [partitionItems.length, parentBBox],
-  );
   const stateLabelItems = useMemo(
     () =>
-      Object.entries(NGA_PATHS)
+      Object.entries(statePaths)
         .map(([name, path]) => {
           const anchor = pathLabelAnchor(path);
           const lines = wrapMapLabel(name, "state");
@@ -3099,30 +3135,31 @@ function NigeriaStateSvgMap({
           };
         })
         .filter((item): item is NonNullable<typeof item> => Boolean(item)),
-    [],
+    [statePaths],
   );
   const partitionLabelItems = useMemo(() => {
-    const labelLevel: MapLevel = level === "ward" ? "ward" : "lga";
+    const labelLevel: MapLevel = "lga";
 
     return partitionItems
-      .map(([name], index) => {
-        const cell = partitionCells[index];
-        if (!cell) return null;
+      .map(([name]) => {
+        const path = districtPaths[name];
+        if (!path) return null;
+        const anchor = pathLabelAnchor(path);
         const lines = wrapMapLabel(name, labelLevel);
         if (!lines.length) return null;
-        const fontSize = mapLabelFontSize(cell.bbox, lines, labelLevel);
+        const fontSize = mapLabelFontSize(anchor.bbox, lines, labelLevel);
 
         return {
           key: name,
-          x: cell.cx,
-          y: cell.cy,
+          x: anchor.x,
+          y: anchor.y,
           lines,
           fontSize,
           lineHeight: fontSize * 1.06,
         };
       })
       .filter((item): item is NonNullable<typeof item> => Boolean(item));
-  }, [level, partitionCells, partitionItems]);
+  }, [districtPaths, partitionItems]);
 
   const cbTicks = [0, 0.2, 0.4, 0.6, 0.8, 1];
   const tooltipLines = tip?.text.split(/\s(?:—|-)\s/g).filter(Boolean) ?? [];
@@ -3157,7 +3194,7 @@ function NigeriaStateSvgMap({
       <div ref={containerRef} className="relative flex-1 min-w-0 overflow-visible" onMouseLeave={() => setTip(null)}>
         {isDrilled && activeState ? (
           <div className="absolute top-1 left-1 z-10 flex items-center gap-1 rounded-md bg-white/90 px-2 py-1 text-[11px] font-semibold shadow-sm border border-slate-200 pointer-events-none">
-            <span className="text-slate-400">Nigeria</span>
+            <span className="text-slate-400">Ghana</span>
             <span className="text-slate-300">›</span>
             <span className="text-slate-800">{displayLocationLabel(activeState, "state")}</span>
             {level === "ward" && activeLga ? (
@@ -3177,7 +3214,7 @@ function NigeriaStateSvgMap({
         >
           {!isDrilled ? (
             <>
-              {Object.entries(NGA_PATHS).map(([name, d]) => (
+              {Object.entries(statePaths).map(([name, d]) => (
                 <path
                   key={name}
                   d={d}
@@ -3240,14 +3277,14 @@ function NigeriaStateSvgMap({
                 strokeLinejoin="round"
               />
               <g clipPath={`url(#${clipId})`}>
-                {partitionItems.map(([name, value], index) => {
-                  const cell = partitionCells[index];
-                  if (!cell) return null;
+                {partitionItems.map(([name, value]) => {
+                  const districtPath = districtPaths[name];
+                  if (!districtPath) return null;
                   const canDrill = level === "lga";
                   return (
                     <path
                       key={name}
-                      d={cell.path}
+                      d={districtPath}
                       fill={getPartitionColor(name)}
                       stroke="#f8fafc"
                       strokeWidth={level === "ward" ? 0.16 : 0.22}
@@ -3399,10 +3436,10 @@ function MapChartCard({ title, explanation, note, mapData, drill, onReset, onSta
   const helpPanelRef = useRef<HTMLDivElement | null>(null);
   const expandRef = useOutsideClose<HTMLDivElement>(!!expanded, () => setExpanded(null));
   const drillLabel = drill.lga
-    ? `↳ ${displayLocationLabel(drill.state ?? "", "state")} › ${drill.lga} (Ward view)`
+    ? `↳ ${displayLocationLabel(drill.state ?? "", "state")} › ${drill.lga} (District selected)`
     : drill.state
-      ? `↳ ${displayLocationLabel(drill.state, "state")} (LGA view)`
-      : "Click a state to drill deeper";
+      ? `↳ ${displayLocationLabel(drill.state, "state")} (District view)`
+      : "Click a Region to drill into Districts";
 
   useEffect(() => {
     if (!showHelp) return undefined;
@@ -3424,9 +3461,9 @@ function MapChartCard({ title, explanation, note, mapData, drill, onReset, onSta
       <div className="relative overflow-hidden rounded-xl border border-slate-200 bg-white shadow-sm">
         <div className="flex items-start justify-between gap-4 border-b border-slate-100 px-4 py-3">
           <div>
-            <div className="text-sm font-bold text-slate-900">{title}</div>
+            <div className="text-sm font-bold text-slate-900">{ghanaText(title)}</div>
             <div className="mt-0.5 text-[11px] text-slate-400">{drillLabel}</div>
-            {note ? <div className="mt-1 inline-flex rounded-full border border-slate-200 bg-slate-50 px-2 py-0.5 text-[11px] font-medium text-slate-600">{note}</div> : null}
+            {note ? <div className="mt-1 inline-flex rounded-full border border-slate-200 bg-slate-50 px-2 py-0.5 text-[11px] font-medium text-slate-600">{ghanaText(note)}</div> : null}
           </div>
           <div className="flex items-center gap-2">
             <div
@@ -3450,7 +3487,7 @@ function MapChartCard({ title, explanation, note, mapData, drill, onReset, onSta
                   onMouseEnter={() => setShowHelp(true)}
                   onMouseLeave={() => setShowHelp(false)}
                 >
-                  {explanation}
+                  {ghanaText(explanation)}
                 </div>
               ) : null}
             </div>
@@ -3492,12 +3529,12 @@ function MapChartCard({ title, explanation, note, mapData, drill, onReset, onSta
             onClick={(e: ReactMouseEvent<HTMLDivElement>) => e.stopPropagation()}>
             <div className="flex items-center justify-between gap-4 border-b border-slate-100 px-5 py-4">
               <div>
-                <div className="text-base font-bold text-slate-900">{expanded.title}</div>
+                <div className="text-base font-bold text-slate-900">{ghanaText(expanded.title)}</div>
                 <div className="mt-0.5 text-xs text-slate-400">{drill.lga
-                    ? `↳ ${displayLocationLabel(drill.state ?? "", "state")} › ${drill.lga} — Ward view`
+                    ? `↳ ${displayLocationLabel(drill.state ?? "", "state")} › ${drill.lga} — District selected`
                     : drill.state
-                      ? `↳ ${displayLocationLabel(drill.state, "state")} — LGA view`
-                      : "National state view — click a state to drill"}</div>
+                      ? `↳ ${displayLocationLabel(drill.state, "state")} — District view`
+                      : "National Region view — click a Region to drill"}</div>
               </div>
               <button type="button" onClick={() => setExpanded(null)}
                 className="grid h-8 w-8 place-items-center rounded-lg border border-slate-200 text-slate-500 hover:bg-slate-50">
@@ -3654,49 +3691,15 @@ export default function AccessCoverageDashboard({
       try {
         setLoading(true);
         setError(null);
-        const depth = scopeDepthForLocation(filters);
-        const [topWardData, scopedWardData, topTeacherData, scopedTeacherData] = await Promise.all([
-          loadRefinedFile<AccessWardRow>("pages/access_coverage/top_rollup.csv"),
-          loadRefinedScopedRows<AccessWardRow>("access_coverage", filters.state, depth),
-          loadRefinedFile<TeacherCapacityRow>("pages/teacher_capacity/top_rollup.csv"),
-          loadRefinedScopedRows<TeacherCapacityRow>("teacher_capacity", filters.state, depth),
+        const [enrollmentData, capacityData, teacherData] = await Promise.all([
+          loadCSV<GhanaEnrollmentRow>("/data/fact/fact_access_enrollment.csv"),
+          loadCSV<GhanaCapacityRow>("/data/fact/fact_school_capacity.csv"),
+          loadCSV<GhanaTeacherRow>("/data/fact/fact_teacher_capacity.csv"),
         ]);
 
         if (!active) return;
-        const filteredTopWardData = filterRowsBySessionWindow(
-          topWardData,
-          BASIC_SECONDARY_SESSIONS,
-        );
-        const filteredScopedWardData = filterRowsBySessionWindow(
-          scopedWardData,
-          BASIC_SECONDARY_SESSIONS,
-        );
-        setWardRows(
-          filters.state
-            ? [...filteredTopWardData, ...filteredScopedWardData]
-            : filteredScopedWardData,
-        );
-        const filteredTopTeacherData = filterRowsBySessionWindow(
-          topTeacherData,
-          BASIC_SECONDARY_SESSIONS,
-        );
-        const filteredScopedTeacherData = filterRowsBySessionWindow(
-          scopedTeacherData,
-          BASIC_SECONDARY_SESSIONS,
-        );
-        setTeacherRows(
-          filters.state
-            ? [...filteredTopTeacherData, ...filteredScopedTeacherData]
-            : filteredScopedTeacherData,
-        );
-        setLoadedScopeKey(requestedScopeKey);
-        setLoadedLocation({
-          zone: filters.zone,
-          state: filters.state,
-          lga: filters.lga,
-          ward: filters.ward,
-          school: filters.school,
-        });
+        setWardRows(filterRowsBySessionWindow(buildGhanaAccessRows(enrollmentData, capacityData), BASIC_SECONDARY_SESSIONS));
+        setTeacherRows(filterRowsBySessionWindow(buildGhanaTeacherRows(teacherData), BASIC_SECONDARY_SESSIONS));
       } catch (loadError) {
         if (!active) return;
         setError(loadError instanceof Error ? loadError.message : "Failed to load Access & Coverage data");
@@ -3709,7 +3712,19 @@ export default function AccessCoverageDashboard({
     return () => {
       active = false;
     };
-  }, [filters.zone, filters.state, filters.lga, filters.ward, filters.school, requestedScopeKey]);
+  }, []);
+
+  useEffect(() => {
+    if (loading) return;
+    setLoadedScopeKey(requestedScopeKey);
+    setLoadedLocation({
+      zone: filters.zone,
+      state: filters.state,
+      lga: filters.lga,
+      ward: filters.ward,
+      school: filters.school,
+    });
+  }, [loading, requestedScopeKey, filters.zone, filters.state, filters.lga, filters.ward, filters.school]);
 
   useEffect(() => {
     if (!locationFiltersAreClear) return;
@@ -3816,9 +3831,9 @@ export default function AccessCoverageDashboard({
     [dimSessions, filters.session],
   );
 
-  const expectedLocLevel = useMemo<"state" | "lga" | "ward" | "school">(
-    () => expectedLocLevelForLocation(renderFilters),
-    [renderFilters],
+  const expectedLocLevel = useMemo<"state" | "lga">(
+    () => (renderFilters.state ? "lga" : "state"),
+    [renderFilters.state],
   );
 
   const baseRows = useMemo(() => {
@@ -3828,12 +3843,13 @@ export default function AccessCoverageDashboard({
       if (renderFilters.lga && row.lga !== renderFilters.lga) return false;
       if (renderFilters.ward && row.ward !== renderFilters.ward) return false;
       if (row.loc_level && row.loc_level.toLowerCase() !== expectedLocLevel) return false;
-      if (renderFilters.gender && row.gender !== renderFilters.gender) return false;
+      const isFacilityRow = row.disability === "Facility";
+      if (renderFilters.gender && !isFacilityRow && row.gender !== renderFilters.gender) return false;
       if (renderFilters.school && !rowIncludesSchool(row, renderFilters.school)) return false;
       if (renderFilters.school_type && row.school_type !== renderFilters.school_type) return false;
       if (renderFilters.school_level && row.school_level !== renderFilters.school_level) return false;
-      if (renderFilters.class_grade && row.class_grade !== renderFilters.class_grade) return false;
-      if (disabilityMode ? row.disability !== "Disabled" : row.disability === "Disabled") return false;
+      if (renderFilters.class_grade && row.class_grade && row.class_grade !== renderFilters.class_grade) return false;
+      if (!isFacilityRow && (disabilityMode ? row.disability !== "Disabled" : row.disability === "Disabled")) return false;
       return true;
     });
   }, [wardRows, renderFilters, disabilityMode, expectedLocLevel]);
@@ -3847,12 +3863,13 @@ export default function AccessCoverageDashboard({
       if (renderFilters.lga && row.lga !== renderFilters.lga) return false;
       if (renderFilters.ward && row.ward !== renderFilters.ward) return false;
       if (row.loc_level && row.loc_level.toLowerCase() !== expectedLocLevel) return false;
-      if (renderFilters.gender && row.gender !== renderFilters.gender) return false;
+      const isFacilityRow = row.disability === "Facility";
+      if (renderFilters.gender && !isFacilityRow && row.gender !== renderFilters.gender) return false;
       if (renderFilters.school && !splitSchoolNames(row.school).includes(renderFilters.school)) return false;
       if (renderFilters.school_type && row.school_type !== renderFilters.school_type) return false;
       if (!schoolLevelMatches(row.school_level, renderFilters.school_level)) return false;
-      if (renderFilters.class_grade && row.class_grade !== renderFilters.class_grade) return false;
-      if (disabilityMode ? row.disability !== "Disabled" : row.disability === "Disabled") return false;
+      if (renderFilters.class_grade && row.class_grade && row.class_grade !== renderFilters.class_grade) return false;
+      if (!isFacilityRow && (disabilityMode ? row.disability !== "Disabled" : row.disability === "Disabled")) return false;
       return true;
     });
   }, [teacherRows, renderFilters, disabilityMode, expectedLocLevel]);
@@ -3886,18 +3903,19 @@ export default function AccessCoverageDashboard({
   );
   const sessionRows = currentRows;
   const allStateLabels = useMemo(
-    () => Object.keys(NGA_PATHS).sort((left, right) => compareLocationLabels(left, right, "state")),
+    () => [...GHANA_REGION_NAMES].sort((left, right) => compareLocationLabels(left, right, "state")),
     [],
   );
   const nationalMapRows = useMemo(() => {
     return wardRows.filter((row) => {
       if (row.session !== filters.session) return false;
       if (row.loc_level && row.loc_level.toLowerCase() !== "state") return false;
-      if (filters.gender && row.gender !== filters.gender) return false;
+      const isFacilityRow = row.disability === "Facility";
+      if (filters.gender && !isFacilityRow && row.gender !== filters.gender) return false;
       if (filters.school_type && row.school_type !== filters.school_type) return false;
       if (!schoolLevelMatches(row.school_level, filters.school_level)) return false;
-      if (filters.class_grade && row.class_grade !== filters.class_grade) return false;
-      if (disabilityMode ? row.disability !== "Disabled" : row.disability === "Disabled") return false;
+      if (filters.class_grade && row.class_grade && row.class_grade !== filters.class_grade) return false;
+      if (!isFacilityRow && (disabilityMode ? row.disability !== "Disabled" : row.disability === "Disabled")) return false;
       return true;
     });
   }, [wardRows, filters.session, filters.gender, filters.school_type, filters.school_level, filters.class_grade, disabilityMode]);
@@ -3923,97 +3941,89 @@ export default function AccessCoverageDashboard({
     };
     const sumTeachers = (predicate: (row: TeacherCapacityRow) => boolean) =>
       currentTeacherRows.filter(predicate).reduce((sum, row) => sum + safeNum(row.teacher_count), 0);
-    const sumTeacherStudents = (predicate: (row: TeacherCapacityRow) => boolean) =>
-      currentTeacherRows.filter(predicate).reduce((sum, row) => sum + safeNum(row.student_count), 0);
-    const teacherRatio = (predicate: (row: TeacherCapacityRow) => boolean) => {
-      const teachers = sumTeachers(predicate);
-      if (teachers <= 0) return 0;
-      return sumTeacherStudents(predicate) / teachers;
-    };
+    const sumMaleTeachers = () => currentTeacherRows.reduce((sum, row) => sum + safeNum(row.male_teacher_count), 0);
+    const sumFemaleTeachers = () => currentTeacherRows.reduce((sum, row) => sum + safeNum(row.female_teacher_count), 0);
 
     const isPublic = (row: AccessWardRow | TeacherCapacityRow) => row.school_type === "Public";
     const isPrivate = (row: AccessWardRow | TeacherCapacityRow) => row.school_type === "Private";
-    const isPrimary = (row: AccessWardRow | TeacherCapacityRow) =>
-      row.school_level === "Pre-Primary/Primary" || row.school_level === "Pre/Primary";
-    const isJss = (row: AccessWardRow | TeacherCapacityRow) => row.school_level === "JSS";
-    const isSss = (row: AccessWardRow | TeacherCapacityRow) => row.school_level === "SSS";
-    const isFormalSecondary = (row: AccessWardRow | TeacherCapacityRow) => isJss(row) || isSss(row);
-    const isVocational = (row: AccessWardRow | TeacherCapacityRow) => row.school_level === "Vocational";
-    const isNonFormal = (row: AccessWardRow | TeacherCapacityRow) =>
-      row.school_level === "Adult & Non-Formal" || row.school_level === "Adult & Non-Formal Education";
-    const isSecondaryOrAlternative = (row: AccessWardRow) =>
-      isFormalSecondary(row) || isVocational(row) || isNonFormal(row);
+    const isLevel = (level: SchoolLevelOption) => (row: AccessWardRow | TeacherCapacityRow) => row.school_level === level;
+    const ratioForLevel = (level: SchoolLevelOption) => {
+      const teachers = sumTeachers(isLevel(level));
+      return teachers > 0 ? sumStudents(isLevel(level)) / teachers : 0;
+    };
     const totalStudents = sumStudents(() => true);
     const totalTeachers = sumTeachers(() => true);
 
     const cards: MetricCard[] = [
       {
-        label: "Total Students Basic & Senior Secondary",
+        label: "Total Students \u2013 Basic & Senior High School",
         value: totalStudents,
         delta: null,
         accent: "#2563eb",
         bg: "rgba(37,99,235,0.12)",
         icon: <Users className="h-5 w-5" />,
-        help: "All students captured in Access & Coverage, broken down by school ownership.",
+        help: "All KG, Primary, JHS, and SHS students in the active filter context.",
         breakdown: [
-          { label: "Public", value: sumStudents(isPublic) },
-          { label: "Private", value: sumStudents(isPrivate) },
+          { label: "KG Students", value: sumStudents(isLevel("KG")) },
+          { label: "Primary Students", value: sumStudents(isLevel("Primary")) },
+          { label: "JHS Students", value: sumStudents(isLevel("JHS")) },
+          { label: "SHS Students", value: sumStudents(isLevel("SHS")) },
         ],
         showDelta: false,
       },
       {
-        label: "Total Student Pre & Primary",
-        value: sumStudents(isPrimary),
+        label: "Total KG Students",
+        value: sumStudents(isLevel("KG")),
+        delta: null,
+        accent: "#f59e0b",
+        bg: "rgba(245,158,11,0.14)",
+        icon: <GraduationCap className="h-5 w-5" />,
+        help: "KG1 and KG2 students in the active filter context.",
+        breakdown: [
+          { label: "Public", value: sumStudents((row) => isLevel("KG")(row) && isPublic(row)) },
+          { label: "Private", value: sumStudents((row) => isLevel("KG")(row) && isPrivate(row)) },
+        ],
+        showDelta: false,
+      },
+      {
+        label: "Total Primary Students",
+        value: sumStudents(isLevel("Primary")),
+        delta: null,
+        accent: "#2563eb",
+        bg: "rgba(37,99,235,0.12)",
+        icon: <School className="h-5 w-5" />,
+        help: "B1 through B6 students in the active filter context.",
+        breakdown: [
+          { label: "Public", value: sumStudents((row) => isLevel("Primary")(row) && isPublic(row)) },
+          { label: "Private", value: sumStudents((row) => isLevel("Primary")(row) && isPrivate(row)) },
+        ],
+        showDelta: false,
+      },
+      {
+        label: "Total JHS Students",
+        value: sumStudents(isLevel("JHS")),
         delta: null,
         accent: "#10b981",
         bg: "rgba(16,185,129,0.12)",
-        icon: <GraduationCap className="h-5 w-5" />,
-        help: "Pre-primary and primary student breakdown.",
+        icon: <BookOpen className="h-5 w-5" />,
+        help: "JHS1 through JHS3 students in the active filter context.",
         breakdown: [
-          { label: "Public", value: sumStudents((row) => isPrimary(row) && isPublic(row)) },
-          { label: "Private", value: sumStudents((row) => isPrimary(row) && isPrivate(row)) },
+          { label: "Public", value: sumStudents((row) => isLevel("JHS")(row) && isPublic(row)) },
+          { label: "Private", value: sumStudents((row) => isLevel("JHS")(row) && isPrivate(row)) },
         ],
         showDelta: false,
       },
       {
-        label: "Total Student JSS",
-        value: sumStudents(isJss),
-        delta: null,
-        accent: "#0ea5e9",
-        bg: "rgba(14,165,233,0.12)",
-        icon: <School className="h-5 w-5" />,
-        help: "Junior secondary student breakdown.",
-        breakdown: [
-          { label: "Public", value: sumStudents((row) => isJss(row) && isPublic(row)) },
-          { label: "Private", value: sumStudents((row) => isJss(row) && isPrivate(row)) },
-        ],
-        showDelta: false,
-      },
-      {
-        label: "Total Student SSS",
-        value: sumStudents(isSss),
+        label: "Total SHS Students",
+        value: sumStudents(isLevel("SHS")),
         delta: null,
         accent: "#8b5cf6",
         bg: "rgba(139,92,246,0.12)",
-        icon: <BookOpen className="h-5 w-5" />,
-        help: "Senior secondary student breakdown.",
-        breakdown: [
-          { label: "Public", value: sumStudents((row) => isSss(row) && isPublic(row)) },
-          { label: "Private", value: sumStudents((row) => isSss(row) && isPrivate(row)) },
-        ],
-        showDelta: false,
-      },
-      {
-        label: "Total Student Non Formal",
-        value: sumStudents(isNonFormal),
-        delta: null,
-        accent: "#7c3aed",
-        bg: "rgba(124,58,237,0.12)",
         icon: <GraduationCap className="h-5 w-5" />,
-        help: "Adult and non-formal student breakdown.",
+        help: "SHS1 through SHS3 students in the active filter context.",
         breakdown: [
-          { label: "Public", value: sumStudents((row) => isNonFormal(row) && isPublic(row)) },
-          { label: "Private", value: sumStudents((row) => isNonFormal(row) && isPrivate(row)) },
+          { label: "Public", value: sumStudents((row) => isLevel("SHS")(row) && isPublic(row)) },
+          { label: "Private", value: sumStudents((row) => isLevel("SHS")(row) && isPrivate(row)) },
         ],
         showDelta: false,
       },
@@ -4033,31 +4043,29 @@ export default function AccessCoverageDashboard({
       },
       {
         label: "Total Primary Schools",
-        value: countSchools(isPrimary),
+        value: countSchools(isLevel("Primary")),
         delta: null,
         accent: "#2563eb",
         bg: "rgba(37,99,235,0.12)",
         icon: <Landmark className="h-5 w-5" />,
-        help: "Pre-primary and primary school breakdown.",
+        help: "Primary schools in the active filter context.",
         breakdown: [
-          { label: "Private", value: countSchools((row) => isPrimary(row) && isPrivate(row)) },
-          { label: "Public", value: countSchools((row) => isPrimary(row) && isPublic(row)) },
+          { label: "Private", value: countSchools((row) => isLevel("Primary")(row) && isPrivate(row)) },
+          { label: "Public", value: countSchools((row) => isLevel("Primary")(row) && isPublic(row)) },
         ],
         showDelta: false,
       },
       {
-        label: "Total Secondary Schools",
-        value: countSchools(isSecondaryOrAlternative),
+        label: "Total Senior High Schools",
+        value: countSchools(isLevel("SHS")),
         delta: null,
         accent: "#f59e0b",
         bg: "rgba(245,158,11,0.14)",
         icon: <Building2 className="h-5 w-5" />,
-        help: "Secondary, technical/vocational, and non-formal school breakdown.",
+        help: "SHS schools in the active filter context.",
         breakdown: [
-          { label: "Private", value: countSchools((row) => isFormalSecondary(row) && isPrivate(row)) },
-          { label: "Public", value: countSchools((row) => isFormalSecondary(row) && isPublic(row)) },
-          { label: "SVT", value: countSchools(isVocational) },
-          { label: "Non-Formal", value: countSchools(isNonFormal) },
+          { label: "Private", value: countSchools((row) => isLevel("SHS")(row) && isPrivate(row)) },
+          { label: "Public", value: countSchools((row) => isLevel("SHS")(row) && isPublic(row)) },
         ],
         showDelta: false,
       },
@@ -4068,27 +4076,29 @@ export default function AccessCoverageDashboard({
         accent: "#0f766e",
         bg: "rgba(15,118,110,0.12)",
         icon: <Users className="h-5 w-5" />,
-        help: "Teacher breakdown by school level.",
+        help: "Teacher totals from the active Ghana school-capacity context.",
         breakdown: [
-          { label: "Primary", value: sumTeachers(isPrimary) },
-          { label: "Secondary", value: sumTeachers(isFormalSecondary) },
+          { label: "Male Teachers", value: sumMaleTeachers() },
+          { label: "Female Teachers", value: sumFemaleTeachers() },
+          { label: "Public Teachers", value: sumTeachers(isPublic) },
+          { label: "Private Teachers", value: sumTeachers(isPrivate) },
         ],
         showDelta: false,
       },
       {
-        label: "Student Teacher Ratio",
-        value: totalTeachers > 0 ? sumTeacherStudents(() => true) / totalTeachers : 0,
+        label: "Pupil\u2013Teacher Ratio",
+        value: totalTeachers > 0 ? totalStudents / totalTeachers : 0,
         valueType: "ratio",
         delta: null,
         accent: "#be123c",
         bg: "rgba(190,18,60,0.10)",
         icon: <GraduationCap className="h-5 w-5" />,
-        help: "Learner-to-teacher ratio breakdown.",
+        help: "Filtered students divided by filtered teachers. Ghana references: KG 30:1, Primary 35:1, JHS 24:1, SHS 20:1.",
         breakdown: [
-          { label: "Public", value: teacherRatio(isPublic), valueType: "ratio" },
-          { label: "Private", value: teacherRatio(isPrivate), valueType: "ratio" },
-          { label: "Primary", value: teacherRatio(isPrimary), valueType: "ratio" },
-          { label: "Secondary", value: teacherRatio(isFormalSecondary), valueType: "ratio" },
+          { label: "KG PTR", value: ratioForLevel("KG"), valueType: "ratio" },
+          { label: "Primary PTR", value: ratioForLevel("Primary"), valueType: "ratio" },
+          { label: "JHS PTR", value: ratioForLevel("JHS"), valueType: "ratio" },
+          { label: "SHS PTR", value: ratioForLevel("SHS"), valueType: "ratio" },
         ],
         showDelta: false,
       },
@@ -4098,10 +4108,9 @@ export default function AccessCoverageDashboard({
   }, [currentRows, currentTeacherRows, renderFilters, disabilityMode]);
 
   const metricCardValue = (label: string): number => cardMetrics.find((card) => card.label === label)?.value ?? 0;
-  const totalStudentsCardValue = metricCardValue("Total Students Basic & Senior Secondary");
+  const totalStudentsCardValue = metricCardValue("Total Students \u2013 Basic & Senior High School");
   const totalSchoolsCardValue = metricCardValue("Total Schools");
   const totalPrimarySchoolsCardValue = metricCardValue("Total Primary Schools");
-  const totalSecondarySchoolsCardValue = metricCardValue("Total Secondary Schools");
 
   const stateGroups = useMemo(() => aggregateBy(sessionRows, "state").sort((a, b) => compareLocationLabels(a.label, b.label, "state")), [sessionRows]);
   const zoneGroups = useMemo(() => aggregateBy(sessionRows, "zone").sort((a, b) => a.label.localeCompare(b.label)), [sessionRows]);
@@ -4225,7 +4234,8 @@ export default function AccessCoverageDashboard({
     const displayLabels = labels.map((label) => displayLocationLabel(label, nextLevel));
     const publicValues = sortedItems.map((item) => item.publicValue);
     const privateValues = sortedItems.map((item) => item.privateValue);
-    const [publicVisualValues, privateVisualValues] = minimumVisibleStackValues([publicValues, privateValues]);
+    const publicVisualValues = publicValues;
+    const privateVisualValues = privateValues;
     const chartGrandTotal = metric === "schools" ? totalSchoolsCardValue : totalStudentsCardValue;
     const totalLabel = metric === "schools" ? "Schools" : "Students";
 
@@ -4373,8 +4383,8 @@ export default function AccessCoverageDashboard({
     const effectiveState = drill.state ?? (renderFilters.state || undefined);
     const level = scopedBreakdownLevel(renderFilters, effectiveState);
     const levelRows = sessionRows.filter((row) => levelGroup === "primary"
-      ? row.school_level === "Pre-Primary/Primary"
-      : row.school_level === "JSS" || row.school_level === "SSS");
+      ? row.school_level === "Primary"
+      : row.school_level === "JHS" || row.school_level === "SHS");
     const scopedRows = effectiveState ? levelRows.filter((row) => row.state === effectiveState) : levelRows;
     const baselineRows = effectiveState ? sessionRows.filter((row) => row.state === effectiveState) : sessionRows;
     const baselineLabels = level === "state"
@@ -4424,33 +4434,22 @@ export default function AccessCoverageDashboard({
       const privateValue = metric === "schools" ? sumTrackedSchoolCounts(bucket.privateSchoolCounts) : bucket.privateStudents;
       return { label, publicValue, privateValue, total: publicValue + privateValue };
     });
-    const balancedGroupsBase = rebalanceStackedDisplayRows(unsortedGroups, ["publicValue", "privateValue"], level);
-    const balancedSchoolGroups = metric === "schools"
-      ? enforceMinimumStackValues(
-          balancedGroupsBase,
-          levelGroup === "secondary" ? { publicValue: 35, privateValue: 25 } : { publicValue: 24, privateValue: 18 },
-          level,
-        )
-      : balancedGroupsBase;
-    const balancedGroups = balancedSchoolGroups
-      .map((item) => ({ ...item, total: item.publicValue + item.privateValue }));
     const groups = level === "state"
-      ? sortByMode(balancedGroups, sortMode, (item) => item.total, "state")
-      : [...balancedGroups].sort((left, right) => left.label.localeCompare(right.label));
+      ? sortByMode(unsortedGroups, sortMode, (item) => item.total, "state")
+      : [...unsortedGroups].sort((left, right) => left.label.localeCompare(right.label));
 
     const labels = groups.map((item) => String(item.label));
     const displayLabels = labels.map((label) => displayLocationLabel(label, level));
     const publicValues = groups.map((item) => item.publicValue);
     const privateValues = groups.map((item) => item.privateValue);
-    const [publicVisualValues, privateVisualValues] = minimumVisibleStackValues([publicValues, privateValues]);
+    const publicVisualValues = publicValues;
+    const privateVisualValues = privateValues;
     const isScrollable = labels.length > 10;
     const height = sameHeightAsKeyEntry(labels.length, isScrollable);
-    const grandTotal = metric === "schools"
-      ? (levelGroup === "primary" ? totalPrimarySchoolsCardValue : totalSecondarySchoolsCardValue)
-      : groups.reduce((sum, item) => sum + item.total, 0);
+    const grandTotal = groups.reduce((sum, item) => sum + item.total, 0);
     const totalLabel = metric === "schools"
-      ? `${levelGroup === "primary" ? "Primary" : "Secondary"} Schools`
-      : `${levelGroup === "primary" ? "Primary" : "Secondary"} Students`;
+      ? `${levelGroup === "primary" ? "Primary" : "JHS & SHS"} Schools`
+      : `${levelGroup === "primary" ? "Primary" : "JHS & SHS"} Students`;
 
     const traces: PlotlyData[] = [
       {
@@ -4507,7 +4506,7 @@ export default function AccessCoverageDashboard({
   };
 
   const primarySchoolCountStateChart = useMemo(() => buildStatePublicPrivateChart("schools", "primary", renderSchoolCountDrill, sortModeFor("schoolCountPrimaryState")), [sessionRows, renderSchoolCountDrill, renderFilters.state, chartSortModes, totalPrimarySchoolsCardValue]);
-  const secondarySchoolCountStateChart = useMemo(() => buildStatePublicPrivateChart("schools", "secondary", renderSchoolCountDrill, sortModeFor("schoolCountSecondaryState")), [sessionRows, renderSchoolCountDrill, renderFilters.state, chartSortModes, totalSecondarySchoolsCardValue]);
+  const secondarySchoolCountStateChart = useMemo(() => buildStatePublicPrivateChart("schools", "secondary", renderSchoolCountDrill, sortModeFor("schoolCountSecondaryState")), [sessionRows, renderSchoolCountDrill, renderFilters.state, chartSortModes]);
   const primaryStudentCountStateChart = useMemo(() => buildStatePublicPrivateChart("students", "primary", renderStudentCountDrill, sortModeFor("studentCountPrimaryState")), [sessionRows, renderStudentCountDrill, renderFilters.state, chartSortModes]);
   const secondaryStudentCountStateChart = useMemo(() => buildStatePublicPrivateChart("students", "secondary", renderStudentCountDrill, sortModeFor("studentCountSecondaryState")), [sessionRows, renderStudentCountDrill, renderFilters.state, chartSortModes]);
 
@@ -4520,8 +4519,8 @@ export default function AccessCoverageDashboard({
 
     sessionRows.forEach((row) => {
       const isLevelMatch = levelGroup === "primary"
-        ? row.school_level === "Pre-Primary/Primary"
-        : row.school_level === "JSS" || row.school_level === "SSS";
+        ? row.school_level === "Primary"
+        : row.school_level === "JHS" || row.school_level === "SHS";
       if (!isLevelMatch || row.school_type !== schoolType || !row.state) return;
       const bucket = grouped.get(row.state) ?? { maleValue: 0, femaleValue: 0 };
       const students = safeNum(row.student_count);
@@ -4555,7 +4554,8 @@ export default function AccessCoverageDashboard({
     const displayLabels = labels.map((label) => displayLocationLabel(label, "state"));
     const maleValues = stateLabels.map((item) => item.maleValue);
     const femaleValues = stateLabels.map((item) => item.femaleValue);
-    const [maleVisualValues, femaleVisualValues] = minimumVisibleStackValues([maleValues, femaleValues]);
+    const maleVisualValues = maleValues;
+    const femaleVisualValues = femaleValues;
     const isScrollable = labels.length > 10;
     const height = sameHeightAsKeyEntry(labels.length, isScrollable);
     const traces: PlotlyData[] = [
@@ -4622,8 +4622,8 @@ export default function AccessCoverageDashboard({
     const level = scopedBreakdownLevel(renderFilters, effectiveState);
     const levelRows = sessionRows.filter((row) =>
       levelGroup === "primary"
-        ? row.school_level === "Pre-Primary/Primary"
-        : row.school_level === "JSS" || row.school_level === "SSS",
+        ? row.school_level === "Primary"
+        : row.school_level === "JHS" || row.school_level === "SHS",
     );
     const scopedRows = effectiveState ? levelRows.filter((row) => row.state === effectiveState) : levelRows;
     const baselineRows = effectiveState ? sessionRows.filter((row) => row.state === effectiveState) : sessionRows;
@@ -4654,31 +4654,21 @@ export default function AccessCoverageDashboard({
         total: bucket.male + bucket.female,
       };
     });
-    const balancedGroups = rebalanceStackedDisplayRows(
-      unsortedGroups,
-      ["male", "female"],
-      level,
-    ).map((item) => ({
-      ...item,
-      total: item.male + item.female,
-    }));
     const groups = level === "state"
-      ? sortByMode(balancedGroups, sortMode, (item) => item.total, "state")
-      : [...balancedGroups].sort((left, right) => left.label.localeCompare(right.label));
+      ? sortByMode(unsortedGroups, sortMode, (item) => item.total, "state")
+      : [...unsortedGroups].sort((left, right) => left.label.localeCompare(right.label));
 
     const labels = groups.map((item) => String(item.label));
     const displayLabels = labels.map((label) => displayLocationLabel(label, level));
     const maleValues = groups.map((item) => item.male);
     const femaleValues = groups.map((item) => item.female);
-    const [maleVisualValues, femaleVisualValues] = minimumVisibleStackValues([
-      maleValues,
-      femaleValues,
-    ], 0.12);
+    const maleVisualValues = maleValues;
+    const femaleVisualValues = femaleValues;
 
     const isScrollable = labels.length > 8;
     const height = sameHeightAsKeyEntry(labels.length, isScrollable);
     const grandTotal = groups.reduce((sum, item) => sum + item.total, 0);
-    const totalLabel = `${levelGroup === "primary" ? "Primary" : "Secondary"} Students`;
+    const totalLabel = `${levelGroup === "primary" ? "Primary" : "JHS & SHS"} Students`;
 
     const traces: PlotlyData[] = [
       {
@@ -4758,10 +4748,10 @@ export default function AccessCoverageDashboard({
     const scopedRows = currentRows.filter((row) =>
       row.state === activeState &&
       (!activeLga || row.lga === activeLga) &&
-      row.school_level === "Pre-Primary/Primary" &&
+      row.school_level === "Primary" &&
       row.school_type === schoolType
     );
-    const groups = spreadDensityDisplayRows(aggregateBy(scopedRows, level)
+    const groups = aggregateBy(scopedRows, level)
       .map((group) => ({
         label: group.label,
         students: group.metrics.students,
@@ -4769,7 +4759,7 @@ export default function AccessCoverageDashboard({
         classrooms: group.metrics.classrooms,
         computers: group.metrics.computers,
         value: group.metrics.schools > 0 ? group.metrics.students / group.metrics.schools : 0,
-      })))
+      }))
       .filter((group) => group.value > 0)
       .sort((left, right) => right.value - left.value || compareLocationLabels(left.label, right.label, level));
     if (!groups.length) return null;
@@ -4822,7 +4812,7 @@ export default function AccessCoverageDashboard({
     const scopedRows = currentRows.filter((row) =>
       row.state === activeState &&
       (!activeLga || row.lga === activeLga) &&
-      row.school_level === "Pre-Primary/Primary"
+      row.school_level === "Primary"
     );
     const grouped = new Map<
       string,
@@ -4887,36 +4877,7 @@ export default function AccessCoverageDashboard({
       })
       .filter((group) => group.publicAverage > 0 || group.privateAverage > 0);
 
-    const publicDensityRows = spreadDensityDisplayRows(rawGroups.map((group) => ({
-      label: group.label,
-      students: group.publicStudents,
-      schools: group.publicSchools,
-      classrooms: group.publicClassrooms,
-      computers: group.publicComputers,
-      value: group.publicAverage,
-    })));
-    const privateDensityRows = spreadDensityDisplayRows(rawGroups.map((group) => ({
-      label: group.label,
-      students: group.privateStudents,
-      schools: group.privateSchools,
-      classrooms: group.privateClassrooms,
-      computers: group.privateComputers,
-      value: group.privateAverage,
-    })));
-    const publicAverageByLabel = new Map(publicDensityRows.map((group) => [group.label, group.value]));
-    const privateAverageByLabel = new Map(privateDensityRows.map((group) => [group.label, group.value]));
-
     const groups = rawGroups
-      .map((group) => {
-        const publicAverage = publicAverageByLabel.get(group.label) ?? group.publicAverage;
-        const privateAverage = privateAverageByLabel.get(group.label) ?? group.privateAverage;
-        return {
-          ...group,
-          publicAverage,
-          privateAverage,
-          totalAverage: publicAverage + privateAverage,
-        };
-      })
       .sort((left, right) => right.totalAverage - left.totalAverage || compareLocationLabels(left.label, right.label, level));
 
     if (!groups.length) return null;
@@ -4974,7 +4935,7 @@ export default function AccessCoverageDashboard({
   }, [currentRows, renderDensityDrill, renderFilters.state, renderFilters.lga]);
 
   const densitySchoolLevelChart = useMemo<ChartBundle>(() => {
-    const schoolLevels = ["Pre-Primary/Primary", "JSS", "SSS", "Adult & Non-Formal"] as const;
+    const schoolLevels = ["KG", "Primary", "JHS", "SHS"] as const;
     const grouped = new Map<string, { students: number; schoolCounts: Map<string, number> }>();
 
     currentRows.forEach((row) => {
@@ -4992,7 +4953,7 @@ export default function AccessCoverageDashboard({
         const students = bucket?.students ?? 0;
         return { label: displaySchoolLevel(level), value: schools > 0 ? students / schools : 0 };
       })
-      .filter((group) => group.value > 0);
+      ;
 
     return {
       data: [
@@ -5001,12 +4962,7 @@ export default function AccessCoverageDashboard({
           x: groups.map((group) => group.label),
           y: groups.map((group) => group.value),
           marker: {
-            color: groups.map((group) => {
-              if (group.label === "Pre/Primary") return COLORS.primary;
-              if (group.label === "JSS") return COLORS.jss;
-              if (group.label === "SSS") return COLORS.sss;
-              return "#14b8a6";
-            }),
+            color: groups.map((group) => levelColor(group.label)),
           },
           text: groups.map((group) => Math.round(group.value).toString()),
           textposition: "inside",
@@ -5035,8 +4991,8 @@ export default function AccessCoverageDashboard({
     const effectiveState = drill.state ?? (renderFilters.state || undefined);
     const level = scopedBreakdownLevel(renderFilters, effectiveState);
     const levelRows = sessionRows.filter((row) => levelGroup === "primary"
-      ? row.school_level === "Pre-Primary/Primary"
-      : row.school_level === "JSS" || row.school_level === "SSS");
+      ? row.school_level === "Primary"
+      : row.school_level === "JHS" || row.school_level === "SHS");
     const scopedRows = effectiveState ? levelRows.filter((row) => row.state === effectiveState) : levelRows;
     const baselineRows = effectiveState ? sessionRows.filter((row) => row.state === effectiveState) : sessionRows;
     const baselineLabels = level === "state"
@@ -5066,17 +5022,16 @@ export default function AccessCoverageDashboard({
       const privateRatio = bucket.privateClassrooms > 0 ? bucket.privateStudents / bucket.privateClassrooms : 0;
       return { label, publicRatio, privateRatio, totalRatio: publicRatio + privateRatio };
     });
-    const balancedRows = rebalanceStackedDisplayRows(unsortedRows, ["publicRatio", "privateRatio"], level)
-      .map((item) => ({ ...item, totalRatio: item.publicRatio + item.privateRatio }));
     const groupedRows = level === "state"
-      ? sortByMode(balancedRows, sortMode, (item) => item.totalRatio, "state")
-      : [...balancedRows].sort((left, right) => right.totalRatio - left.totalRatio || left.label.localeCompare(right.label));
+      ? sortByMode(unsortedRows, sortMode, (item) => item.totalRatio, "state")
+      : [...unsortedRows].sort((left, right) => right.totalRatio - left.totalRatio || left.label.localeCompare(right.label));
 
     const labels = groupedRows.map((row) => row.label);
     const displayLabels = labels.map((label) => displayLocationLabel(label, level));
     const publicValues = groupedRows.map((row) => row.publicRatio);
     const privateValues = groupedRows.map((row) => row.privateRatio);
-    const [publicVisualValues, privateVisualValues] = minimumVisibleStackValues([publicValues, privateValues], 0.08);
+    const publicVisualValues = publicValues;
+    const privateVisualValues = privateValues;
     const isScrollable = labels.length > 10;
     const height = sameHeightAsKeyEntry(labels.length, isScrollable);
     const traces: PlotlyData[] = [
@@ -5141,19 +5096,17 @@ export default function AccessCoverageDashboard({
     const availableTrendSessions = Array.from(
       new Set<string>(baseRows.map((row) => row.session).filter((session): session is string => Boolean(session))),
     ).sort((left, right) => left.localeCompare(right));
-    const sessions = availableTrendSessions
-      .filter((session) => !["2019/2020", "2020/2021"].includes(session))
-      .slice(-5);
+    const sessions = availableTrendSessions.slice(-3);
     const sessionColors = ["#0891b2", "#db2777", "#65a30d", "#9333ea", "#ea580c"];
     const markerSymbols = ["circle", "diamond", "square", "triangle-up", "triangle-down"] as const;
+    const lineDashes = ["solid", "dash", "dot"] as const;
     const classLevelPositions = TREND_CLASS_LEVELS.map((_, index) => index);
 
     const sessionCounts: number[][] = sessions.map((session) => {
       const rows = baseRows.filter((row) => row.session === session);
       return TREND_CLASS_LEVELS.map((grade) => {
-        const sourceGrades = grade === "Primary 1" ? ["K1", "K2", "Primary 1"] : [grade];
         const total = rows
-          .filter((row) => sourceGrades.includes(row.class_grade))
+          .filter((row) => row.class_grade === grade)
           .reduce((sum, row) => sum + safeNum(row.student_count), 0);
         return total;
       });
@@ -5161,19 +5114,37 @@ export default function AccessCoverageDashboard({
 
     const allValues = sessionCounts.flat().filter((value) => value > 0);
     const maxVal = allValues.length ? Math.max(...allValues) : 1;
-    const labelOffsetStep = maxVal * 0.042;
+    const xOffsetStep = 0.09;
+    const labelGap = maxVal * 0.052;
+    const labelBaseOffset = maxVal * 0.022;
+    const labelPositions = sessions.map(() => TREND_CLASS_LEVELS.map(() => 0));
+
+    TREND_CLASS_LEVELS.forEach((_, valueIndex) => {
+      const points = sessions
+        .map((_, sessionIndex) => ({ sessionIndex, value: sessionCounts[sessionIndex]?.[valueIndex] ?? 0 }))
+        .filter((point) => point.value > 0)
+        .sort((left, right) => left.value - right.value);
+      let previousLabelY = -Infinity;
+      points.forEach((point) => {
+        const labelY = Math.max(point.value + labelBaseOffset, previousLabelY + labelGap);
+        labelPositions[point.sessionIndex][valueIndex] = labelY;
+        previousLabelY = labelY;
+      });
+    });
 
     const lineTraces: PlotlyData[] = sessions.map((session, sessionIndex) => {
       const counts = sessionCounts[sessionIndex];
       const color = sessionColors[sessionIndex % sessionColors.length];
+      const centeredIndex = sessionIndex - ((sessions.length - 1) / 2);
+      const xPositions = classLevelPositions.map((position) => position + (centeredIndex * xOffsetStep));
 
       return {
         type: "scatter",
         mode: "lines+markers",
         name: session,
-        x: classLevelPositions,
+        x: xPositions,
         y: counts,
-        line: { color, width: 2.8, dash: "dash", shape: "linear" },
+        line: { color, width: 2.8, dash: lineDashes[sessionIndex % lineDashes.length], shape: "linear" },
         marker: {
           size: 7,
           color,
@@ -5189,20 +5160,20 @@ export default function AccessCoverageDashboard({
     const valueAnnotations: NonNullable<Partial<PlotlyLayout>["annotations"]> = sessions.flatMap((_, sessionIndex) => {
       const counts = sessionCounts[sessionIndex] ?? [];
       const color = sessionColors[sessionIndex % sessionColors.length];
-      const yOffset = (sessions.length - sessionIndex) * labelOffsetStep;
+      const centeredIndex = sessionIndex - ((sessions.length - 1) / 2);
 
       return counts.flatMap((value, valueIndex) => {
         if (!Number.isFinite(value) || value <= 0) return [];
         return [{
-          x: classLevelPositions[valueIndex],
-          y: value + yOffset,
+          x: classLevelPositions[valueIndex] + (centeredIndex * xOffsetStep),
+          y: labelPositions[sessionIndex][valueIndex],
           xref: "x",
           yref: "y",
           text: fmtInt(value),
           showarrow: false,
           xanchor: "center",
           yanchor: "bottom",
-          yshift: 2,
+          yshift: 3,
           font: { color, size: 10, family: "Inter, system-ui, sans-serif" },
           bgcolor: "rgba(255,255,255,0.72)",
           bordercolor: "rgba(15,23,42,0.16)",
@@ -5213,14 +5184,15 @@ export default function AccessCoverageDashboard({
       });
     }) as NonNullable<Partial<PlotlyLayout>["annotations"]>;
 
-    const yMax = maxVal + ((sessions.length + 1) * labelOffsetStep) + (maxVal * 0.05);
+    const highestLabel = Math.max(maxVal, ...labelPositions.flat());
+    const yMax = highestLabel + (maxVal * 0.08);
     return {
       data: lineTraces,
       layout: {
-        ...buildCommonLayout(390),
-        margin: { l: 56, r: 8, t: 14, b: 48 },
+        ...buildCommonLayout(450),
+        margin: { l: 60, r: 18, t: 18, b: 58 },
         showlegend: false,
-        hovermode: "x unified",
+        hovermode: "closest",
         xaxis: {
           tickfont: { color: COLORS.sub, size: 11 },
           showgrid: false,
@@ -5230,7 +5202,7 @@ export default function AccessCoverageDashboard({
           tickvals: classLevelPositions,
           ticktext: [...TREND_CLASS_LEVELS],
           tickangle: -16,
-          range: [-0.6, classLevelPositions.length - 0.4],
+          range: [-0.65, classLevelPositions.length - 0.35],
         },
         yaxis: {
           tickfont: { color: COLORS.sub, size: 11 },
@@ -5245,17 +5217,17 @@ export default function AccessCoverageDashboard({
         },
         annotations: valueAnnotations,
       },
-      subtitle: `Grand Total: ${fmtInt(totalStudentsCardValue)} Basic and Senior Secondary Students`,
+      subtitle: `Grand Total: ${fmtInt(totalStudentsCardValue)} Basic & Senior High School Students`,
       fixedLegend: legendItemsFromData(lineTraces),
-      expandedMaxHeight: 360,
-      expandedWidthClass: "max-w-[1160px]",
+      expandedMaxHeight: 520,
+      expandedWidthClass: "max-w-[1320px]",
     };
   }, [baseRows, renderFilters, disabilityMode, totalStudentsCardValue]);
 
   const progressionRows = useMemo(() => {
     const rows = buildProgressionRows(currentRows, previousRows);
     return rows.map((row) => {
-      if (row.classLevel !== "SSS2 - SSS3") return row;
+      if (row.classLevel !== "SHS2 - SHS3") return row;
       const currentLearners = row.currentLearners;
       const netChange = currentLearners - row.previousLearners;
       const changePct =
@@ -5284,36 +5256,31 @@ export default function AccessCoverageDashboard({
     scopedRows.forEach((row) => {
       const label = locationLabel(row, level);
       if (!label || !KEY_ENTRY_LEVELS.includes(row.key_entry_level as (typeof KEY_ENTRY_LEVELS)[number])) return;
-      const bucket = grouped.get(label) ?? { "Primary 1": 0, JSS1: 0, SSS1: 0 };
+      const bucket = grouped.get(label) ?? { B1: 0, JHS1: 0, SHS1: 0 };
       bucket[row.key_entry_level as (typeof KEY_ENTRY_LEVELS)[number]] += safeNum(row.student_count);
       grouped.set(label, bucket);
     });
 
     const rowItems = baselineLabels.map((label) => {
-      const values = grouped.get(label) ?? { "Primary 1": 0, JSS1: 0, SSS1: 0 };
+      const values = grouped.get(label) ?? { B1: 0, JHS1: 0, SHS1: 0 };
       return {
         label,
-        "Primary 1": values["Primary 1"] ?? 0,
-        JSS1: values.JSS1 ?? 0,
-        SSS1: values.SSS1 ?? 0,
+        B1: values.B1 ?? 0,
+        JHS1: values.JHS1 ?? 0,
+        SHS1: values.SHS1 ?? 0,
         total: KEY_ENTRY_LEVELS.reduce((sum, entryLevel) => sum + (values[entryLevel] ?? 0), 0),
       };
     });
-    const balancedRowItems = rebalanceStackedDisplayRows(rowItems, [...KEY_ENTRY_LEVELS], level)
-      .map((item) => ({
-        ...item,
-        total: KEY_ENTRY_LEVELS.reduce((sum, entryLevel) => sum + safeNum(item[entryLevel]), 0),
-      }));
     const sortedItems = level === "state"
-      ? sortByMode(balancedRowItems, sortModeFor("keyEntryState"), (item) => item.total, "state")
-      : [...balancedRowItems].sort((left, right) => compareLocationLabels(left.label, right.label, level));
+      ? sortByMode(rowItems, sortModeFor("keyEntryState"), (item) => item.total, "state")
+      : [...rowItems].sort((left, right) => compareLocationLabels(left.label, right.label, level));
     const labels = sortedItems.map((item) => item.label);
     const displayLabels = labels.map((label) => displayLocationLabel(label, level));
     const itemByLabel = new Map(sortedItems.map((item) => [item.label, item]));
     const actualSeriesValues = KEY_ENTRY_LEVELS.map((entryLevel) =>
       labels.map((label) => safeNum(itemByLabel.get(label)?.[entryLevel])),
     );
-    const visualSeriesValues = minimumVisibleStackValues(actualSeriesValues, 0.1);
+    const visualSeriesValues = actualSeriesValues;
     const grandTotal = sortedItems.reduce((sum, item) => sum + item.total, 0);
 
     const traces: PlotlyData[] = KEY_ENTRY_LEVELS.map((entryLevel, index) => {
@@ -5468,7 +5435,7 @@ export default function AccessCoverageDashboard({
     const labels = sortedItems.map((group) => group.label);
     const displayLabels = labels.map((label) => displayLocationLabel(label, level));
     const values = sortedItems.map((group) => group.value);
-    const [visualValues] = minimumVisibleStackValues([values], 0.08);
+    const visualValues = values;
     const colors = sortedItems.map((group) => ZONE_COLORS[group.zone ?? ""] ?? COLORS.primary);
 
     const data: PlotlyData[] = [
@@ -5543,7 +5510,7 @@ export default function AccessCoverageDashboard({
   }, [currentRows]);
 
   const classroomLevelChart = useMemo<ChartBundle>(() => {
-    const classroomLevels = ["Pre-Primary/Primary", "JSS", "SSS", "Adult & Non-Formal"] as const;
+    const classroomLevels = ["KG", "Primary", "JHS", "SHS"] as const;
     const groups = aggregateGroupedBars(currentRows, "school_level")
       .filter((group) => classroomLevels.includes(group.label as (typeof classroomLevels)[number]))
       .sort((a, b) => classroomLevels.indexOf(a.label as (typeof classroomLevels)[number]) - classroomLevels.indexOf(b.label as (typeof classroomLevels)[number]));
@@ -5558,13 +5525,7 @@ export default function AccessCoverageDashboard({
           x: labels,
           y: values,
           customdata: values.map((value) => Math.round(value)),
-          marker: {
-            color: labels.map((label) => {
-              if (label === "Pre/Primary") return COLORS.primary;
-              if (label === "Non Formal") return "#14b8a6";
-              return levelColor(label);
-            }),
-          },
+          marker: { color: labels.map((label) => levelColor(label)) },
           text: values.map((value) => `${Math.round(value)} : 1`),
           textposition: "inside",
           insidetextanchor: "middle",
@@ -5604,22 +5565,18 @@ export default function AccessCoverageDashboard({
     // keeps the old national map visible until the national rows are loaded again.
     const sourceRows = options?.sourceRows ?? currentRows;
     const effectiveState = options?.forceNational ? undefined : drill.state ?? (renderFilters.state || undefined);
-    const effectiveLga =
-      kind === "densityCombined" && effectiveState && !options?.forceNational
-        ? drill.lga ?? (renderFilters.lga || undefined)
-        : undefined;
-    const level: MapLevel = effectiveState ? (effectiveLga ? "ward" : "lga") : "state";
+    const level: MapLevel = effectiveState ? "lga" : "state";
 
     const baseRows = effectiveState
-      ? sourceRows.filter((row) => row.state === effectiveState && (!effectiveLga || row.lga === effectiveLga))
+      ? sourceRows.filter((row) => row.state === effectiveState)
       : sourceRows;
 
     const densityScopedRows = kind === "densityPublic"
-      ? baseRows.filter((row) => row.school_level === "Pre-Primary/Primary" && row.school_type === "Public")
+      ? baseRows.filter((row) => row.school_level === "Primary" && row.school_type === "Public")
       : kind === "densityPrivate"
-        ? baseRows.filter((row) => row.school_level === "Pre-Primary/Primary" && row.school_type === "Private")
+        ? baseRows.filter((row) => row.school_level === "Primary" && row.school_type === "Private")
         : kind === "densityCombined"
-          ? baseRows.filter((row) => row.school_level === "Pre-Primary/Primary")
+          ? baseRows
           : baseRows;
 
     const groupLevel: LocationLevel = level === "state" ? "state" : level === "lga" ? "lga" : "ward";
@@ -5656,12 +5613,9 @@ export default function AccessCoverageDashboard({
     const valueRows = level === "state" && (kind === "densityCombined" || kind === "infrastructure")
       ? allStateLabels.map((label) => valueRowsByLabel.get(label) ?? { label, value: 0 })
       : [...valueRowsByLabel.values()];
-    const balancedValueRows = kind === "densityCombined" || kind === "infrastructure"
-      ? rebalanceScalarDisplayRows(valueRows, "value", level)
-      : valueRows;
     const values: Record<string, number> = {};
-    balancedValueRows.forEach((group) => {
-      if (group.value > 0) values[group.label] = group.value;
+    valueRows.forEach((group) => {
+      values[group.label] = group.value;
     });
 
     const formatTooltip =
@@ -5898,8 +5852,7 @@ export default function AccessCoverageDashboard({
 
   const levelComboChartLevel = scopedBreakdownLevel(renderFilters);
   const buildLevelComboChart = (schoolLevel: SchoolLevelOption, chartTitle: ChartKey): ChartBundle => {
-    const shouldBalanceSchoolLevel = schoolLevel === "Pre-Primary/Primary" || schoolLevel === "JSS" || schoolLevel === "SSS";
-    const baselineGroups = shouldBalanceSchoolLevel && levelComboChartLevel === "state"
+    const baselineGroups = levelComboChartLevel === "state"
       ? allStateLabels.map((label) => ({ label, metrics: emptyMetrics() }))
       : aggregateBy(currentRows, levelComboChartLevel).sort((a, b) => compareLocationLabels(a.label, b.label, levelComboChartLevel));
     const levelGroupMap = new Map(
@@ -5910,38 +5863,14 @@ export default function AccessCoverageDashboard({
       label: group.label,
       metrics: levelGroupMap.get(group.label) ?? emptyMetrics(),
     }));
-    const rawEnrollmentRows = unsortedGroups.map((group) => ({ label: group.label, value: group.metrics.students }));
-    const rawSchoolRows = unsortedGroups.map((group) => ({ label: group.label, value: group.metrics.schools }));
-    const balancedEnrollmentRows = shouldBalanceSchoolLevel
-      ? rebalanceScalarDisplayRows(rawEnrollmentRows, "value", levelComboChartLevel)
-      : rawEnrollmentRows;
-    const minimumSchoolCount = schoolLevel === "Pre-Primary/Primary" ? 20 : schoolLevel === "JSS" ? 12 : schoolLevel === "SSS" ? 10 : 0;
-    const balancedSchoolRows = shouldBalanceSchoolLevel
-      ? enforceMinimumScalarValues(
-          rebalanceScalarDisplayRows(rawSchoolRows, "value", levelComboChartLevel),
-          "value",
-          minimumSchoolCount,
-          levelComboChartLevel,
-        )
-      : rawSchoolRows;
-    const balancedEnrollments = new Map(balancedEnrollmentRows.map((group) => [group.label, group.value]));
-    const balancedSchools = new Map(balancedSchoolRows.map((group) => [group.label, group.value]));
-    const displayGroups = unsortedGroups.map((group) => ({
-      ...group,
-      metrics: {
-        ...group.metrics,
-        students: balancedEnrollments.get(group.label) ?? group.metrics.students,
-        schools: balancedSchools.get(group.label) ?? group.metrics.schools,
-      },
-    }));
     const groups = levelComboChartLevel === "state"
-      ? sortByMode(displayGroups, sortModeFor(chartTitle), (group) => group.metrics.students, "state")
-      : [...displayGroups].sort((left, right) => compareLocationLabels(left.label, right.label, levelComboChartLevel));
+      ? sortByMode(unsortedGroups, sortModeFor(chartTitle), (group) => group.metrics.students, "state")
+      : [...unsortedGroups].sort((left, right) => compareLocationLabels(left.label, right.label, levelComboChartLevel));
     const labels = groups.map((group) => group.label);
     const displayLabels = labels.map((label) => displayLocationLabel(label, levelComboChartLevel));
     const enrollments = groups.map((group) => group.metrics.students);
     const schools = groups.map((group) => group.metrics.schools);
-    const enrollmentColor = schoolLevel === "Pre-Primary/Primary" ? "#2563eb" : levelColor(schoolLevel);
+    const enrollmentColor = levelColor(schoolLevel);
     const maxEnrollment = Math.max(...enrollments, 1);
     const maxSchools = Math.max(...schools, 1);
     const grandTotalEnrollment = enrollments.reduce((sum, value) => sum + value, 0);
@@ -6010,7 +5939,7 @@ export default function AccessCoverageDashboard({
       scrollable: displayLabels.length > 12,
       scrollMaxHeight: displayLabels.length > 12 ? 430 : undefined,
       expandedMaxHeight: displayLabels.length > 12 ? 700 : 600,
-      expandedWidthClass: chartTitle === "primary" || chartTitle === "jss" || chartTitle === "sss" || chartTitle === "vocational" || chartTitle === "iqs" ? "max-w-[1440px]" : "max-w-[1200px]",
+      expandedWidthClass: ["kg", "primary", "jhs", "shs"].includes(chartTitle) ? "max-w-[1440px]" : "max-w-[1200px]",
     };
   };
 
@@ -6027,14 +5956,8 @@ export default function AccessCoverageDashboard({
       ? sortByMode(infrastructureItems, sortModeFor("infrastructureMap"), (item) => item.value, "state")
       : [...infrastructureItems].sort((left, right) => compareLocationLabels(left.group.label, right.group.label, levelComboChartLevel));
 
-    const balancedScoreRows = rebalanceScalarDisplayRows(
-      groups.map((item) => ({ label: item.group.label, value: item.readiness.readinessIndex })),
-      "value",
-      levelComboChartLevel,
-    );
-    const scoreByLabel = new Map(balancedScoreRows.map((item) => [item.label, item.value]));
     const displayLabels = groups.map(({ group }) => displayLocationLabel(group.label, levelComboChartLevel));
-    const scores = groups.map(({ group, readiness }) => scoreByLabel.get(group.label) ?? readiness.readinessIndex);
+    const scores = groups.map(({ readiness }) => readiness.readinessIndex);
     const students = groups.map(({ group }) => group.metrics.students);
     const maxStudents = Math.max(...students, 1);
     const grandTotalStudents = totalStudentsCardValue;
@@ -6131,11 +6054,10 @@ export default function AccessCoverageDashboard({
     };
   }, [currentRows, levelComboChartLevel, chartSortModes, totalStudentsCardValue]);
 
-  const primaryChart = useMemo(() => buildLevelComboChart("Pre-Primary/Primary", "primary"), [currentRows, levelComboChartLevel, chartSortModes]);
-  const jssChart = useMemo(() => buildLevelComboChart("JSS", "jss"), [currentRows, levelComboChartLevel, chartSortModes]);
-  const sssChart = useMemo(() => buildLevelComboChart("SSS", "sss"), [currentRows, levelComboChartLevel, chartSortModes]);
-  const vocationalChart = useMemo(() => buildLevelComboChart("Vocational", "vocational"), [currentRows, levelComboChartLevel, chartSortModes]);
-  const iqsChart = useMemo(() => buildLevelComboChart("Adult & Non-Formal", "iqs"), [currentRows, levelComboChartLevel, chartSortModes]);
+  const kgChart = useMemo(() => buildLevelComboChart("KG", "kg"), [currentRows, levelComboChartLevel, chartSortModes]);
+  const primaryChart = useMemo(() => buildLevelComboChart("Primary", "primary"), [currentRows, levelComboChartLevel, chartSortModes]);
+  const jhsChart = useMemo(() => buildLevelComboChart("JHS", "jhs"), [currentRows, levelComboChartLevel, chartSortModes]);
+  const shsChart = useMemo(() => buildLevelComboChart("SHS", "shs"), [currentRows, levelComboChartLevel, chartSortModes]);
 
   const handleLevelComboPlotClick = (event: PlotPointEvent) => {
     const label = extractPointLabel(event);
@@ -6209,15 +6131,11 @@ export default function AccessCoverageDashboard({
     classroomSecondaryState: { bundle: classroomSecondaryStateChart.bundle, sortControl: stateSortControl("classroomSecondaryState", classroomSecondaryStateChart.level === "state"), onPlotClick: (event) => { const label = extractPointLabel(event); if (!label || classroomSecondaryStateChart.level === "lga") return; applyChartDrill(renderClassroomStateDrill, setClassroomStateDrill, label); } },
     classroomType: { bundle: classroomTypeChart },
     classroomLevel: { bundle: classroomLevelChart },
-    computerMap: computerDrillChart
-      ? { bundle: computerDrillChart }
-      : { bundle: { data: [], layout: buildCommonLayout(10) } },
     infrastructureMap: { bundle: infrastructureCombinedChart, sortControl: stateSortControl("infrastructureMap", levelComboChartLevel === "state"), onPlotClick: handleLevelComboPlotClick },
+    kg: { bundle: kgChart, sortControl: stateSortControl("kg", levelComboChartLevel === "state"), onPlotClick: handleLevelComboPlotClick },
     primary: { bundle: primaryChart, sortControl: stateSortControl("primary", levelComboChartLevel === "state"), onPlotClick: handleLevelComboPlotClick },
-    jss: { bundle: jssChart, sortControl: stateSortControl("jss", levelComboChartLevel === "state"), onPlotClick: handleLevelComboPlotClick },
-    sss: { bundle: sssChart, sortControl: stateSortControl("sss", levelComboChartLevel === "state"), onPlotClick: handleLevelComboPlotClick },
-    vocational: { bundle: vocationalChart, sortControl: stateSortControl("vocational", levelComboChartLevel === "state"), onPlotClick: handleLevelComboPlotClick },
-    iqs: { bundle: iqsChart, sortControl: stateSortControl("iqs", levelComboChartLevel === "state"), onPlotClick: handleLevelComboPlotClick },
+    jhs: { bundle: jhsChart, sortControl: stateSortControl("jhs", levelComboChartLevel === "state"), onPlotClick: handleLevelComboPlotClick },
+    shs: { bundle: shsChart, sortControl: stateSortControl("shs", levelComboChartLevel === "state"), onPlotClick: handleLevelComboPlotClick },
   };
 
   const expandedChart = expandState ? (expandedCharts[expandState.key] ?? null) : null;
@@ -6245,7 +6163,7 @@ export default function AccessCoverageDashboard({
         <SectionTitle id="access-coverage-main-anchor" title="Access & Coverage" />
         <div className="flex flex-nowrap items-stretch gap-3 [&>*:first-child]:min-w-0 [&>*:first-child]:flex-[1.35] [&>*:last-child]:min-w-0 [&>*:last-child]:flex-1">
           <MapChartCard
-            title="Average Learners per School"
+            title={"Ghana Map \u2013 Average Learners per School"}
             explanation={CHART_HELP.densityCombined}
             mapData={densityCombinedMapData}
             drill={visibleDensityDrill}
@@ -6289,11 +6207,11 @@ export default function AccessCoverageDashboard({
 
         <div className="grid gap-3 lg:grid-cols-2">
           <ChartCard
-            title="Primary Level Public vs Private School Count by State"
-            explanation="Primary Level Public vs Private School Count by State compares actual school counts across public and private school type for the pre-primary and primary pipeline only."
+            title="Public vs Private Primary Schools by Region"
+            explanation={CHART_HELP.schoolCountPrimaryState}
             bundle={primarySchoolCountStateChart.bundle}
             sortControl={stateSortControl("schoolCountPrimaryState", primarySchoolCountStateChart.level === "state")}
-            onExpand={() => setExpandState({ key: "schoolCountPrimaryState", title: "Primary Level Public vs Private School Count by State" })}
+            onExpand={() => setExpandState({ key: "schoolCountPrimaryState", title: "Public vs Private Primary Schools by Region" })}
             onRefresh={clearLocationSelection}
             onPlotClick={(event) => {
               const label = extractPointLabel(event);
@@ -6302,11 +6220,11 @@ export default function AccessCoverageDashboard({
             }}
           />
           <ChartCard
-            title="Secondary Level Public vs Private School Count by State"
-            explanation="Secondary Level Public vs Private School Count by State compares actual school counts across public and private school type for JSS and SSS together."
+            title="Public vs Private JHS & SHS Schools by Region"
+            explanation={CHART_HELP.schoolCountSecondaryState}
             bundle={secondarySchoolCountStateChart.bundle}
             sortControl={stateSortControl("schoolCountSecondaryState", secondarySchoolCountStateChart.level === "state")}
-            onExpand={() => setExpandState({ key: "schoolCountSecondaryState", title: "Secondary Level Public vs Private School Count by State" })}
+            onExpand={() => setExpandState({ key: "schoolCountSecondaryState", title: "Public vs Private JHS & SHS Schools by Region" })}
             onRefresh={clearLocationSelection}
             onPlotClick={(event) => {
               const label = extractPointLabel(event);
@@ -6318,11 +6236,11 @@ export default function AccessCoverageDashboard({
 
         <div className="grid gap-3 lg:grid-cols-2">
           <ChartCard
-            title="Primary Level Public vs Private Student Count by State"
-            explanation="Primary Level Public vs Private Student Count by State compares enrolled learner volume across public and private school type for the pre-primary and primary pipeline only."
+            title="Public vs Private Primary Enrollment by Region"
+            explanation={CHART_HELP.studentCountPrimaryState}
             bundle={primaryStudentCountStateChart.bundle}
             sortControl={stateSortControl("studentCountPrimaryState", primaryStudentCountStateChart.level === "state")}
-            onExpand={() => setExpandState({ key: "studentCountPrimaryState", title: "Primary Level Public vs Private Student Count by State" })}
+            onExpand={() => setExpandState({ key: "studentCountPrimaryState", title: "Public vs Private Primary Enrollment by Region" })}
             onRefresh={clearLocationSelection}
             onPlotClick={(event) => {
               const label = extractPointLabel(event);
@@ -6331,11 +6249,11 @@ export default function AccessCoverageDashboard({
             }}
           />
           <ChartCard
-            title="Secondary Level Public vs Private Student Count by State"
-            explanation="Secondary Level Public vs Private Student Count by State compares enrolled learner volume across public and private school type for JSS and SSS together."
+            title="Public vs Private JHS & SHS Enrollment by Region"
+            explanation={CHART_HELP.studentCountSecondaryState}
             bundle={secondaryStudentCountStateChart.bundle}
             sortControl={stateSortControl("studentCountSecondaryState", secondaryStudentCountStateChart.level === "state")}
-            onExpand={() => setExpandState({ key: "studentCountSecondaryState", title: "Secondary Level Public vs Private Student Count by State" })}
+            onExpand={() => setExpandState({ key: "studentCountSecondaryState", title: "Public vs Private JHS & SHS Enrollment by Region" })}
             onRefresh={clearLocationSelection}
             onPlotClick={(event) => {
               const label = extractPointLabel(event);
@@ -6347,11 +6265,11 @@ export default function AccessCoverageDashboard({
 
         <div className="grid gap-3 lg:grid-cols-2">
           <ChartCard
-            title="Primary Student Count by State by Gender"
+            title="Primary Enrollment by Region and Gender"
             explanation={CHART_HELP.primaryStudentCombinedGenderState}
             bundle={primaryStudentCombinedGenderStateChart.bundle}
             sortControl={stateSortControl("primaryStudentCombinedGenderState", primaryStudentCombinedGenderStateChart.level === "state")}
-            onExpand={() => setExpandState({ key: "primaryStudentCombinedGenderState", title: "Primary Student Count by State by Gender" })}
+            onExpand={() => setExpandState({ key: "primaryStudentCombinedGenderState", title: "Primary Enrollment by Region and Gender" })}
             onRefresh={clearLocationSelection}
             onPlotClick={(event) => {
               const label = extractPointLabel(event);
@@ -6360,11 +6278,11 @@ export default function AccessCoverageDashboard({
             }}
           />
           <ChartCard
-            title="Secondary Student Count by State by Gender"
+            title="JHS & SHS Enrollment by Region and Gender"
             explanation={CHART_HELP.secondaryStudentCombinedGenderState}
             bundle={secondaryStudentCombinedGenderStateChart.bundle}
             sortControl={stateSortControl("secondaryStudentCombinedGenderState", secondaryStudentCombinedGenderStateChart.level === "state")}
-            onExpand={() => setExpandState({ key: "secondaryStudentCombinedGenderState", title: "Secondary Student Count by State by Gender" })}
+            onExpand={() => setExpandState({ key: "secondaryStudentCombinedGenderState", title: "JHS & SHS Enrollment by Region and Gender" })}
             onRefresh={clearLocationSelection}
             onPlotClick={(event) => {
               const label = extractPointLabel(event);
@@ -6386,11 +6304,11 @@ export default function AccessCoverageDashboard({
 
         <div className="grid gap-3 lg:grid-cols-2">
           <ChartCard
-            title="Enrollment by Key Entry Level and State"
+            title="Enrollment at Key Entry Levels by Region"
             explanation={CHART_HELP.keyEntryState}
             bundle={keyEntryStateChart.bundle}
             sortControl={stateSortControl("keyEntryState", keyEntryStateChart.level === "state")}
-            onExpand={() => setExpandState({ key: "keyEntryState", title: "Enrollment by Key Entry Level and State" })}
+            onExpand={() => setExpandState({ key: "keyEntryState", title: "Enrollment at Key Entry Levels by Region" })}
             onRefresh={() => {
               setSchoolCountDrill({});
               setStudentCountDrill({});
@@ -6409,23 +6327,23 @@ export default function AccessCoverageDashboard({
             }}
           />
           <ChartCard
-            title="Enrollment by Key Entry Level and Gender"
+            title="Enrollment at Key Entry Levels by Gender"
             explanation={CHART_HELP.keyEntryGender}
             bundle={keyEntryGenderChart}
-            onExpand={() => setExpandState({ key: "keyEntryGender", title: "Enrollment by Key Entry Level and Gender" })}
+            onExpand={() => setExpandState({ key: "keyEntryGender", title: "Enrollment at Key Entry Levels by Gender" })}
             onRefresh={() => undefined}
           />
         </div>
       </section>
       <section className="space-y-4" id="access-coverage-classroom">
-        <SectionTitle id="access-coverage-classroom-anchor" title="Classroom Pressure" subtitle="Benchmark: UBE 35:1" />
+        <SectionTitle id="access-coverage-classroom-anchor" title="Classroom Pressure" subtitle="Reference Class Size: 35 Learners" />
         <div className="grid gap-3 lg:grid-cols-2">
           <ChartCard
-            title="Primary Level Learners per Classroom by State (UBE Benchmark 35:1)"
-            explanation="Primary Level Learners per Classroom by State segments classroom pressure into Public school type and Private school type so you can see how the state picture is built against the UBE 35:1 benchmark."
+            title="Primary Learners per Classroom by Region"
+            explanation={CHART_HELP.classroomPrimaryState}
             bundle={classroomPrimaryStateChart.bundle}
             sortControl={stateSortControl("classroomPrimaryState", classroomPrimaryStateChart.level === "state")}
-            onExpand={() => setExpandState({ key: "classroomPrimaryState", title: "Primary Level Learners per Classroom by State (UBE Benchmark 35:1)" })}
+            onExpand={() => setExpandState({ key: "classroomPrimaryState", title: "Primary Learners per Classroom by Region" })}
             onRefresh={clearLocationSelection}
             onPlotClick={(event) => {
               const label = extractPointLabel(event);
@@ -6434,11 +6352,11 @@ export default function AccessCoverageDashboard({
             }}
           />
           <ChartCard
-            title="Secondary Level Learners per Classroom by State (UBE Benchmark 35:1)"
-            explanation="Secondary Level Learners per Classroom by State segments classroom pressure into Public school type and Private school type so you can compare state pressure across the formal secondary pipeline against the UBE 35:1 benchmark."
+            title="JHS & SHS Learners per Classroom by Region"
+            explanation={CHART_HELP.classroomSecondaryState}
             bundle={classroomSecondaryStateChart.bundle}
             sortControl={stateSortControl("classroomSecondaryState", classroomSecondaryStateChart.level === "state")}
-            onExpand={() => setExpandState({ key: "classroomSecondaryState", title: "Secondary Level Learners per Classroom by State (UBE Benchmark 35:1)" })}
+            onExpand={() => setExpandState({ key: "classroomSecondaryState", title: "JHS & SHS Learners per Classroom by Region" })}
             onRefresh={clearLocationSelection}
             onPlotClick={(event) => {
               const label = extractPointLabel(event);
@@ -6449,17 +6367,17 @@ export default function AccessCoverageDashboard({
         </div>
         <div className="grid gap-3 lg:grid-cols-2">
           <ChartCard
-            title="Learners per Classroom by School Type (UBE Benchmark 35:1)"
-            explanation="Learners per Classroom by School Type compares classroom pressure between public and private schools against the UBE 35:1 benchmark."
+            title="Learners per Classroom by School Type"
+            explanation={CHART_HELP.classroomType}
             bundle={classroomTypeChart}
-            onExpand={() => setExpandState({ key: "classroomType", title: "Learners per Classroom by School Type (UBE Benchmark 35:1)" })}
+            onExpand={() => setExpandState({ key: "classroomType", title: "Learners per Classroom by School Type" })}
             onRefresh={() => undefined}
           />
           <ChartCard
-            title="Learners per Classroom by School Level (UBE Benchmark 35:1)"
-            explanation="Learners per Classroom by School Level compares classroom pressure across Pre/Primary, JSS, SSS, and Non Formal against the UBE 35:1 benchmark."
+            title="Learners per Classroom by School Level"
+            explanation={CHART_HELP.classroomLevel}
             bundle={classroomLevelChart}
-            onExpand={() => setExpandState({ key: "classroomLevel", title: "Learners per Classroom by School Level (UBE Benchmark 35:1)" })}
+            onExpand={() => setExpandState({ key: "classroomLevel", title: "Learners per Classroom by School Level" })}
             onRefresh={() => undefined}
           />
         </div>
@@ -6467,56 +6385,47 @@ export default function AccessCoverageDashboard({
       <section className="space-y-4" id="access-coverage-ict">
         <SectionTitle id="access-coverage-ict-anchor" title="ICT / Infrastructure" />
         <ChartCard
-          title="Pre/Primary Schools and Student Enrollment by State"
+          title="KG Schools & Enrollment by Region"
+          explanation={CHART_HELP.kg}
+          bundle={kgChart}
+          sortControl={stateSortControl("kg", levelComboChartLevel === "state")}
+          onExpand={() => setExpandState({ key: "kg", title: "KG Schools & Enrollment by Region" })}
+          onRefresh={clearLocationSelection}
+          onPlotClick={handleLevelComboPlotClick}
+        />
+        <ChartCard
+          title="Primary Schools & Enrollment by Region"
           explanation={CHART_HELP.primary}
           bundle={primaryChart}
           sortControl={stateSortControl("primary", levelComboChartLevel === "state")}
-          onExpand={() => setExpandState({ key: "primary", title: "Pre/Primary Schools and Student Enrollment by State" })}
+          onExpand={() => setExpandState({ key: "primary", title: "Primary Schools & Enrollment by Region" })}
           onRefresh={clearLocationSelection}
           onPlotClick={handleLevelComboPlotClick}
         />
         <ChartCard
-          title="JSS Schools and Student Enrollment by State"
-          explanation={CHART_HELP.jss}
-          bundle={jssChart}
-          sortControl={stateSortControl("jss", levelComboChartLevel === "state")}
-          onExpand={() => setExpandState({ key: "jss", title: "JSS Schools and Student Enrollment by State" })}
+          title="JHS Schools & Enrollment by Region"
+          explanation={CHART_HELP.jhs}
+          bundle={jhsChart}
+          sortControl={stateSortControl("jhs", levelComboChartLevel === "state")}
+          onExpand={() => setExpandState({ key: "jhs", title: "JHS Schools & Enrollment by Region" })}
           onRefresh={clearLocationSelection}
           onPlotClick={handleLevelComboPlotClick}
         />
         <ChartCard
-          title="SSS Schools and Student Enrollment by State"
-          explanation={CHART_HELP.sss}
-          bundle={sssChart}
-          sortControl={stateSortControl("sss", levelComboChartLevel === "state")}
-          onExpand={() => setExpandState({ key: "sss", title: "SSS Schools and Student Enrollment by State" })}
+          title="SHS Schools & Enrollment by Region"
+          explanation={CHART_HELP.shs}
+          bundle={shsChart}
+          sortControl={stateSortControl("shs", levelComboChartLevel === "state")}
+          onExpand={() => setExpandState({ key: "shs", title: "SHS Schools & Enrollment by Region" })}
           onRefresh={clearLocationSelection}
           onPlotClick={handleLevelComboPlotClick}
         />
         <ChartCard
-          title="Tech/Voc Schools and Student Enrollment by State"
-          explanation={CHART_HELP.vocational}
-          bundle={vocationalChart}
-          sortControl={stateSortControl("vocational", levelComboChartLevel === "state")}
-          onExpand={() => setExpandState({ key: "vocational", title: "Tech/Voc Schools and Student Enrollment by State" })}
-          onRefresh={clearLocationSelection}
-          onPlotClick={handleLevelComboPlotClick}
-        />
-        <ChartCard
-          title="Non Formal (IQS/IQTE) Schools and Student Enrollment by State"
-          explanation={CHART_HELP.iqs}
-          bundle={iqsChart}
-          sortControl={stateSortControl("iqs", levelComboChartLevel === "state")}
-          onExpand={() => setExpandState({ key: "iqs", title: "Non Formal (IQS/IQTE) Schools and Student Enrollment by State" })}
-          onRefresh={clearLocationSelection}
-          onPlotClick={handleLevelComboPlotClick}
-        />
-        <ChartCard
-          title="Functional School Infrastructure by Student Enrollment by State (UBE Benchmark 3:1)"
+          title="School Infrastructure Readiness by Region"
           explanation={CHART_HELP.infrastructureMap}
           bundle={infrastructureCombinedChart}
           sortControl={stateSortControl("infrastructureMap", levelComboChartLevel === "state")}
-          onExpand={() => setExpandState({ key: "infrastructureMap", title: "Functional School Infrastructure by Student Enrollment by State (UBE Benchmark 3:1)" })}
+          onExpand={() => setExpandState({ key: "infrastructureMap", title: "School Infrastructure Readiness by Region" })}
           onRefresh={clearLocationSelection}
           onPlotClick={handleLevelComboPlotClick}
         />
@@ -6527,7 +6436,7 @@ export default function AccessCoverageDashboard({
                 <div>
                   <div className="text-sm font-bold text-slate-900">Learners per Computer by {locationLevelLabel(scopedBreakdownLevel(renderFilters, (renderComputerDrill.state ?? renderFilters.state) || undefined))}</div>
                   <div className="mt-0.5 text-[11px] text-slate-400">↳ {displayLocationLabel(renderComputerDrill.state ?? renderFilters.state, "state")} (ranked {locationLevelLabel(scopedBreakdownLevel(renderFilters, (renderComputerDrill.state ?? renderFilters.state) || undefined)).toLowerCase()} view)</div>
-                  <div className="mt-1 inline-flex rounded-full border border-slate-200 bg-slate-50 px-2 py-0.5 text-[11px] font-medium text-slate-600">UBE Benchmark: 3 Students per 1 Computer</div>
+                  <div className="mt-1 inline-flex rounded-full border border-slate-200 bg-slate-50 px-2 py-0.5 text-[11px] font-medium text-slate-600">Filtered Ghana enrollment and computer totals</div>
                 </div>
                 <div className="flex items-center gap-2">
                   <button
@@ -6563,9 +6472,9 @@ export default function AccessCoverageDashboard({
             </div>
           ) : (
           <MapChartCard
-            title="Computers vs Enrollment Size by State"
+            title="Computers vs Enrollment Size by Region"
             explanation={CHART_HELP.computerMap}
-            note="UBE Benchmark: 3 Students per 1 Computer at basic and post-basic school level (3:1 ratio)"
+            note="Filtered Ghana enrollment and computer totals"
             mapData={computerMapData}
             drill={renderComputerDrill}
             onReset={() => {
@@ -6598,10 +6507,10 @@ export default function AccessCoverageDashboard({
           />)}
           {activeInfrastructureState ? (
             <ChartCard
-              title="Infrastructure Score by State"
+              title="Infrastructure Score by Region"
               explanation={CHART_HELP.infrastructureMap}
               bundle={infrastructureScoreChart.bundle}
-              onExpand={() => setExpandState({ key: "infrastructureMap", title: "Infrastructure Score by State" })}
+              onExpand={() => setExpandState({ key: "infrastructureMap", title: "Infrastructure Score by Region" })}
               onRefresh={() => {
                 setDensityDrill({});
                 setDensityPrivateDrill({});
@@ -6621,9 +6530,9 @@ export default function AccessCoverageDashboard({
             />
           ) : (
             <MapChartCard
-              title="Infrastructure Score by State"
+              title="Infrastructure Score by Region"
               explanation={CHART_HELP.infrastructureMap}
-              note="Composite infrastructure readiness score - usable classrooms, laboratories, computers, water sources, handwashing, and toilets. Status colours rebalance within the current view."
+              note="Composite infrastructure readiness score from usable classrooms, laboratories, computers, water sources, handwashing, and toilets."
               mapData={infrastructureMapData}
               drill={renderInfrastructureDrill}
               onReset={() => {
@@ -6663,9 +6572,9 @@ export default function AccessCoverageDashboard({
           ].join(" ")}>
             <div className="flex items-center justify-between gap-4 border-b border-slate-100 px-5 py-4">
               <div>
-                <div className="text-base font-extrabold text-slate-900">{expandState.title}</div>
-                <div className="mt-1 text-xs leading-5 text-slate-500">{CHART_HELP[expandState.key]}</div>
-                {expandedChart?.bundle.subtitle ? <div className="mt-1 text-[11px] font-semibold text-slate-600">{expandedChart.bundle.subtitle}</div> : null}
+                <div className="text-base font-extrabold text-slate-900">{ghanaText(expandState.title)}</div>
+                <div className="mt-1 text-xs leading-5 text-slate-500">{ghanaText(CHART_HELP[expandState.key])}</div>
+                {expandedChart?.bundle.subtitle ? <div className="mt-1 text-[11px] font-semibold text-slate-600">{ghanaText(expandedChart.bundle.subtitle)}</div> : null}
               </div>
               <div className="flex shrink-0 items-center gap-2">
                 {expandedChart?.sortControl}

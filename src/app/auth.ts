@@ -4,11 +4,11 @@ const LAST_ACTIVITY_KEY = "nedi_last_activity_at";
 
 export const LOCAL_MINISTER_EMAIL = "minister@nedi.test";
 export const LOCAL_MINISTER_PASSWORD = "MinisterPass123";
-export const LOCAL_MINISTER_NAME = "Dr. Maruf Tunji Alausa";
-export const LOCAL_MINISTER_FIRST_NAME = "Tunji";
-export const LOCAL_MINISTER_LAST_NAME = "Alausa";
-export const LOCAL_MINISTER_INITIALS = "TA";
-export const LOCAL_MINISTER_TITLE = "Minister of Education";
+export const LOCAL_MINISTER_NAME = "Hon. Haruna Iddrisu";
+export const LOCAL_MINISTER_FIRST_NAME = "Haruna";
+export const LOCAL_MINISTER_LAST_NAME = "Iddrisu";
+export const LOCAL_MINISTER_INITIALS = "HI";
+export const LOCAL_MINISTER_TITLE = "Minister for Education, Ghana";
 export const LOCAL_MINISTER_ACCESS_TOKEN = "nedi-local-minister-session";
 
 type LoginSessionPayload = {

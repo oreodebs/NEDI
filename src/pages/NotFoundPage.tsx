@@ -4,7 +4,7 @@ import { Link, useNavigate } from "react-router-dom";
 
 import { homeRouteForRole, isAuthed } from "../app/auth";
 import pageBackground from "../shared/assets/MG_0713.webp";
-import pageLogo from "../shared/assets/Primary Logo 2.png";
+import pageLogo from "../shared/assets/ghedi-logo.png";
 
 export default function NotFoundPage() {
   const navigate = useNavigate();

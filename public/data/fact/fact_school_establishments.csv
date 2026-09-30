@@ -1,0 +1,1567 @@
+﻿academic_year,region_id,region,district_id,district,school_type,school_count
+2022/23,GH-R01,Ahafo,GH-R01-D01,Asunafo North,Public,107
+2022/23,GH-R01,Ahafo,GH-R01-D01,Asunafo North,Private,30
+2022/23,GH-R01,Ahafo,GH-R01-D02,Asunafo South,Public,126
+2022/23,GH-R01,Ahafo,GH-R01-D02,Asunafo South,Private,35
+2022/23,GH-R01,Ahafo,GH-R01-D03,Asutifi North,Public,140
+2022/23,GH-R01,Ahafo,GH-R01-D03,Asutifi North,Private,40
+2022/23,GH-R01,Ahafo,GH-R01-D04,Asutifi South,Public,112
+2022/23,GH-R01,Ahafo,GH-R01-D04,Asutifi South,Private,32
+2022/23,GH-R01,Ahafo,GH-R01-D05,Tano North,Public,73
+2022/23,GH-R01,Ahafo,GH-R01-D05,Tano North,Private,21
+2022/23,GH-R01,Ahafo,GH-R01-D06,Tano South,Public,105
+2022/23,GH-R01,Ahafo,GH-R01-D06,Tano South,Private,30
+2022/23,GH-R02,Ashanti,GH-R02-D01,Adansi Asokwa,Public,40
+2022/23,GH-R02,Ashanti,GH-R02-D01,Adansi Asokwa,Private,23
+2022/23,GH-R02,Ashanti,GH-R02-D02,Adansi North,Public,30
+2022/23,GH-R02,Ashanti,GH-R02-D02,Adansi North,Private,17
+2022/23,GH-R02,Ashanti,GH-R02-D03,Adansi South,Public,36
+2022/23,GH-R02,Ashanti,GH-R02-D03,Adansi South,Private,21
+2022/23,GH-R02,Ashanti,GH-R02-D04,Afigya-Kwabre North,Public,75
+2022/23,GH-R02,Ashanti,GH-R02-D04,Afigya-Kwabre North,Private,42
+2022/23,GH-R02,Ashanti,GH-R02-D05,Afigya-Kwabre South,Public,52
+2022/23,GH-R02,Ashanti,GH-R02-D05,Afigya-Kwabre South,Private,29
+2022/23,GH-R02,Ashanti,GH-R02-D06,Ahafo-Ano North,Public,105
+2022/23,GH-R02,Ashanti,GH-R02-D06,Ahafo-Ano North,Private,59
+2022/23,GH-R02,Ashanti,GH-R02-D07,Ahafo-Ano South East,Public,97
+2022/23,GH-R02,Ashanti,GH-R02-D07,Ahafo-Ano South East,Private,54
+2022/23,GH-R02,Ashanti,GH-R02-D08,Ahafo-Ano South West,Public,123
+2022/23,GH-R02,Ashanti,GH-R02-D08,Ahafo-Ano South West,Private,69
+2022/23,GH-R02,Ashanti,GH-R02-D09,Akrofuom,Public,113
+2022/23,GH-R02,Ashanti,GH-R02-D09,Akrofuom,Private,63
+2022/23,GH-R02,Ashanti,GH-R02-D10,Amansie Central,Public,131
+2022/23,GH-R02,Ashanti,GH-R02-D10,Amansie Central,Private,74
+2022/23,GH-R02,Ashanti,GH-R02-D11,Amansie South,Public,46
+2022/23,GH-R02,Ashanti,GH-R02-D11,Amansie South,Private,26
+2022/23,GH-R02,Ashanti,GH-R02-D12,Amansie West,Public,67
+2022/23,GH-R02,Ashanti,GH-R02-D12,Amansie West,Private,37
+2022/23,GH-R02,Ashanti,GH-R02-D13,Asante-Akim Central,Public,70
+2022/23,GH-R02,Ashanti,GH-R02-D13,Asante-Akim Central,Private,39
+2022/23,GH-R02,Ashanti,GH-R02-D14,Asante-Akim North,Public,89
+2022/23,GH-R02,Ashanti,GH-R02-D14,Asante-Akim North,Private,50
+2022/23,GH-R02,Ashanti,GH-R02-D15,Asante-Akim South,Public,51
+2022/23,GH-R02,Ashanti,GH-R02-D15,Asante-Akim South,Private,29
+2022/23,GH-R02,Ashanti,GH-R02-D16,Asokore-Mampong,Public,106
+2022/23,GH-R02,Ashanti,GH-R02-D16,Asokore-Mampong,Private,59
+2022/23,GH-R02,Ashanti,GH-R02-D17,Asokwa,Public,149
+2022/23,GH-R02,Ashanti,GH-R02-D17,Asokwa,Private,84
+2022/23,GH-R02,Ashanti,GH-R02-D18,Atwima-Kwanwoma,Public,74
+2022/23,GH-R02,Ashanti,GH-R02-D18,Atwima-Kwanwoma,Private,42
+2022/23,GH-R02,Ashanti,GH-R02-D19,Atwima-Mponua,Public,193
+2022/23,GH-R02,Ashanti,GH-R02-D19,Atwima-Mponua,Private,108
+2022/23,GH-R02,Ashanti,GH-R02-D20,Atwima-Nwabiagya,Public,136
+2022/23,GH-R02,Ashanti,GH-R02-D20,Atwima-Nwabiagya,Private,77
+2022/23,GH-R02,Ashanti,GH-R02-D21,Atwima-Nwabiagya North,Public,67
+2022/23,GH-R02,Ashanti,GH-R02-D21,Atwima-Nwabiagya North,Private,37
+2022/23,GH-R02,Ashanti,GH-R02-D22,Bekwai,Public,126
+2022/23,GH-R02,Ashanti,GH-R02-D22,Bekwai,Private,71
+2022/23,GH-R02,Ashanti,GH-R02-D23,Bosome Freho,Public,83
+2022/23,GH-R02,Ashanti,GH-R02-D23,Bosome Freho,Private,46
+2022/23,GH-R02,Ashanti,GH-R02-D24,Bosomtwe,Public,86
+2022/23,GH-R02,Ashanti,GH-R02-D24,Bosomtwe,Private,49
+2022/23,GH-R02,Ashanti,GH-R02-D25,Ejisu,Public,117
+2022/23,GH-R02,Ashanti,GH-R02-D25,Ejisu,Private,66
+2022/23,GH-R02,Ashanti,GH-R02-D26,Ejura/Sekyedumase,Public,43
+2022/23,GH-R02,Ashanti,GH-R02-D26,Ejura/Sekyedumase,Private,24
+2022/23,GH-R02,Ashanti,GH-R02-D27,Juaben,Public,116
+2022/23,GH-R02,Ashanti,GH-R02-D27,Juaben,Private,66
+2022/23,GH-R02,Ashanti,GH-R02-D28,Kumasi,Public,122
+2022/23,GH-R02,Ashanti,GH-R02-D28,Kumasi,Private,68
+2022/23,GH-R02,Ashanti,GH-R02-D29,Kwabre East,Public,50
+2022/23,GH-R02,Ashanti,GH-R02-D29,Kwabre East,Private,28
+2022/23,GH-R02,Ashanti,GH-R02-D30,Kwadaso,Public,97
+2022/23,GH-R02,Ashanti,GH-R02-D30,Kwadaso,Private,54
+2022/23,GH-R02,Ashanti,GH-R02-D31,Mampong,Public,57
+2022/23,GH-R02,Ashanti,GH-R02-D31,Mampong,Private,32
+2022/23,GH-R02,Ashanti,GH-R02-D32,Obuasi,Public,190
+2022/23,GH-R02,Ashanti,GH-R02-D32,Obuasi,Private,107
+2022/23,GH-R02,Ashanti,GH-R02-D33,Obuasi East,Public,111
+2022/23,GH-R02,Ashanti,GH-R02-D33,Obuasi East,Private,62
+2022/23,GH-R02,Ashanti,GH-R02-D34,Offinso,Public,35
+2022/23,GH-R02,Ashanti,GH-R02-D34,Offinso,Private,19
+2022/23,GH-R02,Ashanti,GH-R02-D35,Offinso North,Public,44
+2022/23,GH-R02,Ashanti,GH-R02-D35,Offinso North,Private,24
+2022/23,GH-R02,Ashanti,GH-R02-D36,Oforikrom,Public,40
+2022/23,GH-R02,Ashanti,GH-R02-D36,Oforikrom,Private,23
+2022/23,GH-R02,Ashanti,GH-R02-D37,Old Tafo,Public,104
+2022/23,GH-R02,Ashanti,GH-R02-D37,Old Tafo,Private,58
+2022/23,GH-R02,Ashanti,GH-R02-D38,Sekyere Afram Plains,Public,56
+2022/23,GH-R02,Ashanti,GH-R02-D38,Sekyere Afram Plains,Private,32
+2022/23,GH-R02,Ashanti,GH-R02-D39,Sekyere Central,Public,119
+2022/23,GH-R02,Ashanti,GH-R02-D39,Sekyere Central,Private,67
+2022/23,GH-R02,Ashanti,GH-R02-D40,Sekyere East,Public,72
+2022/23,GH-R02,Ashanti,GH-R02-D40,Sekyere East,Private,41
+2022/23,GH-R02,Ashanti,GH-R02-D41,Sekyere Kumawu,Public,74
+2022/23,GH-R02,Ashanti,GH-R02-D41,Sekyere Kumawu,Private,42
+2022/23,GH-R02,Ashanti,GH-R02-D42,Sekyere South,Public,77
+2022/23,GH-R02,Ashanti,GH-R02-D42,Sekyere South,Private,44
+2022/23,GH-R02,Ashanti,GH-R02-D43,Suame,Public,61
+2022/23,GH-R02,Ashanti,GH-R02-D43,Suame,Private,35
+2022/23,GH-R03,Bono,GH-R03-D01,Banda,Public,67
+2022/23,GH-R03,Bono,GH-R03-D01,Banda,Private,24
+2022/23,GH-R03,Bono,GH-R03-D02,Berekum East,Public,95
+2022/23,GH-R03,Bono,GH-R03-D02,Berekum East,Private,33
+2022/23,GH-R03,Bono,GH-R03-D03,Berekum West,Public,62
+2022/23,GH-R03,Bono,GH-R03-D03,Berekum West,Private,22
+2022/23,GH-R03,Bono,GH-R03-D04,Dormaa Central,Public,98
+2022/23,GH-R03,Bono,GH-R03-D04,Dormaa Central,Private,34
+2022/23,GH-R03,Bono,GH-R03-D05,Dormaa East,Public,78
+2022/23,GH-R03,Bono,GH-R03-D05,Dormaa East,Private,27
+2022/23,GH-R03,Bono,GH-R03-D06,Dormaa West,Public,118
+2022/23,GH-R03,Bono,GH-R03-D06,Dormaa West,Private,41
+2022/23,GH-R03,Bono,GH-R03-D07,Jaman North,Public,141
+2022/23,GH-R03,Bono,GH-R03-D07,Jaman North,Private,49
+2022/23,GH-R03,Bono,GH-R03-D08,Jaman South,Public,101
+2022/23,GH-R03,Bono,GH-R03-D08,Jaman South,Private,36
+2022/23,GH-R03,Bono,GH-R03-D09,Sunyani,Public,191
+2022/23,GH-R03,Bono,GH-R03-D09,Sunyani,Private,67
+2022/23,GH-R03,Bono,GH-R03-D10,Sunyani West,Public,139
+2022/23,GH-R03,Bono,GH-R03-D10,Sunyani West,Private,49
+2022/23,GH-R03,Bono,GH-R03-D11,Tain,Public,58
+2022/23,GH-R03,Bono,GH-R03-D11,Tain,Private,21
+2022/23,GH-R03,Bono,GH-R03-D12,Wenchi,Public,81
+2022/23,GH-R03,Bono,GH-R03-D12,Wenchi,Private,28
+2022/23,GH-R04,Bono East,GH-R04-D01,Atebubu-Amantin,Public,105
+2022/23,GH-R04,Bono East,GH-R04-D01,Atebubu-Amantin,Private,32
+2022/23,GH-R04,Bono East,GH-R04-D02,Kintampo North,Public,104
+2022/23,GH-R04,Bono East,GH-R04-D02,Kintampo North,Private,31
+2022/23,GH-R04,Bono East,GH-R04-D03,Kintampo South,Public,100
+2022/23,GH-R04,Bono East,GH-R04-D03,Kintampo South,Private,30
+2022/23,GH-R04,Bono East,GH-R04-D04,Nkoranza North,Public,69
+2022/23,GH-R04,Bono East,GH-R04-D04,Nkoranza North,Private,21
+2022/23,GH-R04,Bono East,GH-R04-D05,Nkoranza South,Public,142
+2022/23,GH-R04,Bono East,GH-R04-D05,Nkoranza South,Private,42
+2022/23,GH-R04,Bono East,GH-R04-D06,Pru East,Public,196
+2022/23,GH-R04,Bono East,GH-R04-D06,Pru East,Private,59
+2022/23,GH-R04,Bono East,GH-R04-D07,Pru West,Public,125
+2022/23,GH-R04,Bono East,GH-R04-D07,Pru West,Private,37
+2022/23,GH-R04,Bono East,GH-R04-D08,Sene East,Public,112
+2022/23,GH-R04,Bono East,GH-R04-D08,Sene East,Private,33
+2022/23,GH-R04,Bono East,GH-R04-D09,Sene West,Public,85
+2022/23,GH-R04,Bono East,GH-R04-D09,Sene West,Private,25
+2022/23,GH-R04,Bono East,GH-R04-D10,Techiman,Public,306
+2022/23,GH-R04,Bono East,GH-R04-D10,Techiman,Private,92
+2022/23,GH-R04,Bono East,GH-R04-D11,Techiman North,Public,81
+2022/23,GH-R04,Bono East,GH-R04-D11,Techiman North,Private,24
+2022/23,GH-R05,Central,GH-R05-D01,Abura/Asebu/Kwamankese,Public,38
+2022/23,GH-R05,Central,GH-R05-D01,Abura/Asebu/Kwamankese,Private,16
+2022/23,GH-R05,Central,GH-R05-D02,Agona East,Public,134
+2022/23,GH-R05,Central,GH-R05-D02,Agona East,Private,57
+2022/23,GH-R05,Central,GH-R05-D03,Agona West Municipal,Public,238
+2022/23,GH-R05,Central,GH-R05-D03,Agona West Municipal,Private,102
+2022/23,GH-R05,Central,GH-R05-D04,Ajumako/Enyan/Essiam,Public,115
+2022/23,GH-R05,Central,GH-R05-D04,Ajumako/Enyan/Essiam,Private,50
+2022/23,GH-R05,Central,GH-R05-D05,Asikuma Odoben Brakwa,Public,102
+2022/23,GH-R05,Central,GH-R05-D05,Asikuma Odoben Brakwa,Private,43
+2022/23,GH-R05,Central,GH-R05-D06,Assin Central,Public,128
+2022/23,GH-R05,Central,GH-R05-D06,Assin Central,Private,55
+2022/23,GH-R05,Central,GH-R05-D07,Assin North,Public,64
+2022/23,GH-R05,Central,GH-R05-D07,Assin North,Private,28
+2022/23,GH-R05,Central,GH-R05-D08,Assin South,Public,139
+2022/23,GH-R05,Central,GH-R05-D08,Assin South,Private,59
+2022/23,GH-R05,Central,GH-R05-D09,Awutu Senya East,Public,46
+2022/23,GH-R05,Central,GH-R05-D09,Awutu Senya East,Private,19
+2022/23,GH-R05,Central,GH-R05-D10,Awutu Senya West,Public,132
+2022/23,GH-R05,Central,GH-R05-D10,Awutu Senya West,Private,57
+2022/23,GH-R05,Central,GH-R05-D11,Cape Coast,Public,438
+2022/23,GH-R05,Central,GH-R05-D11,Cape Coast,Private,188
+2022/23,GH-R05,Central,GH-R05-D12,Effutu,Public,95
+2022/23,GH-R05,Central,GH-R05-D12,Effutu,Private,40
+2022/23,GH-R05,Central,GH-R05-D13,Ekumfi,Public,64
+2022/23,GH-R05,Central,GH-R05-D13,Ekumfi,Private,28
+2022/23,GH-R05,Central,GH-R05-D14,Gomoa Central,Public,88
+2022/23,GH-R05,Central,GH-R05-D14,Gomoa Central,Private,37
+2022/23,GH-R05,Central,GH-R05-D15,Gomoa East,Public,59
+2022/23,GH-R05,Central,GH-R05-D15,Gomoa East,Private,25
+2022/23,GH-R05,Central,GH-R05-D16,Gomoa West,Public,113
+2022/23,GH-R05,Central,GH-R05-D16,Gomoa West,Private,48
+2022/23,GH-R05,Central,GH-R05-D17,Komenda/Edina/Eguafo/Abirem,Public,81
+2022/23,GH-R05,Central,GH-R05-D17,Komenda/Edina/Eguafo/Abirem,Private,35
+2022/23,GH-R05,Central,GH-R05-D18,Mfantsiman,Public,150
+2022/23,GH-R05,Central,GH-R05-D18,Mfantsiman,Private,64
+2022/23,GH-R05,Central,GH-R05-D19,Twifo Atti Morkwa,Public,175
+2022/23,GH-R05,Central,GH-R05-D19,Twifo Atti Morkwa,Private,75
+2022/23,GH-R05,Central,GH-R05-D20,Twifo/Hemang/Lower Denkyira,Public,125
+2022/23,GH-R05,Central,GH-R05-D20,Twifo/Hemang/Lower Denkyira,Private,53
+2022/23,GH-R05,Central,GH-R05-D21,Upper Denkyira East,Public,76
+2022/23,GH-R05,Central,GH-R05-D21,Upper Denkyira East,Private,32
+2022/23,GH-R05,Central,GH-R05-D22,Upper Denkyira West,Public,132
+2022/23,GH-R05,Central,GH-R05-D22,Upper Denkyira West,Private,57
+2022/23,GH-R06,Eastern,GH-R06-D01,Abuakwa North,Public,150
+2022/23,GH-R06,Eastern,GH-R06-D01,Abuakwa North,Private,61
+2022/23,GH-R06,Eastern,GH-R06-D02,Abuakwa South,Public,185
+2022/23,GH-R06,Eastern,GH-R06-D02,Abuakwa South,Private,75
+2022/23,GH-R06,Eastern,GH-R06-D03,Achiase,Public,62
+2022/23,GH-R06,Eastern,GH-R06-D03,Achiase,Private,26
+2022/23,GH-R06,Eastern,GH-R06-D04,Akuapim North,Public,76
+2022/23,GH-R06,Eastern,GH-R06-D04,Akuapim North,Private,31
+2022/23,GH-R06,Eastern,GH-R06-D05,Akuapim South,Public,47
+2022/23,GH-R06,Eastern,GH-R06-D05,Akuapim South,Private,19
+2022/23,GH-R06,Eastern,GH-R06-D06,Akyemansa,Public,107
+2022/23,GH-R06,Eastern,GH-R06-D06,Akyemansa,Private,43
+2022/23,GH-R06,Eastern,GH-R06-D07,Asene Manso Akroso,Public,33
+2022/23,GH-R06,Eastern,GH-R06-D07,Asene Manso Akroso,Private,14
+2022/23,GH-R06,Eastern,GH-R06-D08,Asuogyaman,Public,94
+2022/23,GH-R06,Eastern,GH-R06-D08,Asuogyaman,Private,39
+2022/23,GH-R06,Eastern,GH-R06-D09,Atiwa East,Public,111
+2022/23,GH-R06,Eastern,GH-R06-D09,Atiwa East,Private,45
+2022/23,GH-R06,Eastern,GH-R06-D10,Atiwa West,Public,53
+2022/23,GH-R06,Eastern,GH-R06-D10,Atiwa West,Private,22
+2022/23,GH-R06,Eastern,GH-R06-D11,Ayensuano,Public,74
+2022/23,GH-R06,Eastern,GH-R06-D11,Ayensuano,Private,30
+2022/23,GH-R06,Eastern,GH-R06-D12,Birim Central,Public,70
+2022/23,GH-R06,Eastern,GH-R06-D12,Birim Central,Private,29
+2022/23,GH-R06,Eastern,GH-R06-D13,Birim North,Public,87
+2022/23,GH-R06,Eastern,GH-R06-D13,Birim North,Private,35
+2022/23,GH-R06,Eastern,GH-R06-D14,Birim South,Public,47
+2022/23,GH-R06,Eastern,GH-R06-D14,Birim South,Private,19
+2022/23,GH-R06,Eastern,GH-R06-D15,Denkyembour,Public,67
+2022/23,GH-R06,Eastern,GH-R06-D15,Denkyembour,Private,27
+2022/23,GH-R06,Eastern,GH-R06-D16,Fanteakwa North,Public,83
+2022/23,GH-R06,Eastern,GH-R06-D16,Fanteakwa North,Private,34
+2022/23,GH-R06,Eastern,GH-R06-D17,Fanteakwa South,Public,92
+2022/23,GH-R06,Eastern,GH-R06-D17,Fanteakwa South,Private,38
+2022/23,GH-R06,Eastern,GH-R06-D18,Kwaebibirem,Public,120
+2022/23,GH-R06,Eastern,GH-R06-D18,Kwaebibirem,Private,49
+2022/23,GH-R06,Eastern,GH-R06-D19,Kwahu Afram Plains North,Public,101
+2022/23,GH-R06,Eastern,GH-R06-D19,Kwahu Afram Plains North,Private,41
+2022/23,GH-R06,Eastern,GH-R06-D20,Kwahu Afram Plains South,Public,57
+2022/23,GH-R06,Eastern,GH-R06-D20,Kwahu Afram Plains South,Private,23
+2022/23,GH-R06,Eastern,GH-R06-D21,Kwahu East,Public,43
+2022/23,GH-R06,Eastern,GH-R06-D21,Kwahu East,Private,18
+2022/23,GH-R06,Eastern,GH-R06-D22,Kwahu South,Public,87
+2022/23,GH-R06,Eastern,GH-R06-D22,Kwahu South,Private,35
+2022/23,GH-R06,Eastern,GH-R06-D23,Kwahu West,Public,73
+2022/23,GH-R06,Eastern,GH-R06-D23,Kwahu West,Private,30
+2022/23,GH-R06,Eastern,GH-R06-D24,Lower Manya Krobo,Public,55
+2022/23,GH-R06,Eastern,GH-R06-D24,Lower Manya Krobo,Private,23
+2022/23,GH-R06,Eastern,GH-R06-D25,New Juaben North,Public,57
+2022/23,GH-R06,Eastern,GH-R06-D25,New Juaben North,Private,23
+2022/23,GH-R06,Eastern,GH-R06-D26,New Juaben South,Public,127
+2022/23,GH-R06,Eastern,GH-R06-D26,New Juaben South,Private,52
+2022/23,GH-R06,Eastern,GH-R06-D27,Nsawam Adoagyire,Public,106
+2022/23,GH-R06,Eastern,GH-R06-D27,Nsawam Adoagyire,Private,43
+2022/23,GH-R06,Eastern,GH-R06-D28,Okere,Public,125
+2022/23,GH-R06,Eastern,GH-R06-D28,Okere,Private,51
+2022/23,GH-R06,Eastern,GH-R06-D29,Suhum,Public,69
+2022/23,GH-R06,Eastern,GH-R06-D29,Suhum,Private,28
+2022/23,GH-R06,Eastern,GH-R06-D30,Upper Manya Krobo,Public,73
+2022/23,GH-R06,Eastern,GH-R06-D30,Upper Manya Krobo,Private,30
+2022/23,GH-R06,Eastern,GH-R06-D31,Upper West Akim,Public,64
+2022/23,GH-R06,Eastern,GH-R06-D31,Upper West Akim,Private,26
+2022/23,GH-R06,Eastern,GH-R06-D32,West Akim,Public,70
+2022/23,GH-R06,Eastern,GH-R06-D32,West Akim,Private,29
+2022/23,GH-R06,Eastern,GH-R06-D33,Yilo-Krobo,Public,101
+2022/23,GH-R06,Eastern,GH-R06-D33,Yilo-Krobo,Private,41
+2022/23,GH-R07,Greater Accra,GH-R07-D01,Ablekuma Central,Public,54
+2022/23,GH-R07,Greater Accra,GH-R07-D01,Ablekuma Central,Private,50
+2022/23,GH-R07,Greater Accra,GH-R07-D02,Ablekuma North,Public,19
+2022/23,GH-R07,Greater Accra,GH-R07-D02,Ablekuma North,Private,18
+2022/23,GH-R07,Greater Accra,GH-R07-D03,Ablekuma West,Public,24
+2022/23,GH-R07,Greater Accra,GH-R07-D03,Ablekuma West,Private,23
+2022/23,GH-R07,Greater Accra,GH-R07-D04,Accra,Public,76
+2022/23,GH-R07,Greater Accra,GH-R07-D04,Accra,Private,70
+2022/23,GH-R07,Greater Accra,GH-R07-D05,Ada East,Public,53
+2022/23,GH-R07,Greater Accra,GH-R07-D05,Ada East,Private,48
+2022/23,GH-R07,Greater Accra,GH-R07-D06,Ada West,Public,74
+2022/23,GH-R07,Greater Accra,GH-R07-D06,Ada West,Private,69
+2022/23,GH-R07,Greater Accra,GH-R07-D07,Adenta,Public,63
+2022/23,GH-R07,Greater Accra,GH-R07-D07,Adenta,Private,58
+2022/23,GH-R07,Greater Accra,GH-R07-D08,Ashaiman,Public,100
+2022/23,GH-R07,Greater Accra,GH-R07-D08,Ashaiman,Private,92
+2022/23,GH-R07,Greater Accra,GH-R07-D09,Ayawaso Central,Public,46
+2022/23,GH-R07,Greater Accra,GH-R07-D09,Ayawaso Central,Private,43
+2022/23,GH-R07,Greater Accra,GH-R07-D10,Ayawaso East,Public,43
+2022/23,GH-R07,Greater Accra,GH-R07-D10,Ayawaso East,Private,39
+2022/23,GH-R07,Greater Accra,GH-R07-D11,Ayawaso North,Public,57
+2022/23,GH-R07,Greater Accra,GH-R07-D11,Ayawaso North,Private,52
+2022/23,GH-R07,Greater Accra,GH-R07-D12,Ayawaso West,Public,73
+2022/23,GH-R07,Greater Accra,GH-R07-D12,Ayawaso West,Private,67
+2022/23,GH-R07,Greater Accra,GH-R07-D13,Ga Central,Public,38
+2022/23,GH-R07,Greater Accra,GH-R07-D13,Ga Central,Private,36
+2022/23,GH-R07,Greater Accra,GH-R07-D14,Ga East,Public,67
+2022/23,GH-R07,Greater Accra,GH-R07-D14,Ga East,Private,61
+2022/23,GH-R07,Greater Accra,GH-R07-D15,Ga North,Public,36
+2022/23,GH-R07,Greater Accra,GH-R07-D15,Ga North,Private,34
+2022/23,GH-R07,Greater Accra,GH-R07-D16,Ga South,Public,68
+2022/23,GH-R07,Greater Accra,GH-R07-D16,Ga South,Private,62
+2022/23,GH-R07,Greater Accra,GH-R07-D17,Ga West,Public,240
+2022/23,GH-R07,Greater Accra,GH-R07-D17,Ga West,Private,221
+2022/23,GH-R07,Greater Accra,GH-R07-D18,Korle-Klottey,Public,82
+2022/23,GH-R07,Greater Accra,GH-R07-D18,Korle-Klottey,Private,76
+2022/23,GH-R07,Greater Accra,GH-R07-D19,Kpone-Katamanso,Public,55
+2022/23,GH-R07,Greater Accra,GH-R07-D19,Kpone-Katamanso,Private,50
+2022/23,GH-R07,Greater Accra,GH-R07-D20,Krowor,Public,37
+2022/23,GH-R07,Greater Accra,GH-R07-D20,Krowor,Private,35
+2022/23,GH-R07,Greater Accra,GH-R07-D21,La-Dade-Kotopon,Public,79
+2022/23,GH-R07,Greater Accra,GH-R07-D21,La-Dade-Kotopon,Private,73
+2022/23,GH-R07,Greater Accra,GH-R07-D22,La-Nkwantanang-Madina,Public,244
+2022/23,GH-R07,Greater Accra,GH-R07-D22,La-Nkwantanang-Madina,Private,226
+2022/23,GH-R07,Greater Accra,GH-R07-D23,Ledzokuku,Public,45
+2022/23,GH-R07,Greater Accra,GH-R07-D23,Ledzokuku,Private,42
+2022/23,GH-R07,Greater Accra,GH-R07-D24,Ningo-Prampram,Public,77
+2022/23,GH-R07,Greater Accra,GH-R07-D24,Ningo-Prampram,Private,72
+2022/23,GH-R07,Greater Accra,GH-R07-D25,Okaikwei North,Public,30
+2022/23,GH-R07,Greater Accra,GH-R07-D25,Okaikwei North,Private,28
+2022/23,GH-R07,Greater Accra,GH-R07-D26,Shai-Osudoku,Public,54
+2022/23,GH-R07,Greater Accra,GH-R07-D26,Shai-Osudoku,Private,50
+2022/23,GH-R07,Greater Accra,GH-R07-D27,Tema Metropolitan,Public,150
+2022/23,GH-R07,Greater Accra,GH-R07-D27,Tema Metropolitan,Private,139
+2022/23,GH-R07,Greater Accra,GH-R07-D28,Tema West,Public,174
+2022/23,GH-R07,Greater Accra,GH-R07-D28,Tema West,Private,160
+2022/23,GH-R07,Greater Accra,GH-R07-D29,Weija Gbawe,Public,115
+2022/23,GH-R07,Greater Accra,GH-R07-D29,Weija Gbawe,Private,107
+2022/23,GH-R08,North East,GH-R08-D01,Bunkpurugu Nyankpanduri,Public,99
+2022/23,GH-R08,North East,GH-R08-D01,Bunkpurugu Nyankpanduri,Private,20
+2022/23,GH-R08,North East,GH-R08-D02,Chereponi,Public,237
+2022/23,GH-R08,North East,GH-R08-D02,Chereponi,Private,48
+2022/23,GH-R08,North East,GH-R08-D03,East Mamprusi,Public,231
+2022/23,GH-R08,North East,GH-R08-D03,East Mamprusi,Private,47
+2022/23,GH-R08,North East,GH-R08-D04,Mamprugu Moagduri,Public,105
+2022/23,GH-R08,North East,GH-R08-D04,Mamprugu Moagduri,Private,22
+2022/23,GH-R08,North East,GH-R08-D05,West Mamprusi,Public,161
+2022/23,GH-R08,North East,GH-R08-D05,West Mamprusi,Private,33
+2022/23,GH-R08,North East,GH-R08-D06,Yunyoo-Nasuan,Public,188
+2022/23,GH-R08,North East,GH-R08-D06,Yunyoo-Nasuan,Private,38
+2022/23,GH-R09,Northern,GH-R09-D01,Gushegu Municipal,Public,88
+2022/23,GH-R09,Northern,GH-R09-D01,Gushegu Municipal,Private,22
+2022/23,GH-R09,Northern,GH-R09-D02,Karaga,Public,128
+2022/23,GH-R09,Northern,GH-R09-D02,Karaga,Private,32
+2022/23,GH-R09,Northern,GH-R09-D03,Kpandai,Public,151
+2022/23,GH-R09,Northern,GH-R09-D03,Kpandai,Private,38
+2022/23,GH-R09,Northern,GH-R09-D04,Kumbungu,Public,62
+2022/23,GH-R09,Northern,GH-R09-D04,Kumbungu,Private,16
+2022/23,GH-R09,Northern,GH-R09-D05,Mion,Public,259
+2022/23,GH-R09,Northern,GH-R09-D05,Mion,Private,65
+2022/23,GH-R09,Northern,GH-R09-D06,Nanton,Public,159
+2022/23,GH-R09,Northern,GH-R09-D06,Nanton,Private,40
+2022/23,GH-R09,Northern,GH-R09-D07,Nanumba North Municipal,Public,218
+2022/23,GH-R09,Northern,GH-R09-D07,Nanumba North Municipal,Private,55
+2022/23,GH-R09,Northern,GH-R09-D08,Nanumba South,Public,162
+2022/23,GH-R09,Northern,GH-R09-D08,Nanumba South,Private,41
+2022/23,GH-R09,Northern,GH-R09-D09,Saboba,Public,192
+2022/23,GH-R09,Northern,GH-R09-D09,Saboba,Private,48
+2022/23,GH-R09,Northern,GH-R09-D10,Sagnarigu Municipal,Public,402
+2022/23,GH-R09,Northern,GH-R09-D10,Sagnarigu Municipal,Private,101
+2022/23,GH-R09,Northern,GH-R09-D11,Savelugu Municipal,Public,210
+2022/23,GH-R09,Northern,GH-R09-D11,Savelugu Municipal,Private,52
+2022/23,GH-R09,Northern,GH-R09-D12,Tamale Metropolitan,Public,371
+2022/23,GH-R09,Northern,GH-R09-D12,Tamale Metropolitan,Private,93
+2022/23,GH-R09,Northern,GH-R09-D13,Tatale Sanguli,Public,214
+2022/23,GH-R09,Northern,GH-R09-D13,Tatale Sanguli,Private,53
+2022/23,GH-R09,Northern,GH-R09-D14,Tolon,Public,100
+2022/23,GH-R09,Northern,GH-R09-D14,Tolon,Private,25
+2022/23,GH-R09,Northern,GH-R09-D15,Yendi Municipal,Public,383
+2022/23,GH-R09,Northern,GH-R09-D15,Yendi Municipal,Private,96
+2022/23,GH-R09,Northern,GH-R09-D16,Zabzugu,Public,59
+2022/23,GH-R09,Northern,GH-R09-D16,Zabzugu,Private,15
+2022/23,GH-R10,Oti,GH-R10-D01,Biakoye,Public,156
+2022/23,GH-R10,Oti,GH-R10-D01,Biakoye,Private,39
+2022/23,GH-R10,Oti,GH-R10-D02,Jasikan,Public,134
+2022/23,GH-R10,Oti,GH-R10-D02,Jasikan,Private,33
+2022/23,GH-R10,Oti,GH-R10-D03,Kadjebi,Public,85
+2022/23,GH-R10,Oti,GH-R10-D03,Kadjebi,Private,21
+2022/23,GH-R10,Oti,GH-R10-D04,Krachi East,Public,134
+2022/23,GH-R10,Oti,GH-R10-D04,Krachi East,Private,33
+2022/23,GH-R10,Oti,GH-R10-D05,Krachi Nchumuru,Public,161
+2022/23,GH-R10,Oti,GH-R10-D05,Krachi Nchumuru,Private,40
+2022/23,GH-R10,Oti,GH-R10-D06,Krachi West,Public,143
+2022/23,GH-R10,Oti,GH-R10-D06,Krachi West,Private,36
+2022/23,GH-R10,Oti,GH-R10-D07,Nkwanta North,Public,143
+2022/23,GH-R10,Oti,GH-R10-D07,Nkwanta North,Private,36
+2022/23,GH-R10,Oti,GH-R10-D08,Nkwanta South,Public,90
+2022/23,GH-R10,Oti,GH-R10-D08,Nkwanta South,Private,22
+2022/23,GH-R11,Savannah,GH-R11-D01,Bole,Public,127
+2022/23,GH-R11,Savannah,GH-R11-D01,Bole,Private,26
+2022/23,GH-R11,Savannah,GH-R11-D02,Central Gonja,Public,69
+2022/23,GH-R11,Savannah,GH-R11-D02,Central Gonja,Private,14
+2022/23,GH-R11,Savannah,GH-R11-D03,East Gonja Municipal,Public,61
+2022/23,GH-R11,Savannah,GH-R11-D03,East Gonja Municipal,Private,12
+2022/23,GH-R11,Savannah,GH-R11-D04,North East Gonja,Public,268
+2022/23,GH-R11,Savannah,GH-R11-D04,North East Gonja,Private,55
+2022/23,GH-R11,Savannah,GH-R11-D05,North Gonja,Public,126
+2022/23,GH-R11,Savannah,GH-R11-D05,North Gonja,Private,26
+2022/23,GH-R11,Savannah,GH-R11-D06,Sawla-Tuna-Kalba,Public,178
+2022/23,GH-R11,Savannah,GH-R11-D06,Sawla-Tuna-Kalba,Private,37
+2022/23,GH-R11,Savannah,GH-R11-D07,West Gonja,Public,227
+2022/23,GH-R11,Savannah,GH-R11-D07,West Gonja,Private,46
+2022/23,GH-R12,Upper East,GH-R12-D01,Bawku Municipal,Public,139
+2022/23,GH-R12,Upper East,GH-R12-D01,Bawku Municipal,Private,33
+2022/23,GH-R12,Upper East,GH-R12-D02,Bawku West,Public,91
+2022/23,GH-R12,Upper East,GH-R12-D02,Bawku West,Private,21
+2022/23,GH-R12,Upper East,GH-R12-D03,Binduri,Public,85
+2022/23,GH-R12,Upper East,GH-R12-D03,Binduri,Private,20
+2022/23,GH-R12,Upper East,GH-R12-D04,Bolgatanga East,Public,134
+2022/23,GH-R12,Upper East,GH-R12-D04,Bolgatanga East,Private,31
+2022/23,GH-R12,Upper East,GH-R12-D05,Bolgatanga Municipal,Public,211
+2022/23,GH-R12,Upper East,GH-R12-D05,Bolgatanga Municipal,Private,49
+2022/23,GH-R12,Upper East,GH-R12-D06,Bongo,Public,59
+2022/23,GH-R12,Upper East,GH-R12-D06,Bongo,Private,14
+2022/23,GH-R12,Upper East,GH-R12-D07,Builsa North Municipal,Public,187
+2022/23,GH-R12,Upper East,GH-R12-D07,Builsa North Municipal,Private,44
+2022/23,GH-R12,Upper East,GH-R12-D08,Builsa South,Public,152
+2022/23,GH-R12,Upper East,GH-R12-D08,Builsa South,Private,36
+2022/23,GH-R12,Upper East,GH-R12-D09,Garu,Public,139
+2022/23,GH-R12,Upper East,GH-R12-D09,Garu,Private,33
+2022/23,GH-R12,Upper East,GH-R12-D10,Kassena-Nankana Municipal,Public,115
+2022/23,GH-R12,Upper East,GH-R12-D10,Kassena-Nankana Municipal,Private,27
+2022/23,GH-R12,Upper East,GH-R12-D11,Kassena-Nankana West,Public,177
+2022/23,GH-R12,Upper East,GH-R12-D11,Kassena-Nankana West,Private,42
+2022/23,GH-R12,Upper East,GH-R12-D12,Nabdam,Public,90
+2022/23,GH-R12,Upper East,GH-R12-D12,Nabdam,Private,21
+2022/23,GH-R12,Upper East,GH-R12-D13,Pusiga,Public,57
+2022/23,GH-R12,Upper East,GH-R12-D13,Pusiga,Private,13
+2022/23,GH-R12,Upper East,GH-R12-D14,Talensi,Public,153
+2022/23,GH-R12,Upper East,GH-R12-D14,Talensi,Private,36
+2022/23,GH-R12,Upper East,GH-R12-D15,Tempane,Public,160
+2022/23,GH-R12,Upper East,GH-R12-D15,Tempane,Private,37
+2022/23,GH-R13,Upper West,GH-R13-D01,Daffiama Bussie Issa,Public,42
+2022/23,GH-R13,Upper West,GH-R13-D01,Daffiama Bussie Issa,Private,10
+2022/23,GH-R13,Upper West,GH-R13-D02,Jirapa Municipal,Public,164
+2022/23,GH-R13,Upper West,GH-R13-D02,Jirapa Municipal,Private,38
+2022/23,GH-R13,Upper West,GH-R13-D03,Lambussie Karni,Public,83
+2022/23,GH-R13,Upper West,GH-R13-D03,Lambussie Karni,Private,20
+2022/23,GH-R13,Upper West,GH-R13-D04,Lawra Municipal,Public,384
+2022/23,GH-R13,Upper West,GH-R13-D04,Lawra Municipal,Private,90
+2022/23,GH-R13,Upper West,GH-R13-D05,Nadowli-Kaleo,Public,66
+2022/23,GH-R13,Upper West,GH-R13-D05,Nadowli-Kaleo,Private,15
+2022/23,GH-R13,Upper West,GH-R13-D06,Nandom Municipal,Public,167
+2022/23,GH-R13,Upper West,GH-R13-D06,Nandom Municipal,Private,39
+2022/23,GH-R13,Upper West,GH-R13-D07,Sissala East Municipal,Public,87
+2022/23,GH-R13,Upper West,GH-R13-D07,Sissala East Municipal,Private,21
+2022/23,GH-R13,Upper West,GH-R13-D08,Sissala West,Public,69
+2022/23,GH-R13,Upper West,GH-R13-D08,Sissala West,Private,16
+2022/23,GH-R13,Upper West,GH-R13-D09,Wa East,Public,79
+2022/23,GH-R13,Upper West,GH-R13-D09,Wa East,Private,19
+2022/23,GH-R13,Upper West,GH-R13-D10,Wa Municipal,Public,216
+2022/23,GH-R13,Upper West,GH-R13-D10,Wa Municipal,Private,51
+2022/23,GH-R13,Upper West,GH-R13-D11,Wa West,Public,53
+2022/23,GH-R13,Upper West,GH-R13-D11,Wa West,Private,12
+2022/23,GH-R14,Volta,GH-R14-D01,Adaklu District,Public,47
+2022/23,GH-R14,Volta,GH-R14-D01,Adaklu District,Private,15
+2022/23,GH-R14,Volta,GH-R14-D02,Afadzato South,Public,127
+2022/23,GH-R14,Volta,GH-R14-D02,Afadzato South,Private,42
+2022/23,GH-R14,Volta,GH-R14-D03,Agotime Ziope,Public,44
+2022/23,GH-R14,Volta,GH-R14-D03,Agotime Ziope,Private,14
+2022/23,GH-R14,Volta,GH-R14-D04,Akatsi North,Public,48
+2022/23,GH-R14,Volta,GH-R14-D04,Akatsi North,Private,16
+2022/23,GH-R14,Volta,GH-R14-D05,Akatsi South,Public,40
+2022/23,GH-R14,Volta,GH-R14-D05,Akatsi South,Private,13
+2022/23,GH-R14,Volta,GH-R14-D06,Anloga,Public,86
+2022/23,GH-R14,Volta,GH-R14-D06,Anloga,Private,28
+2022/23,GH-R14,Volta,GH-R14-D07,Central Tongu,Public,124
+2022/23,GH-R14,Volta,GH-R14-D07,Central Tongu,Private,41
+2022/23,GH-R14,Volta,GH-R14-D08,Guan,Public,62
+2022/23,GH-R14,Volta,GH-R14-D08,Guan,Private,21
+2022/23,GH-R14,Volta,GH-R14-D09,Ho Municipal,Public,142
+2022/23,GH-R14,Volta,GH-R14-D09,Ho Municipal,Private,47
+2022/23,GH-R14,Volta,GH-R14-D10,Ho West,Public,62
+2022/23,GH-R14,Volta,GH-R14-D10,Ho West,Private,20
+2022/23,GH-R14,Volta,GH-R14-D11,Hohoe Municipal,Public,191
+2022/23,GH-R14,Volta,GH-R14-D11,Hohoe Municipal,Private,63
+2022/23,GH-R14,Volta,GH-R14-D12,Keta Municipal,Public,122
+2022/23,GH-R14,Volta,GH-R14-D12,Keta Municipal,Private,41
+2022/23,GH-R14,Volta,GH-R14-D13,Ketu North Municipal,Public,166
+2022/23,GH-R14,Volta,GH-R14-D13,Ketu North Municipal,Private,55
+2022/23,GH-R14,Volta,GH-R14-D14,Ketu South Municipal,Public,82
+2022/23,GH-R14,Volta,GH-R14-D14,Ketu South Municipal,Private,27
+2022/23,GH-R14,Volta,GH-R14-D15,Kpando Municipal,Public,103
+2022/23,GH-R14,Volta,GH-R14-D15,Kpando Municipal,Private,34
+2022/23,GH-R14,Volta,GH-R14-D16,North Dayi,Public,55
+2022/23,GH-R14,Volta,GH-R14-D16,North Dayi,Private,18
+2022/23,GH-R14,Volta,GH-R14-D17,North Tongu,Public,153
+2022/23,GH-R14,Volta,GH-R14-D17,North Tongu,Private,51
+2022/23,GH-R14,Volta,GH-R14-D18,South Dayi,Public,54
+2022/23,GH-R14,Volta,GH-R14-D18,South Dayi,Private,18
+2022/23,GH-R14,Volta,GH-R14-D19,South Tongu,Public,64
+2022/23,GH-R14,Volta,GH-R14-D19,South Tongu,Private,21
+2022/23,GH-R15,Western,GH-R15-D01,Ahanta West,Public,102
+2022/23,GH-R15,Western,GH-R15-D01,Ahanta West,Private,39
+2022/23,GH-R15,Western,GH-R15-D02,Amenfi Central,Public,125
+2022/23,GH-R15,Western,GH-R15-D02,Amenfi Central,Private,48
+2022/23,GH-R15,Western,GH-R15-D03,Amenfi West,Public,182
+2022/23,GH-R15,Western,GH-R15-D03,Amenfi West,Private,71
+2022/23,GH-R15,Western,GH-R15-D04,Effia Kwesimintsim Municipal,Public,88
+2022/23,GH-R15,Western,GH-R15-D04,Effia Kwesimintsim Municipal,Private,34
+2022/23,GH-R15,Western,GH-R15-D05,Ellembelle,Public,145
+2022/23,GH-R15,Western,GH-R15-D05,Ellembelle,Private,56
+2022/23,GH-R15,Western,GH-R15-D06,Jomoro,Public,117
+2022/23,GH-R15,Western,GH-R15-D06,Jomoro,Private,46
+2022/23,GH-R15,Western,GH-R15-D07,Mpohor,Public,96
+2022/23,GH-R15,Western,GH-R15-D07,Mpohor,Private,38
+2022/23,GH-R15,Western,GH-R15-D08,Nzema East Municipal,Public,134
+2022/23,GH-R15,Western,GH-R15-D08,Nzema East Municipal,Private,52
+2022/23,GH-R15,Western,GH-R15-D09,Prestea-Huni Valley Municipal,Public,168
+2022/23,GH-R15,Western,GH-R15-D09,Prestea-Huni Valley Municipal,Private,66
+2022/23,GH-R15,Western,GH-R15-D10,Sekondi Takoradi Metropolitan,Public,181
+2022/23,GH-R15,Western,GH-R15-D10,Sekondi Takoradi Metropolitan,Private,71
+2022/23,GH-R15,Western,GH-R15-D11,Shama,Public,120
+2022/23,GH-R15,Western,GH-R15-D11,Shama,Private,46
+2022/23,GH-R15,Western,GH-R15-D12,Tarkwa-Nsuaem Municipal,Public,240
+2022/23,GH-R15,Western,GH-R15-D12,Tarkwa-Nsuaem Municipal,Private,93
+2022/23,GH-R15,Western,GH-R15-D13,Wassa Amenfi East,Public,212
+2022/23,GH-R15,Western,GH-R15-D13,Wassa Amenfi East,Private,83
+2022/23,GH-R15,Western,GH-R15-D14,Wassa East,Public,83
+2022/23,GH-R15,Western,GH-R15-D14,Wassa East,Private,32
+2022/23,GH-R16,Western North,GH-R16-D01,Aowin,Public,201
+2022/23,GH-R16,Western North,GH-R16-D01,Aowin,Private,60
+2022/23,GH-R16,Western North,GH-R16-D02,Bia East,Public,89
+2022/23,GH-R16,Western North,GH-R16-D02,Bia East,Private,27
+2022/23,GH-R16,Western North,GH-R16-D03,Bia West,Public,124
+2022/23,GH-R16,Western North,GH-R16-D03,Bia West,Private,37
+2022/23,GH-R16,Western North,GH-R16-D04,Bibiani Anhwiaso Bekwai,Public,174
+2022/23,GH-R16,Western North,GH-R16-D04,Bibiani Anhwiaso Bekwai,Private,52
+2022/23,GH-R16,Western North,GH-R16-D05,Bodi,Public,116
+2022/23,GH-R16,Western North,GH-R16-D05,Bodi,Private,34
+2022/23,GH-R16,Western North,GH-R16-D06,Juaboso,Public,68
+2022/23,GH-R16,Western North,GH-R16-D06,Juaboso,Private,20
+2022/23,GH-R16,Western North,GH-R16-D07,Sefwi Akontombra,Public,135
+2022/23,GH-R16,Western North,GH-R16-D07,Sefwi Akontombra,Private,40
+2022/23,GH-R16,Western North,GH-R16-D08,Sefwi-Wiawso,Public,89
+2022/23,GH-R16,Western North,GH-R16-D08,Sefwi-Wiawso,Private,27
+2022/23,GH-R16,Western North,GH-R16-D09,Suaman,Public,62
+2022/23,GH-R16,Western North,GH-R16-D09,Suaman,Private,19
+2023/24,GH-R01,Ahafo,GH-R01-D01,Asunafo North,Public,113
+2023/24,GH-R01,Ahafo,GH-R01-D01,Asunafo North,Private,32
+2023/24,GH-R01,Ahafo,GH-R01-D02,Asunafo South,Public,144
+2023/24,GH-R01,Ahafo,GH-R01-D02,Asunafo South,Private,41
+2023/24,GH-R01,Ahafo,GH-R01-D03,Asutifi North,Public,143
+2023/24,GH-R01,Ahafo,GH-R01-D03,Asutifi North,Private,40
+2023/24,GH-R01,Ahafo,GH-R01-D04,Asutifi South,Public,127
+2023/24,GH-R01,Ahafo,GH-R01-D04,Asutifi South,Private,36
+2023/24,GH-R01,Ahafo,GH-R01-D05,Tano North,Public,83
+2023/24,GH-R01,Ahafo,GH-R01-D05,Tano North,Private,24
+2023/24,GH-R01,Ahafo,GH-R01-D06,Tano South,Public,115
+2023/24,GH-R01,Ahafo,GH-R01-D06,Tano South,Private,32
+2023/24,GH-R02,Ashanti,GH-R02-D01,Adansi Asokwa,Public,49
+2023/24,GH-R02,Ashanti,GH-R02-D01,Adansi Asokwa,Private,28
+2023/24,GH-R02,Ashanti,GH-R02-D02,Adansi North,Public,29
+2023/24,GH-R02,Ashanti,GH-R02-D02,Adansi North,Private,17
+2023/24,GH-R02,Ashanti,GH-R02-D03,Adansi South,Public,43
+2023/24,GH-R02,Ashanti,GH-R02-D03,Adansi South,Private,24
+2023/24,GH-R02,Ashanti,GH-R02-D04,Afigya-Kwabre North,Public,66
+2023/24,GH-R02,Ashanti,GH-R02-D04,Afigya-Kwabre North,Private,37
+2023/24,GH-R02,Ashanti,GH-R02-D05,Afigya-Kwabre South,Public,61
+2023/24,GH-R02,Ashanti,GH-R02-D05,Afigya-Kwabre South,Private,35
+2023/24,GH-R02,Ashanti,GH-R02-D06,Ahafo-Ano North,Public,124
+2023/24,GH-R02,Ashanti,GH-R02-D06,Ahafo-Ano North,Private,69
+2023/24,GH-R02,Ashanti,GH-R02-D07,Ahafo-Ano South East,Public,94
+2023/24,GH-R02,Ashanti,GH-R02-D07,Ahafo-Ano South East,Private,53
+2023/24,GH-R02,Ashanti,GH-R02-D08,Ahafo-Ano South West,Public,134
+2023/24,GH-R02,Ashanti,GH-R02-D08,Ahafo-Ano South West,Private,75
+2023/24,GH-R02,Ashanti,GH-R02-D09,Akrofuom,Public,101
+2023/24,GH-R02,Ashanti,GH-R02-D09,Akrofuom,Private,57
+2023/24,GH-R02,Ashanti,GH-R02-D10,Amansie Central,Public,154
+2023/24,GH-R02,Ashanti,GH-R02-D10,Amansie Central,Private,87
+2023/24,GH-R02,Ashanti,GH-R02-D11,Amansie South,Public,41
+2023/24,GH-R02,Ashanti,GH-R02-D11,Amansie South,Private,23
+2023/24,GH-R02,Ashanti,GH-R02-D12,Amansie West,Public,60
+2023/24,GH-R02,Ashanti,GH-R02-D12,Amansie West,Private,33
+2023/24,GH-R02,Ashanti,GH-R02-D13,Asante-Akim Central,Public,73
+2023/24,GH-R02,Ashanti,GH-R02-D13,Asante-Akim Central,Private,41
+2023/24,GH-R02,Ashanti,GH-R02-D14,Asante-Akim North,Public,86
+2023/24,GH-R02,Ashanti,GH-R02-D14,Asante-Akim North,Private,48
+2023/24,GH-R02,Ashanti,GH-R02-D15,Asante-Akim South,Public,47
+2023/24,GH-R02,Ashanti,GH-R02-D15,Asante-Akim South,Private,27
+2023/24,GH-R02,Ashanti,GH-R02-D16,Asokore-Mampong,Public,100
+2023/24,GH-R02,Ashanti,GH-R02-D16,Asokore-Mampong,Private,57
+2023/24,GH-R02,Ashanti,GH-R02-D17,Asokwa,Public,170
+2023/24,GH-R02,Ashanti,GH-R02-D17,Asokwa,Private,96
+2023/24,GH-R02,Ashanti,GH-R02-D18,Atwima-Kwanwoma,Public,83
+2023/24,GH-R02,Ashanti,GH-R02-D18,Atwima-Kwanwoma,Private,47
+2023/24,GH-R02,Ashanti,GH-R02-D19,Atwima-Mponua,Public,191
+2023/24,GH-R02,Ashanti,GH-R02-D19,Atwima-Mponua,Private,107
+2023/24,GH-R02,Ashanti,GH-R02-D20,Atwima-Nwabiagya,Public,141
+2023/24,GH-R02,Ashanti,GH-R02-D20,Atwima-Nwabiagya,Private,80
+2023/24,GH-R02,Ashanti,GH-R02-D21,Atwima-Nwabiagya North,Public,70
+2023/24,GH-R02,Ashanti,GH-R02-D21,Atwima-Nwabiagya North,Private,40
+2023/24,GH-R02,Ashanti,GH-R02-D22,Bekwai,Public,122
+2023/24,GH-R02,Ashanti,GH-R02-D22,Bekwai,Private,69
+2023/24,GH-R02,Ashanti,GH-R02-D23,Bosome Freho,Public,93
+2023/24,GH-R02,Ashanti,GH-R02-D23,Bosome Freho,Private,52
+2023/24,GH-R02,Ashanti,GH-R02-D24,Bosomtwe,Public,77
+2023/24,GH-R02,Ashanti,GH-R02-D24,Bosomtwe,Private,43
+2023/24,GH-R02,Ashanti,GH-R02-D25,Ejisu,Public,130
+2023/24,GH-R02,Ashanti,GH-R02-D25,Ejisu,Private,73
+2023/24,GH-R02,Ashanti,GH-R02-D26,Ejura/Sekyedumase,Public,42
+2023/24,GH-R02,Ashanti,GH-R02-D26,Ejura/Sekyedumase,Private,23
+2023/24,GH-R02,Ashanti,GH-R02-D27,Juaben,Public,104
+2023/24,GH-R02,Ashanti,GH-R02-D27,Juaben,Private,59
+2023/24,GH-R02,Ashanti,GH-R02-D28,Kumasi,Public,119
+2023/24,GH-R02,Ashanti,GH-R02-D28,Kumasi,Private,67
+2023/24,GH-R02,Ashanti,GH-R02-D29,Kwabre East,Public,54
+2023/24,GH-R02,Ashanti,GH-R02-D29,Kwabre East,Private,31
+2023/24,GH-R02,Ashanti,GH-R02-D30,Kwadaso,Public,113
+2023/24,GH-R02,Ashanti,GH-R02-D30,Kwadaso,Private,64
+2023/24,GH-R02,Ashanti,GH-R02-D31,Mampong,Public,62
+2023/24,GH-R02,Ashanti,GH-R02-D31,Mampong,Private,35
+2023/24,GH-R02,Ashanti,GH-R02-D32,Obuasi,Public,191
+2023/24,GH-R02,Ashanti,GH-R02-D32,Obuasi,Private,108
+2023/24,GH-R02,Ashanti,GH-R02-D33,Obuasi East,Public,101
+2023/24,GH-R02,Ashanti,GH-R02-D33,Obuasi East,Private,57
+2023/24,GH-R02,Ashanti,GH-R02-D34,Offinso,Public,41
+2023/24,GH-R02,Ashanti,GH-R02-D34,Offinso,Private,23
+2023/24,GH-R02,Ashanti,GH-R02-D35,Offinso North,Public,40
+2023/24,GH-R02,Ashanti,GH-R02-D35,Offinso North,Private,22
+2023/24,GH-R02,Ashanti,GH-R02-D36,Oforikrom,Public,42
+2023/24,GH-R02,Ashanti,GH-R02-D36,Oforikrom,Private,24
+2023/24,GH-R02,Ashanti,GH-R02-D37,Old Tafo,Public,90
+2023/24,GH-R02,Ashanti,GH-R02-D37,Old Tafo,Private,51
+2023/24,GH-R02,Ashanti,GH-R02-D38,Sekyere Afram Plains,Public,56
+2023/24,GH-R02,Ashanti,GH-R02-D38,Sekyere Afram Plains,Private,32
+2023/24,GH-R02,Ashanti,GH-R02-D39,Sekyere Central,Public,131
+2023/24,GH-R02,Ashanti,GH-R02-D39,Sekyere Central,Private,73
+2023/24,GH-R02,Ashanti,GH-R02-D40,Sekyere East,Public,72
+2023/24,GH-R02,Ashanti,GH-R02-D40,Sekyere East,Private,41
+2023/24,GH-R02,Ashanti,GH-R02-D41,Sekyere Kumawu,Public,76
+2023/24,GH-R02,Ashanti,GH-R02-D41,Sekyere Kumawu,Private,42
+2023/24,GH-R02,Ashanti,GH-R02-D42,Sekyere South,Public,82
+2023/24,GH-R02,Ashanti,GH-R02-D42,Sekyere South,Private,46
+2023/24,GH-R02,Ashanti,GH-R02-D43,Suame,Public,62
+2023/24,GH-R02,Ashanti,GH-R02-D43,Suame,Private,35
+2023/24,GH-R03,Bono,GH-R03-D01,Banda,Public,79
+2023/24,GH-R03,Bono,GH-R03-D01,Banda,Private,28
+2023/24,GH-R03,Bono,GH-R03-D02,Berekum East,Public,84
+2023/24,GH-R03,Bono,GH-R03-D02,Berekum East,Private,29
+2023/24,GH-R03,Bono,GH-R03-D03,Berekum West,Public,66
+2023/24,GH-R03,Bono,GH-R03-D03,Berekum West,Private,23
+2023/24,GH-R03,Bono,GH-R03-D04,Dormaa Central,Public,101
+2023/24,GH-R03,Bono,GH-R03-D04,Dormaa Central,Private,35
+2023/24,GH-R03,Bono,GH-R03-D05,Dormaa East,Public,81
+2023/24,GH-R03,Bono,GH-R03-D05,Dormaa East,Private,29
+2023/24,GH-R03,Bono,GH-R03-D06,Dormaa West,Public,121
+2023/24,GH-R03,Bono,GH-R03-D06,Dormaa West,Private,43
+2023/24,GH-R03,Bono,GH-R03-D07,Jaman North,Public,135
+2023/24,GH-R03,Bono,GH-R03-D07,Jaman North,Private,47
+2023/24,GH-R03,Bono,GH-R03-D08,Jaman South,Public,118
+2023/24,GH-R03,Bono,GH-R03-D08,Jaman South,Private,41
+2023/24,GH-R03,Bono,GH-R03-D09,Sunyani,Public,192
+2023/24,GH-R03,Bono,GH-R03-D09,Sunyani,Private,67
+2023/24,GH-R03,Bono,GH-R03-D10,Sunyani West,Public,135
+2023/24,GH-R03,Bono,GH-R03-D10,Sunyani West,Private,47
+2023/24,GH-R03,Bono,GH-R03-D11,Tain,Public,61
+2023/24,GH-R03,Bono,GH-R03-D11,Tain,Private,22
+2023/24,GH-R03,Bono,GH-R03-D12,Wenchi,Public,82
+2023/24,GH-R03,Bono,GH-R03-D12,Wenchi,Private,29
+2023/24,GH-R04,Bono East,GH-R04-D01,Atebubu-Amantin,Public,99
+2023/24,GH-R04,Bono East,GH-R04-D01,Atebubu-Amantin,Private,29
+2023/24,GH-R04,Bono East,GH-R04-D02,Kintampo North,Public,99
+2023/24,GH-R04,Bono East,GH-R04-D02,Kintampo North,Private,29
+2023/24,GH-R04,Bono East,GH-R04-D03,Kintampo South,Public,117
+2023/24,GH-R04,Bono East,GH-R04-D03,Kintampo South,Private,35
+2023/24,GH-R04,Bono East,GH-R04-D04,Nkoranza North,Public,72
+2023/24,GH-R04,Bono East,GH-R04-D04,Nkoranza North,Private,21
+2023/24,GH-R04,Bono East,GH-R04-D05,Nkoranza South,Public,149
+2023/24,GH-R04,Bono East,GH-R04-D05,Nkoranza South,Private,45
+2023/24,GH-R04,Bono East,GH-R04-D06,Pru East,Public,189
+2023/24,GH-R04,Bono East,GH-R04-D06,Pru East,Private,56
+2023/24,GH-R04,Bono East,GH-R04-D07,Pru West,Public,126
+2023/24,GH-R04,Bono East,GH-R04-D07,Pru West,Private,38
+2023/24,GH-R04,Bono East,GH-R04-D08,Sene East,Public,103
+2023/24,GH-R04,Bono East,GH-R04-D08,Sene East,Private,31
+2023/24,GH-R04,Bono East,GH-R04-D09,Sene West,Public,85
+2023/24,GH-R04,Bono East,GH-R04-D09,Sene West,Private,25
+2023/24,GH-R04,Bono East,GH-R04-D10,Techiman,Public,336
+2023/24,GH-R04,Bono East,GH-R04-D10,Techiman,Private,100
+2023/24,GH-R04,Bono East,GH-R04-D11,Techiman North,Public,79
+2023/24,GH-R04,Bono East,GH-R04-D11,Techiman North,Private,23
+2023/24,GH-R05,Central,GH-R05-D01,Abura/Asebu/Kwamankese,Public,41
+2023/24,GH-R05,Central,GH-R05-D01,Abura/Asebu/Kwamankese,Private,17
+2023/24,GH-R05,Central,GH-R05-D02,Agona East,Public,125
+2023/24,GH-R05,Central,GH-R05-D02,Agona East,Private,53
+2023/24,GH-R05,Central,GH-R05-D03,Agona West Municipal,Public,217
+2023/24,GH-R05,Central,GH-R05-D03,Agona West Municipal,Private,93
+2023/24,GH-R05,Central,GH-R05-D04,Ajumako/Enyan/Essiam,Public,103
+2023/24,GH-R05,Central,GH-R05-D04,Ajumako/Enyan/Essiam,Private,44
+2023/24,GH-R05,Central,GH-R05-D05,Asikuma Odoben Brakwa,Public,92
+2023/24,GH-R05,Central,GH-R05-D05,Asikuma Odoben Brakwa,Private,40
+2023/24,GH-R05,Central,GH-R05-D06,Assin Central,Public,117
+2023/24,GH-R05,Central,GH-R05-D06,Assin Central,Private,50
+2023/24,GH-R05,Central,GH-R05-D07,Assin North,Public,62
+2023/24,GH-R05,Central,GH-R05-D07,Assin North,Private,27
+2023/24,GH-R05,Central,GH-R05-D08,Assin South,Public,120
+2023/24,GH-R05,Central,GH-R05-D08,Assin South,Private,52
+2023/24,GH-R05,Central,GH-R05-D09,Awutu Senya East,Public,46
+2023/24,GH-R05,Central,GH-R05-D09,Awutu Senya East,Private,20
+2023/24,GH-R05,Central,GH-R05-D10,Awutu Senya West,Public,152
+2023/24,GH-R05,Central,GH-R05-D10,Awutu Senya West,Private,65
+2023/24,GH-R05,Central,GH-R05-D11,Cape Coast,Public,391
+2023/24,GH-R05,Central,GH-R05-D11,Cape Coast,Private,168
+2023/24,GH-R05,Central,GH-R05-D12,Effutu,Public,98
+2023/24,GH-R05,Central,GH-R05-D12,Effutu,Private,42
+2023/24,GH-R05,Central,GH-R05-D13,Ekumfi,Public,69
+2023/24,GH-R05,Central,GH-R05-D13,Ekumfi,Private,29
+2023/24,GH-R05,Central,GH-R05-D14,Gomoa Central,Public,99
+2023/24,GH-R05,Central,GH-R05-D14,Gomoa Central,Private,42
+2023/24,GH-R05,Central,GH-R05-D15,Gomoa East,Public,67
+2023/24,GH-R05,Central,GH-R05-D15,Gomoa East,Private,29
+2023/24,GH-R05,Central,GH-R05-D16,Gomoa West,Public,97
+2023/24,GH-R05,Central,GH-R05-D16,Gomoa West,Private,41
+2023/24,GH-R05,Central,GH-R05-D17,Komenda/Edina/Eguafo/Abirem,Public,82
+2023/24,GH-R05,Central,GH-R05-D17,Komenda/Edina/Eguafo/Abirem,Private,35
+2023/24,GH-R05,Central,GH-R05-D18,Mfantsiman,Public,153
+2023/24,GH-R05,Central,GH-R05-D18,Mfantsiman,Private,66
+2023/24,GH-R05,Central,GH-R05-D19,Twifo Atti Morkwa,Public,208
+2023/24,GH-R05,Central,GH-R05-D19,Twifo Atti Morkwa,Private,89
+2023/24,GH-R05,Central,GH-R05-D20,Twifo/Hemang/Lower Denkyira,Public,119
+2023/24,GH-R05,Central,GH-R05-D20,Twifo/Hemang/Lower Denkyira,Private,51
+2023/24,GH-R05,Central,GH-R05-D21,Upper Denkyira East,Public,70
+2023/24,GH-R05,Central,GH-R05-D21,Upper Denkyira East,Private,30
+2023/24,GH-R05,Central,GH-R05-D22,Upper Denkyira West,Public,133
+2023/24,GH-R05,Central,GH-R05-D22,Upper Denkyira West,Private,57
+2023/24,GH-R06,Eastern,GH-R06-D01,Abuakwa North,Public,141
+2023/24,GH-R06,Eastern,GH-R06-D01,Abuakwa North,Private,58
+2023/24,GH-R06,Eastern,GH-R06-D02,Abuakwa South,Public,212
+2023/24,GH-R06,Eastern,GH-R06-D02,Abuakwa South,Private,86
+2023/24,GH-R06,Eastern,GH-R06-D03,Achiase,Public,68
+2023/24,GH-R06,Eastern,GH-R06-D03,Achiase,Private,28
+2023/24,GH-R06,Eastern,GH-R06-D04,Akuapim North,Public,79
+2023/24,GH-R06,Eastern,GH-R06-D04,Akuapim North,Private,32
+2023/24,GH-R06,Eastern,GH-R06-D05,Akuapim South,Public,48
+2023/24,GH-R06,Eastern,GH-R06-D05,Akuapim South,Private,19
+2023/24,GH-R06,Eastern,GH-R06-D06,Akyemansa,Public,121
+2023/24,GH-R06,Eastern,GH-R06-D06,Akyemansa,Private,49
+2023/24,GH-R06,Eastern,GH-R06-D07,Asene Manso Akroso,Public,36
+2023/24,GH-R06,Eastern,GH-R06-D07,Asene Manso Akroso,Private,14
+2023/24,GH-R06,Eastern,GH-R06-D08,Asuogyaman,Public,92
+2023/24,GH-R06,Eastern,GH-R06-D08,Asuogyaman,Private,38
+2023/24,GH-R06,Eastern,GH-R06-D09,Atiwa East,Public,122
+2023/24,GH-R06,Eastern,GH-R06-D09,Atiwa East,Private,50
+2023/24,GH-R06,Eastern,GH-R06-D10,Atiwa West,Public,52
+2023/24,GH-R06,Eastern,GH-R06-D10,Atiwa West,Private,21
+2023/24,GH-R06,Eastern,GH-R06-D11,Ayensuano,Public,79
+2023/24,GH-R06,Eastern,GH-R06-D11,Ayensuano,Private,32
+2023/24,GH-R06,Eastern,GH-R06-D12,Birim Central,Public,70
+2023/24,GH-R06,Eastern,GH-R06-D12,Birim Central,Private,28
+2023/24,GH-R06,Eastern,GH-R06-D13,Birim North,Public,77
+2023/24,GH-R06,Eastern,GH-R06-D13,Birim North,Private,32
+2023/24,GH-R06,Eastern,GH-R06-D14,Birim South,Public,50
+2023/24,GH-R06,Eastern,GH-R06-D14,Birim South,Private,21
+2023/24,GH-R06,Eastern,GH-R06-D15,Denkyembour,Public,66
+2023/24,GH-R06,Eastern,GH-R06-D15,Denkyembour,Private,27
+2023/24,GH-R06,Eastern,GH-R06-D16,Fanteakwa North,Public,73
+2023/24,GH-R06,Eastern,GH-R06-D16,Fanteakwa North,Private,30
+2023/24,GH-R06,Eastern,GH-R06-D17,Fanteakwa South,Public,80
+2023/24,GH-R06,Eastern,GH-R06-D17,Fanteakwa South,Private,33
+2023/24,GH-R06,Eastern,GH-R06-D18,Kwaebibirem,Public,140
+2023/24,GH-R06,Eastern,GH-R06-D18,Kwaebibirem,Private,57
+2023/24,GH-R06,Eastern,GH-R06-D19,Kwahu Afram Plains North,Public,111
+2023/24,GH-R06,Eastern,GH-R06-D19,Kwahu Afram Plains North,Private,46
+2023/24,GH-R06,Eastern,GH-R06-D20,Kwahu Afram Plains South,Public,58
+2023/24,GH-R06,Eastern,GH-R06-D20,Kwahu Afram Plains South,Private,24
+2023/24,GH-R06,Eastern,GH-R06-D21,Kwahu East,Public,53
+2023/24,GH-R06,Eastern,GH-R06-D21,Kwahu East,Private,22
+2023/24,GH-R06,Eastern,GH-R06-D22,Kwahu South,Public,89
+2023/24,GH-R06,Eastern,GH-R06-D22,Kwahu South,Private,37
+2023/24,GH-R06,Eastern,GH-R06-D23,Kwahu West,Public,70
+2023/24,GH-R06,Eastern,GH-R06-D23,Kwahu West,Private,29
+2023/24,GH-R06,Eastern,GH-R06-D24,Lower Manya Krobo,Public,57
+2023/24,GH-R06,Eastern,GH-R06-D24,Lower Manya Krobo,Private,23
+2023/24,GH-R06,Eastern,GH-R06-D25,New Juaben North,Public,60
+2023/24,GH-R06,Eastern,GH-R06-D25,New Juaben North,Private,25
+2023/24,GH-R06,Eastern,GH-R06-D26,New Juaben South,Public,117
+2023/24,GH-R06,Eastern,GH-R06-D26,New Juaben South,Private,48
+2023/24,GH-R06,Eastern,GH-R06-D27,Nsawam Adoagyire,Public,94
+2023/24,GH-R06,Eastern,GH-R06-D27,Nsawam Adoagyire,Private,39
+2023/24,GH-R06,Eastern,GH-R06-D28,Okere,Public,131
+2023/24,GH-R06,Eastern,GH-R06-D28,Okere,Private,53
+2023/24,GH-R06,Eastern,GH-R06-D29,Suhum,Public,72
+2023/24,GH-R06,Eastern,GH-R06-D29,Suhum,Private,30
+2023/24,GH-R06,Eastern,GH-R06-D30,Upper Manya Krobo,Public,69
+2023/24,GH-R06,Eastern,GH-R06-D30,Upper Manya Krobo,Private,28
+2023/24,GH-R06,Eastern,GH-R06-D31,Upper West Akim,Public,70
+2023/24,GH-R06,Eastern,GH-R06-D31,Upper West Akim,Private,29
+2023/24,GH-R06,Eastern,GH-R06-D32,West Akim,Public,60
+2023/24,GH-R06,Eastern,GH-R06-D32,West Akim,Private,25
+2023/24,GH-R06,Eastern,GH-R06-D33,Yilo-Krobo,Public,104
+2023/24,GH-R06,Eastern,GH-R06-D33,Yilo-Krobo,Private,42
+2023/24,GH-R07,Greater Accra,GH-R07-D01,Ablekuma Central,Public,53
+2023/24,GH-R07,Greater Accra,GH-R07-D01,Ablekuma Central,Private,49
+2023/24,GH-R07,Greater Accra,GH-R07-D02,Ablekuma North,Public,20
+2023/24,GH-R07,Greater Accra,GH-R07-D02,Ablekuma North,Private,18
+2023/24,GH-R07,Greater Accra,GH-R07-D03,Ablekuma West,Public,22
+2023/24,GH-R07,Greater Accra,GH-R07-D03,Ablekuma West,Private,21
+2023/24,GH-R07,Greater Accra,GH-R07-D04,Accra,Public,90
+2023/24,GH-R07,Greater Accra,GH-R07-D04,Accra,Private,83
+2023/24,GH-R07,Greater Accra,GH-R07-D05,Ada East,Public,54
+2023/24,GH-R07,Greater Accra,GH-R07-D05,Ada East,Private,50
+2023/24,GH-R07,Greater Accra,GH-R07-D06,Ada West,Public,75
+2023/24,GH-R07,Greater Accra,GH-R07-D06,Ada West,Private,69
+2023/24,GH-R07,Greater Accra,GH-R07-D07,Adenta,Public,73
+2023/24,GH-R07,Greater Accra,GH-R07-D07,Adenta,Private,68
+2023/24,GH-R07,Greater Accra,GH-R07-D08,Ashaiman,Public,103
+2023/24,GH-R07,Greater Accra,GH-R07-D08,Ashaiman,Private,95
+2023/24,GH-R07,Greater Accra,GH-R07-D09,Ayawaso Central,Public,43
+2023/24,GH-R07,Greater Accra,GH-R07-D09,Ayawaso Central,Private,39
+2023/24,GH-R07,Greater Accra,GH-R07-D10,Ayawaso East,Public,43
+2023/24,GH-R07,Greater Accra,GH-R07-D10,Ayawaso East,Private,39
+2023/24,GH-R07,Greater Accra,GH-R07-D11,Ayawaso North,Public,58
+2023/24,GH-R07,Greater Accra,GH-R07-D11,Ayawaso North,Private,54
+2023/24,GH-R07,Greater Accra,GH-R07-D12,Ayawaso West,Public,66
+2023/24,GH-R07,Greater Accra,GH-R07-D12,Ayawaso West,Private,61
+2023/24,GH-R07,Greater Accra,GH-R07-D13,Ga Central,Public,40
+2023/24,GH-R07,Greater Accra,GH-R07-D13,Ga Central,Private,37
+2023/24,GH-R07,Greater Accra,GH-R07-D14,Ga East,Public,65
+2023/24,GH-R07,Greater Accra,GH-R07-D14,Ga East,Private,60
+2023/24,GH-R07,Greater Accra,GH-R07-D15,Ga North,Public,37
+2023/24,GH-R07,Greater Accra,GH-R07-D15,Ga North,Private,35
+2023/24,GH-R07,Greater Accra,GH-R07-D16,Ga South,Public,63
+2023/24,GH-R07,Greater Accra,GH-R07-D16,Ga South,Private,58
+2023/24,GH-R07,Greater Accra,GH-R07-D17,Ga West,Public,252
+2023/24,GH-R07,Greater Accra,GH-R07-D17,Ga West,Private,232
+2023/24,GH-R07,Greater Accra,GH-R07-D18,Korle-Klottey,Public,87
+2023/24,GH-R07,Greater Accra,GH-R07-D18,Korle-Klottey,Private,80
+2023/24,GH-R07,Greater Accra,GH-R07-D19,Kpone-Katamanso,Public,51
+2023/24,GH-R07,Greater Accra,GH-R07-D19,Kpone-Katamanso,Private,47
+2023/24,GH-R07,Greater Accra,GH-R07-D20,Krowor,Public,38
+2023/24,GH-R07,Greater Accra,GH-R07-D20,Krowor,Private,36
+2023/24,GH-R07,Greater Accra,GH-R07-D21,La-Dade-Kotopon,Public,84
+2023/24,GH-R07,Greater Accra,GH-R07-D21,La-Dade-Kotopon,Private,78
+2023/24,GH-R07,Greater Accra,GH-R07-D22,La-Nkwantanang-Madina,Public,244
+2023/24,GH-R07,Greater Accra,GH-R07-D22,La-Nkwantanang-Madina,Private,225
+2023/24,GH-R07,Greater Accra,GH-R07-D23,Ledzokuku,Public,48
+2023/24,GH-R07,Greater Accra,GH-R07-D23,Ledzokuku,Private,45
+2023/24,GH-R07,Greater Accra,GH-R07-D24,Ningo-Prampram,Public,81
+2023/24,GH-R07,Greater Accra,GH-R07-D24,Ningo-Prampram,Private,74
+2023/24,GH-R07,Greater Accra,GH-R07-D25,Okaikwei North,Public,30
+2023/24,GH-R07,Greater Accra,GH-R07-D25,Okaikwei North,Private,28
+2023/24,GH-R07,Greater Accra,GH-R07-D26,Shai-Osudoku,Public,57
+2023/24,GH-R07,Greater Accra,GH-R07-D26,Shai-Osudoku,Private,52
+2023/24,GH-R07,Greater Accra,GH-R07-D27,Tema Metropolitan,Public,161
+2023/24,GH-R07,Greater Accra,GH-R07-D27,Tema Metropolitan,Private,148
+2023/24,GH-R07,Greater Accra,GH-R07-D28,Tema West,Public,179
+2023/24,GH-R07,Greater Accra,GH-R07-D28,Tema West,Private,165
+2023/24,GH-R07,Greater Accra,GH-R07-D29,Weija Gbawe,Public,128
+2023/24,GH-R07,Greater Accra,GH-R07-D29,Weija Gbawe,Private,118
+2023/24,GH-R08,North East,GH-R08-D01,Bunkpurugu Nyankpanduri,Public,111
+2023/24,GH-R08,North East,GH-R08-D01,Bunkpurugu Nyankpanduri,Private,23
+2023/24,GH-R08,North East,GH-R08-D02,Chereponi,Public,272
+2023/24,GH-R08,North East,GH-R08-D02,Chereponi,Private,56
+2023/24,GH-R08,North East,GH-R08-D03,East Mamprusi,Public,227
+2023/24,GH-R08,North East,GH-R08-D03,East Mamprusi,Private,47
+2023/24,GH-R08,North East,GH-R08-D04,Mamprugu Moagduri,Public,118
+2023/24,GH-R08,North East,GH-R08-D04,Mamprugu Moagduri,Private,24
+2023/24,GH-R08,North East,GH-R08-D05,West Mamprusi,Public,189
+2023/24,GH-R08,North East,GH-R08-D05,West Mamprusi,Private,39
+2023/24,GH-R08,North East,GH-R08-D06,Yunyoo-Nasuan,Public,186
+2023/24,GH-R08,North East,GH-R08-D06,Yunyoo-Nasuan,Private,38
+2023/24,GH-R09,Northern,GH-R09-D01,Gushegu Municipal,Public,86
+2023/24,GH-R09,Northern,GH-R09-D01,Gushegu Municipal,Private,22
+2023/24,GH-R09,Northern,GH-R09-D02,Karaga,Public,149
+2023/24,GH-R09,Northern,GH-R09-D02,Karaga,Private,37
+2023/24,GH-R09,Northern,GH-R09-D03,Kpandai,Public,152
+2023/24,GH-R09,Northern,GH-R09-D03,Kpandai,Private,38
+2023/24,GH-R09,Northern,GH-R09-D04,Kumbungu,Public,54
+2023/24,GH-R09,Northern,GH-R09-D04,Kumbungu,Private,14
+2023/24,GH-R09,Northern,GH-R09-D05,Mion,Public,305
+2023/24,GH-R09,Northern,GH-R09-D05,Mion,Private,76
+2023/24,GH-R09,Northern,GH-R09-D06,Nanton,Public,157
+2023/24,GH-R09,Northern,GH-R09-D06,Nanton,Private,39
+2023/24,GH-R09,Northern,GH-R09-D07,Nanumba North Municipal,Public,258
+2023/24,GH-R09,Northern,GH-R09-D07,Nanumba North Municipal,Private,64
+2023/24,GH-R09,Northern,GH-R09-D08,Nanumba South,Public,160
+2023/24,GH-R09,Northern,GH-R09-D08,Nanumba South,Private,40
+2023/24,GH-R09,Northern,GH-R09-D09,Saboba,Public,184
+2023/24,GH-R09,Northern,GH-R09-D09,Saboba,Private,46
+2023/24,GH-R09,Northern,GH-R09-D10,Sagnarigu Municipal,Public,378
+2023/24,GH-R09,Northern,GH-R09-D10,Sagnarigu Municipal,Private,95
+2023/24,GH-R09,Northern,GH-R09-D11,Savelugu Municipal,Public,224
+2023/24,GH-R09,Northern,GH-R09-D11,Savelugu Municipal,Private,56
+2023/24,GH-R09,Northern,GH-R09-D12,Tamale Metropolitan,Public,367
+2023/24,GH-R09,Northern,GH-R09-D12,Tamale Metropolitan,Private,92
+2023/24,GH-R09,Northern,GH-R09-D13,Tatale Sanguli,Public,199
+2023/24,GH-R09,Northern,GH-R09-D13,Tatale Sanguli,Private,50
+2023/24,GH-R09,Northern,GH-R09-D14,Tolon,Public,125
+2023/24,GH-R09,Northern,GH-R09-D14,Tolon,Private,31
+2023/24,GH-R09,Northern,GH-R09-D15,Yendi Municipal,Public,426
+2023/24,GH-R09,Northern,GH-R09-D15,Yendi Municipal,Private,107
+2023/24,GH-R09,Northern,GH-R09-D16,Zabzugu,Public,56
+2023/24,GH-R09,Northern,GH-R09-D16,Zabzugu,Private,14
+2023/24,GH-R10,Oti,GH-R10-D01,Biakoye,Public,145
+2023/24,GH-R10,Oti,GH-R10-D01,Biakoye,Private,36
+2023/24,GH-R10,Oti,GH-R10-D02,Jasikan,Public,150
+2023/24,GH-R10,Oti,GH-R10-D02,Jasikan,Private,37
+2023/24,GH-R10,Oti,GH-R10-D03,Kadjebi,Public,77
+2023/24,GH-R10,Oti,GH-R10-D03,Kadjebi,Private,19
+2023/24,GH-R10,Oti,GH-R10-D04,Krachi East,Public,138
+2023/24,GH-R10,Oti,GH-R10-D04,Krachi East,Private,34
+2023/24,GH-R10,Oti,GH-R10-D05,Krachi Nchumuru,Public,146
+2023/24,GH-R10,Oti,GH-R10-D05,Krachi Nchumuru,Private,37
+2023/24,GH-R10,Oti,GH-R10-D06,Krachi West,Public,163
+2023/24,GH-R10,Oti,GH-R10-D06,Krachi West,Private,41
+2023/24,GH-R10,Oti,GH-R10-D07,Nkwanta North,Public,129
+2023/24,GH-R10,Oti,GH-R10-D07,Nkwanta North,Private,32
+2023/24,GH-R10,Oti,GH-R10-D08,Nkwanta South,Public,94
+2023/24,GH-R10,Oti,GH-R10-D08,Nkwanta South,Private,24
+2023/24,GH-R11,Savannah,GH-R11-D01,Bole,Public,137
+2023/24,GH-R11,Savannah,GH-R11-D01,Bole,Private,28
+2023/24,GH-R11,Savannah,GH-R11-D02,Central Gonja,Public,70
+2023/24,GH-R11,Savannah,GH-R11-D02,Central Gonja,Private,14
+2023/24,GH-R11,Savannah,GH-R11-D03,East Gonja Municipal,Public,58
+2023/24,GH-R11,Savannah,GH-R11-D03,East Gonja Municipal,Private,12
+2023/24,GH-R11,Savannah,GH-R11-D04,North East Gonja,Public,278
+2023/24,GH-R11,Savannah,GH-R11-D04,North East Gonja,Private,57
+2023/24,GH-R11,Savannah,GH-R11-D05,North Gonja,Public,134
+2023/24,GH-R11,Savannah,GH-R11-D05,North Gonja,Private,27
+2023/24,GH-R11,Savannah,GH-R11-D06,Sawla-Tuna-Kalba,Public,185
+2023/24,GH-R11,Savannah,GH-R11-D06,Sawla-Tuna-Kalba,Private,38
+2023/24,GH-R11,Savannah,GH-R11-D07,West Gonja,Public,225
+2023/24,GH-R11,Savannah,GH-R11-D07,West Gonja,Private,46
+2023/24,GH-R12,Upper East,GH-R12-D01,Bawku Municipal,Public,148
+2023/24,GH-R12,Upper East,GH-R12-D01,Bawku Municipal,Private,35
+2023/24,GH-R12,Upper East,GH-R12-D02,Bawku West,Public,84
+2023/24,GH-R12,Upper East,GH-R12-D02,Bawku West,Private,20
+2023/24,GH-R12,Upper East,GH-R12-D03,Binduri,Public,79
+2023/24,GH-R12,Upper East,GH-R12-D03,Binduri,Private,19
+2023/24,GH-R12,Upper East,GH-R12-D04,Bolgatanga East,Public,132
+2023/24,GH-R12,Upper East,GH-R12-D04,Bolgatanga East,Private,31
+2023/24,GH-R12,Upper East,GH-R12-D05,Bolgatanga Municipal,Public,237
+2023/24,GH-R12,Upper East,GH-R12-D05,Bolgatanga Municipal,Private,56
+2023/24,GH-R12,Upper East,GH-R12-D06,Bongo,Public,57
+2023/24,GH-R12,Upper East,GH-R12-D06,Bongo,Private,13
+2023/24,GH-R12,Upper East,GH-R12-D07,Builsa North Municipal,Public,205
+2023/24,GH-R12,Upper East,GH-R12-D07,Builsa North Municipal,Private,48
+2023/24,GH-R12,Upper East,GH-R12-D08,Builsa South,Public,147
+2023/24,GH-R12,Upper East,GH-R12-D08,Builsa South,Private,35
+2023/24,GH-R12,Upper East,GH-R12-D09,Garu,Public,143
+2023/24,GH-R12,Upper East,GH-R12-D09,Garu,Private,33
+2023/24,GH-R12,Upper East,GH-R12-D10,Kassena-Nankana Municipal,Public,127
+2023/24,GH-R12,Upper East,GH-R12-D10,Kassena-Nankana Municipal,Private,30
+2023/24,GH-R12,Upper East,GH-R12-D11,Kassena-Nankana West,Public,199
+2023/24,GH-R12,Upper East,GH-R12-D11,Kassena-Nankana West,Private,47
+2023/24,GH-R12,Upper East,GH-R12-D12,Nabdam,Public,95
+2023/24,GH-R12,Upper East,GH-R12-D12,Nabdam,Private,22
+2023/24,GH-R12,Upper East,GH-R12-D13,Pusiga,Public,66
+2023/24,GH-R12,Upper East,GH-R12-D13,Pusiga,Private,16
+2023/24,GH-R12,Upper East,GH-R12-D14,Talensi,Public,138
+2023/24,GH-R12,Upper East,GH-R12-D14,Talensi,Private,32
+2023/24,GH-R12,Upper East,GH-R12-D15,Tempane,Public,140
+2023/24,GH-R12,Upper East,GH-R12-D15,Tempane,Private,33
+2023/24,GH-R13,Upper West,GH-R13-D01,Daffiama Bussie Issa,Public,46
+2023/24,GH-R13,Upper West,GH-R13-D01,Daffiama Bussie Issa,Private,11
+2023/24,GH-R13,Upper West,GH-R13-D02,Jirapa Municipal,Public,164
+2023/24,GH-R13,Upper West,GH-R13-D02,Jirapa Municipal,Private,39
+2023/24,GH-R13,Upper West,GH-R13-D03,Lambussie Karni,Public,80
+2023/24,GH-R13,Upper West,GH-R13-D03,Lambussie Karni,Private,19
+2023/24,GH-R13,Upper West,GH-R13-D04,Lawra Municipal,Public,343
+2023/24,GH-R13,Upper West,GH-R13-D04,Lawra Municipal,Private,81
+2023/24,GH-R13,Upper West,GH-R13-D05,Nadowli-Kaleo,Public,72
+2023/24,GH-R13,Upper West,GH-R13-D05,Nadowli-Kaleo,Private,17
+2023/24,GH-R13,Upper West,GH-R13-D06,Nandom Municipal,Public,181
+2023/24,GH-R13,Upper West,GH-R13-D06,Nandom Municipal,Private,43
+2023/24,GH-R13,Upper West,GH-R13-D07,Sissala East Municipal,Public,91
+2023/24,GH-R13,Upper West,GH-R13-D07,Sissala East Municipal,Private,21
+2023/24,GH-R13,Upper West,GH-R13-D08,Sissala West,Public,63
+2023/24,GH-R13,Upper West,GH-R13-D08,Sissala West,Private,15
+2023/24,GH-R13,Upper West,GH-R13-D09,Wa East,Public,79
+2023/24,GH-R13,Upper West,GH-R13-D09,Wa East,Private,19
+2023/24,GH-R13,Upper West,GH-R13-D10,Wa Municipal,Public,197
+2023/24,GH-R13,Upper West,GH-R13-D10,Wa Municipal,Private,46
+2023/24,GH-R13,Upper West,GH-R13-D11,Wa West,Public,51
+2023/24,GH-R13,Upper West,GH-R13-D11,Wa West,Private,12
+2023/24,GH-R14,Volta,GH-R14-D01,Adaklu District,Public,41
+2023/24,GH-R14,Volta,GH-R14-D01,Adaklu District,Private,13
+2023/24,GH-R14,Volta,GH-R14-D02,Afadzato South,Public,133
+2023/24,GH-R14,Volta,GH-R14-D02,Afadzato South,Private,44
+2023/24,GH-R14,Volta,GH-R14-D03,Agotime Ziope,Public,43
+2023/24,GH-R14,Volta,GH-R14-D03,Agotime Ziope,Private,14
+2023/24,GH-R14,Volta,GH-R14-D04,Akatsi North,Public,47
+2023/24,GH-R14,Volta,GH-R14-D04,Akatsi North,Private,16
+2023/24,GH-R14,Volta,GH-R14-D05,Akatsi South,Public,43
+2023/24,GH-R14,Volta,GH-R14-D05,Akatsi South,Private,14
+2023/24,GH-R14,Volta,GH-R14-D06,Anloga,Public,91
+2023/24,GH-R14,Volta,GH-R14-D06,Anloga,Private,30
+2023/24,GH-R14,Volta,GH-R14-D07,Central Tongu,Public,122
+2023/24,GH-R14,Volta,GH-R14-D07,Central Tongu,Private,40
+2023/24,GH-R14,Volta,GH-R14-D08,Guan,Public,62
+2023/24,GH-R14,Volta,GH-R14-D08,Guan,Private,20
+2023/24,GH-R14,Volta,GH-R14-D09,Ho Municipal,Public,152
+2023/24,GH-R14,Volta,GH-R14-D09,Ho Municipal,Private,50
+2023/24,GH-R14,Volta,GH-R14-D10,Ho West,Public,68
+2023/24,GH-R14,Volta,GH-R14-D10,Ho West,Private,22
+2023/24,GH-R14,Volta,GH-R14-D11,Hohoe Municipal,Public,215
+2023/24,GH-R14,Volta,GH-R14-D11,Hohoe Municipal,Private,71
+2023/24,GH-R14,Volta,GH-R14-D12,Keta Municipal,Public,138
+2023/24,GH-R14,Volta,GH-R14-D12,Keta Municipal,Private,46
+2023/24,GH-R14,Volta,GH-R14-D13,Ketu North Municipal,Public,167
+2023/24,GH-R14,Volta,GH-R14-D13,Ketu North Municipal,Private,55
+2023/24,GH-R14,Volta,GH-R14-D14,Ketu South Municipal,Public,88
+2023/24,GH-R14,Volta,GH-R14-D14,Ketu South Municipal,Private,29
+2023/24,GH-R14,Volta,GH-R14-D15,Kpando Municipal,Public,116
+2023/24,GH-R14,Volta,GH-R14-D15,Kpando Municipal,Private,39
+2023/24,GH-R14,Volta,GH-R14-D16,North Dayi,Public,65
+2023/24,GH-R14,Volta,GH-R14-D16,North Dayi,Private,22
+2023/24,GH-R14,Volta,GH-R14-D17,North Tongu,Public,170
+2023/24,GH-R14,Volta,GH-R14-D17,North Tongu,Private,56
+2023/24,GH-R14,Volta,GH-R14-D18,South Dayi,Public,56
+2023/24,GH-R14,Volta,GH-R14-D18,South Dayi,Private,18
+2023/24,GH-R14,Volta,GH-R14-D19,South Tongu,Public,71
+2023/24,GH-R14,Volta,GH-R14-D19,South Tongu,Private,24
+2023/24,GH-R15,Western,GH-R15-D01,Ahanta West,Public,102
+2023/24,GH-R15,Western,GH-R15-D01,Ahanta West,Private,40
+2023/24,GH-R15,Western,GH-R15-D02,Amenfi Central,Public,120
+2023/24,GH-R15,Western,GH-R15-D02,Amenfi Central,Private,47
+2023/24,GH-R15,Western,GH-R15-D03,Amenfi West,Public,189
+2023/24,GH-R15,Western,GH-R15-D03,Amenfi West,Private,73
+2023/24,GH-R15,Western,GH-R15-D04,Effia Kwesimintsim Municipal,Public,97
+2023/24,GH-R15,Western,GH-R15-D04,Effia Kwesimintsim Municipal,Private,38
+2023/24,GH-R15,Western,GH-R15-D05,Ellembelle,Public,138
+2023/24,GH-R15,Western,GH-R15-D05,Ellembelle,Private,53
+2023/24,GH-R15,Western,GH-R15-D06,Jomoro,Public,108
+2023/24,GH-R15,Western,GH-R15-D06,Jomoro,Private,42
+2023/24,GH-R15,Western,GH-R15-D07,Mpohor,Public,100
+2023/24,GH-R15,Western,GH-R15-D07,Mpohor,Private,39
+2023/24,GH-R15,Western,GH-R15-D08,Nzema East Municipal,Public,145
+2023/24,GH-R15,Western,GH-R15-D08,Nzema East Municipal,Private,56
+2023/24,GH-R15,Western,GH-R15-D09,Prestea-Huni Valley Municipal,Public,169
+2023/24,GH-R15,Western,GH-R15-D09,Prestea-Huni Valley Municipal,Private,66
+2023/24,GH-R15,Western,GH-R15-D10,Sekondi Takoradi Metropolitan,Public,184
+2023/24,GH-R15,Western,GH-R15-D10,Sekondi Takoradi Metropolitan,Private,71
+2023/24,GH-R15,Western,GH-R15-D11,Shama,Public,113
+2023/24,GH-R15,Western,GH-R15-D11,Shama,Private,44
+2023/24,GH-R15,Western,GH-R15-D12,Tarkwa-Nsuaem Municipal,Public,248
+2023/24,GH-R15,Western,GH-R15-D12,Tarkwa-Nsuaem Municipal,Private,96
+2023/24,GH-R15,Western,GH-R15-D13,Wassa Amenfi East,Public,231
+2023/24,GH-R15,Western,GH-R15-D13,Wassa Amenfi East,Private,90
+2023/24,GH-R15,Western,GH-R15-D14,Wassa East,Public,86
+2023/24,GH-R15,Western,GH-R15-D14,Wassa East,Private,34
+2023/24,GH-R16,Western North,GH-R16-D01,Aowin,Public,232
+2023/24,GH-R16,Western North,GH-R16-D01,Aowin,Private,69
+2023/24,GH-R16,Western North,GH-R16-D02,Bia East,Public,85
+2023/24,GH-R16,Western North,GH-R16-D02,Bia East,Private,25
+2023/24,GH-R16,Western North,GH-R16-D03,Bia West,Public,132
+2023/24,GH-R16,Western North,GH-R16-D03,Bia West,Private,40
+2023/24,GH-R16,Western North,GH-R16-D04,Bibiani Anhwiaso Bekwai,Public,176
+2023/24,GH-R16,Western North,GH-R16-D04,Bibiani Anhwiaso Bekwai,Private,53
+2023/24,GH-R16,Western North,GH-R16-D05,Bodi,Public,119
+2023/24,GH-R16,Western North,GH-R16-D05,Bodi,Private,35
+2023/24,GH-R16,Western North,GH-R16-D06,Juaboso,Public,73
+2023/24,GH-R16,Western North,GH-R16-D06,Juaboso,Private,22
+2023/24,GH-R16,Western North,GH-R16-D07,Sefwi Akontombra,Public,152
+2023/24,GH-R16,Western North,GH-R16-D07,Sefwi Akontombra,Private,45
+2023/24,GH-R16,Western North,GH-R16-D08,Sefwi-Wiawso,Public,92
+2023/24,GH-R16,Western North,GH-R16-D08,Sefwi-Wiawso,Private,28
+2023/24,GH-R16,Western North,GH-R16-D09,Suaman,Public,61
+2023/24,GH-R16,Western North,GH-R16-D09,Suaman,Private,18
+2024/25,GH-R01,Ahafo,GH-R01-D01,Asunafo North,Public,116
+2024/25,GH-R01,Ahafo,GH-R01-D01,Asunafo North,Private,33
+2024/25,GH-R01,Ahafo,GH-R01-D02,Asunafo South,Public,127
+2024/25,GH-R01,Ahafo,GH-R01-D02,Asunafo South,Private,36
+2024/25,GH-R01,Ahafo,GH-R01-D03,Asutifi North,Public,148
+2024/25,GH-R01,Ahafo,GH-R01-D03,Asutifi North,Private,42
+2024/25,GH-R01,Ahafo,GH-R01-D04,Asutifi South,Public,116
+2024/25,GH-R01,Ahafo,GH-R01-D04,Asutifi South,Private,33
+2024/25,GH-R01,Ahafo,GH-R01-D05,Tano North,Public,85
+2024/25,GH-R01,Ahafo,GH-R01-D05,Tano North,Private,24
+2024/25,GH-R01,Ahafo,GH-R01-D06,Tano South,Public,134
+2024/25,GH-R01,Ahafo,GH-R01-D06,Tano South,Private,38
+2024/25,GH-R02,Ashanti,GH-R02-D01,Adansi Asokwa,Public,44
+2024/25,GH-R02,Ashanti,GH-R02-D01,Adansi Asokwa,Private,25
+2024/25,GH-R02,Ashanti,GH-R02-D02,Adansi North,Public,36
+2024/25,GH-R02,Ashanti,GH-R02-D02,Adansi North,Private,21
+2024/25,GH-R02,Ashanti,GH-R02-D03,Adansi South,Public,46
+2024/25,GH-R02,Ashanti,GH-R02-D03,Adansi South,Private,26
+2024/25,GH-R02,Ashanti,GH-R02-D04,Afigya-Kwabre North,Public,74
+2024/25,GH-R02,Ashanti,GH-R02-D04,Afigya-Kwabre North,Private,42
+2024/25,GH-R02,Ashanti,GH-R02-D05,Afigya-Kwabre South,Public,56
+2024/25,GH-R02,Ashanti,GH-R02-D05,Afigya-Kwabre South,Private,32
+2024/25,GH-R02,Ashanti,GH-R02-D06,Ahafo-Ano North,Public,109
+2024/25,GH-R02,Ashanti,GH-R02-D06,Ahafo-Ano North,Private,61
+2024/25,GH-R02,Ashanti,GH-R02-D07,Ahafo-Ano South East,Public,108
+2024/25,GH-R02,Ashanti,GH-R02-D07,Ahafo-Ano South East,Private,60
+2024/25,GH-R02,Ashanti,GH-R02-D08,Ahafo-Ano South West,Public,145
+2024/25,GH-R02,Ashanti,GH-R02-D08,Ahafo-Ano South West,Private,82
+2024/25,GH-R02,Ashanti,GH-R02-D09,Akrofuom,Public,122
+2024/25,GH-R02,Ashanti,GH-R02-D09,Akrofuom,Private,68
+2024/25,GH-R02,Ashanti,GH-R02-D10,Amansie Central,Public,152
+2024/25,GH-R02,Ashanti,GH-R02-D10,Amansie Central,Private,86
+2024/25,GH-R02,Ashanti,GH-R02-D11,Amansie South,Public,45
+2024/25,GH-R02,Ashanti,GH-R02-D11,Amansie South,Private,26
+2024/25,GH-R02,Ashanti,GH-R02-D12,Amansie West,Public,61
+2024/25,GH-R02,Ashanti,GH-R02-D12,Amansie West,Private,35
+2024/25,GH-R02,Ashanti,GH-R02-D13,Asante-Akim Central,Public,72
+2024/25,GH-R02,Ashanti,GH-R02-D13,Asante-Akim Central,Private,41
+2024/25,GH-R02,Ashanti,GH-R02-D14,Asante-Akim North,Public,105
+2024/25,GH-R02,Ashanti,GH-R02-D14,Asante-Akim North,Private,59
+2024/25,GH-R02,Ashanti,GH-R02-D15,Asante-Akim South,Public,52
+2024/25,GH-R02,Ashanti,GH-R02-D15,Asante-Akim South,Private,30
+2024/25,GH-R02,Ashanti,GH-R02-D16,Asokore-Mampong,Public,116
+2024/25,GH-R02,Ashanti,GH-R02-D16,Asokore-Mampong,Private,66
+2024/25,GH-R02,Ashanti,GH-R02-D17,Asokwa,Public,176
+2024/25,GH-R02,Ashanti,GH-R02-D17,Asokwa,Private,99
+2024/25,GH-R02,Ashanti,GH-R02-D18,Atwima-Kwanwoma,Public,85
+2024/25,GH-R02,Ashanti,GH-R02-D18,Atwima-Kwanwoma,Private,48
+2024/25,GH-R02,Ashanti,GH-R02-D19,Atwima-Mponua,Public,187
+2024/25,GH-R02,Ashanti,GH-R02-D19,Atwima-Mponua,Private,105
+2024/25,GH-R02,Ashanti,GH-R02-D20,Atwima-Nwabiagya,Public,139
+2024/25,GH-R02,Ashanti,GH-R02-D20,Atwima-Nwabiagya,Private,78
+2024/25,GH-R02,Ashanti,GH-R02-D21,Atwima-Nwabiagya North,Public,74
+2024/25,GH-R02,Ashanti,GH-R02-D21,Atwima-Nwabiagya North,Private,42
+2024/25,GH-R02,Ashanti,GH-R02-D22,Bekwai,Public,126
+2024/25,GH-R02,Ashanti,GH-R02-D22,Bekwai,Private,71
+2024/25,GH-R02,Ashanti,GH-R02-D23,Bosome Freho,Public,94
+2024/25,GH-R02,Ashanti,GH-R02-D23,Bosome Freho,Private,53
+2024/25,GH-R02,Ashanti,GH-R02-D24,Bosomtwe,Public,75
+2024/25,GH-R02,Ashanti,GH-R02-D24,Bosomtwe,Private,42
+2024/25,GH-R02,Ashanti,GH-R02-D25,Ejisu,Public,120
+2024/25,GH-R02,Ashanti,GH-R02-D25,Ejisu,Private,68
+2024/25,GH-R02,Ashanti,GH-R02-D26,Ejura/Sekyedumase,Public,45
+2024/25,GH-R02,Ashanti,GH-R02-D26,Ejura/Sekyedumase,Private,26
+2024/25,GH-R02,Ashanti,GH-R02-D27,Juaben,Public,110
+2024/25,GH-R02,Ashanti,GH-R02-D27,Juaben,Private,62
+2024/25,GH-R02,Ashanti,GH-R02-D28,Kumasi,Public,148
+2024/25,GH-R02,Ashanti,GH-R02-D28,Kumasi,Private,83
+2024/25,GH-R02,Ashanti,GH-R02-D29,Kwabre East,Public,52
+2024/25,GH-R02,Ashanti,GH-R02-D29,Kwabre East,Private,30
+2024/25,GH-R02,Ashanti,GH-R02-D30,Kwadaso,Public,111
+2024/25,GH-R02,Ashanti,GH-R02-D30,Kwadaso,Private,63
+2024/25,GH-R02,Ashanti,GH-R02-D31,Mampong,Public,56
+2024/25,GH-R02,Ashanti,GH-R02-D31,Mampong,Private,31
+2024/25,GH-R02,Ashanti,GH-R02-D32,Obuasi,Public,179
+2024/25,GH-R02,Ashanti,GH-R02-D32,Obuasi,Private,101
+2024/25,GH-R02,Ashanti,GH-R02-D33,Obuasi East,Public,107
+2024/25,GH-R02,Ashanti,GH-R02-D33,Obuasi East,Private,60
+2024/25,GH-R02,Ashanti,GH-R02-D34,Offinso,Public,40
+2024/25,GH-R02,Ashanti,GH-R02-D34,Offinso,Private,22
+2024/25,GH-R02,Ashanti,GH-R02-D35,Offinso North,Public,40
+2024/25,GH-R02,Ashanti,GH-R02-D35,Offinso North,Private,22
+2024/25,GH-R02,Ashanti,GH-R02-D36,Oforikrom,Public,42
+2024/25,GH-R02,Ashanti,GH-R02-D36,Oforikrom,Private,23
+2024/25,GH-R02,Ashanti,GH-R02-D37,Old Tafo,Public,94
+2024/25,GH-R02,Ashanti,GH-R02-D37,Old Tafo,Private,53
+2024/25,GH-R02,Ashanti,GH-R02-D38,Sekyere Afram Plains,Public,63
+2024/25,GH-R02,Ashanti,GH-R02-D38,Sekyere Afram Plains,Private,35
+2024/25,GH-R02,Ashanti,GH-R02-D39,Sekyere Central,Public,124
+2024/25,GH-R02,Ashanti,GH-R02-D39,Sekyere Central,Private,70
+2024/25,GH-R02,Ashanti,GH-R02-D40,Sekyere East,Public,70
+2024/25,GH-R02,Ashanti,GH-R02-D40,Sekyere East,Private,39
+2024/25,GH-R02,Ashanti,GH-R02-D41,Sekyere Kumawu,Public,85
+2024/25,GH-R02,Ashanti,GH-R02-D41,Sekyere Kumawu,Private,48
+2024/25,GH-R02,Ashanti,GH-R02-D42,Sekyere South,Public,82
+2024/25,GH-R02,Ashanti,GH-R02-D42,Sekyere South,Private,46
+2024/25,GH-R02,Ashanti,GH-R02-D43,Suame,Public,74
+2024/25,GH-R02,Ashanti,GH-R02-D43,Suame,Private,41
+2024/25,GH-R03,Bono,GH-R03-D01,Banda,Public,81
+2024/25,GH-R03,Bono,GH-R03-D01,Banda,Private,28
+2024/25,GH-R03,Bono,GH-R03-D02,Berekum East,Public,99
+2024/25,GH-R03,Bono,GH-R03-D02,Berekum East,Private,35
+2024/25,GH-R03,Bono,GH-R03-D03,Berekum West,Public,75
+2024/25,GH-R03,Bono,GH-R03-D03,Berekum West,Private,26
+2024/25,GH-R03,Bono,GH-R03-D04,Dormaa Central,Public,114
+2024/25,GH-R03,Bono,GH-R03-D04,Dormaa Central,Private,40
+2024/25,GH-R03,Bono,GH-R03-D05,Dormaa East,Public,70
+2024/25,GH-R03,Bono,GH-R03-D05,Dormaa East,Private,25
+2024/25,GH-R03,Bono,GH-R03-D06,Dormaa West,Public,127
+2024/25,GH-R03,Bono,GH-R03-D06,Dormaa West,Private,44
+2024/25,GH-R03,Bono,GH-R03-D07,Jaman North,Public,144
+2024/25,GH-R03,Bono,GH-R03-D07,Jaman North,Private,50
+2024/25,GH-R03,Bono,GH-R03-D08,Jaman South,Public,125
+2024/25,GH-R03,Bono,GH-R03-D08,Jaman South,Private,44
+2024/25,GH-R03,Bono,GH-R03-D09,Sunyani,Public,211
+2024/25,GH-R03,Bono,GH-R03-D09,Sunyani,Private,74
+2024/25,GH-R03,Bono,GH-R03-D10,Sunyani West,Public,138
+2024/25,GH-R03,Bono,GH-R03-D10,Sunyani West,Private,49
+2024/25,GH-R03,Bono,GH-R03-D11,Tain,Public,64
+2024/25,GH-R03,Bono,GH-R03-D11,Tain,Private,22
+2024/25,GH-R03,Bono,GH-R03-D12,Wenchi,Public,90
+2024/25,GH-R03,Bono,GH-R03-D12,Wenchi,Private,31
+2024/25,GH-R04,Bono East,GH-R04-D01,Atebubu-Amantin,Public,105
+2024/25,GH-R04,Bono East,GH-R04-D01,Atebubu-Amantin,Private,31
+2024/25,GH-R04,Bono East,GH-R04-D02,Kintampo North,Public,112
+2024/25,GH-R04,Bono East,GH-R04-D02,Kintampo North,Private,34
+2024/25,GH-R04,Bono East,GH-R04-D03,Kintampo South,Public,105
+2024/25,GH-R04,Bono East,GH-R04-D03,Kintampo South,Private,31
+2024/25,GH-R04,Bono East,GH-R04-D04,Nkoranza North,Public,77
+2024/25,GH-R04,Bono East,GH-R04-D04,Nkoranza North,Private,23
+2024/25,GH-R04,Bono East,GH-R04-D05,Nkoranza South,Public,162
+2024/25,GH-R04,Bono East,GH-R04-D05,Nkoranza South,Private,48
+2024/25,GH-R04,Bono East,GH-R04-D06,Pru East,Public,188
+2024/25,GH-R04,Bono East,GH-R04-D06,Pru East,Private,56
+2024/25,GH-R04,Bono East,GH-R04-D07,Pru West,Public,125
+2024/25,GH-R04,Bono East,GH-R04-D07,Pru West,Private,37
+2024/25,GH-R04,Bono East,GH-R04-D08,Sene East,Public,107
+2024/25,GH-R04,Bono East,GH-R04-D08,Sene East,Private,32
+2024/25,GH-R04,Bono East,GH-R04-D09,Sene West,Public,95
+2024/25,GH-R04,Bono East,GH-R04-D09,Sene West,Private,28
+2024/25,GH-R04,Bono East,GH-R04-D10,Techiman,Public,362
+2024/25,GH-R04,Bono East,GH-R04-D10,Techiman,Private,108
+2024/25,GH-R04,Bono East,GH-R04-D11,Techiman North,Public,89
+2024/25,GH-R04,Bono East,GH-R04-D11,Techiman North,Private,26
+2024/25,GH-R05,Central,GH-R05-D01,Abura/Asebu/Kwamankese,Public,47
+2024/25,GH-R05,Central,GH-R05-D01,Abura/Asebu/Kwamankese,Private,20
+2024/25,GH-R05,Central,GH-R05-D02,Agona East,Public,129
+2024/25,GH-R05,Central,GH-R05-D02,Agona East,Private,55
+2024/25,GH-R05,Central,GH-R05-D03,Agona West Municipal,Public,225
+2024/25,GH-R05,Central,GH-R05-D03,Agona West Municipal,Private,97
+2024/25,GH-R05,Central,GH-R05-D04,Ajumako/Enyan/Essiam,Public,106
+2024/25,GH-R05,Central,GH-R05-D04,Ajumako/Enyan/Essiam,Private,45
+2024/25,GH-R05,Central,GH-R05-D05,Asikuma Odoben Brakwa,Public,99
+2024/25,GH-R05,Central,GH-R05-D05,Asikuma Odoben Brakwa,Private,43
+2024/25,GH-R05,Central,GH-R05-D06,Assin Central,Public,133
+2024/25,GH-R05,Central,GH-R05-D06,Assin Central,Private,57
+2024/25,GH-R05,Central,GH-R05-D07,Assin North,Public,57
+2024/25,GH-R05,Central,GH-R05-D07,Assin North,Private,24
+2024/25,GH-R05,Central,GH-R05-D08,Assin South,Public,148
+2024/25,GH-R05,Central,GH-R05-D08,Assin South,Private,63
+2024/25,GH-R05,Central,GH-R05-D09,Awutu Senya East,Public,41
+2024/25,GH-R05,Central,GH-R05-D09,Awutu Senya East,Private,17
+2024/25,GH-R05,Central,GH-R05-D10,Awutu Senya West,Public,134
+2024/25,GH-R05,Central,GH-R05-D10,Awutu Senya West,Private,58
+2024/25,GH-R05,Central,GH-R05-D11,Cape Coast,Public,474
+2024/25,GH-R05,Central,GH-R05-D11,Cape Coast,Private,203
+2024/25,GH-R05,Central,GH-R05-D12,Effutu,Public,92
+2024/25,GH-R05,Central,GH-R05-D12,Effutu,Private,40
+2024/25,GH-R05,Central,GH-R05-D13,Ekumfi,Public,67
+2024/25,GH-R05,Central,GH-R05-D13,Ekumfi,Private,29
+2024/25,GH-R05,Central,GH-R05-D14,Gomoa Central,Public,90
+2024/25,GH-R05,Central,GH-R05-D14,Gomoa Central,Private,38
+2024/25,GH-R05,Central,GH-R05-D15,Gomoa East,Public,73
+2024/25,GH-R05,Central,GH-R05-D15,Gomoa East,Private,31
+2024/25,GH-R05,Central,GH-R05-D16,Gomoa West,Public,100
+2024/25,GH-R05,Central,GH-R05-D16,Gomoa West,Private,43
+2024/25,GH-R05,Central,GH-R05-D17,Komenda/Edina/Eguafo/Abirem,Public,82
+2024/25,GH-R05,Central,GH-R05-D17,Komenda/Edina/Eguafo/Abirem,Private,35
+2024/25,GH-R05,Central,GH-R05-D18,Mfantsiman,Public,178
+2024/25,GH-R05,Central,GH-R05-D18,Mfantsiman,Private,76
+2024/25,GH-R05,Central,GH-R05-D19,Twifo Atti Morkwa,Public,221
+2024/25,GH-R05,Central,GH-R05-D19,Twifo Atti Morkwa,Private,95
+2024/25,GH-R05,Central,GH-R05-D20,Twifo/Hemang/Lower Denkyira,Public,111
+2024/25,GH-R05,Central,GH-R05-D20,Twifo/Hemang/Lower Denkyira,Private,48
+2024/25,GH-R05,Central,GH-R05-D21,Upper Denkyira East,Public,73
+2024/25,GH-R05,Central,GH-R05-D21,Upper Denkyira East,Private,31
+2024/25,GH-R05,Central,GH-R05-D22,Upper Denkyira West,Public,136
+2024/25,GH-R05,Central,GH-R05-D22,Upper Denkyira West,Private,58
+2024/25,GH-R06,Eastern,GH-R06-D01,Abuakwa North,Public,160
+2024/25,GH-R06,Eastern,GH-R06-D01,Abuakwa North,Private,66
+2024/25,GH-R06,Eastern,GH-R06-D02,Abuakwa South,Public,216
+2024/25,GH-R06,Eastern,GH-R06-D02,Abuakwa South,Private,88
+2024/25,GH-R06,Eastern,GH-R06-D03,Achiase,Public,77
+2024/25,GH-R06,Eastern,GH-R06-D03,Achiase,Private,32
+2024/25,GH-R06,Eastern,GH-R06-D04,Akuapim North,Public,75
+2024/25,GH-R06,Eastern,GH-R06-D04,Akuapim North,Private,30
+2024/25,GH-R06,Eastern,GH-R06-D05,Akuapim South,Public,48
+2024/25,GH-R06,Eastern,GH-R06-D05,Akuapim South,Private,20
+2024/25,GH-R06,Eastern,GH-R06-D06,Akyemansa,Public,119
+2024/25,GH-R06,Eastern,GH-R06-D06,Akyemansa,Private,48
+2024/25,GH-R06,Eastern,GH-R06-D07,Asene Manso Akroso,Public,36
+2024/25,GH-R06,Eastern,GH-R06-D07,Asene Manso Akroso,Private,14
+2024/25,GH-R06,Eastern,GH-R06-D08,Asuogyaman,Public,94
+2024/25,GH-R06,Eastern,GH-R06-D08,Asuogyaman,Private,39
+2024/25,GH-R06,Eastern,GH-R06-D09,Atiwa East,Public,120
+2024/25,GH-R06,Eastern,GH-R06-D09,Atiwa East,Private,49
+2024/25,GH-R06,Eastern,GH-R06-D10,Atiwa West,Public,53
+2024/25,GH-R06,Eastern,GH-R06-D10,Atiwa West,Private,21
+2024/25,GH-R06,Eastern,GH-R06-D11,Ayensuano,Public,77
+2024/25,GH-R06,Eastern,GH-R06-D11,Ayensuano,Private,32
+2024/25,GH-R06,Eastern,GH-R06-D12,Birim Central,Public,80
+2024/25,GH-R06,Eastern,GH-R06-D12,Birim Central,Private,32
+2024/25,GH-R06,Eastern,GH-R06-D13,Birim North,Public,80
+2024/25,GH-R06,Eastern,GH-R06-D13,Birim North,Private,33
+2024/25,GH-R06,Eastern,GH-R06-D14,Birim South,Public,55
+2024/25,GH-R06,Eastern,GH-R06-D14,Birim South,Private,23
+2024/25,GH-R06,Eastern,GH-R06-D15,Denkyembour,Public,62
+2024/25,GH-R06,Eastern,GH-R06-D15,Denkyembour,Private,26
+2024/25,GH-R06,Eastern,GH-R06-D16,Fanteakwa North,Public,87
+2024/25,GH-R06,Eastern,GH-R06-D16,Fanteakwa North,Private,35
+2024/25,GH-R06,Eastern,GH-R06-D17,Fanteakwa South,Public,83
+2024/25,GH-R06,Eastern,GH-R06-D17,Fanteakwa South,Private,34
+2024/25,GH-R06,Eastern,GH-R06-D18,Kwaebibirem,Public,121
+2024/25,GH-R06,Eastern,GH-R06-D18,Kwaebibirem,Private,49
+2024/25,GH-R06,Eastern,GH-R06-D19,Kwahu Afram Plains North,Public,116
+2024/25,GH-R06,Eastern,GH-R06-D19,Kwahu Afram Plains North,Private,47
+2024/25,GH-R06,Eastern,GH-R06-D20,Kwahu Afram Plains South,Public,52
+2024/25,GH-R06,Eastern,GH-R06-D20,Kwahu Afram Plains South,Private,21
+2024/25,GH-R06,Eastern,GH-R06-D21,Kwahu East,Public,49
+2024/25,GH-R06,Eastern,GH-R06-D21,Kwahu East,Private,20
+2024/25,GH-R06,Eastern,GH-R06-D22,Kwahu South,Public,99
+2024/25,GH-R06,Eastern,GH-R06-D22,Kwahu South,Private,41
+2024/25,GH-R06,Eastern,GH-R06-D23,Kwahu West,Public,77
+2024/25,GH-R06,Eastern,GH-R06-D23,Kwahu West,Private,32
+2024/25,GH-R06,Eastern,GH-R06-D24,Lower Manya Krobo,Public,60
+2024/25,GH-R06,Eastern,GH-R06-D24,Lower Manya Krobo,Private,25
+2024/25,GH-R06,Eastern,GH-R06-D25,New Juaben North,Public,67
+2024/25,GH-R06,Eastern,GH-R06-D25,New Juaben North,Private,28
+2024/25,GH-R06,Eastern,GH-R06-D26,New Juaben South,Public,130
+2024/25,GH-R06,Eastern,GH-R06-D26,New Juaben South,Private,53
+2024/25,GH-R06,Eastern,GH-R06-D27,Nsawam Adoagyire,Public,94
+2024/25,GH-R06,Eastern,GH-R06-D27,Nsawam Adoagyire,Private,39
+2024/25,GH-R06,Eastern,GH-R06-D28,Okere,Public,124
+2024/25,GH-R06,Eastern,GH-R06-D28,Okere,Private,51
+2024/25,GH-R06,Eastern,GH-R06-D29,Suhum,Public,70
+2024/25,GH-R06,Eastern,GH-R06-D29,Suhum,Private,28
+2024/25,GH-R06,Eastern,GH-R06-D30,Upper Manya Krobo,Public,70
+2024/25,GH-R06,Eastern,GH-R06-D30,Upper Manya Krobo,Private,29
+2024/25,GH-R06,Eastern,GH-R06-D31,Upper West Akim,Public,65
+2024/25,GH-R06,Eastern,GH-R06-D31,Upper West Akim,Private,26
+2024/25,GH-R06,Eastern,GH-R06-D32,West Akim,Public,64
+2024/25,GH-R06,Eastern,GH-R06-D32,West Akim,Private,26
+2024/25,GH-R06,Eastern,GH-R06-D33,Yilo-Krobo,Public,104
+2024/25,GH-R06,Eastern,GH-R06-D33,Yilo-Krobo,Private,42
+2024/25,GH-R07,Greater Accra,GH-R07-D01,Ablekuma Central,Public,49
+2024/25,GH-R07,Greater Accra,GH-R07-D01,Ablekuma Central,Private,46
+2024/25,GH-R07,Greater Accra,GH-R07-D02,Ablekuma North,Public,23
+2024/25,GH-R07,Greater Accra,GH-R07-D02,Ablekuma North,Private,21
+2024/25,GH-R07,Greater Accra,GH-R07-D03,Ablekuma West,Public,25
+2024/25,GH-R07,Greater Accra,GH-R07-D03,Ablekuma West,Private,24
+2024/25,GH-R07,Greater Accra,GH-R07-D04,Accra,Public,82
+2024/25,GH-R07,Greater Accra,GH-R07-D04,Accra,Private,76
+2024/25,GH-R07,Greater Accra,GH-R07-D05,Ada East,Public,59
+2024/25,GH-R07,Greater Accra,GH-R07-D05,Ada East,Private,54
+2024/25,GH-R07,Greater Accra,GH-R07-D06,Ada West,Public,75
+2024/25,GH-R07,Greater Accra,GH-R07-D06,Ada West,Private,69
+2024/25,GH-R07,Greater Accra,GH-R07-D07,Adenta,Public,80
+2024/25,GH-R07,Greater Accra,GH-R07-D07,Adenta,Private,73
+2024/25,GH-R07,Greater Accra,GH-R07-D08,Ashaiman,Public,106
+2024/25,GH-R07,Greater Accra,GH-R07-D08,Ashaiman,Private,97
+2024/25,GH-R07,Greater Accra,GH-R07-D09,Ayawaso Central,Public,49
+2024/25,GH-R07,Greater Accra,GH-R07-D09,Ayawaso Central,Private,45
+2024/25,GH-R07,Greater Accra,GH-R07-D10,Ayawaso East,Public,43
+2024/25,GH-R07,Greater Accra,GH-R07-D10,Ayawaso East,Private,39
+2024/25,GH-R07,Greater Accra,GH-R07-D11,Ayawaso North,Public,70
+2024/25,GH-R07,Greater Accra,GH-R07-D11,Ayawaso North,Private,64
+2024/25,GH-R07,Greater Accra,GH-R07-D12,Ayawaso West,Public,74
+2024/25,GH-R07,Greater Accra,GH-R07-D12,Ayawaso West,Private,68
+2024/25,GH-R07,Greater Accra,GH-R07-D13,Ga Central,Public,40
+2024/25,GH-R07,Greater Accra,GH-R07-D13,Ga Central,Private,37
+2024/25,GH-R07,Greater Accra,GH-R07-D14,Ga East,Public,68
+2024/25,GH-R07,Greater Accra,GH-R07-D14,Ga East,Private,63
+2024/25,GH-R07,Greater Accra,GH-R07-D15,Ga North,Public,40
+2024/25,GH-R07,Greater Accra,GH-R07-D15,Ga North,Private,36
+2024/25,GH-R07,Greater Accra,GH-R07-D16,Ga South,Public,65
+2024/25,GH-R07,Greater Accra,GH-R07-D16,Ga South,Private,60
+2024/25,GH-R07,Greater Accra,GH-R07-D17,Ga West,Public,268
+2024/25,GH-R07,Greater Accra,GH-R07-D17,Ga West,Private,247
+2024/25,GH-R07,Greater Accra,GH-R07-D18,Korle-Klottey,Public,90
+2024/25,GH-R07,Greater Accra,GH-R07-D18,Korle-Klottey,Private,84
+2024/25,GH-R07,Greater Accra,GH-R07-D19,Kpone-Katamanso,Public,51
+2024/25,GH-R07,Greater Accra,GH-R07-D19,Kpone-Katamanso,Private,47
+2024/25,GH-R07,Greater Accra,GH-R07-D20,Krowor,Public,42
+2024/25,GH-R07,Greater Accra,GH-R07-D20,Krowor,Private,39
+2024/25,GH-R07,Greater Accra,GH-R07-D21,La-Dade-Kotopon,Public,91
+2024/25,GH-R07,Greater Accra,GH-R07-D21,La-Dade-Kotopon,Private,84
+2024/25,GH-R07,Greater Accra,GH-R07-D22,La-Nkwantanang-Madina,Public,224
+2024/25,GH-R07,Greater Accra,GH-R07-D22,La-Nkwantanang-Madina,Private,206
+2024/25,GH-R07,Greater Accra,GH-R07-D23,Ledzokuku,Public,46
+2024/25,GH-R07,Greater Accra,GH-R07-D23,Ledzokuku,Private,42
+2024/25,GH-R07,Greater Accra,GH-R07-D24,Ningo-Prampram,Public,81
+2024/25,GH-R07,Greater Accra,GH-R07-D24,Ningo-Prampram,Private,74
+2024/25,GH-R07,Greater Accra,GH-R07-D25,Okaikwei North,Public,34
+2024/25,GH-R07,Greater Accra,GH-R07-D25,Okaikwei North,Private,32
+2024/25,GH-R07,Greater Accra,GH-R07-D26,Shai-Osudoku,Public,54
+2024/25,GH-R07,Greater Accra,GH-R07-D26,Shai-Osudoku,Private,49
+2024/25,GH-R07,Greater Accra,GH-R07-D27,Tema Metropolitan,Public,177
+2024/25,GH-R07,Greater Accra,GH-R07-D27,Tema Metropolitan,Private,164
+2024/25,GH-R07,Greater Accra,GH-R07-D28,Tema West,Public,203
+2024/25,GH-R07,Greater Accra,GH-R07-D28,Tema West,Private,187
+2024/25,GH-R07,Greater Accra,GH-R07-D29,Weija Gbawe,Public,142
+2024/25,GH-R07,Greater Accra,GH-R07-D29,Weija Gbawe,Private,131
+2024/25,GH-R08,North East,GH-R08-D01,Bunkpurugu Nyankpanduri,Public,106
+2024/25,GH-R08,North East,GH-R08-D01,Bunkpurugu Nyankpanduri,Private,22
+2024/25,GH-R08,North East,GH-R08-D02,Chereponi,Public,239
+2024/25,GH-R08,North East,GH-R08-D02,Chereponi,Private,49
+2024/25,GH-R08,North East,GH-R08-D03,East Mamprusi,Public,232
+2024/25,GH-R08,North East,GH-R08-D03,East Mamprusi,Private,48
+2024/25,GH-R08,North East,GH-R08-D04,Mamprugu Moagduri,Public,121
+2024/25,GH-R08,North East,GH-R08-D04,Mamprugu Moagduri,Private,25
+2024/25,GH-R08,North East,GH-R08-D05,West Mamprusi,Public,172
+2024/25,GH-R08,North East,GH-R08-D05,West Mamprusi,Private,35
+2024/25,GH-R08,North East,GH-R08-D06,Yunyoo-Nasuan,Public,178
+2024/25,GH-R08,North East,GH-R08-D06,Yunyoo-Nasuan,Private,37
+2024/25,GH-R09,Northern,GH-R09-D01,Gushegu Municipal,Public,95
+2024/25,GH-R09,Northern,GH-R09-D01,Gushegu Municipal,Private,24
+2024/25,GH-R09,Northern,GH-R09-D02,Karaga,Public,140
+2024/25,GH-R09,Northern,GH-R09-D02,Karaga,Private,35
+2024/25,GH-R09,Northern,GH-R09-D03,Kpandai,Public,153
+2024/25,GH-R09,Northern,GH-R09-D03,Kpandai,Private,38
+2024/25,GH-R09,Northern,GH-R09-D04,Kumbungu,Public,62
+2024/25,GH-R09,Northern,GH-R09-D04,Kumbungu,Private,15
+2024/25,GH-R09,Northern,GH-R09-D05,Mion,Public,315
+2024/25,GH-R09,Northern,GH-R09-D05,Mion,Private,79
+2024/25,GH-R09,Northern,GH-R09-D06,Nanton,Public,174
+2024/25,GH-R09,Northern,GH-R09-D06,Nanton,Private,44
+2024/25,GH-R09,Northern,GH-R09-D07,Nanumba North Municipal,Public,259
+2024/25,GH-R09,Northern,GH-R09-D07,Nanumba North Municipal,Private,65
+2024/25,GH-R09,Northern,GH-R09-D08,Nanumba South,Public,174
+2024/25,GH-R09,Northern,GH-R09-D08,Nanumba South,Private,44
+2024/25,GH-R09,Northern,GH-R09-D09,Saboba,Public,211
+2024/25,GH-R09,Northern,GH-R09-D09,Saboba,Private,53
+2024/25,GH-R09,Northern,GH-R09-D10,Sagnarigu Municipal,Public,462
+2024/25,GH-R09,Northern,GH-R09-D10,Sagnarigu Municipal,Private,116
+2024/25,GH-R09,Northern,GH-R09-D11,Savelugu Municipal,Public,238
+2024/25,GH-R09,Northern,GH-R09-D11,Savelugu Municipal,Private,59
+2024/25,GH-R09,Northern,GH-R09-D12,Tamale Metropolitan,Public,357
+2024/25,GH-R09,Northern,GH-R09-D12,Tamale Metropolitan,Private,89
+2024/25,GH-R09,Northern,GH-R09-D13,Tatale Sanguli,Public,225
+2024/25,GH-R09,Northern,GH-R09-D13,Tatale Sanguli,Private,56
+2024/25,GH-R09,Northern,GH-R09-D14,Tolon,Public,107
+2024/25,GH-R09,Northern,GH-R09-D14,Tolon,Private,27
+2024/25,GH-R09,Northern,GH-R09-D15,Yendi Municipal,Public,418
+2024/25,GH-R09,Northern,GH-R09-D15,Yendi Municipal,Private,105
+2024/25,GH-R09,Northern,GH-R09-D16,Zabzugu,Public,62
+2024/25,GH-R09,Northern,GH-R09-D16,Zabzugu,Private,15
+2024/25,GH-R10,Oti,GH-R10-D01,Biakoye,Public,149
+2024/25,GH-R10,Oti,GH-R10-D01,Biakoye,Private,37
+2024/25,GH-R10,Oti,GH-R10-D02,Jasikan,Public,164
+2024/25,GH-R10,Oti,GH-R10-D02,Jasikan,Private,41
+2024/25,GH-R10,Oti,GH-R10-D03,Kadjebi,Public,87
+2024/25,GH-R10,Oti,GH-R10-D03,Kadjebi,Private,22
+2024/25,GH-R10,Oti,GH-R10-D04,Krachi East,Public,160
+2024/25,GH-R10,Oti,GH-R10-D04,Krachi East,Private,40
+2024/25,GH-R10,Oti,GH-R10-D05,Krachi Nchumuru,Public,152
+2024/25,GH-R10,Oti,GH-R10-D05,Krachi Nchumuru,Private,38
+2024/25,GH-R10,Oti,GH-R10-D06,Krachi West,Public,167
+2024/25,GH-R10,Oti,GH-R10-D06,Krachi West,Private,42
+2024/25,GH-R10,Oti,GH-R10-D07,Nkwanta North,Public,135
+2024/25,GH-R10,Oti,GH-R10-D07,Nkwanta North,Private,34
+2024/25,GH-R10,Oti,GH-R10-D08,Nkwanta South,Public,105
+2024/25,GH-R10,Oti,GH-R10-D08,Nkwanta South,Private,26
+2024/25,GH-R11,Savannah,GH-R11-D01,Bole,Public,129
+2024/25,GH-R11,Savannah,GH-R11-D01,Bole,Private,27
+2024/25,GH-R11,Savannah,GH-R11-D02,Central Gonja,Public,74
+2024/25,GH-R11,Savannah,GH-R11-D02,Central Gonja,Private,15
+2024/25,GH-R11,Savannah,GH-R11-D03,East Gonja Municipal,Public,56
+2024/25,GH-R11,Savannah,GH-R11-D03,East Gonja Municipal,Private,11
+2024/25,GH-R11,Savannah,GH-R11-D04,North East Gonja,Public,281
+2024/25,GH-R11,Savannah,GH-R11-D04,North East Gonja,Private,58
+2024/25,GH-R11,Savannah,GH-R11-D05,North Gonja,Public,133
+2024/25,GH-R11,Savannah,GH-R11-D05,North Gonja,Private,27
+2024/25,GH-R11,Savannah,GH-R11-D06,Sawla-Tuna-Kalba,Public,172
+2024/25,GH-R11,Savannah,GH-R11-D06,Sawla-Tuna-Kalba,Private,35
+2024/25,GH-R11,Savannah,GH-R11-D07,West Gonja,Public,219
+2024/25,GH-R11,Savannah,GH-R11-D07,West Gonja,Private,45
+2024/25,GH-R12,Upper East,GH-R12-D01,Bawku Municipal,Public,143
+2024/25,GH-R12,Upper East,GH-R12-D01,Bawku Municipal,Private,33
+2024/25,GH-R12,Upper East,GH-R12-D02,Bawku West,Public,92
+2024/25,GH-R12,Upper East,GH-R12-D02,Bawku West,Private,21
+2024/25,GH-R12,Upper East,GH-R12-D03,Binduri,Public,89
+2024/25,GH-R12,Upper East,GH-R12-D03,Binduri,Private,21
+2024/25,GH-R12,Upper East,GH-R12-D04,Bolgatanga East,Public,134
+2024/25,GH-R12,Upper East,GH-R12-D04,Bolgatanga East,Private,32
+2024/25,GH-R12,Upper East,GH-R12-D05,Bolgatanga Municipal,Public,211
+2024/25,GH-R12,Upper East,GH-R12-D05,Bolgatanga Municipal,Private,49
+2024/25,GH-R12,Upper East,GH-R12-D06,Bongo,Public,57
+2024/25,GH-R12,Upper East,GH-R12-D06,Bongo,Private,13
+2024/25,GH-R12,Upper East,GH-R12-D07,Builsa North Municipal,Public,218
+2024/25,GH-R12,Upper East,GH-R12-D07,Builsa North Municipal,Private,51
+2024/25,GH-R12,Upper East,GH-R12-D08,Builsa South,Public,139
+2024/25,GH-R12,Upper East,GH-R12-D08,Builsa South,Private,33
+2024/25,GH-R12,Upper East,GH-R12-D09,Garu,Public,140
+2024/25,GH-R12,Upper East,GH-R12-D09,Garu,Private,33
+2024/25,GH-R12,Upper East,GH-R12-D10,Kassena-Nankana Municipal,Public,114
+2024/25,GH-R12,Upper East,GH-R12-D10,Kassena-Nankana Municipal,Private,27
+2024/25,GH-R12,Upper East,GH-R12-D11,Kassena-Nankana West,Public,206
+2024/25,GH-R12,Upper East,GH-R12-D11,Kassena-Nankana West,Private,48
+2024/25,GH-R12,Upper East,GH-R12-D12,Nabdam,Public,96
+2024/25,GH-R12,Upper East,GH-R12-D12,Nabdam,Private,23
+2024/25,GH-R12,Upper East,GH-R12-D13,Pusiga,Public,62
+2024/25,GH-R12,Upper East,GH-R12-D13,Pusiga,Private,14
+2024/25,GH-R12,Upper East,GH-R12-D14,Talensi,Public,138
+2024/25,GH-R12,Upper East,GH-R12-D14,Talensi,Private,32
+2024/25,GH-R12,Upper East,GH-R12-D15,Tempane,Public,156
+2024/25,GH-R12,Upper East,GH-R12-D15,Tempane,Private,36
+2024/25,GH-R13,Upper West,GH-R13-D01,Daffiama Bussie Issa,Public,42
+2024/25,GH-R13,Upper West,GH-R13-D01,Daffiama Bussie Issa,Private,10
+2024/25,GH-R13,Upper West,GH-R13-D02,Jirapa Municipal,Public,164
+2024/25,GH-R13,Upper West,GH-R13-D02,Jirapa Municipal,Private,39
+2024/25,GH-R13,Upper West,GH-R13-D03,Lambussie Karni,Public,81
+2024/25,GH-R13,Upper West,GH-R13-D03,Lambussie Karni,Private,19
+2024/25,GH-R13,Upper West,GH-R13-D04,Lawra Municipal,Public,373
+2024/25,GH-R13,Upper West,GH-R13-D04,Lawra Municipal,Private,87
+2024/25,GH-R13,Upper West,GH-R13-D05,Nadowli-Kaleo,Public,70
+2024/25,GH-R13,Upper West,GH-R13-D05,Nadowli-Kaleo,Private,17
+2024/25,GH-R13,Upper West,GH-R13-D06,Nandom Municipal,Public,173
+2024/25,GH-R13,Upper West,GH-R13-D06,Nandom Municipal,Private,40
+2024/25,GH-R13,Upper West,GH-R13-D07,Sissala East Municipal,Public,86
+2024/25,GH-R13,Upper West,GH-R13-D07,Sissala East Municipal,Private,20
+2024/25,GH-R13,Upper West,GH-R13-D08,Sissala West,Public,69
+2024/25,GH-R13,Upper West,GH-R13-D08,Sissala West,Private,16
+2024/25,GH-R13,Upper West,GH-R13-D09,Wa East,Public,77
+2024/25,GH-R13,Upper West,GH-R13-D09,Wa East,Private,18
+2024/25,GH-R13,Upper West,GH-R13-D10,Wa Municipal,Public,214
+2024/25,GH-R13,Upper West,GH-R13-D10,Wa Municipal,Private,50
+2024/25,GH-R13,Upper West,GH-R13-D11,Wa West,Public,51
+2024/25,GH-R13,Upper West,GH-R13-D11,Wa West,Private,12
+2024/25,GH-R14,Volta,GH-R14-D01,Adaklu District,Public,45
+2024/25,GH-R14,Volta,GH-R14-D01,Adaklu District,Private,15
+2024/25,GH-R14,Volta,GH-R14-D02,Afadzato South,Public,119
+2024/25,GH-R14,Volta,GH-R14-D02,Afadzato South,Private,40
+2024/25,GH-R14,Volta,GH-R14-D03,Agotime Ziope,Public,50
+2024/25,GH-R14,Volta,GH-R14-D03,Agotime Ziope,Private,17
+2024/25,GH-R14,Volta,GH-R14-D04,Akatsi North,Public,47
+2024/25,GH-R14,Volta,GH-R14-D04,Akatsi North,Private,16
+2024/25,GH-R14,Volta,GH-R14-D05,Akatsi South,Public,50
+2024/25,GH-R14,Volta,GH-R14-D05,Akatsi South,Private,17
+2024/25,GH-R14,Volta,GH-R14-D06,Anloga,Public,97
+2024/25,GH-R14,Volta,GH-R14-D06,Anloga,Private,32
+2024/25,GH-R14,Volta,GH-R14-D07,Central Tongu,Public,137
+2024/25,GH-R14,Volta,GH-R14-D07,Central Tongu,Private,46
+2024/25,GH-R14,Volta,GH-R14-D08,Guan,Public,64
+2024/25,GH-R14,Volta,GH-R14-D08,Guan,Private,21
+2024/25,GH-R14,Volta,GH-R14-D09,Ho Municipal,Public,167
+2024/25,GH-R14,Volta,GH-R14-D09,Ho Municipal,Private,55
+2024/25,GH-R14,Volta,GH-R14-D10,Ho West,Public,77
+2024/25,GH-R14,Volta,GH-R14-D10,Ho West,Private,26
+2024/25,GH-R14,Volta,GH-R14-D11,Hohoe Municipal,Public,221
+2024/25,GH-R14,Volta,GH-R14-D11,Hohoe Municipal,Private,73
+2024/25,GH-R14,Volta,GH-R14-D12,Keta Municipal,Public,123
+2024/25,GH-R14,Volta,GH-R14-D12,Keta Municipal,Private,41
+2024/25,GH-R14,Volta,GH-R14-D13,Ketu North Municipal,Public,155
+2024/25,GH-R14,Volta,GH-R14-D13,Ketu North Municipal,Private,52
+2024/25,GH-R14,Volta,GH-R14-D14,Ketu South Municipal,Public,94
+2024/25,GH-R14,Volta,GH-R14-D14,Ketu South Municipal,Private,31
+2024/25,GH-R14,Volta,GH-R14-D15,Kpando Municipal,Public,113
+2024/25,GH-R14,Volta,GH-R14-D15,Kpando Municipal,Private,38
+2024/25,GH-R14,Volta,GH-R14-D16,North Dayi,Public,62
+2024/25,GH-R14,Volta,GH-R14-D16,North Dayi,Private,21
+2024/25,GH-R14,Volta,GH-R14-D17,North Tongu,Public,169
+2024/25,GH-R14,Volta,GH-R14-D17,North Tongu,Private,56
+2024/25,GH-R14,Volta,GH-R14-D18,South Dayi,Public,66
+2024/25,GH-R14,Volta,GH-R14-D18,South Dayi,Private,22
+2024/25,GH-R14,Volta,GH-R14-D19,South Tongu,Public,65
+2024/25,GH-R14,Volta,GH-R14-D19,South Tongu,Private,22
+2024/25,GH-R15,Western,GH-R15-D01,Ahanta West,Public,103
+2024/25,GH-R15,Western,GH-R15-D01,Ahanta West,Private,40
+2024/25,GH-R15,Western,GH-R15-D02,Amenfi Central,Public,117
+2024/25,GH-R15,Western,GH-R15-D02,Amenfi Central,Private,46
+2024/25,GH-R15,Western,GH-R15-D03,Amenfi West,Public,175
+2024/25,GH-R15,Western,GH-R15-D03,Amenfi West,Private,68
+2024/25,GH-R15,Western,GH-R15-D04,Effia Kwesimintsim Municipal,Public,86
+2024/25,GH-R15,Western,GH-R15-D04,Effia Kwesimintsim Municipal,Private,34
+2024/25,GH-R15,Western,GH-R15-D05,Ellembelle,Public,143
+2024/25,GH-R15,Western,GH-R15-D05,Ellembelle,Private,56
+2024/25,GH-R15,Western,GH-R15-D06,Jomoro,Public,112
+2024/25,GH-R15,Western,GH-R15-D06,Jomoro,Private,43
+2024/25,GH-R15,Western,GH-R15-D07,Mpohor,Public,119
+2024/25,GH-R15,Western,GH-R15-D07,Mpohor,Private,46
+2024/25,GH-R15,Western,GH-R15-D08,Nzema East Municipal,Public,145
+2024/25,GH-R15,Western,GH-R15-D08,Nzema East Municipal,Private,56
+2024/25,GH-R15,Western,GH-R15-D09,Prestea-Huni Valley Municipal,Public,174
+2024/25,GH-R15,Western,GH-R15-D09,Prestea-Huni Valley Municipal,Private,67
+2024/25,GH-R15,Western,GH-R15-D10,Sekondi Takoradi Metropolitan,Public,178
+2024/25,GH-R15,Western,GH-R15-D10,Sekondi Takoradi Metropolitan,Private,69
+2024/25,GH-R15,Western,GH-R15-D11,Shama,Public,117
+2024/25,GH-R15,Western,GH-R15-D11,Shama,Private,45
+2024/25,GH-R15,Western,GH-R15-D12,Tarkwa-Nsuaem Municipal,Public,287
+2024/25,GH-R15,Western,GH-R15-D12,Tarkwa-Nsuaem Municipal,Private,111
+2024/25,GH-R15,Western,GH-R15-D13,Wassa Amenfi East,Public,250
+2024/25,GH-R15,Western,GH-R15-D13,Wassa Amenfi East,Private,97
+2024/25,GH-R15,Western,GH-R15-D14,Wassa East,Public,81
+2024/25,GH-R15,Western,GH-R15-D14,Wassa East,Private,32
+2024/25,GH-R16,Western North,GH-R16-D01,Aowin,Public,223
+2024/25,GH-R16,Western North,GH-R16-D01,Aowin,Private,67
+2024/25,GH-R16,Western North,GH-R16-D02,Bia East,Public,93
+2024/25,GH-R16,Western North,GH-R16-D02,Bia East,Private,28
+2024/25,GH-R16,Western North,GH-R16-D03,Bia West,Public,138
+2024/25,GH-R16,Western North,GH-R16-D03,Bia West,Private,41
+2024/25,GH-R16,Western North,GH-R16-D04,Bibiani Anhwiaso Bekwai,Public,198
+2024/25,GH-R16,Western North,GH-R16-D04,Bibiani Anhwiaso Bekwai,Private,59
+2024/25,GH-R16,Western North,GH-R16-D05,Bodi,Public,120
+2024/25,GH-R16,Western North,GH-R16-D05,Bodi,Private,36
+2024/25,GH-R16,Western North,GH-R16-D06,Juaboso,Public,73
+2024/25,GH-R16,Western North,GH-R16-D06,Juaboso,Private,22
+2024/25,GH-R16,Western North,GH-R16-D07,Sefwi Akontombra,Public,156
+2024/25,GH-R16,Western North,GH-R16-D07,Sefwi Akontombra,Private,47
+2024/25,GH-R16,Western North,GH-R16-D08,Sefwi-Wiawso,Public,88
+2024/25,GH-R16,Western North,GH-R16-D08,Sefwi-Wiawso,Private,26
+2024/25,GH-R16,Western North,GH-R16-D09,Suaman,Public,71
+2024/25,GH-R16,Western North,GH-R16-D09,Suaman,Private,21

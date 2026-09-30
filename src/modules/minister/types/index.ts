@@ -1,8 +1,16 @@
 export type GenderFilter = "" | "Male" | "Female";
-export type GapBandFilter = "" | "1-year" | "2-year" | "3-5-year" | "5+-year";
-export type ExamBodyFilter = "" | "WAEC" | "NECO" | "NABTEB";
+export type GapBandFilter = "" | "≤1 Year" | "2 Years" | "3–5 Years" | "5+ Years";
+export type ExamBodyFilter = "" | "BECE" | "WASSCE" | "WAEC" | "NECO" | "NABTEB";
 export type SchoolTypeFilter = "" | "Public" | "Private";
-export type SchoolLevelFilter = "" | "Pre-Primary/Primary" | "JSS" | "SSS";
+export type SchoolLevelFilter =
+  | ""
+  | "KG"
+  | "Primary"
+  | "JHS"
+  | "SHS"
+  | "Pre-Primary/Primary"
+  | "JSS"
+  | "SSS";
 export type QualificationStatusFilter = "" | "Qualified" | "Unqualified";
 
 export type MinisterFilters = {

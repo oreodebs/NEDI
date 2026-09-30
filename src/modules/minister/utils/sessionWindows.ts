@@ -6,34 +6,34 @@ export type DashboardSessionWindowKey =
   | "policy_impact";
 
 export const GENERAL_OVERVIEW_SESSIONS = [
-  "2022/2023",
-  "2023/2024",
-  "2024/2025",
+  "2022/23",
+  "2023/24",
+  "2024/25",
 ] as const;
 
-export const GENERAL_OVERVIEW_FILTER_SESSIONS = ["2024/2025"] as const;
+export const GENERAL_OVERVIEW_FILTER_SESSIONS = ["2024/25"] as const;
 
-export const BASIC_SECONDARY_SESSIONS = ["2024/2025"] as const;
+export const BASIC_SECONDARY_SESSIONS = ["2022/23", "2023/24", "2024/25"] as const;
 
 export const TRANSITION_SESSIONS = [
-  "2022/2023",
-  "2023/2024",
-  "2024/2025",
+  "2022/23",
+  "2023/24",
+  "2024/25",
 ] as const;
 
 export const PERFORMANCE_SESSIONS = [
-  "2022/2023",
-  "2023/2024",
-  "2024/2025",
+  "2022/23",
+  "2023/24",
+  "2024/25",
 ] as const;
 
 export const POLICY_IMPACT_SESSIONS = [
-  "2022/2023",
-  "2023/2024",
-  "2024/2025",
+  "2022/23",
+  "2023/24",
+  "2024/25",
 ] as const;
 
-export const LOAN_TREND_SESSIONS = ["2024/2025"] as const;
+export const LOAN_TREND_SESSIONS = ["2024/25"] as const;
 
 export function getDashboardSessionWindow(
   key: DashboardSessionWindowKey,

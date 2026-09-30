@@ -16,7 +16,7 @@ import {
 } from "../app/auth";
 import AuthPageShell from "./AuthPageShell";
 import loginBackground from "../shared/assets/MG_0713.webp";
-import primaryLogo2 from "../shared/assets/Primary Logo 2.png";
+import primaryLogo2 from "../shared/assets/ghedi-logo.png";
 
 type LoginPageProps = {
   onLogin: () => void;

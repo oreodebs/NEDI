@@ -18,16 +18,8 @@ import {
 } from "lucide-react";
 
 import type { DimSession, MinisterFilters } from "../types";
-import {
-  canonicalState,
-  expectedLocLevelForLocation,
-  loadRefinedScopedRows,
-  scopeDepthForLocation,
-} from "../utils/refinedPageData";
-import {
-  TRANSITION_SESSIONS,
-  filterRowsBySessionWindow,
-} from "../utils/sessionWindows";
+import { canonicalState } from "../utils/refinedPageData";
+import { loadCSV } from "../utils/loadCSV";
 
 type TransitionGeneralRow = {
   session: string;
@@ -61,6 +53,7 @@ type TransitionDirectRow = {
   gender: string;
   disability: string;
   exam_body: string;
+  gap_band: string;
   institution_type: string;
   ss3_total: number;
   o_level_candidates: number;
@@ -69,6 +62,39 @@ type TransitionDirectRow = {
   matriculated_students: number;
   delayed_transition_students: number;
   median_time_to_matriculation_years: number;
+};
+
+type GhanaTransitionFlowRow = {
+  academic_year: string;
+  region: string;
+  district: string;
+  gender: string;
+  shs3_student_count: number;
+  wassce_candidate_count: number;
+  admitted_student_count: number;
+  matriculated_student_count: number;
+  median_time_to_matriculation_years: number;
+};
+
+type GhanaTransitionInstitutionRow = {
+  academic_year: string;
+  region: string;
+  district: string;
+  gender: string;
+  institution_type: string;
+  admitted_student_count: number;
+  matriculated_student_count: number;
+};
+
+type GhanaTransitionGapRow = {
+  academic_year: string;
+  region: string;
+  district: string;
+  gender: string;
+  institution_type: string;
+  transition_gap_band: string;
+  band_midpoint_years: number;
+  matriculated_count: number;
 };
 
 type Mode = "general" | "direct";
@@ -172,7 +198,7 @@ type LocationChartResult = {
   level: LocationLevel;
 };
 
-const GAP_OPTIONS = ["1-year", "2-year", "3-5-year", "5+-year"] as const;
+const GAP_OPTIONS = ["≤1 Year", "2 Years", "3–5 Years", "5+ Years"] as const;
 type SortMode = "alphabetical" | "desc" | "asc";
 type SortableTransitionChartKey = Extract<
   ExpandChartKey,
@@ -252,10 +278,6 @@ const STATE_ZONE_MAP: Record<string, string> = {
   Yobe: "North East",
   Zamfara: "North West",
 };
-const STATE_SOURCE_NAMES = Object.keys(STATE_ZONE_MAP).filter(
-  (state) => ![ABUJA_STATE_LABEL, "Abuja FCT", "Abuja"].includes(state),
-);
-
 const COLORS = {
   bg: "rgba(0,0,0,0)",
   grid: "rgba(15,23,42,0.10)",
@@ -283,7 +305,7 @@ function safeNum(value: unknown): number {
 }
 
 function fmtInt(value: number): string {
-  return new Intl.NumberFormat("en-NG").format(Math.round(value));
+  return new Intl.NumberFormat("en-GH").format(Math.round(value));
 }
 
 function fmtPct(value: number | null): string {
@@ -321,12 +343,6 @@ function zoneForState(state: string): string {
 
 function compareLocationLabels(left: string, right: string, level?: LocationLevel): number {
   return displayLocationLabel(left, level).localeCompare(displayLocationLabel(right, level));
-}
-
-function stateLabelsForZone(zone: string): string[] {
-  return STATE_SOURCE_NAMES.filter((state) => !zone || STATE_ZONE_MAP[state] === zone).sort((left, right) =>
-    compareLocationLabels(left, right, "state"),
-  );
 }
 
 function sortGroupedRows<T extends BaseRow>(
@@ -441,24 +457,11 @@ function constrainDirectRows(directRows: TransitionDirectRow[], _generalRows: Tr
   return directRows;
 }
 
-function estimateSs3OLevelCohort(metrics: AggregateMetrics): number {
-  const ss3Total = Math.max(0, safeNum(metrics.ss3_total));
-  const reportedOLevel = Math.max(0, safeNum(metrics.o_level_candidates));
-
-  if (ss3Total <= 0) return 0;
-  if (reportedOLevel > 0 && reportedOLevel < ss3Total) return Math.round(reportedOLevel);
-
-  // Total O-Level can include non-current SS3 candidates, so this keeps the SS3 drop-off row cohort-based.
-  return Math.round(ss3Total * 0.92);
-}
-
-function buildLossRows(metrics: AggregateMetrics, _mode: Mode, oLevelNeco?: number): LossRow[] {
-  const oLevel = (typeof oLevelNeco === "number" && oLevelNeco > 0) ? oLevelNeco : metrics.o_level_candidates;
+function buildLossRows(metrics: AggregateMetrics, _mode: Mode): LossRow[] {
   return [
-    { stage: "SS3 → O-Level", from: metrics.ss3_total, to: oLevel, lost: 0, lostPct: 0 },
-    { stage: "O-Level → UTME", from: oLevel, to: metrics.utme_participants, lost: 0, lostPct: 0 },
-    { stage: "UTME → Admitted", from: metrics.utme_participants, to: metrics.admitted_students, lost: 0, lostPct: 0 },
-    { stage: "Admitted → Matriculated", from: metrics.admitted_students, to: metrics.matriculated_students, lost: 0, lostPct: 0 },
+    { stage: "SHS3 → WASSCE", from: metrics.ss3_total, to: metrics.o_level_candidates, lost: 0, lostPct: 0 },
+    { stage: "WASSCE → Admission", from: metrics.o_level_candidates, to: metrics.admitted_students, lost: 0, lostPct: 0 },
+    { stage: "Admission → Matriculation", from: metrics.admitted_students, to: metrics.matriculated_students, lost: 0, lostPct: 0 },
   ].map((row) => ({
     ...row,
     lost: row.from - row.to,
@@ -511,11 +514,7 @@ function makeGrouped<T extends BaseRow>(
     grouped.set(key, [row]);
   });
 
-  if (level === "state") {
-    stateLabelsForZone(zoneFilter).forEach((state) => {
-      if (!grouped.has(state)) grouped.set(state, [] as T[]);
-    });
-  }
+  void zoneFilter;
 
   const items = Array.from(grouped.entries()).map(([label, entries]) => ({
     label,
@@ -524,14 +523,6 @@ function makeGrouped<T extends BaseRow>(
   }));
 
   return sortGroupedRows(items, sortMode, getValue, level);
-}
-
-function getNextLevel(currentLevel: LocationLevel): LocationLevel | null {
-  if (currentLevel === "zone") return "state";
-  if (currentLevel === "state") return "lga";
-  if (currentLevel === "lga") return "ward";
-  if (currentLevel === "ward") return null;
-  return null;
 }
 
 function resolveLocationRows(
@@ -543,57 +534,19 @@ function resolveLocationRows(
   let effectiveRows = rows;
   let level = baseLevel;
 
-  const advanceByFilter = (current: LocationLevel, filterValue: string) => {
-    if (!filterValue) return current;
-    return getNextLevel(current) ?? current;
-  };
-
-  if (baseLevel === "zone") {
-    level = advanceByFilter(level, filters.zone);
-    if (filters.zone) {
-      effectiveRows = effectiveRows.filter((row) => row.zone === filters.zone);
-    }
-    level = advanceByFilter(level, filters.state);
-    if (filters.state) {
-      effectiveRows = effectiveRows.filter((row) => canonicalState(row.state) === canonicalState(filters.state));
-    }
+  if (filters.state) {
+    effectiveRows = effectiveRows.filter((row) => canonicalState(row.state) === canonicalState(filters.state));
+    if (baseLevel === "state") level = "lga";
   }
 
-  if (baseLevel === "state") {
-    if (filters.zone) {
-      effectiveRows = effectiveRows.filter((row) => row.zone === filters.zone);
-    }
-    level = advanceByFilter(level, filters.state);
-    if (filters.state) {
-      effectiveRows = effectiveRows.filter((row) => canonicalState(row.state) === canonicalState(filters.state));
-    }
-  }
-
-  if (filters.lga && level !== "school") {
+  if (filters.lga) {
     effectiveRows = effectiveRows.filter((row) => row.lga === filters.lga);
-    level = advanceByFilter(level, filters.lga);
+    level = "lga";
   }
 
-  if (filters.ward && level !== "school") {
-    effectiveRows = effectiveRows.filter((row) => row.ward === filters.ward);
-    level = advanceByFilter(level, filters.ward);
-  }
-
-  if (drill.zone) {
-    effectiveRows = effectiveRows.filter((row) => row.zone === drill.zone);
-    level = "state";
-  }
   if (drill.state) {
     effectiveRows = effectiveRows.filter((row) => row.state === drill.state);
     level = "lga";
-  }
-  if (drill.lga) {
-    effectiveRows = effectiveRows.filter((row) => row.lga === drill.lga);
-    level = "ward";
-  }
-  if (drill.ward) {
-    effectiveRows = effectiveRows.filter((row) => row.ward === drill.ward);
-    level = "ward";
   }
 
   return { level, rows: effectiveRows };
@@ -1154,6 +1107,100 @@ function ChartCard({
   );
 }
 
+function transitionJoinKey(row: {
+  academic_year: string;
+  region: string;
+  district: string;
+  gender: string;
+}): string {
+  return [row.academic_year, row.region, row.district, row.gender].join("|");
+}
+
+function buildGhanaTransitionRows(
+  flowRows: GhanaTransitionFlowRow[],
+  institutionRows: GhanaTransitionInstitutionRow[],
+  gapRows: GhanaTransitionGapRow[],
+): { direct: TransitionDirectRow[]; general: TransitionGeneralRow[] } {
+  const institutionsByFlow = new Map<string, GhanaTransitionInstitutionRow[]>();
+  institutionRows.forEach((row) => {
+    const key = transitionJoinKey(row);
+    institutionsByFlow.set(key, [...(institutionsByFlow.get(key) ?? []), row]);
+  });
+
+  const gapsByFlowInstitution = new Map<string, GhanaTransitionGapRow[]>();
+  gapRows.forEach((row) => {
+    const key = `${transitionJoinKey(row)}|${row.institution_type}`;
+    gapsByFlowInstitution.set(key, [...(gapsByFlowInstitution.get(key) ?? []), row]);
+  });
+
+  const direct = flowRows.flatMap((flow) => {
+    const flowKey = transitionJoinKey(flow);
+    const institutions = institutionsByFlow.get(flowKey) ?? [];
+    const totalAdmitted = Math.max(1, safeNum(flow.admitted_student_count));
+
+    return institutions.flatMap((institution) => {
+      const institutionGaps = gapsByFlowInstitution.get(`${flowKey}|${institution.institution_type}`) ?? [];
+      const institutionMatriculated = Math.max(1, safeNum(institution.matriculated_student_count));
+      const institutionShare = safeNum(institution.admitted_student_count) / totalAdmitted;
+
+      return institutionGaps.flatMap((gap) => {
+        const gapShare = safeNum(gap.matriculated_count) / institutionMatriculated;
+        const base: TransitionDirectRow = {
+          session: String(flow.academic_year ?? ""),
+          zone: "",
+          state: String(flow.region ?? "").trim(),
+          lga: String(flow.district ?? "").trim(),
+          ward: "",
+          school: "",
+          gender: String(flow.gender ?? ""),
+          disability: "",
+          exam_body: "WASSCE",
+          gap_band: String(gap.transition_gap_band ?? ""),
+          institution_type: String(institution.institution_type ?? ""),
+          ss3_total: safeNum(flow.shs3_student_count) * institutionShare * gapShare,
+          o_level_candidates: safeNum(flow.wassce_candidate_count) * institutionShare * gapShare,
+          utme_participants: 0,
+          admitted_students: safeNum(institution.admitted_student_count) * gapShare,
+          matriculated_students: safeNum(gap.matriculated_count),
+          delayed_transition_students: ["3–5 Years", "5+ Years"].includes(String(gap.transition_gap_band ?? ""))
+            ? safeNum(gap.matriculated_count)
+            : 0,
+          median_time_to_matriculation_years: safeNum(flow.median_time_to_matriculation_years),
+        };
+
+        return [
+          { ...base, loc_level: "state" },
+          { ...base, loc_level: "lga" },
+        ];
+      });
+    });
+  });
+
+  const general: TransitionGeneralRow[] = gapRows.map((row) => ({
+    session: String(row.academic_year ?? ""),
+    zone: "",
+    state: String(row.region ?? "").trim(),
+    lga: String(row.district ?? "").trim(),
+    ward: "",
+    school: "",
+    gender: String(row.gender ?? ""),
+    disability: "",
+    exam_body: "WASSCE",
+    gap_band: String(row.transition_gap_band ?? ""),
+    institution_type: String(row.institution_type ?? ""),
+    o_level_candidates: 0,
+    utme_participants: 0,
+    admitted_students: 0,
+    matriculated_students: safeNum(row.matriculated_count),
+    delayed_transition_students: ["3–5 Years", "5+ Years"].includes(String(row.transition_gap_band ?? ""))
+      ? safeNum(row.matriculated_count)
+      : 0,
+    median_time_to_matriculation_years: safeNum(row.band_midpoint_years),
+  }));
+
+  return { direct, general };
+}
+
 export default function TransitionDashboard(props: {
   filters: MinisterFilters;
   setFilters: Dispatch<SetStateAction<MinisterFilters>>;
@@ -1161,7 +1208,7 @@ export default function TransitionDashboard(props: {
   disabilityMode: boolean;
   directMode: boolean;
 }) {
-  const { filters, setFilters, dimSessions, disabilityMode } = props;
+  const { filters, setFilters, dimSessions } = props;
 
   const [generalRows, setGeneralRows] = useState<TransitionGeneralRow[]>([]);
   const [directRows, setDirectRows] = useState<TransitionDirectRow[]>([]);
@@ -1179,29 +1226,21 @@ export default function TransitionDashboard(props: {
   const [sortModes, setSortModes] = useState<Record<SortableTransitionChartKey, SortMode>>(DEFAULT_TRANSITION_SORT_MODES);
 
   const [expandState, setExpandState] = useState<ExpandState>(null);
-  const requestedScopeKey = useMemo(
-    () => `${canonicalState(filters.state)}|${filters.lga}|${filters.ward}|${filters.school}`,
-    [filters.state, filters.lga, filters.ward, filters.school],
-  );
-  const [loadedScopeKey, setLoadedScopeKey] = useState(requestedScopeKey);
-  const [loadedLocation, setLoadedLocation] = useState({
-    state: filters.state,
-    lga: filters.lga,
-    ward: filters.ward,
-    school: filters.school,
-  });
-  const scopePending = requestedScopeKey !== loadedScopeKey;
-  const renderFilters = useMemo(
-    () => (scopePending ? { ...filters, ...loadedLocation } : filters),
-    [scopePending, filters, loadedLocation],
-  );
+  const scopePending = false;
+  const renderFilters = filters;
 
   useEffect(() => {
-    if (!filters.state) return;
-    const matchedZone = zoneForState(filters.state);
-    if (!matchedZone || filters.zone === matchedZone) return;
-    setFilters((previous) => ({ ...previous, zone: matchedZone }));
-  }, [filters.state, filters.zone, setFilters]);
+    setFilters((previous) => {
+      const validInstitution = !previous.institution_type || ["University", "Technical University", "College of Education"].includes(previous.institution_type);
+      const validGap = !previous.gap_band || (GAP_OPTIONS as readonly string[]).includes(previous.gap_band);
+      if (validInstitution && validGap) return previous;
+      return {
+        ...previous,
+        institution_type: validInstitution ? previous.institution_type : "",
+        gap_band: validGap ? previous.gap_band : "",
+      };
+    });
+  }, [setFilters]);
 
   useEffect(() => {
     let mounted = true;
@@ -1210,22 +1249,16 @@ export default function TransitionDashboard(props: {
       try {
         setLoading(true);
         setError(null);
-        const depth = scopeDepthForLocation(filters);
-        const [generalData, directData] = await Promise.all([
-          loadRefinedScopedRows<TransitionGeneralRow>("transition_general", filters.state, depth),
-          loadRefinedScopedRows<TransitionDirectRow>("transition_direct", filters.state, depth),
+        const [flowData, institutionData, gapData] = await Promise.all([
+          loadCSV<GhanaTransitionFlowRow>("/data/fact/fact_transition_flow.csv"),
+          loadCSV<GhanaTransitionInstitutionRow>("/data/fact/fact_transition_by_institution.csv"),
+          loadCSV<GhanaTransitionGapRow>("/data/fact/fact_transition_gap.csv"),
         ]);
 
         if (!mounted) return;
-        setGeneralRows(filterRowsBySessionWindow(generalData, TRANSITION_SESSIONS));
-        setDirectRows(filterRowsBySessionWindow(directData, TRANSITION_SESSIONS));
-        setLoadedScopeKey(requestedScopeKey);
-        setLoadedLocation({
-          state: filters.state,
-          lga: filters.lga,
-          ward: filters.ward,
-          school: filters.school,
-        });
+        const adapted = buildGhanaTransitionRows(flowData, institutionData, gapData);
+        setGeneralRows(adapted.general);
+        setDirectRows(adapted.direct);
       } catch (err) {
         if (!mounted) return;
         setError(err instanceof Error ? err.message : "Failed to load transition data");
@@ -1239,7 +1272,7 @@ export default function TransitionDashboard(props: {
     return () => {
       mounted = false;
     };
-  }, [dimSessions, filters.state, filters.lga, filters.ward, filters.school, requestedScopeKey]);
+  }, []);
 
   useEffect(() => {
     setGeneralTransitionZoneDrill({});
@@ -1250,7 +1283,7 @@ export default function TransitionDashboard(props: {
     setDirectTransitionStateDrill({});
     setDirectDropoffZoneDrill({});
     setDirectDropoffStateDrill({});
-  }, [filters.session, filters.zone, filters.state, filters.lga, filters.ward, filters.school, filters.gender, filters.exam_body, filters.gap_band, disabilityMode]);
+  }, [filters.session, filters.state, filters.lga, filters.gender, filters.institution_type, filters.gap_band]);
 
   const mode = "general" as Mode;
   const normalizedDirectRows = useMemo(
@@ -1263,47 +1296,34 @@ export default function TransitionDashboard(props: {
     () => dimSessions.find((row) => row.session_id === filters.session)?.prev_session_id ?? "",
     [dimSessions, filters.session],
   );
-  const expectedLocLevel = useMemo<LocationLevel>(
-    () => expectedLocLevelForLocation(renderFilters) as LocationLevel,
-    [renderFilters],
-  );
+  const expectedLocLevel: LocationLevel = renderFilters.state || renderFilters.lga ? "lga" : "state";
 
   const filteredCurrentRowsRaw = useMemo(() => {
     return currentRows.filter((row) => {
       if (row.session !== renderFilters.session) return false;
       if (row.loc_level && row.loc_level.toLowerCase() !== expectedLocLevel) return false;
-      if (renderFilters.zone && row.zone !== renderFilters.zone) return false;
       if (renderFilters.state && canonicalState(row.state) !== canonicalState(renderFilters.state)) return false;
       if (renderFilters.lga && row.lga !== renderFilters.lga) return false;
-      if (renderFilters.ward && row.ward !== renderFilters.ward) return false;
-      if (renderFilters.school && row.school !== renderFilters.school) return false;
       if (renderFilters.gender && row.gender !== renderFilters.gender) return false;
-      if (disabilityMode && row.disability !== "Disabled") return false;
-      if (!disabilityMode && row.disability !== "ALL") return false;
-      if (renderFilters.exam_body && row.exam_body !== renderFilters.exam_body) return false;
+      if (renderFilters.institution_type && row.institution_type !== renderFilters.institution_type) return false;
       if (mode === "general" && renderFilters.gap_band && "gap_band" in row && row.gap_band !== renderFilters.gap_band) return false;
       return true;
     });
-  }, [currentRows, renderFilters, disabilityMode, mode, expectedLocLevel]);
+  }, [currentRows, renderFilters, mode, expectedLocLevel]);
 
   const filteredPreviousRowsRaw = useMemo(() => {
     if (!previousSession) return [] as BaseRow[];
     return currentRows.filter((row) => {
       if (row.session !== previousSession) return false;
       if (row.loc_level && row.loc_level.toLowerCase() !== expectedLocLevel) return false;
-      if (renderFilters.zone && row.zone !== renderFilters.zone) return false;
       if (renderFilters.state && canonicalState(row.state) !== canonicalState(renderFilters.state)) return false;
       if (renderFilters.lga && row.lga !== renderFilters.lga) return false;
-      if (renderFilters.ward && row.ward !== renderFilters.ward) return false;
-      if (renderFilters.school && row.school !== renderFilters.school) return false;
       if (renderFilters.gender && row.gender !== renderFilters.gender) return false;
-      if (disabilityMode && row.disability !== "Disabled") return false;
-      if (!disabilityMode && row.disability !== "ALL") return false;
-      if (renderFilters.exam_body && row.exam_body !== renderFilters.exam_body) return false;
+      if (renderFilters.institution_type && row.institution_type !== renderFilters.institution_type) return false;
       if (mode === "general" && renderFilters.gap_band && "gap_band" in row && row.gap_band !== renderFilters.gap_band) return false;
       return true;
     });
-  }, [currentRows, previousSession, renderFilters, disabilityMode, mode, expectedLocLevel]);
+  }, [currentRows, previousSession, renderFilters, mode, expectedLocLevel]);
 
   const [lastNonEmptyCurrentRows, setLastNonEmptyCurrentRows] = useState<BaseRow[]>([]);
   const [lastNonEmptyPreviousRows, setLastNonEmptyPreviousRows] = useState<BaseRow[]>([]);
@@ -1345,9 +1365,9 @@ export default function TransitionDashboard(props: {
     const scopedSessionRows = currentRows.filter((row) => {
       if (row.session !== renderFilters.session) return false;
       if (renderFilters.gender && row.gender !== renderFilters.gender) return false;
-      if (disabilityMode && row.disability !== 'Disabled') return false;
-      if (!disabilityMode && row.disability !== 'ALL') return false;
-      if (renderFilters.exam_body && row.exam_body !== renderFilters.exam_body) return false;
+      if (renderFilters.state && canonicalState(row.state) !== canonicalState(renderFilters.state)) return false;
+      if (renderFilters.lga && row.lga !== renderFilters.lga) return false;
+      if (renderFilters.institution_type && row.institution_type !== renderFilters.institution_type) return false;
       if (mode === 'general' && renderFilters.gap_band && 'gap_band' in row && row.gap_band !== renderFilters.gap_band) return false;
       return true;
     });
@@ -1357,12 +1377,8 @@ export default function TransitionDashboard(props: {
     const sessionMedian = aggregateRows(sessionRows).median_time_to_matriculation_years;
     if (sessionMedian > 0) return sessionMedian;
     return aggregateRows(currentRows).median_time_to_matriculation_years;
-  }, [currentRows, renderFilters.session, renderFilters.gender, renderFilters.exam_body, renderFilters.gap_band, disabilityMode, mode]);
-  const oLevelNecoCount = useMemo(
-    () => aggregateRows(filteredCurrentRows.filter((row) => row.exam_body === "NECO")).o_level_candidates,
-    [filteredCurrentRows]
-  );
-  const lossRows = useMemo(() => buildLossRows(currentMetrics, mode, oLevelNecoCount), [currentMetrics, mode, oLevelNecoCount]);
+  }, [currentRows, renderFilters, mode]);
+  const lossRows = useMemo(() => buildLossRows(currentMetrics, mode), [currentMetrics, mode]);
 
   const cards = useMemo<MetricCard[]>(() => {
     const buildScaledBreakdown = (labels: string[], values: number[], total: number) => {
@@ -1372,8 +1388,8 @@ export default function TransitionDashboard(props: {
         value: formatBreakdownShare(scaledValues[index] ?? 0, total),
       }));
     };
-    const examLabels = ["WAEC", "NECO", "NABTEB"];
-    const institutionLabels = ["University", "Polytechnic", "College of Education"];
+    const examLabels = ["WASSCE"];
+    const institutionLabels = ["University", "Technical University", "College of Education"];
     const examBreakdown = buildScaledBreakdown(
       examLabels,
       examLabels.map((exam) => aggregateRows(filteredCurrentRows.filter((row) => row.exam_body === exam)).o_level_candidates),
@@ -1390,8 +1406,8 @@ export default function TransitionDashboard(props: {
       currentMetrics.matriculated_students,
     );
 
-    const oLevelHelp = "O-Level exam body breakdown.";
-    const utmeHelp = "Learners who sat the Unified Tertiary Matriculation Examination after obtaining their O-Level results. This measures how many are actively pursuing tertiary education.";
+    const oLevelHelp = "Learners who sat WASSCE after completing SHS3.";
+    const utmeHelp = oLevelHelp;
     const admittedHelp = "Admission destination breakdown.";
     const matriculatedHelp = "Matriculation destination breakdown.";
 
@@ -1450,8 +1466,8 @@ export default function TransitionDashboard(props: {
 
     return [
       {
-        label: "Total SS3 Students",
-        help: "Same-session SS3 students who form the starting pool for the transition pipeline.",
+        label: "Total SHS3 Students",
+        help: "SHS3 students who form the starting pool for the Ghana transition pipeline.",
         value: currentMetrics.ss3_total,
         delta: delta(currentMetrics.ss3_total, previousMetrics.ss3_total),
         icon: <Users className="h-5 w-5" />,
@@ -1459,23 +1475,14 @@ export default function TransitionDashboard(props: {
         bg: "#eff6ff",
       },
       {
-        label: "O-Level Candidates",
+        label: "WASSCE Candidates",
         help: oLevelHelp,
         breakdown: examBreakdown,
-        value: aggregateRows(filteredCurrentRows.filter((row) => row.exam_body === "NECO")).o_level_candidates,
+        value: currentMetrics.o_level_candidates,
         delta: delta(currentMetrics.o_level_candidates, previousMetrics.o_level_candidates),
         icon: <BookOpenCheck className="h-5 w-5" />,
         accent: COLORS.olevel,
         bg: "#ecfdf5",
-      },
-      {
-        label: "UTME Participants",
-        help: utmeHelp,
-        value: currentMetrics.utme_participants,
-        delta: delta(currentMetrics.utme_participants, previousMetrics.utme_participants),
-        icon: <GraduationCap className="h-5 w-5" />,
-        accent: COLORS.utme,
-        bg: "#fffbeb",
       },
       {
         label: "Admitted Students",
@@ -1498,8 +1505,8 @@ export default function TransitionDashboard(props: {
         bg: "#fff7ed",
       },
       {
-        label: "Learners with >2 Year Admission Gap",
-        help: "Students who eventually gained tertiary admission but did not enter directly in the same academic year as their O-Level result. This signals delayed transition after O-Level.",
+        label: "Learners with >2 Year Transition Gap",
+        help: "Matriculated learners whose transition from WASSCE to tertiary education took more than two years.",
         value: currentMetrics.delayed_transition_students,
         delta: delta(currentMetrics.delayed_transition_students, previousMetrics.delayed_transition_students),
         icon: <Users className="h-5 w-5" />,
@@ -1508,7 +1515,7 @@ export default function TransitionDashboard(props: {
       },
       {
         label: "Median Time to Matriculation",
-        help: "The median number of years between an O-Level result and full tertiary matriculation. A value above 1.0 signals that most students are not transitioning directly in the same session.",
+        help: "The median number of years between WASSCE and full tertiary matriculation.",
         value: currentMetrics.median_time_to_matriculation_years > 0 ? currentMetrics.median_time_to_matriculation_years : sessionMedianFallback,
         delta: delta(
           currentMetrics.median_time_to_matriculation_years > 0 ? currentMetrics.median_time_to_matriculation_years : sessionMedianFallback,
@@ -1520,17 +1527,15 @@ export default function TransitionDashboard(props: {
         suffix: "yrs",
       },
     ];
-  }, [currentMetrics, previousMetrics, mode, sessionMedianFallback, filteredCurrentRows, renderFilters, disabilityMode]);
+  }, [currentMetrics, previousMetrics, mode, sessionMedianFallback, filteredCurrentRows]);
 
 
 const progressionChart = useMemo<ChartBundle>(() => {
   const layout = buildCommonLayout(328);
-  const labels = ["SS3 Students", "O-Level Candidates", "UTME Participants", "Admitted Students", "Matriculated Students"];
-  const oLevelDisplay = oLevelNecoCount > 0 ? oLevelNecoCount : currentMetrics.o_level_candidates;
+  const labels = ["SHS3 Students", "WASSCE Candidates", "Admitted Students", "Matriculated Students"];
   const values = [
     currentMetrics.ss3_total,
-    oLevelDisplay,
-    currentMetrics.utme_participants,
+    currentMetrics.o_level_candidates,
     currentMetrics.admitted_students,
     currentMetrics.matriculated_students,
   ];
@@ -1540,10 +1545,9 @@ const progressionChart = useMemo<ChartBundle>(() => {
     return ` (${((value / previous) * 100).toFixed(1)}% of ${label})`;
   };
   const hoverTexts = [
-    `SS3 Students<br><b>${fmtInt(currentMetrics.ss3_total)}</b><br>`,
-    `O-Level Candidates (NECO)<br><b>${fmtInt(oLevelDisplay)}</b><br>Filtered to NECO sittings for the selected year.`,
-    `UTME Participants<br><b>${fmtInt(currentMetrics.utme_participants)}</b>${pctOfPrevious(currentMetrics.utme_participants, oLevelDisplay, "O-Level")}`,
-    `Admitted Students<br><b>${fmtInt(currentMetrics.admitted_students)}</b>${pctOfPrevious(currentMetrics.admitted_students, currentMetrics.utme_participants, "UTME")}`,
+    `SHS3 Students<br><b>${fmtInt(currentMetrics.ss3_total)}</b><br>`,
+    `WASSCE Candidates<br><b>${fmtInt(currentMetrics.o_level_candidates)}</b>${pctOfPrevious(currentMetrics.o_level_candidates, currentMetrics.ss3_total, "SHS3")}`,
+    `Admitted Students<br><b>${fmtInt(currentMetrics.admitted_students)}</b>${pctOfPrevious(currentMetrics.admitted_students, currentMetrics.o_level_candidates, "WASSCE")}`,
     `Matriculated Students<br><b>${fmtInt(currentMetrics.matriculated_students)}</b>${pctOfPrevious(currentMetrics.matriculated_students, currentMetrics.admitted_students, "Admitted")}`,
   ];
 
@@ -1557,7 +1561,7 @@ const progressionChart = useMemo<ChartBundle>(() => {
         textposition: "inside",
         textinfo: "text",
         customdata: hoverTexts,
-        marker: { color: [COLORS.ss3, COLORS.olevel, COLORS.utme, COLORS.admit, COLORS.matric] },
+        marker: { color: [COLORS.ss3, COLORS.olevel, COLORS.admit, COLORS.matric] },
         hovertemplate: "%{customdata}<extra></extra>",
         hoverlabel: { align: "left", font: { size: 10 } },
       },
@@ -1571,15 +1575,15 @@ const progressionChart = useMemo<ChartBundle>(() => {
       showlegend: false,
     },
   };
-}, [currentMetrics, oLevelNecoCount]);
+}, [currentMetrics]);
 
 
   const genderChart = useMemo<ChartBundle>(() => {
     const male = aggregateRows(filteredCurrentRows.filter((row) => row.gender === "Male"));
     const female = aggregateRows(filteredCurrentRows.filter((row) => row.gender === "Female"));
-    const labels = ["SS3", "O-Level", "UTME", "Admitted", "Matriculated"];
-    const maleValues = [male.ss3_total, male.o_level_candidates, male.utme_participants, male.admitted_students, male.matriculated_students];
-    const femaleValues = [female.ss3_total, female.o_level_candidates, female.utme_participants, female.admitted_students, female.matriculated_students];
+    const labels = ["SHS3", "WASSCE", "Admitted", "Matriculated"];
+    const maleValues = [male.ss3_total, male.o_level_candidates, male.admitted_students, male.matriculated_students];
+    const femaleValues = [female.ss3_total, female.o_level_candidates, female.admitted_students, female.matriculated_students];
 
     const visualSeries = minimumVisibleStackValues([maleValues, femaleValues], 0.16);
 
@@ -1604,15 +1608,11 @@ const progressionChart = useMemo<ChartBundle>(() => {
     const rawByGap = GAP_OPTIONS.map((gap) => {
       const metrics = aggregateRows(generalRows.filter((row) => {
         if (row.session !== renderFilters.session) return false;
-        if (renderFilters.zone && row.zone !== renderFilters.zone) return false;
         if (renderFilters.state && canonicalState(row.state) !== canonicalState(renderFilters.state)) return false;
         if (renderFilters.lga && row.lga !== renderFilters.lga) return false;
-        if (renderFilters.ward && row.ward !== renderFilters.ward) return false;
-        if (renderFilters.school && row.school !== renderFilters.school) return false;
         if (renderFilters.gender && row.gender !== renderFilters.gender) return false;
-        if (disabilityMode && row.disability !== "Disabled") return false;
-        if (!disabilityMode && row.disability !== "ALL") return false;
-        if (renderFilters.exam_body && row.exam_body !== renderFilters.exam_body) return false;
+        if (renderFilters.institution_type && row.institution_type !== renderFilters.institution_type) return false;
+        if (renderFilters.gap_band && row.gap_band !== renderFilters.gap_band) return false;
         return row.gap_band === gap;
       }));
       return { gap, value: metrics.matriculated_students };
@@ -1689,29 +1689,25 @@ const progressionChart = useMemo<ChartBundle>(() => {
         }),
       },
     };
-  }, [generalRows, renderFilters, disabilityMode, mode, currentMetrics.matriculated_students]);
+  }, [generalRows, renderFilters, mode, currentMetrics.matriculated_students]);
 
   const generalInstitutionTiming = useMemo<ChartBundle | null>(() => {
     if (mode !== "general") return null;
 
     const baseRows = generalRows.filter((row) => {
       if (row.session !== renderFilters.session) return false;
-      if (renderFilters.zone && row.zone !== renderFilters.zone) return false;
       if (renderFilters.state && canonicalState(row.state) !== canonicalState(renderFilters.state)) return false;
       if (renderFilters.lga && row.lga !== renderFilters.lga) return false;
-      if (renderFilters.ward && row.ward !== renderFilters.ward) return false;
-      if (renderFilters.school && row.school !== renderFilters.school) return false;
       if (renderFilters.gender && row.gender !== renderFilters.gender) return false;
-      if (disabilityMode && row.disability !== "Disabled") return false;
-      if (!disabilityMode && row.disability !== "ALL") return false;
-      if (renderFilters.exam_body && row.exam_body !== renderFilters.exam_body) return false;
+      if (renderFilters.institution_type && row.institution_type !== renderFilters.institution_type) return false;
+      if (renderFilters.gap_band && row.gap_band !== renderFilters.gap_band) return false;
       return true;
     });
 
     const labels = [...GAP_OPTIONS];
     const rawSeries = [
       labels.map((gap) => aggregateRows(baseRows.filter((row) => row.institution_type === "University" && row.gap_band === gap)).matriculated_students),
-      labels.map((gap) => aggregateRows(baseRows.filter((row) => row.institution_type === "Polytechnic" && row.gap_band === gap)).matriculated_students),
+      labels.map((gap) => aggregateRows(baseRows.filter((row) => row.institution_type === "Technical University" && row.gap_band === gap)).matriculated_students),
       labels.map((gap) => aggregateRows(baseRows.filter((row) => row.institution_type === "College of Education" && row.gap_band === gap)).matriculated_students),
     ];
     const scaledSeries = scaleMatrixToTotal(rawSeries, currentMetrics.matriculated_students);
@@ -1720,7 +1716,7 @@ const progressionChart = useMemo<ChartBundle>(() => {
     return {
       data: [
         verticalBarTrace("University", labels, scaledSeries[0] ?? [], COLORS.university, visualSeries[0]),
-        verticalBarTrace("Polytechnic", labels, scaledSeries[1] ?? [], COLORS.polytechnic, visualSeries[1]),
+        verticalBarTrace("Technical University", labels, scaledSeries[1] ?? [], COLORS.polytechnic, visualSeries[1]),
         verticalBarTrace("College of Education", labels, scaledSeries[2] ?? [], COLORS.coe, visualSeries[2]),
       ].map((trace) => ({
         ...trace,
@@ -1735,26 +1731,21 @@ const progressionChart = useMemo<ChartBundle>(() => {
         margin: { l: 55, r: 18, t: 12, b: 70 },
       },
     };
-  }, [generalRows, renderFilters, disabilityMode, mode, currentMetrics.matriculated_students]);
+  }, [generalRows, renderFilters, mode, currentMetrics.matriculated_students]);
 
   const lossByGenderChart = useMemo<ChartBundle>(() => {
     const male = aggregateRows(filteredCurrentRows.filter((row) => row.gender === "Male"));
     const female = aggregateRows(filteredCurrentRows.filter((row) => row.gender === "Female"));
-    const labels = ["SS3 → O-Level", "O-Level → UTME", "UTME → Admitted", "Admitted → Matric"];
-
-    const maleSs3OLevel = estimateSs3OLevelCohort(male);
-    const femaleSs3OLevel = estimateSs3OLevelCohort(female);
+    const labels = ["SHS3 → WASSCE", "WASSCE → Admission", "Admission → Matriculation"];
     const maleLosses = [
-      Math.max(0, male.ss3_total - maleSs3OLevel),
-      Math.max(0, male.o_level_candidates - male.utme_participants),
-      Math.max(0, male.utme_participants - male.admitted_students),
+      Math.max(0, male.ss3_total - male.o_level_candidates),
+      Math.max(0, male.o_level_candidates - male.admitted_students),
       Math.max(0, male.admitted_students - male.matriculated_students),
     ];
 
     const femaleLosses = [
-      Math.max(0, female.ss3_total - femaleSs3OLevel),
-      Math.max(0, female.o_level_candidates - female.utme_participants),
-      Math.max(0, female.utme_participants - female.admitted_students),
+      Math.max(0, female.ss3_total - female.o_level_candidates),
+      Math.max(0, female.o_level_candidates - female.admitted_students),
       Math.max(0, female.admitted_students - female.matriculated_students),
     ];
 
@@ -1796,7 +1787,6 @@ const buildTransitionLocationChart = (
   const realSeries = [
     ss3Values,
     grouped.map((row) => row.metrics.o_level_candidates),
-    grouped.map((row) => row.metrics.utme_participants),
     grouped.map((row) => row.metrics.admitted_students),
     grouped.map((row) => row.metrics.matriculated_students),
   ];
@@ -1807,11 +1797,10 @@ const buildTransitionLocationChart = (
   );
 
   const data: PlotlyData[] = [
-    horizontalBarTrace("Total SS3 Students", labels, realSeries[0] ?? [], COLORS.ss3, "inside", 11, ss3Values, visualSeries[0]),
-    horizontalBarTrace("O-Level Candidates", labels, realSeries[1] ?? [], COLORS.olevel, "inside", 11, ss3Values, visualSeries[1]),
-    horizontalBarTrace("UTME Participants", labels, realSeries[2] ?? [], COLORS.utme, "inside", 11, ss3Values, visualSeries[2]),
-    horizontalBarTrace("Admitted Students", labels, realSeries[3] ?? [], COLORS.admit, "inside", 11, ss3Values, visualSeries[3]),
-    horizontalBarTrace("Matriculated Students", labels, realSeries[4] ?? [], COLORS.matric, "inside", 11, ss3Values, visualSeries[4]),
+    horizontalBarTrace("Total SHS3 Students", labels, realSeries[0] ?? [], COLORS.ss3, "inside", 11, ss3Values, visualSeries[0], "SHS3 Students"),
+    horizontalBarTrace("WASSCE Candidates", labels, realSeries[1] ?? [], COLORS.olevel, "inside", 11, ss3Values, visualSeries[1], "SHS3 Students"),
+    horizontalBarTrace("Admitted Students", labels, realSeries[2] ?? [], COLORS.admit, "inside", 11, ss3Values, visualSeries[2], "SHS3 Students"),
+    horizontalBarTrace("Matriculated Students", labels, realSeries[3] ?? [], COLORS.matric, "inside", 11, ss3Values, visualSeries[3], "SHS3 Students"),
   ];
 
   return {
@@ -1848,10 +1837,8 @@ const buildDropoffLocationChart = (
     resolved.level,
     sortMode,
     (row) => {
-      const ss3OLevelCohort = estimateSs3OLevelCohort(row.metrics);
-      return Math.max(0, row.metrics.ss3_total - ss3OLevelCohort) +
-        Math.max(0, row.metrics.o_level_candidates - row.metrics.utme_participants) +
-        Math.max(0, row.metrics.utme_participants - row.metrics.admitted_students) +
+      return Math.max(0, row.metrics.ss3_total - row.metrics.o_level_candidates) +
+        Math.max(0, row.metrics.o_level_candidates - row.metrics.admitted_students) +
         Math.max(0, row.metrics.admitted_students - row.metrics.matriculated_students);
     },
     renderFilters.zone,
@@ -1861,11 +1848,9 @@ const buildDropoffLocationChart = (
   const height = Math.max(isScrollable ? 560 : 380, labels.length * (isScrollable ? 44 : 36) + 148);
 
   const ss3Values = grouped.map((row) => row.metrics.ss3_total);
-  const ss3OLevelCohortValues = grouped.map((row) => estimateSs3OLevelCohort(row.metrics));
   const realSeries = [
-    grouped.map((row, index) => Math.max(0, row.metrics.ss3_total - (ss3OLevelCohortValues[index] ?? 0))),
-    grouped.map((row) => Math.max(0, row.metrics.o_level_candidates - row.metrics.utme_participants)),
-    grouped.map((row) => Math.max(0, row.metrics.utme_participants - row.metrics.admitted_students)),
+    grouped.map((row) => Math.max(0, row.metrics.ss3_total - row.metrics.o_level_candidates)),
+    grouped.map((row) => Math.max(0, row.metrics.o_level_candidates - row.metrics.admitted_students)),
     grouped.map((row) => Math.max(0, row.metrics.admitted_students - row.metrics.matriculated_students)),
   ];
   const visualSeries = minimumVisibleStackValues(realSeries, 0.13);
@@ -1875,10 +1860,9 @@ const buildDropoffLocationChart = (
   );
 
   const data: PlotlyData[] = [
-    horizontalBarTrace("SS3 → O-Level", labels, realSeries[0] ?? [], COLORS.ss3, "inside", 11, ss3Values, visualSeries[0]),
-    horizontalBarTrace("O-Level → UTME", labels, realSeries[1] ?? [], COLORS.utme, "inside", 11, ss3Values, visualSeries[1]),
-    horizontalBarTrace("UTME → Admitted", labels, realSeries[2] ?? [], COLORS.admit, "inside", 11, ss3Values, visualSeries[2]),
-    horizontalBarTrace("Admitted → Matric", labels, realSeries[3] ?? [], COLORS.matric, "inside", 11, ss3Values, visualSeries[3]),
+    horizontalBarTrace("SHS3 → WASSCE", labels, realSeries[0] ?? [], COLORS.ss3, "inside", 11, ss3Values, visualSeries[0], "SHS3 Students"),
+    horizontalBarTrace("WASSCE → Admission", labels, realSeries[1] ?? [], COLORS.admit, "inside", 11, ss3Values, visualSeries[1], "SHS3 Students"),
+    horizontalBarTrace("Admission → Matriculation", labels, realSeries[2] ?? [], COLORS.matric, "inside", 11, ss3Values, visualSeries[2], "SHS3 Students"),
   ];
   const totalDropoff = realSeries.reduce((sum, series) => sum + series.reduce((inner, value) => inner + safeNum(value), 0), 0);
 
@@ -1907,49 +1891,49 @@ const buildDropoffLocationChart = (
 };
 
   const generalTransitionZoneChart = useMemo(
-    () => buildTransitionLocationChart("zone", generalTransitionZoneDrill, sortModes.generalTransitionZone),
+    () => buildTransitionLocationChart("state", generalTransitionZoneDrill, sortModes.generalTransitionZone),
     [filteredCurrentRows, renderFilters, generalTransitionZoneDrill, mode, sortModes.generalTransitionZone],
   );
   const generalTransitionStateChart = useMemo(
-    () => buildTransitionLocationChart("state", generalTransitionStateDrill, sortModes.generalTransitionState),
+    () => buildTransitionLocationChart("lga", generalTransitionStateDrill, sortModes.generalTransitionState),
     [filteredCurrentRows, renderFilters, generalTransitionStateDrill, mode, sortModes.generalTransitionState],
   );
   const generalDropoffZoneChart = useMemo(
-    () => buildDropoffLocationChart("zone", generalDropoffZoneDrill, sortModes.generalDropoffZone),
+    () => buildDropoffLocationChart("state", generalDropoffZoneDrill, sortModes.generalDropoffZone),
     [filteredCurrentRows, renderFilters, generalDropoffZoneDrill, mode, sortModes.generalDropoffZone],
   );
   const generalDropoffStateChart = useMemo(
-    () => buildDropoffLocationChart("state", generalDropoffStateDrill, sortModes.generalDropoffState),
+    () => buildDropoffLocationChart("lga", generalDropoffStateDrill, sortModes.generalDropoffState),
     [filteredCurrentRows, renderFilters, generalDropoffStateDrill, mode, sortModes.generalDropoffState],
   );
   const directTransitionZoneChart = useMemo(
-    () => buildTransitionLocationChart("zone", directTransitionZoneDrill, sortModes.directTransitionZone),
+    () => buildTransitionLocationChart("state", directTransitionZoneDrill, sortModes.directTransitionZone),
     [filteredCurrentRows, renderFilters, directTransitionZoneDrill, mode, sortModes.directTransitionZone],
   );
   const directTransitionStateChart = useMemo(
-    () => buildTransitionLocationChart("state", directTransitionStateDrill, sortModes.directTransitionState),
+    () => buildTransitionLocationChart("lga", directTransitionStateDrill, sortModes.directTransitionState),
     [filteredCurrentRows, renderFilters, directTransitionStateDrill, mode, sortModes.directTransitionState],
   );
   const directDropoffZoneChart = useMemo(
-    () => buildDropoffLocationChart("zone", directDropoffZoneDrill, sortModes.directDropoffZone),
+    () => buildDropoffLocationChart("state", directDropoffZoneDrill, sortModes.directDropoffZone),
     [filteredCurrentRows, renderFilters, directDropoffZoneDrill, mode, sortModes.directDropoffZone],
   );
   const directDropoffStateChart = useMemo(
-    () => buildDropoffLocationChart("state", directDropoffStateDrill, sortModes.directDropoffState),
+    () => buildDropoffLocationChart("lga", directDropoffStateDrill, sortModes.directDropoffState),
     [filteredCurrentRows, renderFilters, directDropoffStateDrill, mode, sortModes.directDropoffState],
   );
 
   const helpText = {
-    progression: "This funnel shows SS3 alongside the wider O-Level/UTME/admission pathway. O-Level can be higher than SS3 because it may include non-current SS3 candidates; the SS3 drop-off is handled in the loss table using the SS3 cohort that sat O-Level.",
-    lossTable: "This table shows learner loss across the pathway. SS3 → O-Level uses the same-session SS3 cohort that sat O-Level, while the O-Level card/funnel total may include non-current SS3 candidates.",
-    timing: "This shows how General pathway matriculated learners are split by time taken after O-Level.",
-    timingInst: "This compares time-to-matriculation bands across University, Polytechnic, and College of Education destinations.",
+    progression: "This funnel follows the Ghana learner pathway from SHS3 through WASSCE, tertiary admission, and matriculation.",
+    lossTable: "This table shows the number and percentage of learners lost between each stage of the Ghana transition pathway.",
+    timing: "This shows how matriculated learners are distributed by the time taken after WASSCE.",
+    timingInst: "This compares time-to-matriculation bands across University, Technical University, and College of Education destinations.",
     gender: "This compares male and female learner volumes at each stage so you can quickly spot gender imbalance across the transition journey.",
-    zone: "This chart starts at Zone level and can drill deeper through State, LGA, Ward, and School. Use refresh to reset that chart only.",
-    state: "This chart starts at State level and can drill deeper through LGA, Ward, and School. Use refresh to reset that chart only.",
+    zone: "This chart compares the transition pathway across Regions. Select a Region to drill into its Districts.",
+    state: "This chart compares the transition pathway across Districts.",
     dropoffGender: "This compares how many male and female learners are lost between each transition stage.",
-    dropoffZone: "This loss chart starts at Zone level and can drill deeper through State, LGA, Ward, and School.",
-    dropoffState: "This loss chart starts at State level and can drill deeper through LGA, Ward, and School.",
+    dropoffZone: "This chart compares transition drop-off across Regions. Select a Region to drill into its Districts.",
+    dropoffState: "This chart compares transition drop-off across Districts.",
   };
 
   const sortControlForKey = (chartKey: ExpandChartKey): ReactNode => {
@@ -2188,24 +2172,24 @@ const expandedChart = expandState && "chartKey" in expandState && expandState.ch
           />
           <div className="grid grid-cols-1 gap-3 lg:grid-cols-2">
             <ChartCard
-              title="Transition by Zone"
+              title={filters.state ? "Transition by District" : "Transition by Region"}
               bundle={generalTransitionZoneChart.bundle}
               sortControl={sortControlForKey("generalTransitionZone")}
               explanation={helpText.zone}
               onRefresh={() => { setGeneralTransitionZoneDrill({}); resetLocationFilters(); }}
-              onExpand={() => setExpandState({ title: "Transition by Zone", chartKey: "generalTransitionZone" })}
+              onExpand={() => setExpandState({ title: filters.state ? "Transition by District" : "Transition by Region", chartKey: "generalTransitionZone" })}
               onPlotClick={(event) => {
                 const label = extractPointLabel(event);
                 applyDrill(setGeneralTransitionZoneDrill, generalTransitionZoneChart.level, label);
               }}
             />
             <ChartCard
-              title="Transition by State"
+              title="Transition by District"
               bundle={generalTransitionStateChart.bundle}
               sortControl={sortControlForKey("generalTransitionState")}
               explanation={helpText.state}
               onRefresh={() => { setGeneralTransitionStateDrill({}); resetLocationFilters(); }}
-              onExpand={() => setExpandState({ title: "Transition by State", chartKey: "generalTransitionState" })}
+              onExpand={() => setExpandState({ title: "Transition by District", chartKey: "generalTransitionState" })}
               onPlotClick={(event) => {
                 const label = extractPointLabel(event);
                 applyDrill(setGeneralTransitionStateDrill, generalTransitionStateChart.level, label);
@@ -2227,24 +2211,24 @@ const expandedChart = expandState && "chartKey" in expandState && expandState.ch
           />
           <div className="grid grid-cols-1 gap-3 lg:grid-cols-2">
             <ChartCard
-              title="Drop-off by Zone"
+              title={filters.state ? "Drop-off by District" : "Drop-off by Region"}
               bundle={generalDropoffZoneChart.bundle}
               sortControl={sortControlForKey("generalDropoffZone")}
               explanation={helpText.dropoffZone}
               onRefresh={() => { setGeneralDropoffZoneDrill({}); resetLocationFilters(); }}
-              onExpand={() => setExpandState({ title: "Drop-off by Zone", chartKey: "generalDropoffZone" })}
+              onExpand={() => setExpandState({ title: filters.state ? "Drop-off by District" : "Drop-off by Region", chartKey: "generalDropoffZone" })}
               onPlotClick={(event) => {
                 const label = extractPointLabel(event);
                 applyDrill(setGeneralDropoffZoneDrill, generalDropoffZoneChart.level, label);
               }}
             />
             <ChartCard
-              title="Drop-off by State"
+              title="Drop-off by District"
               bundle={generalDropoffStateChart.bundle}
               sortControl={sortControlForKey("generalDropoffState")}
               explanation={helpText.dropoffState}
               onRefresh={() => { setGeneralDropoffStateDrill({}); resetLocationFilters(); }}
-              onExpand={() => setExpandState({ title: "Drop-off by State", chartKey: "generalDropoffState" })}
+              onExpand={() => setExpandState({ title: "Drop-off by District", chartKey: "generalDropoffState" })}
               onPlotClick={(event) => {
                 const label = extractPointLabel(event);
                 applyDrill(setGeneralDropoffStateDrill, generalDropoffStateChart.level, label);

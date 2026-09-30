@@ -4,15 +4,14 @@ import {
   ChevronLeft,
   ChevronRight,
   LayoutDashboard,
-  LogOut,
   Settings,
   ServerCog,
   UsersRound,
 } from "lucide-react";
 import { Link } from "react-router-dom";
 
-import nediLogo from "../shared/assets/nedi-logo.png";
-import nediMark from "../shared/assets/nedi-mark.png";
+import ghediLogo from "../shared/assets/ghedi-logo.png";
+import ghediMark from "../shared/assets/ghedi-mark.png";
 
 export type AdminPageKey =
   | "overview"
@@ -73,6 +72,7 @@ export default function AdminLayout({
   currentPage: AdminPageKey;
   onLogout: () => void;
 }) {
+  void onLogout;
   const userName = localStorage.getItem("user_name") || "System Admin";
   const userType = "System Administrator";
   const [sidebarOpen, setSidebarOpen] = useState(true);
@@ -109,16 +109,16 @@ export default function AdminLayout({
                 {sidebarOpen ? (
                   <div className="overflow-hidden">
                     <img
-                      src={nediLogo}
-                      alt="NEDI"
-                      className="block h-8 w-auto max-w-none"
+                      src={ghediLogo}
+                      alt="GHEDI"
+                      className="block h-8 w-auto max-w-[185px] object-contain"
                     />
                   </div>
                 ) : (
                   <div className="flex h-10 w-10 items-center justify-center">
                     <img
-                      src={nediMark}
-                      alt="NEDI"
+                      src={ghediMark}
+                      alt="GHEDI"
                       className="block h-9 w-9 object-contain"
                     />
                   </div>
@@ -166,20 +166,6 @@ export default function AdminLayout({
               })}
             </nav>
 
-            <div className="mt-auto pt-8">
-              <button
-                type="button"
-                onClick={onLogout}
-                title="Logout"
-                className={[
-                  "inline-flex w-full items-center gap-3 rounded-[6px] px-3 py-2.5 text-[13px] font-medium text-[#ff8087] transition hover:bg-[#3b0d14] hover:text-[#ff9ca2]",
-                  sidebarOpen ? "" : "justify-center px-0",
-                ].join(" ")}
-              >
-                <LogOut className="h-4 w-4 shrink-0" />
-                {sidebarOpen ? <span>Logout</span> : null}
-              </button>
-            </div>
           </div>
         </aside>
 

@@ -1,0 +1,15 @@
+﻿class_grade,school_level,sort_order,is_key_entry_level
+KG1,KG,1,No
+KG2,KG,2,No
+B1,Primary,3,Yes
+B2,Primary,4,No
+B3,Primary,5,No
+B4,Primary,6,No
+B5,Primary,7,No
+B6,Primary,8,No
+JHS1,JHS,9,Yes
+JHS2,JHS,10,No
+JHS3,JHS,11,No
+SHS1,SHS,12,Yes
+SHS2,SHS,13,No
+SHS3,SHS,14,No

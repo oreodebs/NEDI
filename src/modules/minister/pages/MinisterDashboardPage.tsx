@@ -11,12 +11,12 @@ import type {
   DimSession,
   DimState,
   DimWard,
-  GenderFilter,
   MinisterFilters,
   SchoolLevelFilter,
   SchoolTypeFilter,
 } from "../types";
 import { canonicalGapBand, canonicalState, loadRefinedFile } from "../utils/refinedPageData";
+import { loadCSV } from "../utils/loadCSV";
 import {
   filterAllowedSessions,
   GENERAL_OVERVIEW_FILTER_SESSIONS,
@@ -67,11 +67,39 @@ type AccessCoverageWardSeed = {
   class_grade: string;
 };
 
+type GhanaAcademicYear = { academic_year: string; sort_order: number };
+type GhanaRegion = { region_id: string; region: string };
+type GhanaDistrict = {
+  district_id: string;
+  district: string;
+  region_id: string;
+  region: string;
+};
+type GhanaSchoolLevel = { school_level: string; sort_order: number };
+type GhanaClassGrade = {
+  class_grade: string;
+  school_level: string;
+  sort_order: number;
+};
+
 type PolicyImpactSeed = {
   session: string;
   zone: string;
   state: string;
   lga: string;
+  institution_type: string;
+  tertiary_institution: string;
+  gender: string;
+  disability: string;
+  programme_cluster: string;
+  discipline_group: string;
+  programme: string;
+};
+
+type GhanaPolicyImpactSeed = {
+  academic_year: string;
+  region: string;
+  district: string;
   institution_type: string;
   tertiary_institution: string;
   gender: string;
@@ -109,18 +137,20 @@ type PerformanceFilterSeed = {
   olevel_exam_body?: string;
 };
 
-const GAP_BANDS: Array<MinisterFilters["gap_band"]> = ["1-year", "2-year", "3-5-year", "5+-year"];
-const EXAM_BODIES: Array<MinisterFilters["exam_body"]> = ["WAEC", "NECO", "NABTEB"];
+const GAP_BANDS: Array<MinisterFilters["gap_band"]> = ["≤1 Year", "2 Years", "3–5 Years", "5+ Years"];
+const EXAM_BODIES: Array<MinisterFilters["exam_body"]> = ["BECE", "WASSCE"];
+const TRANSITION_GENDERS: Array<MinisterFilters["gender"]> = ["Male", "Female"];
+const TRANSITION_INSTITUTION_TYPES = ["University", "Technical University", "College of Education"];
 const CATEGORY_LABELS: Record<CategoryKey, string> = {
   general_overview: "General Overview",
-  basic_secondary: "Basic and Senior Secondary",
-  transition: "General Transition",
+  basic_secondary: "Basic & Senior High School",
+  transition: "Transition",
   performance: "Performance",
   policy_impact: "Policy Impact",
 };
 
 const DASHBOARD_TABS: Array<{ key: CategoryKey; label: string }> = [
-  { key: "basic_secondary", label: "Basic and Senior Secondary" },
+  { key: "basic_secondary", label: "Basic & Senior High School" },
   { key: "performance", label: "Performance" },
   { key: "transition", label: "Transition" },
   { key: "policy_impact", label: "Policy Impact" },
@@ -130,7 +160,6 @@ const GENERAL_TRANSITION_SECTIONS: SectionDef[] = [
   { id: "transition-general-kpi", label: "KPI Summary" },
   { id: "transition-general-overview", label: "Transition Overview" },
   { id: "transition-general-timing", label: "Time to Matriculation" },
-  { id: "transition-general-gap", label: "Matriculation Gap" },
   { id: "transition-general-transition", label: "Transition Analysis" },
   { id: "transition-general-dropoff", label: "Drop-off Analysis" },
 ];
@@ -145,11 +174,9 @@ const DIRECT_TRANSITION_SECTIONS: SectionDef[] = [
 
 const PERFORMANCE_SECTIONS: SectionDef[] = [
   { id: "performance-kpi", label: "KPI Summary" },
-  { id: "performance-waec", label: "WAEC Performance" },
-  { id: "performance-neco", label: "NECO Performance" },
-  { id: "performance-nabteb", label: "NABTEB Performance" },
-  { id: "performance-utme", label: "UTME Readiness" },
-  { id: "performance-trend", label: "Five-Year Trend" },
+  { id: "performance-bece", label: "BECE Performance" },
+  { id: "performance-wassce", label: "WASSCE Performance" },
+  { id: "performance-trend", label: "Performance Trend" },
 ];
 
 
@@ -157,7 +184,6 @@ const ACCESS_COVERAGE_SECTIONS: SectionDef[] = [
   { id: "access-coverage-kpi", label: "KPI Cards" },
   { id: "access-coverage-main", label: "Access & Coverage" },
   { id: "access-coverage-classroom", label: "Classroom Pressure" },
-  { id: "access-coverage-level", label: "School & Student Enrollment by Level" },
   { id: "access-coverage-ict", label: "ICT / Infrastructure" },
 ];
 
@@ -170,10 +196,10 @@ const TEACHER_CAPACITY_SECTIONS: SectionDef[] = [
 const POLICY_IMPACT_SECTIONS: SectionDef[] = [
   { id: "policy-impact-kpi", label: "KPI Cards" },
   { id: "policy-impact-mix", label: "Programme Mix" },
-  { id: "policy-impact-breakdown", label: "Breakdown Analysis" },
-  { id: "policy-impact-rankings", label: "Institution Rankings" },
+  { id: "policy-impact-geographic", label: "Geographic Breakdown" },
+  { id: "policy-impact-programmes", label: "Discipline & Programme" },
+  { id: "policy-impact-institutions", label: "Institution Analysis" },
   { id: "policy-impact-trends", label: "Trend Analysis" },
-  { id: "policy-impact-loans", label: "Student Loan Support" },
 ];
 
 const GENERAL_OVERVIEW_SECTIONS: SectionDef[] = [
@@ -187,28 +213,27 @@ const GENERAL_OVERVIEW_SECTIONS: SectionDef[] = [
 const SCHOOL_TYPE_FILTER_ORDER = ["Public", "Private"] as const;
 const SCHOOL_LEVEL_FILTER_ORDER = ["Pre-Primary/Primary", "JSS", "SSS", "Adult & Non-Formal"] as const;
 const ACCESS_SCHOOL_TYPE_FILTER_ORDER = ["Public", "Private"] as const;
-const ACCESS_SCHOOL_LEVEL_FILTER_ORDER = ["Pre-Primary/Primary", "JSS", "SSS", "Adult & Non-Formal", "Vocational"] as const;
+const ACCESS_SCHOOL_LEVEL_FILTER_ORDER = ["KG", "Primary", "JHS", "SHS"] as const;
 
 // Display label overrides for school level values from CSV
 const SCHOOL_LEVEL_DISPLAY: Record<string, string> = {
   "Pre-Primary/Primary": "Pre/Primary",
 };
 const ACCESS_CLASS_GRADE_FILTER_ORDER = [
-  "IQS/IQTS Stage 1",
-  "IQS/IQTS Stage 2",
-  "IQS/IQTS Stage 3",
-  "Primary 1",
-  "Primary 2",
-  "Primary 3",
-  "Primary 4",
-  "Primary 5",
-  "Primary 6",
-  "JSS1",
-  "JSS2",
-  "JSS3",
-  "SSS1",
-  "SSS2",
-  "SSS3",
+  "KG1",
+  "KG2",
+  "B1",
+  "B2",
+  "B3",
+  "B4",
+  "B5",
+  "B6",
+  "JHS1",
+  "JHS2",
+  "JHS3",
+  "SHS1",
+  "SHS2",
+  "SHS3",
 ] as const;
 const CLASS_GRADE_FILTER_ORDER = [
   "Nursery 1",
@@ -279,16 +304,7 @@ function normalizeTransitionGapBand(value: string): string {
 }
 
 function normalizePolicyDisciplineGroup(value: string): string {
-  const normalized = value.trim();
-  if (normalized === "Arts" || normalized === "Arts / Humanities") return "ART";
-  if (
-    normalized === "Business / Administration / Law" ||
-    normalized === "Communication / Media" ||
-    normalized === "Languages"
-  ) {
-    return "Social Sciences";
-  }
-  return normalized;
+  return value.trim();
 }
 
 function performanceExamBody(row: PerformanceFilterSeed): string {
@@ -489,6 +505,23 @@ export default function MinisterDashboardPage({
   const showAccessCoverage = isBasicSecondary && basicSecondaryView === "access_coverage";
   const showTeacherCapacity = isBasicSecondary && basicSecondaryView === "teacher_capacity";
 
+  useEffect(() => {
+    if (category !== "policy_impact") return;
+    setFilters((previous) => ({
+      ...previous,
+      zone: "",
+      ward: "",
+      school: "",
+      gender: "",
+      gap_band: "",
+      exam_body: "",
+      school_type: "",
+      school_level: "",
+      class_grade: "",
+      qualification_status: "",
+    }));
+  }, [category]);
+
   const [loadingDims, setLoadingDims] = useState(true);
   const [dataErr, setDataErr] = useState<string | null>(null);
   const [dimSessions, setDimSessions] = useState<DimSession[]>([]);
@@ -531,27 +564,54 @@ export default function MinisterDashboardPage({
           throw new Error(`Failed to load dimensions/${path}`);
         };
 
-        const [sessionsRaw, statesRaw, lgasRaw, wardsRaw, schoolsRaw] = await Promise.all([
-          tryLoadDim<DimSession>("dim_sessions.csv", "session_id"),
-          tryLoadDim<DimState>("dim_states.csv", "state"),
-          tryLoadDim<DimLga>("dim_lgas.csv", "lga"),
-          tryLoadDim<DimWard>("dim_wards.csv", "ward"),
-          tryLoadDim<DimSchool>("dim_schools.csv", "school"),
+        const [yearsRaw, regionsRaw, districtsRaw, levelsRaw, gradesRaw] = await Promise.all([
+          tryLoadDim<GhanaAcademicYear>("dim_academic_year.csv", "academic_year"),
+          tryLoadDim<GhanaRegion>("dim_regions.csv", "region"),
+          tryLoadDim<GhanaDistrict>("dim_districts.csv", "district"),
+          tryLoadDim<GhanaSchoolLevel>("dim_school_levels.csv", "school_level"),
+          tryLoadDim<GhanaClassGrade>("dim_class_grades.csv", "class_grade"),
         ]);
 
         if (!alive) return;
 
-        const normalizedStates = statesRaw.map((row) => ({ ...row, state: canonicalState(row.state) }));
-        const normalizedLgas = lgasRaw.map((row) => ({ ...row, state: canonicalState(row.state) }));
-        const normalizedWards = wardsRaw.map((row) => ({ ...row, state: canonicalState(row.state) }));
-        const normalizedSchools = schoolsRaw.map((row) => ({ ...row, state: canonicalState(row.state) }));
+        const sessionsRaw: DimSession[] = [...yearsRaw]
+          .sort((left, right) => Number(left.sort_order) - Number(right.sort_order))
+          .map((row, index, rows) => ({
+            session_id: row.academic_year,
+            start_year: Number(row.academic_year.split("/")[0]),
+            end_year: Number(row.academic_year.split("/")[1]),
+            prev_session_id: rows[index - 1]?.academic_year ?? "",
+          }));
+        const normalizedStates: DimState[] = regionsRaw.map((row) => ({
+          state_key: row.region_id,
+          state: row.region,
+          zone: "",
+        }));
+        const normalizedLgas: DimLga[] = districtsRaw.map((row) => ({
+          lga_key: row.district_id,
+          lga: row.district,
+          state_key: row.region_id,
+          state: row.region,
+          zone: "",
+        }));
 
         setDimSessions(sessionsRaw);
         setDimStates(normalizedStates);
         setDimLgas(normalizedLgas);
-        setDimWards(normalizedWards);
-        setDimSchools(normalizedSchools);
-        setZones(Array.from(new Set(normalizedStates.map((row) => row.zone).filter(Boolean))).sort());
+        setDimWards([]);
+        setDimSchools([]);
+        setZones([]);
+        setSchoolTypes(["Public", "Private"]);
+        setSchoolLevels(
+          [...levelsRaw]
+            .sort((left, right) => Number(left.sort_order) - Number(right.sort_order))
+            .map((row) => row.school_level),
+        );
+        setClassGrades(
+          [...gradesRaw]
+            .sort((left, right) => Number(left.sort_order) - Number(right.sort_order))
+            .map((row) => row.class_grade),
+        );
 
         const latestSession = sessionsRaw.length ? sessionsRaw[sessionsRaw.length - 1].session_id : "";
         setFilters((prev) => (prev.session ? prev : { ...prev, session: latestSession }));
@@ -597,28 +657,8 @@ export default function MinisterDashboardPage({
 
   useEffect(() => {
     if (!showAccessCoverage || accessSeedsLoaded) return;
-
-    let alive = true;
-    const loadAccessSeeds = async () => {
-      try {
-        const wardRows = await loadRefinedFile<AccessCoverageWardSeed>(
-          "pages/access_coverage/top_rollup.csv",
-        );
-        if (!alive) return;
-        setAccessWardSeedRows(wardRows);
-        setAccessSeedsLoaded(true);
-      } catch {
-        if (!alive) return;
-        setAccessWardSeedRows([]);
-        setAccessSeedsLoaded(true);
-      }
-    };
-
-    void loadAccessSeeds();
-
-    return () => {
-      alive = false;
-    };
+    setAccessWardSeedRows([]);
+    setAccessSeedsLoaded(true);
   }, [showAccessCoverage, accessSeedsLoaded]);
 
   useEffect(() => {
@@ -627,7 +667,20 @@ export default function MinisterDashboardPage({
     let alive = true;
     const loadPolicySeeds = async () => {
       try {
-        const rows = await loadRefinedFile<PolicyImpactSeed>("pages/policy_impact/policy_programme.csv");
+        const sourceRows = await loadCSV<GhanaPolicyImpactSeed>("/data/fact/fact_policy_impact_tertiary.csv");
+        const rows: PolicyImpactSeed[] = sourceRows.map((row) => ({
+          session: row.academic_year,
+          zone: "",
+          state: row.region,
+          lga: row.district,
+          institution_type: row.institution_type,
+          tertiary_institution: row.tertiary_institution,
+          gender: row.gender,
+          disability: row.disability === "Yes" ? "Disabled" : "Not Disabled",
+          programme_cluster: row.programme_cluster,
+          discipline_group: row.discipline_group,
+          programme: row.programme,
+        }));
         if (!alive) return;
         setPolicyImpactSeedRows(rows);
         setPolicySeedsLoaded(true);
@@ -844,35 +897,42 @@ export default function MinisterDashboardPage({
 
   useEffect(() => {
     if (showAccessCoverage) {
-      const nextTypes = accessScopedRows.map((row) => row.school_type).filter(Boolean);
-      setSchoolTypes(orderedUnique(nextTypes, ACCESS_SCHOOL_TYPE_FILTER_ORDER));
+      setSchoolTypes([...ACCESS_SCHOOL_TYPE_FILTER_ORDER]);
+      return;
+    }
+    if (showTeacherCapacity) {
+      setSchoolTypes([...SCHOOL_TYPE_FILTER_ORDER]);
       return;
     }
 
     const nextTypes = scopedTeacherSeedRows.map((row) => row.school_type).filter(Boolean);
     setSchoolTypes(orderedUnique(nextTypes, SCHOOL_TYPE_FILTER_ORDER));
-  }, [category, scopedTeacherSeedRows, accessScopedRows]);
+  }, [category, scopedTeacherSeedRows, accessScopedRows, showAccessCoverage, showTeacherCapacity]);
 
   useEffect(() => {
     if (showAccessCoverage) {
-      const scoped = accessScopedRows.filter((row) => (filters.school_type ? row.school_type === filters.school_type : true));
-      const nextLevels = scoped.map((row) => row.school_level).filter(Boolean);
-      setSchoolLevels(orderedUnique(nextLevels, ACCESS_SCHOOL_LEVEL_FILTER_ORDER));
+      setSchoolLevels([...ACCESS_SCHOOL_LEVEL_FILTER_ORDER]);
+      return;
+    }
+    if (showTeacherCapacity) {
+      setSchoolLevels([...ACCESS_SCHOOL_LEVEL_FILTER_ORDER]);
       return;
     }
 
     const scoped = scopedTeacherSeedRows.filter((row) => (filters.school_type ? row.school_type === filters.school_type : true));
     const nextLevels = scoped.map((row) => row.school_level).filter(Boolean);
     setSchoolLevels(orderedUnique(nextLevels, SCHOOL_LEVEL_FILTER_ORDER));
-  }, [category, scopedTeacherSeedRows, accessScopedRows, filters.school_type]);
+  }, [category, scopedTeacherSeedRows, accessScopedRows, filters.school_type, showAccessCoverage, showTeacherCapacity]);
 
   useEffect(() => {
     if (showAccessCoverage) {
-      const scoped = accessScopedRows
-        .filter((row) => (filters.school_type ? row.school_type === filters.school_type : true))
-        .filter((row) => (filters.school_level ? row.school_level === filters.school_level : true));
-
-      const nextGrades = scoped.map((row) => row.class_grade).filter(Boolean);
+      const nextGrades = filters.school_level
+        ? ACCESS_CLASS_GRADE_FILTER_ORDER.filter((grade) => {
+            if (filters.school_level === "KG") return grade.startsWith("KG");
+            if (filters.school_level === "Primary") return /^B[1-6]$/.test(grade);
+            return grade.startsWith(filters.school_level);
+          })
+        : [...ACCESS_CLASS_GRADE_FILTER_ORDER];
       setClassGrades(orderedUnique(nextGrades, ACCESS_CLASS_GRADE_FILTER_ORDER));
       return;
     }
@@ -883,7 +943,7 @@ export default function MinisterDashboardPage({
 
     const nextGrades = scoped.map((row) => row.class_grade).filter(Boolean);
     setClassGrades(orderedUnique(nextGrades, CLASS_GRADE_FILTER_ORDER));
-  }, [category, scopedTeacherSeedRows, accessScopedRows, filters.school_type, filters.school_level]);
+  }, [category, scopedTeacherSeedRows, accessScopedRows, filters.school_type, filters.school_level, showAccessCoverage]);
 
   useEffect(() => {
     if (!directMode) return;
@@ -896,7 +956,7 @@ export default function MinisterDashboardPage({
     if (filters.session) return;
 
     setFilters((prev) => ({ ...prev, session: accessScopeRowsForSessions[accessScopeRowsForSessions.length - 1] ?? "" }));
-  }, [category, filters.session, accessScopeRowsForSessions]);
+  }, [category, filters.session, accessScopeRowsForSessions, showAccessCoverage]);
 
 
   const transitionSessionScopeRows = useMemo(() => {
@@ -996,7 +1056,7 @@ export default function MinisterDashboardPage({
       return GENERAL_OVERVIEW_SECTIONS;
     }
     return PLACEHOLDER_SECTIONS[category as Exclude<CategoryKey, "transition" | "performance" | "basic_secondary" | "general_overview">];
-  }, [category, directMode, basicSecondaryView]);
+  }, [category, directMode, isBasicSecondary, showTeacherCapacity]);
 
   const policyZones = Array.from(new Set(policyImpactSeedRows.map((row) => row.zone).filter(Boolean))) as string[];
   policyZones.sort((a, b) => a.localeCompare(b));
@@ -1113,7 +1173,6 @@ export default function MinisterDashboardPage({
   );
   const gapOptions: FilterOption[] = GAP_BANDS.map((value) => ({ label: value, value }));
   const examOptions: FilterOption[] = EXAM_BODIES.map((value) => ({ label: value, value }));
-  const genderOptions: FilterOption[] = ["Male", "Female"].map((value) => ({ label: value, value }));
   const zoneOptions: FilterOption[] = activeZoneValues.map((value) => ({ label: value, value }));
   const stateOptions: FilterOption[] = sortedActiveStateValues.map((value) => ({ label: displayStateLabel(value), value }));
   const lgaOptions: FilterOption[] = activeLgaValues.map((value) => ({ label: truncateLabel(value, 24), value }));
@@ -1329,13 +1388,15 @@ export default function MinisterDashboardPage({
             </div>
 
             <div className="flex items-center gap-3 self-end lg:self-auto">
-              <TogglePill
-                onClick={() => setDisabilityMode((prev) => !prev)}
-                active={disabilityMode}
-                icon={<Accessibility className="h-3.5 w-3.5" />}
-                label={`Disability ${disabilityMode ? "ON" : "OFF"}`}
-                activeClass="border-violet-600 bg-violet-600 text-white shadow-sm"
-              />
+              {!showTeacherCapacity && category !== "performance" && category !== "transition" ? (
+                <TogglePill
+                  onClick={() => setDisabilityMode((prev) => !prev)}
+                  active={disabilityMode}
+                  icon={<Accessibility className="h-3.5 w-3.5" />}
+                  label={`Disability ${disabilityMode ? "ON" : "OFF"}`}
+                  activeClass="border-violet-600 bg-violet-600 text-white shadow-sm"
+                />
+              ) : null}
               {/* {category === "policy_impact" ? (
                 <TogglePill
                   onClick={() => setAdmittedMode((prev) => !prev)}
@@ -1351,37 +1412,19 @@ export default function MinisterDashboardPage({
           <div className="flex flex-wrap items-center gap-2 pb-1">
             <FilterSelect
               value={filters.session}
-              placeholder="Session"
+              placeholder={showAccessCoverage || showTeacherCapacity || category === "performance" || category === "transition" || category === "policy_impact" ? "Academic Year" : "Session"}
               options={sessionOptions}
               onChange={(value) => setFilters((prev) => ({ ...prev, session: value }))}
             />
-            {category === "transition" ? (
-              <FilterSelect
-                value={filters.gap_band}
-                placeholder="Time Band"
-                options={gapOptions}
-                onChange={(value) => setFilters((prev) => ({ ...prev, gap_band: value as MinisterFilters["gap_band"] }))}
-                disabled={directMode}
-                title={directMode ? "Time Band applies only to General mode." : undefined}
-              />
-            ) : null}
-            {category === "transition" || category === "performance" ? (
+            {category === "performance" ? (
               <FilterSelect
                 value={filters.exam_body}
-                placeholder="O-Level"
+                placeholder="Examination"
                 options={examOptions}
                 onChange={(value) => setFilters((prev) => ({ ...prev, exam_body: value as MinisterFilters["exam_body"] }))}
               />
             ) : null}
-            {false ? (
-              <FilterSelect
-                value={filters.gender}
-                placeholder="Gender"
-                options={genderOptions}
-                onChange={(value) => setFilters((prev) => ({ ...prev, gender: value as GenderFilter }))}
-              />
-            ) : null}
-            {!isStateScopedAdmin ? (
+            {!isStateScopedAdmin && !showAccessCoverage && !showTeacherCapacity && category !== "performance" && category !== "transition" && category !== "policy_impact" ? (
               <FilterSelect
                 value={filters.zone}
                 placeholder="Zone"
@@ -1392,7 +1435,7 @@ export default function MinisterDashboardPage({
             {!isStateScopedAdmin ? (
               <FilterSelect
                 value={filters.state}
-                placeholder="State"
+                placeholder={showAccessCoverage || showTeacherCapacity || category === "performance" || category === "transition" || category === "policy_impact" ? "Region" : "State"}
                 options={stateOptions}
                 onChange={(value) => setFilters((prev) => ({
                   ...prev,
@@ -1406,7 +1449,7 @@ export default function MinisterDashboardPage({
             ) : null}
             <FilterSelect
               value={filters.lga}
-              placeholder="LGA"
+              placeholder={showAccessCoverage || showTeacherCapacity || category === "performance" || category === "transition" || category === "policy_impact" ? "District" : "LGA"}
               options={lgaOptions}
               onChange={(value) =>
                 setFilters((prev) => ({
@@ -1418,9 +1461,34 @@ export default function MinisterDashboardPage({
                 }))
               }
               disabled={!filters.state}
-              title={!filters.state ? "Pick State first" : undefined}
+              title={!filters.state ? `Pick ${showAccessCoverage || showTeacherCapacity || category === "performance" || category === "transition" || category === "policy_impact" ? "Region" : "State"} first` : undefined}
             />
-            {category !== "policy_impact" && category !== "general_overview" ? (
+            {category === "transition" ? (
+              <FilterSelect
+                value={filters.gender}
+                placeholder="Gender"
+                options={TRANSITION_GENDERS.map((value) => ({ label: value, value }))}
+                onChange={(value) => setFilters((prev) => ({ ...prev, gender: value as MinisterFilters["gender"] }))}
+              />
+            ) : null}
+            {category === "transition" ? (
+              <FilterSelect
+                value={filters.institution_type}
+                placeholder="Institution Type"
+                options={TRANSITION_INSTITUTION_TYPES.map((value) => ({ label: value, value }))}
+                onChange={(value) => setFilters((prev) => ({ ...prev, institution_type: value }))}
+                maxWidth="max-w-[190px]"
+              />
+            ) : null}
+            {category === "transition" ? (
+              <FilterSelect
+                value={filters.gap_band}
+                placeholder="Transition Gap"
+                options={gapOptions}
+                onChange={(value) => setFilters((prev) => ({ ...prev, gap_band: value as MinisterFilters["gap_band"] }))}
+              />
+            ) : null}
+            {category !== "policy_impact" && category !== "general_overview" && category !== "performance" && category !== "transition" && !showAccessCoverage && !showTeacherCapacity ? (
               <FilterSelect
                 value={filters.ward}
                 placeholder="Ward"
@@ -1466,7 +1534,7 @@ export default function MinisterDashboardPage({
                 />
                 <FilterSelect
                   value={filters.programme}
-                  placeholder="Programme / Course"
+                  placeholder="Programme"
                   options={policyProgrammeOptions}
                   onChange={(value) => setFilters((prev) => ({ ...prev, programme: value }))}
                   disabled={!filters.discipline_group}
@@ -1504,12 +1572,12 @@ export default function MinisterDashboardPage({
                     class_grade: "",
                   }))
                 }
-                disabled={!filters.school_type}
-                title={!filters.school_type ? "Pick School Type first" : undefined}
+                disabled={showAccessCoverage || showTeacherCapacity ? false : !filters.school_type}
+                title={!showAccessCoverage && !showTeacherCapacity && !filters.school_type ? "Pick School Type first" : undefined}
                 maxWidth="max-w-[160px]"
               />
             ) : null}
-            {showTeacherCapacity || showAccessCoverage ? (
+            {showAccessCoverage ? (
               <FilterSelect
                 value={filters.class_grade}
                 placeholder="Class / Grade"

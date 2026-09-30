@@ -9,7 +9,6 @@ import {
   GraduationCap,
   HelpCircle,
   Landmark,
-  Wallet,
   Maximize2,
   Minus,
   RotateCw,
@@ -17,24 +16,9 @@ import {
 } from "lucide-react";
 
 import type { DimSession, MinisterFilters } from "../types";
-import {
-  canonicalState,
-  loadRefinedFile,
-  loadRefinedScopedRows,
-  scopeDepthForLocation,
-} from "../utils/refinedPageData";
-import {
-  LOAN_TREND_SESSIONS,
-  POLICY_IMPACT_SESSIONS,
-  TRANSITION_SESSIONS,
-  filterRowsBySessionWindow,
-} from "../utils/sessionWindows";
-import {
-  canUseCanonicalPolicyMatriculation,
-  filterCanonicalTransitionRows,
-  sumCanonicalTransitionMetrics,
-  type CanonicalTransitionRow,
-} from "../utils/canonicalTransitionMetrics";
+import { canonicalState } from "../utils/refinedPageData";
+import { POLICY_IMPACT_SESSIONS } from "../utils/sessionWindows";
+import { loadCSV } from "../utils/loadCSV";
 
 type PolicyImpactRow = {
   session: string;
@@ -52,11 +36,10 @@ type PolicyImpactRow = {
   matriculated_count: number;
 };
 
-type PolicyLoanRow = {
-  session: string;
-  zone: string;
-  state: string;
-  lga: string;
+type GhanaPolicyImpactRow = {
+  academic_year: string;
+  region: string;
+  district: string;
   institution_type: string;
   tertiary_institution: string;
   gender: string;
@@ -64,9 +47,8 @@ type PolicyLoanRow = {
   programme_cluster: string;
   discipline_group: string;
   programme: string;
-  loan_applications: number;
-  loan_approved: number;
-  loan_disbursed: number;
+  admitted_count: number;
+  matriculated_count: number;
 };
 
 type PlotPointEvent = Readonly<PlotMouseEvent>;
@@ -81,7 +63,6 @@ type MetricCard = {
   label: string;
   value: number;
   delta: number | null;
-  empty?: boolean;
   accent: string;
   bg: string;
   icon: ReactNode;
@@ -123,10 +104,7 @@ type ChartKey =
   | "lowestStemmInstitutions"
   | "topNonStemmInstitutions"
   | "lowestNonStemmInstitutions"
-  | "loanTrend"
-  | "stemmNonStemmTrend"
-  | "loanInstitution"
-  | "loanDiscipline";
+  | "stemmNonStemmTrend";
 
 type ExpandState = { key: ChartKey; title: string } | null;
 
@@ -246,10 +224,6 @@ function cleanInstitutionLabel(label: string): string {
   return cleaned.replace(/\s{2,}/g, " ").replace(/\s+,/g, ",").trim();
 }
 
-function stateLabelsForZone(zone: string): string[] {
-  return STATE_SOURCE_NAMES.filter((state) => !zone || STATE_ZONE_MAP[state] === zone).sort((left, right) => comparePolicyLabels(left, right, "state"));
-}
-
 function sortPolicyRows<T extends { label: string }>(
   rows: T[],
   sortMode: SortMode,
@@ -300,10 +274,10 @@ function titleGrandTotal(label: string, value: number): string {
 export const POLICY_IMPACT_SECTIONS = [
   { id: "policy-impact-kpi", label: "KPI Cards" },
   { id: "policy-impact-mix", label: "Programme Mix" },
-  { id: "policy-impact-breakdown", label: "Breakdown Analysis" },
-  { id: "policy-impact-rankings", label: "Institution Rankings" },
+  { id: "policy-impact-geographic", label: "Geographic Breakdown" },
+  { id: "policy-impact-programmes", label: "Discipline & Programme" },
+  { id: "policy-impact-institutions", label: "Institution Analysis" },
   { id: "policy-impact-trends", label: "Trend Analysis" },
-  { id: "policy-impact-loans", label: "Student Loan Support" },
 ] as const;
 
 const COLORS = {
@@ -321,8 +295,6 @@ const COLORS = {
   line2: "#0891b2",
   admitted: "#16a34a",
   matriculated: "#7c3aed",
-  applications: "#2563eb",
-  disbursed: "#f97316",
   grid: "rgba(15,23,42,0.10)",
   text: "#0f172a",
   sub: "#64748b",
@@ -330,24 +302,21 @@ const COLORS = {
 };
 
 const CHART_HELP: Record<ChartKey, string> = {
-  mix: "Programme Mix shows the share of STEMM versus Non-STEMM students in the current view. When the Admitted toggle is off it shows matriculated students, and when it is on it shows admitted students.",
-  zone: "This chart starts at Zone level and drills through State to LGA. LGA is the final visible drill level, so clicking the final level will not drill into Institution or School.",
-  state: "This chart starts at State level and drills to LGA. LGA is the final visible drill level, so clicking the final level will not drill into Institution or School.",
-  gender: "This grouped bar chart compares male and female students across STEMM and Non-STEMM in the selected stage.",
-  disciplineMix: "This donut chart shows matriculated students by discipline family. All STEMM disciplines are combined into one STEMM slice, while Non-STEMM is grouped into ART, Social Sciences, and Education.",
-  topMatriculatedCourses: "This ranked horizontal bar chart shows top courses by matriculated students in the selected session and filters. Each course inherits the color of its discipline family from the discipline donut chart beside it.",
-  topStemmCourses: "This ranking chart shows the ten STEMM programmes with the highest learner volume in the current stage and filter context.",
-  lowestStemmCourses: "This ranking chart shows the ten STEMM programmes with the lowest learner volume in the current stage and filter context.",
-  topNonStemmCourses: "This ranking chart shows the ten Non-STEMM programmes with the highest learner volume in the current stage and filter context.",
-  lowestNonStemmCourses: "This ranking chart shows the ten Non-STEMM programmes with the lowest learner volume in the current stage and filter context.",
+  mix: "Programme Mix shows the share of STEM versus Non-STEM matriculated students in the current view.",
+  zone: "This chart compares STEM and Non-STEM matriculation by region. Select a region to drill into its districts.",
+  state: "This chart compares STEM and Non-STEM matriculation across districts in the selected filters.",
+  gender: "This grouped bar chart compares male and female matriculated students across STEM and Non-STEM programmes.",
+  disciplineMix: "This donut chart shows matriculated students across Ghana's tertiary discipline groups.",
+  topMatriculatedCourses: "This ranked horizontal bar chart shows the ten programmes with the highest matriculation in the selected filters.",
+  topStemmCourses: "This ranking chart shows the ten STEM programmes with the highest matriculation.",
+  lowestStemmCourses: "This ranking chart shows the ten STEM programmes with the lowest matriculation.",
+  topNonStemmCourses: "This ranking chart shows the ten Non-STEM programmes with the highest matriculation.",
+  lowestNonStemmCourses: "This ranking chart shows the ten Non-STEM programmes with the lowest matriculation.",
   topStemmInstitutions: "This chart ranks the top institutions by matriculated students for the selected session and filters.",
   lowestStemmInstitutions: "This chart ranks the lowest institutions by matriculated students for the selected session and filters.",
-  topNonStemmInstitutions: "This chart ranks the institutions with the highest Non-STEMM learner volume in the current stage.",
-  lowestNonStemmInstitutions: "This chart ranks the institutions with the lowest Non-STEMM learner volume in the current stage.",
-  stemmNonStemmTrend: "This trend chart shows STEMM and Non-STEMM matriculated students side by side from 2021/2022 onward so the recent tertiary intake pattern is easier to compare.",
-  loanTrend: "This vertical grouped bar chart compares loan applications and loans disbursed by academic session, using the same style as the institution-type loan chart.",
-  loanInstitution: "This chart shows how approved and disbursed student loans are distributed across institution types.",
-  loanDiscipline: "This chart shows how approved and disbursed student loans are distributed across discipline groups.",
+  topNonStemmInstitutions: "This chart ranks institutions with the highest Non-STEM matriculation.",
+  lowestNonStemmInstitutions: "This chart ranks institutions with the lowest Non-STEM matriculation.",
+  stemmNonStemmTrend: "This trend chart compares STEM and Non-STEM matriculation across the available academic years.",
 };
 
 function safeNum(value: unknown): number {
@@ -356,7 +325,7 @@ function safeNum(value: unknown): number {
 }
 
 function fmtInt(value: number): string {
-  return new Intl.NumberFormat("en-NG", { maximumFractionDigits: 0 }).format(Math.round(value));
+  return new Intl.NumberFormat("en-GH", { maximumFractionDigits: 0 }).format(Math.round(value));
 }
 
 function fmtPct(value: number): string {
@@ -370,53 +339,44 @@ function percentDelta(current: number, previous: number): number | null {
 }
 
 function normaliseDisciplineGroup(value: string): string {
-  const cleaned = value.trim();
-  switch (cleaned) {
-    case "Arts":
-    case "Arts / Humanities":
-      return "ART";
-    case "Business / Administration / Law":
-    case "Communication / Media":
-    case "Languages":
-      return "Social Sciences";
-    default:
-      return cleaned;
-  }
+  return value.trim();
 }
 
 function getPolicyDisciplineBucket(row: Pick<PolicyImpactRow, "programme_cluster" | "discipline_group">): string {
-  return row.programme_cluster === "STEMM" ? "STEMM" : normaliseDisciplineGroup(row.discipline_group);
+  return normaliseDisciplineGroup(row.discipline_group);
 }
 
 const DISCIPLINE_ORDER = [
-  "STEMM",
-  "ART",
-  "Social Sciences",
+  "Agriculture & Applied Sciences",
+  "Arts & Humanities",
+  "Business & Administration",
+  "Communication & Media",
   "Education",
-] as const;
-
-const LOAN_DISCIPLINE_ORDER = [
+  "Engineering & Technology",
+  "Health & Medical Sciences",
+  "ICT / Computing",
+  "Law",
+  "Mathematics & Statistics",
   "Science",
-  "Technology / ICT",
-  "Engineering",
-  "Mathematics / Statistics",
-  "Medicine / Health Sciences",
-  "ART",
   "Social Sciences",
-  "Education",
 ] as const;
 
 function disciplineColor(label: string): string {
   switch (label) {
-    case "STEMM":
+    case "Agriculture & Applied Sciences":
     case "Science":
-    case "Technology / ICT":
-    case "Engineering":
-    case "Mathematics / Statistics":
-    case "Medicine / Health Sciences":
+    case "Engineering & Technology":
+    case "Health & Medical Sciences":
+    case "ICT / Computing":
+    case "Mathematics & Statistics":
       return COLORS.stemm;
-    case "ART":
+    case "Arts & Humanities":
       return COLORS.artsHumanities;
+    case "Business & Administration":
+    case "Law":
+      return COLORS.businessLaw;
+    case "Communication & Media":
+      return COLORS.communicationMedia;
     case "Social Sciences":
       return COLORS.socialSciences;
     case "Education":
@@ -481,7 +441,7 @@ function buildHorizontalStackedChart(
       {
         type: "bar",
         orientation: "h",
-        name: "STEMM",
+        name: "STEM",
         y: displayLabels,
         x: stemmVisualValues,
         text: stemmValues.map((value) => (value > 0 ? fmtInt(value) : "")),
@@ -493,12 +453,12 @@ function buildHorizontalStackedChart(
         cliponaxis: false,
         marker: { color: COLORS.stemm, line: { width: 0 } },
         customdata: sorted.map((row, index) => [sourceLabels[index], fullDisplayLabels[index], row.stemm]),
-        hovertemplate: `<b>%{customdata[1]}</b><br>STEMM ${displayMetricLabel}: %{customdata[2]:,.0f}<extra></extra>`,
+        hovertemplate: `<b>%{customdata[1]}</b><br>STEM ${displayMetricLabel}: %{customdata[2]:,.0f}<extra></extra>`,
       },
       {
         type: "bar",
         orientation: "h",
-        name: "Non-STEMM",
+        name: "Non-STEM",
         y: displayLabels,
         x: nonStemmVisualValues,
         text: nonStemmValues.map((value) => (value > 0 ? fmtInt(value) : "")),
@@ -510,7 +470,7 @@ function buildHorizontalStackedChart(
         cliponaxis: false,
         marker: { color: COLORS.nonStemm, line: { width: 0 } },
         customdata: sorted.map((row, index) => [sourceLabels[index], fullDisplayLabels[index], row.nonStemm]),
-        hovertemplate: `<b>%{customdata[1]}</b><br>Non-STEMM ${displayMetricLabel}: %{customdata[2]:,.0f}<extra></extra>`,
+        hovertemplate: `<b>%{customdata[1]}</b><br>Non-STEM ${displayMetricLabel}: %{customdata[2]:,.0f}<extra></extra>`,
       },
     ],
     layout: {
@@ -533,8 +493,8 @@ function buildHorizontalStackedChart(
       uirevision: `policy-${level}-${sortMode}-${displayLabels.join("|")}-${stemmValues.join("|")}-${nonStemmValues.join("|")}`,
     },
     fixedLegend: [
-      { label: "STEMM", color: COLORS.stemm },
-      { label: "Non-STEMM", color: COLORS.nonStemm },
+      { label: "STEM", color: COLORS.stemm },
+      { label: "Non-STEM", color: COLORS.nonStemm },
     ],
     scrollable: sorted.length > 10,
     scrollMaxHeight: 360,
@@ -635,13 +595,10 @@ function buildMultiColorRankedChart(rows: Array<RankedRow & { color: string; hov
 
 
 
-function buildChartTitle(base: string): string {
-  return `${base} — Matriculated`;
-}
-
 function displayPolicyDrillLevelName(level: "zone" | "state" | "lga"): string {
-  if (level === "lga") return "LGA";
-  return `${level.charAt(0).toUpperCase()}${level.slice(1)}`;
+  if (level === "lga") return "District";
+  if (level === "state") return "Region";
+  return "Region";
 }
 
 function AlphabeticalSortIcon() {
@@ -810,15 +767,11 @@ function KpiCard({ item, previousSessionLabel }: { item: MetricCard; previousSes
           </button>
         </div>
         <div className="mt-2.5 text-[26px] font-bold leading-none tracking-tight text-slate-900 tabular-nums">
-          {item.empty ? "—" : item.suffix === "%" ? fmtPct(item.value) : fmtInt(item.value)}
+          {item.suffix === "%" ? fmtPct(item.value) : fmtInt(item.value)}
           {item.suffix === "%" ? null : null}
         </div>
         <div className="mt-1 flex items-center gap-1.5">
-          {item.empty ? (
-            <span className="text-[10px] text-slate-400">
-              No loan data for selected session
-            </span>
-          ) : item.delta == null ? (
+          {item.delta == null ? (
             <span className="text-[10px] text-slate-400">
               {previousSessionLabel ? `No data for ${previousSessionLabel}` : "No prior session"}
             </span>
@@ -905,6 +858,7 @@ function ChartCard({
       })
       .join("::"),
   ].join("__");
+  const plotHeight = Math.max(280, Number(bundle.layout.height ?? 320));
 
   return (
     <div className="relative overflow-visible rounded-xl border border-slate-200 bg-white shadow-sm">
@@ -972,7 +926,7 @@ function ChartCard({
               layout={{ ...bundle.layout, showlegend: bundle.fixedLegend?.length ? false : bundle.layout.showlegend }}
               config={bundle.config ?? { displayModeBar: false, responsive: true }}
               useResizeHandler
-              style={{ display: "block", width: "100%", height: "100%" }}
+              style={{ display: "block", width: "100%", height: `${plotHeight}px` }}
               onClick={onPlotClick}
             />
           </div>
@@ -983,7 +937,7 @@ function ChartCard({
             layout={{ ...bundle.layout, showlegend: bundle.fixedLegend?.length ? false : bundle.layout.showlegend }}
             config={bundle.config ?? { displayModeBar: false, responsive: true }}
             useResizeHandler
-            style={{ display: "block", width: "100%", height: "100%" }}
+            style={{ display: "block", width: "100%", height: `${plotHeight}px` }}
             onClick={onPlotClick}
           />
         )}
@@ -1005,8 +959,6 @@ export default function PolicyImpactDashboard({
   disabilityMode: boolean;
 }) {
   const [rows, setRows] = useState<PolicyImpactRow[]>([]);
-  const [loanRows, setLoanRows] = useState<PolicyLoanRow[]>([]);
-  const [canonicalTransitionRows, setCanonicalTransitionRows] = useState<CanonicalTransitionRow[]>([]);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
   const [zoneDrill, setZoneDrill] = useState<DrillState>({});
@@ -1020,13 +972,24 @@ export default function PolicyImpactDashboard({
       try {
         setLoading(true);
         setError(null);
-        const [tertiaryData, loansData] = await Promise.all([
-          loadRefinedFile<PolicyImpactRow>("pages/policy_impact/policy_programme.csv"),
-          loadRefinedFile<PolicyLoanRow>("pages/policy_impact/policy_loans_programme.csv"),
-        ]);
+        const sourceRows = await loadCSV<GhanaPolicyImpactRow>("/data/fact/fact_policy_impact_tertiary.csv");
+        const tertiaryData: PolicyImpactRow[] = sourceRows.map((row) => ({
+          session: row.academic_year,
+          zone: "",
+          state: row.region,
+          lga: row.district,
+          institution_type: row.institution_type,
+          tertiary_institution: row.tertiary_institution,
+          gender: row.gender,
+          disability: row.disability === "Yes" ? "Disabled" : "Not Disabled",
+          programme_cluster: row.programme_cluster,
+          discipline_group: row.discipline_group,
+          programme: row.programme,
+          admitted_count: safeNum(row.admitted_count),
+          matriculated_count: safeNum(row.matriculated_count),
+        }));
         if (!mounted) return;
-        setRows(filterRowsBySessionWindow(tertiaryData, POLICY_IMPACT_SESSIONS).filter((row) => !isInternationalZone(row.zone)));
-        setLoanRows(filterRowsBySessionWindow(loansData, POLICY_IMPACT_SESSIONS).filter((row) => !isInternationalZone(row.zone)));
+        setRows(tertiaryData);
       } catch (err) {
         if (!mounted) return;
         setError(err instanceof Error ? err.message : "Failed to load policy impact data");
@@ -1038,31 +1001,6 @@ export default function PolicyImpactDashboard({
       mounted = false;
     };
   }, []);
-
-  useEffect(() => {
-    let mounted = true;
-    (async () => {
-      try {
-        const depth = scopeDepthForLocation(filters);
-        const transitionRows = await loadRefinedScopedRows<CanonicalTransitionRow>("transition_direct", filters.state, depth);
-        if (!mounted) return;
-        setCanonicalTransitionRows(filterRowsBySessionWindow(transitionRows, TRANSITION_SESSIONS));
-      } catch {
-        if (!mounted) return;
-        setCanonicalTransitionRows([]);
-      }
-    })();
-    return () => {
-      mounted = false;
-    };
-  }, [filters.state, filters.lga, filters.ward, filters.school]);
-
-  useEffect(() => {
-    if (!filters.state) return;
-    const matchedZone = zoneForState(filters.state);
-    if (!matchedZone || filters.zone === matchedZone) return;
-    setFilters((previous) => ({ ...previous, zone: matchedZone }));
-  }, [filters.state, filters.zone, setFilters]);
 
   // Reset drills only when non-location filters change (session, gender, etc.)
   // Location filter changes come FROM drills, so including them would cause a loop.
@@ -1196,109 +1134,40 @@ export default function PolicyImpactDashboard({
     });
   }, [rows, filters, disabilityMode, previousSession]);
 
-  const filteredLoanRows = useMemo(
-    () =>
-      loanRows.filter((row) => {
-        if (filters.session && row.session !== filters.session) return false;
-        if (filters.zone && row.zone !== filters.zone) return false;
-        if (filters.state && canonicalState(row.state) !== canonicalState(filters.state)) return false;
-        if (filters.lga && row.lga !== filters.lga) return false;
-        if (filters.gender && row.gender !== filters.gender) return false;
-        if (filters.institution_type && row.institution_type !== filters.institution_type) return false;
-        if (filters.tertiary_institution && row.tertiary_institution !== filters.tertiary_institution) return false;
-        if (filters.programme_cluster && row.programme_cluster !== filters.programme_cluster) return false;
-        if (filters.discipline_group && normaliseDisciplineGroup(row.discipline_group) !== filters.discipline_group) return false;
-        if (filters.programme && row.programme !== filters.programme) return false;
-        if (!normaliseDisability(disabilityMode, row.disability)) return false;
-        return true;
-      }),
-    [loanRows, filters, disabilityMode],
-  );
-
-  const previousLoanRows = useMemo(() => {
-    if (!previousSession) return [] as PolicyLoanRow[];
-    return loanRows.filter((row) => {
-      if (row.session !== previousSession) return false;
-      if (filters.zone && row.zone !== filters.zone) return false;
-      if (filters.state && canonicalState(row.state) !== canonicalState(filters.state)) return false;
-      if (filters.lga && row.lga !== filters.lga) return false;
-      if (filters.gender && row.gender !== filters.gender) return false;
-      if (filters.institution_type && row.institution_type !== filters.institution_type) return false;
-      if (filters.tertiary_institution && row.tertiary_institution !== filters.tertiary_institution) return false;
-      if (filters.programme_cluster && row.programme_cluster !== filters.programme_cluster) return false;
-      if (filters.discipline_group && normaliseDisciplineGroup(row.discipline_group) !== filters.discipline_group) return false;
-      if (filters.programme && row.programme !== filters.programme) return false;
-      if (!normaliseDisability(disabilityMode, row.disability)) return false;
-      return true;
-    });
-  }, [loanRows, filters, disabilityMode, previousSession]);
-
   const currentMetricLabel = "Matriculated";
   const currentValue = (row: PolicyImpactRow) => safeNum(row.matriculated_count);
 
   const totals = useMemo(() => {
-    const totalAdmitted = rows
-      .filter((row) => {
-        if (filters.session && row.session !== filters.session) return false;
-        if (filters.zone && row.zone !== filters.zone) return false;
-        if (filters.state && canonicalState(row.state) !== canonicalState(filters.state)) return false;
-        if (filters.lga && row.lga !== filters.lga) return false;
-        if (filters.gender && row.gender !== filters.gender) return false;
-        if (filters.institution_type && row.institution_type !== filters.institution_type) return false;
-        if (filters.tertiary_institution && row.tertiary_institution !== filters.tertiary_institution) return false;
-        if (filters.programme_cluster && row.programme_cluster !== filters.programme_cluster) return false;
-        if (filters.discipline_group && normaliseDisciplineGroup(row.discipline_group) !== filters.discipline_group) return false;
-        if (filters.programme && row.programme !== filters.programme) return false;
-        if (!normaliseDisability(disabilityMode, row.disability)) return false;
-        return true;
-      })
-      .reduce((sum, row) => sum + safeNum(row.admitted_count), 0);
+    const totalAdmitted = filteredRows.reduce((sum, row) => sum + safeNum(row.admitted_count), 0);
     const policyMatriculated = filteredRows.reduce((sum, row) => sum + safeNum(row.matriculated_count), 0);
-    const useCanonical = canUseCanonicalPolicyMatriculation(filters);
-    const canonicalCurrent = useCanonical
-      ? sumCanonicalTransitionMetrics(filterCanonicalTransitionRows(canonicalTransitionRows, filters, disabilityMode))
-      : { admitted: 0, matriculated: 0 };
-    const canonicalPrevious = useCanonical && previousSession
-      ? sumCanonicalTransitionMetrics(filterCanonicalTransitionRows(canonicalTransitionRows, { ...filters, session: previousSession }, disabilityMode))
-      : { admitted: 0, matriculated: 0 };
-    const totalMatriculated = canonicalCurrent.matriculated || policyMatriculated;
-    const matriculationScale = policyMatriculated > 0 ? totalMatriculated / policyMatriculated : 1;
-    const rawStemmValue = filteredRows.filter((row) => row.programme_cluster === "STEMM").reduce((sum, row) => sum + currentValue(row), 0);
-    const rawNonStemmValue = filteredRows.filter((row) => row.programme_cluster === "Non-STEMM").reduce((sum, row) => sum + currentValue(row), 0);
-    const stemmValue = Math.round(rawStemmValue * matriculationScale);
-    const nonStemmValue = totalMatriculated > 0
-      ? Math.max(0, totalMatriculated - stemmValue)
-      : Math.round(rawNonStemmValue * matriculationScale);
+    const totalMatriculated = policyMatriculated;
+    const rawStemmValue = filteredRows.filter((row) => row.programme_cluster === "STEM").reduce((sum, row) => sum + currentValue(row), 0);
+    const rawNonStemmValue = filteredRows.filter((row) => row.programme_cluster === "Non-STEM").reduce((sum, row) => sum + currentValue(row), 0);
+    const stemmValue = rawStemmValue;
+    const nonStemmValue = rawNonStemmValue;
     const totalStage = stemmValue + nonStemmValue;
     const previousAdmitted = previousRows.reduce((sum, row) => sum + safeNum(row.admitted_count), 0);
-    const previousPolicyMatriculated = previousRows.reduce((sum, row) => sum + safeNum(row.matriculated_count), 0);
-    const previousMatriculated = canonicalPrevious.matriculated || previousPolicyMatriculated;
-    const displayAdmitted = canonicalCurrent.admitted || totalAdmitted;
-    const displayPreviousAdmitted = canonicalPrevious.admitted || previousAdmitted;
-    const prevStemmValue = previousRows.filter((row) => row.programme_cluster === "STEMM").reduce((sum, row) => sum + currentValue(row), 0);
-    const prevNonStemmValue = previousRows.filter((row) => row.programme_cluster === "Non-STEMM").reduce((sum, row) => sum + currentValue(row), 0);
+    const previousMatriculated = previousRows.reduce((sum, row) => sum + safeNum(row.matriculated_count), 0);
+    const prevStemmValue = previousRows.filter((row) => row.programme_cluster === "STEM").reduce((sum, row) => sum + currentValue(row), 0);
+    const prevNonStemmValue = previousRows.filter((row) => row.programme_cluster === "Non-STEM").reduce((sum, row) => sum + currentValue(row), 0);
     const prevStage = prevStemmValue + prevNonStemmValue;
-    const totalLoansDisbursed = filteredLoanRows.reduce((sum, row) => sum + safeNum(row.loan_disbursed), 0);
-    const totalLoanApplications = filteredLoanRows.reduce((sum, row) => sum + safeNum(row.loan_applications), 0);
-    const totalLoansApproved = filteredLoanRows.reduce((sum, row) => sum + safeNum(row.loan_approved), 0);
-    const previousLoansDisbursed = previousLoanRows.reduce((sum, row) => sum + safeNum(row.loan_disbursed), 0);
+    const totalInstitutions = new Set(filteredRows.map((row) => row.tertiary_institution).filter(Boolean)).size;
+    const previousInstitutions = new Set(previousRows.map((row) => row.tertiary_institution).filter(Boolean)).size;
     return {
-      totalAdmitted: displayAdmitted,
+      totalAdmitted,
       totalMatriculated,
-      totalLoansDisbursed,
-      totalLoanApplications,
-      totalLoansApproved,
+      totalInstitutions,
       stemmValue,
       nonStemmValue,
       stemmShare: totalStage ? (stemmValue / totalStage) * 100 : 0,
       nonStemmShare: totalStage ? (nonStemmValue / totalStage) * 100 : 0,
-      totalAdmittedDelta: percentDelta(displayAdmitted, displayPreviousAdmitted),
+      totalAdmittedDelta: percentDelta(totalAdmitted, previousAdmitted),
       totalMatriculatedDelta: percentDelta(totalMatriculated, previousMatriculated),
-      totalLoansDisbursedDelta: percentDelta(totalLoansDisbursed, previousLoansDisbursed),
+      totalInstitutionsDelta: percentDelta(totalInstitutions, previousInstitutions),
       stemmShareDelta: percentDelta(totalStage ? (stemmValue / totalStage) * 100 : 0, prevStage ? (prevStemmValue / prevStage) * 100 : 0),
       nonStemmShareDelta: percentDelta(totalStage ? (nonStemmValue / totalStage) * 100 : 0, prevStage ? (prevNonStemmValue / prevStage) * 100 : 0),
     };
-  }, [rows, filteredRows, previousRows, filteredLoanRows, previousLoanRows, filters, disabilityMode, canonicalTransitionRows, previousSession]);
+  }, [filteredRows, previousRows]);
 
   const metricCards = useMemo<MetricCard[]>(() => [
     {
@@ -1315,49 +1184,47 @@ export default function PolicyImpactDashboard({
       ],
     },
     {
-      label: "STEMM Share",
+      label: "STEM Share",
       value: totals.stemmShare,
       delta: totals.stemmShareDelta,
       accent: "#16a34a",
       bg: "#dcfce7",
       icon: <BookOpen className="h-5 w-5" />,
-      help: "Share of matriculated students in STEMM programmes.",
+      help: "Share of matriculated students in STEM programmes.",
       suffix: "%",
       breakdown: [
-        { label: "STEMM Students", value: fmtInt(totals.stemmValue) },
+        { label: "STEM Students", value: fmtInt(totals.stemmValue) },
         { label: "Total Matriculated", value: fmtInt(totals.totalMatriculated) },
       ],
     },
     {
-      label: "Non-STEMM Share",
+      label: "Non-STEM Share",
       value: totals.nonStemmShare,
       delta: totals.nonStemmShareDelta,
       accent: "#f59e0b",
       bg: "#fef3c7",
       icon: <Landmark className="h-5 w-5" />,
-      help: "Share of matriculated students in Non-STEMM programmes.",
+      help: "Share of matriculated students in Non-STEM programmes.",
       suffix: "%",
       breakdown: [
-        { label: "Non-STEMM Students", value: fmtInt(totals.nonStemmValue) },
+        { label: "Non-STEM Students", value: fmtInt(totals.nonStemmValue) },
         { label: "Total Matriculated", value: fmtInt(totals.totalMatriculated) },
       ],
     },
     {
-      label: "Number of Loans Disbursed",
-      value: totals.totalLoansDisbursed,
-      delta: filteredLoanRows.length ? totals.totalLoansDisbursedDelta : null,
-      empty: filteredLoanRows.length === 0,
+      label: "Total Tertiary Institutions",
+      value: totals.totalInstitutions,
+      delta: totals.totalInstitutionsDelta,
       accent: "#0f766e",
       bg: "#ccfbf1",
-      icon: <Wallet className="h-5 w-5" />,
-      help: "Total student loans disbursed within the selected filters and session.",
+      icon: <Landmark className="h-5 w-5" />,
+      help: "Number of tertiary institutions represented within the selected filters.",
       breakdown: [
-        { label: "Applications", value: fmtInt(totals.totalLoanApplications) },
-        { label: "Approved", value: fmtInt(totals.totalLoansApproved) },
-        { label: "Disbursed", value: fmtInt(totals.totalLoansDisbursed) },
+        { label: "Institutions", value: fmtInt(totals.totalInstitutions) },
+        { label: "Institution Types", value: fmtInt(new Set(filteredRows.map((row) => row.institution_type).filter(Boolean)).size) },
       ],
     },
-  ], [totals, filteredLoanRows.length]);
+  ], [totals, filteredRows]);
 
   const rawFilteredMatriculatedTotal = useMemo(
     () => filteredRows.reduce((sum, row) => sum + currentValue(row), 0),
@@ -1396,25 +1263,14 @@ export default function PolicyImpactDashboard({
     source.forEach((row) => {
       const key = keyGetter(row);
       const entry = map.get(key) ?? { stemm: 0, nonStemm: 0 };
-      if (row.programme_cluster === "STEMM") entry.stemm += currentValue(row);
+      if (row.programme_cluster === "STEM") entry.stemm += currentValue(row);
       else entry.nonStemm += currentValue(row);
       map.set(key, entry);
     });
     return [...map.entries()].map(([key, value]) => ({ key, stemm: value.stemm, nonStemm: value.nonStemm }));
   };
 
-  const includeMissingStates = (
-    sourceRows: Array<{ label: string; stemm: number; nonStemm: number }>,
-    zone: string,
-  ): Array<{ label: string; stemm: number; nonStemm: number }> => {
-    const map = new Map(sourceRows.map((row) => [sourcePolicyLabel(row.label), { ...row, label: sourcePolicyLabel(row.label) }]));
-    stateLabelsForZone(zone).forEach((state) => {
-      if (!map.has(state)) map.set(state, { label: state, stemm: 0, nonStemm: 0 });
-    });
-    return [...map.values()];
-  };
-
-  // Zone chart: starts from drillBaseRows, scopes by drill path only
+  // Region chart starts nationally and drills into districts.
   const zoneScopedRows = useMemo(() => {
     return drillBaseRows.filter((row) => {
       if (effectiveZoneDrill.zone && row.zone !== effectiveZoneDrill.zone) return false;
@@ -1424,7 +1280,7 @@ export default function PolicyImpactDashboard({
     });
   }, [drillBaseRows, effectiveZoneDrill]);
 
-  // State chart: starts from drillBaseRows, scopes by stateDrill path only
+  // District chart follows the selected region when one is active.
   const stateScopedRows = useMemo(() => {
     return drillBaseRows.filter((row) => {
       if (effectiveStateDrill.zone && row.zone !== effectiveStateDrill.zone) return false;
@@ -1434,39 +1290,25 @@ export default function PolicyImpactDashboard({
     });
   }, [drillBaseRows, effectiveStateDrill]);
 
-  const zoneLevel = effectiveZoneDrill.state ? "lga" : effectiveZoneDrill.zone ? "state" : "zone";
-  const stateLevel = effectiveStateDrill.state ? "lga" : "state";
+  const zoneLevel = effectiveZoneDrill.state ? "lga" : "state";
+  const stateLevel = "lga" as const;
 
   const zoneRows = useMemo(() => {
     let rows: Array<{ label: string; stemm: number; nonStemm: number }>;
-    if (zoneLevel === "zone") {
-      rows = groupedBy(drillBaseRows.filter((row) => !isInternationalZone(row.zone)), (row) => row.zone)
+    if (zoneLevel === "state") {
+      rows = groupedBy(zoneScopedRows, (row) => row.state)
         .map((row) => ({ label: row.key, stemm: row.stemm, nonStemm: row.nonStemm }));
-    } else if (zoneLevel === "state") {
-      const rowsForState = groupedBy(zoneScopedRows, (row) => sourcePolicyLabel(row.state))
-        .map((row) => ({ label: row.key, stemm: row.stemm, nonStemm: row.nonStemm }));
-      rows = includeMissingStates(rowsForState, effectiveZoneDrill.zone ?? "");
-    } else if (zoneLevel === "lga") {
-      rows = groupedBy(zoneScopedRows, (row) => row.lga).map((row) => ({ label: row.key, stemm: row.stemm, nonStemm: row.nonStemm }));
     } else {
-      rows = groupedBy(zoneScopedRows, (row) => row.tertiary_institution).map((row) => ({ label: row.key, stemm: row.stemm, nonStemm: row.nonStemm }));
+      rows = groupedBy(zoneScopedRows, (row) => row.lga).map((row) => ({ label: row.key, stemm: row.stemm, nonStemm: row.nonStemm }));
     }
     return scaleStackRows(rows, totals.totalMatriculated);
-  }, [drillBaseRows, zoneScopedRows, zoneLevel, effectiveZoneDrill.zone, matriculatedDisplayScale, totals.totalMatriculated]);
+  }, [zoneScopedRows, zoneLevel, matriculatedDisplayScale, totals.totalMatriculated]);
 
   const stateRows = useMemo(() => {
     let rows: Array<{ label: string; stemm: number; nonStemm: number }>;
-    if (stateLevel === "state") {
-      const rowsForState = groupedBy(drillBaseRows, (row) => sourcePolicyLabel(row.state))
-        .map((row) => ({ label: row.key, stemm: row.stemm, nonStemm: row.nonStemm }));
-      rows = includeMissingStates(rowsForState, filters.zone || "");
-    } else if (stateLevel === "lga") {
-      rows = groupedBy(stateScopedRows, (row) => row.lga).map((row) => ({ label: row.key, stemm: row.stemm, nonStemm: row.nonStemm }));
-    } else {
-      rows = groupedBy(stateScopedRows, (row) => row.tertiary_institution).map((row) => ({ label: row.key, stemm: row.stemm, nonStemm: row.nonStemm }));
-    }
+    rows = groupedBy(stateScopedRows, (row) => row.lga).map((row) => ({ label: row.key, stemm: row.stemm, nonStemm: row.nonStemm }));
     return scaleStackRows(rows, totals.totalMatriculated);
-  }, [drillBaseRows, stateScopedRows, stateLevel, filters.zone, matriculatedDisplayScale, totals.totalMatriculated]);
+  }, [stateScopedRows, matriculatedDisplayScale, totals.totalMatriculated]);
 
   const programmeMixBundle = useMemo<ChartBundle>(() => {
     const stemm = totals.stemmValue;
@@ -1480,15 +1322,15 @@ export default function PolicyImpactDashboard({
       { type: "line", xref: "paper", yref: "paper", x0: 0.56, x1: 0.95, y0: 0.56, y1: 0.56, line: { color: "rgba(148,163,184,0.35)", width: 1 } },
     ];
     layout.annotations = [
-      { x: 0.56, y: 0.72, xref: "paper", yref: "paper", showarrow: false, xanchor: "left", text: `<span style="color:${COLORS.stemm}">●</span> STEMM`, font: { size: 12, color: COLORS.text } },
+      { x: 0.56, y: 0.72, xref: "paper", yref: "paper", showarrow: false, xanchor: "left", text: `<span style="color:${COLORS.stemm}">●</span> STEM`, font: { size: 12, color: COLORS.text } },
       { x: 0.95, y: 0.72, xref: "paper", yref: "paper", showarrow: false, xanchor: "right", align: "right", text: `<b>${fmtInt(stemm)}</b>`, font: { size: 12, color: COLORS.text } },
-      { x: 0.56, y: 0.39, xref: "paper", yref: "paper", showarrow: false, xanchor: "left", text: `<span style="color:${COLORS.nonStemm}">●</span> Non-STEMM`, font: { size: 12, color: COLORS.text } },
+      { x: 0.56, y: 0.39, xref: "paper", yref: "paper", showarrow: false, xanchor: "left", text: `<span style="color:${COLORS.nonStemm}">●</span> Non-STEM`, font: { size: 12, color: COLORS.text } },
       { x: 0.95, y: 0.39, xref: "paper", yref: "paper", showarrow: false, xanchor: "right", align: "right", text: `<b>${fmtInt(nonStemm)}</b>`, font: { size: 12, color: COLORS.text } },
     ];
     return {
       data: [{
         type: "pie",
-        labels: ["STEMM", "Non-STEMM"],
+        labels: ["STEM", "Non-STEM"],
         values: [stemm, nonStemm],
         hole: 0.62,
         sort: false,
@@ -1502,7 +1344,7 @@ export default function PolicyImpactDashboard({
         domain: { x: [0.02, 0.45], y: [0.08, 0.94] },
       }],
       layout,
-      fixedLegend: [{ label: "STEMM", color: COLORS.stemm }, { label: "Non-STEMM", color: COLORS.nonStemm }],
+      fixedLegend: [{ label: "STEM", color: COLORS.stemm }, { label: "Non-STEM", color: COLORS.nonStemm }],
       titleNote: titleGrandTotal("Matriculated Students", stemm + nonStemm),
     };
   }, [totals.stemmValue, totals.nonStemmValue]);
@@ -1528,10 +1370,10 @@ export default function PolicyImpactDashboard({
   );
 
   const genderBundle = useMemo<ChartBundle>(() => {
-    const rawMaleStemm = filteredRows.filter((row) => row.gender === "Male" && row.programme_cluster === "STEMM").reduce((sum, row) => sum + currentValue(row), 0);
-    const rawMaleNon = filteredRows.filter((row) => row.gender === "Male" && row.programme_cluster === "Non-STEMM").reduce((sum, row) => sum + currentValue(row), 0);
-    const rawFemaleStemm = filteredRows.filter((row) => row.gender === "Female" && row.programme_cluster === "STEMM").reduce((sum, row) => sum + currentValue(row), 0);
-    const rawFemaleNon = filteredRows.filter((row) => row.gender === "Female" && row.programme_cluster === "Non-STEMM").reduce((sum, row) => sum + currentValue(row), 0);
+    const rawMaleStemm = filteredRows.filter((row) => row.gender === "Male" && row.programme_cluster === "STEM").reduce((sum, row) => sum + currentValue(row), 0);
+    const rawMaleNon = filteredRows.filter((row) => row.gender === "Male" && row.programme_cluster === "Non-STEM").reduce((sum, row) => sum + currentValue(row), 0);
+    const rawFemaleStemm = filteredRows.filter((row) => row.gender === "Female" && row.programme_cluster === "STEM").reduce((sum, row) => sum + currentValue(row), 0);
+    const rawFemaleNon = filteredRows.filter((row) => row.gender === "Female" && row.programme_cluster === "Non-STEM").reduce((sum, row) => sum + currentValue(row), 0);
     const genderRows = scaleStackRows([
       { label: "Male", stemm: rawMaleStemm, nonStemm: rawMaleNon },
       { label: "Female", stemm: rawFemaleStemm, nonStemm: rawFemaleNon },
@@ -1543,11 +1385,11 @@ export default function PolicyImpactDashboard({
     const femaleNon = female?.nonStemm ?? 0;
     return {
       data: [
-        { type: "bar", name: "STEMM", x: ["Male", "Female"], y: [maleStemm, femaleStemm], text: [fmtInt(maleStemm), fmtInt(femaleStemm)], textposition: "inside", textangle: 0, insidetextanchor: "middle", textfont: { color: "white", size: 12 }, marker: { color: COLORS.stemm }, hovertemplate: "%{x}<br>STEMM: %{y:,}<extra></extra>" },
-        { type: "bar", name: "Non-STEMM", x: ["Male", "Female"], y: [maleNon, femaleNon], text: [fmtInt(maleNon), fmtInt(femaleNon)], textposition: "inside", textangle: 0, insidetextanchor: "middle", textfont: { color: "white", size: 12 }, marker: { color: COLORS.nonStemm }, hovertemplate: "%{x}<br>Non-STEMM: %{y:,}<extra></extra>" },
+        { type: "bar", name: "STEM", x: ["Male", "Female"], y: [maleStemm, femaleStemm], text: [fmtInt(maleStemm), fmtInt(femaleStemm)], textposition: "inside", textangle: 0, insidetextanchor: "middle", textfont: { color: "white", size: 12 }, marker: { color: COLORS.stemm }, hovertemplate: "%{x}<br>STEM: %{y:,}<extra></extra>" },
+        { type: "bar", name: "Non-STEM", x: ["Male", "Female"], y: [maleNon, femaleNon], text: [fmtInt(maleNon), fmtInt(femaleNon)], textposition: "inside", textangle: 0, insidetextanchor: "middle", textfont: { color: "white", size: 12 }, marker: { color: COLORS.nonStemm }, hovertemplate: "%{x}<br>Non-STEM: %{y:,}<extra></extra>" },
       ],
       layout: { ...baseLayout(300), barmode: "group", showlegend: false, margin: { l: 48, r: 18, t: 36, b: 48 }, yaxis: { ...baseLayout().yaxis, title: { text: `${currentMetricLabel} students` } } },
-      fixedLegend: [{ label: "STEMM", color: COLORS.stemm }, { label: "Non-STEMM", color: COLORS.nonStemm }],
+      fixedLegend: [{ label: "STEM", color: COLORS.stemm }, { label: "Non-STEM", color: COLORS.nonStemm }],
       titleNote: matriculatedGrandTotal,
     };
   }, [filteredRows, currentMetricLabel, matriculatedGrandTotal, matriculatedDisplayScale, totals.totalMatriculated]);
@@ -1638,7 +1480,7 @@ export default function PolicyImpactDashboard({
   }, [filteredRows, currentMetricLabel, matriculatedGrandTotal, matriculatedDisplayScale]);
 
   const topStemmCoursesBundle = useMemo(() => buildRankedChart(
-    [...filteredRows.filter((row) => row.programme_cluster === "STEMM").reduce((map, row) => {
+    [...filteredRows.filter((row) => row.programme_cluster === "STEM").reduce((map, row) => {
       map.set(row.programme, (map.get(row.programme) ?? 0) + displayMatriculatedValue(currentValue(row)));
       return map;
     }, new Map<string, number>()).entries()].map(([label, value]) => ({ label, value })),
@@ -1649,7 +1491,7 @@ export default function PolicyImpactDashboard({
   ), [filteredRows, currentMetricLabel, matriculatedGrandTotal, matriculatedDisplayScale]);
 
   const lowestStemmCoursesBundle = useMemo(() => buildRankedChart(
-    [...filteredRows.filter((row) => row.programme_cluster === "STEMM").reduce((map, row) => {
+    [...filteredRows.filter((row) => row.programme_cluster === "STEM").reduce((map, row) => {
       map.set(row.programme, (map.get(row.programme) ?? 0) + displayMatriculatedValue(currentValue(row)));
       return map;
     }, new Map<string, number>()).entries()].map(([label, value]) => ({ label, value })),
@@ -1661,7 +1503,7 @@ export default function PolicyImpactDashboard({
 
 
   const topNonStemmCoursesBundle = useMemo(() => buildRankedChart(
-    [...filteredRows.filter((row) => row.programme_cluster === "Non-STEMM").reduce((map, row) => {
+    [...filteredRows.filter((row) => row.programme_cluster === "Non-STEM").reduce((map, row) => {
       map.set(row.programme, (map.get(row.programme) ?? 0) + displayMatriculatedValue(currentValue(row)));
       return map;
     }, new Map<string, number>()).entries()].map(([label, value]) => ({ label, value })),
@@ -1672,7 +1514,7 @@ export default function PolicyImpactDashboard({
   ), [filteredRows, currentMetricLabel, matriculatedGrandTotal, matriculatedDisplayScale]);
 
   const lowestNonStemmCoursesBundle = useMemo(() => buildRankedChart(
-    [...filteredRows.filter((row) => row.programme_cluster === "Non-STEMM").reduce((map, row) => {
+    [...filteredRows.filter((row) => row.programme_cluster === "Non-STEM").reduce((map, row) => {
       map.set(row.programme, (map.get(row.programme) ?? 0) + displayMatriculatedValue(currentValue(row)));
       return map;
     }, new Map<string, number>()).entries()].map(([label, value]) => ({ label, value })),
@@ -1710,7 +1552,7 @@ export default function PolicyImpactDashboard({
   ), [institutionAdmissionRows, currentMetricLabel, matriculatedGrandTotal]);
 
   const topNonStemmInstitutionsBundle = useMemo(() => buildRankedChart(
-    groupedBy(filteredRows.filter((row) => row.programme_cluster === "Non-STEMM" && !/^Other\s.*Admission/i.test(String(row.tertiary_institution ?? "").trim())), (row) => cleanInstitutionLabel(row.tertiary_institution)).map((row) => ({ label: row.key, value: displayMatriculatedValue(row.nonStemm) })),
+    groupedBy(filteredRows.filter((row) => row.programme_cluster === "Non-STEM" && !/^Other\s.*Admission/i.test(String(row.tertiary_institution ?? "").trim())), (row) => cleanInstitutionLabel(row.tertiary_institution)).map((row) => ({ label: row.key, value: displayMatriculatedValue(row.nonStemm) })),
     COLORS.nonStemm,
     `${currentMetricLabel} students`,
     true,
@@ -1718,7 +1560,7 @@ export default function PolicyImpactDashboard({
   ), [filteredRows, currentMetricLabel, matriculatedGrandTotal, matriculatedDisplayScale]);
 
   const lowestNonStemmInstitutionsBundle = useMemo(() => buildRankedChart(
-    groupedBy(filteredRows.filter((row) => row.programme_cluster === "Non-STEMM" && !/^Other\s.*Admission/i.test(String(row.tertiary_institution ?? "").trim())), (row) => cleanInstitutionLabel(row.tertiary_institution)).map((row) => ({ label: row.key, value: displayMatriculatedValue(row.nonStemm) })),
+    groupedBy(filteredRows.filter((row) => row.programme_cluster === "Non-STEM" && !/^Other\s.*Admission/i.test(String(row.tertiary_institution ?? "").trim())), (row) => cleanInstitutionLabel(row.tertiary_institution)).map((row) => ({ label: row.key, value: displayMatriculatedValue(row.nonStemm) })),
     COLORS.nonStemm,
     `${currentMetricLabel} students`,
     false,
@@ -1727,24 +1569,12 @@ export default function PolicyImpactDashboard({
 
   const stemmNonStemmTrendBundle = useMemo<ChartBundle>(() => {
     const sessions = POLICY_IMPACT_SESSIONS.filter((session) => trendRows.some((row) => row.session === session));
-    const canScaleTrend = canUseCanonicalPolicyMatriculation(filters);
-    const scaledSessionValue = (session: string, value: number): number => {
-      if (!canScaleTrend) return value;
-      const rawSessionTotal = trendRows
-        .filter((row) => row.session === session)
-        .reduce((sum, row) => sum + safeNum(row.matriculated_count), 0);
-      const canonicalSessionTotal = sumCanonicalTransitionMetrics(
-        filterCanonicalTransitionRows(canonicalTransitionRows, { ...filters, session }, disabilityMode),
-      ).matriculated;
-      if (rawSessionTotal <= 0 || canonicalSessionTotal <= 0) return value;
-      return Math.round(value * (canonicalSessionTotal / rawSessionTotal));
-    };
-    const stemmMatric = sessions.map((session) => scaledSessionValue(session, trendRows
-      .filter((row) => row.session === session && row.programme_cluster === "STEMM")
-      .reduce((sum, row) => sum + safeNum(row.matriculated_count), 0)));
-    const nonStemmMatric = sessions.map((session) => scaledSessionValue(session, trendRows
-      .filter((row) => row.session === session && row.programme_cluster === "Non-STEMM")
-      .reduce((sum, row) => sum + safeNum(row.matriculated_count), 0)));
+    const stemmMatric = sessions.map((session) => trendRows
+      .filter((row) => row.session === session && row.programme_cluster === "STEM")
+      .reduce((sum, row) => sum + safeNum(row.matriculated_count), 0));
+    const nonStemmMatric = sessions.map((session) => trendRows
+      .filter((row) => row.session === session && row.programme_cluster === "Non-STEM")
+      .reduce((sum, row) => sum + safeNum(row.matriculated_count), 0));
     const allTrendValues = [...stemmMatric, ...nonStemmMatric].filter((value) => Number.isFinite(value));
     const trendMin = Math.min(...allTrendValues, 0);
     const trendMax = Math.max(...allTrendValues, 1);
@@ -1757,27 +1587,27 @@ export default function PolicyImpactDashboard({
         {
           type: "scatter",
           mode: "lines+markers",
-          name: "STEMM Matriculated",
+          name: "STEM Matriculated",
           x: sessions,
           y: stemmMatric,
           line: { color: COLORS.stemm, width: 3 },
           marker: { size: 8, symbol: "circle" },
-          hovertemplate: "%{x}<br>STEMM Matriculated: %{y:,}<extra></extra>",
+          hovertemplate: "%{x}<br>STEM Matriculated: %{y:,}<extra></extra>",
         },
         {
           type: "scatter",
           mode: "lines+markers",
-          name: "Non-STEMM Matriculated",
+          name: "Non-STEM Matriculated",
           x: sessions,
           y: nonStemmMatric,
           line: { color: COLORS.nonStemm, width: 3, dash: "dot" },
           marker: { size: 8, symbol: "diamond" },
-          hovertemplate: "%{x}<br>Non-STEMM Matriculated: %{y:,}<extra></extra>",
+          hovertemplate: "%{x}<br>Non-STEM Matriculated: %{y:,}<extra></extra>",
         },
         {
           type: "scatter",
           mode: "text",
-          name: "STEMM labels",
+          name: "STEM labels",
           x: sessions,
           y: stemmLabelY,
           text: stemmMatric.map((value) => fmtInt(value)),
@@ -1790,7 +1620,7 @@ export default function PolicyImpactDashboard({
         {
           type: "scatter",
           mode: "text",
-          name: "Non-STEMM labels",
+          name: "Non-STEM labels",
           x: sessions,
           y: nonStemmLabelY,
           text: nonStemmMatric.map((value) => fmtInt(value)),
@@ -1814,246 +1644,10 @@ export default function PolicyImpactDashboard({
           ],
         },
       },
-      fixedLegend: [{ label: "STEMM Matriculated", color: COLORS.stemm }, { label: "Non-STEMM Matriculated", color: COLORS.nonStemm, dashed: true }],
+      fixedLegend: [{ label: "STEM Matriculated", color: COLORS.stemm }, { label: "Non-STEM Matriculated", color: COLORS.nonStemm, dashed: true }],
       titleNote: matriculatedGrandTotal,
     };
-  }, [trendRows, filters, disabilityMode, canonicalTransitionRows, matriculatedGrandTotal]);
-
-  const loanTrendBundle = useMemo<ChartBundle>(() => {
-    const sessionRows = LOAN_TREND_SESSIONS.map((session) => {
-      const sessionRowsForLoan = filteredLoanRows.filter((row) => row.session === session);
-      return {
-        session,
-        applications: sessionRowsForLoan.reduce((sum, row) => sum + safeNum(row.loan_applications), 0),
-        disbursed: sessionRowsForLoan.reduce((sum, row) => sum + safeNum(row.loan_disbursed), 0),
-      };
-    });
-    const activeRows = sessionRows.filter((row) => row.applications > 0 || row.disbursed > 0);
-    const visibleRows = activeRows.length ? activeRows : sessionRows;
-    const sessions = visibleRows.map((row) => row.session);
-    const applications = visibleRows.map((row) => row.applications);
-    const disbursed = visibleRows.map((row) => row.disbursed);
-    const maxValue = Math.max(...applications, ...disbursed, 1);
-    const xBase = sessions.map((_, index) => index);
-    const groupOffset = 0.18;
-    const barWidth = 0.32;
-    const xRangeStart = xBase.length ? Math.min(...xBase) - 0.65 : -0.65;
-    const xRangeEnd = xBase.length ? Math.max(...xBase) + 0.65 : 0.65;
-
-    return {
-      data: [
-        {
-          type: "bar",
-          name: "Applications",
-          x: xBase.map((value) => value - groupOffset),
-          y: applications,
-          width: barWidth,
-          text: applications.map((value) => (value > 0 ? fmtInt(value) : "")),
-          textposition: "inside",
-          textangle: 0,
-          insidetextanchor: "middle",
-          constraintext: "none",
-          textfont: { color: "white", size: 11 },
-          cliponaxis: false,
-          customdata: applications.map((value, index) => [sessions[index], value]),
-          marker: { color: COLORS.applications, line: { width: 0 } },
-          hovertemplate: "%{customdata[0]}<br>Applications: %{customdata[1]:,.0f}<extra></extra>",
-        },
-        {
-          type: "bar",
-          name: "Disbursed",
-          x: xBase.map((value) => value + groupOffset),
-          y: disbursed,
-          width: barWidth,
-          text: disbursed.map((value) => (value > 0 ? fmtInt(value) : "")),
-          textposition: "inside",
-          textangle: 0,
-          insidetextanchor: "middle",
-          constraintext: "none",
-          textfont: { color: "white", size: 11 },
-          cliponaxis: false,
-          customdata: disbursed.map((value, index) => [sessions[index], value]),
-          marker: { color: COLORS.disbursed, line: { width: 0 } },
-          hovertemplate: "%{customdata[0]}<br>Disbursed: %{customdata[1]:,.0f}<extra></extra>",
-        },
-      ],
-      layout: {
-        ...baseLayout(400),
-        barmode: "group",
-        bargap: 0.3,
-        bargroupgap: 0.08,
-        showlegend: false,
-        margin: { l: 56, r: 20, t: 30, b: 54 },
-        xaxis: {
-          type: "linear",
-          range: [xRangeStart, xRangeEnd],
-          tickmode: "array",
-          tickvals: xBase,
-          ticktext: sessions,
-          tickfont: { color: COLORS.sub, size: 11 },
-          automargin: true,
-          showgrid: false,
-          zeroline: false,
-          fixedrange: true,
-        },
-        yaxis: {
-          range: [0, Math.ceil(maxValue * 1.14)],
-          gridcolor: COLORS.grid,
-          showgrid: true,
-          showticklabels: true,
-          zeroline: false,
-          tickfont: { color: COLORS.sub, size: 10.5 },
-          separatethousands: true,
-          fixedrange: true,
-        },
-      },
-      fixedLegend: [{ label: "Applications", color: COLORS.applications }, { label: "Disbursed", color: COLORS.disbursed }],
-      expandedMaxHeight: 560,
-      expandedWidthClass: "max-w-[94vw]",
-    };
-  }, [filteredLoanRows]);
-
-  const loanInstitutionBundle = useMemo<ChartBundle>(() => {
-    const grouped = [...new Set(filteredLoanRows.map((row) => row.institution_type))].map((type) => ({
-      label: type,
-      approved: filteredLoanRows.filter((row) => row.institution_type === type).reduce((sum, row) => sum + safeNum(row.loan_approved), 0),
-      disbursed: filteredLoanRows.filter((row) => row.institution_type === type).reduce((sum, row) => sum + safeNum(row.loan_disbursed), 0),
-    }));
-    const maxValue = Math.max(...grouped.map((row) => Math.max(row.approved, row.disbursed)), 1);
-
-    return {
-      data: [
-        {
-          type: "bar",
-          name: "Approved",
-          x: grouped.map((row) => row.label),
-          y: grouped.map((row) => row.approved),
-          text: grouped.map((row) => (row.approved > 0 ? fmtInt(row.approved) : "")),
-          textposition: "inside",
-          textangle: 0,
-          insidetextanchor: "middle",
-          constraintext: "none",
-          textfont: { color: "white", size: 11 },
-          cliponaxis: false,
-          marker: { color: COLORS.applications },
-          hovertemplate: "%{x}<br>Approved: %{y:,}<extra></extra>",
-        },
-        {
-          type: "bar",
-          name: "Disbursed",
-          x: grouped.map((row) => row.label),
-          y: grouped.map((row) => row.disbursed),
-          text: grouped.map((row) => (row.disbursed > 0 ? fmtInt(row.disbursed) : "")),
-          textposition: "inside",
-          textangle: 0,
-          insidetextanchor: "middle",
-          constraintext: "none",
-          textfont: { color: "white", size: 11 },
-          cliponaxis: false,
-          marker: { color: COLORS.disbursed },
-          hovertemplate: "%{x}<br>Disbursed: %{y:,}<extra></extra>",
-        },
-      ],
-      layout: {
-        ...baseLayout(400),
-        barmode: "group",
-        showlegend: false,
-        margin: { l: 44, r: 14, t: 34, b: 42 },
-        xaxis: { type: "category", tickfont: { color: COLORS.sub, size: 11 }, automargin: true, showgrid: false, zeroline: false },
-        yaxis: {
-          ...baseLayout().yaxis,
-          title: { text: "Loan volume" },
-          range: [0, Math.ceil(maxValue * 1.12)],
-          gridcolor: COLORS.grid,
-          showgrid: true,
-          showticklabels: true,
-          zeroline: false,
-          tickfont: { color: COLORS.sub, size: 10.5 },
-          separatethousands: true,
-          fixedrange: true,
-        },
-      },
-      fixedLegend: [{ label: "Approved", color: COLORS.applications }, { label: "Disbursed", color: COLORS.disbursed }],
-      expandedMaxHeight: 560,
-      expandedWidthClass: "max-w-[94vw]",
-    };
-  }, [filteredLoanRows]);
-
-  const loanDisciplineBundle = useMemo<ChartBundle>(() => {
-    const grouped = LOAN_DISCIPLINE_ORDER
-      .map((group) => ({
-        label: group,
-        approved: filteredLoanRows.filter((row) => normaliseDisciplineGroup(row.discipline_group) === group).reduce((sum, row) => sum + safeNum(row.loan_approved), 0),
-        disbursed: filteredLoanRows.filter((row) => normaliseDisciplineGroup(row.discipline_group) === group).reduce((sum, row) => sum + safeNum(row.loan_disbursed), 0),
-      }))
-      .filter((row) => row.approved > 0 || row.disbursed > 0);
-    const approved = grouped.map((row) => row.approved);
-    const disbursed = grouped.map((row) => row.disbursed);
-    const [approvedVisualValues, disbursedVisualValues] = minimumVisibleStackValues([approved, disbursed], 0.16);
-    const maxVisualTotal = Math.max(...approvedVisualValues.map((value, index) => value + (disbursedVisualValues[index] ?? 0)), 1);
-
-    return {
-      data: [
-        {
-          type: "bar",
-          name: "Approved",
-          orientation: "h",
-          y: grouped.map((row) => row.label),
-          x: approvedVisualValues,
-          text: approved.map((value) => (value > 0 ? fmtInt(value) : "")),
-          textposition: "inside",
-          textangle: 0,
-          insidetextanchor: "middle",
-          constraintext: "none",
-          textfont: { color: "#ffffff", size: 11 },
-          cliponaxis: false,
-          customdata: approved,
-          marker: { color: COLORS.applications, line: { width: 0 } },
-          hovertemplate: "%{y}<br>Approved: %{customdata:,.0f}<extra></extra>",
-        },
-        {
-          type: "bar",
-          name: "Disbursed",
-          orientation: "h",
-          y: grouped.map((row) => row.label),
-          x: disbursedVisualValues,
-          text: disbursed.map((value) => (value > 0 ? fmtInt(value) : "")),
-          textposition: "inside",
-          textangle: 0,
-          insidetextanchor: "middle",
-          constraintext: "none",
-          textfont: { color: "white", size: 11 },
-          cliponaxis: false,
-          customdata: disbursed,
-          marker: { color: COLORS.disbursed, line: { width: 0 } },
-          hovertemplate: "%{y}<br>Disbursed: %{customdata:,.0f}<extra></extra>",
-        },
-      ],
-      layout: {
-        ...baseLayout(Math.max(430, grouped.length * 40 + 120)),
-        barmode: "stack",
-        bargap: 0.24,
-        showlegend: false,
-        xaxis: {
-          range: [0, Math.ceil(maxVisualTotal * 1.06)],
-          visible: false,
-          showgrid: false,
-          showticklabels: false,
-          zeroline: false,
-          ticks: "",
-          fixedrange: true,
-          title: undefined,
-        },
-        yaxis: { automargin: true, tickfont: { color: COLORS.sub, size: 11 }, showgrid: false, ticks: "" },
-        margin: { l: 188, r: 28, t: 24, b: 18 },
-      },
-      fixedLegend: [{ label: "Approved", color: COLORS.applications }, { label: "Disbursed", color: COLORS.disbursed }],
-      scrollable: grouped.length > 8,
-      scrollMaxHeight: 430,
-      expandedMaxHeight: Math.max(620, grouped.length * 48 + 160),
-      expandedWidthClass: "max-w-[96vw]",
-    };
-  }, [filteredLoanRows]);
+  }, [trendRows, matriculatedGrandTotal]);
 
   // ── Drill handlers ── defined before expandedCharts so they're in scope
   const extractClickedLabel = (event: PlotPointEvent): string => {
@@ -2065,44 +1659,15 @@ export default function PolicyImpactDashboard({
   const handleZoneClick = (event: PlotPointEvent) => {
     const label = sourcePolicyLabel(extractClickedLabel(event));
     if (!label) return;
-    if (zoneLevel === "zone") {
-      // Clicked a zone — both charts now drill into that zone's states
-      setZoneDrill({ zone: label });
-      setStateDrill({ zone: label });
-      setFilters((prev) => ({ ...prev, zone: label, state: "", lga: "", tertiary_institution: "" }));
-    } else if (zoneLevel === "state") {
-      // Clicked a state inside a zone — drill into that state's LGAs
+    if (zoneLevel === "state") {
       const matchedZone = zoneForState(label) || effectiveZoneDrill.zone;
       setZoneDrill((prev) => ({ ...prev, zone: matchedZone, state: label }));
       setStateDrill((prev) => ({ ...prev, zone: matchedZone, state: label }));
       setFilters((prev) => ({ ...prev, zone: matchedZone || prev.zone, state: label, lga: "", tertiary_institution: "" }));
-    } else if (zoneLevel === "lga") {
-      // LGA is the final visible drill level on this page, so do not drill into Institution/School.
-      return;
     }
   };
 
-  const handleStateClick = (event: PlotPointEvent) => {
-    const label = sourcePolicyLabel(extractClickedLabel(event));
-    if (!label) return;
-    if (stateLevel === "state") {
-      // Clicked a state — find its zone so both charts stay in sync
-      const matched = drillBaseRows.find((row) => row.state === label);
-      if (matched) {
-        const matchedZone = zoneForState(label) || matched.zone;
-        setZoneDrill({ zone: matchedZone, state: label });
-        setStateDrill({ zone: matchedZone, state: label });
-        setFilters((prev) => ({ ...prev, zone: matchedZone, state: label, lga: "", tertiary_institution: "" }));
-      } else {
-        const matchedZone = zoneForState(label);
-        setStateDrill({ zone: matchedZone || undefined, state: label });
-        setFilters((prev) => ({ ...prev, zone: matchedZone || prev.zone, state: label, lga: "", tertiary_institution: "" }));
-      }
-    } else if (stateLevel === "lga") {
-      // LGA is the final visible drill level on this page, so do not drill into Institution/School.
-      return;
-    }
-  };
+  const handleStateClick = (_event: PlotPointEvent) => undefined;
 
   const expandedCharts: Record<ChartKey, { bundle: ChartBundle; onPlotClick?: (event: PlotPointEvent) => void }> = {
     mix: { bundle: programmeMixBundle },
@@ -2120,9 +1685,6 @@ export default function PolicyImpactDashboard({
     topNonStemmInstitutions: { bundle: topNonStemmInstitutionsBundle },
     lowestNonStemmInstitutions: { bundle: lowestNonStemmInstitutionsBundle },
     stemmNonStemmTrend: { bundle: stemmNonStemmTrendBundle },
-    loanTrend: { bundle: loanTrendBundle },
-    loanInstitution: { bundle: loanInstitutionBundle },
-    loanDiscipline: { bundle: loanDisciplineBundle },
   };
 
   const expandedChart = expandState ? expandedCharts[expandState.key] : null;
@@ -2152,50 +1714,43 @@ export default function PolicyImpactDashboard({
 
       <div id="policy-impact-mix" className="space-y-4 scroll-mt-36">
         <div className="grid gap-4 lg:grid-cols-2">
-          <ChartCard title={buildChartTitle("Programme Mix: STEMM vs Non-STEMM")} explanation={CHART_HELP.mix} bundle={programmeMixBundle} onExpand={() => setExpandState({ key: "mix", title: buildChartTitle("Programme Mix: STEMM vs Non-STEMM") })} onRefresh={() => undefined} />
-          <ChartCard title={buildChartTitle("STEMM vs Non-STEMM by Gender")} explanation={CHART_HELP.gender} bundle={genderBundle} onExpand={() => setExpandState({ key: "gender", title: buildChartTitle("STEMM vs Non-STEMM by Gender") })} onRefresh={() => undefined} />
+          <ChartCard title="Programme Mix: STEM vs Non-STEM" explanation={CHART_HELP.mix} bundle={programmeMixBundle} onExpand={() => setExpandState({ key: "mix", title: "Programme Mix: STEM vs Non-STEM" })} onRefresh={() => undefined} />
+          <ChartCard title="STEM vs Non-STEM by Gender" explanation={CHART_HELP.gender} bundle={genderBundle} onExpand={() => setExpandState({ key: "gender", title: "STEM vs Non-STEM by Gender" })} onRefresh={() => undefined} />
         </div>
       </div>
 
-      <div id="policy-impact-breakdown" className="space-y-4 scroll-mt-36">
+      <div id="policy-impact-geographic" className="space-y-4 scroll-mt-36">
         <div className="grid gap-4 lg:grid-cols-2">
-          <ChartCard title={buildChartTitle(`STEMM vs Non-STEMM by ${displayPolicyDrillLevelName(zoneLevel)}`)} explanation={CHART_HELP.zone} bundle={zoneBundle} sortControl={sortControlFor("zone")} onExpand={() => setExpandState({ key: "zone", title: buildChartTitle("STEMM vs Non-STEMM by Zone") })} onRefresh={() => { setZoneDrill({}); setStateDrill({}); setFilters((prev) => ({ ...prev, zone: "", state: "", lga: "", ward: "", school: "", tertiary_institution: "" })); }} onPlotClick={handleZoneClick} />
-          <ChartCard title={buildChartTitle(`STEMM vs Non-STEMM by ${displayPolicyDrillLevelName(stateLevel)}`)} explanation={CHART_HELP.state} bundle={stateBundle} sortControl={sortControlFor("state")} onExpand={() => setExpandState({ key: "state", title: buildChartTitle("STEMM vs Non-STEMM by State") })} onRefresh={() => { setStateDrill({}); setZoneDrill({}); setFilters((prev) => ({ ...prev, zone: "", state: "", lga: "", ward: "", school: "", tertiary_institution: "" })); }} onPlotClick={handleStateClick} />
-        </div>
-        <div className="grid gap-4 lg:grid-cols-2">
-          <ChartCard title="Matriculation by Discipline" explanation={CHART_HELP.disciplineMix} bundle={disciplineMixBundle} onExpand={() => setExpandState({ key: "disciplineMix", title: "Matriculation by Discipline" })} onRefresh={() => undefined} />
-          <ChartCard title={buildChartTitle("Top 10 Courses by Matriculation")} explanation={CHART_HELP.topMatriculatedCourses} bundle={topMatriculatedCoursesBundle} onExpand={() => setExpandState({ key: "topMatriculatedCourses", title: buildChartTitle("Top 10 Courses by Matriculation") })} onRefresh={() => undefined} />
-        </div>
-        <div className="grid gap-4 lg:grid-cols-2">
-          <ChartCard title={buildChartTitle("Top 10 Courses in STEMM")} explanation={CHART_HELP.topStemmCourses} bundle={topStemmCoursesBundle} onExpand={() => setExpandState({ key: "topStemmCourses", title: buildChartTitle("Top 10 Courses in STEMM") })} onRefresh={() => undefined} />
-          <ChartCard title={buildChartTitle("Lowest 10 Courses in STEMM")} explanation={CHART_HELP.lowestStemmCourses} bundle={lowestStemmCoursesBundle} onExpand={() => setExpandState({ key: "lowestStemmCourses", title: buildChartTitle("Lowest 10 Courses in STEMM") })} onRefresh={() => undefined} />
-        </div>
-        <div className="grid gap-4 lg:grid-cols-2">
-          <ChartCard title={buildChartTitle("Top 10 Courses in Non-STEMM")} explanation={CHART_HELP.topNonStemmCourses} bundle={topNonStemmCoursesBundle} onExpand={() => setExpandState({ key: "topNonStemmCourses", title: buildChartTitle("Top 10 Courses in Non-STEMM") })} onRefresh={() => undefined} />
-          <ChartCard title={buildChartTitle("Lowest 10 Courses in Non-STEMM")} explanation={CHART_HELP.lowestNonStemmCourses} bundle={lowestNonStemmCoursesBundle} onExpand={() => setExpandState({ key: "lowestNonStemmCourses", title: buildChartTitle("Lowest 10 Courses in Non-STEMM") })} onRefresh={() => undefined} />
+          <ChartCard title={`STEM vs Non-STEM by ${displayPolicyDrillLevelName(zoneLevel)}`} explanation={CHART_HELP.zone} bundle={zoneBundle} sortControl={sortControlFor("zone")} onExpand={() => setExpandState({ key: "zone", title: `STEM vs Non-STEM by ${displayPolicyDrillLevelName(zoneLevel)}` })} onRefresh={() => { setZoneDrill({}); setStateDrill({}); setFilters((prev) => ({ ...prev, zone: "", state: "", lga: "", ward: "", school: "", tertiary_institution: "" })); }} onPlotClick={handleZoneClick} />
+          <ChartCard title="STEM vs Non-STEM by District" explanation={CHART_HELP.state} bundle={stateBundle} sortControl={sortControlFor("state")} onExpand={() => setExpandState({ key: "state", title: "STEM vs Non-STEM by District" })} onRefresh={() => { setStateDrill({}); setZoneDrill({}); setFilters((prev) => ({ ...prev, zone: "", state: "", lga: "", ward: "", school: "", tertiary_institution: "" })); }} onPlotClick={handleStateClick} />
         </div>
       </div>
 
-      <div id="policy-impact-rankings" className="space-y-4 scroll-mt-36">
+      <div id="policy-impact-programmes" className="space-y-4 scroll-mt-36">
         <div className="grid gap-4 lg:grid-cols-2">
-          <ChartCard title={buildChartTitle("Top 10 Institutions by Matriculation")} explanation={CHART_HELP.topStemmInstitutions} bundle={topStemmInstitutionsBundle} onExpand={() => setExpandState({ key: "topStemmInstitutions", title: buildChartTitle("Top 10 Institutions by Matriculation") })} onRefresh={() => undefined} />
-          <ChartCard title={buildChartTitle("Bottom 10 Institutions by Matriculation")} explanation={CHART_HELP.lowestStemmInstitutions} bundle={lowestStemmInstitutionsBundle} onExpand={() => setExpandState({ key: "lowestStemmInstitutions", title: buildChartTitle("Bottom 10 Institutions by Matriculation") })} onRefresh={() => undefined} />
+          <ChartCard title="Matriculated Students by Discipline" explanation={CHART_HELP.disciplineMix} bundle={disciplineMixBundle} onExpand={() => setExpandState({ key: "disciplineMix", title: "Matriculated Students by Discipline" })} onRefresh={() => undefined} />
+          <ChartCard title="Top 10 Programmes by Matriculation" explanation={CHART_HELP.topMatriculatedCourses} bundle={topMatriculatedCoursesBundle} onExpand={() => setExpandState({ key: "topMatriculatedCourses", title: "Top 10 Programmes by Matriculation" })} onRefresh={() => undefined} />
+        </div>
+        <div className="grid gap-4 lg:grid-cols-2">
+          <ChartCard title="Top 10 STEM Programmes" explanation={CHART_HELP.topStemmCourses} bundle={topStemmCoursesBundle} onExpand={() => setExpandState({ key: "topStemmCourses", title: "Top 10 STEM Programmes" })} onRefresh={() => undefined} />
+          <ChartCard title="Bottom 10 STEM Programmes" explanation={CHART_HELP.lowestStemmCourses} bundle={lowestStemmCoursesBundle} onExpand={() => setExpandState({ key: "lowestStemmCourses", title: "Bottom 10 STEM Programmes" })} onRefresh={() => undefined} />
+        </div>
+        <div className="grid gap-4 lg:grid-cols-2">
+          <ChartCard title="Top 10 Non-STEM Programmes" explanation={CHART_HELP.topNonStemmCourses} bundle={topNonStemmCoursesBundle} onExpand={() => setExpandState({ key: "topNonStemmCourses", title: "Top 10 Non-STEM Programmes" })} onRefresh={() => undefined} />
+          <ChartCard title="Bottom 10 Non-STEM Programmes" explanation={CHART_HELP.lowestNonStemmCourses} bundle={lowestNonStemmCoursesBundle} onExpand={() => setExpandState({ key: "lowestNonStemmCourses", title: "Bottom 10 Non-STEM Programmes" })} onRefresh={() => undefined} />
+        </div>
+      </div>
+
+      <div id="policy-impact-institutions" className="space-y-4 scroll-mt-36">
+        <div className="grid gap-4 lg:grid-cols-2">
+          <ChartCard title="Top 10 Institutions by Matriculation" explanation={CHART_HELP.topStemmInstitutions} bundle={topStemmInstitutionsBundle} onExpand={() => setExpandState({ key: "topStemmInstitutions", title: "Top 10 Institutions by Matriculation" })} onRefresh={() => undefined} />
+          <ChartCard title="Bottom 10 Institutions by Matriculation" explanation={CHART_HELP.lowestStemmInstitutions} bundle={lowestStemmInstitutionsBundle} onExpand={() => setExpandState({ key: "lowestStemmInstitutions", title: "Bottom 10 Institutions by Matriculation" })} onRefresh={() => undefined} />
         </div>
       </div>
 
       <div id="policy-impact-trends" className="space-y-4 scroll-mt-36">
         <div className="grid gap-4">
-          <ChartCard title="STEMM & Non-STEMM Matriculated Trend" explanation={CHART_HELP.stemmNonStemmTrend} bundle={stemmNonStemmTrendBundle} onExpand={() => setExpandState({ key: "stemmNonStemmTrend", title: "STEMM & Non-STEMM Matriculated Trend" })} onRefresh={() => undefined} />
-        </div>
-      </div>
-
-      <div id="policy-impact-loans" className="space-y-4 scroll-mt-36">
-        <div className="grid gap-4 lg:grid-cols-2">
-          <ChartCard title="Number of Loan Applications vs Number of Loans Disbursed per Academic Session" explanation={CHART_HELP.loanTrend} bundle={loanTrendBundle} onExpand={() => setExpandState({ key: "loanTrend", title: "Number of Loan Applications vs Number of Loans Disbursed per Academic Session" })} onRefresh={() => undefined} />
-          <ChartCard title="Count of Approved/Disbursed Loans by Institution Type" explanation={CHART_HELP.loanInstitution} bundle={loanInstitutionBundle} onExpand={() => setExpandState({ key: "loanInstitution", title: "Count of Approved/Disbursed Loans by Institution Type" })} onRefresh={() => undefined} />
-        </div>
-        <div className="grid gap-4">
-          <ChartCard title="Count of Approved/Disbursed Loans by Discipline" explanation={CHART_HELP.loanDiscipline} bundle={loanDisciplineBundle} onExpand={() => setExpandState({ key: "loanDiscipline", title: "Count of Approved/Disbursed Loans by Discipline" })} onRefresh={() => undefined} />
+          <ChartCard title="STEM & Non-STEM Matriculation Trend" explanation={CHART_HELP.stemmNonStemmTrend} bundle={stemmNonStemmTrendBundle} onExpand={() => setExpandState({ key: "stemmNonStemmTrend", title: "STEM & Non-STEM Matriculation Trend" })} onRefresh={() => undefined} />
         </div>
       </div>
 

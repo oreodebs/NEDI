@@ -1,7 +1,7 @@
 import type { ReactNode } from "react";
 import { motion } from "framer-motion";
 import { Link } from "react-router-dom";
-import defaultAuthLogo from "../shared/assets/nedi-logo2.png";
+import defaultAuthLogo from "../shared/assets/ghedi-logo.png";
 import authBackground from "../shared/assets/MG_0713.webp";
 
 type AuthPageShellProps = {
@@ -63,7 +63,7 @@ export default function AuthPageShell({
             <Link to="/login" className="inline-block" aria-label="Go to sign in">
               <img
                 src={resolvedLogoSrc}
-                alt="NEDI Logo"
+                alt="GHEDI Logo"
                 className="h-12 w-auto mx-auto mb-4"
               />
             </Link>
